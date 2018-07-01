@@ -19,16 +19,16 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78): clause 3
+
 Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19): clauses 4, 5, 7(1)
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51):
-Part 2 subparts 3, 4
+Part 1 sections 42, 43, Part 2
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017
-
-Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017
 
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): section 122(1)
 
@@ -56,6 +56,8 @@ Health and Safety at Work Act 2015 (2015 No 70): section 232
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61):
 Part 2 subpart 3
+
+Social Security (Clothing Allowances for Orphans and Unsupported Children) Amendment Act 2015
 
 Social Security Amendment Act 2015
 

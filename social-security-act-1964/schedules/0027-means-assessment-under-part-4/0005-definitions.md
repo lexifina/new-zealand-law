@@ -36,11 +36,11 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under section 155):
 
-- **(a)** $982, if the person is single; or
+- **(a)** $992, if the person is single; or
 
-- **(b)** $1,964, if the person's spouse or partner is a resident assessed as requiring care; or
+- **(b)** $1,983, if the person's spouse or partner is a resident assessed as requiring care; or
 
-- **(c)** $2,946, if the person's spouse or partner is not a resident assessed as requiring care.
+- **(c)** $2,975, if the person's spouse or partner is not a resident assessed as requiring care.
 
 ## History
 
@@ -50,7 +50,7 @@ but does not include the following:
 - Schedule 27 clause 5 *income* paragraph (e): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 clause 5 *income* paragraph (i): amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 clause 5 *income-from-assets exemption*: replaced, on 22 November 2006, by section 19(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2017, by regulation 3(c)﻿(i) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
-- Schedule 27 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2017, by regulation 3(c)﻿(ii) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
-- Schedule 27 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2017, by regulation 3(c)﻿(iii) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
+- Schedule 27 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2018, by regulation 3(c)﻿(i) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78).
+- Schedule 27 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2018, by regulation 3(c)﻿(ii) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78).
+- Schedule 27 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2018, by regulation 3(c)﻿(iii) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78).
 - Schedule 27 clause 5 *personal allowance*: repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

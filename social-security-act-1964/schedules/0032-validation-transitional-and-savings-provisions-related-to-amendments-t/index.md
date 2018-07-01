@@ -63,6 +63,13 @@
 - [Clause 27: Parts of New Zealand taken to be as defined on 26 June 2017](0027-parts-of-new-zealand-taken-to-be-as-defined-on-26-june-2017.md)
 - [Clause 28: Continuation of Budget 2017 order](0028-continuation-of-budget-2017-order.md)
 
+### Part 7: Families Package (Income Tax and Benefits) Act 2017: winter energy payment
+
+> Schedule 32 Part 7: inserted, on 1 July 2018, by section 67 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+- [Clause 29: Eligibility based on qualifying benefit](0029-eligibility-based-on-qualifying-benefit.md)
+- [Clause 30: Special winter period, instalments, and rates for 2018](0030-special-winter-period-instalments-and-rates-for-2018.md)
+
 ## History
 
 - Schedule 32: inserted, on 15 July 2013, by section 140 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

@@ -2,7 +2,7 @@
 
 Notwithstanding anything to the contrary in this Act,—
 
-- **(a)** no person is entitled to receive more than 1 benefit in his or her own right, except as provided in sections 39D, 61EA, 61G, 61GA, and 69C, and section 23 of the Social Security (Working for Families) Amendment Act 2004:
+- **(a)** no person is entitled to receive more than 1 benefit in his or her own right, except as provided in sections 39D, 61EA, 61FG, 61G, 61GA, and 69C, and section 23 of the Social Security (Working for Families) Amendment Act 2004:
 
 - **(b)** no person who is granted a pension or allowance under the Veterans' Support Act 2014 or in respect of whom such a pension or allowance is payable, other than—
 
@@ -25,6 +25,7 @@ Notwithstanding anything to the contrary in this Act,—
 - Section 72 heading: amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 72: amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 72(a): replaced, on 3 June 1998, by section 7 of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
+- Section 72(a): amended, on 1 July 2018, by section 63 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 72(a): amended, on 7 July 2010, by section 9 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 72(a): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 72(b): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).

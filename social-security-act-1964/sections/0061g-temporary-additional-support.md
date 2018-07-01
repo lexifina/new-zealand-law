@@ -54,9 +54,10 @@
 
   **standard costs** has the same meaning as in section 132AB(1)﻿(b)
 
-  **tax credit** means a credit of tax or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994.
+  **tax credit** means a credit of tax or amount received under subparts MA to MG and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994.
 
 ## History
 
 - Section 61G: replaced, on 1 April 2006, by section 10 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61G(7) *tax credit*: amended, on 1 July 2018, by section 43 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 61G(7) *tax credit*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -192,6 +192,7 @@
 - [Section 28: Orphans' benefits](sections/0028-orphans-benefits.md)
 - [Section 29: Unsupported child's benefit](sections/0029-unsupported-child-s-benefit.md)
 - [Section 29A: Rates of orphan's benefit and unsupported child's benefit](sections/0029a-rates-of-orphan-s-benefit-and-unsupported-child-s-benefit.md)
+- [Section 29B: Clothing allowance for orphans and unsupported children](sections/0029b-clothing-allowance-for-orphans-and-unsupported-children.md)
 - [Section 30: Period for which orphan's benefit payable](sections/0030-period-for-which-orphan-s-benefit-payable.md) *(repealed)*
 - [Section 31: Orphan's benefit and unsupported child's benefit to be used for benefit of child](sections/0031-orphan-s-benefit-and-unsupported-child-s-benefit-to-be-used-for-benefi.md)
 
@@ -399,6 +400,17 @@
 - [Section 61FB: Rate of rebate](sections/0061fb-rate-of-rebate.md) *(repealed)*
 - [Section 61FC: Tenure protection allowance](sections/0061fc-tenure-protection-allowance.md) *(repealed)*
 - [Section 61FD: Rate of tenure protection allowance](sections/0061fd-rate-of-tenure-protection-allowance.md) *(repealed)*
+
+### Part 1KA: Winter energy payment
+
+> Part 1KA: inserted, on 1 July 2018, by section 61 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+- [Section 61FE: Winter energy payment: purpose](sections/0061fe-winter-energy-payment-purpose.md)
+- [Section 61FF: Winter energy payment: interpretation](sections/0061ff-winter-energy-payment-interpretation.md)
+- [Section 61FG: Winter energy payment: eligibility requirements](sections/0061fg-winter-energy-payment-eligibility-requirements.md)
+- [Section 61FH: Winter energy payment: election not to receive](sections/0061fh-winter-energy-payment-election-not-to-receive.md)
+- [Section 61FI: Winter energy payment: instalments, rates, and payment](sections/0061fi-winter-energy-payment-instalments-rates-and-payment.md)
+- [Section 61FJ: Winter energy payment: effect of absence of beneficiary from New Zealand](sections/0061fj-winter-energy-payment-effect-of-absence-of-beneficiary-from-new-zealan.md)
 
 ### Part 1L: Temporary additional support
 
@@ -906,6 +918,7 @@
 - [Schedule 16: Rates of generally abolished former DPB for solo parents under section 27B as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients](schedules/0016-rates-of-generally-abolished-former-dpb-for-solo-parents-under-section.md)
 - [Schedule 17: Rates of domestic purposes benefits](schedules/0017-rates-of-domestic-purposes-benefits.md) *(repealed)*
 - [Schedule 18: Accommodation supplement](schedules/0018-accommodation-supplement/index.md)
+- [Schedule 18A: Rates of winter energy payment](schedules/0018a-rates-of-winter-energy-payment.md)
 - [Schedule 19: Rates of child disability allowance and disability allowance](schedules/0019-rates-of-child-disability-allowance-and-disability-allowance.md)
 - [Schedule 20: Rates of contributions by liable parents to cost of domestic purposes benefit](schedules/0020-rates-of-contributions-by-liable-parents-to-cost-of-domestic-purposes.md) *(repealed)*
 - [Schedule 21: Rates of family care grants](schedules/0021-rates-of-family-care-grants.md) *(repealed)*

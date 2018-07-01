@@ -12,6 +12,7 @@
 | Social Security Amendment Act (No 2) 2015 |  | Part 4 |
 | Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 |  | Part 5 |
 | Families Package (Income Tax and Benefits) Act 2017, Part 2, subpart 3 |  | Part 6 |
+| Families Package (Income Tax and Benefits) Act 2017, Part 2, subpart 1 |  | Part 7 |
 
 ## History
 

@@ -42,6 +42,8 @@
 
     - **(iii)** an accommodation supplement payable under section 61EA:
 
+    - **(iiia)** a winter energy payment:
+
     - **(iv)** a child disability allowance under section 39A:
 
     - **(iva)** childcare assistance payable under section 61GA:
@@ -130,7 +132,9 @@
 
   - **(d)** for the purposes only of Schedules 3, 3A, 6, 9, 16, 17, 18, and 26, does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
 
-  - **(e)** does not include a child in respect of whom a young parent payment is being paid except in relation to that child's parent or step-parent
+  - **(e)** does not include a child in respect of whom a young parent payment is being paid except in relation to that child's parent or step-parent:
+
+  - **(f)** for the purposes of clause 1(a) and (b) of Schedule 18A (rates of winter energy payment), has the meaning given to it by clause 2 of Schedule 18A
 
   **disability services** has the same meaning as disability support services in section 6(1) of the New Zealand Public Health and Disability Act 2000
 
@@ -294,7 +298,7 @@
 
     - **(xvii)** any specified item or amount of income, or income from a specified source, that is declared not to be income for the purposes of this Act by regulations made under section 132:
 
-    - **(xviii)** any tax credit or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
+    - **(xviii)** any tax credit or amount received under subparts MA to MG and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
 
   **income-related insurance payment**, in relation to a person, means a payment, or the value of any credit or service, that, in the opinion of the chief executive, having regard to the matters specified in subsection (4), is—
 
@@ -548,6 +552,8 @@
 
   **veteran's pension** means a veteran's pension payable under Part 6 of the Veterans' Support Act 2014
 
+  **winter energy payment** means a winter energy payment payable under Part 1KA
+
   **work test**, in relation to a person, means the person's obligations under section 102A(1); and **work test obligations** has a corresponding meaning
 
   **work-test couple rate**—
@@ -729,6 +735,7 @@
 - Section 3(1) *benefit* paragraph (b)﻿(ii): repealed, on 2 September 2013, by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 3(1) *benefit* paragraph (b)﻿(iia): inserted, on 20 August 2012, by section 5(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *benefit* paragraph (b)﻿(iii): replaced, on 1 July 1993, by section 2(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 3(1) *benefit* paragraph (b)﻿(iiia): inserted, on 1 July 2018, by section 60(1) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) *benefit* paragraph (b)﻿(iv): replaced, on 1 September 1998, by section 11(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *benefit* paragraph (b)﻿(iva): inserted, on 4 October 2004, by section 11(2) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 3(1) *benefit* paragraph (b)﻿(ivb): inserted, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -762,6 +769,7 @@
 - Section 3(1) *dependent child* paragraph (d): amended, on 15 July 2013, by section 81(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *dependent child* paragraph (d): amended, on 20 August 2012, by section 5(3) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *dependent child* paragraph (e): inserted, on 20 August 2012, by section 5(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *dependent child* paragraph (f): inserted, on 1 July 2018, by section 60(2) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) *Director-General*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *disability services*: replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 3(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -827,6 +835,7 @@
 - Section 3(1) *income* paragraph (f)﻿(xvi): amended, on 1 July 2006, by section 5(2)﻿(h) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 3(1) *income* paragraph (f)﻿(xvii): inserted, on 26 September 2002, by section 4(1) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) *income* paragraph (f)﻿(xviii): inserted, on 4 June 2004, by section 4 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 3(1) *income* paragraph (f)﻿(xviii): amended, on 1 July 2018, by section 42 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) *income* paragraph (f)﻿(xviii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *income-related insurance payment*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(1) *income-related insurance payment*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -932,6 +941,7 @@
 - Section 3(1) *union*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) *veteran's pension*: replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) *veteran’s pension*: amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 3(1) *winter energy payment*: inserted, on 1 July 2018, by section 60(3) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) *work preparation exercise*: repealed, on 15 July 2013, by section 98(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work test*: replaced, on 1 October 1998, by section 2(3) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) *work test*: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
