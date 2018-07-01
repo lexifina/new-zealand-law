@@ -274,6 +274,12 @@
 
   **person** includes a company, an unincorporated body of persons, a public authority, and a local authority
 
+  **Pharmac** is defined in section 25 for the purposes of that section
+
+  **Pharmac agreement** is defined in section 25 for the purposes of that section
+
+  **pharmaceutical** is defined in section 25 for the purposes of that section
+
   **previous actual use** has the meaning given in section 21C(b)﻿(i)
 
   **principal place of residence**, in the definition of **dwelling** means a place that a person occupies as their main residence for the period to which the agreement for the supply of accommodation relates
@@ -495,6 +501,9 @@
 - Section 2(1) *percentage difference*: amended, on 1 October 2016, by section 52(7) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *percentage intended use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *percentage intended use*: amended, on 1 October 2016, by section 52(8) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 2(1) *Pharmac*: inserted, on 1 July 2018, by section 397 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 2(1) *Pharmac agreement*: inserted, on 1 July 2018, by section 397 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 2(1) *pharmaceutical*: inserted, on 1 July 2018, by section 397 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 2(1) *previous actual use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *principal place of residence*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *principal place of residence*: amended (with effect from 1 April 2011), on 29 August 2011, by section 235(1)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

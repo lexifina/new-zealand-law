@@ -16,7 +16,7 @@
 
   - **(abb)** section 11A(1)﻿(x) was incorrectly applied to the treatment of the supply, so that the supply was not zero-rated when it should have been, and the supplier did not subsequently make an election under section 24(5B); or
 
-  - **(b)** the previously agreed consideration for that supply of goods and services has been altered, whether due to the offer of a discount or otherwise; or
+  - **(b)** the previously agreed consideration for that supply of goods and services has been altered (except as provided in subsection (1B)), whether due to the offer of a discount or otherwise; or
 
   - **(c)** the goods and services or part of those goods and services supplied have been returned to the supplier,—
 
@@ -25,6 +25,8 @@
   - **(d)** provided a tax invoice in relation to that supply and as a result of any 1 or more of the above events, the amount shown thereon as tax charged on that supply is incorrect; or
 
   - **(e)** furnished a return in relation to the taxable period for which output tax on that supply is attributable and, as a result of any 1 or more of the above events, has accounted for an incorrect amount of output tax on that supply.
+
+- **(1B)** For the purposes of subsection (1)﻿(b), the previously agreed consideration for the supply of a pharmaceutical is not altered if part of the consideration for the supply has been rebated to Pharmac (acting on its own account or as an agent for a public authority) under a Pharmac agreement.
 
 - **(2)** Where a supplier has accounted for an incorrect amount of output tax as specified in subsection (1)﻿(e), that supplier shall make an adjustment in calculating the tax payable by that supplier in the return for the taxable period during which it has become apparent that the output tax is incorrect, and if—
 
@@ -122,6 +124,14 @@
 
   - **(b)** if in excess of half of that cent, shall be deemed for the purposes of this section to be an amount equal to 1 cent.
 
+- **(7)** In this section,—
+
+  **Pharmac** means the Pharmaceutical Management Agency established by section 46 of the New Zealand Public Health and Disability Act 2000
+
+  **Pharmac agreement** means an agreement to which Pharmac is a party and under which Pharmac agrees to list a pharmaceutical on the pharmaceutical schedule as defined in section 6 of the New Zealand Public Health and Disability Act 2000
+
+  **pharmaceutical** means a pharmaceutical as defined in section 6 of the New Zealand Public Health and Disability Act 2000.
+
 ## History
 
 - Section 25(1)﻿(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -129,6 +139,8 @@
 - Section 25(1)﻿(ab): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 25(1)﻿(abb): inserted, on 1 October 2016, by section 64(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 25(2)﻿(a): amended, on 21 June 2005, by section 157 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 25(1)﻿(b): amended, on 1 July 2018, by section 400(1) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25(1B): inserted, on 1 July 2018, by section 400(2) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 25(2)﻿(b): amended, on 25 November 2003, by section 159(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 25(3)﻿(a)﻿(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 25(3)﻿(a)﻿(v): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -149,3 +161,4 @@
 - Section 25(5): amended, on 25 November 2003, by section 159(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 25(5): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(6): added (with effect on 3 December 1985), on 8 August 1986, by section 20(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(7): inserted, on 1 July 2018, by section 400(3) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
