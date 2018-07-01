@@ -28,6 +28,8 @@
 
     - **(iii)** a child disability allowance payable under section 39A of that Act; or
 
+    - **(iiia)** a winter energy payment payable under Part 1KA of that Act; or
+
     - **(iv)** temporary additional support under section 61G of that Act or a special benefit continued under section 23 of the Social Security (Working for Families) Amendment Act 2004; or
 
     - **(v)** a disability allowance payable under section 69C of that Act
@@ -118,6 +120,7 @@
 
 - Section 2(1) *bank*: inserted, on 1 November 1998, by section 2 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 2(1) *benefit*: inserted, on 1 November 1998, by section 2 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 2(1) *benefit* paragraph (b)﻿(iiia): inserted, on 1 July 2018, by section 68 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 2(1) *benefit* paragraph (b)﻿(iv): replaced, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 2(1) *committal for trial*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) *constable*: replaced, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
