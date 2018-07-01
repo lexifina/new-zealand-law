@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person who is a principal caregiver expects to be entitled, throughout a selected period, to a tax credit under section MD 1 (Abating WFF tax credit) or, as applicable, sections MD 1 and ME 1 (Minimum family tax credit); and
+  - **(a)** a person who is a principal caregiver expects to be entitled, throughout a selected period, to a WFF tax credit; and
 
   - **(b)** section MF 2 does not apply to the person; and
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section MF 1(1)﻿(a): amended, on 1 April 2008, by section 483 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 1(1)﻿(a): replaced, on 1 July 2018, by section 18 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 1 list of defined terms *ask*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -16,7 +16,7 @@
 
   - **(b)** income exempted under section CW 58 (Disposal of companies’ own shares):
 
-  - **(bb)** income exempted under section CW 59C (Life reinsurance outside New Zealand):
+  - **(bb)** income exempted under section CW 59C (Life reinsurance claims from reinsurer outside New Zealand):
 
   - **(c)** income exempted under section CW 60 (Stake money) and ancillary to the company’s business of breeding.
 
@@ -56,6 +56,7 @@
 - Section DB 7(3)﻿(a): amended (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by section 45(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 7(3)﻿(b): amended (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by section 45(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 7(3)﻿(bb): inserted (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by section 45(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section DB 7(3)﻿(bb): amended, on 1 July 2018, by section 9 of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section DB 7(6BA) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 69(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section DB 7(6BA): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 69(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section DB 7(6B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 25(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

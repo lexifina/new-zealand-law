@@ -24,11 +24,11 @@
 
 - **(4)** The formula for the CFC's debt-asset ratio referred to in subsection (2)﻿(a) is—
 
-> (total CFC’s debts − group funding) ÷ (total CFC’s assets − group funding).
+> (total CFC’s debts − group funding) ÷ (total CFC’s assets − total CFC’s non-debt liabilities − group funding).
 
 ### Definition of items in formula
 
-- **(5)** The items in the formula in subsection (4) are defined in subsections (6) to (8).
+- **(5)** The items in the formula in subsection (4) are defined in subsections (6) to (8B).
 
 ### Total CFC's debts
 
@@ -60,6 +60,10 @@
 
 - **(8)** *Total CFC's assets* is the total value of the CFC's assets determined under generally accepted accounting practice.
 
+### Total CFC’s non-debt liabilities
+
+- **(8B)** *Total CFC’s non-debt liabilities* is the total value of the CFC’s non-debt liabilities determined under generally accepted accounting practice.
+
 ### Cost fraction for excessively debt funded CFC
 
 - **(9)** For a CFC that is excessively debt funded, the item *cost fraction* for the purposes of this section is the amount calculated using the formula in subsection (10) and determining the debts and assets of a CFC under sections FE 8 to FE 11 as if the CFC were—
@@ -90,16 +94,20 @@
 
 - **(13)** *Total foreign company assets* is the total value of assets, consolidated under generally accepted accounting practice for the accounting period, of all the interest holder's CFCs and of all the FIFs for which the interest holder uses the attributable FIF income method.
 
-*Defined in this Act: accounting period, attributable FIF income method, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, loss, net attributable FIF income, New Zealand resident*
+*Defined in this Act: accounting period, attributable FIF income method, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, generally accepted accounting practice, loss, net attributable FIF income, New Zealand resident*
 
 ## History
 
 - Section EX 20D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20D heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(1): amended (with effect on 30 June 2009), on 2 November 2012, by section 43(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20D(4) formula: amended, on 1 July 2018, by section 12(1) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 20D(5): amended, on 1 July 2018, by section 12(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 20D(6)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(6)﻿(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(7)﻿(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 88(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20D(8B) heading: inserted, on 1 July 2018, by section 12(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 20D(8B): inserted, on 1 July 2018, by section 12(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 20D(9) heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(9): amended (with effect on 30 June 2009), on 2 November 2012, by section 43(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(10) heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -110,5 +118,6 @@
 - Section EX 20D(13) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(13): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 21(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D list of defined terms *generally accepted accounting practice*: inserted, on 1 July 2018, by section 12(4) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 20D list of defined terms *loss*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 21(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D list of defined terms *net attributable FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 21(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

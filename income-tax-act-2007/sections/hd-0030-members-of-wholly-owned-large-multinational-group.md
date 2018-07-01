@@ -6,7 +6,7 @@ A member of a wholly-owned large multinational group who is a New Zealand reside
 
 - **(b)** the Commissioner notifies the member that the member has the obligations of an agent for the principal member and the unpaid tax.
 
-*Defined in this Act: agent, large multinational group, New Zealand resident, tax*
+*Defined in this Act: agent, large multinational group, New Zealand resident, permanent establishment, tax*
 
 ## History
 

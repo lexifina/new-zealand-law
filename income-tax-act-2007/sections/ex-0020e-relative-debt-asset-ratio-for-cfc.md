@@ -24,11 +24,11 @@
 
 - **(3)** The formula for the CFC's group debt-asset ratio is—
 
-> total group debts ÷ total group assets.
+> total group debts ÷ (total group assets − total group non-debt liabilities).
 
 ### Definition of items in formula
 
-- **(4)** The items in the formula in subsection (3) are defined in subsections (5) and (6).
+- **(4)** The items in the formula in subsection (3) are defined in subsections (5), (6), and (6B).
 
 ### Total group debts
 
@@ -48,6 +48,10 @@
 
 - **(6)** *Total group assets* is the total value, consolidated under generally accepted accounting practice for the accounting period, of the assets of the CFC's group.
 
+### Total group non-debt liabilities
+
+- **(6B)** *Total group non-debt liabilities* is the total value of the group’s non-debt liabilities determined under generally accepted accounting practice.
+
 ### Formula for CFC's relative debt-asset ratio
 
 - **(7)** The formula for the CFC's relative debt-asset ratio is—
@@ -62,11 +66,16 @@
 
   - **(b)** *group debt-asset ratio* is the CFC's group debt-asset ratio under subsection (3).
 
-*Defined in this Act: accounting period, attributable FIF income method, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, New Zealand resident*
+*Defined in this Act: accounting period, attributable FIF income method, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, generally accepted accounting practice, New Zealand resident*
 
 ## History
 
 - Section EX 20E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20E(3) formula: amended, on 1 July 2018, by section 13(1) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 20E(4): amended, on 1 July 2018, by section 13(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 20E(5)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 22(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20E(5)﻿(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 22(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20E(6B) heading: inserted, on 1 July 2018, by section 13(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 20E(6B): inserted, on 1 July 2018, by section 13(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 20E list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 22(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20E list of defined terms *generally accepted accounting practice*: inserted, on 1 July 2018, by section 13(4) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

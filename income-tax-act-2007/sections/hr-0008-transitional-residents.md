@@ -58,7 +58,7 @@
 
 ### Applying for tax credits
 
-- **(5)** An application under section 41 of the Tax Administration Act 1994 by a person who is eligible to be a transitional resident for a tax credit under subparts MA to MF and MZ (which relate to tax credits for families) for an income year is treated for the period of the application as—
+- **(5)** An application under section 41 of the Tax Administration Act 1994 by a person who is eligible to be a transitional resident for a tax credit under subparts MA to MG and MZ (which relate to tax credits for families) for an income year is treated for the period of the application as—
 
   - **(a)** a notice of election under subsection (4) by the person if they have not made one; and
 
@@ -89,6 +89,7 @@
 - Section HR 8(3): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 8(4) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 8(4): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HR 8(5): amended, on 1 July 2018, by section 5 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section HR 8(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7): added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

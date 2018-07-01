@@ -34,7 +34,9 @@
 
     - **(vi)** that does not relate to a supply of goods or services; and
 
-  - **(e)** an instrument specified by the Governor-General by Order in Council under section FE 24 as included in equity value, but excluding an instrument specified under that section as not being an item of equity value.
+  - **(e)** an instrument specified by the Governor-General by Order in Council under section FE 24 as included in equity value, but excluding an instrument specified under that section as not being an item of equity value; and
+
+  - **(f)** the same proportion of the financial value of any arrangement not included in paragraphs (a) to (e) as the proportion of the total interest expenditure under the arrangement in the income year that is denied as a deduction in the income year under section FH 3 (Payments under financial instruments producing deduction without income) as an unrecognised amount under section FH 3(2) or under section FH 7 or FH 11 (which provide for the matching of deductions and income from multi-jurisdictional arrangements).
 
 ### Fixed-rate shares
 
@@ -153,6 +155,8 @@
 ## History
 
 - Section FE 21(3)﻿(d)﻿(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 218(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(3)﻿(e): amended, on 1 July 2018, by section 33(1) (and see section 33(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 21(3)﻿(f): inserted, on 1 July 2018, by section 33(2) (and see section 33(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 21(4): amended (with effect on 30 June 2009), on 6 October 2009, by section 218(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(4B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 218(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(4B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 218(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,7 +2,7 @@
 
 ### Standards applying
 
-- **(1)** The amount of total group debt and the amount of total group assets of the worldwide group of an excess debt entity is calculated—
+- **(1)** The amount of total group debt, the amount of total group assets, and the amount of total group non-debt liabilities of the worldwide group of an excess debt entity are calculated—
 
   - **(a)** using a standard that is equivalent to generally accepted accounting practice for consistent and non-distorting financial reporting; and
 
@@ -10,7 +10,7 @@
 
 ### Date of measurement
 
-- **(2)** The amount of total group debt and the amount of total group assets of the worldwide group of an excess debt entity for an income year are measured using—
+- **(2)** The amount of total group debt, the amount of total group assets, and the amount of total group non-debt liabilities of the worldwide group of an excess debt entity for an income year are measured using—
 
   - **(a)** the average amount at the end of each day of the income year; or
 
@@ -44,9 +44,17 @@
 
     - **(iii)** provides, or undertakes to provide, funds for the use of a person who agrees to provide funds under the financial arrangement; and
 
-  - **(c)** the owner has direct ownership interests in a member of the group of 5% or more; and
+  - **(c)** the owner—
+
+    - **(i)** has direct ownership interests in a member of the group of 5% or more:
+
+    - **(ii)** has made a settlement on a trust, having a trustee who is a member of the group, of 5% or more of the value of total settlements on the trust; and
 
   - **(d)** the financial arrangement is not traded on an exchange that would be a recognised exchange if paragraphs (c) to (e) of the definition of **recognised exchange** referred to financial arrangements as well as to shares and options over shares.
+
+### Apportioning residual debt and assets after reduction under section FE 13
+
+- **(3C)** If the amounts of the total group debt and total group assets are reduced under section FE 13 for the New Zealand group and worldwide group of an excess debt entity, the parts of the reduced amounts that relate to financial arrangements with members of the excess debt entity’s groups and the parts that relate to financial arrangements with persons outside the excess debt entity’s groups are treated as being in the same proportion as the parts of the total group debt and total group assets would be in without the reduction.
 
 ### Commissioner’s estimate
 
@@ -73,18 +81,24 @@
 
     - **(iii)** no member of the entity's worldwide group, other than the entity, is not resident in New Zealand.
 
-*Defined in this Act: amount, apply, associated person, Commissioner, deduction, excess debt entity, excess debt outbound company, financial arrangement, generally accepted accounting practice, income year, ownership interest, recognised exchange, resident in New Zealand, settlor, total group assets, total group debt, trustee*
+*Defined in this Act: amount, apply, associated person, Commissioner, deduction, excess debt entity, excess debt outbound company, financial arrangement, generally accepted accounting practice, income year, ownership interest, recognised exchange, resident in New Zealand, settlor, total group assets, total group debt, total group non-debt liabilities, trustee*
 
 ## History
 
+- Section FE 18(1): amended, on 1 July 2018, by section 32(1)﻿(a) (and see section 32(6) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 18(1): amended, on 1 July 2018, by section 32(1)﻿(b) (and see section 32(6) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 18(1): amended (with effect on 30 June 2009), on 6 October 2009, by section 217(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(2) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 217(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 217(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 18(2): amended, on 1 July 2018, by section 32(2) (and see section 32(6) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 18(3) heading: replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B)﻿(b)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 174(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FE 18(3B)﻿(c): replaced, on 1 July 2018, by section 32(3) (and see section 32(6) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 18(3C) heading: inserted, on 1 July 2018, by section 32(4) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 18(3C): inserted, on 1 July 2018, by section 32(4) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 18(4): amended, on 2 June 2016, by section 45(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section FE 18(4): amended (with effect on 30 June 2009), on 6 October 2009, by section 217(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(5): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 90(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -97,4 +111,5 @@
 - Section FE 18 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 112(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms *recognised exchange*: inserted, on 1 April 2015, by section 112(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms *settlor*: inserted, on 1 April 2015, by section 112(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 18 list of defined terms *total group non-debt liabilities*: inserted, on 1 July 2018, by section 32(5) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 18 list of defined terms *trustee*: inserted, on 1 April 2015, by section 112(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

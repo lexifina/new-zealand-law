@@ -1,0 +1,39 @@
+# Section FE 16B: Total group non-debt liabilities
+
+### Meaning for New Zealand group
+
+- **(1)** In this subpart, for a New Zealand group, **total group non-debt liabilities** for an income year means the total of the outstanding balances of liabilities shown in the financial statements of a natural person, or an excess debt entity, or another member of the New Zealand group, reduced by the total of liabilities shown in the financial statements, each of which is—
+
+  - **(a)** included in the calculation of total group debt under section FE 15:
+
+  - **(b)** under a financial arrangement, other than an agreement for the sale and purchase of property or services, entered into by a company that is a member of the group with a shareholder that is a member of the group, if the financial arrangement provides funds to the company and—
+
+    - **(i)** the funding is provided under an arrangement between shareholders and the amount of the funds provided by each shareholder is proportional to the shareholding of each shareholder at the time:
+
+    - **(ii)** the shareholder and associated persons hold 10% or more of the voting interests in the company:
+
+  - **(c)** a share in a company that is a member of the group held by a shareholder, if—
+
+    - **(i)** the share was issued as part of a share issue to shareholders and the number of shares issued to each shareholder was proportional to the shareholding of each shareholder at the time:
+
+    - **(ii)** the shareholder and associated persons hold 10% or more of the voting interests in the company:
+
+  - **(d)** a provision for dividends:
+
+  - **(e)** a deferred liability of a person for tax if—
+
+    - **(i)** the deferred liability arises from a difference between the value shown in the financial statements of the person for an asset and the amount of depreciation loss remaining available to the person for the asset; and
+
+    - **(ii)** the deferred liability is for an amount of tax that would not arise if the asset were sold for the value shown in the financial statements; and
+
+    - **(iii)** the value shown in the financial statements for the asset is calculated by reference to the amount that the person is allowed as a deduction or depreciation loss for the asset, or on the basis that the asset is non-depreciable or depreciable at a rate of zero.
+
+### Meaning for worldwide group
+
+- **(2)** In this subpart, for a worldwide group, **total group non-debt liabilities** for an income year means the total of the outstanding balances of liabilities shown in the financial statements of the worldwide group, reduced by the total of liabilities that are included in the total group debt and the total of liabilities under financial arrangements that are removed under section FE 18(3B) from the measurement of total group debt.
+
+*Defined in this Act: adjusted tax value, agreement for the sale and purchase of property or services, associated person, company, deduction, depreciation loss, dividend, excess debt entity, financial arrangement, financial statements, income year, share, shareholder, tax, total group debt, total group non-debt liabilities, voting interest*
+
+## History
+
+- Section FE 16B: inserted, on 1 July 2018, by section 31(1) (and see section 31(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

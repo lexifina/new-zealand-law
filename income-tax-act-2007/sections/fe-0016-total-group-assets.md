@@ -14,6 +14,14 @@
 
   - **(e)** if allowed under generally accepted accounting practice, a combination of the financial statement values and net current values.
 
+### Determining net current value of asset
+
+- **(1BAA)** For the purpose of subsection (1)﻿(b) and (e), a net current value of an asset must be determined by a valuation of the asset by—
+
+  - **(a)** an independent person who is an expert in the valuation of such assets:
+
+  - **(b)** an employee, or other person associated with the excess debt entity, with experience in the valuation of assets and using a methodology, assumptions, and data, approved by a person qualified to give a valuation of the asset under paragraph (a).
+
 ### Investments to which subsection (1B) applies
 
 - **(1BA)** Subsection (1B) applies to an investment—
@@ -78,6 +86,8 @@
 
 ## History
 
+- Section FE 16(1BAA) heading: inserted, on 1 July 2018, by section 30(1) (and see section 30(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 16(1BAA): inserted, on 1 July 2018, by section 30(1) (and see section 30(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 16(1BA) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 111(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 16(1BA): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 111(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 16(1B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

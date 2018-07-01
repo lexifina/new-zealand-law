@@ -12,7 +12,7 @@
 ### Exclusion
 
 - **(2)** For a returning share transfer, a share user does not have a tax credit for an imputation credit attached to a dividend derived in a period in which they hold a share acquired under the transfer.
-  However, a person providing a share under a returning share transfer is allowed a tax credit for the amount of an imputation credit recorded in the credit transfer notice, *see* section LE 7.
+  However, a person providing a share under a returning share transfer is allowed a tax credit for the amount of an imputation credit recorded in the credit transfer notice, *see* section LE 7 except if the person is related to the share user or the returning share transfer is a structured arrangement, *see* section FH 4(5) (Receipts under financial instruments producing deduction without income).
 
 ### When amount altered
 
@@ -36,7 +36,7 @@
 
   - **(c)** section GB 38 (When sections GB 35 to GB 37 apply to consolidated groups).
 
-*Defined in this Act: amount, assessable income, attributing interest, credit transfer notice, dividend, FIF, imputation credit, income, income year, investor, multi-rate PIE, returning share transfer, share, share user, tax credit, tax year*
+*Defined in this Act: amount, assessable income, attributing interest, credit transfer notice, dividend, FIF, imputation credit, income, income year, investor, multi-rate PIE, related, returning share transfer, share, share user, structured arrangement, tax credit, tax year*
 
 ## History
 
@@ -44,6 +44,7 @@
 - Section LE 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 324(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 324(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 324(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1(2): amended, on 1 July 2018, by section 45(1) (and see section 45(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section LE 1(4) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 324(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4): repealed (with effect on 1 April 2008), on 6 October 2009, by section 324(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4B) heading: inserted, on 1 April 2008, by section 441(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -53,3 +54,5 @@
 - Section LE 1 list of defined terms *income*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 324(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 324(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1 list of defined terms *related*: inserted, on 1 July 2018, by section 45(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section LE 1 list of defined terms *structured arrangement*: inserted, on 1 July 2018, by section 45(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

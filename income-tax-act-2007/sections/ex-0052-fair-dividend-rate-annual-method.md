@@ -120,13 +120,17 @@
 
 ### Treatment of attributing interests subject to returning share transfer
 
-- **(14C)** If an attributing interest in a FIF is an original share subject to a returning share transfer, for the purposes of a person using the fair dividend rate annual method to calculate FIF income, the attributing interest is treated as held by the share supplier.
+- **(14C)** For a person using the fair dividend rate annual method to calculate FIF income for an attributing interest in a FIF that is an original share subject to a returning share transfer, the attributing interest is treated as being held by the share supplier, except if—
+
+  - **(a)** the share user is related to the share supplier:
+
+  - **(b)** the returning share transfer is or is part of a structured arrangement.
 
 ### Meaning of shareholding
 
 - **(15)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-*Defined in this Act: amount, attributing interest, direct income interest, fair dividend rate annual method, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, original share, portfolio investment entity, returning share transfer, share, shareholding, share reorganisation, share supplier*
+*Defined in this Act: amount, attributing interest, direct income interest, fair dividend rate annual method, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, original share, portfolio investment entity, related, returning share transfer, share, share reorganisation, share supplier, share user, shareholding, structured arrangement*
 
 ## History
 
@@ -158,8 +162,7 @@
 - Section EX 52(14B) heading: inserted, on 1 April 2008, by section 394(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14B): inserted, on 1 April 2008, by section 394(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 52(14C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 52(14C): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by section 150(8) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 52(14C): replaced, on 1 July 2018, by section 17(1) (and see section 17(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 52 list of defined terms *direct income interest*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 37(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 52 list of defined terms *fair dividend rate annual method*: inserted, on 1 April 2016, by section 150(9) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 52 list of defined terms *fair dividend rate periodic method*: inserted, on 1 April 2016, by section 150(9) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -168,6 +171,9 @@
 - Section EX 52 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *original share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *portfolio investment entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *related*: inserted, on 1 July 2018, by section 17(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 52 list of defined terms *returning share transfer*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *share supplier*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *share user*: inserted, on 1 July 2018, by section 17(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 52 list of defined terms *structured arrangement*: inserted, on 1 July 2018, by section 17(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

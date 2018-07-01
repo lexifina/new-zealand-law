@@ -9,17 +9,19 @@
 
 - **(2)** The excess debt entity is treated under section CH 9 (Interest apportionment: excess debt entity) as deriving in the income year an amount of income calculated for the income year using the formula—
 
-> (total deduction + FRD − adjust) × (total debt − concession) ÷ total debt× (group debt percentage − threshold amount) ÷ group debt percentage.
+> (total deduction − mismatch + FRD − adjust) × (total debt − concession) ÷ total debt× (group debt percentage − threshold amount) ÷ group debt percentage.
 
 ### Items in formula
 
 - **(3)** In the formula,—
 
-  - **(a)** **total deduction** is the whole amount of the excess debt entity’s deduction for interest allowed under any of sections DB 6 to DB 8 (which relate to deductions for interest expenditure) less—
+  - **(a)** **total deduction** is the whole amount of the excess debt entity’s deduction for interest that would be allowed, in the absence of subpart FH (Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements), under any of sections DB 6 to DB 8 (which relate to deductions for interest expenditure) less—
 
     - **(i)** the total amount allowed in relation to interest payable to a company that is a member of the entity’s New Zealand group under sections FE 3 and FE 28, but this does not include an amount referred to in subparagraph (ii); and
 
     - **(ii)** the total amount allowed in relation to interest payable under a financial arrangement excluded from the total group debt of its New Zealand group under section FE 15:
+
+  - **(aba)** *mismatch* is the total of amounts denied as deductions in the income year under section FH 3 (Payments under financial instruments producing deduction without income) as unrecognised amounts under section FH 3(2) and as interest under sections FH 7 and FH 11 (which provide for the matching of deductions and income from multi-jurisdictional arrangements):
 
   - **(ab)** *FRD* is the total amount of dividends paid by the excess debt entity in relation to fixed-rate foreign equity or fixed-rate shares—
 
@@ -29,7 +31,7 @@
 
   - **(ac)** *adjust* is—
 
-    - **(i)** zero, if the excess debt entity is not an excess debt outbound company or a natural person or trustee described in section FE 2(1)﻿(g); or
+    - **(i)** zero, if the excess debt entity is not an excess debt outbound company or a natural person or trustee described in section FE 2(1)﻿(g) and is a party to a financial arrangement that is removed under section FE 18(3B) from the measurement of total group debt for the excess debt entity; or
 
     - **(ii)** the amount (the *group finance cost*) that is the total amount for the New Zealand group found by calculating for each member of the New Zealand group the total amount (the *member finance cost*) of the items total deduction and FRD for the member, if the group finance cost is $1,000,000 or less and subparagraph (i) does not apply; or
 
@@ -45,11 +47,13 @@
 
   - **(e)** **threshold amount** is, as applicable,—
 
-    - **(i)** if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)﻿(g), the greater of 60% and 110% of the debt percentage of their worldwide group:
+    - **(i)** if the excess debt entity is none of an excess debt outbound company, an excess debt entity with a worldwide group given by section FE 31D, and a trustee who is described in section FE 2(1)﻿(g), the greater of 60% and 110% of the debt percentage of their worldwide group:
 
     - **(ii)** if the person is a natural person who is not described in section FE 2(1)﻿(g), 60%:
 
     - **(iii)** if the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)﻿(g), the greater of 75% and 110% of the debt percentage of their worldwide group:
+
+    - **(iiib)** if the excess debt entity has a worldwide group given by section FE 31D, the greater of 60% and 100% of the debt percentage of their worldwide group:
 
     - **(iv)** if the person is a natural person who is described in section FE 2(1)﻿(g), 75%.
 
@@ -68,15 +72,21 @@
 
 - Section FE 6(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 211(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(1): substituted (with effect on 30 June 2009), on 6 October 2009, by section 211(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(2) formula: amended, on 1 July 2018, by section 21(1) (and see section 21(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(2) formula: amended (with effect on 30 June 2009), on 6 October 2009, by section 211(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(3)﻿(a): amended, on 1 July 2018, by section 21(2) (and see section 21(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(3)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 211(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)﻿(a)﻿(i): amended (with effect on 1 April 2008), on 29 August 2011, by section 45(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section FE 6(3)﻿(aba): inserted, on 1 July 2018, by section 21(3) (and see section 21(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(3)﻿(ab): inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)﻿(ac): inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(3)﻿(ac)﻿(i): replaced, on 1 July 2018, by section 21(4) (and see section 21(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(3)﻿(ac)﻿(ii): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)﻿(ac)﻿(iii): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)﻿(ac)﻿(iv): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)﻿(e): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 88(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section FE 6(3)﻿(e)﻿(i): replaced, on 1 July 2018, by section 21(5) (and see section 21(8) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 6(3)﻿(e)﻿(iiib): inserted, on 1 July 2018, by section 21(6) (and see section 21(8) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(4) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 45(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(4): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 45(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(5) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 45(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

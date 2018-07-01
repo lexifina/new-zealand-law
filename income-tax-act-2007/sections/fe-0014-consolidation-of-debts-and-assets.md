@@ -18,7 +18,7 @@
 
 ### When entity is part of more than 1 group
 
-- **(3B)** If an entity (the *common member*) is, under sections FE 3 and FE 26 to FE 29, a member or part of a member of different New Zealand groups, the debts and assets of the common member are included under this subpart in the total group debt and total group assets of not more than 1 New Zealand group and in no worldwide group other than the worldwide group determined using that New Zealand group.
+- **(3B)** If an entity (the *common member*) is, under sections FE 3 and FE 26 to FE 29, a member or part of a member of different New Zealand groups, the liabilities and assets of the common member are included under this subpart in the total group debt, total group assets, and total group non-debt liabilities of not more than 1 New Zealand group and in no worldwide group other than the worldwide group determined using that New Zealand group.
 
 ### Determining New Zealand group for common member's debts and assets
 
@@ -34,7 +34,7 @@
 
 ### Treatment of specified leases and particular interest expenditure
 
-- **(4)** In this subpart, in the determination of total group debt and total group assets and the calculation of an amount for which a deduction is denied,—
+- **(4)** In this subpart, in the determination of total group debt, total group assets, and total group non-debt liabilities and in the calculation of an amount for which a deduction is denied,—
 
   - **(a)** a specified lease under section FZ 2 (Effect of specified lease on lessor and lessee) is treated as a financial arrangement that provides funds to the issuer; and
 
@@ -46,7 +46,7 @@
 
     - **(ii)** section DV 10(1)﻿(a) or (b) (Building societies).
 
-*Defined in this Act: amount, associated person, business, company, deduction, double tax agreement, excess debt entity, financial arrangement, fixed establishment, generally accepted accounting practice, interest, issuer, lessee, New Zealand, non-resident passive income, resident in New Zealand, source in New Zealand, specified lease, tax, total group assets, total group debt, trustee*
+*Defined in this Act: amount, associated person, business, company, deduction, double tax agreement, excess debt entity, financial arrangement, fixed establishment, generally accepted accounting practice, interest, issuer, lessee, New Zealand, non-resident passive income, resident in New Zealand, source in New Zealand, specified lease, tax, total group assets, total group debt, total group non-debt liabilities, trustee*
 
 ## History
 
@@ -57,11 +57,15 @@
 - Section FE 14(3)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 57(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 14(3B) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14(3B): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 14(3B): amended, on 1 July 2018, by section 28(1)﻿(a) (and see section 28(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 14(3B): amended, on 1 July 2018, by section 28(1)﻿(b) (and see section 28(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 14(3C) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14(3C): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14(3D) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14(3D): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 14(4): amended, on 1 July 2018, by section 28(2) (and see section 28(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 14 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 214(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14 list of defined terms *non-resident passive income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 57(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 14 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 214(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14 list of defined terms *tax*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 57(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 14 list of defined terms *total group non-debt liabilities*: inserted, on 1 July 2018, by section 28(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

@@ -375,6 +375,8 @@
 
 > Heading: inserted, on 21 March 2017, by section 26(2) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 
+> Heading: inserted, on 1 July 2018, by section 6(1) (and see section 6(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
 
 *Matching rules: revenue account property, prepayments, and deferred payments*
 
@@ -403,10 +405,15 @@
 
 - [Section CH 9: Interest apportionment: excess debt entity](sections/ch-0009-interest-apportionment-excess-debt-entity.md)
 - [Section CH 10: Interest apportionment: reporting bank](sections/ch-0010-interest-apportionment-reporting-bank.md)
+- [Section CH 10B: Interest apportionment: public project debt](sections/ch-0010b-interest-apportionment-public-project-debt.md)
 
 *Expenditure other than for entities’ purposes*
 
 - [Section CH 11: Te Awa Tupua and Te Pou Tupua](sections/ch-0011-te-awa-tupua-and-te-pou-tupua.md)
+
+*Financial instruments and hybrid mismatches*
+
+- [Section CH 12: Income from hybrid mismatch arrangement](sections/ch-0012-income-from-hybrid-mismatch-arrangement.md)
 
 #### Subpart CO: Income from voluntary activities
 
@@ -702,7 +709,7 @@
 - [Section CW 58: Disposal of companies’ own shares](sections/cw-0058-disposal-of-companies-own-shares.md)
 - [Section CW 59: New Zealand companies operating in Niue](sections/cw-0059-new-zealand-companies-operating-in-niue.md)
 - [Section CW 59B: Income of and distributions by certain international funds](sections/cw-0059b-income-of-and-distributions-by-certain-international-funds.md)
-- [Section CW 59C: Life reinsurance outside New Zealand](sections/cw-0059c-life-reinsurance-outside-new-zealand.md)
+- [Section CW 59C: Life reinsurance claims from reinsurer outside New Zealand](sections/cw-0059c-life-reinsurance-claims-from-reinsurer-outside-new-zealand.md)
 - [Section CW 60: Stake money](sections/cw-0060-stake-money.md)
 - [Section CW 61: Providing standard-cost household service](sections/cw-0061-providing-standard-cost-household-service.md)
 - [Section CW 62: Interest paid under the KiwiSaver Act 2006](sections/cw-0062-interest-paid-under-the-kiwisaver-act-2006.md)
@@ -729,6 +736,8 @@
 > Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 36 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+> Heading: inserted, on 1 July 2018, by section 8(1) (and see section 8(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 
 *Goods and services tax*
@@ -881,6 +890,10 @@
 
 - [Section CX 63: Dividends derived after company ceased to be look-through company](sections/cx-0063-dividends-derived-after-company-ceased-to-be-look-through-company.md)
 
+*Financial instruments and hybrid mismatches*
+
+- [Section CX 64: Income from financial instrument](sections/cx-0064-income-from-financial-instrument.md)
+
 #### Subpart CZ: Terminating provisions
 
 - [Section CZ 1: Share purchase agreement income before 19 July 1968](sections/cz-0001-share-purchase-agreement-income-before-19-july-1968.md)
@@ -941,6 +954,8 @@
 > Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Heading: repealed (with effect on 30 June 2009 and applying for a person and income years beginning on or after 1 July 2009, except if the person meets the following requirements: applying for a person and the 2015–16 and later income years if the person takes a tax position, for an income year beginning on or after 1 July 2009, inconsistent with section 49(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014, and in a tax return filed before 22 November 2013), on 30 June 2014, pursuant to section 49(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+> Heading: inserted, on 1 July 2018, by section 10(1) (and see section 10(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 > Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 80 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -1082,6 +1097,10 @@
 *Payments to spouses, civil union partners, or de facto partners*
 
 - [Section DB 57: Payments to spouses, civil union partners, or de facto partners other than for services](sections/db-0057-payments-to-spouses-civil-union-partners-or-de-facto-partners-other-th.md)
+
+*Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements*
+
+- [Section DB 57B: Matching of deductions and income from multi-jurisdictional arrangements](sections/db-0057b-matching-of-deductions-and-income-from-multi-jurisdictional-arrangemen.md)
 
 *Avoidance and non-market transactions*
 
@@ -1301,7 +1320,7 @@
 
 - [Section DR 1: Policyholder base allowable deduction of life insurer](sections/dr-0001-policyholder-base-allowable-deduction-of-life-insurer.md)
 - [Section DR 2: Shareholder base allowable deduction of life insurer](sections/dr-0002-shareholder-base-allowable-deduction-of-life-insurer.md)
-- [Section DR 3: Life reinsurance outside New Zealand](sections/dr-0003-life-reinsurance-outside-new-zealand.md)
+- [Section DR 3: Life reinsurance premiums to reinsurer outside New Zealand](sections/dr-0003-life-reinsurance-premiums-to-reinsurer-outside-new-zealand.md)
 - [Section DR 4: Life insurers' claims](sections/dr-0004-life-insurers-claims.md)
 
 #### Subpart DS: Film industry expenditure
@@ -2315,6 +2334,7 @@
 - [Section EX 45: Exclusion of amounts of death benefit](sections/ex-0045-exclusion-of-amounts-of-death-benefit.md)
 - [Section EX 46: Limits on choice of calculation methods](sections/ex-0046-limits-on-choice-of-calculation-methods.md)
 - [Section EX 47: Method required for certain non-ordinary shares](sections/ex-0047-method-required-for-certain-non-ordinary-shares.md)
+- [Section EX 47B: Method required for shares subject to certain returning share transfers](sections/ex-0047b-method-required-for-shares-subject-to-certain-returning-share-transfer.md)
 - [Section EX 48: Default calculation method](sections/ex-0048-default-calculation-method.md)
 - [Section EX 49: Accounting profits method](sections/ex-0049-accounting-profits-method.md) *(repealed)*
 - [Section EX 50: Attributable FIF income method](sections/ex-0050-attributable-fif-income-method.md)
@@ -2749,6 +2769,7 @@
 - [Section FE 2: When this subpart applies](sections/fe-0002-when-this-subpart-applies.md)
 - [Section FE 3: Interest apportionment for individuals](sections/fe-0003-interest-apportionment-for-individuals.md)
 - [Section FE 4: Some definitions](sections/fe-0004-some-definitions.md)
+- [Section FE 4B: Meaning of public project asset, public project debt, and public project participant debt](sections/fe-0004b-meaning-of-public-project-asset-public-project-debt-and-public-project.md)
 
 *Interest apportionment rules*
 
@@ -2756,10 +2777,11 @@
 - [Section FE 6: Apportionment of interest by excess debt entity](sections/fe-0006-apportionment-of-interest-by-excess-debt-entity.md)
 - [Section FE 6B: Alternative apportionment of interest by some excess debt entities](sections/fe-0006b-alternative-apportionment-of-interest-by-some-excess-debt-entities.md)
 - [Section FE 7: Apportionment of interest by reporting bank](sections/fe-0007-apportionment-of-interest-by-reporting-bank.md)
+- [Section FE 7B: Interest on public project debt for certain excess debt entities](sections/fe-0007b-interest-on-public-project-debt-for-certain-excess-debt-entities.md)
 - [Section FE 8: Measurement dates](sections/fe-0008-measurement-dates.md)
 - [Section FE 9: Elections](sections/fe-0009-elections.md)
 - [Section FE 10: Currency](sections/fe-0010-currency.md)
-- [Section FE 11: Temporary increases or decreases in value](sections/fe-0011-temporary-increases-or-decreases-in-value.md)
+- [Section FE 11: Disregarded increases or decreases in value](sections/fe-0011-disregarded-increases-or-decreases-in-value.md)
 
 *Calculations*
 
@@ -2772,6 +2794,7 @@
 - [Section FE 14: Consolidation of debts and assets](sections/fe-0014-consolidation-of-debts-and-assets.md)
 - [Section FE 15: Total group debt](sections/fe-0015-total-group-debt.md)
 - [Section FE 16: Total group assets](sections/fe-0016-total-group-assets.md)
+- [Section FE 16B: Total group non-debt liabilities](sections/fe-0016b-total-group-non-debt-liabilities.md)
 
 *Debt percentage of worldwide group*
 
@@ -2861,6 +2884,26 @@
 - [Section FG 1: When this subpart applies](sections/fg-0001-when-this-subpart-applies.md)
 - [Section FG 2: Notional loans](sections/fg-0002-notional-loans.md)
 - [Section FG 3: Notional interest](sections/fg-0003-notional-interest.md)
+
+#### Subpart FH: Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements
+
+> Subpart FH: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+- [Section FH 1: Subpart implements OECD recommendations for domestic law](sections/fh-0001-subpart-implements-oecd-recommendations-for-domestic-law.md)
+- [Section FH 2: Order of application of provisions](sections/fh-0002-order-of-application-of-provisions.md)
+- [Section FH 3: Payments under financial instruments producing deduction without income](sections/fh-0003-payments-under-financial-instruments-producing-deduction-without-incom.md)
+- [Section FH 4: Receipts under financial instruments producing deduction without income](sections/fh-0004-receipts-under-financial-instruments-producing-deduction-without-incom.md)
+- [Section FH 5: Payments by New Zealand resident or New Zealand deducting branch producing deduction without income](sections/fh-0005-payments-by-new-zealand-resident-or-new-zealand-deducting-branch-produ.md)
+- [Section FH 6: Receipts from non-resident or foreign deducting branch producing deduction without income](sections/fh-0006-receipts-from-non-resident-or-foreign-deducting-branch-producing-deduc.md)
+- [Section FH 7: Payments to person outside New Zealand producing deduction without income](sections/fh-0007-payments-to-person-outside-new-zealand-producing-deduction-without-inc.md)
+- [Section FH 8: Expenditure or loss through hybrid entity or foreign deducting branch producing double deduction without double income](sections/fh-0008-expenditure-or-loss-through-hybrid-entity-or-foreign-deducting-branch.md)
+- [Section FH 9: Expenditure or loss of hybrid entity, or non-resident through deducting branch, producing double deduction without double income](sections/fh-0009-expenditure-or-loss-of-hybrid-entity-or-non-resident-through-deducting.md)
+- [Section FH 10: Expenditure or loss of dual resident company producing double deduction without double income](sections/fh-0010-expenditure-or-loss-of-dual-resident-company-producing-double-deductio.md)
+- [Section FH 11: Residents, or non-residents with deducting branches, having expenditure funding overseas hybrid mismatches](sections/fh-0011-residents-or-non-residents-with-deducting-branches-having-expenditure.md)
+- [Section FH 12: Offset of mismatch amounts against surplus assessable income](sections/fh-0012-offset-of-mismatch-amounts-against-surplus-assessable-income.md)
+- [Section FH 13: Election by borrower under financial arrangement](sections/fh-0013-election-by-borrower-under-financial-arrangement.md)
+- [Section FH 14: Irrevocable election by owner of hybrid entity](sections/fh-0014-irrevocable-election-by-owner-of-hybrid-entity.md)
+- [Section FH 15: Definitions](sections/fh-0015-definitions.md)
 
 #### Subpart FL: Emigration of resident companies
 
@@ -3001,6 +3044,8 @@
 
 > Heading: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for income years ending after 4 September 2010 and before the 2016–17 income year), by section 73(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
+> Heading: inserted, on 1 July 2018, by section 36 of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
 
 *Debentures*
 
@@ -3024,6 +3069,10 @@
 
 - [Section FZ 7: Valuation of group assets: insurance proceeds from Canterbury earthquake](sections/fz-0007-valuation-of-group-assets-insurance-proceeds-from-canterbury-earthquak.md)
 
+*Interest apportionment rules*
+
+- [Section FZ 8: Transition period for amendments to interest apportionment rules](sections/fz-0008-transition-period-for-amendments-to-interest-apportionment-rules.md)
+
 ### Part G: Avoidance and non-market transactions
 
 
@@ -3045,6 +3094,8 @@
 > Heading: inserted, on 1 April 2015, by section 120 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 > Heading: inserted (with effect on 1 October 2015), on 16 November 2015, by section 18 of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+> Heading: inserted, on 1 July 2018, by section 39(1) (and see section 39(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 
 *Arrangements involving dividend stripping*
@@ -3176,13 +3227,20 @@
 *Arrangements involving interest apportionment rules*
 
 - [Section GB 51: Proportionality between amount of debt and ownership interests](sections/gb-0051-proportionality-between-amount-of-debt-and-ownership-interests.md)
+- [Section GB 51B: Increases or decreases in value](sections/gb-0051b-increases-or-decreases-in-value.md)
 
 **Arrangements involving residential land**
 
 - [Section GB 52: Arrangements involving residential land: companies’ shares](sections/gb-0052-arrangements-involving-residential-land-companies-shares.md)
 - [Section GB 53: Arrangements involving residential land: trusts](sections/gb-0053-arrangements-involving-residential-land-trusts.md)
 
+*Arrangements involving establishments and non-resident businesses*
+
+- [Section GB 54: Arrangements involving establishments](sections/gb-0054-arrangements-involving-establishments.md)
+
 #### Subpart GC: Market value substituted
+
+> Heading: inserted, on 1 July 2018, by section 42(1) (and see section 42(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 
 *Disposals of trading stock or similar property*
@@ -3200,7 +3258,7 @@
 
 *Transfer pricing arrangements*
 
-- [Section GC 6: Purpose of rules and nature of arrangements](sections/gc-0006-purpose-of-rules-and-nature-of-arrangements.md)
+- [Section GC 6: Purpose and application of rules and nature of arrangements](sections/gc-0006-purpose-and-application-of-rules-and-nature-of-arrangements.md)
 - [Section GC 7: Excess amount payable by person](sections/gc-0007-excess-amount-payable-by-person.md)
 - [Section GC 8: Insufficient amount receivable by person](sections/gc-0008-insufficient-amount-receivable-by-person.md)
 - [Section GC 9: Compensating arrangement: person paying less than arm’s length amount](sections/gc-0009-compensating-arrangement-person-paying-less-than-arms-length-amount.md)
@@ -3209,6 +3267,14 @@
 - [Section GC 12: Effect on person's withholding obligations](sections/gc-0012-effect-on-person-s-withholding-obligations.md)
 - [Section GC 13: Calculation of arm’s length amounts](sections/gc-0013-calculation-of-arms-length-amounts.md)
 - [Section GC 14: Definitions for sections GC 6 to GC 13](sections/gc-0014-definitions-for-sections-gc-6-to-gc-13.md)
+
+*Cross-border related borrowing*
+
+- [Section GC 15: Aspects of loan adjusted for application of sections](sections/gc-0015-aspects-of-loan-adjusted-for-application-of-sections.md)
+- [Section GC 16: Credit rating of borrower: other than insuring or lending person](sections/gc-0016-credit-rating-of-borrower-other-than-insuring-or-lending-person.md)
+- [Section GC 17: Credit rating of borrower: insuring or lending person](sections/gc-0017-credit-rating-of-borrower-insuring-or-lending-person.md)
+- [Section GC 18: Loan features disregarded by rules for transfer pricing arrangements](sections/gc-0018-loan-features-disregarded-by-rules-for-transfer-pricing-arrangements.md)
+- [Section GC 19: Sections GC 15 to GC 18 and financial arrangements entered before application period](sections/gc-0019-sections-gc-15-to-gc-18-and-financial-arrangements-entered-before-appl.md)
 
 #### Subpart GZ: Terminating provisions
 
@@ -4410,6 +4476,15 @@
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
 - [Section MF 6: Overpayment or underpayment of tax credit](sections/mf-0006-overpayment-or-underpayment-of-tax-credit.md)
 - [Section MF 7: Orders in Council](sections/mf-0007-orders-in-council.md)
+
+#### Subpart MG: Best Start tax credit
+
+> Subpart MG: inserted, on 1 July 2018, by section 22 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+- [Section MG 1: Best Start tax credit entitlement](sections/mg-0001-best-start-tax-credit-entitlement.md)
+- [Section MG 2: Best Start tax credit](sections/mg-0002-best-start-tax-credit.md)
+- [Section MG 3: Best Start credit abatement](sections/mg-0003-best-start-credit-abatement.md)
+- [Section MG 4: Person receiving protected Best Start tax credit](sections/mg-0004-person-receiving-protected-best-start-tax-credit.md)
 
 #### Subpart MK: Tax credits for KiwiSaver schemes and complying superannuation funds
 
@@ -6077,7 +6152,9 @@
 *Source*
 
 - [Section YD 4: Classes of income treated as having New Zealand source](sections/yd-0004-classes-of-income-treated-as-having-new-zealand-source.md)
+- [Section YD 4B: Meaning of permanent establishment](sections/yd-0004b-meaning-of-permanent-establishment.md)
 - [Section YD 5: Apportionment of income derived partly in New Zealand](sections/yd-0005-apportionment-of-income-derived-partly-in-new-zealand.md)
+- [Section YD 5B: Attribution of income and expenditure to permanent establishment in New Zealand](sections/yd-0005b-attribution-of-income-and-expenditure-to-permanent-establishment-in-ne.md)
 - [Section YD 6: Apportionment of income from sea transport](sections/yd-0006-apportionment-of-income-from-sea-transport.md)
 - [Section YD 7: Apportionment of film rental income](sections/yd-0007-apportionment-of-film-rental-income.md) *(repealed)*
 - [Section YD 8: Apportionment of premiums derived by non-resident general insurers](sections/yd-0008-apportionment-of-premiums-derived-by-non-resident-general-insurers.md)

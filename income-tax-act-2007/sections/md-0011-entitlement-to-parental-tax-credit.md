@@ -6,6 +6,8 @@
 
   - **(a)** a person qualifies under section MC 2 (Who qualifies for entitlements under family scheme?) in relation to a dependent child; and
 
+  - **(ab)** the dependent child is born before 1 July 2018, and, if the expected due date for the dependent child is on or after 1 July 2018, the person has elected in writing to apply this section; and
+
   - **(b)** neither the person nor their spouse, civil union partner, or de facto partner receives—
 
     - **(i)** a social assistance payment or has a suspended entitlement to an income-tested benefit at any time during the first 70 days after the date of the dependent child’s birth (the **parental entitlement period**); or
@@ -52,6 +54,7 @@
 
 ## History
 
+- Section MD 11(1)﻿(ab): inserted, on 1 July 2018, by section 17 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MD 11(1)﻿(b)﻿(i): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 11(1)﻿(b)﻿(ii): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 11(5)﻿(b): replaced, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

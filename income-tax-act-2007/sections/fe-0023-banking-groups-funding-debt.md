@@ -4,7 +4,7 @@
 
 - **(1)** A reporting bank must calculate the funding debt of its New Zealand banking group for a tax year using the formula—
 
-> (total interest + interest deductions − shares) ÷ days in quarter.
+> (total interest + interest deductions − shares − mismatch) ÷ days in quarter.
 
 ### Definition of items in formula
 
@@ -16,6 +16,13 @@
 
   - **(c)** **shares** is the financial value of shares included in paragraph (a), measured on the last day of a quarter in the reporting bank’s corresponding income year:
 
+  - **(cb)** *mismatch* is the same proportion of the financial value of a debt or financial arrangement included in paragraph (a) or (b) as the proportion of the total interest expenditure under the debt or financial arrangement in the income year that is denied as a deduction in the income year under section FH 3 (Payments under financial instruments producing deduction without income) as an unrecognised amount under section FH 3(2) or under section FH 7 or FH 11 (which provide for the matching of deductions and income from multi-jurisdictional arrangements):
+
   - **(d)** **days in quarter** is the number of days in a quarter in the reporting bank’s corresponding income year.
 
 *Defined in this Act: corresponding income year, deduction, financial arrangement, financial value, interest, New Zealand banking group, quarter, reporting bank, share, tax year*
+
+## History
+
+- Section FE 23(1) formula: amended, on 1 July 2018, by section 34(1) (and see section 34(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 23(2)﻿(cb): inserted, on 1 July 2018, by section 34(2) (and see section 34(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

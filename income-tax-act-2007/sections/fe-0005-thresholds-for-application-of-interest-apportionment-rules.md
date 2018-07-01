@@ -4,11 +4,17 @@
 
 - **(1)** An excess debt entity must apportion its interest expenditure for an income year under section FE 6 if,—
 
-  - **(a)** the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)﻿(g), and—
+  - **(a)** the excess debt entity is none of an excess debt outbound company, an excess debt entity with a worldwide group given by section FE 31D, and a trustee who is described in section FE 2(1)﻿(g), and—
 
     - **(i)** the debt percentage of its New Zealand group for the income year is more than 60%; and
 
     - **(ii)** for a company or a trustee, the debt percentage of its New Zealand group for the income year is more than 110% of the debt percentage of the worldwide group; or
+
+  - **(ab)** the excess debt entity has a worldwide group given by section FE 31D, and—
+
+    - **(i)** the debt percentage of its New Zealand group for the income year is more than 60%; and
+
+    - **(ii)** the debt percentage of its New Zealand group for the income year is more than 100% of the debt percentage of the worldwide group; or
 
   - **(b)** the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)﻿(g), and—
 
@@ -20,7 +26,7 @@
 
 - **(1B)** Despite subsection (1), an excess debt outbound company and a natural person or trustee who is described in section FE 2(1)﻿(g) do not have to apportion interest expenditure for an income year under section FE 6 if, for the income year,—
 
-  - **(a)** the ratio of the total group assets measured under section FE 16 for its New Zealand group to the total group assets measured under section FE 18 for its worldwide group is 90% or greater:
+  - **(a)** a ratio of 90% or greater is obtained by dividing the amount for its New Zealand group of the total group assets measured under section FE 16 and reduced by the total group non-debt liabilities, measured under section FE 16B, by the amount for its worldwide group of the total group assets measured under section FE 18 and reduced by the total group non-debt liabilities, measured under section FE 18:
 
   - **(ab)** the company or person is eligible to choose, and chooses, under subsection (1BB) to use the threshold test in subsection (1D):
 
@@ -28,7 +34,7 @@
 
 ### Eligibility for optional threshold, apportionment method
 
-- **(1BB)** A company or person referred to in subsection (1B) that would otherwise be required to make an apportionment under section FE 6 may choose instead to be subject to the threshold in subsection (1D) and to the apportionment method in section FE 6B only if—
+- **(1BB)** A company or person referred to in subsection (1B) that would otherwise be required to make an apportionment under section FE 6 may choose instead to be subject to the threshold in subsection (1D) and to the apportionment method in section FE 6B only if—
 
   - **(a)** for each of the New Zealand group and the worldwide group, the amount (the *adjusted net profit*) given by subsection (1BC) is greater than zero; and
 
@@ -36,7 +42,7 @@
 
   - **(c)** for the worldwide group, treating the members as residents for the purposes of this paragraph, the deductions for interest allowed to the group under sections DB 6 to DB 9 exceed the income of the group that is interest; and
 
-  - **(d)** for the worldwide group, the amount of the total group debt, calculated for the income year as if for the purposes of determining the group's debt percentage under section FE 12, is equal to or more than 75% of the amount of total group assets, not including goodwill; and
+  - **(d)** for the worldwide group, the amount of the total group debt, calculated for the income year as if for the purposes of determining the group's debt percentage under section FE 12, is equal to or more than 75% of the amount of total group assets, not including goodwill and reduced by total group non-debt liabilities; and
 
   - **(e)** for the worldwide group, the proportion of the total group debt, calculated as for paragraph (d), for which the lender is not associated with the group under subpart YB (Associated persons) is equal to or more than 80%.
 
@@ -66,7 +72,7 @@
 
 ### Natural persons' worldwide group total assets
 
-- **(1C)** For the purposes of subsection (1B)﻿(a), the total group assets of a natural person's worldwide group under section FE 18 are measured on the basis that the natural person is an excess debt entity that has a worldwide group made up of—
+- **(1C)** For the purposes of subsection (1B)﻿(a), the total group assets and total group non-debt liabilities of a natural person's worldwide group under section FE 18 are measured on the basis that the natural person is an excess debt entity that has a worldwide group made up of—
 
   - **(a)** the natural person; and
 
@@ -131,23 +137,32 @@
 
   - **(c)** for the banking group’s funding debt, *see* section FE 23.
 
-*Defined in this Act: attributable FIF income method, CFC, company, excess debt entity, excess debt outbound company, group funding debt, income interest, income year, interest, natural person, New Zealand, New Zealand banking group, New Zealand net equity, non-resident passive income, reporting bank, tax year, total group assets, trustee*
+### Group acting in concert
+
+- **(6)** A group of persons meets the requirements of this subsection if the members of the group act in concert and each is described in section FE 2(1)﻿(a) to (db).
+
+*Defined in this Act: attributable FIF income method, CFC, company, excess debt entity, excess debt outbound company, group funding debt, income interest, income year, interest, natural person, New Zealand, New Zealand banking group, New Zealand net equity, non-resident passive income, reporting bank, tax year, total group assets, total group non-debt liabilities, trustee*
 
 ## History
 
 - Section FE 5(1): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 87(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section FE 5(1)﻿(a): amended, on 1 July 2018, by section 20(1) (and see section 20(8) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 5(1)﻿(ab): inserted, on 1 July 2018, by section 20(2) (and see section 20(8) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 5(1B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5(1B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 5(1B)﻿(a): replaced, on 1 July 2018, by section 20(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 5(1B)﻿(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1B)﻿(b): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BB) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BB): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 5(1BB)﻿(d): amended, on 1 July 2018, by section 20(4) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 5(1BC) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BC): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BD) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BD): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1C) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5(1C): inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 5(1C): amended, on 1 July 2018, by section 20(5) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 5(1C)﻿(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1C)﻿(d): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1C)﻿(e): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -158,9 +173,12 @@
 - Section FE 5(1F) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1F): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(3): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 87(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section FE 5(6) heading: inserted, on 1 July 2018, by section 20(6) (and see section 20(8) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 5(6): inserted, on 1 July 2018, by section 20(6) (and see section 20(8) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 5 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 53(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5 list of defined terms *income interest*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5 list of defined terms *non-resident passive income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 53(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5 list of defined terms *total group assets*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 5 list of defined terms *total group non-debt liabilities*: inserted, on 1 July 2018, by section 20(7) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

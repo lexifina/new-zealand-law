@@ -11,13 +11,19 @@
 
 ### Debt percentage of group
 
-- **(3)** A debt percentage of a group is found by dividing the amount of total group debt by the amount of total group assets of the group for an income year or accounting year, as applicable.
-  The amounts are calculated on a consolidated basis.
-  Total group debt and total group assets for an income year or accounting year are defined in—
+- **(3)** A debt percentage of a group is the amount calculated, on a consolidated basis and for an income year or accounting year as applicable, using the formula—
 
-  - **(a)** sections FE 15 and FE 16 for a New Zealand group; and
+> group debt ÷ (group assets − non-debt liabilities).
 
-  - **(b)** section FE 18 for a worldwide group.
+### Definition of items in formula
+
+- **(3B)** In the formula,—
+
+  - **(a)** *group debt* is the amount of the total group debt defined in section FE 15 for a New Zealand group and section FE 18 for a worldwide group:
+
+  - **(b)** *group assets* is the amount of the total group assets defined in section FE 16 for a New Zealand group and section FE 18 for a worldwide group:
+
+  - **(c)** *non-debt liabilities* is the amount of the total group non-debt liabilities defined in section FE 16B for a New Zealand group and section FE 18 for a worldwide group.
 
 ### Membership of company’s New Zealand group
 
@@ -40,7 +46,7 @@
 
 - **(7)** For a trustee, the memberships of the New Zealand group and the worldwide group are determined as described in section FE 3(1) and (2), as applicable.
 
-*Defined in this Act: accounting year, amount, company, excess debt entity, excess debt outbound company, income year, natural person, New Zealand, non-resident, total group assets, total group debt, trustee, ultimate parent*
+*Defined in this Act: accounting year, amount, company, excess debt entity, excess debt outbound company, income year, natural person, New Zealand, non-resident, total group assets, total group debt, total group non-debt liabilities, trustee, ultimate parent*
 
 ## History
 
@@ -48,6 +54,10 @@
 - Section FE 12(1): amended (with effect on 30 June 2009), on 6 October 2009, by section 212(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 89(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 12(2): amended (with effect on 30 June 2009), on 6 October 2009, by section 212(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12(3) heading: replaced, on 1 July 2018, by section 27(1) (and see section 27(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 12(3): replaced, on 1 July 2018, by section 27(1) (and see section 27(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 12(3B) heading: inserted, on 1 July 2018, by section 27(1) (and see section 27(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 12(3B): inserted, on 1 July 2018, by section 27(1) (and see section 27(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 12(5) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 212(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(5): substituted (with effect on 30 June 2009), on 6 October 2009, by section 212(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(5)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 173(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -58,3 +68,4 @@
 - Section FE 12(7): added (with effect on 30 June 2009), on 6 October 2009, by section 212(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 212(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12 list of defined terms *total group non-debt liabilities*: inserted, on 1 July 2018, by section 27(2) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

@@ -60,7 +60,7 @@
 
   - **(l)** a monetary benefit under the Social Security Act 1964 that is exempt income:
 
-  - **(m)** a pension or allowance under the Veterans' Support Act 2014 that is exempt income:
+  - **(m)** a pension or allowance under the Veterans’ Support Act 2014 that is exempt income:
 
   - **(n)** a payment that is exempt income under section CW 33(1)﻿(c), (e), or (f) (Allowances and benefits):
 

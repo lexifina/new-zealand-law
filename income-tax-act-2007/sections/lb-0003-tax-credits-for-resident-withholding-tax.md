@@ -44,7 +44,7 @@
 
 - **(8)** A **detached tax credit**, for a beneficiary and an income year, means an amount equal to the amount of an RWT substitution payment referred to in subsection (4)﻿(c) that meets the requirements of subsection (4)﻿(a) and (b).
 
-*Defined in this Act: amount, amount of tax, Commissioner, income tax liability, income year, investor, multi-rate PIE, notify, replacement payment, resident passive income, RWT substitution payment, tax credit, tax withheld, tax year, trustee, trustee income*
+*Defined in this Act: amount, amount of tax, Commissioner, detached tax credit, income tax liability, income year, investor, multi-rate PIE, notify, replacement payment, resident passive income, RWT substitution payment, tax credit, tax withheld, tax year, trustee, trustee income*
 
 ## History
 

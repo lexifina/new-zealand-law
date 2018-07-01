@@ -12,6 +12,10 @@
 
   - **(d)** interest or a redemption payment is derived from money lent outside New Zealand to a New Zealand resident (the *borrower*) for the purposes of a business they carry on outside New Zealand through a fixed establishment outside New Zealand and through which the borrower lends money to another New Zealand resident.
 
+### Exception when permanent establishment
+
+- **(1BA)** This section does not apply to business activities that a person carries on through a permanent establishment in New Zealand.
+
 ### Relationship with source rules
 
 - **(1B)** This section does not apply to limit the effect of—
@@ -88,6 +92,8 @@
 
 - Section YD 5(1)﻿(c): amended, on 30 March 2017, by section 295(1) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YD 5(1)﻿(d): inserted, on 30 March 2017, by section 295(2) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(1BA) heading: inserted, on 1 July 2018, by section 52(1) (and see section 52(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YD 5(1BA): inserted, on 1 July 2018, by section 52(1) (and see section 52(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 5(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 574(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 5(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 574(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 5(1B)﻿(a): amended, on 30 March 2017, by section 295(3) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -2,7 +2,7 @@
 
 ### Weekly employment
 
-- **(1)** In subparts MB to MF and MZ, a **full-time earner** means a person who, for a week,—
+- **(1)** In subparts MB to MG and MZ, a **full-time earner** means a person who, for a week,—
 
   - **(a)** is employed for 20 hours or more and does not have a spouse, civil union partner, or de facto partner during the week; or
 
@@ -41,6 +41,7 @@
 
 ## History
 
+- Section MA 7(1): amended, on 1 July 2018, by section 9 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 7(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 349(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MA 7(2)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 349(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MA 7(2)﻿(bb): inserted, on 5 December 2017, by section 30 of the Compensation for Live Organ Donors Act 2016 (2016 No 96).

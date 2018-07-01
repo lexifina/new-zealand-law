@@ -38,7 +38,7 @@
 
 - **(4)** Subject to subsection (6), the deferral calculation referred to in subsection (2)﻿(b)﻿(ii) is the percentage calculated using the formula—
 
-> accumulated payments ÷ accumulated accruals.
+> accumulated payments ÷ (accumulated accruals − hybrid deductions).
 
 ### Definition of items in formula
 
@@ -54,7 +54,9 @@
 
     - **(i)** starts on the day on which the financial arrangement first meets the requirements for a related-party debt; and
 
-    - **(ii)** ends on the last day of the income year before the income year referred to in paragraph (a)﻿(ii).
+    - **(ii)** ends on the last day of the income year before the income year referred to in paragraph (a)﻿(ii):
+
+  - **(c)** *hybrid deductions* is an amount equal to the part of the expenditure that the borrower incurs under the arrangement in the period given by paragraph (b) that has been denied as a deduction under subpart FH (Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements) when the expenditure is incurred and is not allowed as a deduction under the subpart in that period, on the date referred to in paragraph (b)﻿(ii).
 
 ### When calculation treated as more than 90%
 
@@ -86,8 +88,12 @@
 > As this is below 90%, NRFAI arises for the first time in the third year.
 > The NRFAI will be treated as paid under section RF 12E on the last day of the second month after A’s balance date.
 
-*Defined in this Act: amount, amount of tax, approved issuer, associated person, company, financial arrangement, financial arrangements rules, fixed establishment, income year, interest, money lent, non-resident, non-resident financial arrangement income, non-resident passive income, New Zealand, New Zealand banking group, NRFAI due date, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand, source in New Zealand*
+*Defined in this Act: amount, amount of tax, approved issuer, arrangement, associated person, company, financial arrangement, financial arrangements rules, fixed establishment, income year, interest, money lent, non-resident, non-resident financial arrangement income, non-resident passive income, New Zealand, New Zealand banking group, NRFAI due date, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand, ring-fenced tax loss, source in New Zealand*
 
 ## History
 
 - Section RF 2C: inserted, on 30 March 2017, by section 274 (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2C(4) formula: amended, on 1 July 2018, by section 46(1) (and see section 46(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section RF 2C(5)﻿(c): inserted, on 1 July 2018, by section 46(2) (and see section 46(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section RF 2C list of defined terms *arrangement*: inserted, on 1 July 2018, by section 46(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section RF 2C list of defined terms *ring-fenced tax loss*: inserted, on 1 July 2018, by section 46(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

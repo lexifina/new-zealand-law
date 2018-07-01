@@ -32,7 +32,9 @@
 
   - **(f)** a person who has an unused foreign investment fund (FIF) net loss for the tax year: the amount referred to in section IQ 3(3) (Ring-fencing cap on FIF net losses) for the tax year:
 
-  - **(g)** a person with an unused specified activity net loss: the amount of the unused specified activity net loss to the extent to which the amount has not been subtracted under section IA 4(1)﻿(a) from net income for a tax year.
+  - **(g)** a person with an unused specified activity net loss: the amount of the unused specified activity net loss to the extent to which the amount has not been subtracted under section IA 4(1)﻿(a) from net income for a tax year:
+
+  - **(h)** a person who has a mismatch amount under section FH 8 (Expenditure or loss through hybrid entity or foreign deducting branch producing double deduction without double income) that is not set off under section FH 12 (Offset of mismatch amounts against surplus assessable income), the amount given by section FH 12(8) for the tax year.
 
 ### Ring-fenced amounts
 
@@ -67,6 +69,7 @@
 - Section IA 2(4)﻿(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(4)﻿(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(4)﻿(g): replaced, on 1 April 2018, by section 140(1) (and see section 140(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 2(4)﻿(h): inserted, on 1 July 2018, by section 44(1) (and see section 44(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section IA 2(6) heading: repealed (with effect on 1 April 2008), on 7 December 2009, pursuant to section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(6): repealed (with effect on 1 April 2008), on 7 December 2009, by section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(7): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

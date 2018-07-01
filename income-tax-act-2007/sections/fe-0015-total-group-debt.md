@@ -8,7 +8,9 @@
 
     - **(i)** provides funds to the natural person, the entity, or another member of the group; and
 
-    - **(ii)** gives rise to an amount for which the natural person, the entity, or another member of the group, would have a deduction:
+    - **(ii)** gives rise to an amount for which the natural person, the entity, or another member of the group, would have a deduction; and:
+
+    - **(iii)** the deduction is not denied under section FH 3 (Payments under financial instruments producing deduction without income) as an unrecognised amount under section FH 3(2) or under section FH 7 or FH 11 (which provide for the matching of deductions and income from multi-jurisdictional arrangements):
 
   - **(b)** fixed-rate foreign equity or fixed-rate shares that are—
 
@@ -38,6 +40,8 @@
 
 - Section FE 15(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 215(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 15(1): substituted (with effect on 30 June 2009), on 6 October 2009, by section 215(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 15(1)﻿(a)﻿(ii): amended, on 1 July 2018, by section 29(1) (and see section 29(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 15(1)﻿(a)﻿(iii): inserted, on 1 July 2018, by section 29(2) (and see section 29(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 15(2) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 215(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 15(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 215(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 15 list of defined terms *fixed-rate foreign equity*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 215(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

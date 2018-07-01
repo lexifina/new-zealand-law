@@ -20,11 +20,13 @@
 
   - **(a)** **amount below threshold** is the amount by which the New Zealand net equity for the New Zealand banking group is less than the equity threshold under section FE 19:
 
-  - **(b)** **interest expenditure** is the financial value for the New Zealand banking group of interest expenditure measured under generally accepted accounting practice that is incurred—
+  - **(b)** **interest expenditure** is the financial value for the New Zealand banking group of interest expenditure measured under generally accepted accounting practice that is—
 
-    - **(i)** by a member of the New Zealand banking group in the income year; and
+    - **(i)** incurred by a member of the New Zealand banking group in the income year; and
 
-    - **(ii)** other than in relation to a share that contributes to the item **total interest** in the formula in section FE 23, or is a deduction referred to in the definition of the item **interest deductions** in that section:
+    - **(ii)** incurred other than in relation to a share that contributes to the item **total interest** in the formula in section FE 23, or is a deduction referred to in the definition of the item **interest deductions** in that section; and
+
+    - **(iii)** not denied as a deduction under section FH 3 (Payments under financial instruments producing deduction without income) as an unrecognised amount under section FH 3(2) or under section FH 7 or FH 11 (which provide for the matching of deductions and income from multi-jurisdictional arrangements):
 
   - **(c)** **days in period** is the number of days in the relevant measurement period:
 
@@ -37,3 +39,11 @@
 - **(4)** If an amount of income described in subsection (2) must be apportioned under this Act to a part of an income year, the amount of income for a measurement period is attributed to the part of the income year in which the measurement period falls.
 
 *Defined in this Act: amount, deduction, financial value, generally accepted accounting practice, group funding debt, income, income year, interest, measurement period, New Zealand, New Zealand banking group, New Zealand net equity, reporting bank, share, tax year*
+
+## History
+
+- Section FE 7(3)﻿(b): amended, on 1 July 2018, by section 22(1) (and see section 22(5) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 7(3)﻿(b)﻿(i): amended, on 1 July 2018, by section 22(2) (and see section 22(5) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 7(3)﻿(b)﻿(ii): amended, on 1 July 2018, by section 22(3)﻿(a) (and see section 22(5) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 7(3)﻿(b)﻿(ii): amended, on 1 July 2018, by section 22(3)﻿(b) (and see section 22(5) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 7(3)﻿(b)﻿(iii): inserted, on 1 July 2018, by section 22(4) (and see section 22(5) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
