@@ -19,11 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Rates Rebate (Specified Amounts) Order 2018
+
 Rates Rebate (Retirement Village Residents) Amendment Act 2018
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
-
-Rates Rebate (Specified Amounts) Order 2017
 
 Veterans' Support Act 2014 (2014 No 56): section 278
 
