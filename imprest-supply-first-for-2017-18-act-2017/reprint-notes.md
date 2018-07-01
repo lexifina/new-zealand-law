@@ -19,4 +19,4 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Imprest Supply (First for 2017/18) Act 2017 (2017 No 26): section 3(1)
+Imprest Supply (First for 2017/18) Act 2017 (2017 No 26): section 3
