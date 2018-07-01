@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 1(2): Financial Transactions Reporting Act 1996 brought into force, on 1 August 1996, by the Financial Transactions Reporting Act Commencement Order 1996 (SR 1996/184).
+- Section 1(2): Financial Transactions Reporting Act 1996 brought into force, on 1 August 1996, by clause 2 of the Financial Transactions Reporting Act Commencement Order 1996 (SR 1996/184).

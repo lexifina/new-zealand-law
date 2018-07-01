@@ -144,7 +144,7 @@
 - Section 2(1) *incorporated law firm*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *KiwiSaver scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 2(1) *life insurance policy*: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 2(1) *life insurance policy*: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *money laundering offence*: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *officer of Customs*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *real estate agent*: substituted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).

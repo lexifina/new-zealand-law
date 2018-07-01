@@ -26,17 +26,9 @@
 
   - **(k)**
 
-  - **(l)** a lawyer or an incorporated law firm, but only to the extent that the lawyer or incorporated law firm receives funds in the course of his, her, or its business—
+  - **(l)**
 
-    - **(i)** for the purposes of deposit or investment; or
-
-    - **(ii)** for the purpose of settling real estate transactions:
-
-  - **(la)** a conveyancing practitioner or incorporated conveyancing firm, but only to the extent that the conveyancing practitioner or incorporated conveyancing firm receives funds in the course of his, her, or its business—
-
-    - **(i)** for the purposes of deposit or investment; or
-
-    - **(ii)** for the purpose of settling real estate transactions:
+  - **(la)**
 
   - **(m)** an accountant, but only to the extent that the accountant receives funds in the course of that person's business for the purposes of deposit or investment.
 
@@ -55,6 +47,6 @@
 - Section 3(1)﻿(i): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 3(1)﻿(j): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3(1)﻿(k): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)﻿(l): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 3(1)﻿(la): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1)﻿(l): repealed, on 1 July 2018, by section 72(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 3(1)﻿(la): repealed, on 1 July 2018, by section 72(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 3(2): amended, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
