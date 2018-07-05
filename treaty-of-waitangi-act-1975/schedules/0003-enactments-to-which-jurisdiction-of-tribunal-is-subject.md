@@ -16,11 +16,13 @@ Maungaharuru-Tangitū Hapū Claims Settlement Act 2014, section 14(4) and (5)
 
 Ngaa Rauru Kiitahi Claims Settlement Act 2005, section 15(3) and (4)
 
-NgāiTakoto Claims Settlement Act 2015, section 15(4) and (5)
-
 Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4)
 
+Ngāi Tai ki Tāmaki Claims Settlement Act 2018, section 15(4) and (5)
+
 Ngai Tāmanuhiri Claims Settlement Act 2012, section 13(4) and (5)
+
+NgāiTakoto Claims Settlement Act 2015, section 15(4) and (5)
 
 Ngāruahine Claims Settlement Act 2016, section 15(4) and (5)
 
@@ -113,6 +115,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 5 July 2018, by section 16(2) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18).
 
 > Schedule 3: amended, on 27 June 2018, by section 16(2) of the Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14).
 

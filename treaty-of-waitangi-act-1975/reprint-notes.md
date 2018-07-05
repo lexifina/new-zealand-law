@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18): section 16
+
 Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14): section 16
 
 Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41): section 16
