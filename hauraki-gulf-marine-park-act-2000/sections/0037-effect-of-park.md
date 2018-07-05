@@ -12,4 +12,4 @@
 
   - **(d)** limits the powers and functions of a regional council in the coastal marine area.
 
-- **(3)** Despite subsection (1), land included in the Park in accordance with section 33(2)(a), (b), (c), or (e) continues to be held, managed, or administered in accordance with the Conservation Act 1987, or any Act in Schedule 1 of that Act, if any of those Acts applies to that land.
+- **(3)** Despite subsection (1), land included in the Park in accordance with section 33(2)﻿(a), (b), (c), or (e) continues to be held, managed, or administered in accordance with the Conservation Act 1987, or any Act in Schedule 1 of that Act, if any of those Acts applies to that land.

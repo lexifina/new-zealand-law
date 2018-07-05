@@ -1,6 +1,6 @@
 # Section 39: Removal of land with protected status from Park by change of status of land
 
-- **(1)** Land, marine mammal sanctuaries, and marine reserves in section 33(2)(a), (b), and (c) may be removed from the Park by any of the following actions:
+- **(1)** Land, marine mammal sanctuaries, and marine reserves in section 33(2)﻿(a), (b), and (c) may be removed from the Park by any of the following actions:
 
   - **(a)** exchanging a conservation area under section 16A of the Conservation Act 1987:
 

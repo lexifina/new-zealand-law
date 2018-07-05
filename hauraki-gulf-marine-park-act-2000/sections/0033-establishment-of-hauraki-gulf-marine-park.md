@@ -30,19 +30,19 @@
 
   - **(b)** affect the responsibilities of a regional council in the coastal marine area.
 
-- **(4)** Land to which subsection (2)(a) applies and which is used for the purposes of education, defence, police, or prisons is not a part of the Park unless the Minister responsible for that use of the land requests the Minister to include the land in the Park; and the Minister may do so by notice in the *Gazette*.
+- **(4)** Land to which subsection (2)﻿(a) applies and which is used for the purposes of education, defence, police, or prisons is not a part of the Park unless the Minister responsible for that use of the land requests the Minister to include the land in the Park; and the Minister may do so by notice in the *Gazette*.
 
 - **(5)** Despite subsection (4), the land described in Part 1 of Schedule 4 that, at the commencement of this section, is held as a reserve and is used for defence purposes—
 
   - **(a)** must be held, and treated as classified, as an historic reserve under section 18 of the Reserves Act 1977; and
 
-  - **(b)** must be treated as included in the Park under subsection (2)(a).
+  - **(b)** must be treated as included in the Park under subsection (2)﻿(a).
 
 - **(6)** If the land or any part of the land described in Part 2 of Schedule 4 that, at the commencement of this section, is held as a reserve and is used for defence purposes, is no longer required for defence purposes, the land—
 
   - **(a)** must be held, and treated as classified as a recreation reserve under section 17 of the Reserves Act 1977; and
 
-  - **(b)** must be treated as included in the Park under subsection (2)(a).
+  - **(b)** must be treated as included in the Park under subsection (2)﻿(a).
 
 - **(7)** Despite any provision of the Defence Act 1990 and subsection (6), the Minister of Defence may administer and manage the land or any part of the land in Part 2 of Schedule 4 jointly with the Commissioner or an administering body for the purposes of the Park as if it were a recreation reserve under section 17 of the Reserves Act 1977.
 
@@ -50,5 +50,5 @@
 
 ## History
 
-- Section 33(2)(c): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 33(2)(h): inserted, on 1 August 2014, by section 164(2) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 33(2)﻿(c): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 33(2)﻿(h): inserted, on 1 August 2014, by section 164(2) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).

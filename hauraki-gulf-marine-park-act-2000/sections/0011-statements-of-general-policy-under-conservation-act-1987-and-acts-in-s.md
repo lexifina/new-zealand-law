@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 11(1)(h): repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 11(1)﻿(h): repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).

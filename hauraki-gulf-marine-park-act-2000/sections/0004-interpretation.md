@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 **Conservation Board** means a Conservation Board established under section 6L of the Conservation Act 1987
 
-**constituent party** means any Minister or local authority who has the power under section 16(2) to appoint 1 or more representatives to the Forum; and includes any tangata whenua representatives appointed under section 16(2)(e)
+**constituent party** means any Minister or local authority who has the power under section 16(2) to appoint 1 or more representatives to the Forum; and includes any tangata whenua representatives appointed under section 16(2)﻿(e)
 
 **Deed of Recognition** means a deed entered into in accordance with section 44
 

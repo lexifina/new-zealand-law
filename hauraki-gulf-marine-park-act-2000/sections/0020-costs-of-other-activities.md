@@ -1,6 +1,6 @@
 # Section 20: Costs of other activities
 
-- **(1)** The Forum may undertake an activity under section 18(2)(e) if—
+- **(1)** The Forum may undertake an activity under section 18(2)﻿(e) if—
 
   - **(a)** a majority of the representatives agrees to undertake the activity; and
 

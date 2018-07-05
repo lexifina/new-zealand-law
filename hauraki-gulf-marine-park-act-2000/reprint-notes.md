@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18): sections 71, 72
+
 Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): section 164
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107

@@ -1,6 +1,6 @@
 # Schedule 4: Description of HMNZS Tamaki Reserve
 
-*Made under s 33(5), (6), (7)*
+*Made under s 33(5), (6), (7)*
 
 ### Part 1: Defence land held as historic reserve
 

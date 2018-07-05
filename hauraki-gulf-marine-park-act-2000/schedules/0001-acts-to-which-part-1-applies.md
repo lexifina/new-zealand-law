@@ -1,6 +1,6 @@
 # Schedule 1: Acts to which Part 1 applies
 
-*Made under s 13*
+*Made under s 13*
 
 Biosecurity Act 1993 (Part 5)
 

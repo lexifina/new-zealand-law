@@ -1,6 +1,6 @@
 # Section 46: Effect of Deed of Recognition
 
-Except as provided in section 44(3)(d) and section 45, a Deed of Recognition—
+Except as provided in section 44(3)﻿(d) and section 45, a Deed of Recognition—
 
 - **(a)** does not affect the exercise of any power or the carrying out of any function or duty by any person under any Act, regulation, or bylaw; and
 
