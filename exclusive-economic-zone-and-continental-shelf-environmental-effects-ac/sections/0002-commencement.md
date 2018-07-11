@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(1): this Act brought into force, on 28 June 2013, by the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act Commencement Order 2013 (SR 2013/282).
+- Section 2(1): this Act brought into force, on 28 June 2013, by clause 2 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act Commencement Order 2013 (SR 2013/282).

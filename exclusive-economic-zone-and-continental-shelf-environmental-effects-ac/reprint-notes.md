@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2018
+
 Resource Legislation Amendment Act 2017 (2017 No 15):
 Part 5
 

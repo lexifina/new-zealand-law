@@ -24,7 +24,7 @@
 
   - **(a)** section 149L (which deals with the conduct of the inquiry):
 
-  - **(b)** section 149Q (which requires the board to produce a draft report) except subsections (2)﻿(e) and (f) and (3)﻿(b) and (c):
+  - **(b)**
 
   - **(c)** section 149R (which requires the board to produce a final report), but not subsections (3)﻿(e) and (f) and (4)﻿(b) and (c):
 
@@ -44,6 +44,7 @@
 - Section 99(4)﻿(a): amended, on 1 June 2017, by section 258(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 99(4)﻿(a)﻿(ii): amended, on 1 June 2017, by section 258(3) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 99(4)﻿(b): amended, on 1 June 2017, by section 258(4) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 99(5)﻿(b): repealed, on 11 July 2018, by section 6 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2018 (2018 No 20).
 - Section 99(5)﻿(c): replaced, on 28 February 2014, by section 37(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(5)﻿(d): replaced, on 28 February 2014, by section 37(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(5)﻿(da): inserted, on 28 February 2014, by section 37(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

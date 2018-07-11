@@ -269,6 +269,7 @@
 *Publicly notifiable section 20 activities*
 
 - [Section 52: Minister must appoint boards of inquiry for applications for publicly notifiable section 20 activities](sections/0052-minister-must-appoint-boards-of-inquiry-for-applications-for-publicly.md)
+- [Section 52A: Cost recovery for boards of inquiry](sections/0052a-cost-recovery-for-boards-of-inquiry.md)
 
 *Provisions that apply to all applications*
 
