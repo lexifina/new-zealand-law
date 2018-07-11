@@ -62,6 +62,8 @@ Ngati Ruanui Claims Settlement Act 2003, section 15(3) and (4)
 
 Ngati Tama Claims Settlement Act 2003, section 12(3) and (4)
 
+Ngāti Tamaoho Claims Settlement Act 2018, section 15(4) and (5)
+
 Ngati Toa Rangatira Claims Settlement Act 2014, section 16(4) and (5)
 
 Ngāti Tūrangitukua Claims Settlement Act 1999, section 9(3) and (4)
@@ -115,6 +117,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 11 July 2018, by section 16(2) of the Ngāti Tamaoho Claims Settlement Act 2018 (2018 No 19).
 
 > Schedule 3: amended, on 5 July 2018, by section 16(2) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18).
 
