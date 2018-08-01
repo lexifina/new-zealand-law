@@ -40,6 +40,8 @@ Ministry of Foreign Affairs and Trade
 
 Ministry of Health
 
+Ministry of Housing and Urban Development
+
 Ministry of Justice
 
 Ministry of Maori Development
@@ -149,6 +151,8 @@ The Treasury
 > Schedule 1 Ministry of Health: inserted, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 
 > Schedule 1 Ministry of Housing: repealed, on 1 November 2004, by clause 3 of the State Sector (Department of Building and Housing) Order 2004 (SR 2004/324).
+
+> Schedule 1 Ministry of Housing and Urban Development: inserted, on 1 August 2018, by clause 3 of the State Sector (Ministry of Housing and Urban Development) Order 2018 (LI 2018/105).
 
 > Schedule 1 Ministry of Justice: inserted, on 1 October 1995, by section 5(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 

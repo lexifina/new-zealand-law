@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State Sector (Ministry of Housing and Urban Development) Order 2018
+
 State Sector (Oranga Tamariki—Ministry for Children) Order 2017
 
 State Sector (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017
