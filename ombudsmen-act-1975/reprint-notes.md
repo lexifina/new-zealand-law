@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ombudsmen Act (Schedule 1—Ministry of Housing and Urban Development) Order 2018
+
 Families Commission Act Repeal Act 2018 (2018 No 10): section 11
 
 Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017
