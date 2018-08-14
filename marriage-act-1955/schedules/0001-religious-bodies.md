@@ -1,6 +1,6 @@
 # Schedule 1: Religious bodies
 
-*Made under s 9(1)*
+*Made under s 8(1)*
 
 Baptists
 

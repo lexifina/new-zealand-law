@@ -9,6 +9,7 @@
 ### Part 1: Preliminary
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Application of Act](sections/0003-application-of-act.md)
 - [Section 4: Registrar-General and Deputy Registrar-General](sections/0004-registrar-general-and-deputy-registrar-general.md)
 - [Section 5: Appointment of Registrars and Deputy Registrars](sections/0005-appointment-of-registrars-and-deputy-registrars.md) *(repealed)*
@@ -33,10 +34,10 @@
 - [Section 15: Marriage of persons within prohibited degrees of relationship void](sections/0015-marriage-of-persons-within-prohibited-degrees-of-relationship-void.md)
 - [Section 16: Validation of certain marriages already solemnised](sections/0016-validation-of-certain-marriages-already-solemnised.md)
 - [Section 17: Marriage of persons under 16 years of age](sections/0017-marriage-of-persons-under-16-years-of-age.md)
-- [Section 18: Consent to marriage of minors](sections/0018-consent-to-marriage-of-minors.md)
-- [Section 19: Application to Family Court Judge where consent refused](sections/0019-application-to-family-court-judge-where-consent-refused.md)
-- [Section 20: General provisions relating to consents](sections/0020-general-provisions-relating-to-consents.md)
-- [Section 21: Marriages without licence or marriage celebrant void](sections/0021-marriages-without-licence-or-marriage-celebrant-void.md)
+- [Section 18: Marriage of persons 16 and 17 years of age](sections/0018-marriage-of-persons-16-and-17-years-of-age.md)
+- [Section 19: Court may appoint lawyers in proceedings under section 18](sections/0019-court-may-appoint-lawyers-in-proceedings-under-section-18.md)
+- [Section 20: Judge may obtain cultural report](sections/0020-judge-may-obtain-cultural-report.md)
+- [Section 21: When marriage is or may be declared void](sections/0021-when-marriage-is-or-may-be-declared-void.md)
 - [Section 22: Marriages not to be void because of defects in procedure](sections/0022-marriages-not-to-be-void-because-of-defects-in-procedure.md)
 
 ### Part 4: Formalities preliminary to marriage
@@ -116,6 +117,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Religious bodies](schedules/0001-religious-bodies.md)
 - [Schedule 2: Prohibited degrees of marriage](schedules/0002-prohibited-degrees-of-marriage.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)

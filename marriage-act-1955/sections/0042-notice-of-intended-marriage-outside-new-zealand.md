@@ -16,7 +16,7 @@
 
   - **(b)** by the person giving notice appearing personally before the Registrar and making a statutory declaration.
 
-- **(3)** If the person giving notice is under the age of 20 years, the same consents shall be required as in the case of a marriage to be solemnised in New Zealand.
+- **(3)** If the person giving notice is under the age of 20 years, the same consent shall be required as in the case of a marriage to be solemnised in New Zealand.
 
 - **(4)** The provisions of section 25 relating to caveats shall apply in respect of intended marriages to which this section relates as they apply to marriages intended to be solemnised in New Zealand.
 
@@ -27,4 +27,5 @@
 - Section 42(1): amended, on 16 December 2017, by section 23(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 42(2): replaced, on 16 December 2017, by section 23(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 42(2A): inserted, on 16 December 2017, by section 23(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 42(3): amended, on 14 August 2018, by section 9 of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 42(3): amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).

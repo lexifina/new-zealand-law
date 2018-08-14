@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22):
+Part 1
+
 Electronic Interactions Reform Act 2017 (2017 No 50):
 Part 1 subpart 3
 
@@ -33,10 +36,6 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 Marriage Amendment Act 2010 (2010 No 71)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
-
-Marriage Amendment Act 2005
-
-Care of Children Act 2004 (2004 No 90): section 151
 
 Human Rights Amendment Act 2001 (2001 No 96): sections 59–61
 
@@ -58,8 +57,6 @@ Marriage Amendment Act 1985 (1985 No 27)
 
 Family Courts Act 1980 (1980 No 161): section 17(1)
 
-District Courts Amendment Act 1979 (1979 No 125): section 18(2)
-
 Judicature Amendment Act 1979 (1979 No 124): section 12
 
 Marriage Amendment Act 1976
@@ -67,8 +64,6 @@ Marriage Amendment Act 1976
 Age of Majority Act 1970 (1970 No 137): section 6
 
 Marriage Amendment Act 1970 (1970 No 84)
-
-Status of Children Act 1969 (1969 No 18): section 12(2)
 
 Marriage Amendment Act 1959 (1959 No 11)
 
