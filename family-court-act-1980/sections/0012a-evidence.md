@@ -22,7 +22,11 @@
 
   - **(g)** Property (Relationships) Act 1976:
 
-  - **(h)** Protection of Personal and Property Rights Act 1988.
+  - **(h)** Protection of Personal and Property Rights Act 1988:
+
+  - **(i)** Civil Union Act 2004:
+
+  - **(j)** Marriage Act 1955.
 
 - **(3)** The courts referred to in subsection (1)﻿(b) are as follows:
 
@@ -49,5 +53,7 @@
 
 - Section 12A: inserted, on 31 March 2014, by section 5 of the Family Courts Amendment Act 2013 (2013 No 78).
 - Section 12A(2)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 12A(2)﻿(i): inserted, on 14 August 2018, by section 31 of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 12A(2)﻿(j): inserted, on 14 August 2018, by section 31 of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 12A(3): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 12A(3)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
