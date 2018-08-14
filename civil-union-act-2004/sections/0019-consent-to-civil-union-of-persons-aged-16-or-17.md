@@ -1,19 +1,33 @@
 # Section 19: Consent to civil union of persons aged 16 or 17
 
-- **(1)** A Registrar may not issue a licence in respect of a civil union, or solemnise a civil union, in which one of the parties is aged 16 or 17 unless the Registrar is satisfied that the consents required by this section have been obtained.
+- **(1)** This section applies if, on the date on which notice of the intended union is given under section 11,—
 
-- **(2)** A person aged 16 or 17 who wishes to enter into a civil union must obtain the consent of each of his or her guardians to the proposed civil union.
+  - **(a)** either party to the intended civil union is aged 16 or 17 years; or
 
-- **(3)** However, the consent of a particular guardian is not required if the guardian cannot be found or is unable to give consent as a result of incapacity.
+  - **(b)** both parties to the intended civil union are aged 16 or 17 years.
 
-- **(4)** If, because of subsection (3), there is no guardian from whom consent can be sought, consent must be obtained either from a relative who has been acting in the place of a guardian or from a Family Court Judge.
+- **(2)** If this section applies, a Registrar must not issue a licence authorising the intended civil union, or solemnise the civil union, unless a Family Court Judge has, under this section, consented to the intended civil union.
 
-- **(5)** Every consent under this section must—
+- **(3)** A party to an intended civil union who is aged 16 or 17 years must apply to the Family Court for a Family Court Judge’s consent to the intended civil union, and a joint application may be made if both parties to the intended civil union are aged 16 or 17 years.
 
-  - **(a)** be in writing; and
+- **(4)** A Family Court Judge may, on receipt of an application made under subsection (3), consent to the intended civil union only if the Judge is satisfied that, for each party to the intended civil union aged 16 or 17 years,—
 
-  - **(b)** except in the case of a consent issued by a Family Court Judge, be witnessed by some person who must sign the consent and give his or her full name and address; and
+  - **(a)** the party has made the application voluntarily, free of undue influence or coercion; and
 
-  - **(c)** be delivered to the Registrar to whom notice of the intended civil union is given.
+  - **(b)** the party understands the consequences of the application and wants the Judge to consent to the intended civil union; and
 
-- **(6)** A consent may be withdrawn, in writing, at any time before the Registrar issues the licence or solemnises the civil union, as the case requires.
+  - **(c)** the intended civil union is in the party’s interests.
+
+- **(5)** In determining whether the intended civil union is in a party’s interests, the matters the Judge must take into account include, without limitation,—
+
+  - **(a)** the age and maturity of the party; and
+
+  - **(b)** the party’s views; and
+
+  - **(c)** any views of the party’s parents and guardians that can reasonably be ascertained; and
+
+  - **(d)** any other information available to the court relevant to the party’s application.
+
+## History
+
+- Section 19: replaced, on 14 August 2018, by section 14 of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).

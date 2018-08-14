@@ -12,6 +12,7 @@
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: Overview of civil union](sections/0004-overview-of-civil-union.md)
 - [Section 5: Reference to civil union in any other enactment](sections/0005-reference-to-civil-union-in-any-other-enactment.md)
+- [Section 5A: Transitional, savings, and related provisions](sections/0005a-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 ### Part 2: Civil unions
@@ -44,7 +45,8 @@
 *Consent for persons aged 16 or 17*
 
 - [Section 19: Consent to civil union of persons aged 16 or 17](sections/0019-consent-to-civil-union-of-persons-aged-16-or-17.md)
-- [Section 20: Application to Family Court Judge if consent refused](sections/0020-application-to-family-court-judge-if-consent-refused.md)
+- [Section 20: Court may appoint lawyers in proceedings under section 19](sections/0020-court-may-appoint-lawyers-in-proceedings-under-section-19.md)
+- [Section 20A: Judge may obtain cultural report](sections/0020a-judge-may-obtain-cultural-report.md)
 
 *Notice of objection to civil union*
 
@@ -104,6 +106,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Exempt bodies](schedules/0001-exempt-bodies/index.md)
 - [Schedule 2: Prohibited degrees of civil union](schedules/0002-prohibited-degrees-of-civil-union.md)
 - [Schedule 3: Amendment to Family Proceedings Act 1980](schedules/0003-amendment-to-family-proceedings-act-1980.md)

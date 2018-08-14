@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22):
+Part 2
+
 Electronic Interactions Reform Act 2017 (2017 No 50):
 Part 1 subpart 2
 
