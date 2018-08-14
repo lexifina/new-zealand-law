@@ -9,6 +9,7 @@
 - [Section 3: Special provisions relating to parentage](sections/0003-special-provisions-relating-to-parentage.md)
 - [Section 4: Administration of Act](sections/0004-administration-of-act.md)
 - [Section 4A: Delegation of powers by Secretary](sections/0004a-delegation-of-powers-by-secretary.md)
+- [Section 4B: Transitional, savings, and related provisions](sections/0004b-transitional-savings-and-related-provisions.md)
 - [Section 5: Act binds Crown](sections/0005-act-binds-crown.md)
 
 ### Part 1: New Zealand citizenship
@@ -62,6 +63,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Oath of allegiance](schedules/0001-oath-of-allegiance.md)
 - [Schedule 2: Enactments consequentially repealed](schedules/0002-enactments-consequentially-repealed.md)
 - [Schedule 3: Enactments consequentially amended](schedules/0003-enactments-consequentially-amended.md)

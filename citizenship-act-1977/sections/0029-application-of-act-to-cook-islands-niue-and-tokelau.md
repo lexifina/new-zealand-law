@@ -6,6 +6,6 @@
 
   The provisions of this Act shall extend to the Cook Islands as part of the law of the Cook Islands.
 
-- **(2)** *Amendment(s) incorporated in the**Act(s)*.
+- **(2)** *Amendment(s) incorporated in the Act(s)*.
 
 - **(3)** The provisions of this Act shall be in force in Tokelau.

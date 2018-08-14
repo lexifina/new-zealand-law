@@ -52,29 +52,27 @@
 
 - **(5)** Where the relevant parent died before, and the birth occurs on or after, 1 January 1978, the status or description that would have been applicable to the parent had he or she died on or after that date shall be deemed to be the status or description applicable to him or her at the time of his or her death.
 
-- **(5A)** In subsection 3(1)(a), **de facto relationship** has the same meaning as in section 2D of the Property (Relationships) Act 1976, except that—
+- **(5A)** In subsection (1)﻿(a), **de facto relationship** has the same meaning as in section 2D of the Property (Relationships) Act 1976, except that—
 
-  - **(a)** the reference to 18 years in subsection (1)(a) of that section is to be read as a reference to 16 years; and
+  - **(a)** the reference to 18 years in subsection (1)﻿(a) of that section is to be read as a reference to 16 years; and
 
-  - **(b)** a person who has attained the age of 16 years but who is younger than 18 years may be treated as having a de facto relationship with another person only if—
+  - **(b)** a person who has attained the age of 16 years but who is younger than 18 years may be treated as having a de facto relationship with another person only if the person has obtained consent for the relationship in accordance with section 46A of the Care of Children Act 2004.
 
-    - **(i)** the person is under the guardianship of a court, and the court has on an application for the purpose consented to the relationship; or
-
-    - **(ii)** in the case of a person not under the guardianship of a court, the person's parents and guardians have consented to the relationship.
-
-- **(6)** In subsection (2)(ba), **Contracting State** has the same meaning as in the Adoption (Intercountry) Act 1997.
+- **(6)** In subsection (2)﻿(ba), **Contracting State** has the same meaning as in the Adoption (Intercountry) Act 1997.
 
 ## History
 
-- Section 3(1)(a): replaced, on 21 April 2005, by section 4(1) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 3(1)﻿(a): replaced, on 21 April 2005, by section 4(1) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 3(2): replaced, on 18 November 1992, by section 3 of the Citizenship Amendment Act 1992 (1992 No 104).
-- Section 3(2)(aa): inserted, on 10 December 2001, by section 3(1) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
-- Section 3(2)(b)(ii): amended, on 1 January 1999, by section 29(1) of the Adoption (Intercountry) Act 1997 (1997 No 109).
-- Section 3(2)(ba): inserted, on 1 January 1999, by section 29(1) of the Adoption (Intercountry) Act 1997 (1997 No 109).
+- Section 3(2)﻿(aa): inserted, on 10 December 2001, by section 3(1) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 3(2)﻿(b)﻿(ii): amended, on 1 January 1999, by section 29(1) of the Adoption (Intercountry) Act 1997 (1997 No 109).
+- Section 3(2)﻿(ba): inserted, on 1 January 1999, by section 29(1) of the Adoption (Intercountry) Act 1997 (1997 No 109).
 - Section 3(2) proviso: amended, on 10 December 2001, by section 3(2) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 - Section 3(2A): inserted, on 18 November 1992 by section 3 of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 3(2B): inserted, on 21 April 2005, by section 4(2) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 3(2B)(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 3(2B)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 3(2B)﻿(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 3(2B)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 3(5A): inserted, on 21 April 2005, by section 4(3) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 3(5A): amended, on 14 August 2018, by section 27(1) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 3(5A)﻿(b): replaced, on 14 August 2018, by section 27(2) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 3(6): inserted, on 1 January 1999, by section 29(2) of the Adoption (Intercountry) Act 1997 (1997 No 109).

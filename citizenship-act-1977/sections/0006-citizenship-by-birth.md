@@ -59,12 +59,12 @@
 ## History
 
 - Section 6(1): replaced, on 21 April 2005, by section 5(1) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 6(1)(b)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 6(1)﻿(b)﻿(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 6(3): replaced, on 21 April 2005, by section 5(2) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 6(4): replaced, on 18 November 1992, by section 4(1) of the Citizenship Amendment Act 1992 (1992 No 104).
-- Section 6(4)(b)(i): amended, on 1 July 1993, pursuant to section 2(3) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
-- Section 6(4)(b)(iia): inserted, on 10 December 2001, by section 4 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
-- Section 6(4)(b)(iii): replaced, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
+- Section 6(4)﻿(b)﻿(i): amended, on 1 July 1993, pursuant to section 2(3) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 6(4)﻿(b)﻿(iia): inserted, on 10 December 2001, by section 4 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 6(4)﻿(b)﻿(iii): replaced, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Sections 6(5): inserted, on 21 April 2005, by section 5(3) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Sections 6(6): inserted, on 21 April 2005, by section 5(3) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 6(6)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 6(6)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

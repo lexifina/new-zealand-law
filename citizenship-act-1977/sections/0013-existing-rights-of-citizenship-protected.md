@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 13(4)(b): amended, on 18 November 1992, by section 9 of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 13(4)﻿(b): amended, on 18 November 1992, by section 9 of the Citizenship Amendment Act 1992 (1992 No 104).

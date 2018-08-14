@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 17(1)(c): amended, on 15 September 1982, by section 10 of the Citizenship (Western Samoa) Act 1982 (1982 No 11).
+- Section 17(1)﻿(c): amended, on 15 September 1982, by section 10 of the Citizenship (Western Samoa) Act 1982 (1982 No 11).
 - Section 17(2): amended, on 21 April 2005, by section 11(1) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 17(3): inserted, on 21 April 2005, by section 11(2) of the Citizenship Amendment Act 2005 (2005 No 43).
