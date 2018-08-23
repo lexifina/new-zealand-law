@@ -6,11 +6,11 @@
 
   - **(b)** in breach of section 26 or 27, fails to register as a PICA in accordance with this Act.
 
-- **(2)** A PICA for a NAIT location commits an offence who fails, unless an exemption applies,—
+- **(2)** A PICA for a NAIT location or other location commits an offence who fails, unless an exemption applies,—
 
   - **(a)** to register a NAIT animal at that location in accordance with this Act:
 
-  - **(b)** to comply with section 31 in relation to a NAIT animal consigned for transport or droving from a NAIT location registered by the PICA:
+  - **(b)** to comply with section 31 in relation to animal movements:
 
   - **(c)** to comply with section 32 in relation to a NAIT animal that dies, is lost, or is exported live.
 
@@ -36,5 +36,7 @@
 
 ## History
 
+- Schedule 2 clause 82(2): amended, on 23 August 2018, by section 8(3) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+- Schedule 2 clause 82(2)﻿(b): replaced, on 23 August 2018, by section 8(4) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
 - Schedule 2 clause 82(3): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Schedule 2 clause 82(4): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

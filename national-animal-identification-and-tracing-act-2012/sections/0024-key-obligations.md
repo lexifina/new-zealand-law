@@ -10,7 +10,7 @@
 
   - **(c)** identify a NAIT animal with a NAIT device and register the animal with the NAIT organisation; and
 
-  - **(d)** declare the movement of NAIT animals from 1 NAIT location to another; and
+  - **(d)** declare the movement of NAIT animals from 1 NAIT location or other location to another; and
 
   - **(e)** declare the death, loss, or intended export of NAIT animals; and
 
@@ -21,3 +21,7 @@
   - **(a)** to the extent that they are applicable in particular circumstances; and
 
   - **(b)** unless a matter qualifies for an exemption under regulations made for that purpose under this Act.
+
+## History
+
+- Section 24(2)﻿(d): amended, on 23 August 2018, by section 5 of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).

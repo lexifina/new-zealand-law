@@ -6,4 +6,8 @@
 
   - **(b)** registered with the NAIT organisation.
 
-- **(2)** A PICA must not move NAIT animals from the NAIT location which that PICA controls unless those animals are fitted with the prescribed NAIT device.
+- **(2)** A PICA must not move NAIT animals from the NAIT location or other location which that PICA controls unless those animals are fitted with the prescribed NAIT device.
+
+## History
+
+- Section 30(2): amended, on 23 August 2018, by section 6 of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).

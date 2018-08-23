@@ -40,7 +40,11 @@
 
   **remote access search** means a search of a thing such as an Internet data storage facility that does not have a physical address that a person can enter and search
 
-  **search power**, in relation to any provision in this schedule, means every search warrant issued under this Act
+  **search power**, in relation to any provision in this schedule, means—
+
+  - **(a)** every search warrant issued under this Act; and
+
+  - **(b)** every power conferred by or under this Act to enter and inspect (without warrant) any place, vehicle, or other thing
 
   **search warrant** means a search warrant within the meaning of clause 29(2).
 
@@ -56,3 +60,4 @@
 
 - Schedule 2 clause 1(1) *call associated data*: amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
 - Schedule 2 clause 1(1) *network operator*: amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Schedule 2 clause 1(1) *search power*: replaced, on 23 August 2018, by section 8(1) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).

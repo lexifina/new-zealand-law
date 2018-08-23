@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **animal identifier** means the unique identifier that applies to an individual NAIT animal or a single identifier that commonly applies to all NAIT animals within a herd, flock, or other grouping of animals and is unique to that grouping
 
-**animal movement** means the movement of 1 or more NAIT animals between 2 NAIT locations
+**animal movement** means the movement of 1 or more NAIT animals between 2 locations, either of which is, or both of which are, a NAIT location or other location
 
 **animal movement declaration** means the declaration provided to the NAIT organisation by a PICA about an animal movement containing prescribed information
 
@@ -80,6 +80,8 @@ In this Act, unless the context otherwise requires,—
 
 **other identification system** means an animal identification system other than an animal identification system approved under the Biosecurity Act 1993 or Animal Products Act 1999
 
+**other location** means a place, other than a NAIT location, where 1 or more NAIT animals are kept or held
+
 **personal information** has the same meaning as in section 2(1) of the Privacy Act 1993
 
 **PICA** means a natural person in day-to-day charge of a NAIT animal
@@ -105,3 +107,8 @@ In this Act, unless the context otherwise requires,—
 - **(a)** is not correctly identified by a NAIT device; or
 
 - **(b)** has not been registered with the NAIT organisation.
+
+## History
+
+- Section 4 *animal movement*: replaced, on 23 August 2018, by section 4(1) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+- Section 4 *other location*: inserted, on 23 August 2018, by section 4(2) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).

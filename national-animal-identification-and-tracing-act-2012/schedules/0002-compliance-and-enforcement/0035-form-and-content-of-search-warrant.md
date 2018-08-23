@@ -1,6 +1,6 @@
 # Clause 35: Form and content of search warrant
 
-- **(1)** Every search warrant issued must be in the prescribed form.
+- **(1)** Every search warrant issued must be in the prescribed form, if any.
 
 - **(2)** Every search warrant issued must be directed to a NAIT officer who has authority to execute the warrant.
 
@@ -57,3 +57,7 @@
 - **(6)** An issuing officer may not issue a search warrant authorising the remote access search of a thing unless he or she is satisfied that the thing is not located at a physical address that a person can enter and search.
 
 - **(7)** A person is not required, as a consequence of a condition imposed under subclause (3)﻿(b)﻿(ii), to give any information tending to incriminate the person.
+
+## History
+
+- Schedule 2 clause 35(1): amended, on 23 August 2018, by section 8(2) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
