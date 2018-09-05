@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Overseas Investment Amendment Act 2018 (2018 No 25): section 48
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107

@@ -152,6 +152,7 @@
 - [Section 77: Transitional provision for acts done or begun under previous overseas investment regime](sections/0077-transitional-provision-for-acts-done-or-begun-under-previous-overseas.md)
 - [Section 78: Transitional provision for consents, exemptions, and conditions under 1973 Act and Regulations](sections/0078-transitional-provision-for-consents-exemptions-and-conditions-under-19.md)
 - [Section 79: Transitional provision for permissions, etc, under Fisheries Act 1996](sections/0079-transitional-provision-for-permissions-etc-under-fisheries-act-1996.md)
+- [Section 80: Transitional provision relating to clause 6 of Schedule 1AA (Exemption relating to dwellings in large apartment developments where sales of dwellings have begun before assent date)](sections/0080-transitional-provision-relating-to-clause-6-of-schedule-1aa-exemption.md)
 
 ### Schedules
 
