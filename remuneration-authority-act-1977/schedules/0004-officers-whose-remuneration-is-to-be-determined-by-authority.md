@@ -92,9 +92,9 @@ The State Services Commissioner and other Commissioners of the State Services Co
 
 > Schedule 4: amended, on 28 September 2017, by section 326 of the Intelligence and Security Act 2017 (2017 No 10).
 
-> Schedule 4: amended, on 1 July 2012, by section 7(1) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
+> Schedule 4: amended, on 1 July 2012, by section 7(1) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 
-> Schedule 4: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+> Schedule 4: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 > Schedule 4: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 

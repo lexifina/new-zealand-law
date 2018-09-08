@@ -16,8 +16,8 @@
 
 ## History
 
-- Section 13 heading: amended, on 8 December 2009, by section 7(1) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
-- Section 13(1)﻿(a): repealed, on 8 December 2009, by section 7(2) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
-- Section 13(1)﻿(c): repealed, on 1 November 1989, by section 2(2) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
-- Section 13(1)﻿(e): amended, on 8 December 2009, by section 7(3) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
-- Section 13(1)﻿(e): amended, on 1 November 1989, by section 2(3) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
+- Section 13 heading: amended, on 8 December 2009, by section 7(1) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
+- Section 13(1)﻿(a): repealed, on 8 December 2009, by section 7(2) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
+- Section 13(1)﻿(c): repealed, on 1 November 1989, by section 2(2) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
+- Section 13(1)﻿(e): amended, on 8 December 2009, by section 7(3) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
+- Section 13(1)﻿(e): amended, on 1 November 1989, by section 2(3) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).

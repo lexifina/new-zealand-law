@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): section 29
+
 Intelligence and Security Act 2017 (2017 No 10): sections 326, 335
 
 Remuneration Authority Amendment Act 2016
@@ -124,7 +126,7 @@ State Sector Act 1988 (1988 No 20): section 90(a)
 
 Economic Stabilisation Act Repeal Act 1987 (1987 No 126): section 3(2)
 
-Higher Salaries Commission Amendment Act (No 2) 1985
+Higher Salaries Commission Amendment Act (No 2) 1985
 
 Higher Salaries Commission Amendment Act 1983 (1983 No 125)
 

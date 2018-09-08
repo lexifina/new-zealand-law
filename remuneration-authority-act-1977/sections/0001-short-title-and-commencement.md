@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 1(2): this Act brought into force, on 14 February 1978, by the Higher Salaries Commission Act Commencement Order 1978 (SR 1978/18).
+- Section 1(2): this Act brought into force, on 14 February 1978, by clause 2 of the Higher Salaries Commission Act Commencement Order 1978 (SR 1978/18).
 - Section 1(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

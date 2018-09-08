@@ -16,7 +16,7 @@
 
   - **(e)** the Associate Judges of the High Court; and
 
-  - **(f)** the chief coroner and the other coroners (other than a person who (under section 22(a) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge).
+  - **(f)** the chief coroner, the deputy chief coroner, and the other coroners (other than a person who (under section 22(a) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge).
 
 - **(2)** The Authority shall have the function of considering and making determinations with respect to—
 
@@ -52,6 +52,7 @@
 - Section 12B(1)﻿(b): amended, on 2 September 1996, pursuant to section 6(2)﻿(b) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 12B(1)﻿(ba): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 12B(1)﻿(e): replaced, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 12B(1)﻿(f): amended, on 8 September 2018, by section 29(2) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 12B(1)﻿(f): inserted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Section 12B(1)﻿(f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 12B(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
