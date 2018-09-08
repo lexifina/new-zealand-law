@@ -6,6 +6,6 @@
 
 - **(3)** An output agreement may be for 1 year or any other term agreed between the Minister and the Board, may be entered into at any time, and may be updated to reflect any changes agreed between the Minister and the Board during its term.
 
-- **(4)** An output agreement need not be legally enforceable as an agreement, but may allow the Minister to act under section 136.
+- **(4)** An output agreement need not be legally enforceable as an agreement, but may allow the Minister to act under section 136.
 
 - **(5)** An output agreement must be in writing, be dated, and be signed by, or on behalf of, the Minister and the Board.

@@ -6,7 +6,7 @@
 
   - **(b)** designating a person or a class of persons as approved persons for the purposes of section 62:
 
-  - **(c)** prescribing the manner in which approved persons may certify a system of operation for the purposes of section 62:
+  - **(c)** prescribing the manner in which approved persons may certify a system of operation for the purposes of section 62:
 
   - **(d)** prescribing procedures, requirements, and other matters, not inconsistent with this Act, for the register, including matters that relate to—
 

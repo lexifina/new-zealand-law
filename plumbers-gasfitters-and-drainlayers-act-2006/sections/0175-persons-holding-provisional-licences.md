@@ -4,7 +4,7 @@
 
 - **(2)** The licence that a person is deemed to hold under subsection (1) is deemed to—
 
-  - **(a)** expire on the date on which the provisional licence under the former Act would have expired if this Act had not been enacted (but may be renewed under Part 2); and
+  - **(a)** expire on the date on which the provisional licence under the former Act would have expired if this Act had not been enacted (but may be renewed under Part 2); and
 
   - **(b)** authorise that person to do, or assist in doing, work of the kind that the person was, immediately before the commencement of this section, permitted to do, or assist in doing, by virtue of a provisional licence issued under the former Act; and
 

@@ -4,13 +4,15 @@
 
   - **(a)** an application for registration or the issue of any licence under Part 2:
 
-  - **(b)** an application for the renewal of any licence under Part 2:
+  - **(b)** an application for the renewal of any licence under Part 2:
 
   - **(c)** an addition or alteration to the register:
 
   - **(d)** the issue of any certificate, or a copy of any certificate:
 
   - **(e)** an application for an exemption under Part 1 or Part 2:
+
+  - **(ea)** the notification, by a person who holds a current practising licence that authorises that person to supervise work done under section 19, 21, or 25, of the supervision of a person doing that work (if notification is required as part of the terms and conditions, imposed by notice published under section 30(1)﻿(c), that apply in respect of that licence):
 
   - **(f)** the supply of a copy of any entry in the register:
 
@@ -27,3 +29,7 @@
 - **(4)** The Registrar, or any other officer or employee of the Board authorised in that behalf by the Board, may take and receive any prescribed fees.
 
 - **(5)** Until the prescribed fee has been paid, the Registrar or any other officer or employee of the Board may decline to do any act, or permit any act to be done, or to receive any document, in respect of which that fee is payable.
+
+## History
+
+- Section 142(1)﻿(ea): inserted, on 8 September 2018, by section 74 of the Statutes Amendment Act 2018 (2018 No 27).

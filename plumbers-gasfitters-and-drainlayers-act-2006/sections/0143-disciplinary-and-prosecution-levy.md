@@ -4,7 +4,7 @@
 
   - **(a)** investigations into allegations or complaints against registered persons; and
 
-  - **(b)** proceedings concerning discipline under Part 3; and
+  - **(b)** proceedings concerning discipline under Part 3; and
 
   - **(c)** investigations into, and prosecutions against persons for, the breach of any Act or regulation relating to sanitary plumbing, gasfitting, or drainlaying.
 
