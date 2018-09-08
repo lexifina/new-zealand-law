@@ -1,6 +1,6 @@
 # Clause 30: Amendments to Part A
 
-- **(1)** In item **99.20**, delete 2204.10.01,.
+- **(1)**
 
 - **(2)** Replace items 99.30.21D to 99.30.62A with:
 
@@ -64,3 +64,7 @@
 - **(9)** In the heading after item 99.75.47A, replace or 2710.19.36 with 2710.19.36, or 2710.20.49.
 
 - **(10)** In the heading after item 99.75.57J, replace or 2710.19.44 with 2710.19.44, or 2710.20.51.
+
+## History
+
+- Schedule 3 clause 30(1): repealed, on 8 September 2018, by section 42 of the Statutes Amendment Act 2018 (2018 No 27).

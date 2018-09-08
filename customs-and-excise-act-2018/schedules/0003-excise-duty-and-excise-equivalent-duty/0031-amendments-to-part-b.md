@@ -1,6 +1,6 @@
 # Clause 31: Amendments to Part B
 
-- **(1)** In item **22.04**, delete 2204.10.01,.
+- **(1)**
 
 - **(2)** Replace item 2207.20.32 and the heading above it with:
 
@@ -60,3 +60,7 @@
 | 2710.20.51 |  | – – Marine diesel blended with biodiesel |  | per 1 | Free |
 | --- | --- | --- | --- | --- | --- |
 | 2710.19.44 |  | – – Marine diesel blended with ethyl alcohol |  | per 1 | Free |
+
+## History
+
+- Schedule 3 clause 31(1): repealed, on 8 September 2018, by section 42 of the Statutes Amendment Act 2018 (2018 No 27).
