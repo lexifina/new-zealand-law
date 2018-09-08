@@ -6,9 +6,9 @@
 
 - **(3)** The board of a State enterprise shall not be obliged by subsection (1) to supply to any Minister any information relating to an individual employee or customer of the State enterprise, or of any subsidiary of it, or any other person, if the information supplied would enable the identification of the person concerned.
 
-- **(4)** Notwithstanding the Financial Markets Conduct Act 2013 or any other Act or rule of law, the board of a State enterprise may direct an officer or employee of the State enterprise to comply with a request under subsection (1) and the officer or employee shall comply with the request on being directed to do so.
+- **(4)** Notwithstanding the Financial Markets Conduct Act 2013 or any other Act or rule of law, the board of a State enterprise may direct an officer or employee of the State enterprise to comply with a request under subsection (1) and the officer or employee shall comply with the request on being directed to do so.
 
-- **(5)** No member of a board of a State enterprise and no officer or employee of a State enterprise who acts in accordance with a request or direction under this section is liable to any person under the Financial Markets Conduct Act 2013 or any other Act or rule of law by reason of acting in accordance with that request or direction.
+- **(5)** No member of a board of a State enterprise and no officer or employee of a State enterprise who acts in accordance with a request or direction under this section is liable to any person under the Financial Markets Conduct Act 2013 or any other Act or rule of law by reason of acting in accordance with that request or direction.
 
 ## History
 

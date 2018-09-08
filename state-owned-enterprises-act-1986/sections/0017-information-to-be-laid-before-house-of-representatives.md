@@ -10,11 +10,7 @@
 
   - **(c)** the auditor's report on those financial statements.
 
-- **(2A)** Where any documents (being documents prepared in respect of a financial year of a State enterprise) that are required by subsection (2) to be laid before the House of Representatives have not been so laid within 5 weeks of the responsible Minister's receiving all of them, the Minister shall—
-
-  - **(a)** cause those of them referred to in paragraphs (b) and (c) of that subsection to be published not later than 5 weeks after that day; and
-
-  - **(b)** arrange for the publication in the *Gazette* of a notice indicating that they have been published.
+- **(2A)**
 
 - **(3)** Where a statement of corporate intent for a State enterprise has been modified pursuant to section 14(5), the responsible Minister shall lay before the House of Representatives a copy of the notice making the modification within 12 sitting days after the date on which the Minister receives the notice.
 
@@ -22,5 +18,5 @@
 
 ## History
 
-- Section 17(2A): inserted, on 9 December 1994, by section 2 of the State-Owned Enterprises Amendment Act 1994 (1994 No 140).
+- Section 17(2A): repealed, on 8 September 2018, by section 91 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 17(3): amended, on 10 April 1992, by section 3(2) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).

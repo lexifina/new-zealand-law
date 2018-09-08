@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27):
+Part 28
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Companies Amendment Act 2013 (2013 No 111): section 14
@@ -105,9 +108,9 @@ Resource Management Act 1991 (1991 No 69): section 362
 
 Electricity Amendment Act 1990 (1990 No 95): section 4(2)
 
-State-Owned Enterprises Amendment Act (No 3) 1990
+State-Owned Enterprises Amendment Act (No 3) 1990
 
-State-Owned Enterprises Amendment Act (No 2) 1990
+State-Owned Enterprises Amendment Act (No 2) 1990
 
 Conservation Law Reform Act 1990 (1990 No 31): section 37
 

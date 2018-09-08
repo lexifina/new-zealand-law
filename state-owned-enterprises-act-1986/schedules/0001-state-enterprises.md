@@ -16,8 +16,6 @@ Kordia Group Limited
 
 Landcorp Farming Limited
 
-Learning Media Limited
-
 Meteorological Service of New Zealand Limited
 
 New Zealand Post Limited
@@ -72,9 +70,9 @@ Transpower New Zealand Limited
 
 > Schedule 1 Landcorp Farming Limited: inserted, on 12 April 2001, by clause 3 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 
-> Schedule 1 Learning Media Limited: inserted, on 25 January 2005, by section 4 of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+> Schedule 1 Learning Media Limited: repealed, on 8 September 2018, by section 92 of the Statutes Amendment Act 2018 (2018 No 27).
 
-> Schedule 1 MCS Limited: repealed, on 1 July 2010, by section 16(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+> Schedule 1 MCS Limited: repealed, on 1 July 2010, by section 16(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 
 > Schedule 1 Meridian Energy Limited: repealed, on 30 August 2013, by section 4(2) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 

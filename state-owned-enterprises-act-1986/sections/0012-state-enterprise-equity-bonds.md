@@ -8,7 +8,7 @@
 
   - **(b)** the bonds shall be transferable in the manner provided by the rules:
 
-  - **(c)** for the purposes of the Companies Act 1993 and the Financial Markets Conduct Act 2013 the bonds shall be deemed to be ordinary shares, and the holder of any bonds shall be deemed to be a shareholder:
+  - **(c)** for the purposes of the Companies Act 1993 and the Financial Markets Conduct Act 2013 the bonds shall be deemed to be ordinary shares, and the holder of any bonds shall be deemed to be a shareholder:
 
   - **(d)** for the purposes of the Income Tax Act 2007—
 
