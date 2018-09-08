@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): section 86
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17

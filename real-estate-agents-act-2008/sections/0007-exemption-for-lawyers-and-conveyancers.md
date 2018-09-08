@@ -24,7 +24,7 @@
 
     - **(iii)** as a conveyancing practitioner within the meaning of the Lawyers and Conveyancers Act 2006; or
 
-    - **(iv)** as a person acting under the supervision of a conveyancing practitioner within the meaning of the Lawyer and Conveyancers Act 2006; or
+    - **(iv)** as a person acting under the supervision of a conveyancing practitioner within the meaning of the Lawyers and Conveyancers Act 2006; or
 
     - **(v)** as an incorporated firm within the meaning of the Lawyers and Conveyancers Act 2006; and
 
