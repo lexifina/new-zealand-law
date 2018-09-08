@@ -10,7 +10,7 @@
 
 - **(2)** An automated system must, in response to a defendant contacting it as required by a notice given under section 30T(1)﻿(c) and subsection (1), give the defendant a spoken or written response notice specifying whether the defendant is required to undergo testing.
 
-- **(3)** A notice given by an authorised person under subsection (1)﻿(c), or a response notice that is given by an automated system under subsection (2) and that requires a defendant to undergo testing, must specify the name and location of a testing facility to which the defendant is required to report to undergo testing, and the time or times when the defendant is required to report, under section 30V.
+- **(3)** A notice given by an authorised person under subsection (1)﻿(c), or a response notice that is given by an automated system under subsection (2) and that requires a defendant to undergo testing, must specify the name and location of a testing facility to which the defendant is required to report to undergo testing, and the time or times when the defendant is required to report, under section 30V.
 
 ## History
 

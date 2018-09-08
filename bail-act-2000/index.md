@@ -117,6 +117,7 @@
 - [Section 37: Issue of warrant to arrest defendant absconding or breaching bail condition or who fails to answer bail](sections/0037-issue-of-warrant-to-arrest-defendant-absconding-or-breaching-bail-cond.md)
 - [Section 38: Failure to answer bail](sections/0038-failure-to-answer-bail.md)
 - [Section 39: Non-performance of condition of bail may be certified and recorded](sections/0039-non-performance-of-condition-of-bail-may-be-certified-and-recorded.md)
+- [Section 39A: Court must order bail money to be paid to the Crown unless justice, etc, requires money to be returned to surety](sections/0039a-court-must-order-bail-money-to-be-paid-to-the-crown-unless-justice-etc.md)
 
 #### Subpart Subpart 2: Bail on deferment of sentence
 

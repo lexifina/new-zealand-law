@@ -16,7 +16,7 @@
 
     - **(v)** to contact a specified automated system when required to do so under section 30T(1)﻿(c); or
 
-    - **(vi)** to report, at any time or times when required to do so under section 30V(5), to a specified testing facility to undergo testing; or
+    - **(vi)** to report, at any time or times when required to do so under section 30V(5), to a specified testing facility to undergo testing; or
 
     - **(vii)** to undergo a testing procedure when required to do so under sections 30T(1)﻿(c) and 30V; or
 

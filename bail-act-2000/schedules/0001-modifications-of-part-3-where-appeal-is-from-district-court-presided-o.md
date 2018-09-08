@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under s 40(3)*
+*Made under s 40(3)*
 
 ## History
 
