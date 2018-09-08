@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): section 55
+
 Statutes Repeal Act 2017 (2017 No 23): section 3(2)
 
 Statutes Amendment Act 2016 (2016 No 104):
@@ -132,7 +134,7 @@ Fisheries Amendment Act (No 2) 2004
 
 Fisheries Amendment Act 2004
 
-Fisheries (Sixth Schedule) Order 2004
+Fisheries (Schedule 6) Order 2004
 
 Gambling Act 2003 (2003 No 51): section 374
 
@@ -176,7 +178,7 @@ Hauraki Gulf Marine Park Act 2000 (2000 No 1): section 12
 
 Fisheries Act 1996 Commencement Order 1999
 
-Fisheries Act 1996 Amendment Act (No 2) 1999
+Fisheries Act 1996 Amendment (No 2) 1999
 
 Fisheries Act 1996 Amendment Act 1999
 
@@ -192,7 +194,7 @@ District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Fisheries (Remedial Issues) Amendment Act 1998
 
-Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998
+Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998
 
 Fisheries Act Commencement Order (No 2) 1997
 
