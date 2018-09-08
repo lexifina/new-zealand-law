@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 84(2): amended, on 1 June 2010, by section 16(1) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 84(3): substituted, on 1 June 2010, by section 16(2) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 84(3A): inserted, on 1 June 2010, by section 16(2) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 84(5)﻿(ab): inserted, on 1 June 2010, by section 16(3) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 84(2): amended, on 1 June 2010, by section 16(1) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 84(3): substituted, on 1 June 2010, by section 16(2) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 84(3A): inserted, on 1 June 2010, by section 16(2) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 84(5)﻿(ab): inserted, on 1 June 2010, by section 16(3) of the Sentencing and Parole Reform Act 2010 (2010 No 33).

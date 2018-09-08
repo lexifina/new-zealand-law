@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 86(1A): inserted, on 1 June 2010, by section 17(1) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 86(1A): inserted, on 1 June 2010, by section 17(1) of the Sentencing and Parole Reform Act 2010 (2010 No 33).

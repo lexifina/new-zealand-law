@@ -54,7 +54,7 @@
 
   - **(a)** section 172(1) (murder):
 
-  - **(b)** section 173 (attempt to murder):
+  - **(b)** section 173(attempt to murder):
 
   - **(c)** section 174 (counselling or attempting to procure murder):
 

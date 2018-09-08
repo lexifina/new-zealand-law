@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 20(5): added, on 1 June 2010, by section 15 of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 20(6): added, on 1 June 2010, by section 15 of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 20(7): added, on 1 June 2010, by section 15 of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 20(8): added, on 1 June 2010, by section 15 of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 20(5): added, on 1 June 2010, by section 15 of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 20(6): added, on 1 June 2010, by section 15 of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 20(7): added, on 1 June 2010, by section 15 of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 20(8): added, on 1 June 2010, by section 15 of the Sentencing and Parole Reform Act 2010 (2010 No 33).

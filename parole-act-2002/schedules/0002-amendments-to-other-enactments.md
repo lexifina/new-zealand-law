@@ -1,6 +1,6 @@
 # Schedule 2: Amendments to other enactments
 
-*Made under s 125*
+*Made under s 125*
 
 ### Armed Forces Discipline Act 1971 (1971 No 53)
 

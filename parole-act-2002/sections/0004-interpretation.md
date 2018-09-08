@@ -60,6 +60,8 @@
 
   **interim recall order** means an interim recall order made under section 62
 
+  **interim supervision order** means an order made under section 107FA
+
   **key date**, in relation to a sentence of imprisonment, means the start date, sentence expiry date, and release date of the sentence
 
   **long-term sentence** means a sentence of imprisonment that is—
@@ -164,6 +166,7 @@
 - Section 4(1) *extended supervision order*: inserted, on 7 July 2004, by section 3 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 4(1) *home detention*: repealed, on 1 October 2007, by section 4(4) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) *intensive monitoring condition*: inserted, on 12 December 2014, by section 4 of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 4(1) *interim supervision order*: inserted, on 8 September 2018, by section 68 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 4(1) *medical laboratory technologist*: inserted, on 15 May 2017, by section 4 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) *medical officer*: inserted, on 15 May 2017, by section 4 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) *medical practitioner*: inserted, on 15 May 2017, by section 4 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).

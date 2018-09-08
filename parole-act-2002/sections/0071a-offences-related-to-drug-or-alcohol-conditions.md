@@ -14,7 +14,7 @@
 
     - **(v)** to contact a specified automated system when required to do so under section 16B(2)﻿(c); or
 
-    - **(vi)** to report, at any time or times when required to do so under section 16D(5), to a specified testing facility to undergo testing; or
+    - **(vi)** to report, at any time or times when required to do so under section 16D(5), to a specified testing facility to undergo testing; or
 
     - **(vii)** to undergo a testing procedure when required to do so under sections 16B(2)﻿(c) and 16D; or
 
