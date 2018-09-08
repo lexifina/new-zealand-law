@@ -1,6 +1,6 @@
 # Section 110: Salaries and allowances
 
-- **(1)** There must be paid to coroners (including the chief coroner and any relief coroners), out of public money, without further authority than this section,—
+- **(1)** There must be paid to coroners (including the chief coroner, the deputy chief coroner, and any relief coroners), out of public money, without further authority than this section,—
 
   - **(a)** salaries at the rates from time to time determined by the Remuneration Authority; and
 
@@ -14,10 +14,15 @@
 
 - **(4)** If the chief coroner ceases to hold that office but continues to hold office as a coroner, his or her salary and allowances may be reduced by the amount of any salary or allowances he or she received solely because of being the chief coroner.
 
-- **(5)** For the purposes of subsection (2), the payment of salary and allowances on a pro-rata basis under subsection (3) or the payment of reduced salary and allowances under subsection (4) is not a diminution in salary.
+- **(4A)** If the deputy chief coroner ceases to hold that office but continues to hold office as a coroner, his or her salary and allowances may be reduced by the amount of any salary or allowances he or she received solely because of being the deputy chief coroner.
+
+- **(5)** For the purposes of subsection (2), the payment of salary and allowances on a pro-rata basis under subsection (3) or the payment of reduced salary and allowances under subsection (4) or (4A) is not a diminution in salary.
 
 - **(6)** Nothing in this section applies to a person who (under section 22(a) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge.
 
 ## History
 
+- Section 110(1): amended, on 8 September 2018, by section 28(1) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 110(4A): inserted, on 8 September 2018, by section 28(2) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 110(5): amended, on 8 September 2018, by section 28(3) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 110(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

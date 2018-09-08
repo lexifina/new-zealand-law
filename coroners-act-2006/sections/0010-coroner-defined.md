@@ -4,6 +4,8 @@
 
   - **(a)** the chief coroner; and
 
+  - **(ab)** the deputy chief coroner; and
+
   - **(b)** a person who (under section 22(a) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge; and
 
   - **(c)** a relief coroner.
@@ -11,6 +13,8 @@
 - **(2)** In the following sections, *coroner* does not include the chief coroner:
 
   - **(a)** section 105(2) (appointment of chief coroner):
+
+  - **(ab)** section 105A(1) (deputy chief coroner):
 
   - **(b)** section 106 (acting chief coroner):
 
@@ -44,7 +48,9 @@
 
 ## History
 
+- Section 10(1)﻿(ab): inserted, on 8 September 2018, by section 27(1) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 10(1)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 10(2)﻿(ab): inserted, on 8 September 2018, by section 27(2) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 10(2)﻿(c): repealed, on 21 July 2016, by section 8 of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 10(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(4)﻿(c): repealed, on 21 July 2016, by section 8 of the Coroners Amendment Act 2016 (2016 No 29).
