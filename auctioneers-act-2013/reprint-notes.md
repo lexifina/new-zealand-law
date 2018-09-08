@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): section 87(2)
+
 District Court Act 2016 (2016 No 49): section 261

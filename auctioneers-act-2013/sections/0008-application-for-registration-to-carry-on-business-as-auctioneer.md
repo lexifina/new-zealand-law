@@ -6,6 +6,6 @@
 
   - **(a)** be in the form (if any) prescribed by the Registrar; and
 
-  - **(b)** include the information and material specified in section 9; and
+  - **(b)** include the information and material specified in section 9; and
 
   - **(c)** include the prescribed fee (if any).
