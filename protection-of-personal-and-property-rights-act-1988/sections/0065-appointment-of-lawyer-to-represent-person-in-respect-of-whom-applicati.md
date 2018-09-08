@@ -22,7 +22,7 @@
 
   - **(b)** are payable out of public money appropriated by Parliament for the purpose.
 
-- **(6)** An invoice rendered by a lawyer appointed under this section for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+- **(6)** An invoice for fees and expenses submitted for payment by a lawyer appointed under this section must be given to a Registrar of the court, and the Registrar processing the invoice may decide to adjust the amount of the invoice.
 
 - **(7)** If the lawyer is dissatisfied with the decision of the Registrar as to the amount of the invoice, the lawyer may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
 
@@ -41,6 +41,6 @@
 - Section 65(5): substituted, on 1 July 1994, by section 7 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 65(5): amended, on 31 March 2014, by section 4(4) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(5)﻿(b): substituted, on 3 June 1998, by section 2 of the Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58).
-- Section 65(6): replaced, on 31 March 2014, by section 4(5) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 65(6): replaced, on 8 September 2018, by section 78 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 65(7): amended, on 31 March 2014, by section 4(2) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(7): amended, on 31 March 2014, by section 4(6) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
