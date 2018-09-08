@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27):
+Part 1
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b), (c)
@@ -49,8 +52,8 @@ Local Government Act 2002 (2002 No 84): section 262
 
 District Courts Amendment Act 2002 (2002 No 63): section 4
 
-Animal Welfare Amendment Act 2002 (2002 No 53)
+Animal Welfare Amendment Act 2002
 
-Animal Welfare Amendment Act 2001 (2001 No 52)
+Animal Welfare Amendment Act 2001
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
