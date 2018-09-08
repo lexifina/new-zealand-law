@@ -8,7 +8,7 @@
 
     - **(ii)** a fine of up to $300,000; and
 
-  - **(b)** in the case of a body corporate, a fine of up to $5 million.
+  - **(b)** in the case of a body corporate or partnership, a fine of up to $5 million.
 
 - **(2)** A person who commits an offence under either of sections 102 and 103 is liable, on conviction, to,—
 
@@ -18,4 +18,9 @@
 
     - **(ii)** a fine of up to $10,000; and
 
-  - **(b)** in the case of a body corporate, a fine of up to $50,000.
+  - **(b)** in the case of a body corporate or partnership, a fine of up to $50,000.
+
+## History
+
+- Section 105(1)﻿(b): amended, on 8 September 2018, by section 9(1) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 105(2)﻿(b): amended, on 8 September 2018, by section 9(2) of the Statutes Amendment Act 2018 (2018 No 27).

@@ -6,13 +6,13 @@
 
   - **(a)** in the case of an individual, $100,000; and
 
-  - **(b)** in the case of a body corporate, $1 million.
+  - **(b)** in the case of a body corporate or partnership, $1 million.
 
 - **(3)** For a civil liability act specified in section 78(a), (da), (e), or (f), the maximum amount of a pecuniary penalty under this Act is,—
 
   - **(a)** in the case of an individual, $200,000; and
 
-  - **(b)** in the case of a body corporate, $2 million.
+  - **(b)** in the case of a body corporate or partnership, $2 million.
 
 - **(4)** In determining an appropriate pecuniary penalty, the court must have regard to all relevant matters, including—
 
@@ -26,4 +26,6 @@
 
 ## History
 
+- Section 90(2)﻿(b): amended, on 8 September 2018, by section 7(1) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 90(3): amended, on 1 July 2017, by section 12 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 90(3)﻿(b): amended, on 8 September 2018, by section 7(2) of the Statutes Amendment Act 2018 (2018 No 27).

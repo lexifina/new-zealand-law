@@ -11,3 +11,13 @@
 - **(3)** In the case of a reporting entity that does not have employees, the reporting entity must appoint a person to act as its AML/CFT compliance officer.
 
 - **(4)** The AML/CFT compliance officer must report to a senior manager of the reporting entity.
+
+- **(5)** Despite subsections (2) to (4), if a reporting entity is a partnership,—
+
+  - **(a)** the partnership may designate one of the partners as an AML/CFT compliance officer to administer and maintain its AML/CFT programme, irrespective of whether the partnership has or does not have employees; and
+
+  - **(b)** the partner so designated must report to another partner designated for the purpose of receiving those reports by the partnership.
+
+## History
+
+- Section 56(5): inserted, on 8 September 2018, by section 6 of the Statutes Amendment Act 2018 (2018 No 27).

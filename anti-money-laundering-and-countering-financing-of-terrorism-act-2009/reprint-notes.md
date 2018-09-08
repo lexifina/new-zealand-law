@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27):
+Part 2
+
 Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017
 
 Intelligence and Security Act 2017 (2017 No 10): section 335
