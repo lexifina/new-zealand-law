@@ -612,7 +612,7 @@
 - [Section 93A: Audit](sections/0093a-audit.md)
 - [Section 93B: Annual report](sections/0093b-annual-report.md)
 - [Section 94: Actuarial examinations of Fund](sections/0094-actuarial-examinations-of-fund.md)
-- [Section 95: Annual subsidies up to 1 July 1991 from Government and from funds or accounts out of which contributors' salaries are paid](sections/0095-annual-subsidies-up-to-1-july-1991-from-government-and-from-funds-or-a.md)
+- [Section 95: Annual subsidies from Government and from funds or accounts out of which contributors' salaries are paid](sections/0095-annual-subsidies-from-government-and-from-funds-or-accounts-out-of-whi.md)
 - [Section 95AA: Authority to incur certain expenses](sections/0095aa-authority-to-incur-certain-expenses.md)
 - [Section 95A: Timing of transfer of employee contributions to Fund](sections/0095a-timing-of-transfer-of-employee-contributions-to-fund.md)
 - [Section 95B: Interest payable on overdue amounts](sections/0095b-interest-payable-on-overdue-amounts.md)

@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27):
+Part 17
+
 Education (Update) Amendment Act 2017 (2017 No 20): section 161(2)
 
 District Court Act 2016 (2016 No 49): section 261
@@ -47,9 +50,9 @@ Government Superannuation Fund Amendment Act 2009
 
 Policing Act 2008 (2008 No 72): section 130(1)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
-Government Superannuation Fund Amendment Act (No 2) 2005
+Government Superannuation Fund Amendment Act (No 2) 2005
 
 Government Superannuation Fund Amendment Act 2005
 
@@ -61,7 +64,7 @@ Corrections Act 2004 (2004 No 50): section 206
 
 Judicature Amendment Act 2004 (2004 No 45): section 6(2), (3)
 
-Government Superannuation Fund Amendment Act (No 2) 2003
+Government Superannuation Fund Amendment Act (No 2) 2003
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
@@ -99,7 +102,7 @@ Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
 
 Public Finance Amendment Act 1992 (1992 No 142): section 42
 
-Government Superannuation Fund Amendment Act (No 2) 1992
+Government Superannuation Fund Amendment Act (No 2) 1992
 
 Crown Research Institutes Act 1992 (1992 No 47): section 46(1)
 
@@ -109,7 +112,7 @@ Government Superannuation Fund Amendment Act (No 2) 1991 (1991 No 59)
 
 National Provident Fund Restructuring Act 1990 (1990 No 126): section 80
 
-Government Superannuation Fund Amendment Act (No 2) 1990
+Government Superannuation Fund Amendment Act (No 2) 1990
 
 Education Amendment Act 1990 (1990 No 60): section 50(1)
 
@@ -133,7 +136,7 @@ Government Superannuation Fund Amendment Act 1986
 
 Constitution Act 1986 (1986 No 114): section 29(2)
 
-Government Superannuation Fund Amendment Act (No 2) 1985
+Government Superannuation Fund Amendment Act (No 2) 1985
 
 Government Superannuation Fund Amendment Act 1985
 

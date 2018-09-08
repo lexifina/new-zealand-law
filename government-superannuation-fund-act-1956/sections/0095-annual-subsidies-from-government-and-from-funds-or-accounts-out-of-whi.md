@@ -1,4 +1,4 @@
-# Section 95: Annual subsidies up to 1 July 1991 from Government and from funds or accounts out of which contributors' salaries are paid
+# Section 95: Annual subsidies from Government and from funds or accounts out of which contributors' salaries are paid
 
 - **(1)** During each financial year the Minister of Finance shall pay into the Fund out of public money, without further appropriation than this Act, the amount by which the amounts of the benefits estimated to be payable out of the Fund during that year in respect of contributors who are—
 
@@ -25,6 +25,7 @@
 ## History
 
 - Section 95: replaced, on 1 August 1990, by section 11(1) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
+- Section 95 heading: amended, on 8 September 2018, by section 57 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 95(1): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 95(1)﻿(a): amended, on 21 December 1992, by section 42 of the Public Finance Amendment Act 1992 (1992 No 142).
 - Section 95(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
