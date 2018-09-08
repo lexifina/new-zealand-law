@@ -22,7 +22,7 @@
 
   the Director-General may approve the place as a transitional facility for the purpose specified in the approval.
 
-- **(3A)** The Director-General may approve the place as a transitional facility on conditions that the Director-General considers necessary or desirable.
+- **(3A)** The Director-General may approve the place as a transitional facility or a containment facility on conditions that the Director-General considers necessary or desirable.
 
 - **(3B)** The Director-General may amend conditions in an approval, remove conditions from an approval, or add conditions to an approval when he or she considers it necessary or desirable to do so.
 
@@ -53,5 +53,6 @@
 - Section 39(3): amended, on 29 July 1998, by section 131(1)﻿(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39(3): amended, on 29 July 1998, by section 131(1)﻿(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39(3A): inserted, on 18 September 2012, by section 33(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 39(3A): amended, on 8 September 2018, by section 17 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 39(3B): inserted, on 18 September 2012, by section 33(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(7): amended, on 18 September 2012, by section 33(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).

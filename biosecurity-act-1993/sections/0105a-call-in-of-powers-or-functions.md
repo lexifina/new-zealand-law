@@ -1,6 +1,6 @@
 # Section 105A: Call in of powers or functions
 
-- **(1)** This section applies to the powers or functions in sections 19(2)﻿(a), 26, 32, 33, 43, 122, 125, and 130 that an inspector or authorised person may exercise or carry out.
+- **(1)** This section applies to the powers or functions in sections 19(2)﻿(a), 25, 26, 27A, 32, 33, 43, 122, 125, and 130 that an inspector or authorised person may exercise or carry out.
 
 - **(2)** A chief technical officer may decide that the power must be exercised or the function carried out by the chief technical officer instead of by the inspector or authorised person.
 
@@ -51,3 +51,4 @@
 ## History
 
 - Section 105A: inserted, on 18 September 2012, by section 41 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 105A(1): amended, on 8 September 2018, by section 18 of the Statutes Amendment Act 2018 (2018 No 27).

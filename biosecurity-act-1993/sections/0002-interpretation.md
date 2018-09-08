@@ -362,13 +362,19 @@
 
   **unauthorised goods** means any goods that are—
 
-  - **(a)** uncleared goods in a place that is not a transitional facility or a biosecurity control area (other than goods that, in accordance with the authority of an inspector, are—
+  - **(a)** uncleared goods in a place that is not a transitional facility, biosecurity control area, or containment facility (other than goods that, in accordance with the authority of an inspector, are—
 
-    - **(i)** proceeding from a transitional facility or a biosecurity control area to a transitional facility, biosecurity control area, or a containment facility; or
+    - **(i)** proceeding from a transitional facility, biosecurity control area, or containment facility to a transitional facility, biosecurity control area, or containment facility; or
 
     - **(ii)** being exported from New Zealand); or
 
-  - **(b)** uncleared goods that are in a transitional facility or a biosecurity control area to which those goods proceeded, other than in accordance with the authority of an inspector, from some other transitional facility, or biosecurity control area, and have not later received the authority of an inspector to remain there; or
+  - **(b)** uncleared goods that—
+
+    - **(i)** are in a transitional facility, biosecurity control area, or containment facility; and
+
+    - **(ii)** have proceeded there, other than in accordance with the authority of an inspector, from a transitional facility, biosecurity control area, or containment facility; and
+
+    - **(iii)** have not received the authority of an inspector to remain there; or
 
   - **(c)** goods which have been given a biosecurity clearance by an inspector following receipt by that inspector of false, incomplete, or misleading information concerning the goods; or
 
@@ -512,6 +518,8 @@
 - Section 2(1) *transitional facility*: replaced, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *treatment*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *unauthorised goods*: replaced, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *unauthorised goods* paragraph (a): replaced, on 8 September 2018, by section 12 of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 2(1) *unauthorised goods* paragraph (b): replaced, on 8 September 2018, by section 12 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 2(1) *unauthorised goods* paragraph (ca): inserted, on 18 September 2012, by section 4(15) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *unauthorised goods* paragraph (cb): inserted, on 18 September 2012, by section 4(15) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *unauthorised goods* paragraph (cc): inserted, on 18 September 2012, by section 4(15) of the Biosecurity Law Reform Act 2012 (2012 No 73).

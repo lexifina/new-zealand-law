@@ -28,6 +28,13 @@
 
 - **(9)** Where a decision under this section is made by a person acting under the delegated authority of the Director-General, the port operator is entitled to have the decision reviewed by the Director-General.
 
+- **(10)** The Director-General—
+
+  - **(a)** may, for the purpose of subsection (1), approve standards relating to the operation of arrangements, facilities, and systems at a port to be approved as a place of first arrival; and
+
+  - **(b)** must, before approving the standard, consult the persons that the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard.
+
 ## History
 
 - Section 37: replaced, on 26 November 1997, by section 19 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 37(10): inserted, on 8 September 2018, by section 16 of the Statutes Amendment Act 2018 (2018 No 27).
