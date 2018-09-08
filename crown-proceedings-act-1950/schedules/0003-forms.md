@@ -38,28 +38,13 @@ Dated at: [*place, date*]Signature:(Registrar)
 
 *Made under s 21(2)*
 
-This is to certify to the Attorney-General that, at the [*specify*] this day held at [*place*] the recognisances hereunto annexed were forfeited, and were there and then caused to be estreated.
-
-Given under my hand:Date:Signature:(Judge, District Court Judge, Justice, *or* Community Magistrate)
-
-> Schedule 3 form 3: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
-
-> Schedule 3 form 3: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+> Schedule 3 form 3: repealed, on 8 September 2018, by section 38 of the Statutes Amendment Act 2018 (2018 No 27).
 
 ## 4: Judgment in respect of recognisance
 
 *Made under s 21(3)*
 
-In the High Court of New Zealand at [*place*].
-
-Be it remembered that the Attorney- (*or* Solicitor-) General has informed the court that at the [*specify*] held at [*place*] on [*date*], before [*specify*], the recognisance of one [*specify*], by which he or she acknowledged to owe to the Crown the sum of $[*amount*], was forfeited and estreated as by the said recognisance and the certificate of the said [*specify*] now filed of record appears.
-Therefore, on [*date*], it is adjudged by the court here that the Crown do recover against the said [*name*] the said sum of $[*amount*], and also the sum of $[*amount*] for costs, making together the sum of $[*amount*].
-
-Dated at: [*place, date*]Signature:(Registrar)
-
-> Schedule 3 form 4: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-
-> Schedule 3 form 4: amended, on 1 April 1973, by section 18(3) of the Judicature Amendment Act 1972 (1972 No 130).
+> Schedule 3 form 4: repealed, on 8 September 2018, by section 38 of the Statutes Amendment Act 2018 (2018 No 27).
 
 ## 5: Certificate of judgment, etc
 

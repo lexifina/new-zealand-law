@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27):
+Part 9
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): section 11
@@ -51,9 +54,7 @@ Trade Marks Act 2002 (2002 No 49): section 201
 
 Public Trust Act 2001 (2001 No 100): section 170(1)
 
-Public Audit Act 2001 (2001 No 10): section 52
-
-District Courts Amendment Act 1998 (1998 No 76): section 7
+District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
 

@@ -33,9 +33,9 @@
 *Judgments for fines and on recognisances*
 
 - [Section 20: Recovery of fines imposed otherwise than by judgment or conviction](sections/0020-recovery-of-fines-imposed-otherwise-than-by-judgment-or-conviction.md)
-- [Section 21: Recovery of debts due upon recognisance](sections/0021-recovery-of-debts-due-upon-recognisance.md)
+- [Section 21: Recovery of debts due upon recognisance](sections/0021-recovery-of-debts-due-upon-recognisance.md) *(repealed)*
 - [Section 22: Barristers or solicitors may be appointed to act for Attorney-General in each district](sections/0022-barristers-or-solicitors-may-be-appointed-to-act-for-attorney-general.md)
-- [Section 23: Judgments for fines and on recognisances may be vacated by High Court](sections/0023-judgments-for-fines-and-on-recognisances-may-be-vacated-by-high-court.md)
+- [Section 23: Judgments for fines may be vacated by High Court](sections/0023-judgments-for-fines-may-be-vacated-by-high-court.md)
 
 ### Part 3: Execution
 
@@ -54,7 +54,7 @@
 
 *Supplemental*
 
-- [Section 30: Rules of court](sections/0030-rules-of-court.md)
+- [Section 30: Rules about the Crown’s participation in civil proceedings, etc](sections/0030-rules-about-the-crowns-participation-in-civil-proceedings-etc.md)
 - [Section 31: General rules to apply in the absence of special rules](sections/0031-general-rules-to-apply-in-the-absence-of-special-rules.md)
 - [Section 32: Crown proceedings in the Cook Islands](sections/0032-crown-proceedings-in-the-cook-islands.md)
 - [Section 33: Crown proceedings in Western Samoa](sections/0033-crown-proceedings-in-western-samoa.md) *(repealed)*

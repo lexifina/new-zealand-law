@@ -6,10 +6,11 @@
 
   provided that, if the order provides for the payment of money, the court by which the order is made or any court to which an appeal against the order lies may direct that, pending an appeal or otherwise, payment of the money so payable, or any part thereof, shall be suspended, and (if the certificate has not been issued) may order any such directions to be inserted therein.
 
-- **(3)** On receipt of any such certificate the Governor-General, without further appropriation than this section, may cause to be paid to the person therein named the amount payable by the Crown under the order, together with any costs allowed him or her by the court and the interest, if any, lawfully due thereon, and may also perform or give effect to the terms of the order so far as it is to be satisfied by the Crown.
+- **(3)** On receipt of any such certificate the Governor-General may cause to be paid to the person therein named the amount payable by the Crown under the order, together with any costs allowed him or her by the court and the interest, if any, lawfully due thereon, and may also perform or give effect to the terms of the order so far as it is to be satisfied by the Crown.
 
-- **(4)** The Minister of Finance shall, forthwith after the end of each financial year, cause to be prepared, in such form as he or she approves or directs, a statement showing all amounts paid under this section without appropriation other than this section; and shall, as soon as practicable, cause the statement (duly audited by the Auditor-General) to be laid before Parliament.
+- **(4)** A department that has paid money under this section must include in its annual financial statements a statement showing the total of all amounts paid under this section in the relevant financial year.
 
 ## History
 
-- Section 24(4): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
+- Section 24(3): amended, on 8 September 2018, by section 36(1) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24(4): replaced, on 8 September 2018, by section 36(2) of the Statutes Amendment Act 2018 (2018 No 27).
