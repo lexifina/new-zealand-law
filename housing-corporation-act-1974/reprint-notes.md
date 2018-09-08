@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): section 59
+
 Housing Corporation (Social Housing Reform) Amendment Act 2016
 
 Housing Corporation (Social Housing Reform) Amendment Act 2015

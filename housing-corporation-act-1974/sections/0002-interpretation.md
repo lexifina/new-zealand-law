@@ -34,8 +34,6 @@ In this Act, unless the context otherwise requires,—
 
 **solicitor** means a person who is duly enrolled as a barrister and solicitor under or by virtue of the Lawyers and Conveyancers Act 2006 and who holds a current practising certificate as a barrister and solicitor under that Act
 
-**State Services Commissioner** means the State Services Commissioner appointed under section 3 of the State Sector Act 1988
-
 **statement of intent** means a statement of intent under section 139 of the Crown Entities Act 2004
 
 **statement of performance expectations** means a statement of performance expectations under section 149C of the Crown Entities Act 2004
@@ -66,7 +64,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *property*: amended, on 8 August 1991, by section 2(2) of the Housing Corporation Amendment Act 1991 (1991 No 91).
 - Section 2 *security*: inserted, on 8 August 1991, by section 2(3) of the Housing Corporation Amendment Act 1991 (1991 No 91).
 - Section 2 *solicitor*: replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 2 *State Services Commissioner*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *State Services Commissioner*: repealed, on 8 September 2018, by section 59 of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 2 *statement of intent*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 *statement of intent*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 *statement of performance expectations*: inserted, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
