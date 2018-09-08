@@ -4,7 +4,7 @@ The outcomes mentioned in section 34(2)﻿(b) are as follows:
 
 - **(a)** the person admits to, and completes a programme of diversion (being a programme conducted by the Police) for, the offence for which the particulars were taken:
 
-- **(b)** the person is convicted of the offence for which the particulars were taken (for example, by virtue of the District Court or the High Court entering a conviction, or the Youth Court entering a conviction and making an order under section 283(o) of the Oranga Tamariki Act 1989):
+- **(b)** the person is convicted of the offence for which the particulars were taken (for example, by virtue of the District Court or the High Court entering a conviction, or the Youth Court entering a conviction and making an order under section 283(o) of the Oranga Tamariki Act 1989):
 
 - **(c)** the Youth Court makes an order under any of paragraphs (a) to (n) of section 283 of the Oranga Tamariki Act 1989 in respect of the person and the offence for which the particulars were taken:
 

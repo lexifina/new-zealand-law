@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27):
+Part 24
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Policing (Cost Recovery) Amendment Act 2016
@@ -41,7 +44,7 @@ Search and Surveillance Act 2012 (2012 No 24): section 336
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Summary Proceedings Amendment Act 2011 (2011 No 32): section 26
+Summary Proceedings Amendment Act 2011 (2011 No 32): section 26
 
 Policing (Storage of Youth Identifying Particulars) Amendment Act 2011
 

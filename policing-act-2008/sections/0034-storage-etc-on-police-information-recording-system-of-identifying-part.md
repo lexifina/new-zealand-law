@@ -6,13 +6,13 @@
 
   - **(a)** a decision is made not to commence criminal prosecution proceedings against the person in respect of the offence for which the particulars were taken; or
 
-  - **(b)** criminal prosecution proceedings that are commenced against the person in respect of the offence for which the particulars were taken are completed with an outcome (for example, an acquittal) that is not an outcome (specified in section 34A) that authorises continued storage.
+  - **(b)** criminal prosecution proceedings that are commenced against the person in respect of the offence for which the particulars were taken are completed with an outcome (for example, an acquittal) that is not an outcome (specified in section 34A) that authorises continued storage.
 
 - **(3)** In this section and section 34A,—
 
   **criminal prosecution proceedings** against a person in respect of the offence for which particulars were taken, means proceedings—
 
-  - **(a)** commenced against the person in respect of that offence or offences including that offence under the Criminal Procedure Act 2011 (alone or, if the person is a child or a young person as defined in section 2(1) of the Oranga Tamariki Act 1989, in conjunction with that Act); and
+  - **(a)** commenced against the person in respect of that offence or offences including that offence under the Criminal Procedure Act 2011 (alone or, if the person is a child or a young person as defined in section 2(1) of the Oranga Tamariki Act 1989, in conjunction with that Act); and
 
   - **(b)** some or all of which (for example, any pre-trial proceedings) are heard or determined, at first instance, in the District Court, the High Court, or the Youth Court, or a combination of those courts
 
