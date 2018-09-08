@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27):
+Part 15
+
 Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017
 
 District Court Act 2016 (2016 No 49): section 261
@@ -55,7 +58,7 @@ Films, Videos, and Publications Classification Amendment Act 1999
 
 District Courts Amendment Act 1998 (1998 No 76): section 7
 
-Films, Videos, and Publications Classifications Amendment Act 1998
+Films, Videos, and Publications Classification Amendment Act 1998
 
 Crimes Amendment Act (No 2) 1997 (1997 No 93): section 25
 
