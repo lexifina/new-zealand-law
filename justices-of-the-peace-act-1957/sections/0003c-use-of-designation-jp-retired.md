@@ -16,6 +16,8 @@
 
   - **(d)** retired or resigned to avoid being removed or suspended from office, or otherwise disciplined.
 
+- **(2A)** Despite subsection (2)﻿(a), the Secretary may, by notice in the *Gazette*, authorise a former Justice who retired or resigned before, on, or after the commencement of this subsection to use the designation JP (retired) if the Secretary thinks it appropriate in the circumstances.
+
 - **(3)** No former Justice may use the designation JP (retired) unless the Secretary has published in the *Gazette* a notice authorising him or her to do so.
 
 - **(4)** No person may use the designation JP (retired) or a similar designation unless he or she is a former Justice.
@@ -25,3 +27,4 @@
 ## History
 
 - Section 3C: inserted, on 15 April 2007, by section 4 of the Justices of the Peace Amendment Act 2007 (2007 No 14).
+- Section 3C(2A): inserted, on 8 September 2018, by section 64 of the Statutes Amendment Act 2018 (2018 No 27).
