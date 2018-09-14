@@ -10,6 +10,8 @@ Heretaunga Tamatea Claims Settlement Act 2018, sections 15(4) and (5), 90, and 9
 
 Hineuru Claims Settlement Act 2016, section 15(4) and (5)
 
+Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018, section 15(4) and (5)
+
 Maraeroa A and B Blocks Claims Settlement Act 2012, section 14(4) and (5)
 
 Maungaharuru-Tangitū Hapū Claims Settlement Act 2014, section 14(4) and (5)
@@ -117,6 +119,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 14 September 2018, by section 16(2) of the Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018 (2018 No 28).
 
 > Schedule 3: amended, on 11 July 2018, by section 16(2) of the Ngāti Tamaoho Claims Settlement Act 2018 (2018 No 19).
 

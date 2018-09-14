@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018 (2018 No 28): section 16
+
 Ngāti Tamaoho Claims Settlement Act 2018 (2018 No 19): section 16
 
 Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18): section 16
