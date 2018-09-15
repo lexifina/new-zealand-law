@@ -1066,7 +1066,7 @@
 - [Section 544: Regulations for purposes of Part 4 (governance of financial products)](sections/0544-regulations-for-purposes-of-part-4-governance-of-financial-products.md)
 - [Section 545: Regulations for purposes of Part 5 (dealing in financial products on markets)](sections/0545-regulations-for-purposes-of-part-5-dealing-in-financial-products-on-ma.md)
 - [Section 546: Regulations for purposes of Part 6 (market services)](sections/0546-regulations-for-purposes-of-part-6-market-services.md)
-- [Section 547: Transitionals, savings, and orderly implementation of Act and related enactments](sections/0547-transitionals-savings-and-orderly-implementation-of-act-and-related-en.md)
+- [Section 547: Transitionals, savings, and orderly implementation of Act and related enactments](sections/0547-transitionals-savings-and-orderly-implementation-of-act-and-related-en.md) *(repealed)*
 - [Section 548: Other regulations](sections/0548-other-regulations.md)
 - [Section 549: Minister must consult FMA about regulations](sections/0549-minister-must-consult-fma-about-regulations.md)
 - [Section 550: Procedural requirements for regulations relating to exemptions, exclusions, and definitions](sections/0550-procedural-requirements-for-regulations-relating-to-exemptions-exclusi.md)

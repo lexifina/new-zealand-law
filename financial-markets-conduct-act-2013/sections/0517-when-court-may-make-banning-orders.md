@@ -16,7 +16,7 @@
 
     - **(iii)** if the entity has persistently contravened any of the Acts referred to in subparagraph (i) or (ii), persistently failed to take all reasonable steps to obtain compliance with those Acts; or
 
-  - **(e)** A has been convicted of a crime involving dishonesty as defined in section 2(1) of the Crimes Act 1961 (where A is, or has been, a financial markets participant); or
+  - **(e)** A has been convicted of a crime involving dishonesty as defined in section 2(1) of the Crimes Act 1961 (where A is, or has been, a financial markets participant); or
 
   - **(f)** A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in section 518 in connection with a contravention of any law relating to the offering or trading of financial products or the supply of financial services.
 
