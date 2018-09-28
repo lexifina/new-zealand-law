@@ -1,0 +1,88 @@
+# Schedule 4: Rates of benefits
+
+| 1For a single young person without dependent children |  | $179.44 a week subject to clause 11 |  |
+| --- | --- | --- | --- |
+| 2For a single young person who—is aged 16 to 17 years; andis living with or being financially supported by a parent or guardian; andhas a dependent child or children |  | $169.17 a week subject to clause 11 |  |
+| 3For any other single young person with a dependent child or children |  | $334.05 a week subject to clause 11 |  |
+| 4For a young person who is in a relationship and is without dependent children |  | $179.44 a week subject to clause 12 |  |
+| 5For a young person who is in a relationship and has a dependent child or children |  | (a) | $205.06 a week subject to clause 12 if the young person’s spouse or partner is not receiving a main benefit under this Act; or |
+|  | (b) | $192.25 a week subject to clause 12 if the young person’s spouse or partner is receiving a main benefit under this Act |  |
+| 6In this Part, **dependent child** (as defined in Schedule 2) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |  |  |
+
+| 7Maximum amount of in-hand allowance |  | $50 a week |
+| --- | --- | --- |
+
+| 8Education, training, or work-based learning incentive |  | $10 a week |
+| --- | --- | --- |
+| 9Budgeting incentive |  | $10 a week |
+| 10Parenting education incentive |  | $10 a week |
+
+| 11The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $217.22, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $267.22. |  |
+| --- | --- |
+| 12The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and the young person’s spouse or partner that exceeds $217.22, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $317.22. |  |
+| 13For the purposes of clause 11 or 12 and a rate of young parent payment, MSD may disregard up to $20 a week of the personal earnings of the young person used to meet the costs of childcare for any of the person’s dependent children (*see* clause 6). |  |
+
+*Made under ss 17, 21, 38, 55, 62, 89, 165–168, 206, 282, 341, 370, 423, 442, 452, 453, Schedules 1, 2*
+
+## Contents
+
+
+### Part 1: Jobseeker support
+
+- [Clause ](9999.md)
+
+### Part 2: Sole parent support
+
+- [Clause ](9999-part-0002.md)
+
+### Part 3: Supported living payment
+
+- [Clause ](9999-part-0003.md)
+
+### Part 4: Orphan’s benefit
+
+- [Clause ](9999-part-0004.md)
+
+### Part 5: Unsupported child’s benefit
+
+- [Clause ](9999-part-0005.md)
+
+### Part 6: Rates and component of youth payment and young parent payment, and criteria for incentive payments
+
+
+#### Subpart 1: Rates of youth payment and young parent payment
+
+
+#### Subpart 2: Component
+
+
+#### Subpart 3: Rates of incentive payments
+
+
+#### Subpart 4: Abatement rates and income limits
+
+- [Clause ](9999-part-0006.md)
+
+### Part 7: Accommodation supplement
+
+- [Clause ](9999-part-0007.md)
+
+### Part 8: Winter energy payment
+
+- [Clause ](9999-part-0008.md)
+
+### Part 9: Child disability allowance and disability allowance
+
+- [Clause ](9999-part-0009.md)
+
+### Part 10: Rates of generally abolished former widows' benefits under section 21 of Social Security Act 1964 as saved by clause 55 of Schedule 1 of this Act for reciprocity agreement applicants or recipients
+
+- [Clause ](9999-part-0010.md)
+
+### Part 11: Rates of generally abolished former DPB for solo parents under section 27B of Social Security Act 1964 as saved by clause 55 of Schedule 1 of this Act for reciprocity agreement applicants or recipients
+
+- [Clause ](9999-part-0011.md)
+
+### Part 12: Rates of benefits payable to long-term hospital patients
+
+- [Clause ](9999-part-0012.md)

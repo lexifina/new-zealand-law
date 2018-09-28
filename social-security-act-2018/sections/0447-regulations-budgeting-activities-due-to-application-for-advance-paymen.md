@@ -1,0 +1,9 @@
+# Section 447: Regulations: budgeting activities due to application for advance payment of instalments of benefit
+
+- **(1)** The Governor-General may, by Order in Council, make regulations for the purposes of section 348.
+
+- **(2)** Regulations made under subsection (1) may (without limitation) do either or both of the following:
+
+  - **(a)** define the kinds, and any terms and conditions, of budgeting activities that MSD may require a person to undertake under section 348:
+
+  - **(b)** prescribe the circumstances in which the power referred to in section 348 may be exercised.

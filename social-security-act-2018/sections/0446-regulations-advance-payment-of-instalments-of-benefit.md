@@ -1,0 +1,11 @@
+# Section 446: Regulations: advance payment of instalments of benefit
+
+- **(1)** The Governor-General may, by Order in Council, make regulations for the purposes of section 347.
+
+- **(2)** Regulations made under subsection (1) may (without limitation) specify the manner and form in which an application may be made under section 347 for advance payment of instalments of a benefit.
+
+- **(3)** The specified manner and form may differ depending on (without limitation) the number of times the beneficiary has applied for either or both:
+
+  - **(a)** advance payment under section 347 of instalments of a benefit:
+
+  - **(b)** special assistance under section 101.

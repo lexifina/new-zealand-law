@@ -1,0 +1,55 @@
+# Section 162: Obligations of young person granted youth support payment
+
+- **(1)** A young person who has been granted a youth support payment must do the following things:
+
+  - **(a)** be enrolled in and undertake to MSD’s satisfaction, or be available for, a full-time course of secondary instruction or tertiary education or approved training or work-based learning leading to—
+
+    - **(i)** NCEA level 2; or
+
+    - **(ii)** a qualification that in MSD’s opinion is equivalent to NCEA level 2; or
+
+    - **(iii)** a higher qualification:
+
+  - **(b)** as required by MSD, participate in and complete a budgeting programme approved by MSD for the purpose:
+
+  - **(c)** as required by MSD, attend and participate in any interview with an MSD employee or a person on behalf of MSD:
+
+  - **(d)** as required by a contracted service provider assigned to the person, attend and participate in any interview with that provider:
+
+  - **(e)** as required by MSD or a contracted service provider assigned to the person, report to MSD or the service provider on the person’s compliance with the obligations set out in paragraphs (a) to (d):
+
+  - **(f)** co-operate with MSD or a contracted service provider assigned to the person, in managing the spending of the young person’s youth payments or young parent payments:
+
+  - **(g)** attend and participate in regular discussions on budgeting with an MSD employee or a contracted service provider:
+
+  - **(h)** at budgeting discussions and otherwise as required by MSD, provide details of—
+
+    - **(i)** the young person’s accommodation costs, service costs, and other lawful debts and liabilities:
+
+    - **(ii)** how the young person has spent the young person’s youth support payments and, if applicable, young parent payments:
+
+  - **(i)** give to MSD or to a contracted service provider assigned to the young person (within 20 working days starting on the day after the date on which MSD informs the young person of the requirement) the following information:
+
+    - **(i)** details of the young person’s accommodation costs and service costs and other lawful debts and liabilities; and
+
+    - **(ii)** any other information reasonably required by MSD to effect money management under section 341.
+
+- **(2)** In this section,—
+
+  **accommodation costs**, in relation to any young person, has the same meaning as in section 65 except that, in relation to a person who is a boarder or lodger in any premises, it means 100% of the amount paid for board or lodging
+
+  **service costs** has the same meaning as in section 65.
+
+- **(3)** In this section and in sections 166 and 167,—
+
+  **approved training** means an employment-related training course approved by MSD
+
+  **full-time course** has the same meaning as in—
+
+  - **(a)** regulation 2(1) of the Student Allowances Regulations 1998; or
+
+  - **(b)** the corresponding provision of replacement regulations made under all or any of sections 303, 306, and 307 of the Education Act 1989.
+
+- **(4)** In this section and in sections 164 to 167 and 200, **work-based learning**, in relation to any person, means a course or programme undertaken (or to be undertaken), in the course of or by virtue of his or her employment, that comprises, or includes a component of, practical or on-the-job vocational learning (for example, an industry training programme or apprenticeship).
+
+- **(5)** A failure without good and sufficient reason to comply with obligations under this section is subject to sanctions, as provided in Part 5.
