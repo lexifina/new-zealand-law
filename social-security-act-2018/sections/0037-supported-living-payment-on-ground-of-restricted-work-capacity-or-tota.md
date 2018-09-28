@@ -1,6 +1,6 @@
 # Section 37: Supported living payment: on ground of restricted work capacity or total blindness: medical examination
 
-- **(1)** The section applies to a person (**P**) who is an applicant for, or who is receiving, a supported living payment on the ground of restricted work capacity or total blindness.
+- **(1)** This section applies to a person (**P**) who is an applicant for, or who is receiving, a supported living payment on the ground of restricted work capacity or total blindness.
 
 - **(2)** MSD may at any time require P to undergo an examination by a prescribed health practitioner.
 

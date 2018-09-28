@@ -524,7 +524,7 @@ In section YA 1, replace the definition of **income-tested benefit** with:
 
 - **(f)** emergency benefit
 
-In section YA 1, definition of **New Zealand superannuation**, paragraph (c)﻿(ii), replace sections 61DB, 61DC, 61DD, 61DE, 61EA, 61G, and 69C of the Social Security Act 1964 with sections 65 (accommodation supplement), 85 (disability allowance), 90 (funeral grants, *see also* regulations made under 427), and 96 (temporary additional support) of the Social Security Act 2018.
+In section YA 1, definition of **New Zealand superannuation**, paragraph (c)﻿(ii), replace sections 61DB, 61DC, 61DD, 61DE, 61EA, 61G, and 69C of the Social Security Act 1964 with sections 65 (accommodation supplement), 85 (disability allowance), 90 (funeral grants, *see also* regulations made under section 427), and 96 (temporary additional support) of the Social Security Act 2018.
 
 In section YA 1, definition of **portable New Zealand superannuation**, paragraph (c), replace section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 with section 380 (orders adopting reciprocity agreements) of the Social Security Act 2018.
 
@@ -1131,7 +1131,7 @@ After clause 2(4), insert:
 
 - **(6)** Despite subclause (5), a reference (however expressed) in either of the following to an orphan’s benefit under the Social Security Act 1964 in relation to New Zealand must on and after 26 November 2018 be read as a reference to an orphan’s benefit granted under section 43 of the Social Security Act 2018:
 
-  - **(a)** a provision of the agreement in the Schedule:
+  - **(a)** a provision of the agreement set out in the Schedule:
 
   - **(b)** a provision of a document related to the operation on or after 26 November 2018 of this order.
 

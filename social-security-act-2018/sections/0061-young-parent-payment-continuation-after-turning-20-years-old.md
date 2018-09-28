@@ -20,4 +20,4 @@
 
   - **(c)** jobseeker support; or
 
-  - **(d)** a supported living payment on ground of caring for another person.
+  - **(d)** a supported living payment on the ground of caring for another person.

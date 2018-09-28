@@ -320,7 +320,7 @@
 - [Section 173: Applicant for benefit, etc, to take reasonable steps to obtain overseas pension](sections/0173-applicant-for-benefit-etc-to-take-reasonable-steps-to-obtain-overseas.md)
 - [Section 174: MSD may give notice requiring person to take reasonable steps to obtain overseas pension](sections/0174-msd-may-give-notice-requiring-person-to-take-reasonable-steps-to-obtai.md)
 - [Section 175: MSD may give notice requiring person to take reasonable steps to obtain overseas pension for dependant](sections/0175-msd-may-give-notice-requiring-person-to-take-reasonable-steps-to-obtai.md)
-- [Section 176: Failure to comply with MSD’s notice given under section 178 or 179](sections/0176-failure-to-comply-with-msds-notice-given-under-section-178-or-179.md)
+- [Section 176: Failure to comply with MSD’s notice given under section 174 or 175](sections/0176-failure-to-comply-with-msds-notice-given-under-section-174-or-175.md)
 - [Section 177: Applicant for benefit must provide information as to rate of overseas pension](sections/0177-applicant-for-benefit-must-provide-information-as-to-rate-of-overseas.md)
 - [Section 178: MSD may give notice requiring beneficiary to provide information as to rate of overseas pension](sections/0178-msd-may-give-notice-requiring-beneficiary-to-provide-information-as-to.md)
 - [Section 179: Failure to comply with MSD’s notice given under section 178](sections/0179-failure-to-comply-with-msds-notice-given-under-section-178.md)

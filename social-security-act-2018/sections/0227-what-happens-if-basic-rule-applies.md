@@ -8,6 +8,6 @@
 
   - **(c)** P is not entitled, during the 13-week period, to the cancelled benefit or a work-tested benefit.
 
-- **(2)** However, under section 228 MSD may decide not to apply subsection (1).
+- **(2)** However, under section 228, MSD may decide not to apply subsection (1).
 
 - **(3)** Subsection (1) is subject to sections 246 to 248, 320, 323, and 324.

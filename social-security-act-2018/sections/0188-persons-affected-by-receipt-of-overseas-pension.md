@@ -12,4 +12,4 @@ A person (**P**) is a person affected by the receipt of an overseas pension if P
 
 - **(b)** P’s spouse or partner is entitled to receive or receives an overseas pension; or
 
-- **(c)** any of P’s dependant or dependants is entitled to receive or receives an overseas pension.
+- **(c)** any of P’s dependants is entitled to receive or receives an overseas pension.

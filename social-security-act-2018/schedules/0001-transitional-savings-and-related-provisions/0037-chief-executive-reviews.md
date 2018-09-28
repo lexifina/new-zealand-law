@@ -10,4 +10,4 @@
 
 - **(3)** Requirements made under section 81(1) of the Social Security Act 1964 to provide information, if not withdrawn and not met at the changeover, are saved as if they were requirements made under section 305(1) (information for review).
 
-- **(4)** Suspensions, terminations, or variations of rate, of benefit, and effected under section 81(1) of the Social Security Act 1964 are saved as if they were equivalent suspensions, cancellations, or variations, effected under section 305(2) (information for review).
+- **(4)** Suspensions, terminations, or variations of rate, of benefit, and effected under section 81(1) of the Social Security Act 1964 are saved as if they were equivalent suspensions, cancellations, or variations effected under section 305(2) (information for review).

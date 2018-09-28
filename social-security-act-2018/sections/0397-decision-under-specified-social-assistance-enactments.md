@@ -6,7 +6,7 @@
 
   - **(b)** a special assistance programme approved by the Minister under section 100 or 101; or
 
-  - **(c)** any regulations in force under section 437 (regulations: issue and use of entitlement cards);
+  - **(c)** any regulations in force under section 437 (regulations: issue and use of entitlement cards); or
 
   - **(d)** any provisions of, or of regulations made under, the Residential Care and Disability Support Services Act 2018; or
 

@@ -1,4 +1,4 @@
-# Section 176: Failure to comply with MSD’s notice given under section 178 or 179
+# Section 176: Failure to comply with MSD’s notice given under section 174 or 175
 
 - **(1)** This section applies if a person to whom a notice has been given under section 174 or 175 fails to comply with that notice.
 

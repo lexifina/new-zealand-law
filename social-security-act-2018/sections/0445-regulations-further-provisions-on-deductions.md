@@ -2,13 +2,13 @@
 
 Regulations for the purposes of section 444(2)﻿(g) may (without limitation) do all or any of the following:
 
-- **(a)** require a debtor’s payer to deduct the amount due (as a lump sum, or by instalments) from a sum that is or becomes payable by the payer to the debtor; and
+- **(a)** require a debtor’s payer to deduct the amount due (as a lump sum, or by instalments) from a sum that is or becomes payable by the payer to the debtor:
 
 - **(b)** require the payer to pay to MSD by a time, or by any times, specified in the notice, the amount or amounts deducted:
 
 - **(c)** provide for the contents, copies, and revocation of a deduction notice:
 
-- **(d)** require the payer, if requested, to issue the debtor a deductions statement:
+- **(d)** require the payer, if requested, to issue to the debtor a deductions statement:
 
 - **(e)** provide that the debtor is, so far as amounts are deducted, discharged from debt:
 

@@ -4,7 +4,7 @@
 
 - **(2)** In the case of a first drug test failure within a 12–month period, P recomplies if P undertakes, in a manner that is satisfactory to MSD, not to use any controlled drugs (except any particular controlled drugs that are lawfully prescribed, and only at the dosage that is lawfully prescribed, for P by a health practitioner).
 
-- **(3)** In the case of a second drug test failure within a 12-month period of the first failure, P recomplies if P undertakes, in manner satisfactory to MSD, to undergo drug-testing in accordance with section 264.
+- **(3)** In the case of a second drug test failure within a 12-month period of the first failure, P recomplies if P undertakes, in a manner satisfactory to MSD, to undergo drug testing in accordance with section 264.
 
 - **(4)** MSD must take reasonable and appropriate steps to make a person who has given an undertaking under subsection (3) aware of the following matters:
 

@@ -28,7 +28,7 @@
 
 - **(3)** For the purposes of any calculation made under subpart 16 of Part 2 or any regulations made under subsection (1), the allowable costs, cash assets, and chargeable income of an applicant include the allowable costs, cash assets, and chargeable income of the applicant’s spouse or partner.
 
-- **(4)** Regulations made under subsection (1)﻿(f) that narrow (for example, exempt any specified item, amount, or kind, of cash assets from) the definition of cash assets have effect in respect of any cash assets specified in the regulations on and after a date that is—
+- **(4)** Regulations made under subsection (2)﻿(f) that narrow (for example, exempt any specified item, amount, or kind, of cash assets from) the definition of cash assets have effect in respect of any cash assets specified in the regulations on and after a date that is—
 
   - **(a)** a date that is specified in the regulations; and
 

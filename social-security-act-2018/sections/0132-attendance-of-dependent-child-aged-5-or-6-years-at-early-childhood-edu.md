@@ -10,4 +10,4 @@
 
   - **(a)** regulation 6(2)﻿(c) of the Social Security (Exemptions under Section 105) Regulations 1998 (as saved by clause 27 of Schedule 1); or
 
-  - **(b)** any regulations made under section 431(e).
+  - **(b)** any regulations made under section 431(1)﻿(e).

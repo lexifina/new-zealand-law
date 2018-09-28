@@ -1,6 +1,6 @@
 # Section 102: Special assistance: status of, and access to, notices
 
-- **(1)** A notice given under section 99, 100, or 101,—
+- **(1)** A notice given under section 99, 100, or 101—
 
   - **(a)** must, as soon as practicable after it is given, be—
 

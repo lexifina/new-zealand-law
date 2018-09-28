@@ -6,7 +6,7 @@
 
 ### Part 2—Assistance
 
-  - **(a)** sections 27, 28, 37, 41, 42, 80, 81, 88, 134, 164, 167, 379 (prescription, for provision’s purposes, of health practitioners acting within their scope of practice (*see* the definition in Schedule 2 of prescribed health practitioner)):
+  - **(a)** sections 27, 28, 37, 41, 42, 80, 81, 88, 134, 164, 167, and 379 (prescription, for provision’s purposes, of health practitioners acting within their scope of practice (*see* the definition in Schedule 2 of prescribed health practitioner)):
 
   - **(b)** section 35(2)﻿(a) (supported living payment: on ground of restricted work capacity or total blindness: when does person have restricted work capacity: period prescribed):
 

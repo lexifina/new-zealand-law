@@ -24,9 +24,9 @@
 
     - **(ii)** the employee has the necessary knowledge of te reo Māori:
 
-  - **(g)** provide an application need not refer to a particular kind of benefit:
+  - **(g)** provide that an application need not refer to a particular kind of benefit:
 
-  - **(h)** provide an application does not, by referring to a particular kind of benefit, prevent MSD from granting any other kind or kinds of benefit:
+  - **(h)** provide that an application does not, by referring to a particular kind of benefit, prevent MSD from granting any other kind or kinds of benefit:
 
   - **(i)** authorise MSD to require as supporting evidence, if MSD considers that the appropriate benefit for an applicant is a youth support payment, evidence of the applicant’s specified costs:
 

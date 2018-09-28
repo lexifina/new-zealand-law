@@ -10,6 +10,6 @@
 
   - **(d)** cause benefits to be paid at a rate not higher than the maximum rate but higher than a lower rate to which people would otherwise be entitled (being a lower rate because of a reduction, variation, suspension, or direct deduction, or because of a sanction, penalty, or non-entitlement period, imposed on a spouse or partner):
 
-  - **(e)** refrain from exercising a power, or from meeting a requirement in this Act, to cancel, suspend, vary, or cancel benefits or payments of benefits, in circumstances where the holders satisfy the normal criteria for, or the requirement in this Act applies and requires, cancellation, suspension, or variation of benefits or payments.
+  - **(e)** refrain from exercising a power, or from meeting a requirement in this Act, to cancel, suspend, or vary benefits or payments of benefits, in circumstances where the holders satisfy the normal criteria for, or the requirement in this Act applies and requires, cancellation, suspension, or variation of benefits or payments.
 
 - **(2)** Regulations made under this section override every provision of this Act to the contrary.

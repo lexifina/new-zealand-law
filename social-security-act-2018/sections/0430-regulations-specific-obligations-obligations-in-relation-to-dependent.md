@@ -4,7 +4,7 @@
 
   - **(a)** defining (in full, or by reference to other enactments, and as contemplated by section 137(1)) the terms approved early childhood education programme, core check, and registered school, for the purposes of sections 131 to 134; and
 
-  - **(b)** prescribing, for the purposes of sections 131(1)﻿(b), 132(1)﻿(a)﻿(ii), and 137(2), the minimum extent of, or other required manner of, attending an approved early childhood education programme.
+  - **(b)** prescribing, for the purposes of sections 131(1)﻿(b), 132(1)﻿(a), and 137(2), the minimum extent of, or other required manner of, attending an approved early childhood education programme.
 
 - **(2)** Regulations made under subsection (1)﻿(a) may, without limitation, define an approved early childhood education programme to be or include an early childhood education programme approved by MSD having regard to all relevant approval criteria (if any) prescribed by the Minister by a written notice.
 

@@ -14,11 +14,11 @@
 
   - **(f)** require MSD to round up (for example, to the nearest amount in complete single dollars, or in complete multiple dollar amounts) assessed amounts of accommodation supplement.
 
-- **(2)** Regulations made under subsection (1)﻿(c) have effect in respect of any cash assets specified in the regulations on and after a date—
+- **(2)** Regulations made under subsection (1)﻿(b) have effect in respect of any cash assets specified in the regulations on and after a date—
 
   - **(a)** specified in the regulations; and
 
-  - **(b)** earlier than, the same as, or later than, the date on which the regulations are made.
+  - **(b)** earlier than, the same as, or later than the date on which the regulations are made.
 
 - **(3)** For the purposes of regulations made under subsection (1)﻿(e), the following must be treated as $1 a week of income:
 

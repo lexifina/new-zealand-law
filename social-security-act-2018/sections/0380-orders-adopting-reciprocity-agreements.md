@@ -16,6 +16,6 @@
 
   - **(c)** revoke a previous order that applied in respect of, or in respect of an alteration to, a reciprocity agreement if the agreement or alteration is no longer in force or if, on the commencement of the order, the previous order is intended to be no longer in force.
 
-- **(3)** The Governor-General may, by the same or a later Order in Council, specify the date on which an order made under subsection (2) is to come into force (which may be a date before, on, or after, the date on which the order is made under subsection (2)).
+- **(3)** The Governor-General may, by the same or a later Order in Council, specify the date on which an order made under subsection (2) is to come into force (which may be a date before, on, or after the date on which the order is made under subsection (2)).
 
 - **(4)** This section is subject to section 381.

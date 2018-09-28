@@ -44,7 +44,7 @@
 
     - **(iii)** an approved rehabilitation programme.
 
-- **(4)** Regulations made under subsection (1)﻿(d) that narrow (including, without limitation, by exempting from) the kinds of income, benefits, credits, and receipts to be treated as income have effect in respect of any income, benefits, credits, and receipts specified in the regulations on and after a date that is—
+- **(4)** Regulations made under subsection (2)﻿(d) that narrow (including, without limitation, by exempting from) the kinds of income, benefits, credits, and receipts to be treated as income have effect in respect of any income, benefits, credits, and receipts specified in the regulations on and after a date that is—
 
   - **(a)** a date that is specified in the regulations; and
 

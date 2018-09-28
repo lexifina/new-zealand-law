@@ -48,7 +48,7 @@
 
   - **(a)** is any benefit, allowance, lump sum payment, subsidy rate (*see* subsection (6)), maximum amount of any component, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, the cash assets thresholds specified in section 423(3)﻿(a) and (b), benefit stand-down income test, or annual or weekly income test; and
 
-  - **(b)** is not the rate of diminution of any benefit or allowance, or the period of a benefit stand-down for a given income.
+  - **(b)** is not the rate of diminution of any benefit or allowance, or the period of a benefit stand down for a given income.
 
 - **(4)** An Order made under subsection (1)—
 

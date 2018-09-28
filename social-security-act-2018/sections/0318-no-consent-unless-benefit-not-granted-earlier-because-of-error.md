@@ -20,4 +20,4 @@
 
   - **(b)** failing or refusing to provide information, help, or some document or form.
 
-- **(3)** In this section, **action or inaction by MSD**, includes action or inaction by a contracted service provider contracted under section 373(1)﻿(a) to provide services in relation to young people.
+- **(3)** In this section, **action or inaction by MSD** includes action or inaction by a contracted service provider contracted under section 373(1)﻿(a) to provide services in relation to young people.

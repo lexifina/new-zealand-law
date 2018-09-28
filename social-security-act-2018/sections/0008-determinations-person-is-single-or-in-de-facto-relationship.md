@@ -1,6 +1,6 @@
 # Section 8: Determinations person is single or in de facto relationship
 
-- **(1)** This section applies to a decision by MSD so far as the decision does all or any the following:
+- **(1)** This section applies to a decision by MSD so far as the decision does all or any of the following:
 
   - **(a)** determines (that is, grants, or refuses to grant, on any basis) an application for a benefit:
 

@@ -50,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
 **approved early childhood education programme**—
 
-- **(a)** is defined in regulations made under section 430 for the purposes of sections 131 to 134 (*see also* sections 137 and 424(a)﻿(ii) and clause 4 of Schedule 1); and
+- **(a)** is defined in regulations made under section 430 for the purposes of sections 131 to 134 (*see also* sections 137 and 424(2)﻿(a)﻿(ii) and clause 22 of Schedule 1); and
 
 - **(b)** is defined in section 169 for the purposes of sections 164 to 167
 
@@ -750,7 +750,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** employment if the agreed hours of work (as defined in section 67C of the Employment Relations Act 2000) average less than 10 hours each week calculated over a 3-month period of employment or, if that period is shorter than 3 months, over the period of the employment; or
 
-- **(c)** employment that is work under an availability provision that is under section 67E(3) of the Employment Relations Act 2000 unenforceable against an employee because the employee’s employment agreement does not provide for the payment of compensation to the employee for making himself or herself available to perform work under the availability provision
+- **(c)** employment that is work under an availability provision that is under section 67E of the Employment Relations Act 2000 unenforceable against an employee because the employee’s employment agreement does not provide for the payment of compensation to the employee for making himself or herself available to perform work under the availability provision
 
 **rehabilitation professional**, in clause 1(2)﻿(b) of Schedule 9, has the meaning given to it by clause 1(3) of Schedule 9
 
@@ -850,7 +850,7 @@ In this Act, unless the context otherwise requires,—
 
 **specified provision**,—
 
-- **(a)** in relation to a source deduction payment, is defined in section 349 for the purposes of sections 350, 351, and 352; and
+- **(a)** in relation to a source deduction payment, is defined in section 349 for the purposes of sections 349, 350, 351, and 352; and
 
 - **(b)** in relation to a reference to income for a period, is defined in clause 11 of Schedule 3 for the purposes of clauses 12 to 14 of Schedule 3
 

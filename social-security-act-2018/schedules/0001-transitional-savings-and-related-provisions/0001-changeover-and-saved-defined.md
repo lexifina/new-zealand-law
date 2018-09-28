@@ -10,4 +10,4 @@ In this schedule,—
 
 - **(b)** continued in force under, and with all necessary modifications for, the enactment under which it is continued; and
 
-- **(c)** able to be amended, revoked, or replaced, under that enactment (or by any other enactment).
+- **(c)** able to be amended, revoked, or replaced under that enactment (or by any other enactment).

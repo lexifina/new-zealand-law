@@ -2,9 +2,9 @@
 
 Information may be obtained under clause 2 for all or any of the following purposes:
 
-- **(a)** determining whether a person who has made a claim for, is receiving, or has received, a benefit or payment under any of the following enactments or programmes is or was entitled to receive that benefit or that payment:
+- **(a)** determining whether a person who has made a claim for, is receiving, or has received a benefit or payment under any of the following enactments or programmes is or was entitled to receive that benefit or that payment:
 
-  - **(i)** this Act (for example, under a reciprocity agreement adopted by an order made under section 380); or
+  - **(i)** this Act (for example, under a reciprocity agreement adopted by an order made under section 380):
 
   - **(ii)** Part 6 of the Veterans’ Support Act 2014:
 

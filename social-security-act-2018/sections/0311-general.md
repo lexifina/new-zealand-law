@@ -10,7 +10,7 @@
 
   - **(a)** section 302 (immediate provisional grant, and later backdating of other benefit); and
 
-  - **(b)** sections 312 to 317 and 74 and 319 (which contain exceptions and special rules relating to commencement of benefits); and
+  - **(b)** sections 74, 312 to 317, and 319 (which contain exceptions and special rules relating to commencement of benefits); and
 
   - **(c)** Part 6 of the Veterans’ Support Act 2014; and
 
