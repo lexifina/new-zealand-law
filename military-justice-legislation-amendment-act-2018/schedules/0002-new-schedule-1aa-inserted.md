@@ -20,8 +20,8 @@ In this Part,—
 
 ## 2: Victims’ rights amendments
 
-The amendments made by section 32 of the amendment Act do not apply in relation to a proceeding to which the victims’ rights amendments do not apply in accordance with clause 3 of Schedule 1AA of the Armed Forces Discipline Act 1971.
+The amendments made by section 30 of the amendment Act do not apply in relation to a proceeding to which the victims’ rights amendments do not apply in accordance with clause 3 of Schedule 1AA of the Armed Forces Discipline Act 1971.
 
 ## 3: Other amendments
 
-The amendments made by sections 29 to 31 of the amendment Act do not apply in relation to a proceeding described in clause 4 of Schedule 1AA of the Armed Forces Discipline Act 1971.
+The amendments made by sections 27 to 29 of the amendment Act do not apply in relation to a proceeding described in clause 4 of Schedule 1AA of the Armed Forces Discipline Act 1971.
