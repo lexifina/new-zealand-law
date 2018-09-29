@@ -332,8 +332,6 @@ Drug Free Sport New Zealand
 
 Earthquake Commission
 
-Education Council of Aotearoa New Zealand
-
 Education New Zealand
 
 Electoral Commission
@@ -534,6 +532,8 @@ Te Urewera Board as defined in section 7 of the Te Urewera Act 2014
 
 Te Waka Toi
 
+Teaching Council of Aotearoa New Zealand
+
 Television New Zealand Limited
 
 Tertiary Education Commission
@@ -694,7 +694,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Education and Training Support Agency: repealed, on 1 August 2000, by clause 4(1) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 
-> Schedule 1 Part 2 Education Council of Aotearoa New Zealand: inserted, on 1 July 2015, by section 44(2) of the Education Amendment Act 2015 (2015 No 1).
+> Schedule 1 Part 2 Education Council of Aotearoa New Zealand: repealed, on 29 September 2018, by section 12 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 > Schedule 1 Part 2 Education New Zealand: inserted, on 30 August 2011, by section 49(2) of the Education Amendment Act 2011 (2011 No 66).
 
@@ -1099,6 +1099,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Te Waka Toi: inserted, on 1 July 1994, by section 34(1) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 
 > Schedule 1 Part 2 Teacher Registration Board: repealed, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+
+> Schedule 1 Part 2 Teaching Council of Aotearoa New Zealand: inserted, on 29 September 2018, by section 12 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 > Schedule 1 Part 2 Technicians Certification Authority of New Zealand: repealed, on 1 April 1987, by section 24(3)﻿(e) of the Official Information Amendment Act 1987 (1987 No 8).
 
