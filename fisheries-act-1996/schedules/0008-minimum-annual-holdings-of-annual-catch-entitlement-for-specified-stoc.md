@@ -16,12 +16,6 @@
 | CRA8 | 3 |
 | CRA9 | 3 |
 | CRA10 | 3 |
-| LFE11 | 2 |
-| LFE12 | 2 |
-| LFE13 | 2 |
-| LFE14 | 2 |
-| LFE15 | 2 |
-| LFE16 | 2 |
 | OYS7 | 3 |
 | PAU1 | 1 |
 | PAU2 | 1 |
@@ -36,20 +30,14 @@
 | PAU10 | 1 |
 | SCA1 | 3 |
 | SCA7 | 3 |
-| SFE11 | 2 |
-| SFE12 | 2 |
-| SFE13 | 2 |
-| SFE14 | 2 |
-| SFE15 | 2 |
-| SFE16 | 2 |
+
+> Schedule 8 Part 1: amended, on 30 September 2018, by clause 4(2)﻿(a) (and see clause 3 for application) of the Fisheries (Schedule 8) Order 2018 (LI 2018/145).
+
+> Schedule 8 Part 1: amended, on 30 September 2018, by clause 4(2)﻿(b) (and see clause 3 for application) of the Fisheries (Schedule 8) Order 2018 (LI 2018/145).
 
 > Schedule 8 Part 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by clause 5(2) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
 
-> Schedule 8 Part 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by clause 5(3) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
-
 > Schedule 8 Part 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by clause 4(2) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
-
-> Schedule 8 Part 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by clause 4(3) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
 
 > Schedule 8 Part 1: amended, on 1 October 2007, by clause 6 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
 
