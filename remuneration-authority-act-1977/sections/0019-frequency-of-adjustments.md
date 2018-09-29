@@ -26,6 +26,8 @@
 
   - **(c)** in any other case, at intervals of not more than 3 years.
 
+- **(6)** Despite subsection (5), no determination may be issued in respect of the salaries or allowances of members of Parliament for the period from 1 July 2018 to 30 June 2019.
+
 ## History
 
 - Section 19: replaced, on 1 April 1988, by section 8(1) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
@@ -34,3 +36,4 @@
 - Section 19(4): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4)﻿(c): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(5): replaced, on 20 March 2015, by section 8 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 19(6): inserted, on 29 September 2018, by section 5 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
