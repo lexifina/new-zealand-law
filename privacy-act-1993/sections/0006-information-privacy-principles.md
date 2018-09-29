@@ -29,6 +29,9 @@ The information privacy principles are as follows:
 |  |  | (ii) | will be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or |
 |  | (h) | that the collection of the information is in accordance with an authority granted under section 54. |  |
 |  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 | Principle 3 |  |  |  |
 | *Collection of information from subject* |  |  |  |
 | (1) | Where an agency collects personal information directly from the individual concerned, the agency shall take such steps (if any) as are, in the circumstances, reasonable to ensure that the individual concerned is aware of— |  |  |
@@ -75,6 +78,8 @@ The information privacy principles are as follows:
 |  | (ii) | access, use, modification, or disclosure, except with the authority of the agency that holds the information; and |  |
 |  | (iii) | other misuse; and |  |
 | (b) | that if it is necessary for the information to be given to a person in connection with the provision of a service to the agency, everything reasonably within the power of the agency is done to prevent unauthorised use or unauthorised disclosure of the information. |  |  |
+|  |  |  |  |
+|  |  |  |  |
 |  |  |  |  |
 | Principle 6 |  |  |  |
 | *Access to personal information* |  |  |  |
