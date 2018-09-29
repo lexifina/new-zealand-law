@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37):
+Part 2
+
 Statutes Amendment Act 2016 (2016 No 104):
 Part 18
 

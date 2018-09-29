@@ -18,13 +18,13 @@
 
   - **(a)** if the person held office as Speaker or Deputy Speaker on polling day,—
 
-    - **(i)** for the period starting on the day after polling day and ending on the day of the first meeting of the House of Representatives after the general election, at the rate at which the salary determined under section 8 was payable to the holder of that office as at polling day; and
+    - **(i)** for the period starting on the day after polling day and ending on the day of the first meeting of the House of Representatives after the general election, at the rate at which the salary determined under section 8 was payable to the holder of that office as at polling day; and
 
-    - **(ii)** for the period starting on the day after the first meeting of the House of Representatives and ending on the day 3 months after polling day, at the rate at which the salary determined under section 8 was payable to an ordinary member of Parliament as at polling day:
+    - **(ii)** for the period starting on the day after the first meeting of the House of Representatives and ending on the day 3 months after polling day, at the rate at which the salary determined under section 8 was payable to an ordinary member of Parliament as at polling day:
 
   - **(b)** if the person was a Minister or a Parliamentary Under-Secretary,—
 
-    - **(i)** for the period starting on the day after polling day and ending on the day that the person ceases to hold that office, at the rate at which the salary determined under section 8 was payable to the holder of that office as at polling day; and
+    - **(i)** for the period starting on the day after polling day and ending on the day that the person ceases to hold that office, at the rate at which the salary determined under section 8 was payable to the holder of that office as at polling day; and
 
     - **(ii)** for the period starting on the day after the person ceases to hold that office and ending on the day 3 months after polling day, at the rate at which the salary determined under section 8 was payable to an ordinary member of Parliament as at polling day:
 

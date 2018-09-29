@@ -2,11 +2,11 @@
 
 - **(1)** Subsections (2) to (5) apply for the transitional period starting on the day on which this Act comes into force and ending on the date of the next general election (the **transitional period**).
 
-- **(2)** The entitlements of members of Parliament, Ministers, and qualifying electoral candidates to accommodation services, and the entitlements of family members of those persons to travel services set out in the following documents are deemed to have been determined by the Remuneration Authority, in accordance with section 17, to be the entitlements of those persons:
+- **(2)** The entitlements of members of Parliament, Ministers, and qualifying electoral candidates to accommodation services, and the entitlements of family members of those persons to travel services set out in the following documents are deemed to have been determined by the Remuneration Authority, in accordance with section 17, to be the entitlements of those persons:
 
   - **(a)** the document entitled Directions by the Speaker of the House of Representatives 2011 (the **2011 directions document**) incorporated by reference in the Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2012:
 
-  - **(b)** the document entitled Travel, Accommodation, and Communications Services Available to Members of the Executive (the **Executive Services document**) incorporated by reference in the Executive Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2009.
+  - **(b)** the document entitled Travel, Accommodation, and Communications Services Available to Members of the Executive (the **Executive Services document**) incorporated by reference in the Executive Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2009.
 
 - **(3)** The directions of the Speaker set out in the 2011 directions document relating to travel services, administrative and support services, communications services, and funding referred to in section 23 are deemed to be directions of the Speaker issued in accordance with that section.
 

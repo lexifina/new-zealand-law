@@ -8,6 +8,6 @@
 
 - **(2)** Despite anything in this Act,—
 
-  - **(a)** every salary and allowance in respect of which a determination by the Remuneration Authority has been made under section 16 of the Civil List Act 1979 must continue to be paid at the rate applicable at the commencement of this Act until the determination relating to that salary or allowance has been superseded by a determination of the Remuneration Authority under section 8 of this Act; and
+  - **(a)** every salary and allowance in respect of which a determination by the Remuneration Authority has been made under section 16 of the Civil List Act 1979 must continue to be paid at the rate applicable at the commencement of this Act until the determination relating to that salary or allowance has been superseded by a determination of the Remuneration Authority under section 8 of this Act; and
 
-  - **(b)** every annuity in respect of which a determination by the Remuneration Authority has been made under section 22 of the Civil List Act 1979 must continue to be paid at the rate applicable at the commencement of this Act until the determination relating to that annuity has been superseded by a determination of the Remuneration Authority under section 43 of this Act.
+  - **(b)** every annuity in respect of which a determination by the Remuneration Authority has been made under section 22 of the Civil List Act 1979 must continue to be paid at the rate applicable at the commencement of this Act until the determination relating to that annuity has been superseded by a determination of the Remuneration Authority under section 43 of this Act.

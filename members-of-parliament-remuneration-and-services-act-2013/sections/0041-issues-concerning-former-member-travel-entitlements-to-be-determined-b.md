@@ -1,6 +1,6 @@
 # Section 41: Issues concerning former member travel entitlements to be determined by Remuneration Authority
 
-- **(1)** The Remuneration Authority must prescribe procedures for resolving issues that arise about a person's eligibility for travel entitlements under section 39 or how any provision of Schedule 2 is to be interpreted or applied or is to operate, including—
+- **(1)** The Remuneration Authority must prescribe procedures for resolving issues that arise about a person's eligibility for travel entitlements under section 39 or how any provision of Schedule 2 is to be interpreted or applied or is to operate, including—
 
   - **(a)** procedures that provide for the participation of the General Manager; and
 

@@ -8,6 +8,6 @@
 
   - **(c)** Executive Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2009 (SR 2009/323):
 
-  - **(d)** Executive Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2009 Amendment Determination 2010 (SR 2010/187).
+  - **(d)** Executive Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2009 Amendment Determination 2010 (SR 2010/187).
 
 - **(2)** The Civil List (Pay Periods) Order 1982 (SR 1982/240) is revoked.
