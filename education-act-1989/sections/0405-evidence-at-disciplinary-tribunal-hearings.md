@@ -2,7 +2,7 @@
 
 - **(1)** The Disciplinary Tribunal may—
 
-  - **(a)** receive evidence on oath (and for that purpose an officer or employee of the Education Council may administer an oath); and
+  - **(a)** receive evidence on oath (and for that purpose an officer or employee of the Teaching Council may administer an oath); and
 
   - **(b)** permit a person appearing as a witness before it to give evidence by written statement and verify that statement by oath.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 405: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 405(1)﻿(a): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

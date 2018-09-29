@@ -26,7 +26,7 @@
 
     - **(iii)** may bring the teaching profession into disrepute; and
 
-  - **(b)** that is of a character or severity that meets the Education Council's criteria for reporting serious misconduct
+  - **(b)** that is of a character or severity that meets the Teaching Council’s criteria for reporting serious misconduct
 
   **teacher** includes—
 
@@ -44,3 +44,4 @@
 
 - Section 378: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
 - Section 378(1) *Competence Authority*: inserted, on 19 May 2017, by section 148 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 378(1) *serious misconduct* paragraph (b): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

@@ -47,6 +47,12 @@
 - [Clause 11F: Ministerial direction relating to compulsory student services fees (sections 227A and 235D)](0011f-ministerial-direction-relating-to-compulsory-student-services-fees-sec.md)
 - [Clause 11G: Refund entitlements of domestic students (section 235)](0011g-refund-entitlements-of-domestic-students-section-235.md)
 
+### Part 5B: Provisions relating to changes from Education Council to Teaching Council
+
+> Schedule 1 Part 5B: inserted, on 29 September 2018, by section 8 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+- [Clause 11H: Commencement of Teaching Council](0011h-commencement-of-teaching-council.md)
+
 ## History
 
 - Schedule 1: replaced, on 19 May 2017, by section 156(1) of the Education (Update) Amendment Act 2017 (2017 No 20).

@@ -28,8 +28,9 @@
 
   - **(c)** any period or periods (of which the employer is aware) for which that person has during that year been employed as a teacher by the employer at an early childhood education and care service.
 
-- **(4)** The period referred to in subsection (3) is 20 half-days or any greater number of half-days the Education Council has allowed in any particular case, each being a half-day on which the school or early childhood education and care service at which the person was then employed was open for instruction.
+- **(4)** The period referred to in subsection (3) is 20 half-days or any greater number of half-days the Teaching Council has allowed in any particular case, each being a half-day on which the school or early childhood education and care service at which the person was then employed was open for instruction.
 
 ## History
 
 - Section 350: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 350(4): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

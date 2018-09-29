@@ -1,6 +1,6 @@
-# Section 382: Functions of Education Council
+# Section 382: Functions of Teaching Council
 
-- **(1)** The functions of the Education Council are as follows:
+- **(1)** The functions of the Teaching Council are as follows:
 
   - **(a)** to provide leadership to teachers and direction for the education profession:
 
@@ -10,7 +10,7 @@
 
   - **(d)** to carry out the functions under Part 31 relating to teacher registration:
 
-  - **(e)** to establish and maintain any criteria for teacher registration under Part 31 that the Education Council considers necessary or desirable:
+  - **(e)** to establish and maintain any criteria for teacher registration under Part 31 that the Teaching Council considers necessary or desirable:
 
   - **(f)** to establish and maintain standards for qualifications that lead to teacher registration:
 
@@ -40,8 +40,12 @@
 
 - **(2)** The functions specified in subsection (1)﻿(e) and (h) must be performed as soon as practicable but no later than 2 years after the date of commencement of this section.
 
-- **(3)** When performing its functions and exercising its powers, the Education Council must act in accordance with the rules of natural justice.
+- **(3)** When performing its functions and exercising its powers, the Teaching Council must act in accordance with the rules of natural justice.
 
 ## History
 
 - Section 382: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 382 heading: amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 382(1): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 382(1)﻿(e): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 382(3): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

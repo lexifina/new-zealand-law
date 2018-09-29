@@ -4,7 +4,7 @@
 
 - **(2)** The Competence Authority may operate in panels, and more than 1 panel may operate at any one time.
 
-- **(3)** The Competence Authority must include at least 1 person who is selected from a list, prepared by the Minister after consultation with the Education Council, of people who are not teachers, employers, or members of an employing body.
+- **(3)** The Competence Authority must include at least 1 person who is selected from a list, prepared by the Minister after consultation with the Teaching Council, of people who are not teachers, employers, or members of an employing body.
 
 - **(4)** The majority of members on the Competence Authority, and on every panel of the Competence Authority, must hold practising certificates.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 410AA: inserted, on 19 May 2017, by section 151 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 410AA(3): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

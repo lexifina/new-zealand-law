@@ -24,7 +24,7 @@
 
     - **(iv)** annotate the register or the list of authorised persons in a specified manner:
 
-    - **(v)** direct the Education Council to impose conditions on any subsequent practising certificate issued to the teacher.
+    - **(v)** direct the Teaching Council to impose conditions on any subsequent practising certificate issued to the teacher.
 
 - **(3)** The Complaints Assessment Committee may, at any time, refer a matter to the Disciplinary Tribunal for a hearing.
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 401: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 401(2)﻿(d)﻿(v): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

@@ -1,6 +1,6 @@
 # Section 353: Registration
 
-The Education Council must register an applicant under section 352 if satisfied that the applicant—
+The Teaching Council must register an applicant under section 352 if satisfied that the applicant—
 
 - **(a)** is of good character; and
 
@@ -19,3 +19,4 @@ The Education Council must register an applicant under section 352 if satisfied 
 ## History
 
 - Section 353: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 353: amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

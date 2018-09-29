@@ -10,7 +10,7 @@
 
   **employment-based trainee teaching position** means a position established by the Secretary under section 91O(1)
 
-  **initial teacher education programme** means a training programme recognised by the Education Council as suitable for people who want to teach
+  **initial teacher education programme** means a training programme recognised by the Teaching Council as suitable for people who want to teach
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
@@ -41,5 +41,6 @@
 - Section 91A(1) *employment-based trainee teacher*: inserted, on 29 October 2016, by section 16(1) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(1) *employment-based trainee teaching position*: inserted, on 29 October 2016, by section 16(1) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(1) *initial teacher education programme*: inserted, on 29 October 2016, by section 16(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 91A(1) *initial teacher education programme*: amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 91A(1) *regular teacher*: amended, on 29 October 2016, by section 16(2) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(2): repealed, on 15 July 1998, by section 2(2)﻿(a) of the Education Amendment Act 1998 (1998 No 21).

@@ -1754,10 +1754,10 @@
 - [Section 353: Registration](sections/0353-registration.md)
 - [Section 354: Determining whether training satisfactory](sections/0354-determining-whether-training-satisfactory.md)
 - [Section 355: Determining good character and fitness to be teacher](sections/0355-determining-good-character-and-fitness-to-be-teacher.md)
-- [Section 356: Appeals from decisions of Education Council](sections/0356-appeals-from-decisions-of-education-council.md)
+- [Section 356: Appeals from decisions of Teaching Council](sections/0356-appeals-from-decisions-of-teaching-council.md)
 - [Section 357: Cancellation of registration as teacher](sections/0357-cancellation-of-registration-as-teacher.md)
 - [Section 358: Voluntary deregistration](sections/0358-voluntary-deregistration.md)
-- [Section 359: Education Council to keep register of people registered as teachers](sections/0359-education-council-to-keep-register-of-people-registered-as-teachers.md)
+- [Section 359: Teaching Council to keep register of people registered as teachers](sections/0359-teaching-council-to-keep-register-of-people-registered-as-teachers.md)
 - [Section 360: Matching of register information and information about payment of teacher salaries at payrolled schools](sections/0360-matching-of-register-information-and-information-about-payment-of-teac.md)
 - [Section 361: Practising certificates](sections/0361-practising-certificates.md)
 - [Section 362: Cancellation of practising certificate](sections/0362-cancellation-of-practising-certificate.md)
@@ -1772,20 +1772,22 @@
 - [Section 368: Determining character or fitness to hold limited authority to teach](sections/0368-determining-character-or-fitness-to-hold-limited-authority-to-teach.md)
 - [Section 369: Appeals from decisions](sections/0369-appeals-from-decisions.md)
 - [Section 370: Period of authorisation](sections/0370-period-of-authorisation.md)
-- [Section 371: Education Council to keep list of persons who have limited authority to teach](sections/0371-education-council-to-keep-list-of-persons-who-have-limited-authority-t.md)
+- [Section 371: Teaching Council to keep list of persons who have limited authority to teach](sections/0371-teaching-council-to-keep-list-of-persons-who-have-limited-authority-to.md)
 - [Section 372: Fees and costs for granting limited authority to teach](sections/0372-fees-and-costs-for-granting-limited-authority-to-teach.md)
 
 *Miscellaneous provisions*
 
-- [Section 373: Education Council may disclose certain information](sections/0373-education-council-may-disclose-certain-information.md)
+- [Section 373: Teaching Council may disclose certain information](sections/0373-teaching-council-may-disclose-certain-information.md)
 - [Section 374: Offences](sections/0374-offences.md)
 - [Section 375: Periods of registration before commencement of this section](sections/0375-periods-of-registration-before-commencement-of-this-section.md)
 
-### Part 32: Education Council
+### Part 32: Teaching Council
 
 > Part 32: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
 
-> Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+> Part 32 heading: replaced, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+> Heading: replaced, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 > Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
 
@@ -1796,21 +1798,23 @@
 > Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
 
 - [Section 376: Purpose of Part](sections/0376-purpose-of-part.md)
-- [Section 377: Purpose of Education Council](sections/0377-purpose-of-education-council.md)
+- [Section 377: Purpose of Teaching Council](sections/0377-purpose-of-teaching-council.md)
 - [Section 378: Interpretation](sections/0378-interpretation.md)
 
-*Education Council*
+*Teaching Council*
 
-- [Section 379: Education Council of Aotearoa New Zealand established](sections/0379-education-council-of-aotearoa-new-zealand-established.md)
-- [Section 380: Composition of Education Council](sections/0380-composition-of-education-council.md)
-- [Section 381: Duties of members of Education Council](sections/0381-duties-of-members-of-education-council.md)
-- [Section 382: Functions of Education Council](sections/0382-functions-of-education-council.md)
-- [Section 383: Powers of Education Council](sections/0383-powers-of-education-council.md)
+- [Section 379: Continuation and renaming of Council](sections/0379-continuation-and-renaming-of-council.md)
+- [Section 380: Composition of Teaching Council](sections/0380-composition-of-teaching-council.md)
+- [Section 380A: Term of office](sections/0380a-term-of-office.md)
+- [Section 380B: Removal of members](sections/0380b-removal-of-members.md)
+- [Section 381: Duties of members of Teaching Council](sections/0381-duties-of-members-of-teaching-council.md)
+- [Section 382: Functions of Teaching Council](sections/0382-functions-of-teaching-council.md)
+- [Section 383: Powers of Teaching Council](sections/0383-powers-of-teaching-council.md)
 - [Section 384: Ministerial powers](sections/0384-ministerial-powers.md)
 - [Section 385: Reports](sections/0385-reports.md)
 - [Section 386: Advisory boards](sections/0386-advisory-boards.md)
 - [Section 387: Code of conduct](sections/0387-code-of-conduct.md)
-- [Section 388: Education Council to make rules](sections/0388-education-council-to-make-rules.md)
+- [Section 388: Teaching Council to make rules](sections/0388-teaching-council-to-make-rules.md)
 - [Section 389: Delegations](sections/0389-delegations.md)
 - [Section 390: Chief executive and employees](sections/0390-chief-executive-and-employees.md)
 - [Section 391: Superannuation](sections/0391-superannuation.md)
@@ -1843,13 +1847,13 @@
 
 - [Section 410AA: Competence Authority](sections/0410aa-competence-authority.md)
 - [Section 410: Complaints about competence](sections/0410-complaints-about-competence.md)
-- [Section 411: Investigation by Education Council of mandatory reports relating to competence and referral to Competence Authority for decision](sections/0411-investigation-by-education-council-of-mandatory-reports-relating-to-co.md)
+- [Section 411: Investigation by Teaching Council of mandatory reports relating to competence and referral to Competence Authority for decision](sections/0411-investigation-by-teaching-council-of-mandatory-reports-relating-to-com.md)
 - [Section 412: Powers of Competence Authority after finding required level of competence not attained](sections/0412-powers-of-competence-authority-after-finding-required-level-of-compete.md)
 - [Section 412A: Appeals from decisions of Competence Authority](sections/0412a-appeals-from-decisions-of-competence-authority.md)
 
 *Police vetting*
 
-- [Section 413: Education Council must co-ordinate Police vetting](sections/0413-education-council-must-co-ordinate-police-vetting.md)
+- [Section 413: Teaching Council must co-ordinate Police vetting](sections/0413-teaching-council-must-co-ordinate-police-vetting.md)
 
 ### Part 33: State integrated schools
 
@@ -1978,4 +1982,4 @@
 - [Schedule 18: Administrative provisions applying to Tertiary Research Board](schedules/0018-administrative-provisions-applying-to-tertiary-research-board.md) *(repealed)*
 - [Schedule 19: Transitional and savings provisions relating to councils of tertiary institutions](schedules/0019-transitional-and-savings-provisions-relating-to-councils-of-tertiary-i/index.md)
 - [Schedule 20: Transitional and savings provisions relating to other matters](schedules/0020-transitional-and-savings-provisions-relating-to-other-matters/index.md)
-- [Schedule 21: Governance provisions of Education Council](schedules/0021-governance-provisions-of-education-council/index.md)
+- [Schedule 21: Governance provisions of Teaching Council](schedules/0021-governance-provisions-of-teaching-council/index.md)

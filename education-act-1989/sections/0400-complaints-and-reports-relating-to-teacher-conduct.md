@@ -1,12 +1,12 @@
 # Section 400: Complaints and reports relating to teacher conduct
 
-- **(1)** The Education Council may refer to the Complaints Assessment Committee—
+- **(1)** The Teaching Council may refer to the Complaints Assessment Committee—
 
   - **(a)** any report received by it under any of sections 392 to 394 and 397 that relates to teacher conduct; and
 
   - **(b)** any complaint received by it under section 399.
 
-- **(2)** The Education Council may refer to the Complaints Assessment Committee any matters that relate to teacher conduct of its own motion as it sees fit.
+- **(2)** The Teaching Council may refer to the Complaints Assessment Committee any matters that relate to teacher conduct of its own motion as it sees fit.
 
 - **(3)** In relation to a complaint received under section 399 from a person other than the current employer of the teacher concerned,—
 
@@ -19,3 +19,5 @@
 ## History
 
 - Section 400: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 400(1): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 400(2): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

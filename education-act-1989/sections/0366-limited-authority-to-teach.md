@@ -1,8 +1,8 @@
 # Section 366: Limited authority to teach
 
-- **(1)** Any person may apply to the Education Council, on a form provided by it for the purpose, for a limited authority to teach.
+- **(1)** Any person may apply to the Teaching Council, on a form provided by it for the purpose, for a limited authority to teach.
 
-- **(2)** The Education Council must grant a limited authority to teach if it considers that the applicant is of a suitable disposition and—
+- **(2)** The Teaching Council must grant a limited authority to teach if it considers that the applicant is of a suitable disposition and—
 
   - **(a)** the applicant has the skills and experience appropriate to advance the learning of a student or group of students; or
 
@@ -23,3 +23,5 @@
 ## History
 
 - Section 366: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 366(1): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 366(2): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
