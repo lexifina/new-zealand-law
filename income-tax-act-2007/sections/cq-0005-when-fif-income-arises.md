@@ -28,7 +28,7 @@
 
     - **(vii)** the 10-year exemption for a grey list company owning a New Zealand venture capital company in section EX 37 (Grey list company owning New Zealand venture capital company: 10-year exemption):
 
-    - **(viii)** the exemption for an employee share purchase scheme of a grey list company in section EX 38 (Exemption for employee share purchase scheme of grey list company):
+    - **(viii)** the exemption for an employee share purchase scheme of a grey list company in section EX 38 (Exemptions for employee share schemes):
 
     - **(ix)** the terminating exemption for a grey list company with numerous New Zealand shareholders in section EX 39 (Terminating exemption for grey list company with numerous New Zealand shareholders):
 
@@ -110,6 +110,7 @@
 
 - Section CQ 5(1)﻿(c)﻿(iii): replaced (with effect on 1 April 2014), on 24 February 2016, by section 82(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CQ 5(1)﻿(c)﻿(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 5(1)﻿(c)﻿(viii): amended, on 29 September 2018, by section 24(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CQ 5(1)﻿(c)﻿(xiii): repealed, on 1 April 2014, by section 9 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CQ 5(1)﻿(c)﻿(xiv): amended, on 24 February 2016, by section 82(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CQ 5(1)﻿(c)﻿(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -128,6 +129,6 @@
 - Section CQ 5 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 8(5)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 8(5)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5 list of defined terms *loss*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 8(5)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section CQ 5 list of defined terms *non-attributing active FIF*: inserted (with effect on 1 July 2011), on 30 March 2017, by section 29(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CQ 5 list of defined terms *non-attributing active FIF*: repealed, on 29 September 2018, by section 24(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CQ 5 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 30(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 5 list of defined terms *settlor*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

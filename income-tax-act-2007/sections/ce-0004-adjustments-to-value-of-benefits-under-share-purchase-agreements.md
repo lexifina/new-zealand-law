@@ -1,11 +1,7 @@
 # Section CE 4: Adjustments to value of benefits under share purchase agreements
 
-The Commissioner may at any time adjust the previously determined value of a benefit under a share purchase agreement if the value is reduced because—
+*[repealed]*
 
-- **(a)** a restriction on disposal exists when the employee disposes of the shares that was not taken into account in valuing the benefit; or
+## History
 
-- **(b)** further consideration is required for the shares; or
-
-- **(c)** the shares are reacquired either without consideration or for a consideration no more than that paid by the employee.
-
-*Defined in this Act: Commissioner, employee, pay, share, share purchase agreement*
+- Section CE 4: repealed, on 29 September 2018, by section 19 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

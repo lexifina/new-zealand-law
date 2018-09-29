@@ -28,7 +28,7 @@
 
     - **(vii)** the 10-year exemption for a grey list company owning a New Zealand venture capital company in section EX 37 (Grey list company owning New Zealand venture capital company: 10-year exemption):
 
-    - **(viii)** the exemption for an employee share purchase scheme of a grey list company in section EX 38 (Exemption for employee share purchase scheme of grey list company):
+    - **(viii)** the exemption for an employee share purchase scheme of a grey list company in section EX 38 (Exemptions for employee share schemes):
 
     - **(ix)** the terminating exemption for a grey list company with numerous New Zealand shareholders in section EX 39 (Terminating exemption for grey list company with numerous New Zealand shareholders):
 
@@ -107,6 +107,7 @@
 - Section DN 6(1)﻿(c)﻿(iii): replaced (with effect on 1 April 2014), on 24 February 2016, by section 108(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DN 6(1)﻿(c)﻿(iv): amended, on 24 February 2016, by section 108(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DN 6(1)﻿(c)﻿(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)﻿(c)﻿(viii): amended, on 29 September 2018, by section 50 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DN 6(1)﻿(c)﻿(xiii): repealed, on 1 April 2014, by section 36 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DN 6(1)﻿(c)﻿(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)﻿(c)﻿(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

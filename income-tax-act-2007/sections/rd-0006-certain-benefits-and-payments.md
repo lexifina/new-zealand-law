@@ -18,7 +18,7 @@
 
     - **(iv)** an annuity; or
 
-  - **(d)** a benefit under section CE 2(2) and (4) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under section RD 7B.
+  - **(d)** a benefit under section CE 1(1)﻿(d) (Amounts derived in connection with employment) in relation to which the employer has made an election under section RD 7B.
 
 ### Value or amount included in salary or wages
 
@@ -34,9 +34,9 @@
 
   - **(a)** for a benefit referred to in subsection (1)﻿(d),—
 
-    - **(i)** for an employer described in section CE 2(10) (Value and timing of benefits under share purchase agreements), on the first day of the PAYE income payment form period in which the employee derives the benefit under section CE 2(11) (Value and timing of benefits under share purchase agreements); or
+    - **(i)** for an employer described in section CE 2(7) (Benefits under employee share schemes), on the first day of the PAYE income payment form period in which the employee derives the benefit under section CE 2(8); or
 
-    - **(ii)** for employers not described in section CE 2(10), on the date the benefit vests in the employee:
+    - **(ii)** for employers not described in section CE 2(7), on the date the benefit vests in the employee:
 
   - **(ab)**
 
@@ -49,8 +49,12 @@
 ## History
 
 - Section RD 6(1)﻿(d): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 55(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6(1)﻿(d): amended, on 29 September 2018, by section 190(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 6(2): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 55(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 6(3)﻿(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 87(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6(3)﻿(a)﻿(i): amended, on 29 September 2018, by section 190(2)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6(3)﻿(a)﻿(i): amended, on 29 September 2018, by section 190(2)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6(3)﻿(a)﻿(ii): amended, on 29 September 2018, by section 190(2)﻿(c) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 6(3)﻿(ab): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 55(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 6(3)﻿(ab): repealed, on 1 April 2017 (applying for the 2017–18 and later income years), by section 87(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 6(3)﻿(b): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 87(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

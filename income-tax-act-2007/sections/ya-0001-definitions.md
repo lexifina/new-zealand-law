@@ -1545,7 +1545,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** to grant a right to take minerals from land:
 
-- **(d)** is defined in section CE 2 (Value and timing of benefits under share purchase agreements) for the purposes of that section:
+- **(d)**
 
 - **(e)** in sections CT 1, DT 2 to DT 4, DT 8 to DT 11, DT 13, DT 19, DZ 6, EJ 15, EJ 16, EJ 17, EZ 3, and GB 20 (which relate to mining),—
 
@@ -1740,6 +1740,10 @@ GST) the sum of the following amounts, as applicable:
 - **(e)** for an employer, means an employee of the employer
 
 **employee share loan** is defined in section CX 35 (Meaning of employee share loan)
+
+**employee share scheme** is defined in section CE 7 (Meaning of employee share scheme)
+
+**employee share scheme beneficiary** is defined in section CE 7C (Meaning of employee share scheme beneficiary)
 
 **employee’s superannuation accumulation** means the total superannuation contributions, together with any return on them, to which the complying fund rules apply, and are—
 
@@ -5369,7 +5373,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
   - **(ii)** gives the notified shareholders an option to have some or all of the shares issued to them repurchased by the company:
 
-- **(b)** does not include an issue of shares under a share purchase agreement or a share purchase scheme
+- **(b)** does not include an issue of shares under a employee share scheme or a share purchase scheme
 
 **profit participation policy**—
 
@@ -5757,6 +5761,8 @@ PAYE, RWT, and certain other items)
 **repairs**, in sections CC 2 (Non-compliance with covenant for repair) and DB 21 (Amounts paid for non-compliance with covenant for repair), includes painting and general maintenance
 
 **replaced area fraction** is defined in section DO 9 (Meaning of replaced area fraction and diminished value) for the purposes of sections DO 5 and DO 6 (which relate to horticultural plants)
+
+**replacement employee share scheme** is defined in section CE 7D (Meaning of replacement employee share scheme)
 
 **replacement ETS unit**
 
@@ -6181,7 +6187,7 @@ PIE investments and retirement scheme contributions)
 
 - **(e)** does not include a withdrawable share in a building society, except in the definitions of **investment society dividend** and **withdrawable share**:
 
-- **(f)** is further defined in section CE 6 (Meaning of share: when share acquired) for the purposes of sections CE 2 to CE 4 and CE 7 (which relate to share purchase agreements):
+- **(f)**
 
 - **(g)** is further defined in section CW 26F (Meaning of share) for the purposes of section CW 26C (Meaning of exempt ESS)
 
@@ -6213,11 +6219,13 @@ PIE investments and retirement scheme contributions)
 
 **share-lending right** means, for a share supplier under a share-lending arrangement, a conditional or unconditional right to acquire the original share or an identical share under the share-lending arrangement
 
-**share purchase agreement** is defined in sections CE 7 (Meaning of share purchase agreement) and CZ 1 (Share purchase agreement income before 19 July 1968) for the purposes of sections CE 1 to CE 4 (which relate to employment income), EX 38 (Exemption for employee share purchase scheme of grey list company), HC 27B(3B) (Who is a settlor?), and the definition of **profit distribution plan**
+**share purchase agreement**
 
 **share purchase scheme**
 
 **share reorganisation**, in the FIF rules and for a person and an attributing interest in a FIF, means an action of the FIF that causes an increase or reduction, other than for consideration, of the attributing interests held by persons, including the person, who hold attributing interests in the FIF immediately before the action
+
+**share scheme taxing date** is defined in section CE 7B (Meaning of share scheme taxing date)
 
 **share supplier** means a person, described as a share supplier, in the definition of **returning share transfer**, from whom a share user acquires an original share under a returning share transfer
 
@@ -6265,17 +6273,11 @@ PIE investments and retirement scheme contributions)
 
 **shareholder dividend statement** means a statement required by section 29 of the Tax Administration Act 1994 to be given by a company to a shareholder to whom is paid a dividend referred to in that section
 
-**shareholder-employee**,—
+**shareholder-employee** means a person who receives or is entitled to receive—
 
-- **(a)** in sections EA 4 (Deferred payment of employment income) and EI 9 (Matching rule for employment income of shareholder-employee), and in the FBT rules and section 177A of the Tax Administration Act 1994, means a person who receives or is entitled to receive—
+- **(a)** salary or wages to which section RD 3B or RD 3C (which relate to income other than PAYE) applies:
 
-  - **(i)** salary or wages to which section RD 3B or RD 3C (which relate to income other than PAYE) applies:
-
-  - **(ii)** income, other than from a PAYE income payment, to which section RD 3B or RD 3C applies
-
-- **(b)**
-
-- **(c)**
+- **(b)** income, other than from a PAYE income payment, to which section RD 3B or RD 3C applies
 
 **shareholder FDP ratio**
 
@@ -7479,6 +7481,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *direct income interest*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(42) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *dispose* paragraph (a): amended (with effect on 1 October 2015), on 16 November 2015, by section 19(4) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 *dispose* paragraph (c): amended, on 1 April 2014, by section 127(7)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 *dispose* paragraph (d): repealed, on 29 September 2018, by section 243(14) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *dispose* paragraph (e): amended, on 1 April 2014, by section 127(7)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *dispose* paragraph (f)﻿(ib): inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(11) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *dispose* paragraph (g): amended, on 1 April 2008, by section 23(4) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -7531,6 +7534,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *employee* paragraph (c)﻿(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(50) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employee* paragraph (d): replaced, on 29 March 2018, by section 243(18) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *employee* paragraph (db): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(14) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *employee share scheme*: inserted, on 29 September 2018, by section 243(19) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 *employee share scheme beneficiary*: inserted, on 29 September 2018, by section 243(19) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *employee's superannuation accumulation* paragraph (a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(51) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer* paragraph (b)﻿(iib): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(15) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *employer* paragraph (b)﻿(iib): amended (with effect on 1 April 2011), on 2 November 2012, by section 154(10)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -8160,6 +8165,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *principal settlor*: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 243(59) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *private use*: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 98(33) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 154(31) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 *profit distribution plan* paragraph (b): amended, on 29 September 2018, by section 243(60) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *profit participation policy*: inserted, on 1 July 2010, by section 557(169) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *profit participation policy* paragraph (a): replaced (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by section 288(86) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *profit participation policy* paragraph (b)﻿(ii): amended (with effect on 1 July 2010), on 21 December 2010, by section 132(35) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -8230,6 +8236,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *relative* paragraph (bb): inserted, on 2 November 2012 (applying for income years beginning on or after the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 receives the Royal assent), by section 154(35) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *relative* paragraph (c): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 *removal or restoration operations*: repealed, on 1 April 2018, by section 243(63) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 *replacement employee share scheme*: inserted, on 29 September 2018, by section 243(64) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *replacement ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(181) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *replacement forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 557(181) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *replacement forest land emissions unit* paragraph (a): substituted (with effect on 1 January 2009), on 7 September 2010, by section 117(22)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -8311,12 +8318,12 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *settlor* paragraph (a): replaced (with effect on 4 September 2010), on 27 February 2014, by section 127(51) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *settlor* paragraph (c): added, on 1 April 2010, by section 557(196) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *share* paragraph (bb): inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(197) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *share* paragraph (f): repealed, on 29 September 2018, by section 243(73) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *share* paragraph (g): replaced, on 29 March 2018, by section 243(74) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 *share purchase agreement*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(198) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *share purchase agreement*: amended (with effect on 1 October 2012), on 2 November 2012, by section 154(37) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section YA 1 *share purchase agreement*: amended (with effect on 1 April 2008), on 7 December 2009, by section 118(29) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *share purchase agreement*: repealed, on 29 September 2018, by section 243(75) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *share purchase scheme*: repealed, on 29 March 2018, by section 243(76) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *share reorganisation*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(199) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *share scheme taxing date*: inserted, on 29 September 2018, by section 243(77) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *shareholder* paragraph (c): amended, on 1 April 2017, by section 288(105) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *shareholder* paragraph (c): amended, on 30 March 2017, by section 288(104) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *shareholder* paragraph (c): amended, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -8324,12 +8331,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *shareholder base*: inserted, on 1 July 2010, by section 557(201) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *shareholder base allowable deductions*: inserted, on 1 July 2010, by section 557(201) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *shareholder base income*: inserted, on 1 July 2010, by section 557(201) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *shareholder-employee* paragraph (a): amended, on 29 March 2018 (with effect on 30 March 2017), by section 243(78) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 *shareholder-employee* paragraph (a): amended, on 30 March 2017, by section 288(106)﻿(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 *shareholder-employee* paragraph (a)﻿(i): inserted, on 29 March 2018 (with effect on 30 March 2017), by section 243(78) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 *shareholder-employee* paragraph (a)﻿(ii): inserted, on 29 March 2018 (with effect on 30 March 2017), by section 243(78) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 *shareholder-employee* paragraph (b): repealed, on 30 March 2017, by section 288(106)﻿(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 *shareholder-employee* paragraph (c): repealed, on 30 March 2017, by section 288(106)﻿(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 *shareholder-employee*: replaced, on 29 September 2018, by section 243(79) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *shareholder FDP ratio*: repealed, on 1 April 2017, by section 288(107) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *shareholder portion*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(13) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 *shareholding*: inserted, on 24 February 2016, by section 235(60) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

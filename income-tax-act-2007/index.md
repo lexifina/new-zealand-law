@@ -317,15 +317,18 @@
 - [Section CE 1C: Exception: overseas accommodation](sections/ce-0001c-exception-overseas-accommodation.md)
 - [Section CE 1D: Exception: accommodation provided by Defence Force](sections/ce-0001d-exception-accommodation-provided-by-defence-force.md)
 - [Section CE 1E: Exception: accommodation provided to ministers of religion](sections/ce-0001e-exception-accommodation-provided-to-ministers-of-religion.md)
-- [Section CE 2: Value and timing of benefits under share purchase agreements](sections/ce-0002-value-and-timing-of-benefits-under-share-purchase-agreements.md)
-- [Section CE 3: Restrictions on disposal of shares under share purchase agreements](sections/ce-0003-restrictions-on-disposal-of-shares-under-share-purchase-agreements.md)
-- [Section CE 4: Adjustments to value of benefits under share purchase agreements](sections/ce-0004-adjustments-to-value-of-benefits-under-share-purchase-agreements.md)
+- [Section CE 2: Benefits under employee share schemes](sections/ce-0002-benefits-under-employee-share-schemes.md)
+- [Section CE 3: Restrictions on disposal of shares under share purchase agreements](sections/ce-0003-restrictions-on-disposal-of-shares-under-share-purchase-agreements.md) *(repealed)*
+- [Section CE 4: Adjustments to value of benefits under share purchase agreements](sections/ce-0004-adjustments-to-value-of-benefits-under-share-purchase-agreements.md) *(repealed)*
 
 *Definitions*
 
 - [Section CE 5: Meaning of expenditure on account of an employee](sections/ce-0005-meaning-of-expenditure-on-account-of-an-employee.md)
-- [Section CE 6: Meaning of share: when share acquired](sections/ce-0006-meaning-of-share-when-share-acquired.md)
-- [Section CE 7: Meaning of share purchase agreement](sections/ce-0007-meaning-of-share-purchase-agreement.md)
+- [Section CE 6: Trusts are nominees](sections/ce-0006-trusts-are-nominees.md)
+- [Section CE 7: Meaning of employee share scheme](sections/ce-0007-meaning-of-employee-share-scheme.md)
+- [Section CE 7B: Meaning of share scheme taxing date](sections/ce-0007b-meaning-of-share-scheme-taxing-date.md)
+- [Section CE 7C: Meaning of employee share scheme beneficiary](sections/ce-0007c-meaning-of-employee-share-scheme-beneficiary.md)
+- [Section CE 7D: Meaning of replacement employee share scheme](sections/ce-0007d-meaning-of-replacement-employee-share-scheme.md)
 
 *Attributed income*
 
@@ -585,6 +588,7 @@
 - [Section CV 17: Non-exempt charities: taxation of tax-exempt accumulation](sections/cv-0017-non-exempt-charities-taxation-of-tax-exempt-accumulation.md)
 - [Section CV 18: Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests](sections/cv-0018-hedging-of-currency-movements-in-australian-non-attributing-shares-and.md)
 - [Section CV 19: Additional income for certain imputation credits](sections/cv-0019-additional-income-for-certain-imputation-credits.md)
+- [Section CV 20: Employee share schemes](sections/cv-0020-employee-share-schemes.md)
 
 #### Subpart CW: Exempt income
 
@@ -896,7 +900,7 @@
 
 #### Subpart CZ: Terminating provisions
 
-- [Section CZ 1: Share purchase agreement income before 19 July 1968](sections/cz-0001-share-purchase-agreement-income-before-19-july-1968.md)
+- [Section CZ 1: Grandparented shares under employee share schemes](sections/cz-0001-grandparented-shares-under-employee-share-schemes.md)
 - [Section CZ 2: Mining company’s 1970–71 tax year](sections/cz-0002-mining-companys-197071-tax-year.md) *(repealed)*
 - [Section CZ 3: Exchange variations on 8 August 1975](sections/cz-0003-exchange-variations-on-8-august-1975.md)
 - [Section CZ 4: Mineral mining: company making loan before 1 April 1979](sections/cz-0004-mineral-mining-company-making-loan-before-1-april-1979.md) *(repealed)*
@@ -1400,6 +1404,8 @@
 
 > Heading: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 111(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
+> Heading: inserted, on 29 September 2018, by section 61 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
 
 *Superannuation funds*
 
@@ -1446,6 +1452,10 @@
 *Reinstatement of R&D tax losses*
 
 - [Section DV 26: Deduction for reinstatement of R&D tax losses](sections/dv-0026-deduction-for-reinstatement-of-r-d-tax-losses.md)
+
+*Employee share schemes*
+
+- [Section DV 27: Employee share schemes](sections/dv-0027-employee-share-schemes.md)
 - [Section DV 28: Exempt employee share schemes](sections/dv-0028-exempt-employee-share-schemes.md)
 
 #### Subpart DW: Expenditure specific to certain industries
@@ -2320,7 +2330,7 @@
 - [Section EX 36: Venture capital company emigrating to grey list country: 10-year exemption](sections/ex-0036-venture-capital-company-emigrating-to-grey-list-country-10-year-exempt.md)
 - [Section EX 37: Grey list company owning New Zealand venture capital company: 10-year exemption](sections/ex-0037-grey-list-company-owning-new-zealand-venture-capital-company-10-year-e.md)
 - [Section EX 37B: Share in grey list company acquired under venture investment agreement](sections/ex-0037b-share-in-grey-list-company-acquired-under-venture-investment-agreement.md)
-- [Section EX 38: Exemption for employee share purchase scheme of grey list company](sections/ex-0038-exemption-for-employee-share-purchase-scheme-of-grey-list-company.md)
+- [Section EX 38: Exemptions for employee share schemes](sections/ex-0038-exemptions-for-employee-share-schemes.md)
 - [Section EX 39: Terminating exemption for grey list company with numerous New Zealand shareholders](sections/ex-0039-terminating-exemption-for-grey-list-company-with-numerous-new-zealand.md) *(repealed)*
 - [Section EX 40: Foreign exchange control exemption](sections/ex-0040-foreign-exchange-control-exemption.md)
 - [Section EX 41: Income interest of non-resident or transitional resident](sections/ex-0041-income-interest-of-non-resident-or-transitional-resident.md)
@@ -3087,6 +3097,8 @@
 
 > Heading: substituted, on 1 April 2008, by section 408(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Heading: inserted, on 29 September 2018, by section 109 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
 > Heading: added, on 1 April 2008, by section 17(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: amended, on 1 April 2017, by section 122(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -3219,6 +3231,10 @@
 *Arrangements involving returning share transfers*
 
 - [Section GB 49: Arrangements involving returning share transfers](sections/gb-0049-arrangements-involving-returning-share-transfers.md)
+
+*Arrangements involving employee share schemes*
+
+- [Section GB 49B: Employee share schemes](sections/gb-0049b-employee-share-schemes.md)
 
 *Arrangements involving partners and owners*
 
@@ -5619,7 +5635,7 @@
 - [Section RD 5: Salary or wages](sections/rd-0005-salary-or-wages.md)
 - [Section RD 6: Certain benefits and payments](sections/rd-0006-certain-benefits-and-payments.md)
 - [Section RD 7: Extra pay](sections/rd-0007-extra-pay.md)
-- [Section RD 7B: Treatment of certain benefits under employee share agreements](sections/rd-0007b-treatment-of-certain-benefits-under-employee-share-agreements.md)
+- [Section RD 7B: Treatment of certain benefits under employee share schemes](sections/rd-0007b-treatment-of-certain-benefits-under-employee-share-schemes.md)
 - [Section RD 8: Schedular payments](sections/rd-0008-schedular-payments.md)
 
 *Calculating amounts of tax*

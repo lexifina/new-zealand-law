@@ -24,7 +24,7 @@
 
     - **(iv)** as a result of a retrospective increase in salary or wages, but only to the extent to which it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
 
-  - **(bb)** includes a benefit under section CE 2(2) or (4) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under section RD 7B to withhold an amount of tax; and
+  - **(bb)** includes a benefit under section CE 1(1)﻿(d) (Amounts derived in connection with employment) in relation to which the employer has made an election under section RD 7B to withhold an amount of tax; and
 
   - **(c)** includes an amount of income that a person derives under section CE 9 (Restrictive covenants) or CE 10 (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
 
@@ -63,6 +63,7 @@
 
 - Section RD 7(1)﻿(b)﻿(iv): replaced, on 1 April 2018, by section 193(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(1)﻿(bb): inserted, on 1 April 2017, by section 56(1) (and see section 56(3)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7(1)﻿(bb): amended, on 29 September 2018, by section 192 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(2) heading: repealed, on 1 April 2018, pursuant to section 193(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(2): repealed, on 1 April 2018, by section 193(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(3) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

@@ -93,6 +93,64 @@
 
     - **(ii)** the calculation company’s market value interest in the creditor’s debtor, if there is a market value circumstance.
 
+### Subscriptions amount increase: employee share scheme
+
+- **(6E)** Unless subsection (6F) applies, when the company is part of an employee share scheme, the subscriptions amount includes, in addition to any amount under subsection (2)﻿(b), the following amounts:
+
+  - **(a)** if the company has a deduction under section DV 27(6) (Employee share schemes) (the *employer company*) for the employee share scheme and employee, then the subscriptions amount includes the positive amount calculated using the formula in subsection (6G), and the subscriptions amount is—
+
+    - **(i)** for shares of the same class as the shares issued under the employee share scheme by the employer company; or
+
+    - **(ii)** if the employer company does not issue shares under the employee share scheme, for shares of the class most similar to the shares issued under the employee share scheme:
+
+  - **(b)** the subscriptions amount for shares of the same class as the shares issued by the company under the employee share scheme (the *issuer company*) includes the amount of the employer company’s deduction under section DV 27(6) for the employee share scheme and employee, if,—
+
+    - **(i)** the issuer company is not the employer company; and
+
+    - **(ii)** the company is a member of a wholly-owned group of companies of which the employer company is a member; and
+
+    - **(iii)** before the application of section YC 4 (Look-through rule for corporate shareholders), no member of the wholly-owned group has a voting interest in the issuer company.
+
+### Exception to subsection (6E) by election
+
+- **(6F)** Subsection (6E) does not apply if—
+
+  - **(a)** the shares issued under the employee share scheme are issued for market value or a reasonable estimate of market value; and
+
+  - **(b)** the company elects to apply this subsection.
+
+### Formula: employer companies
+
+- **(6G)** For the purposes of subsection (6E)﻿(a), the amount is calculated using the formula—
+
+> subscription amount − consideration paid.
+
+### Definition of items in formula
+
+- **(6H)** In the formula in subsection (6G),—
+
+  - **(a)** *subscription amount* is the amount of the company’s deduction under section DV 27(6) for the employee share scheme and employee:
+
+  - **(b)** *consideration paid* is the amount of consideration paid by the company to another company that is a member of the same wholly-owned group of companies (the *payee company*) for the issue of the shares to the employee under the employee share scheme.
+
+### Employer companies’ negative amounts
+
+- **(6I)** If the amount calculated using the formula in subsection (6G) is negative, then the absolute value of the amount is subtracted from the company’s subscriptions amount for the issue of shares of the class most similar to the shares issued under the employee share scheme.
+
+### Formula: employer companies’ negative amounts
+
+- **(6J)** If the amount calculated using the formula in subsection (6G) is negative, then a positive amount calculated using the formula in this subsection is a dividend paid by the company to the payee company—
+
+> formula amount − ASC.
+
+### Definition of items in formula
+
+- **(6K)** In the formula in subsection (6J),—
+
+  - **(a)** *formula amount* is the absolute value of the amount calculated using the formula in subsection (6G):
+
+  - **(b)** *ASC* is the amount of available subscribed capital under this section, before the application of subsection (6I), for shares of the class most similar to the shares issued under the employee share scheme.
+
 ### Subscriptions amount: exclusions for bonus issues
 
 - **(7)** The subscriptions amount does not include—
@@ -203,6 +261,10 @@
 
 - **(20)** The subscriptions amount of a company that is a group investment fund includes the value of the interest of a superannuation fund in the group investment fund at the end of 31 March 1999.
 
+### Subscriptions amount exclusion: employee share scheme
+
+- **(20B)** The subscriptions amount does not include an amount of consideration that the company received for the issue of shares, if the payer of the consideration for the issue of shares is a member of the same wholly-owned group of companies as the company, and the company has, before the application of section YC 4 to the company, voting interests in the payer.
+
 ### 1 July 1994 and subscriptions amount: foreign currency conversions
 
 - **(21)** If an amount of consideration that a company receives for the issue of shares is payable in a foreign currency, the amount paid is treated, for the purposes of this section, as if it were converted into New Zealand currency at the calculation time.
@@ -253,7 +315,15 @@
 
   - **(b)** the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, market value circumstance, market value interest, Maori authority, New Zealand, non-attributing Australian CFC, non-resident company, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest*
+### Subscriptions amount decrease: employee share scheme
+
+- **(29)** An amount equal to the amount of the company’s income under section CV 20 (Employee share schemes) or equal to the amount of income under section CV 20 for another company in the same wholly-owned group of companies, as the case may be, is subtracted from the subscriptions amount—
+
+  - **(a)** for shares of the same class as the shares issued under the employee share scheme by the company; or
+
+  - **(b)** if the company does not issue shares under the employee share scheme, for shares of the class most similar to the shares issued under the employee share scheme.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, deduction, dividend, employee, employee share scheme, exempt income, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, market value circumstance, market value interest, Maori authority, New Zealand, non-attributing Australian CFC, non-resident company, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest, wholly-owned group of companies*
 
 ## History
 
@@ -270,6 +340,20 @@
 - Section CD 43(6C): inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(6D) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(6D): inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(6E) heading: inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6E): inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6F) heading: inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6F): inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6G) heading: inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6G): inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6H) heading: inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6H): inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6I) heading: inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6I): inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6J) heading: inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6J): inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6K) heading: inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6K): inserted, on 29 September 2018, by section 15(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 43(7) heading: replaced, on 30 March 2017, by section 22(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(7)﻿(a): amended, on 30 March 2017, by section 22(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(7)﻿(a): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -278,9 +362,16 @@
 - Section CD 43(8)﻿(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 20(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43(9)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 10(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 43(19) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 43(20B) heading: inserted, on 29 September 2018, by section 15(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(20B): inserted, on 29 September 2018, by section 15(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 43(27)﻿(a): amended, on 1 April 2017, by section 22(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(27)﻿(b): replaced, on 1 April 2017, by section 22(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(29) heading: inserted, on 29 September 2018, by section 15(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(29): inserted, on 29 September 2018, by section 15(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 43 list of defined terms *consideration*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 20(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 43 list of defined terms *deduction*: inserted, on 29 September 2018, by section 15(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43 list of defined terms *employee*: inserted, on 29 September 2018, by section 15(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43 list of defined terms *employee share scheme*: inserted, on 29 September 2018, by section 15(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 43 list of defined terms *FDP*: repealed, on 1 April 2017, by section 22(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 22(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms *FDP ratio*: repealed, on 1 April 2017, by section 22(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -291,3 +382,4 @@
 - Section CD 43 list of defined terms *non-resident company*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 10(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43 list of defined terms *voting interest*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43 list of defined terms *wholly-owned group of companies*: inserted, on 29 September 2018, by section 15(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
