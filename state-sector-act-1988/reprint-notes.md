@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12(1)
+
 State Sector (Ministry of Housing and Urban Development) Order 2018
 
 State Sector (Oranga Tamariki—Ministry for Children) Order 2017
@@ -42,8 +44,6 @@ Part 2 subpart 5
 State Sector (Ministry for Women) Order 2015
 
 State Sector (Ministry for Pacific Peoples) Order 2015
-
-Education Amendment Act 2015 (2015 No 1): section 46(2)
 
 State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014
 
