@@ -2,7 +2,7 @@
 
 - **(1)** The advisory committee has the following functions:
 
-  - **(aa)** to issue guidelines and give advice to the ethics committee on the matters that the ethics committee must take into account in considering whether to give, change, or cancel in accordance with sections 10B to 10D an approval under section 10A for an extension to the applicable period for the storage of a human *in vitro* gamete or a human *in vitro* embryo:
+  - **(aa)** to issue guidelines and give advice to the ethics committee on the matters that the ethics committee must take into account in considering whether to give, change, or cancel in accordance with sections 10B to 10D an approval under section 10A for an extension to the applicable period for the storage of a human *in vitro* gamete or a human *in vitro* embryo:
 
   - **(a)** to issue guidelines and give advice to the ethics committee on any matter relating to any kind of assisted reproductive procedure or human reproductive research and to keep such guidelines and advice under review:
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 35(1)﻿(aa): inserted, on 16 October 2010, by section 9(1) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
-- Section 35(1)﻿(a): amended, on 16 October 2010, by section 9(2) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 35(1)﻿(aa): inserted, on 16 October 2010, by section 9(1) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 35(1)﻿(a): amended, on 16 October 2010, by section 9(2) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).

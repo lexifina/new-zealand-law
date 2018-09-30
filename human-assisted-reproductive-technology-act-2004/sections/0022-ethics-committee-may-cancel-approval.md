@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 22(1)﻿(b)﻿(i): amended, on 16 October 2010, by section 7 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 22(1)﻿(b)﻿(i): amended, on 16 October 2010, by section 7 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).

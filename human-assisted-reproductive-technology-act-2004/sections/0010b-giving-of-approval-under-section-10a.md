@@ -1,8 +1,8 @@
 # Section 10B: Giving of approval under section 10A
 
-- **(1)** The ethics committee may give an approval under section 10A (in this section and sections 10C and 10D called an **approval**) only if—
+- **(1)** The ethics committee may give an approval under section 10A (in this section and sections 10C and 10D called an **approval**) only if—
 
-  - **(a)** the giving of approvals under section 10A is covered in relevant guidelines issued by the advisory committee; and
+  - **(a)** the giving of approvals under section 10A is covered in relevant guidelines issued by the advisory committee; and
 
   - **(b)** the ethics committee is satisfied that the approval is consistent with relevant guidelines issued and relevant advice given by the advisory committee.
 

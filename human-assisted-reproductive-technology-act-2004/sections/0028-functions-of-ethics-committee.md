@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this Part, the ethics committee has the following functions:
 
-  - **(aa)** to consider and determine applications for, and to give, change, and cancel in accordance with sections 10B to 10D, approvals under section 10A for extensions to the applicable period for the storage of a human *in vitro* gamete or a human *in vitro* embryo:
+  - **(aa)** to consider and determine applications for, and to give, change, and cancel in accordance with sections 10B to 10D, approvals under section 10A for extensions to the applicable period for the storage of a human *in vitro* gamete or a human *in vitro* embryo:
 
   - **(a)** to consider and determine applications for approvals for the performance of assisted reproductive procedures or the conduct of human reproductive research:
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 28(1)﻿(aa): inserted, on 16 October 2010, by section 8 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 28(1)﻿(aa): inserted, on 16 October 2010, by section 8 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).

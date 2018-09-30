@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 67(2)﻿(c): amended, on 16 October 2010, by section 10 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 67(2)﻿(c): amended, on 16 October 2010, by section 10 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).

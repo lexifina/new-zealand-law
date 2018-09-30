@@ -6,7 +6,7 @@
 
 - **(3)** After that 6-month period, no person may for any purpose store, manipulate, or use the gamete or embryo.
 
-- **(4)** *Applicable period*, in this section and sections 10A to 10D, and in relation to the gamete or embryo, means—
+- **(4)** *Applicable period*, in this section and sections 10A to 10D, and in relation to the gamete or embryo, means—
 
   - **(a)** a period of 10 years starting when storage of the gamete or embryo began; or
 

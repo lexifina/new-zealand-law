@@ -2,7 +2,7 @@
 
 - **(1)** The ethics committee may change an approval only if—
 
-  - **(a)** the changing of approvals under section 10A is covered in relevant guidelines issued by the advisory committee; and
+  - **(a)** the changing of approvals under section 10A is covered in relevant guidelines issued by the advisory committee; and
 
   - **(b)** the ethics committee is satisfied that the changing of the approval is consistent with relevant guidelines issued and relevant advice given by the advisory committee.
 

@@ -28,7 +28,7 @@ In this Act, unless the context otherwise requires,—
 
 **cloned embryo** means a human embryo that is a genetic copy (whether identical or not) of a living or dead human being, a still-born child, a human embryo, or a human foetus
 
-**Customs officer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
 **donated cell** means the whole or part of an *in vitro* human gamete or other *in vitro* human cell that is donated for reproductive purposes
 
@@ -108,5 +108,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5 *Registrar-General*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 5 *still-born child*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

@@ -19,13 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 District Court Act 2016 (2016 No 49): section 261
 
 Search and Surveillance Act 2012 (2012 No 24): section 257
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Human Assisted Reproductive Technology (Storage) Amendment Act 2010
+Human Assisted Reproductive Technology (Storage) Amendment Act 2010
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
