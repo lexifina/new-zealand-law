@@ -102,9 +102,10 @@
 
   - **(d)** the department of State responsible for the administration of the Corrections Act 2004:
 
-  - **(e)** the department of State responsible for the administration of the Customs and Excise Act 1996.
+  - **(e)** the department of State responsible for the administration of the Customs and Excise Act 2018.
 
 ## History
 
 - Section 303(4): amended, on 28 September 2017, by section 275(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 303(6): repealed, on 28 September 2017, by section 275(2) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 303(8) *specified agency* paragraph (e): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

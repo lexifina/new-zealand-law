@@ -10,7 +10,7 @@
 
     - **(ii)** if applicable, to prevent, with such reasonable force as may be necessary, the disembarkation of any person from the craft otherwise than into an immigration control area:
 
-  - **(c)** subject to section 25 of the Customs and Excise Act 1996, where the craft arrives, or is to arrive, in New Zealand elsewhere than at a place that is or contains an immigration control area because of weather conditions or other unforeseen circumstances, to make appropriate arrangements for all persons on board the craft to report in the manner and within the time prescribed for the purposes of section 103(1)﻿(b):
+  - **(c)** subject to sections 17(3) and 22 of the Customs and Excise Act 2018, where the craft arrives, or is to arrive, in New Zealand elsewhere than at a place that is or contains an immigration control area because of weather conditions or other unforeseen circumstances, to make appropriate arrangements for all persons on board the craft to report in the manner and within the time prescribed for the purposes of section 103(1)﻿(b):
 
   - **(d)** if a stowaway has been found on the craft, to report that fact to an immigration officer as soon as practicable.
 
@@ -28,4 +28,5 @@
 
 ## History
 
+- Section 101(1)﻿(c): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 101(5): repealed, on 28 September 2017, by section 273 of the Intelligence and Security Act 2017 (2017 No 10).

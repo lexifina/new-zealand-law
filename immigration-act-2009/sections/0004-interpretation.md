@@ -32,7 +32,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** giving notice under section 97A(3) of a decision made under section 97A(1)
 
-**arrival hall** means a place licensed under section 12 of the Customs and Excise Act 1996 for the processing of persons arriving in New Zealand
+**arrival hall** means a place licensed under section 59 of the Customs and Excise Act 2018 for the processing of persons arriving in New Zealand
 
 **biometric information**, in relation to a person, means information that comprises—
 
@@ -132,11 +132,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes the person in charge of the craft
 
-**customs officer** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
+**customs officer** has the meaning given to it by section 5(1) of the Customs and Excise Act 2018
 
 **Department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**departure hall** means a place licensed under section 12 of the Customs and Excise Act 1996 for the processing of persons departing from New Zealand
+**departure hall** means a place licensed under section 59 of the Customs and Excise Act 2018 for the processing of persons departing from New Zealand
 
 **dependent child**, in relation to any person, means a child under 18 years of age who is not married or in a civil union and who is dependent on that person, whether or not the child is a child of that person
 
@@ -456,11 +456,14 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *address for service*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *approved system*: replaced, on 28 September 2017, by section 267(1) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4 *arrival hall*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 *biometric information*: replaced, on 22 August 2017, by section 30 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4 *chief executive* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *compulsory education* paragraph (a): amended, on 13 June 2013, by section 45(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 4 *contact address*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *course of study* paragraph (a)﻿(i): amended, on 13 June 2013, by section 45(3) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 *customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4 *departure hall*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 *deportation liability notice*: amended, on 7 May 2015, by section 4(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *deportation order* paragraph (ab): inserted, on 7 May 2015, by section 4(3) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *government agency* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

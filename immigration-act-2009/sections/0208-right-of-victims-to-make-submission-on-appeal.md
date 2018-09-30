@@ -21,4 +21,4 @@
 
 - **(6)** Despite subsection (1), the Tribunal must not have regard to any part of the victim’s submissions that is withheld under subsection (5).
 
-- **(7)** In this section, **victim** means a victim of an offence of a kind referred to in section 29 of the Victims’ Rights Act 2002.
+- **(7)** In this section, **victim** means a victim of an offence of a kind referred to in section 29 of the Victims' Rights Act 2002.

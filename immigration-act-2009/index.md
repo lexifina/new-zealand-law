@@ -511,7 +511,7 @@
 - [Section 294: Information matching to identify immigration status of person sentenced to imprisonment or community-based sentence](sections/0294-information-matching-to-identify-immigration-status-of-person-sentence.md)
 - [Section 295: Information matching to locate person in serious default of payment of fine](sections/0295-information-matching-to-locate-person-in-serious-default-of-payment-of.md)
 - [Section 296: No Crown liability to third parties for fines enforcement action](sections/0296-no-crown-liability-to-third-parties-for-fines-enforcement-action.md)
-- [Section 297: Chief executive may supply information concerning specified fines defaulters to commercial carriers](sections/0297-chief-executive-may-supply-information-concerning-specified-fines-defa.md)
+- [Section 297: Chief executive may supply information concerning specified fines defaulters to commercial carriers](sections/0297-chief-executive-may-supply-information-concerning-specified-fines-defa.md) *(repealed)*
 - [Section 298: Information matching to verify social security benefit matters](sections/0298-information-matching-to-verify-social-security-benefit-matters.md)
 - [Section 299: Information matching to recover costs of visa holder's social security benefit from sponsor](sections/0299-information-matching-to-recover-costs-of-visa-holder-s-social-security.md)
 - [Section 300: Information matching to determine eligibility or liability to pay for publicly funded health and disability support services](sections/0300-information-matching-to-determine-eligibility-or-liability-to-pay-for.md)

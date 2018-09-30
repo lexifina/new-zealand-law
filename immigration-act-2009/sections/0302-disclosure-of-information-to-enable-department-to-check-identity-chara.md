@@ -142,4 +142,8 @@
 
   - **(d)** the department of State responsible for the administration of the Corrections Act 2004:
 
-  - **(e)** the department of State responsible for the administration of the Customs and Excise Act 1996.
+  - **(e)** the department of State responsible for the administration of the Customs and Excise Act 2018.
+
+## History
+
+- Section 302(8) *specified agency* paragraph (e): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

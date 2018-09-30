@@ -12,7 +12,7 @@
 
 - **(4)** In this section and section 106,—
 
-  **customs airport** means an aerodrome designated as a customs airport under section 9 of the Customs and Excise Act 1996
+  **customs airport** means an aerodrome designated as a customs airport under section 55 of the Customs and Excise Act 2018
 
   **domestic passenger**—
 
@@ -31,3 +31,7 @@
   - **(a)** began outside New Zealand; or
 
   - **(b)** began inside New Zealand and is to continue outside New Zealand.
+
+## History
+
+- Section 105(4) *customs airport*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
