@@ -4,7 +4,7 @@
 
 - **(2)** Section 200 is amended by inserting the following subsection after subsection (2):
 
-  - **(2A)** Every person who commits an offence against subsection (1)(b), (c), or (d) involving goods that are tobacco is liable on conviction,—
+  - **(2A)** Every person who commits an offence against subsection (1)﻿(b), (c), or (d) involving goods that are tobacco is liable on conviction,—
 
     - **(a)** in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $20,000, or to both; or
 
@@ -14,7 +14,7 @@
 
 - **(4)** Section 200 is amended by adding the following subsections:
 
-  - **(4)** Every person who commits an offence against subsection (1)(e) involving goods that are tobacco is liable on conviction,—
+  - **(4)** Every person who commits an offence against subsection (1)﻿(e) involving goods that are tobacco is liable on conviction,—
 
     - **(a)** in the case of an individual, to a term of imprisonment not exceeding 6 months or to a fine not exceeding $20,000, or to both; or
 

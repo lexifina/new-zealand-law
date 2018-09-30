@@ -14,6 +14,6 @@ Section 37 is amended by repealing subsection (2) and substituting the following
 
 - **(3)** The provisions of section 25(1A) to (1C) apply with any necessary modifications in respect of—
 
-  - **(a)** any authorisation given by the Chief Executive under subsection (2)(b); and
+  - **(a)** any authorisation given by the Chief Executive under subsection (2)﻿(b); and
 
   - **(b)** any departure from a place in New Zealand (other than a Customs place) in reliance on such an authorisation.

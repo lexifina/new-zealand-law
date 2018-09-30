@@ -6,7 +6,7 @@
 
 - **(2)** Section 286 is amended by inserting the following subsection after subsection (1):
 
-  - **(1A)** Without limiting subsection (1)(a), any regulations made under that provision prescribing areas used for the manufacture or processing of goods (other than tobacco) that are exempted from the requirement of section 10 to be licensed as a Customs controlled area may impose conditions—
+  - **(1A)** Without limiting subsection (1)﻿(a), any regulations made under that provision prescribing areas used for the manufacture or processing of goods (other than tobacco) that are exempted from the requirement of section 10 to be licensed as a Customs controlled area may impose conditions—
 
     - **(a)** as to the nature of the goods being manufactured or processed:
 

@@ -92,7 +92,7 @@ The matters the Chief Executive may take into account when deciding whether or n
 
 ## 235: Determinations where relief granted
 
-- **(1)** If the Chief Executive decides, under section 233(1)(c), to grant relief, the Chief Executive may do so by making any of the following determinations:
+- **(1)** If the Chief Executive decides, under section 233(1)﻿(c), to grant relief, the Chief Executive may do so by making any of the following determinations:
 
   - **(a)** that the goods be given to the applicant or to another person who, but for the seizure, is entitled to their possession:
 
@@ -148,6 +148,6 @@ The goods that are the subject of an appeal under section 235B are condemned to 
 
 - **(b)** the decision of the Customs Appeal Authority on the appeal neither—
 
-  - **(i)** disallows the seizure of the goods under section 233(1)(b) (as applied by section 255(1)); nor
+  - **(i)** disallows the seizure of the goods under section 233(1)﻿(b) (as applied by section 255(1)); nor
 
-  - **(ii)** grants relief under section 233(1)(c) (as applied by section 255(1)).
+  - **(ii)** grants relief under section 233(1)﻿(c) (as applied by section 255(1)).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 2(3): sections 5–7, 11, 13–19, 21, 22, and 24 brought into force, on 24 September 2009, by the Customs and Excise Amendment Act (No 3) 2008 Commencement Order 2009 (SR 2009/252).
+- Section 2(3): sections 5–7, 11, 13–19, 21, 22, and 24 brought into force, on 24 September 2009, by the Customs and Excise Amendment Act (No 3) 2008 Commencement Order 2009 (SR 2009/252).
