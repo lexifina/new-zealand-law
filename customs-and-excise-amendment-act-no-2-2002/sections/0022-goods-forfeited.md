@@ -1,6 +1,6 @@
 # Section 22: Goods forfeited
 
-- **(1)** Section 225(1)(l) of the principal Act is amended by omitting the expression section 2, and substituting the expression section 2(1).
+- **(1)** Section 225(1)﻿(l) of the principal Act is amended by omitting the expression section 2, and substituting the expression section 2(1).
 
 - **(2)** Section 225(1) of the principal Act is amended by inserting, after paragraph (l), the following paragraph:
 

@@ -22,7 +22,7 @@ Sections 149A and 149B(1) apply to—
 
   - **(b)** is conducted by using an aid or aids such as a dog, or a chemical substance, or a mechanical, electrical, x-ray, imaging, or electronic device, or other similar aid, but not by any more invasive means.
 
-- **(3)** If, after a preliminary search under subsection (1), a Customs officer or member of the police has reasonable cause to suspect that a person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), sections 149B to 149D apply.
+- **(3)** If, after a preliminary search under subsection (1), a Customs officer or member of the police has reasonable cause to suspect that a person has hidden on or about his or her person any thing described in section 149B(1)﻿(a), (b), or (c), sections 149B to 149D apply.
 
 ## 149B: Searching of persons if reasonable cause to suspect items hidden
 
@@ -42,7 +42,7 @@ Sections 149A and 149B(1) apply to—
 
     - **(ii)** is about to depart from New Zealand from any place other than a Customs place; and
 
-  - **(b)** has hidden on or about his or her person any thing described in subsection (1)(a), (b), or (c).
+  - **(b)** has hidden on or about his or her person any thing described in subsection (1)﻿(a), (b), or (c).
 
 - **(3)** A Customs officer or member of the police may also cause a person to be detained and searched if the officer or member has reasonable cause to believe that the person—
 
@@ -50,7 +50,7 @@ Sections 149A and 149B(1) apply to—
 
   - **(b)** is in a Customs place; and
 
-  - **(c)** has hidden on or about his or her person any thing described in subsection (1)(a), (b), or (c).
+  - **(c)** has hidden on or about his or her person any thing described in subsection (1)﻿(a), (b), or (c).
 
 - **(4)** Reasonable force may be used if it is necessary for either or both of the following purposes:
 
@@ -66,7 +66,7 @@ Sections 149A and 149B(1) apply to—
 
 ## 149C: Seizure of items found
 
-- **(1)** A Customs officer or member of the police may seize any thing found on or about a person when carrying out a search under section 149B(1), (2), or (3) that the officer or member has reasonable cause to suspect is a thing described in section 149B(1)(a), (b), or (c).
+- **(1)** A Customs officer or member of the police may seize any thing found on or about a person when carrying out a search under section 149B(1), (2), or (3) that the officer or member has reasonable cause to suspect is a thing described in section 149B(1)﻿(a), (b), or (c).
 
 - **(2)** Reasonable force may be used if it is necessary to seize the thing.
 
@@ -80,12 +80,12 @@ Sections 149A and 149B(1) apply to—
 
   - **(a)** in the case of a person detained under section 149B(1),—
 
-    - **(i)** if it appears to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), direct that the person be searched; or
+    - **(i)** if it appears to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in section 149B(1)﻿(a), (b), or (c), direct that the person be searched; or
 
-    - **(ii)** if it does not appear to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), direct that the person be released; or
+    - **(ii)** if it does not appear to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in section 149B(1)﻿(a), (b), or (c), direct that the person be released; or
 
   - **(b)** in the case of a person detained under section 149B(2) or (3),—
 
-    - **(i)** if it appears to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), direct that the person be searched; or
+    - **(i)** if it appears to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in section 149B(1)﻿(a), (b), or (c), direct that the person be searched; or
 
-    - **(ii)** if it does not appear to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in section 149B(1)(a), (b), or (c), direct that the person be released.
+    - **(ii)** if it does not appear to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in section 149B(1)﻿(a), (b), or (c), direct that the person be released.

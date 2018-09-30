@@ -10,7 +10,7 @@
 
   - **(a)** in relation to any goods, means the arrival of the goods in New Zealand in any manner, whether lawfully or unlawfully, from a point outside New Zealand; and
 
-  - **(b)** in relation to electronic publications referred to in section 54(1)(aa), includes the arrival of the electronic publication in New Zealand by transmission by any means (other than by broadcasting) from a point outside New Zealand.
+  - **(b)** in relation to electronic publications referred to in section 54(1)﻿(aa), includes the arrival of the electronic publication in New Zealand by transmission by any means (other than by broadcasting) from a point outside New Zealand.
 
 - **(3)** Section 2(1) of the principal Act is amended by repealing the definition of *manufacture*, and substituting the following definition:
 
@@ -28,7 +28,7 @@
 
 - **(4)** Section 2 of the principal Act is amended by adding the following subsection:
 
-  - **(3)** For the purposes of paragraph (c)(ii) of the definition of *manufacture* in subsection (1), the term **ancillary process**, in relation to the manufacture of goods specified in the Third Schedule that are neither tobacco nor a fuel, means any 1 or more of the following processes:
+  - **(3)** For the purposes of paragraph (c)﻿(ii) of the definition of *manufacture* in subsection (1), the term **ancillary process**, in relation to the manufacture of goods specified in the Third Schedule that are neither tobacco nor a fuel, means any 1 or more of the following processes:
 
     - **(a)** filtering the goods, diluting the goods, or blending the goods with other goods (whether the other goods are the same as, similar to, or different from, the goods):
 
