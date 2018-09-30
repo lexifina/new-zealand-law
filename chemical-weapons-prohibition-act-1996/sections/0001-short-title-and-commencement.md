@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): Chemical Weapons (Prohibition) Act 1996 brought into force, on 29 April 1997, by the Chemical Weapons (Prohibition) Act Commencement Order 1997 (SR 1997/47).
+- Section 1(2): Chemical Weapons (Prohibition) Act 1996 brought into force, on 29 April 1997, by clause 2 of the Chemical Weapons (Prohibition) Act Commencement Order 1997 (SR 1997/47).

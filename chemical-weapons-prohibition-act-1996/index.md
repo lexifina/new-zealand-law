@@ -20,7 +20,7 @@
 - [Section 8: Riot control agents](sections/0008-riot-control-agents.md)
 - [Section 9: Schedule 1 toxic chemicals](sections/0009-schedule-1-toxic-chemicals.md)
 - [Section 10: Imports and exports of toxic chemicals and precursors](sections/0010-imports-and-exports-of-toxic-chemicals-and-precursors.md)
-- [Section 11: Application of Customs and Excise Act 1996](sections/0011-application-of-customs-and-excise-act-1996.md)
+- [Section 11: Application of Customs and Excise Act 2018](sections/0011-application-of-customs-and-excise-act-2018.md)
 
 ### Part 3: Information and documents
 

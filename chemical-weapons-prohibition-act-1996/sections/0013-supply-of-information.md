@@ -10,7 +10,7 @@
 
   - **(d)** send those periodic reports to the Secretary at intervals specified by the Minister or by regulation.
 
-- **(2)** The records and reports under subsection (1)(b) to (d) must be sufficient to satisfy the Minister that the Convention and the provisions of this Act and any regulations made under this Act are being complied with.
+- **(2)** The records and reports under subsection (1)﻿(b) to (d) must be sufficient to satisfy the Minister that the Convention and the provisions of this Act and any regulations made under this Act are being complied with.
 
 - **(3)** Every person who refuses or fails, without reasonable excuse, to comply with subsection (1) commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000.
 

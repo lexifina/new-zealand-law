@@ -118,9 +118,9 @@ For the purposes of this Convention:
 
   - **(b)** Does not mean:
 
-    - **(i)** Any facility having a production capacity for synthesis of chemicals specified in subparagraph (a)(i) that is less than 1 tonne;
+    - **(i)** Any facility having a production capacity for synthesis of chemicals specified in subparagraph (a)﻿(i) that is less than 1 tonne;
 
-    - **(ii)** Any facility in which a chemical specified in subparagraph (a)(i) is or was produced as an unavoidable by-product of activities for purposes not prohibited under this Convention, provided that the chemical does not exceed 3 per cent of the total product and that the facility is subject to declaration and inspection under the Annex on Implementation and Verification (hereinafter referred to as Verification Annex); or
+    - **(ii)** Any facility in which a chemical specified in subparagraph (a)﻿(i) is or was produced as an unavoidable by-product of activities for purposes not prohibited under this Convention, provided that the chemical does not exceed 3 per cent of the total product and that the facility is subject to declaration and inspection under the Annex on Implementation and Verification (hereinafter referred to as Verification Annex); or
 
     - **(iii)** The single small-scale facility for production of chemicals listed in Schedule 1 for purposes not prohibited under this Convention as referred to in Part VI of the Verification Annex.
 
@@ -1091,7 +1091,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 | (16) | Methyldiethanolamine |  | (105–59–9) |
 | (17) | Triethanolamine |  | (102–71–6) |
 
-### Annex on Implementation and Verification(Verification Annex)
+### Annex on Implementation and Verification (Verification Annex)
 
 ### Contents
 
@@ -1167,7 +1167,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
     - **(ii)** Any building, including underground structures, which has distinctive features which distinguish it from buildings normally used for chemical production or filling activities not prohibited under this Convention.
 
-  - **(b)** Standard Building means any building, including underground structures, constructed to prevailing industry standards for facilities not producing any chemical specified in Article II, paragraph 8(a)(i), or corrosive chemicals.
+  - **(b)** Standard Building means any building, including underground structures, constructed to prevailing industry standards for facilities not producing any chemical specified in Article II, paragraph 8(a)﻿(i), or corrosive chemicals.
 
 - **(3.)** Challenge Inspection means the inspection of any facility or location in the territory or in any other place under the jurisdiction or control of a State Party requested by another State Party pursuant to Article IX, paragraphs 8 to 25.
 
@@ -1177,11 +1177,11 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
   - **(a)** Specialized Equipment means:
 
-    - **(i)** The main production train, including any reactor or equipment for product synthesis, separation or purification, any equipment used directly for heat transfer in the final technological stage, such as in reactors or in product separation, as well as any other equipment which has been in contact with any chemical specified in Article II, paragraph 8(a)(i), or would be in contact with such a chemical if the facility were operated;
+    - **(i)** The main production train, including any reactor or equipment for product synthesis, separation or purification, any equipment used directly for heat transfer in the final technological stage, such as in reactors or in product separation, as well as any other equipment which has been in contact with any chemical specified in Article II, paragraph 8(a)﻿(i), or would be in contact with such a chemical if the facility were operated;
 
     - **(ii)** Any chemical weapon filling machines;
 
-    - **(iii)** Any other equipment specially designed, built or installed for the operation of the facility as a chemical weapons production facility, as distinct from a facility constructed according to prevailing commercial industry standards for facilities not producing any chemical specified in Article II, paragraph 8(a)(i), or corrosive chemicals, such as: equipment made of high-nickel alloys or other special corrosion-resistant material; special equipment for waste control, waste treatment, air filtering, or solvent recovery; special containment enclosures and safety shields; non-standard laboratory equipment used to analyse toxic chemicals for chemical weapons purposes; custom-designed process control panels; or dedicated spares for specialized equipment.
+    - **(iii)** Any other equipment specially designed, built or installed for the operation of the facility as a chemical weapons production facility, as distinct from a facility constructed according to prevailing commercial industry standards for facilities not producing any chemical specified in Article II, paragraph 8(a)﻿(i), or corrosive chemicals, such as: equipment made of high-nickel alloys or other special corrosion-resistant material; special equipment for waste control, waste treatment, air filtering, or solvent recovery; special containment enclosures and safety shields; non-standard laboratory equipment used to analyse toxic chemicals for chemical weapons purposes; custom-designed process control panels; or dedicated spares for specialized equipment.
 
   - **(b)** Standard Equipment means:
 
@@ -1632,7 +1632,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
 ### Chemical weapons
 
-- **(1.)** The declaration of chemical weapons by a State Party pursuant to Article III, paragraph 1(a)(ii), shall include the following:
+- **(1.)** The declaration of chemical weapons by a State Party pursuant to Article III, paragraph 1(a)﻿(ii), shall include the following:
 
   - **(a)** The aggregate quantity of each chemical declared;
 
@@ -1654,7 +1654,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
     - **(iv)** Chemicals specifically designed for use directly in connection with the employment of munitions, sub-munitions, devices or equipment specified in sub-subparagraph (ii).
 
-- **(2.)** For the declaration of chemicals referred to in paragraph 1(c)(i) the following shall apply:
+- **(2.)** For the declaration of chemicals referred to in paragraph 1(c)﻿(i) the following shall apply:
 
   - **(a)** Chemicals shall be declared in accordance with the Schedules specified in the Annex on Chemicals;
 
@@ -1698,7 +1698,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
   - **(i)** In addition, for chemicals stored in bulk, the percentage purity shall be declared, if known.
 
-- **(3.)** For each type of unfilled munitions, sub-munitions, devices or equipment, referred to in paragraph 1(c)(ii), the information shall include:
+- **(3.)** For each type of unfilled munitions, sub-munitions, devices or equipment, referred to in paragraph 1(c)﻿(ii), the information shall include:
 
   - **(a)** The number of items;
 
@@ -1706,22 +1706,22 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
   - **(c)** The intended chemical fill.
 
-### Declarations of chemical weapons pursuant to Article III, paragraph 1(a)(iii)
+### Declarations of chemical weapons pursuant to Article III, paragraph 1(a)﻿(iii)
 
-- **(4.)** The declaration of chemical weapons pursuant to Article III, paragraph 1(a)(iii), shall contain all information specified in paragraphs 1 to 3 above.
+- **(4.)** The declaration of chemical weapons pursuant to Article III, paragraph 1(a)﻿(iii), shall contain all information specified in paragraphs 1 to 3 above.
   It is the responsibility of the State Party on whose territory the chemical weapons are located to make appropriate arrangements with the other State to ensure that the declarations are made.
   If the State Party on whose territory the chemical weapons are located is not able to fulfil its obligations under this paragraph, it shall state the reasons therefor.
 
 ### Declarations of past tranfers and receipts
 
-- **(5.)** A State Party that has transferred or received chemical weapons since 1 January 1946 shall declare these transfers or receipts pursuant to Article III, paragraph 1(a)(iv), provided the amount transferred or received exceeded 1 tonne per chemical per year in bulk and/or munition form.
+- **(5.)** A State Party that has transferred or received chemical weapons since 1 January 1946 shall declare these transfers or receipts pursuant to Article III, paragraph 1(a)﻿(iv), provided the amount transferred or received exceeded 1 tonne per chemical per year in bulk and/or munition form.
   This declaration shall be made according to the inventory format specified in paragraphs 1 and 2.
   This declaration shall also indicate the supplier and recipient countries, the dates of the transfers or receipts and, as precisely as possible, the current location of the transferred items.
   When not all the specified information is available for transfers or receipts of chemical weapons for the period between 1 January 1946 and 1 January 1970, the State Party shall declare whatever information is still available to it and provide an explanation as to why it cannot submit a full declaration.
 
 ### Submission of the general plan for destruction of chemical weapons
 
-- **(6.)** The general plan for destruction of chemical weapons submitted pursuant to Article III, paragraph 1(a)(v), shall provide an overview of the entire national chemical weapons destruction programme of the State Party and information on the efforts of the State Party to fulfil the destruction requirements contained in this Convention.
+- **(6.)** The general plan for destruction of chemical weapons submitted pursuant to Article III, paragraph 1(a)﻿(v), shall provide an overview of the entire national chemical weapons destruction programme of the State Party and information on the efforts of the State Party to fulfil the destruction requirements contained in this Convention.
   The plan shall specify:
 
   - **(a)** A general schedule for destruction, giving types and approximate quantities of chemical weapons planned to be destroyed in each annual destruction period for each existing chemical weapons destruction facility and, if possible, for each planned chemical weapons destruction facility;
@@ -1824,7 +1824,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
 ### Modification of intermediate destruction deadlines
 
-- **(20.)** The Executive Council shall review the general plans for destruction of chemical weapons, submitted pursuant to Article III, paragraph 1(a)(v), and in accordance with paragraph 6, *inter alia*, to assess their conformity with the order of destruction set forth in paragraphs 15 to 19.
+- **(20.)** The Executive Council shall review the general plans for destruction of chemical weapons, submitted pursuant to Article III, paragraph 1(a)﻿(v), and in accordance with paragraph 6, *inter alia*, to assess their conformity with the order of destruction set forth in paragraphs 15 to 19.
   The Executive Council shall consult with any State Party whose plan does not conform, with the objective of bringing the plan into conformity.
 
 - **(21.)** If a State Party, due to exceptional circumstances beyond its control, believes that it cannot achieve the level of destruction specified for Phase 1, Phase 2 or Phase 3 of the order of destruction of Category 1 chemical weapons, it may propose changes in those levels.
@@ -2089,7 +2089,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
 - **(3.)** A State Party which has on its territory old chemical weapons as defined in Article II, paragraph 5(a), shall, not later than 30 days after this Convention enters into force for it, submit to the Technical Secretariat all available relevant information, including, to the extent possible, the location, type, quantity and the present condition of these old chemical weapons.
 
-  In the case of old chemical weapons as defined in Article II, paragraph 5(b), the State Party shall submit to the Technical Secretariat a declaration pursuant to Article III, paragraph 1(b)(i), including, to the extent possible, the information specified in Part IV(A), paragraphs 1 to 3, of this Annex.
+  In the case of old chemical weapons as defined in Article II, paragraph 5(b), the State Party shall submit to the Technical Secretariat a declaration pursuant to Article III, paragraph 1(b)﻿(i), including, to the extent possible, the information specified in Part IV(A), paragraphs 1 to 3, of this Annex.
 
 - **(4.)** A State Party which discovers old chemical weapons after this Convention enters into force for it shall submit to the Technical Secretariat the information specified in paragraph 3 not later than 180 days after the discovery of the old chemical weapons.
 
@@ -2146,7 +2146,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
 ### Declarations of chemical weapons production facilities
 
-- **(1.)** The declaration of chemical weapons production facilities by a State Party pursuant to Article III, paragraph 1(c)(ii), shall contain for each facility:
+- **(1.)** The declaration of chemical weapons production facilities by a State Party pursuant to Article III, paragraph 1(c)﻿(ii), shall contain for each facility:
 
   - **(a)** The name of the facility, the names of the owners, and the names of the companies or enterprises operating the facility since 1 January 1946;
 
@@ -2190,15 +2190,15 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
   - **(k)** A statement as to whether the facility will be converted for the destruction of chemical weapons and, if so, the dates for such conversions.
 
-### Declarations of chemical weapons production facilities pursuant to Article III, paragraph 1(c)(iii)
+### Declarations of chemical weapons production facilities pursuant to Article III, paragraph 1(c)﻿(iii)
 
-- **(2.)** The declaration of chemical weapons production facilities pursuant to Article III, paragraph 1(c)(iii), shall contain all information specified in paragraph 1 above.
+- **(2.)** The declaration of chemical weapons production facilities pursuant to Article III, paragraph 1(c)﻿(iii), shall contain all information specified in paragraph 1 above.
   It is the responsibility of the State Party on whose territory the facility is or has been located to make appropriate arrangements with the other State to ensure that the declarations are made.
   If the State Party on whose territory the facility is or has been located is not able to fulfil this obligation, it shall state the reasons therefor.
 
 ### Declarations of past transfers and receipts
 
-- **(3.)** A State Party that has transferred or received chemical weapons production equipment since 1 January 1946 shall declare these transfers and receipts pursuant to Article III, paragraph 1(c)(iv), and in accordance with paragraph 5 below.
+- **(3.)** A State Party that has transferred or received chemical weapons production equipment since 1 January 1946 shall declare these transfers and receipts pursuant to Article III, paragraph 1(c)﻿(iv), and in accordance with paragraph 5 below.
   When not all the specified information is available for transfer and receipt of such equipment for the period between 1 January 1946 and 1 January 1970, the State Party shall declare whatever information is still available to it and provide an explanation as to why it cannot submit a full declaration.
 
 - **(4.)** Chemical weapons production equipment referred to in paragraph 3 means:
@@ -2267,7 +2267,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
   - **(d)** Methods of destruction.
 
-- **(10.)** For a chemical weapons production facility declared pursuant to Article III, paragraph 1(c)(iii), it is the responsibility of the State Party on whose territory the facility is or has been located to make appropriate arrangements to ensure that the declarations specified in paragraphs 6 to 9 above are made.
+- **(10.)** For a chemical weapons production facility declared pursuant to Article III, paragraph 1(c)﻿(iii), it is the responsibility of the State Party on whose territory the facility is or has been located to make appropriate arrangements to ensure that the declarations specified in paragraphs 6 to 9 above are made.
   If the State Party on whose territory the facility is or has been located is not able to fulfil this obligation, it shall state the reasons therefor.
 
 ### B.: Destruction
@@ -2549,7 +2549,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 - **(64.)** A request to use a chemical weapons production facility for purposes not prohibited under this Convention may be made for any facility that a State Party is already using for such purposes before this Convention enters into force for it, or that it plans to use for such purposes.
 
 - **(65.)** For a chemical weapons production facility that is being used for purposes not prohibited under this Convention when this Convention enters into force for the State Party, the request shall be submitted to the Director-General not later than 30 days after this Convention enters into force for the State Party.
-  The request shall contain, in addition to data submitted in accordance with paragraph 1(h)(iii), the following information:
+  The request shall contain, in addition to data submitted in accordance with paragraph 1(h)﻿(iii), the following information:
 
   - **(a)** A detailed justification for the request;
 
@@ -2695,7 +2695,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
 - **(86.)** Costs of verification of the converted facility shall be allocated in association with Article V, paragraph 19.
 
-### Part VI: Activities not prohibited under this Convention in accordance with Article VIRegime for Schedule 1 chemicals and facilities related to such chemicals
+### Part VI: Activities not prohibited under this Convention in accordance with Article VI Regime for Schedule 1 chemicals and facilities related to such chemicals
 
 ### A.: General provisions
 
@@ -2885,7 +2885,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
 - **(32.)** Each State Party planning to establish such a facility after entry into force of this Convention shall conclude a facility agreement with the Organization before the facility begins operation or is used.
 
-### Part VII: Activities not prohibited under this Convention in accordance with Article VIRegime for Schedule 2 chemicals and facilities related to such chemicals
+### Part VII: Activities not prohibited under this Convention in accordance with Article VI Regime for Schedule 2 chemicals and facilities related to such chemicals
 
 ### A.: Declarations
 
@@ -2990,7 +2990,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
 ### Information to States Parties
 
-- **(11.)** A list of plant sites declared under this Section together with the information provided under paragraphs 6, 7(a), 7(c), 7(d)(i), 7(d)(iii), 8(a) and 10 shall be transmitted by the Technical Secretariat to States Parties upon request.
+- **(11.)** A list of plant sites declared under this Section together with the information provided under paragraphs 6, 7(a), 7(c), 7(d)﻿(i), 7(d)﻿(iii), 8(a) and 10 shall be transmitted by the Technical Secretariat to States Parties upon request.
 
 ### B.: Verification
 
@@ -3108,7 +3108,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
   - **(e)** The name(s) and address(es) of the end-user(s).
 
-### Part VIII: Activities not prohibited under this Convention in accordance with Article VIRegime for Schedule 3 chemicals and facilities related to such chemicals
+### Part VIII: Activities not prohibited under this Convention in accordance with Article VI Regime for Schedule 3 chemicals and facilities related to such chemicals
 
 ### A.: Declarations
 
@@ -3265,7 +3265,7 @@ A chemical marked * on Schedule 2, part A, is subject to special thresholds for 
 
 - **(27.)** Five years after entry into force of this Convention, the Conference shall consider the need to establish other measures regarding transfers of Schedule 3 chemicals to States not Party to this Convention.
 
-### Part IX: Activities not prohibited under this Convention in accordance with Article VIRegime for other chemical production facilities
+### Part IX: Activities not prohibited under this Convention in accordance with Article VI Regime for other chemical production facilities
 
 ### A.: Declarations
 

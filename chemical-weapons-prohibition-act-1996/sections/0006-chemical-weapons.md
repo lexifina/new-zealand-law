@@ -16,7 +16,7 @@
 
 - **(2)** Nothing in subsection (1) applies in respect of any seizure of chemical weapons by the Crown under the authority of this or any other Act.
 
-- **(3)** Nothing in subsection (1)(e) limits the provisions of Part 4 of the Crimes Act 1961.
+- **(3)** Nothing in subsection (1)﻿(e) limits the provisions of Part 4 of the Crimes Act 1961.
 
 ## History
 
