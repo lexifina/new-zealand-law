@@ -12,7 +12,7 @@
 
   **Convention** means the Convention on Cluster Munitions, done at Dublin on 30 May 2008 (a copy of the English text of which is set out in the Schedule); and includes any amendments to the Convention made in accordance with Article 13 of the Convention that are, or will become, binding on New Zealand from time to time
 
-  **Customs officer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+  **Customs officer** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
   **dispenser** means a container that is designed to disperse or release explosive bomblets, and is affixed to an aircraft at the time of dispersal or release
 
@@ -73,3 +73,7 @@
   **unexploded submunition** means an explosive submunition that has been dispersed or released by, or otherwise separated from, a cluster munition and has failed to explode as intended.
 
 - **(2)** Unless the context otherwise requires, terms and expressions used and not defined in this Act but defined in the Convention have the same meaning as in the Convention.
+
+## History
+
+- Section 5(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

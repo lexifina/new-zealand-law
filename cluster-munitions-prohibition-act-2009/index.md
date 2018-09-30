@@ -29,7 +29,7 @@
 #### Subpart 2: Actions in relation to cluster munitions
 
 - [Section 13: Seizure, forfeiture, and destruction of cluster munitions](sections/0013-seizure-forfeiture-and-destruction-of-cluster-munitions.md)
-- [Section 14: Application of Customs and Excise Act 1996 to import and export of cluster munitions](sections/0014-application-of-customs-and-excise-act-1996-to-import-and-export-of-clu.md)
+- [Section 14: Application of Customs and Excise Act 2018 to import and export of cluster munitions](sections/0014-application-of-customs-and-excise-act-2018-to-import-and-export-of-clu.md)
 - [Section 15: Minister may authorise cluster munitions for certain purposes](sections/0015-minister-may-authorise-cluster-munitions-for-certain-purposes.md)
 
 #### Subpart 3: Information

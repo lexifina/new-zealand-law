@@ -6,13 +6,9 @@
 
   **cluster munition** has the meaning given to it by section 6 of the Cluster Munitions Prohibition Act 2009
 
-  .
-
-- **(3)** Section 3(2)(a) is amended by inserting the following subparagraph after subparagraph (iv):
+- **(3)** Section 3(2)﻿(a) is amended by inserting the following subparagraph after subparagraph (iv):
 
   - **(iva)** an officer as defined by section 7 of the Cluster Munitions Prohibition Act 2009; or
-
-  .
 
 - **(4)** Section 5(3A) is amended by adding or cluster munitions.
 

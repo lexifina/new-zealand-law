@@ -12,4 +12,4 @@
 
     - **(ii)** destroyed by an officer.
 
-- **(2)** A cluster munition to be destroyed under subsection (1)(c)(ii) must be retained, pending destruction, as the Minister thinks fit.
+- **(2)** A cluster munition to be destroyed under subsection (1)﻿(c)﻿(ii) must be retained, pending destruction, as the Minister thinks fit.
