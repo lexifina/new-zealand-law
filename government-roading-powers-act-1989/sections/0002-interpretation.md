@@ -16,7 +16,7 @@
 
   **Crown Bank Account** has the same meaning as in the Public Finance Act 1989
 
-  **excise duty** means excise duty payable on motor spirits, compressed natural gas, and liquefied petroleum gas under the Customs and Excise Act 1996
+  **excise duty** means excise duty payable on motor spirits, compressed natural gas, and liquefied petroleum gas under the Customs and Excise Act 2018
 
   **financial year**, in relation to the Agency, means the period of 12 months commencing on 1 July in any year and ending with the close of 30 June in the next year
 
@@ -86,6 +86,7 @@
 - Section 2(1) *district roading programme*: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *employee of the Board*: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *excise duty*: replaced, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *excise duty*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *fees and charges*: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *land transport*: replaced, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).

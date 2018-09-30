@@ -24,7 +24,7 @@
 
 ### Local Government Act 1974 (1974 No 66) (RS Vol 20, p 1)
 
-*Amendment(s) incorporated in the Act(s)Act(s)*.
+*Amendment(s) incorporated in the Act(s)*.
 
 ### Local Government Amendment Act (No 2) 1977 (1977 No 109) (RS Vol 20, p 645)
 

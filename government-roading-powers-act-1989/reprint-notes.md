@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Land Transport Amendment Act 2017 (2017 No 34): section 102
 
 Statutes Repeal Act 2017 (2017 No 23): section 4(1)
