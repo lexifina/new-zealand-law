@@ -18,7 +18,7 @@ The following sections are inserted after section 76B:
 
   - **(c)** Orders in Council amending or modifying the Excise and Excise-equivalent Duties Table and made under section 77, 78, 79, or 79A on or after 1 January 2010.
 
-- **(3)** Every version of the Excise and Excise-equivalent Duties Table referred to in subsection (2)(a) and published or made available under subsection (1) must—
+- **(3)** Every version of the Excise and Excise-equivalent Duties Table referred to in subsection (2)﻿(a) and published or made available under subsection (1) must—
 
   - **(a)** indicate that it is that Table as in force at the beginning of a stated date; and
 

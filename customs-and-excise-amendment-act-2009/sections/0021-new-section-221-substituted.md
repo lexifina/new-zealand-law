@@ -12,7 +12,7 @@ Section 221 is repealed and the following section substituted:
 
   - **(c)** any person who is not a Customs officer but is an agent or employee of the Customs nominated by the chief executive.
 
-- **(2)** Any Customs officer or agent or employee of the Customs purporting to act pursuant to a nomination of the chief executive under subsection (1)(b) or (c) is, in the absence of proof to the contrary, presumed to have been so nominated.
+- **(2)** Any Customs officer or agent or employee of the Customs purporting to act pursuant to a nomination of the chief executive under subsection (1)﻿(b) or (c) is, in the absence of proof to the contrary, presumed to have been so nominated.
 
 - **(3)** An information under the Summary Proceedings Act 1957 for an offence against section 216 of this Act must be laid by the Registrar of a Customs Appeal Authority.
 

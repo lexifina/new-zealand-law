@@ -8,7 +8,7 @@
 
 ## 28: Deadline prescribed for entry of goods for export
 
-The deadline before which an entry of goods to which section 49(1) of the Act applies must be made (unless the chief executive under section 49(1)(b) of the Act allows the entry to be made before a later deadline) is 48 hours before the goods are shipped for export.
+The deadline before which an entry of goods to which section 49(1) of the Act applies must be made (unless the chief executive under section 49(1)﻿(b) of the Act allows the entry to be made before a later deadline) is 48 hours before the goods are shipped for export.
 
 - **(3)** Section 49 is amended by adding the following subsection:
 
@@ -22,4 +22,4 @@ The deadline before which an entry of goods to which section 49(1) of the Act ap
 
     - **(d)** the safety of the craft that will carry the goods, or of other goods to be carried on that craft.
 
-- **(4)** Section 210(1)(a) is amended by omitting subsection (1) or subsection (5) and substituting subsection (1), (5), or (6).
+- **(4)** Section 210(1)﻿(a) is amended by omitting subsection (1) or subsection (5) and substituting subsection (1), (5), or (6).

@@ -4,7 +4,7 @@
 
 ### Part 1: Consequential amendments relating to use of future technology
 
-### Section 20(1)(ab)
+### Section 20(1)﻿(ab)
 
 Insert in relation after a package.
 
@@ -48,19 +48,19 @@ Omit applying a Customs seal and substitute using a Customs seal in relation.
 
 Paragraph (a): omit applied and substitute used in relation.
 
-Paragraph (b)(ii): insert in relation after package.
+Paragraph (b)﻿(ii): insert in relation after package.
 
-Paragraph (b)(ii): omit applied and substitute used.
+Paragraph (b)﻿(ii): omit applied and substitute used.
 
 Paragraph (c): insert in relation after package in each place where it appears.
 
 Paragraph (c): omit applied and substitute used in each place where it appears.
 
-Paragraph (d)(ii): insert in relation after package.
+Paragraph (d)﻿(ii): insert in relation after package.
 
-Paragraph (d)(ii): omit applied and substitute used.
+Paragraph (d)﻿(ii): omit applied and substitute used.
 
-### Section 53E(1)(b)
+### Section 53E(1)﻿(b)
 
 Omit seal or markings to be applied and substitute seal, marking, substance, or device to be used in relation.
 
@@ -74,7 +74,7 @@ Insert *in relation* after *Customs seals*.
 
 Subsection (1): repeal and substitute:
 
-- **(1)** Nothing in this Act prevents a Customs seal from being used in relation to a Customs-approved secure package after an approved seal, marking, substance, or device of the kind referred to in section 53E(1)(b) has been used in relation to the package in accordance with the relevant Customs-approved secure exports scheme.
+- **(1)** Nothing in this Act prevents a Customs seal from being used in relation to a Customs-approved secure package after an approved seal, marking, substance, or device of the kind referred to in section 53E(1)﻿(b) has been used in relation to the package in accordance with the relevant Customs-approved secure exports scheme.
 
 Subsection (2): omit applied and substitute used in relation.
 
@@ -86,11 +86,11 @@ Omit or in a package to which a Customs seal has been applied and substitute or 
 
 Subsection (2): omit or in a package to which a Customs seal has been applied in each place where it appears and substitute in each case or in a package in relation to which a Customs seal has been used.
 
-Subsection (3)(a): omit a package to which a Customs seal was applied or in a Customs-approved secure package to which a seal or marking of the kind referred to in section 53E(1)(b) was applied and substitute a package in relation to which a Customs seal was used or in a Customs-approved secure package in relation to which a seal, marking, substance, or device of the kind referred to in section 53E(1)(b) was used.
+Subsection (3)﻿(a): omit a package to which a Customs seal was applied or in a Customs-approved secure package to which a seal or marking of the kind referred to in section 53E(1)﻿(b) was applied and substitute a package in relation to which a Customs seal was used or in a Customs-approved secure package in relation to which a seal, marking, substance, or device of the kind referred to in section 53E(1)﻿(b) was used.
 
-Subsection (3)(c): omit seal or marking and substitute seal, marking, substance, or device.
+Subsection (3)﻿(c): omit seal or marking and substitute seal, marking, substance, or device.
 
-### Section 151(7)(b)
+### Section 151(7)﻿(b)
 
 Omit a package to which a Customs seal has been applied and substitute a package in relation to which a Customs seal has been used.
 
@@ -112,21 +112,21 @@ Omit or seal that has been placed by a Customs officer on any goods and substitu
 
 ### Section 210A
 
-Subsection (1)(a): omit applies a Customs seal to and substitute uses a Customs seal in relation to.
+Subsection (1)﻿(a): omit applies a Customs seal to and substitute uses a Customs seal in relation to.
 
-Subsection (1)(b): omit applied and substitute used in relation.
+Subsection (1)﻿(b): omit applied and substitute used in relation.
 
-Subsection (1)(c): omit applies and substitute uses.
+Subsection (1)﻿(c): omit applies and substitute uses.
 
-Subsection (1)(c): insert in relation after section 53E(1)(b).
+Subsection (1)﻿(c): insert in relation after section 53E(1)﻿(b).
 
-Subsection (2)(a): insert in relation after a package.
+Subsection (2)﻿(a): insert in relation after a package.
 
-Subsection (2)(a): omit applied and substitute used.
+Subsection (2)﻿(a): omit applied and substitute used.
 
-Subsection (2)(b): insert in relation after package.
+Subsection (2)﻿(b): insert in relation after package.
 
-Subsection (2)(b): omit applied and substitute used.
+Subsection (2)﻿(b): omit applied and substitute used.
 
 ### Heading to section 278
 
@@ -192,7 +192,7 @@ Omit or an authorised person.
 
 Subsections (1), (2), and (4): omit or authorised person in each place where it appears.
 
-Subsection (4)(b): omit or an authorised person.
+Subsection (4)﻿(b): omit or an authorised person.
 
 ### Section 166A
 
@@ -202,17 +202,17 @@ Omit or authorised person.
 
 Omit or authorised person.
 
-### Section 177(1)(a)
+### Section 177(1)﻿(a)
 
 Omit or authorised person.
 
-### Section 178(1)(a)
+### Section 178(1)﻿(a)
 
 Omit or authorised person in each place where it appears.
 
 Omit or an authorised person.
 
-### Section 191(1)(e)
+### Section 191(1)﻿(e)
 
 Omit or authorised person.
 
@@ -240,13 +240,13 @@ Subsection (1): definition of *excisable goods*: repeal and substitute:
 
 Subsection (1): definition of *manufacture*: omit the words before paragraph (a) and substitute **manufacture**, in relation to goods specified in the Excise and Excise-equivalent Duties Table, means,—.
 
-Subsection (2)(d) and (e): repeal and substitute:
+Subsection (2)﻿(d) and (e): repeal and substitute:
 
 - **(d)** the term *per litre*, in respect of the levying of excise duty, for all excise items under the heading *Fuels* in Part A of the Excise and Excise-equivalent Duties Table, means the quantity of product expressed in litres at a temperature of 15°C:
 
 - **(e)** the term *per litre*, in respect of the levying of excise-equivalent duty, for all Tariff items under the heading *Fuels* in Part B of the Excise and Excise-equivalent Duties Table, means the quantity of product expressed in litres at a temperature of 15°C.
 
-Subsection (3): omit the words before paragraph (a) and substitute For the purposes of paragraph (c)(ii) of the definition of manufacture in subsection (1), the term *ancillary process*, in relation to the manufacture of goods specified in the Excise and Excise-equivalent Duties Table that are neither tobacco nor a fuel, means 1 or more of the following processes:.
+Subsection (3): omit the words before paragraph (a) and substitute For the purposes of paragraph (c)﻿(ii) of the definition of manufacture in subsection (1), the term *ancillary process*, in relation to the manufacture of goods specified in the Excise and Excise-equivalent Duties Table that are neither tobacco nor a fuel, means 1 or more of the following processes:.
 
 ### Section 10(a)
 
@@ -318,7 +318,7 @@ Repeal and substitute:
 
   - **(c)** revoking, suspending, inserting, or amending a statistical unit in the Excise and Excise-equivalent Duties Table.
 
-- **(2)** Despite subsection (1)(c), the chief executive may, by notice in the *Gazette*, revoke, suspend, insert, or amend a statistical unit in the Excise and Excise-equivalent Duties Table.
+- **(2)** Despite subsection (1)﻿(c), the chief executive may, by notice in the *Gazette*, revoke, suspend, insert, or amend a statistical unit in the Excise and Excise-equivalent Duties Table.
 
 - **(3)** No amendment made pursuant to this section may alter the duties or exemptions from duty under this Act applicable to goods classified under an item or heading so amended.
 
@@ -366,7 +366,7 @@ Repeal and substitute:
 
   - **(c)** tariff item number 2207.10.29 in Part B of the Excise and Excise-equivalent Duties Table.
 
-### Section 119(1)(b)
+### Section 119(1)﻿(b)
 
 Repeal and substitute:
 
@@ -374,7 +374,7 @@ Repeal and substitute:
 
 .
 
-### Section 122(1)(b)
+### Section 122(1)﻿(b)
 
 Repeal and substitute:
 
@@ -382,7 +382,7 @@ Repeal and substitute:
 
 .
 
-### Section 125(1)(c)
+### Section 125(1)﻿(c)
 
 Repeal and substitute:
 
@@ -410,7 +410,7 @@ Repeal.
 
 Omit member of the Police and substitute constable.
 
-### Section 25(2)(a)
+### Section 25(2)﻿(a)
 
 Omit member of the Police and substitute constable.
 
@@ -472,7 +472,7 @@ Omit member of the Police wherever it appears and substitute in each case consta
 
 Omit member of the Police wherever it appears and substitute in each case constable.
 
-### Section 175C(4)(a)
+### Section 175C(4)﻿(a)
 
 Omit member of the police and substitute constable.
 

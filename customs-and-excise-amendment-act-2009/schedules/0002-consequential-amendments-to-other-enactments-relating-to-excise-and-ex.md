@@ -6,7 +6,7 @@
 
 ### Alcohol Advisory Council Act 1976 (1976 No 143)
 
-Section 39(2)(a): repeal and substitute:
+Section 39(2)﻿(a): repeal and substitute:
 
 - **(a)** for the purpose of aligning the rates for classes of liquor under this Act with the classification system applied to alcoholic beverages under Part B of the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996); and
 
@@ -20,7 +20,7 @@ Definition of *engine fuel* in section 1B: repeal and substitute:
 
 .
 
-Section 24(1)(a) and (b): repeal and substitute:
+Section 24(1)﻿(a) and (b): repeal and substitute:
 
 - **(a)** if no Order in Council is in force under paragraph (b), specified in the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996) as a type of—
 
@@ -36,7 +36,7 @@ Section 24(1)(a) and (b): repeal and substitute:
 
 ### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
-Section 213(3)(a): repeal and substitute:
+Section 213(3)﻿(a): repeal and substitute:
 
 - **(a)** on any fuel (or any category of fuel) specified in the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996) that is prescribed by regulations made under this Act; or
 
@@ -70,7 +70,7 @@ Paragraph (a) of definition of *specified engine fuel* in section 181(1): repeal
 
 .
 
-Section 199A(1)(a): repeal and substitute:
+Section 199A(1)﻿(a): repeal and substitute:
 
 - **(a)** specify the engine fuels set out in the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996) to be specified engine fuel for the purposes of this Act; and
 
@@ -86,25 +86,25 @@ Regulation 3: insert in its appropriate alphabetical order:
 
 .
 
-Regulation 4(1)(a)(i): repeal and substitute:
+Regulation 4(1)﻿(a)﻿(i): repeal and substitute:
 
 - **(i)** excise item number 99.75.15C or 99.75.18H of Part A of the Excise and Excise-equivalent Duties Table; or
 
 .
 
-Regulation 4(1)(b)(i): repeal and substitute:
+Regulation 4(1)﻿(b)﻿(i): repeal and substitute:
 
 - **(i)** excise item number 99.75.18H of Part A of the Excise and Excise-equivalent Duties Table; or
 
 .
 
-Regulation 4(1)(c)(i): repeal and substitute:
+Regulation 4(1)﻿(c)﻿(i): repeal and substitute:
 
 - **(i)** excise item number 99.75.35H of Part A of the Excise and Excise-equivalent Duties Table; or
 
 .
 
-Regulation 4(2)(a)(i): repeal and substitute:
+Regulation 4(2)﻿(a)﻿(i): repeal and substitute:
 
 - **(i)** excise item number 99.75.60J of Part A of the Excise and Excise-equivalent Duties Table; or
 
