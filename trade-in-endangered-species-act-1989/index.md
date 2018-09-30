@@ -67,7 +67,7 @@
 - [Section 36A: Power of arrest](sections/0036a-power-of-arrest.md)
 - [Section 37: Rights of entry](sections/0037-rights-of-entry.md)
 - [Section 38: Powers of search](sections/0038-powers-of-search.md)
-- [Section 38A: Application of Customs and Excise Act 1996](sections/0038a-application-of-customs-and-excise-act-1996.md)
+- [Section 38A: Application of Customs and Excise Act 2018](sections/0038a-application-of-customs-and-excise-act-2018.md)
 - [Section 39: Seizure of endangered species traded in contravention of Act](sections/0039-seizure-of-endangered-species-traded-in-contravention-of-act.md)
 - [Section 39A: Power to seize vehicles and containers](sections/0039a-power-to-seize-vehicles-and-containers.md)
 - [Section 39B: Director-General to retain seized vehicles and containers](sections/0039b-director-general-to-retain-seized-vehicles-and-containers.md)

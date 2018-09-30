@@ -16,7 +16,7 @@
 
 - **(3)** Except as provided in subsections (1) and (2) of this section,—
 
-  - **(a)** every specimen seized pursuant to subsection (2) or subsection (3) of section 39; and
+  - **(a)** every specimen seized pursuant to subsection (2) or subsection (3) of section 39; and
 
   - **(b)** every receptacle or thing seized pursuant to section 39(4)—
 
@@ -26,7 +26,7 @@
 
   - **(d)** where such a charging document is filed, upon the completion of proceedings in respect of the alleged offence for which the specimen, receptacle, or thing was seized, or such sooner time as the court may determine.
 
-- **(4)** The decision whether or not to file any charging document in respect of an alleged offence for which any specimen, receptacle, or thing is seized under section 39 shall be made as soon as reasonably practicable after that specimen, receptacle, or thing is seized, taken possession of, or detained.
+- **(4)** The decision whether or not to file any charging document in respect of an alleged offence for which any specimen, receptacle, or thing is seized under section 39 shall be made as soon as reasonably practicable after that specimen, receptacle, or thing is seized, taken possession of, or detained.
 
 ## History
 

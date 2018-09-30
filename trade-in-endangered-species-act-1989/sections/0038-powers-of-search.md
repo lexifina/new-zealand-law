@@ -1,6 +1,6 @@
 # Section 38: Powers of search
 
-- **(1)** Subject to subsection (2), any officer who has entered any vehicle, land, or premises (including a dwellinghouse and a marae and a building associated with a marae) under section 37(1) may search that vehicle, land, or premises and open (by force if necessary) any bulk cargo container, packing case, crate, box, or any other form of receptacle on that vehicle, land, or premises.
+- **(1)** Subject to subsection (2), any officer who has entered any vehicle, land, or premises (including a dwellinghouse and a marae and a building associated with a marae) under section 37(1) may search that vehicle, land, or premises and open (by force if necessary) any bulk cargo container, packing case, crate, box, or any other form of receptacle on that vehicle, land, or premises.
 
 - **(2)** Any issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who, on application made by an officer in the manner provided in subpart 3 of Part 4 of that Act, is satisfied that there is in any dwellinghouse or any marae or a building associated with a marae—
 

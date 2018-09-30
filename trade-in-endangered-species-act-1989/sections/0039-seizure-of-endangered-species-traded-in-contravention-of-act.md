@@ -6,7 +6,7 @@
 
   - **(b)** is not listed on the inward or outward report in respect of that ship or aircraft,—
 
-  that specimen shall be forfeit to the Crown, and shall be seized by the officer who shall dispose of it in accordance with section 42.
+  that specimen shall be forfeit to the Crown, and shall be seized by the officer who shall dispose of it in accordance with section 42.
 
 - **(2)** Any officer who has reasonable cause to believe that any specimen of an endangered, threatened, or exploited species has been imported or introduced from the sea into New Zealand otherwise than in accordance with this Act, may seize that specimen and,—
 
@@ -32,7 +32,7 @@
 
 - **(6)** For the purposes of subsection (1),—
 
-  **Customs controlled area** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
+  **Customs controlled area** has the meaning given to it in section 5(1) of the Customs and Excise Act 2018
 
   **transitional facility** has the meaning given to it in section 2(1) of the Biosecurity Act 1993.
 
@@ -40,3 +40,4 @@
 
 - Section 39(1): amended, on 20 September 2007, by section 4(1) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
 - Section 39(6): added, on 20 September 2007, by section 4(2) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
+- Section 39(6) *Customs controlled area*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

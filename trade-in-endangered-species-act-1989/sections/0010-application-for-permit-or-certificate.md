@@ -18,7 +18,7 @@
 
 - **(5)** Every applicant for a permit or certificate shall furnish to the Director-General, in addition to the particulars required under subsection (2), such further information as the Director-General may require.
 
-- **(5A)** Without limiting the generality of subsection (5), every applicant to whom that subsection applies must include, with every application for the export or re-export of a specimen in respect of which application the Director-General has required any analysis to be carried out pursuant to section 43A, the results of such analysis.
+- **(5A)** Without limiting the generality of subsection (5), every applicant to whom that subsection applies must include, with every application for the export or re-export of a specimen in respect of which application the Director-General has required any analysis to be carried out pursuant to section 43A, the results of such analysis.
 
 - **(6)** Every applicant for a permit or certificate shall pay the prescribed fee.
 

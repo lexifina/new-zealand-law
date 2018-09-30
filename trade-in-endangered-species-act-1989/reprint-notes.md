@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Trade in Endangered Species Order 2017
 
 Trade in Endangered Species Amendment Act 2015
@@ -34,8 +36,6 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 Trade in Endangered Species Amendment Act 2007 (2007 No 85)
 
 Trade in Endangered Species Amendment Act 2005 (2005 No 71)
-
-Customs and Excise Amendment Act 2004 (2004 No 55): section 47(4)﻿(b)
 
 Trade in Endangered Species Amendment Act 1999 (1999 No 50)
 

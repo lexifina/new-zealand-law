@@ -1,6 +1,6 @@
 # Section 47: Making false statements
 
-- **(1)** Every person commits an offence who, for the purpose of procuring anything to be done or not to be done under Part 1 or Part 2 or Part 3, whether for his or her own benefit or for the benefit of any other person,—
+- **(1)** Every person commits an offence who, for the purpose of procuring anything to be done or not to be done under Part 1 or Part 2 or Part 3, whether for his or her own benefit or for the benefit of any other person,—
 
   - **(a)** makes a statement that he or she knows to be false in a material particular; or
 

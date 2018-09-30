@@ -1,6 +1,6 @@
 # Section 46: Failure to comply with conditions of permit or certificate
 
-- **(1)** Every person commits an offence who fails to comply with any of the conditions specified by the Director-General in respect of any permit or certificate granted to him or her under Part 1.
+- **(1)** Every person commits an offence who fails to comply with any of the conditions specified by the Director-General in respect of any permit or certificate granted to him or her under Part 1.
 
 - **(2)** Every person who commits an offence against subsection (1) is liable on conviction,—
 

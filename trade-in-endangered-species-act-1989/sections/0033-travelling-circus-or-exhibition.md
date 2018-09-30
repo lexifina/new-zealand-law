@@ -1,6 +1,6 @@
 # Section 33: Travelling circus or exhibition
 
-The Director-General may, after (if necessary) consultation with the appropriate other management authority, waive the requirement of holding a permit or certificate granted under Part 1 in respect of any specimens of an endangered, threatened, or exploited species that form part of a travelling zoo, circus, menagerie, plant exhibition, or other travelling exhibition where—
+The Director-General may, after (if necessary) consultation with the appropriate other management authority, waive the requirement of holding a permit or certificate granted under Part 1 in respect of any specimens of an endangered, threatened, or exploited species that form part of a travelling zoo, circus, menagerie, plant exhibition, or other travelling exhibition where—
 
 - **(a)** the exporter or importer registers full details of such specimens with the Director-General; and
 

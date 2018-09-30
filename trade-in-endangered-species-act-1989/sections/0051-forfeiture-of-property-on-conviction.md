@@ -8,7 +8,7 @@
 
   whether or not they have been seized, taken possession of, or detained under section 39, shall be forfeit to the Crown, and disposed of,—
 
-  - **(c)** in the case of a specimen, in accordance with section 42:
+  - **(c)** in the case of a specimen, in accordance with section 42:
 
   - **(d)** in the case of a receptacle, as the Director-General directs.
 
