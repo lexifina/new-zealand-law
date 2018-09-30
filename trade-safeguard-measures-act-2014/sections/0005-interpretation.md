@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **extended safeguard measure** means a safeguard measure extended under section 23(2)
 
-**import** has the same meaning as importation in section 2(1) of the Customs and Excise Act 1996
+**import** has the same meaning as importation in section 5(1) of the Customs and Excise Act 2018
 
 **increased imports** means increased imports of goods into New Zealand, whether it is an absolute increase or a relative increase as compared with the amount of like goods or directly competitive goods produced in New Zealand
 
@@ -49,3 +49,7 @@ In this Act, unless the context otherwise requires,—
 - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
 
 - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
+
+## History
+
+- Section 5 *import*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
