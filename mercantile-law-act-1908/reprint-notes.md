@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(1)
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 345(2)
 
 Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
