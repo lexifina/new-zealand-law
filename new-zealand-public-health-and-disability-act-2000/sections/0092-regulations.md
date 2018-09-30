@@ -62,11 +62,11 @@
 
   - **(b)** exempting any person or class of persons from paying any levy that would otherwise be payable under this Act in any case where the cost of assessing or collecting the levy exceeds the amount payable by way of the levy:
 
-  - **(c)** amending or replacing the table in Schedule 4B, and amending, omitting, or reinserting the description of the method for determining variable rates.
+  - **(c)** amending or replacing the table in Schedule 4B, and amending, omitting, or reinserting the description of the method for determining variable rates.
 
 - **(6)** Regulations under subsection (5)﻿(c) may be made only—
 
-  - **(a)** for the purpose of aligning the rates for classes of alcohol under this Act with the classification system applied to alcoholic beverages under Part B of the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996); and
+  - **(a)** for the purpose of aligning the rates for classes of alcohol under this Act with the classification system applied to alcoholic beverages under Part B of the Excise and Excise-equivalent Duties Table (as defined in section 5(1) of the Customs and Excise Act 2018); and
 
   - **(b)** after consultation with the Minister of Customs.
 
@@ -82,3 +82,4 @@
 - Section 92(3)﻿(c)﻿(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 92(5): inserted, on 1 July 2012, by section 10 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 92(6): inserted, on 1 July 2012, by section 10 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Section 92(6)﻿(a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

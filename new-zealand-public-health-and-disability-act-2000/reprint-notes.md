@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
 
 Health and Disability (Geographical Areas of DHBs) Order 2015

@@ -22,4 +22,4 @@
 
   - **(a)** determine the rate to be applied to that class of alcohol; and
 
-  - **(b)** in making that determination, use the method for determining variable rates that is described in Schedule 4B.
+  - **(b)** in making that determination, use the method for determining variable rates that is described in Schedule 4B.
