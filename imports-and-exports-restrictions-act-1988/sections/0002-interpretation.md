@@ -36,9 +36,9 @@
 
   **register** means the Imports and Exports (Restrictions) Register required by section 3BD.
 
-- **(2)** The terms *chief executive*, *Customs controlled area*, *Customs place*, *exportation*, and *importation* have the same meanings as in section 2(1) of the Customs and Excise Act 1996.
+- **(2)** The terms *chief executive*, *Customs controlled area*, *Customs place*, *exportation*, and *importation* have the same meanings as in section 5(1) of the Customs and Excise Act 2018.
 
-- **(3)** Sections 1 to 4, and Parts 1, 2, 3, 4, 10, 12 (except section 142), 13 (except sections 209 and 214), 14, 15, and 17 of the Customs and Excise Act 1996 apply to any goods, the importation or exportation of which is prohibited under this Act, in all respects as if the importation or exportation of the goods were prohibited, or were an offence, under the Customs and Excise Act 1996.
+- **(3)** The Customs and Excise Act 2018 (except sections 374 and 388 to 391) applies to any goods the importation or exportation of which is prohibited under this Act as if the importation or exportation of the goods were prohibited, or were an offence, under the Customs and Excise Act 2018.
 
 - **(4)**
 
@@ -56,7 +56,8 @@
 - Section 2(1) *register*: added, on 1 July 2011, by section 4(2) of the Imports and Exports (Restrictions) Amendment Act 2011 (2011 No 17).
 - Section 2(1) *Secretary*: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(2): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(2): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(2): amended, on 1 July 2011, by section 4(5) of the Imports and Exports (Restrictions) Amendment Act 2011 (2011 No 17).
 - Section 2(2): amended, on 8 July 2003, by section 6(3) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 2(3): substituted, on 8 July 2003, by section 6(4) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
+- Section 2(3): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(4): repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

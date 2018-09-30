@@ -13,5 +13,5 @@
 ## History
 
 - Section 3B: inserted, on 8 July 2003, by section 9 of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 3B(1)(a): amended, on 1 July 2011, by section 6(1) of the Imports and Exports (Restrictions) Amendment Act 2011 (2011 No 17).
+- Section 3B(1)﻿(a): amended, on 1 July 2011, by section 6(1) of the Imports and Exports (Restrictions) Amendment Act 2011 (2011 No 17).
 - Section 3B(3): amended, on 1 July 2011, by section 6(2) of the Imports and Exports (Restrictions) Amendment Act 2011 (2011 No 17).

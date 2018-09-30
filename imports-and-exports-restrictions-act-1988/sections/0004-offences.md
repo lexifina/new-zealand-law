@@ -48,11 +48,11 @@
 
 ## History
 
-- Section 4(1)(ab): inserted, on 8 July 2003, by section 10(1) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 4(1)(b): substituted, on 8 July 2003, by section 10(2) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 4(2)(a): amended, on 8 July 2003, by section 10(3) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 4(2)(b): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 4(2)(c): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 4(1)﻿(ab): inserted, on 8 July 2003, by section 10(1) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
+- Section 4(1)﻿(b): substituted, on 8 July 2003, by section 10(2) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
+- Section 4(2)﻿(a): amended, on 8 July 2003, by section 10(3) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
+- Section 4(2)﻿(b): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 4(2)﻿(c): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 4(3): substituted, on 8 July 2003, by section 10(4) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
 - Section 4(3A): inserted, on 8 July 2003, by section 10(4) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
 - Section 4(6): amended, on 8 July 2003, by section 10(5) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
