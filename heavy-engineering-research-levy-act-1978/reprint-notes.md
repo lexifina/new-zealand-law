@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Heavy Engineering Research Levy Amendment Act 2015
 
 Heavy Engineering Research Levy Amendment Act 2012

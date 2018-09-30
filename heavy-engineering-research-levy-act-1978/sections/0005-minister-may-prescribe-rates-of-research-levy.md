@@ -16,5 +16,5 @@
 
 - Section 5(1): amended, on 26 March 2015, by section 4 of the Heavy Engineering Research Levy Amendment Act 2015 (2015 No 15).
 - Section 5(2): substituted, on 6 November 1986, by section 4 of the Heavy Engineering Research Levy Amendment Act 1986 (1986 No 89).
-- Section 5(2)(a): amended, on 12 December 2012, by section 4(1) of the Heavy Engineering Research Levy Amendment Act 2012 (2012 No 104).
-- Section 5(2)(b): amended, on 12 December 2012, by section 4(2) of the Heavy Engineering Research Levy Amendment Act 2012 (2012 No 104).
+- Section 5(2)﻿(a): amended, on 12 December 2012, by section 4(1) of the Heavy Engineering Research Levy Amendment Act 2012 (2012 No 104).
+- Section 5(2)﻿(b): amended, on 12 December 2012, by section 4(2) of the Heavy Engineering Research Levy Amendment Act 2012 (2012 No 104).
