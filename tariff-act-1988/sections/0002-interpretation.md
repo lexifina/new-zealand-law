@@ -10,15 +10,15 @@
 
   **chief executive**, in any provision, means the chief executive of the department responsible for the administration of that provision
 
-  **Customs** or **the Customs** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
+  **Customs** or **the Customs** has the meaning given to Customs by section 5(1) of the Customs and Excise Act 2018
 
-  **Customs value** or **value**, in relation to any goods, means the Customs value of those goods, determined in accordance with the provisions set out in Schedule 2 of the Customs and Excise Act 1996
+  **Customs value** or **value** has the meaning given to Customs value by section 5(1) of the Customs and Excise Act 2018
 
   **duty** means any duty imposed on goods under any of the provisions of this Act
 
   **goods** means all kinds of movable personal property, including animals
 
-  **imported** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
+  **imported** has the meaning given to it by section 5(1) of the Customs and Excise Act 2018
 
   **importer** means any person by or for whom any goods are imported; and includes the consignee of any goods and any person who is or becomes the owner of or entitled to the possession of or beneficially interested in any goods on or at any time after their importation and before they have ceased to be subject to the control of the Customs
 
@@ -26,7 +26,7 @@
 
   **less developed country** means any country for the time being declared by an Order in Council, under section 7A(1)﻿(d), to be a less developed country for the purposes of this Act
 
-  **manufacturing area** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
+  **manufacturing area** has the meaning given to it by section 5(1) of the Customs and Excise Act 2018
 
   **Minister**, in any provision, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of that provision
 
@@ -83,11 +83,14 @@
 - Section 2(1) *Collector*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *Comptroller*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *Customs* or *the Customs*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) *Customs value* or *value*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Customs* or *the Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 2(1) *Customs value* or *value*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *imported*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *imported*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *least developed country*: amended, on 1 January 2010, by section 5(1) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *less developed country*: amended, on 1 January 2010, by section 5(2) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *manufacturing area*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *manufacturing area*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *Minister*: replaced, on 26 March 2015, by section 4(2) of the Tariff Amendment Act 2015 (2015 No 36).
 - Section 2(1) *Normal Tariff*: amended, on 1 June 2000, by section 3(2)﻿(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) *preferential abbreviation*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).

@@ -26,7 +26,7 @@
 >
 > Examples of other information are—
 >
-> the Excise and Excise-equivalent Duties Table (as that term is defined in the Customs and Excise Act 1996):
+> the Excise and Excise-equivalent Duties Table (as that term is defined in the Customs and Excise Act 2018):
 >
 > details of prohibited imports:
 >
@@ -36,3 +36,4 @@
 
 - Section 9B: inserted, on 1 January 2010, by section 8 of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 9B(1)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 9B(4) example: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
