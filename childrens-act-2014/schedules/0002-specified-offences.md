@@ -106,4 +106,6 @@
 
   - **(c)** section 131A (offences relating to possession of objectionable publications, involving knowledge).
 
-- **(6)** An offence against section 209(1A) of the Customs and Excise Act 1996 is a specified offence for the purpose of Part 3.
+- **(6)** An offence against section 390 of the Customs and Excise Act 2018 is a specified offence for the purpose of Part 3.
+
+> Schedule 2 clause 6: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
