@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(1): this Act brought into force, on 13 February 2012, by the Customs and Excise Amendment Act 2011 Commencement Order 2011 (SR 2011/385).
+- Section 2(1): this Act brought into force, on 13 February 2012, by clause 2 of the Customs and Excise Amendment Act 2011 Commencement Order 2011 (SR 2011/385).
