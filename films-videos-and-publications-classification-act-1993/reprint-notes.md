@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2018 (2018 No 27):
 Part 15
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017
 
 District Court Act 2016 (2016 No 49): section 261

@@ -20,7 +20,7 @@
 
   - **(d)** section 131A(1); or
 
-  - **(e)** section 209(1A) of the Customs and Excise Act 1996.
+  - **(e)** section 390 of the Customs and Excise Act 2018.
 
 - **(2)** Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for a relevant offence that involves child pornography if the person to be charged—
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 145A: inserted, on 22 February 2005, by section 34(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 145A(1) *relevant offence* paragraph (e): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

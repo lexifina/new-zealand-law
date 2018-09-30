@@ -231,7 +231,7 @@
 - [Section 116: Disposal of publications seized](sections/0116-disposal-of-publications-seized.md)
 - [Section 117: Appeal against order for destruction](sections/0117-appeal-against-order-for-destruction.md)
 - [Section 118: Disposal of things seized](sections/0118-disposal-of-things-seized.md) *(repealed)*
-- [Section 118A: Application of Customs and Excise Act 1996](sections/0118a-application-of-customs-and-excise-act-1996.md)
+- [Section 118A: Application of Customs and Excise Act 2018](sections/0118a-application-of-customs-and-excise-act-2018.md)
 - [Section 119: No action to lie](sections/0119-no-action-to-lie.md)
 
 ### Part 8: Offences

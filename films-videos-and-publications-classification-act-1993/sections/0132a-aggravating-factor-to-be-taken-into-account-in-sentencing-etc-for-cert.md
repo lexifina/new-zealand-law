@@ -10,7 +10,7 @@
 
   - **(d)** section 131A(1); or
 
-  - **(e)** section 209(1A) of the Customs and Excise Act 1996.
+  - **(e)** section 390 of the Customs and Excise Act 2018.
 
 - **(2)** In sentencing or otherwise dealing with an offender for the offence, the court must take into account as an aggravating factor the extent to which any publication that was the subject of the offence is objectionable because it does any or all of the following:
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 132A: inserted, on 22 February 2005, by section 32 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 132A(1)﻿(e): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
