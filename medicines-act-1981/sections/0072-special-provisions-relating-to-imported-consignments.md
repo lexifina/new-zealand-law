@@ -20,17 +20,17 @@
 
     - **(iii)** permit the goods to be released subject to such conditions as he may specify, including a condition that a new label be substituted for any label on each or any package comprising part of the consignment:
 
-  - **(g)** nothing in paragraph (c) or paragraph (d) or paragraph (f)﻿(iii) shall limit or affect the Customs and Excise Act 1996.
+  - **(g)** nothing in paragraph (c) or paragraph (d) or paragraph (f)﻿(iii) shall limit or affect the Customs and Excise Act 2018.
 
 - **(2)** Where an officer seizes any goods under this section, he shall serve notice of his action on the importer of the goods; and, if the goods are still under the control of the Customs, he shall also serve a copy of the notice on the Customs who shall ensure that the goods are not delivered from the control of the Customs without the written consent of the officer.
 
 - **(3)** Where any goods are seized under this section, section 65 shall apply with all necessary modifications.
 
-- **(4)** It shall be the duty of all officers of the Customs to assist in carrying out the provisions of this section, and to prevent the introduction into New Zealand of anything contrary to this Act; and for that purpose they may, in respect of anything so introduced or attempted to be introduced, exercise all the powers conferred by the Customs and Excise Act 1996 in the case of uncustomed or prohibited goods.
+- **(4)** It shall be the duty of all officers of the Customs to assist in carrying out the provisions of this section, and to prevent the introduction into New Zealand of anything contrary to this Act; and for that purpose they may, in respect of anything so introduced or attempted to be introduced, exercise all the powers conferred by the Customs and Excise Act 2018 in the case of uncustomed or prohibited goods.
 
 ## History
 
 - Section 72(1)﻿(b): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 72(1)﻿(g): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 72(1)﻿(g): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 72(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 72(4): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 72(4): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

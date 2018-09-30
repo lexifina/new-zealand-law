@@ -92,7 +92,7 @@
 
   - **(d)** any dusting powder
 
-  **Customs** or **the Customs** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
+  **Customs** or **the Customs** has the meaning given to Customs in section 5(1) of the Customs and Excise Act 2018
 
   **decision** includes requirement
 
@@ -146,7 +146,7 @@
 
   - **(c)** beneficially interested in any goods—
 
-  on or at any time after the importation of those goods and before they have ceased to be subject to the control of the Customs in accordance with the Customs and Excise Act 1996
+  on or at any time after the importation of those goods and before they have ceased to be subject to the control of Customs in accordance with the Customs and Excise Act 2018
 
   **label**, in relation to a container of a medicine, means any written, pictorial, or other descriptive matter marked on or affixed to the container; and **to label**, **labelled**, and **labelling** have corresponding meanings
 
@@ -291,6 +291,7 @@
 - Section 2(1) *authorised prescriber*: replaced, on 1 July 2014, by section 4(1) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *controlled drug*: inserted, on 22 October 2003, by section 3(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Customs* or *the Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *delegated prescriber*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *delegated prescribing order*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *delegated prescribing rights*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
@@ -304,7 +305,7 @@
 - Section 2(1) *ERMA*: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 2(1) *health services*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 2(1) *importer*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *licensing authority*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *medical device*: replaced, on 1 July 2014, by section 4(3) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *Medical Officer of Health*: amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).

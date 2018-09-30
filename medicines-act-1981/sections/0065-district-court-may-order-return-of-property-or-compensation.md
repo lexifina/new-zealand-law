@@ -30,10 +30,10 @@
 
 - **(9)** Every order made by the court under this section shall be final and binding on all parties.
 
-- **(10)** Nothing in this section shall limit or affect the Customs and Excise Act 1996 or any other enactment.
+- **(10)** Nothing in this section shall limit or affect the Customs and Excise Act 2018 or any other enactment.
 
 ## History
 
 - Section 65(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 65(8): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 65(10): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 65(10): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
