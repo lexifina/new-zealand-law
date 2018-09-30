@@ -82,7 +82,7 @@ Section 38D or section 38E applies to a person only if the person—
 
   - **(b)** that the person holds (whether in New Zealand or overseas) or has access to about any border-crossing craft.
 
-- **(2)** The information referred to in subsection (1)(a) is information about the border-crossing craft, about what it is carrying or transporting, about its journey to or from New Zealand, and about its arrival at, or departure from, New Zealand, whether that journey or arrival or departure has occurred, is occurring, or will occur.
+- **(2)** The information referred to in subsection (1)﻿(a) is information about the border-crossing craft, about what it is carrying or transporting, about its journey to or from New Zealand, and about its arrival at, or departure from, New Zealand, whether that journey or arrival or departure has occurred, is occurring, or will occur.
 
 - **(3)** That information may include, but is not limited to, the following information about the border-crossing craft:
 
@@ -112,7 +112,7 @@ Section 38D or section 38E applies to a person only if the person—
 
   - **(b)** that the person holds (whether in New Zealand or overseas) or has access to about any border-crossing person.
 
-- **(2)** The information referred to in subsection (1)(a) is information held by the person, or to which the person has access, for the purpose of facilitating the border-crossing person's travel to, or departure from, New Zealand, whether that travel or departure has occurred, is occurring, or will occur.
+- **(2)** The information referred to in subsection (1)﻿(a) is information held by the person, or to which the person has access, for the purpose of facilitating the border-crossing person's travel to, or departure from, New Zealand, whether that travel or departure has occurred, is occurring, or will occur.
 
 - **(3)** That information may include, but is not limited to, the following information about the border-crossing person:—
 
@@ -204,7 +204,7 @@ Section 38D or section 38E applies to a person only if the person—
 
   - **(b)** view information in accordance with subsection (5).
 
-- **(4)** However, the search may be conducted only if it can be completed within 14 days after the arrival or departure to which the information about travel within the 28-day period relates (see section 38H(5)(a)).
+- **(4)** However, the search may be conducted only if it can be completed within 14 days after the arrival or departure to which the information about travel within the 28-day period relates (see section 38H(5)﻿(a)).
 
 - **(5)** The Customs must not view information about other travel unless that information relates to the person and is found as a result of the search.
 
@@ -242,9 +242,9 @@ Section 38D or section 38E applies to a person only if the person—
 
   - **(b)** the search criteria specified by the Customs are reasonably related to the information available to the Customs that gives rise to those reasonable grounds to suspect.
 
-- **(5)** The warrant is sufficient authority for the doing of the things specified in subsection (2)(a) and (b).
+- **(5)** The warrant is sufficient authority for the doing of the things specified in subsection (2)﻿(a) and (b).
 
-- **(6)** In this section and section 38K, **relevant offence** means an offence described in section 38B(l)(b), or relevant to the purpose stated in section 38B(l) (except paragraph (b)).
+- **(6)** In this section and section 38K, **relevant offence** means an offence described in section 38B(l)﻿(b), or relevant to the purpose stated in section 38B(l) (except paragraph (b)).
 
 ## 38K: Search and viewing without warrant in emergencies
 
@@ -256,11 +256,11 @@ Section 38D or section 38E applies to a person only if the person—
 
   - **(c)** the Chief Executive also considers that delaying a search and any resulting viewing until a search and viewing warrant can be obtained under section 38J would create a real risk that—
 
-    - **(i)** the countering of the risk or threat referred to in section 38J(1)(a)(i) would be frustrated; or (as the case requires)
+    - **(i)** the countering of the risk or threat referred to in section 38J(1)﻿(a)﻿(i) would be frustrated; or (as the case requires)
 
     - **(ii)** the prevention, detection, investigation, prosecution, or punishment of the relevant offence would be frustrated.
 
-- **(2)** In that situation, the Chief Executive may, with no further authority than this section, have the things specified in section 38J(2)(a) and (b) done as if the doing of those things were authorised by a search and viewing warrant under section 38J(4).
+- **(2)** In that situation, the Chief Executive may, with no further authority than this section, have the things specified in section 38J(2)﻿(a) and (b) done as if the doing of those things were authorised by a search and viewing warrant under section 38J(4).
 
 - **(3)** However, if the Chief Executive acts under subsection (2), he or she must within 72 hours apply under section 38J(2) for a search and viewing warrant in relation to the matter.
 
@@ -272,7 +272,7 @@ Section 38D or section 38E applies to a person only if the person—
 
   - **(b)** the application required by section 38K(3) is made but, in response to it, either no warrant is granted under section 38J(4), or a warrant is granted under section 38J(4) authorising the doing of some only of the things done in reliance on section 38K(2).
 
-- **(2)** In a situation to which subsection (1) applies, things done in reliance on section 38K(2) must, to the extent that the doing of those things is not authorised by a warrant granted under section 38J(4), be treated for the purposes only of the countering of the risk or threat referred to in section 38J(1)(a)(i) or (as the case requires) of the prevention, detection, investigation, prosecution, or punishment of the relevant offence, as if they were done without the authority of section 38K or of a warrant granted under section 38J(4).
+- **(2)** In a situation to which subsection (1) applies, things done in reliance on section 38K(2) must, to the extent that the doing of those things is not authorised by a warrant granted under section 38J(4), be treated for the purposes only of the countering of the risk or threat referred to in section 38J(1)﻿(a)﻿(i) or (as the case requires) of the prevention, detection, investigation, prosecution, or punishment of the relevant offence, as if they were done without the authority of section 38K or of a warrant granted under section 38J(4).
 
 - **(3)** In a situation to which subsection (1) applies,—
 
@@ -310,7 +310,7 @@ Section 38D or section 38E applies to a person only if the person—
 
 ## 38N: Information and disclosure in section 38M(7)
 
-- **(1)** Information falls within section 38M(7)(a) if it—
+- **(1)** Information falls within section 38M(7)﻿(a) if it—
 
   - **(a)** might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the Customs; or
 
@@ -318,7 +318,7 @@ Section 38D or section 38E applies to a person only if the person—
 
   - **(c)** has been provided to the Customs by the government of another country or by an agency of a government of another country or by an international organisation, and is information that cannot be disclosed by the Customs because the government or agency or organisation by which the information has been provided will not consent to the disclosure.
 
-- **(2)** Disclosure of information falls within section 38M(7)(b) if the disclosure would be likely—
+- **(2)** Disclosure of information falls within section 38M(7)﻿(b) if the disclosure would be likely—
 
   - **(a)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 
@@ -346,7 +346,7 @@ Section 38D or section 38E applies to a person only if the person—
 
 - **(2)** The Customs must, at least once every 6 months after this section comes into force, determine whether the retention of the information by the Customs continues to be necessary for that purpose and, if it is not, must dispose of the information promptly.
 
-- **(3)** This section does not limit section 38L(3)(a).
+- **(3)** This section does not limit section 38L(3)﻿(a).
 
 ## 38P: Protection of persons acting under authority of Part
 

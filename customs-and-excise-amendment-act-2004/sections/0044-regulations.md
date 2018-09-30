@@ -28,6 +28,6 @@
 
 - **(5)** Section 286(1) of the principal Act is amended by inserting, after paragraph (x), the following paragraph:
 
-  - **(xa)** prescribing, for the purposes of section 135(1)(d), 1 or more other grounds on which a registered user may be considered unfit to continue to be a registered user.
+  - **(xa)** prescribing, for the purposes of section 135(1)﻿(d), 1 or more other grounds on which a registered user may be considered unfit to continue to be a registered user.
 
   .

@@ -8,7 +8,7 @@ The principal Act is amended by inserting, after section 19, the following headi
 
 The purpose of sections 19B to 19H is to enable an area to be licensed as a CASE so that—
 
-- **(a)** goods to be exported are (under section 20(1)(b) and (c)), from the time they are brought to the area (whether or not the goods are later transported from that area to another area of any kind, and, if the goods are so transported, during the transportation) until they are exported to a point outside New Zealand, subject to the control of the Customs:
+- **(a)** goods to be exported are (under section 20(1)﻿(b) and (c)), from the time they are brought to the area (whether or not the goods are later transported from that area to another area of any kind, and, if the goods are so transported, during the transportation) until they are exported to a point outside New Zealand, subject to the control of the Customs:
 
 - **(b)** the Customs may, as provided in section 19E, access the area under section 150:
 
@@ -44,7 +44,7 @@ The purpose of sections 19B to 19H is to enable an area to be licensed as a CASE
 
   - **(a)** section 11(2) and (3) (which relates to an application for a licence); and
 
-  - **(b)** section 12 (except subsections (3)(c), (4), and (5)) (which relates to the grant or refusal of a licence).
+  - **(b)** section 12 (except subsections (3)﻿(c), (4), and (5)) (which relates to the grant or refusal of a licence).
 
 ## 19D: Licences for CASEs
 
@@ -52,7 +52,7 @@ The purpose of sections 19B to 19H is to enable an area to be licensed as a CASE
 
 - **(2)** Section 14 (revocation or suspension of licence) applies to a licence for a CASE that is granted under section 12(1) (as applied by section 19C(2)) as if it were a licence for a Customs controlled area.
 
-- **(3)** However, for the purposes of subsection (2), section 14(1)(b) must be read as if for the words any of the purposes described in paragraphs (a) to (f) of section 10 of this Act for which the area is licensed there were substituted the words the purpose in section 19B (whether or not it is used for any other purpose).
+- **(3)** However, for the purposes of subsection (2), section 14(1)﻿(b) must be read as if for the words any of the purposes described in paragraphs (a) to (f) of section 10 of this Act for which the area is licensed there were substituted the words the purpose in section 19B (whether or not it is used for any other purpose).
 
 ## 19E: Access of Customs officers to CASEs
 

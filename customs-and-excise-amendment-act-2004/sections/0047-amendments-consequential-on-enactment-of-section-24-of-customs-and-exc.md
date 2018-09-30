@@ -2,9 +2,9 @@
 
 - **(1)** The definition of *New Zealand* in section 2(1) of the principal Act is amended, as from the relevant time,—
 
-  - **(a)** by omitting from paragraph (b)(ii) the expression 149(1)(a) and (b), and substituting the expression 149(a) and (b) ; and
+  - **(a)** by omitting from paragraph (b)﻿(ii) the expression 149(1)﻿(a) and (b), and substituting the expression 149(a) and (b) ; and
 
-  - **(b)** by omitting from paragraph (b)(iii) the expression 149(1)(c) and (3), and substituting the expression 149(a) and (b) and 149B(2).
+  - **(b)** by omitting from paragraph (b)﻿(iii) the expression 149(1)﻿(c) and (3), and substituting the expression 149(a) and (b) and 149B(2).
 
 - **(2)** Section 225(1) of the principal Act is amended, as from the relevant time, by omitting paragraph (d), and substituting the following paragraph:
 
@@ -14,7 +14,7 @@
 
 - **(3)** Section 225(1) of the principal Act is amended by inserting, after paragraph (d), the following paragraph:
 
-  - **(da)** dangerous items seized under section 149C(1A)(a):
+  - **(da)** dangerous items seized under section 149C(1A)﻿(a):
 
   .
 

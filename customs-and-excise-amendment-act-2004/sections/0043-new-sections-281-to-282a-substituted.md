@@ -26,13 +26,13 @@ The principal Act is amended by repealing sections 281 and 282, and substituting
 
   - **(b)** in accordance with subsection (8).
 
-- **(3)** The Chief Executive must not enter into an agreement for the purpose of subsection (2)(a) unless satisfied that it is justified to help prevent, identify, or respond to violations of New Zealand law or,—
+- **(3)** The Chief Executive must not enter into an agreement for the purpose of subsection (2)﻿(a) unless satisfied that it is justified to help prevent, identify, or respond to violations of New Zealand law or,—
 
   - **(a)** in the case of an agreement with an international agency or body, to help prevent, identify, or respond to actions of a kind whose prevention or identification, or responding to which, is among the functions of the agency or body:
 
   - **(b)** in any other case, to help prevent, identify, or respond to violations of the law of the State concerned.
 
-- **(4)** For the purposes of subsection (2)(a), an agreement—
+- **(4)** For the purposes of subsection (2)﻿(a), an agreement—
 
   - **(a)** must be in writing; and
 
@@ -64,11 +64,11 @@ The principal Act is amended by repealing sections 281 and 282, and substituting
 
   - **(c)** as soon as practicable after conducting a review required to be undertaken under paragraph (b), must report the result to the Privacy Commissioner.
 
-- **(6)** The Privacy Commissioner must not require the Chief Executive to undertake a review of an agreement under subsection (5)(b) within 12 months of last doing so.
+- **(6)** The Privacy Commissioner must not require the Chief Executive to undertake a review of an agreement under subsection (5)﻿(b) within 12 months of last doing so.
 
 - **(7)** This section does not limit the general powers. of the Chief Executive to enter into agreements not related to the disclosure of information with any overseas agency, body, or person.
 
-- **(8)** The Chief Executive may disclose information to an overseas agency, body, or person without a written agreement specified in subsection (2)(a) if—
+- **(8)** The Chief Executive may disclose information to an overseas agency, body, or person without a written agreement specified in subsection (2)﻿(a) if—
 
   - **(a)** the functions of the agency, body, or person include the prevention, detection, investigation, prosecution, or punishment of customs offences of any kind or of other offences punishable by imprisonment; and
 
@@ -169,4 +169,4 @@ The principal Act is amended by repealing sections 281 and 282, and substituting
 
   - **(d)** the protection of the health and safety of members of the public.
 
-- **(5)** Nothing in this section limits section 38L(3)(a) or section 38O.
+- **(5)** Nothing in this section limits section 38L(3)﻿(a) or section 38O.

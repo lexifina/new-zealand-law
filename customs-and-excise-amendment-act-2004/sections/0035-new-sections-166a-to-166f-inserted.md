@@ -30,7 +30,7 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 
 - **(2)** Nothing in subsection (1) requires the Customs to return any cash that the Customs is satisfied is not necessary for the purpose specified in that subsection.
 
-- **(3)** If the 7-day period referred to in section 166D(1)(a) is extended under section 166E, subsection (1) of this section applies to the extension, and the reference in subsection (1)(b) of this section to 7 days must be read as a reference to the number of days (not exceeding 21) of that 7-day period as extended.
+- **(3)** If the 7-day period referred to in section 166D(1)﻿(a) is extended under section 166E, subsection (1) of this section applies to the extension, and the reference in subsection (1)﻿(b) of this section to 7 days must be read as a reference to the number of days (not exceeding 21) of that 7-day period as extended.
 
 ## 166C: Further provisions about detention under section 166A
 
@@ -80,9 +80,9 @@ A Customs officer or authorised person may, without warrant, seize and detain go
 
     - **(ii)** section 60 (which relates to the issue in New Zealand of a restraining order).
 
-## 166E: Extension of 7-day period in section 166D(1)(a)
+## 166E: Extension of 7-day period in section 166D(1)﻿(a)
 
-- **(1)** The 7-day period in section 166D(1)(a) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that Court is satisfied—
+- **(1)** The 7-day period in section 166D(1)﻿(a) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that Court is satisfied—
 
   - **(a)** that the good cause to suspect required by section 166A(c) exists; and
 

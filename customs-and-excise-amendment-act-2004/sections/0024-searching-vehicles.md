@@ -1,8 +1,8 @@
 # Section 24: Searching vehicles
 
-- **(1)** Section 144(1)(a) of the principal Act is amended by omitting the word is in the first place where it occurs, and substituting the word are.
+- **(1)** Section 144(1)﻿(a) of the principal Act is amended by omitting the word is in the first place where it occurs, and substituting the word are.
 
-- **(2)** Section 144(2)(a) of the principal Act is amended by omitting the word is in the first place where it occurs, and substituting the word are.
+- **(2)** Section 144(2)﻿(a) of the principal Act is amended by omitting the word is in the first place where it occurs, and substituting the word are.
 
 - **(3)** Section 144 of the principal Act is amended by adding the following subsections:
 

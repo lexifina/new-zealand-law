@@ -8,7 +8,7 @@
 
     - **(b)** may be facilitated by any means whatever (for example, by a dog, a chemical substance, x-ray or imaging equipment, or some other mechanical, electrical, or electronic device).
 
-- **(2)** Section 149A(2)(b) is consequentially amended by omitting the words or a mechanical, electrical, x-ray, imaging, or electronic device, and substituting the words or x-ray or imaging equipment, or some other mechanical, electrical, or electronic device.
+- **(2)** Section 149A(2)﻿(b) is consequentially amended by omitting the words or a mechanical, electrical, x-ray, imaging, or electronic device, and substituting the words or x-ray or imaging equipment, or some other mechanical, electrical, or electronic device.
 
 - **(3)** Section 172(1) of the principal Act is consequentially amended by omitting the words or a, and substituting the words x-ray or imaging equipment, or some other.
 

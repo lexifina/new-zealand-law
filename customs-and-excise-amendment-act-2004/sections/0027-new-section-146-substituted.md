@@ -14,7 +14,7 @@ The principal Act is amended by repealing section 146, and substituting the foll
 
     - **(ii)** the processing of craft arriving in or departing from New Zealand or the loading or unloading of goods onto or from such craft:
 
-  - **(c)** a person (not being a person described in paragraph (a) or (b)) who is in a Customs controlled area licensed for a purpose described in paragraph (b)(i) or (ii).
+  - **(c)** a person (not being a person described in paragraph (a) or (b)) who is in a Customs controlled area licensed for a purpose described in paragraph (b)﻿(i) or (ii).
 
 - **(2)** A Customs officer may question any or all of the following about any cargo destined to be exported from New Zealand:—
 
@@ -26,7 +26,7 @@ The principal Act is amended by repealing section 146, and substituting the foll
 
 - **(3)** A question under subsection (2) about cargo destined to be exported from New Zealand may relate to any or all of the following:—
 
-  - **(a)** whether, and if so how, goods that are or were some or all of the cargo are or were packed in a package to which a Customs seal was applied or in a Customs-approved secure package to which a seal or marking of the kind referred to in section 53E(l)(b) was applied:
+  - **(a)** whether, and if so how, goods that are or were some or all of the cargo are or were packed in a package to which a Customs seal was applied or in a Customs-approved secure package to which a seal or marking of the kind referred to in section 53E(l)﻿(b) was applied:
 
   - **(b)** the transportation or storage of packages of the kind referred to in paragraph (a) at any time before they are or were exported:
 
@@ -34,6 +34,6 @@ The principal Act is amended by repealing section 146, and substituting the foll
 
 - **(4)** Subsection (3) does not limit subsection (2).
 
-- **(5)** Section 185(3) does not apply in respect of a question asked under this section (and so it is a reasonable excuse for the purposes of section 185(1)(a) if a person fails or refuses to answer the question on the basis that the person's answer would incriminate or tend to incriminate the person).
+- **(5)** Section 185(3) does not apply in respect of a question asked under this section (and so it is a reasonable excuse for the purposes of section 185(1)﻿(a) if a person fails or refuses to answer the question on the basis that the person's answer would incriminate or tend to incriminate the person).
 
 - **(6)** Nothing in this section limits sections 145 and 145A.
