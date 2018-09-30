@@ -12,7 +12,7 @@
 
 - **(2A)** An employee in the department responsible for the administration of the Public Records Act 2005 who has access to public records that are subject to the restriction of section 37(2) must, if required to do so by the Statistician, make a similar declaration of secrecy, whether or not that person has made a declaration of secrecy under any other Act.
 
-- **(3)** An employee who has made a statutory declaration of secrecy under subsection (2) of this section or subsection (2)﻿(b) of section 37C shall be deemed to be an employee of the department for the purposes of—
+- **(3)** An employee who has made a statutory declaration of secrecy under subsection (2) of this section or subsection (2)﻿(b) of section 37C shall be deemed to be an employee of the department for the purposes of—
 
   - **(a)** subsection (1) of this section; and
 

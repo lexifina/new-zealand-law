@@ -14,10 +14,10 @@
 
 - **(5)** For the purposes of subsection (4), the Statistician shall make such office rules as he considers necessary.
 
-- **(6)** Subsections (2) and (3) apply notwithstanding any provision contained in the Customs and Excise Act 1996, the Tax Administration Act 1994 or any other Act.
+- **(6)** Subsections (2) and (3) apply notwithstanding any provision contained in the Customs and Excise Act 2018, the Tax Administration Act 1994 or any other Act.
 
 ## History
 
 - Section 37: replaced, on 14 August 1985, by section 7(1) of the Statistics Amendment Act 1985 (1985 No 119).
-- Section 37(6): amended, on 1 October 1996, pursuant to section 290(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 37(6): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 37(6): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).

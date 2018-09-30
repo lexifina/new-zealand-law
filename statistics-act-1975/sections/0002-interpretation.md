@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **appropriate officer** means, in relation to a government department or local authority, the chief executive of that department or local authority or a person duly authorised by that chief executive
 
-**department** means the department referred to in section 12
+**department** means the department referred to in section 12
 
 **dwelling**—
 
