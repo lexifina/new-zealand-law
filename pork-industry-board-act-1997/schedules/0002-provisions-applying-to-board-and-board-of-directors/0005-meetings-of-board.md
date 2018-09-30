@@ -25,4 +25,4 @@
 ## History
 
 - Schedule 2 clause 5(3): amended, on 31 July 2002, by section 4 of the Pork Industry Board Amendment Act 2001 (2001 No 76).
-- Schedule 2 clause 5(6)(a): amended, on 31 July 2002, by section 4 of the Pork Industry Board Amendment Act 2001 (2001 No 76).
+- Schedule 2 clause 5(6)﻿(a): amended, on 31 July 2002, by section 4 of the Pork Industry Board Amendment Act 2001 (2001 No 76).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 24(1)(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 24(1)﻿(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 24(2): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

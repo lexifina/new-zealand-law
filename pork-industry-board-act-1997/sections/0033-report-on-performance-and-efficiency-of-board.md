@@ -10,4 +10,4 @@
 
   - **(b)** give copies of the report and summary to the Minister and the Board.
 
-- **(2)** If asked by a pig farmer to do so, the Board must without charge give the farmer a copy of the written summary prepared under subsection (1)(a)(ii) most recently given to it.
+- **(2)** If asked by a pig farmer to do so, the Board must without charge give the farmer a copy of the written summary prepared under subsection (1)﻿(a)﻿(ii) most recently given to it.

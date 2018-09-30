@@ -12,4 +12,4 @@
 
   - **(d)** in all other cases, must be made in respect of such periods as the Director-General for the time being specifies in that behalf by notice in the *Gazette*.
 
-- **(3)** For the period before a notice under subsection (2)(d) takes effect, levy returns for licensed premises other than rural slaughterhouses must be made in respect of weekly periods.
+- **(3)** For the period before a notice under subsection (2)﻿(d) takes effect, levy returns for licensed premises other than rural slaughterhouses must be made in respect of weekly periods.

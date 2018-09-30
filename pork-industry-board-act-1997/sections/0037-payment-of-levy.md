@@ -24,10 +24,10 @@
 
   - **(a)** if the licensee has not earlier under section 38 disputed the validity of the estimate concerned, within 18 days or any longer period the Board allows of the making of the demand:
 
-  - **(b)** if the estimate concerned has been confirmed or substituted under section 38(3)(c), within 18 days or any longer period the Board allows of the giving of the notice confirming it or substituting it for another.
+  - **(b)** if the estimate concerned has been confirmed or substituted under section 38(3)﻿(c), within 18 days or any longer period the Board allows of the giving of the notice confirming it or substituting it for another.
 
 - **(6)** All levy money received by the Director-General must be accounted for in full to the Board, subject to section 17(2) and (3) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997.
 
 ## History
 
-- Section 37(6): substituted, on 20 April 2010, by section 7(2) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
+- Section 37(6): substituted, on 20 April 2010, by section 7(2) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).

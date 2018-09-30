@@ -1,6 +1,6 @@
 # Section 49: Offences and penalties
 
-- **(1)** Every person who knowingly fails to comply with section 41(1)(b)(ii) commits an offence, and is liable on conviction—
+- **(1)** Every person who knowingly fails to comply with section 41(1)﻿(b)﻿(ii) commits an offence, and is liable on conviction—
 
   - **(a)** to a fine not exceeding $150,000, if the shortfall in the account exceeds $500,000:
 

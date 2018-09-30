@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Pork Industry Board Amendment Act 2015
 
 Companies Amendment Act 2013 (2013 No 111): section 14

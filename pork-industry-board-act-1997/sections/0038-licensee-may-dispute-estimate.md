@@ -1,6 +1,6 @@
 # Section 38: Licensee may dispute estimate
 
-- **(1)** Within 10 days of the making of a demand under section 37(2) to the licensee of any licensed premises (other than a demand substituted for another under subsection (3)(c)(i) of this section), the licensee may dispute the estimated amount demanded, by written notice to the Board—
+- **(1)** Within 10 days of the making of a demand under section 37(2) to the licensee of any licensed premises (other than a demand substituted for another under subsection (3)﻿(c)﻿(i) of this section), the licensee may dispute the estimated amount demanded, by written notice to the Board—
 
   - **(a)** containing or accompanied by any written evidence or argument the licensee wishes to bring to the Board's attention; and
 

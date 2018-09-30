@@ -14,9 +14,9 @@
 
 - **(5)** Notwithstanding subsection (3), where—
 
-  - **(a)** the Board has failed to comply with subsection (1) or subsection (4)(b) in relation to a performance audit; or
+  - **(a)** the Board has failed to comply with subsection (1) or subsection (4)﻿(b) in relation to a performance audit; or
 
-  - **(b)** the Board has failed to gain the approval referred to in subsection (4)(a) to any proposed terms of reference for a performance audit,—
+  - **(b)** the Board has failed to gain the approval referred to in subsection (4)﻿(a) to any proposed terms of reference for a performance audit,—
 
   the Minister must, after consultation with the Board, prescribe the terms of reference for the audit by written notice to the Board.
 

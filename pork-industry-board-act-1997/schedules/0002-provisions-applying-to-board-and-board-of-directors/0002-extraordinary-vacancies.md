@@ -10,8 +10,8 @@
 
   - **(b)** exceeds 12 months, the vacancy must be filled,—
 
-    - **(i)** where the vacating director was an elected director, by electing a director in the manner specified in section 13(2)(a); or
+    - **(i)** where the vacating director was an elected director, by electing a director in the manner specified in section 13(2)﻿(a); or
 
-    - **(ii)** where the vacating director was an appointed director, by appointing a director in the manner specified in section 13(2)(b).
+    - **(ii)** where the vacating director was an appointed director, by appointing a director in the manner specified in section 13(2)﻿(b).
 
 - **(4)** The powers of the Board or the board of directors are not affected by any vacancy in the board of directors.

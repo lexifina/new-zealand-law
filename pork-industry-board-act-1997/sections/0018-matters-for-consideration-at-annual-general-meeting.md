@@ -10,7 +10,7 @@
 
     - **(i)** the statement itself; or
 
-    - **(ii)** the Board's strategic intent in relation to any of the matters referred to in section 7(1)(a);or
+    - **(ii)** the Board's strategic intent in relation to any of the matters referred to in section 7(1)﻿(a);or
 
     - **(iii)** how and to what extent it intends to consult pig farmers on the Board's activities, and (to the extent, if any, that it intends to arrange for people to consult pig farmers on its behalf) how farmer concerns should be reported back to it by people consulting pig farmers on its behalf.
 
@@ -34,7 +34,7 @@
 
   - **(e)** such other matters as may be prescribed by regulations made under this Act.
 
-- **(3)** Subject to section 30(4)(b), the Board may put before any annual general meeting resolutions to approve either or both of the following matters:
+- **(3)** Subject to section 30(4)﻿(b), the Board may put before any annual general meeting resolutions to approve either or both of the following matters:
 
   - **(a)** terms of reference for a proposed performance audit:
 
