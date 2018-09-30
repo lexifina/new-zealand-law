@@ -200,7 +200,7 @@
 
   **prescribed** means prescribed by this Act or by regulations or rules made under this Act
 
-  **rules** means ordinary rules made by the Minister or Governor-General and emergency rules made by the Director under Part 3
+  **rules** means ordinary rules made by the Minister or Governor-General and emergency rules made by the Director under Part 3
 
   **Secretary** means the chief executive of the Ministry
 

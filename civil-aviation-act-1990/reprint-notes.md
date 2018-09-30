@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40): section 35
 
 Intelligence and Security Act 2017 (2017 No 10): section 335
@@ -63,7 +65,7 @@ Crown Entities Act 2004 (2004 No 115): section 200
 
 Maritime Transport Amendment Act 2004 (2004 No 98): section 11(3)
 
-Civil Aviation Amendment Act (No 2) 2004
+Civil Aviation Amendment Act (No 2) 2004
 
 Civil Aviation Amendment Act 2004
 
