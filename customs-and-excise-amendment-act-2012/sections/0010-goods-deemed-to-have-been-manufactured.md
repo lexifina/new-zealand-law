@@ -6,7 +6,7 @@
 
 - **(2)** Section 69 is amended by adding the following subsections as subsections (2), (3), and (4):
 
-  - **(2)** A licensee of a manufacturing area who supplies biofuel under subsection (1)(c) will be liable for duty under this Act for the biofuel blend that results from blending at a biofuel fuelling facility the biofuel supplied by the licensee.
+  - **(2)** A licensee of a manufacturing area who supplies biofuel under subsection (1)﻿(c) will be liable for duty under this Act for the biofuel blend that results from blending at a biofuel fuelling facility the biofuel supplied by the licensee.
 
   - **(3)** The biofuel blend that results from blending at a biofuel fuelling facility under subsection (2) is, for the purposes of this Part, deemed to be removed for home consumption when the blending is undertaken.
 

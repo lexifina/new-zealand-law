@@ -78,7 +78,7 @@ In this Part,—
 
   - **(b)** may request the chief executive to review the decision to issue the notice.
 
-- **(4)** However, section 129(2) applies if the person to whom the penalty notice was issued requests the chief executive to review the decision to issue the notice under subsection (3)(b).
+- **(4)** However, section 129(2) applies if the person to whom the penalty notice was issued requests the chief executive to review the decision to issue the notice under subsection (3)﻿(b).
 
 - **(5)** The amount of the penalty, including any additional penalty imposed under section 128C, constitutes a debt due to the Crown and is recoverable by the chief executive in a court of competent jurisdiction.
 
@@ -116,11 +116,11 @@ In this Part,—
 
     - **(iii)** 100% of the excess drawback paid or claimed, if the chief executive is satisfied that the error or omission was made knowingly.
 
-- **(4)** If the goods referred to in section 128A(1) and entered under section 39 become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of the Tariff after the entry is made, the amount of the penalty must be calculated under subsection (2)(b) as if the duty liability had not changed.
+- **(4)** If the goods referred to in section 128A(1) and entered under section 39 become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of the Tariff after the entry is made, the amount of the penalty must be calculated under subsection (2)﻿(b) as if the duty liability had not changed.
 
 ## 128C: Additional penalty may be imposed
 
-- **(1)** The additional penalties specified in subsection (2) are imposed (as the case may be) on a person to whom a penalty notice is issued under section 128A(1) if the penalty remains unpaid by the due date referred to in section 128A(3), unless the chief executive decides that the notice should not have been issued following a request for review under section 128A(3)(b).
+- **(1)** The additional penalties specified in subsection (2) are imposed (as the case may be) on a person to whom a penalty notice is issued under section 128A(1) if the penalty remains unpaid by the due date referred to in section 128A(3), unless the chief executive decides that the notice should not have been issued following a request for review under section 128A(3)﻿(b).
 
 - **(2)** The additional penalties are—
 

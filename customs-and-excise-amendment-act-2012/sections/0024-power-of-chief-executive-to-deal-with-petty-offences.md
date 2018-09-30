@@ -22,6 +22,6 @@
 
   - **(2A)** For the purposes of subsection (2), the chief executive may indicate to the person at the time of the commission of the alleged offence or as soon as practicable after that whether the chief executive considers that the offence is an offence to which this section applies.
 
-  - **(2B)** The amount referred to in subsection (2)(c) must not exceed one-third of the maximum total monetary penalty to which the person would be liable if the person were convicted of the offence by a court.
+  - **(2B)** The amount referred to in subsection (2)﻿(c) must not exceed one-third of the maximum total monetary penalty to which the person would be liable if the person were convicted of the offence by a court.
 
-- **(2)** Section 223(3) is amended by omitting any sum under subsection (2) and substituting payment of an amount under subsection (2)(c).
+- **(2)** Section 223(3) is amended by omitting any sum under subsection (2) and substituting payment of an amount under subsection (2)﻿(c).
