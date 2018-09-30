@@ -150,7 +150,7 @@ If a levy order is made under section 288B, the following provisions apply:
 
   - **(b)** take copies of, or extracts from, those statements, accounts, and records.
 
-- **(4)** The persons referred to in subsection (3)⁠(a) are—
+- **(4)** The persons referred to in subsection (3)﻿(a) are—
 
   - **(a)** the chief executive:
 
@@ -182,7 +182,7 @@ If a levy order is made under section 288B, the following provisions apply:
 
 - **(3)** A person commits an offence against this Act who makes a return that the person is required to make by an order made under section 288B knowing that the return is false or misleading in a material particular.
 
-- **(4)** A person commits an offence against this Act who fails to comply with a requirement imposed under section 288G(3)⁠(a).
+- **(4)** A person commits an offence against this Act who fails to comply with a requirement imposed under section 288G(3)﻿(a).
 
 - **(5)** Every person who commits an offence against subsection (1) is liable on conviction,—
 
