@@ -192,7 +192,7 @@ All expenses incurred by the Flourmillers Association or the Bakers Association 
 
   - **(b)** all the used voting papers (with the valid votes being kept separate from the votes rejected as invalid):
 
-  - **(c)** the list kept by the returning officer pursuant to clause 10(5).
+  - **(c)** the list kept by the returning officer pursuant to clause 10(5).
 
 - **(2)** The returning officer shall keep the packets made up under subclause (1) for 1 year after the publication of the result of the referendum in the *Gazette*, and shall not open them or permit them to be opened except on the order of some court of competent jurisdiction.
 

@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
 **grain merchant** means a person whose business or part of whose business is the buying and selling of wheat and who purchases more than 30 tonnes of wheat in any year
 
-**importer** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
+**importer** has the meaning given to it by section 5(1) of the Customs and Excise Act 2018
 
 **Industry Association** means—
 
@@ -58,4 +58,5 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *auditor*: amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 *importer*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

@@ -8,4 +8,4 @@
 
 - **(4)** Subject to sections 8 and 9, the levy imposed by section 4(1)﻿(c) shall be at such rate as may from time to time be determined by the Bakers Association.
 
-- **(5)** Subject to section 9, the levy imposed by section 4(1)﻿(d) shall be at the same rate as is from time to time determined for the purposes of section 4(1)﻿(c).
+- **(5)** Subject to section 9, the levy imposed by section 4(1)﻿(d) shall be at the same rate as is from time to time determined for the purposes of section 4(1)﻿(c).
