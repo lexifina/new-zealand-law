@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): sections 391–395
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 379–381
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347

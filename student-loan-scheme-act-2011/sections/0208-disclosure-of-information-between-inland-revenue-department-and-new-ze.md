@@ -6,7 +6,7 @@
 
   - **(b)** verify whether borrowers are New Zealand residents; and
 
-  - **(c)** locate, when they enter or leave New Zealand, borrowers who are in *serious default* (within the meaning of section 280G of the Customs and Excise Act 1996) in relation to student loans.
+  - **(c)** locate, when they enter or leave New Zealand, borrowers who are in *serious default* (within the meaning of section 306 of the Customs and Excise Act 2018) in relation to student loans.
 
 - **(2)** For the purpose of this section, the Commissioner may provide to the chief executive of the New Zealand Customs Service any of the following information that is held by the Inland Revenue Department:
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 208(1): replaced, on 30 March 2013, by section 37 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 208(1)﻿(c): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
