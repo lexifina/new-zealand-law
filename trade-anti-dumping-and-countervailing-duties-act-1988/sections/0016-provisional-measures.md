@@ -10,9 +10,9 @@
 
   - **(b)** the Minister is satisfied that action under this section is necessary to prevent material injury being caused during the period of investigation,—
 
-  the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods shall be secured in accordance with sections 156 and 157 of the Customs and Excise Act 1996, except that the rate or amount of duty to be secured shall not exceed the difference between the export price of the goods and their normal value, or the amount of the subsidy, as the case may be.
+  the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods shall be secured in accordance with sections 240 and 241 of the Customs and Excise Act 2018, except that the rate or amount of duty to be secured shall not exceed the difference between the export price of the goods and their normal value, or the amount of the subsidy, as the case may be.
 
-- **(2)** Notwithstanding subsection (1), at any time after the chief executive has started an investigation under section 11(3)﻿(b), the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods the subject of the investigation shall be secured in accordance with sections 156 and 157 of the Customs and Excise Act 1996.
+- **(2)** Notwithstanding subsection (1), at any time after the chief executive has started an investigation under section 11(3)﻿(b), the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods the subject of the investigation shall be secured in accordance with sections 240 and 241 of the Customs and Excise Act 2018.
 
 - **(3)** A provisional direction given under subsection (1) or (2) ceases to have effect from—
 
@@ -29,11 +29,11 @@
 ## History
 
 - Section 16: substituted, on 1 January 1995, by section 17 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 16(1): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 16(1): amended, on 29 November 2017, by section 18(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
-- Section 16(1): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 16(2): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 16(2): amended, on 29 November 2017, by section 18(2) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 16(2): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
-- Section 16(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 16(3): replaced, on 29 November 2017, by section 18(3) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 16(5): amended, on 29 November 2017, by section 18(4) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 16(5): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

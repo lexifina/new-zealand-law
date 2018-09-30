@@ -66,7 +66,7 @@
 
   **chief executive** means the chief executive of the Ministry
 
-  **Customs** or **the Customs** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
+  **Customs** or **the Customs** has the meaning given to Customs by section 5(1) of the Customs and Excise Act 2018
 
   **day**, except in sections 13A(1), 17, 17B(4), 17K(2), 17O(3) to (5), 17S(4), and 17W(4), means any day of the week other than a day in the period beginning with 25 December in any year and ending with 15 January in the following year
 
@@ -74,7 +74,7 @@
 
   **emergency** has the meaning given to it in section 4 of the Civil Defence Emergency Management Act 2002
 
-  **exporter** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
+  **exporter** has the meaning given to it in section 5(1) of the Customs and Excise Act 2018
 
   **foreign country** means any country other than New Zealand
 
@@ -94,7 +94,7 @@
 
   **goods** means all kinds of movable personal property, including animals
 
-  **importer** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
+  **importer** has the meaning given to it in section 5(1) of the Customs and Excise Act 2018
 
   **investigation step 1** means step 1 of an investigation as described in sections 10C to 10E
 
@@ -187,13 +187,14 @@
 - Section 3(1) *chief executive*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) *collector*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 3(1) *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) *Customs* or *the Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) *day*: inserted, on 22 November 2006 (not applying to investigations initiated before this date), by section 4(1) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
 - Section 3(1) *day*: amended, on 29 November 2017, by section 8(2) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) *emergency*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
-- Section 3(1) *exporter*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) *exporter*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) *full review stage 1*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) *full review stage 2*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
-- Section 3(1) *importer*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) *investigation step 1*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) *investigation step 2*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) *Minister*: replaced, on 20 May 2014, by section 4(2) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
