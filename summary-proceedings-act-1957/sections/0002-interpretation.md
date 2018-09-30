@@ -86,6 +86,8 @@
 
   - **(ha)** section 105C of the Credit Contracts and Consumer Finance Act 2003; or
 
+  - **(hb)** section 400 of the Customs and Excise Act 2018; or
+
   - **(i)** section 162 of the Animal Welfare Act 1999; or
 
   - **(j)** section 357 of the Gambling Act 2003; or
@@ -145,6 +147,7 @@
 - Section 2(1) *infringement notice* paragraph (g): replaced, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (h): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (ha): inserted, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 2(1) *infringement notice* paragraph (hb): inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *infringement notice* paragraph (i): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (j): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (jaa): inserted (as paragraph (ja)), on 1 April 2016, by section 39 of the Employment Relations Amendment Act 2016 (2016 No 9).
