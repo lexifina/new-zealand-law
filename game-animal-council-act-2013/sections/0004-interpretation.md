@@ -2,15 +2,15 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **conservation board** means a conservation board established under section 6L of the Conservation Act 1987
+  **conservation board** means a conservation board established under section 6L of the Conservation Act 1987
 
   **Council** means the Game Animal Council established under section 6
 
   **Crown entity** means a Crown entity within the meaning of section 7 of the Crown Entities Act 2004
 
-  **Customs** means the New Zealand Customs Service referred to in section 5 of the Customs and Excise Act 1996
+  **Customs** has the meaning given to it in section 5(1) of the Customs and Excise Act 2018
 
-  **Customs officer** means a person holding office as a Customs officer under the Customs and Excise Act 1996
+  **Customs officer** means a person holding office as a Customs officer under the Customs and Excise Act 2018
 
   **Director-General** means the Director-General of Conservation
 
@@ -54,7 +54,7 @@
 
   **Minister** means the Minister of Conservation
 
-  **New Zealand Conservation Authority** means the authority established under section 6A of the Conservation Act 1987
+  **New Zealand Conservation Authority** means the authority established under section 6A of the Conservation Act 1987
 
   **overriding considerations** means—
 
@@ -90,7 +90,7 @@
 
   **public conservation land** means land that is—
 
-  - **(a)** held, managed, or administered by the Department of Conservation under the Conservation Act 1987 or an enactment listed in Schedule 1 of that Act; and
+  - **(a)** held, managed, or administered by the Department of Conservation under the Conservation Act 1987 or an enactment listed in Schedule 1 of that Act; and
 
   - **(b)** owned by the Crown
 
@@ -101,3 +101,8 @@
   - **(b)** includes a unitary authority within the meaning of section 5(1) of that Act.
 
 - **(2)** Unless the context otherwise requires, terms used and not defined in this Act but defined in the Wild Animal Control Act 1977 have the same meaning as in that Act.
+
+## History
+
+- Section 4(1) *Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

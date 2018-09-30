@@ -1,6 +1,6 @@
 # Section 10: Terms of office of Council members
 
-- **(1)** A member of the Council holds office for a term, not exceeding 3 years, that the Minister specifies in the notice of appointment under section 8(6).
+- **(1)** A member of the Council holds office for a term, not exceeding 3 years, that the Minister specifies in the notice of appointment under section 8(6).
 
 - **(2)** The Minister may remove a member from office at any time for—
 
@@ -20,7 +20,7 @@
 
   - **(a)** in the manner provided in section 8; or
 
-  - **(b)** by appointing a person, in accordance with section 8(6), from among the nominations received in response to the most recent call for nominations under section 8(4).
+  - **(b)** by appointing a person, in accordance with section 8(6), from among the nominations received in response to the most recent call for nominations under section 8(4).
 
 - **(6)** A person may not serve as a member of the Council for more than 6 consecutive years and a period of 3 years must elapse following the end of that period before the person is again eligible to be a member.
 
