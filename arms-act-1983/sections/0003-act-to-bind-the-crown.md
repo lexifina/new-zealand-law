@@ -24,6 +24,8 @@
 
     - **(vii)** a person working in any forensic laboratory or facility that provides forensic services to the Police:
 
+  - **(ab)** by a member of the New Zealand Defence Force or a member of the Police in the course of exercising any power or performing any function under the Customs and Excise Act 2018:
+
   - **(b)** by any other person authorised pursuant to regulations made under this Act to carry or possess firearms, airguns, pistols, restricted weapons, ammunition, or explosives belonging to the Crown.
 
 - **(3)** Nothing in this Act renders unlawful—
@@ -37,3 +39,4 @@
 - Section 3(2)﻿(a): substituted, on 15 November 2000, by section 3 of the Arms Amendment Act 2000 (2000 No 53).
 - Section 3(2)﻿(a)﻿(ia): inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
 - Section 3(2)﻿(a)﻿(iva): inserted, on 1 August 2010, by section 20(3) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+- Section 3(2)﻿(ab): inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

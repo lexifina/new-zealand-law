@@ -1,6 +1,6 @@
 # Schedule : Enactments repealed
 
-*Made under s 77*
+*Made under s 77*
 
 ### Arms Act 1958 (1958 No 21) (RS Vol 1, p 155)
 
