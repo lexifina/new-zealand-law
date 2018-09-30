@@ -27,6 +27,8 @@ Taxation (New Due Date for New and Increased Assessments) Commencement Order 201
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5):
 Part 3
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): sections 25–40
 
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
