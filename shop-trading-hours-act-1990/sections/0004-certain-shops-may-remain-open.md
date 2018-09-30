@@ -12,7 +12,7 @@
 
     - **(i)** goods intended to be bought as souvenirs:
 
-    - **(ii)** duty free goods (that is to say goods sold from or through an export warehouse (within the meaning of section 2(1) of the Customs and Excise Act 1996) to people intending to take the goods out of New Zealand):
+    - **(ii)** duty free goods (that is to say goods sold from or through an export warehouse or a duty-free store (as those terms are defined in section 5(1) of the Customs and Excise Act 2018) to people intending to take the goods out of New Zealand):
 
     - **(iii)** prepared or cooked food ready to be eaten immediately in the form in which it is sold; or
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 4(1)﻿(b)﻿(ii): amended, on 30 August 2016, by section 12 of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 4(1)﻿(b)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
