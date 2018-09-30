@@ -1,6 +1,6 @@
 # Section 4: Section 209 amended (Offences in relation to importation or exportation of prohibited goods)
 
-- **(1)** In section 209(5)(a), replace 5 years with 10 years.
+- **(1)** In section 209(5)﻿(a), replace 5 years with 10 years.
 
 - **(2)** Replace section 209(6) with:
 
@@ -12,6 +12,6 @@
 
       - **(i)** it is committed before or after the commencement of section 132B of that Act; and
 
-      - **(ii)** the publication that was the subject of the offence is objectionable (within the meaning of that Act) because it does (to any extent) any or all of the things specified in section 132A(2)(a) to (c) of that Act; and
+      - **(ii)** the publication that was the subject of the offence is objectionable (within the meaning of that Act) because it does (to any extent) any or all of the things specified in section 132A(2)﻿(a) to (c) of that Act; and
 
     - **(c)** is a **relevant offence** as defined in section 145A(1) of that Act (which relates to extraterritorial jurisdiction).
