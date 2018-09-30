@@ -88,7 +88,7 @@
 
 - **(3)** For the purposes of section 12 of this Act,—
 
-  **Craft**, **goods**, **package**, and **vehicle** have the same meanings as in section 2(1) of the Customs and Excise Act 1996
+  **Craft**, **goods**, **package**, and **vehicle** have the same meanings as in section 5(1) of the Customs and Excise Act 2018
 
   **Postal article**
 
@@ -102,4 +102,5 @@
 
 - Section 10(1) *drug dealing offence* paragraph (a): amended, on 26 March 2015, by section 4 of the Misuse of Drugs Amendment Act 1978 Amendment Act 2015 (2015 No 25).
 - Subsection (3) was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
+- Section 10(3): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Subsection (3) was amended, as from 31 October 2003 by section 3(2) Misuse of Drugs Amendment Act (No 2) 2003 (2003 No 107) by substituting the expression section 12 for the words Sections 12 and 13.

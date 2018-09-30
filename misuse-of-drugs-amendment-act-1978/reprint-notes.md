@@ -12,6 +12,8 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 District Court Act 2016 (2016 No 49): section 261
 
 Misuse of Drugs Amendment Act 1978 Amendment Act 2015
