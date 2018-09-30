@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(1), (2)
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
@@ -61,8 +63,6 @@ Children’s Health Camps Board Dissolution Act 1999 (1999 No 141): section 8
 Flags, Emblems, and Names Protection Amendment Act 1998
 
 New Zealand Antarctic Institute Act 1996 (1996 No 38): section 18
-
-Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
