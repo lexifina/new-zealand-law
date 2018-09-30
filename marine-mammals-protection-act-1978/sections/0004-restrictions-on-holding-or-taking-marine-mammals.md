@@ -12,7 +12,7 @@
 
 - **(2)** Subject to section 5(3) and to any regulations made under section 28, no person shall import into New Zealand or export from New Zealand any marine mammal or marine mammal product except pursuant to a permit issued under this Act.
 
-- **(3)** Nothing in subsection (2) shall apply with respect to any whale product the subject of an order made under section 54 or section 56 of the Customs and Excise Act 1996.
+- **(3)** Nothing in subsection (2) shall apply with respect to any whale product the subject of an order made under section 96 of the Customs and Excise Act 2018.
 
 - **(4)**
 
@@ -29,7 +29,7 @@
 - Section 4 heading: substituted, on 25 November 1994, by section 3 of the Marine Mammals Protection Act Amendment 1994 (1994 No 111).
 - Section 4(1): substituted, on 25 May 1995, by section 3(1) of the Marine Mammals Protection Amendment Act 1994 (1994 No 111).
 - Section 4(1A): inserted, on 25 November 1994, by section 3(1) of the Marine Mammals Protection Act Amendment 1994 (1994 No 111).
-- Section 4(3): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 4(3): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(4): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 4(5)﻿(a): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 4(5)﻿(b): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).

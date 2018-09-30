@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Marine Mammals Protection Amendment Act 2015
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89):
@@ -37,8 +39,6 @@ Animal Welfare Act 1999 (1999 No 142): section 194
 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67): section 36
 
 Fisheries Act 1996 (1996 No 88): sections 314(1)﻿(v), 316(1)
-
-Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
 Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): section 6(1)﻿(a)
 
