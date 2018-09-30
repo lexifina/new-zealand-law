@@ -4,9 +4,9 @@
 
 - **(1)** This section applies to cargo (whether or not all or any of the cargo is goods that are, may be, or are not, risk goods) on a craft if the craft is—
 
-  - **(a)** en route to, or has arrived in, New Zealand (as defined in section 2(1) of the Customs and Excise Act 1996), from a point outside New Zealand (as so defined); or
+  - **(a)** en route to, or has arrived in, New Zealand (as defined in section 5(1) of the Customs and Excise Act 2018), from a point outside New Zealand (as so defined); or
 
-  - **(b)** carrying goods subject to the control of the Customs (as defined in section 20 of the Customs and Excise Act 1996) brought in that craft or any other craft from a point outside New Zealand (as defined in section 2(1) of the Customs and Excise Act 1996).
+  - **(b)** carrying goods subject to the control of Customs (as defined in section 6 of the Customs and Excise Act 2018) brought in that craft or any other craft from a point outside New Zealand (as defined in section 5(1) of the Customs and Excise Act 2018).
 
 ### Inward cargo report
 
@@ -67,3 +67,5 @@
 ## History
 
 - Section 17A: inserted, on 24 June 2014, by section 6 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 17A(1)﻿(a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 17A(1)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

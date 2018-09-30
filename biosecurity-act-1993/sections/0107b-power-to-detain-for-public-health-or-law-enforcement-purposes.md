@@ -14,7 +14,7 @@
 
     - **(iv)** has contravened the Civil Aviation Act 1990; or
 
-    - **(v)** has contravened the Customs and Excise Act 1996; or
+    - **(v)** has contravened the Customs and Excise Act 2018; or
 
     - **(vi)** has contravened the Human Assisted Reproductive Technology Act 2004; or
 
@@ -55,3 +55,4 @@
 ## History
 
 - Section 107B: inserted, on 18 September 2012, by section 42 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 107B(1)﻿(b)﻿(v): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

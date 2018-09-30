@@ -10,7 +10,7 @@
 
   - **(a)** means information—
 
-    - **(i)** that is required to be supplied to the Ministry or the Customs by or under this Act or the Customs and Excise Act 1996, or both, for a border protection purpose; or
+    - **(i)** that is required to be supplied to the Ministry or the Customs by or under this Act or the Customs and Excise Act 2018, or both, for a border protection purpose; or
 
     - **(ii)** that is otherwise lawfully supplied or collected for a border protection purpose; and
 
@@ -32,29 +32,15 @@
 
   **chief executive** means the chief executive of the Customs
 
-  **computer system** means the whole, or any part, of all or any of the 1 or more items described in the following paragraphs (each of which items includes all related input, output, processing, storage, software, or communication facilities, and stored data):
-
-  - **(a)** a computer:
-
-  - **(b)** 2 or more interconnected computers:
-
-  - **(c)** any communication links between computers or to remote terminals or another device:
-
-  - **(d)** 2 or more interconnected computers combined with any communication links between computers or to remote terminals or any other device
-
   **Customs**—
 
   - **(a)** means the New Zealand Customs Service; and
 
   - **(b)** includes the chief executive and any Customs officer
 
-  **customs-related border management function** means any function, duty, or power imposed or conferred on the Customs by or under the Customs and Excise Act 1996 that is necessary—
+  **customs-related border management function** means any function, duty, or power imposed or conferred on Customs by or under the Customs and Excise Act 2018
 
-  - **(a)** to achieve the purpose of that Act; or
-
-  - **(b)** for the administration of that Act
-
-  **Joint Border Management System** or **JBMS** has the meaning given in section 131A of the Customs and Excise Act 1996
+  **Joint Border Management System** or **JBMS** has the meaning given in section 302(4) of the Customs and Excise Act 2018
 
   **Ministry** includes—
 
@@ -86,21 +72,17 @@
 
     - **(vi)** any other Act that is specified by the Governor-General, by Order in Council made under section 165A, to be an Act for the purposes of this definition.
 
-- **(2)** For the purposes of the definition of computer system, a computer is interconnected with another computer if it can be lawfully used to provide access to that other computer—
-
-  - **(a)** with or without access information; and
-
-  - **(b)** whether or not either or both computers are currently turned on; and
-
-  - **(c)** whether or not access is currently occurring.
+- **(2)**
 
 ## History
 
 - Section 41A: inserted, on 6 April 2012, by section 4 of the Biosecurity Amendment Act 2012 (2012 No 26).
 - Section 41A(1) *biosecurity-related border management function*: repealed, on 24 June 2014, by section 7(1) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) *border information* paragraph (a)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 41A(1) *border protection purpose* paragraph (a): amended, on 24 June 2014, by section 7(2) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
-- Section 41A(1) *computer system*: replaced, on 24 June 2014, by section 7(3) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
-- Section 41A(1) *Joint Border Management System* or *JBMS*: replaced, on 24 June 2014, by section 7(4) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) *computer system*: repealed, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 41A(1) *customs-related border management function*: replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 41A(1) *Joint Border Management System* or *JBMS*: replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 41A(1) *Ministry-related border management function*: inserted, on 24 June 2014, by section 7(1) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 41A(1) *Ministry-related border management function* paragraph (c)﻿(i): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
-- Section 41A(2): inserted, on 24 June 2014, by section 7(5) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(2): repealed, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

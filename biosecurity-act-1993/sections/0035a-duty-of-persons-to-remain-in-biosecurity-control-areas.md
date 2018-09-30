@@ -28,8 +28,9 @@
 
 ### Definition for this section
 
-- **(4)** In this section, **Act** means the Customs and Excise Act 1996 or the Immigration Act 2009.
+- **(4)** In this section, **Act** means the Customs and Excise Act 2018 or the Immigration Act 2009.
 
 ## History
 
 - Section 35A: inserted, on 18 September 2012, by section 29 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 35A(4): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2018 (2018 No 27):
 Part 3
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 Intelligence and Security Act 2017 (2017 No 10): section 244

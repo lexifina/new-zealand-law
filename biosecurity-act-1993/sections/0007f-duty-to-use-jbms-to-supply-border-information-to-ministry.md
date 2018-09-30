@@ -8,7 +8,7 @@
 
 - **(2)** After the commencement of this section, the only ways in which a person can comply with the requirement are—
 
-  - **(a)** by using the JBMS (which, in this section, has the meaning given in section 131A of the Customs and Excise Act 1996); or
+  - **(a)** by using a JBMS (which, in this section, has the meaning given in section 302(4) of the Customs and Excise Act 2018); or
 
   - **(b)** by using another means for the time being generally or specifically approved in writing by—
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 7F: inserted, on 1 July 2016, by section 17 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 7F(2)﻿(a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

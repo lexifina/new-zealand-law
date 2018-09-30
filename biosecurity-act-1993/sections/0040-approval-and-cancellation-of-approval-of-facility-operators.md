@@ -18,7 +18,7 @@
 
   - **(a)** a serious or repeated failure to comply in the past with a duty imposed by this Act on a facility operator:
 
-  - **(b)** a conviction for an offence against this Act, the Customs and Excise Act 1996, the Hazardous Substances and New Organisms Act 1996, or any other enactment that regulates the importation of goods:
+  - **(b)** a conviction for an offence against this Act, the Customs and Excise Act 2018, the Hazardous Substances and New Organisms Act 1996, or any other enactment that regulates the importation of goods:
 
   - **(c)** a conviction in New Zealand or another country for an offence relating to fraud or dishonesty:
 
@@ -70,6 +70,7 @@
 - Section 40(3): replaced, on 18 September 2012, by section 34(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 40(3A): inserted, on 18 September 2012, by section 34(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 40(3B): inserted, on 18 September 2012, by section 34(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 40(3B)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 40(3C): inserted, on 18 September 2012, by section 34(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 40(3D): inserted, on 18 September 2012, by section 34(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 40(3E): inserted, on 18 September 2012, by section 34(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).

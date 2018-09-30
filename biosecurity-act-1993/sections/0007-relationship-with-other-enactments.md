@@ -10,7 +10,7 @@
 
   this Act must not be construed so as to affect or derogate in any way from the provisions of the Soil Conservation and Rivers Control Act 1941, the Forests Act 1949, the Wildlife Act 1953, the Health Act 1956, the Animal Welfare Act 1999, the Wild Animal Control Act 1977, the Reserves Act 1977, the National Parks Act 1980, the Fisheries Act 1983, the Fisheries Act 1996, the Conservation Act 1987, the Te Urewera Act 2014, the Trade in Endangered Species Act 1989, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
-- **(3)** This Act must not be construed so as to affect or derogate in any way from the provisions of the Customs and Excise Act 1996 and, in particular, the provisions of this Act do not affect the obligations of any person under the Customs and Excise Act 1996 in relation to goods.
+- **(3)** This Act must not be construed so as to affect or derogate in any way from the provisions of the Customs and Excise Act 2018 and, in particular, the provisions of this Act do not affect the obligations of any person under the Customs and Excise Act 2018 in relation to goods.
 
 - **(4)** The provisions of this Act in so far as they relate to risk goods must not be construed to take precedence over the powers provided under the Misuse of Drugs Act 1975 in relation to any controlled drug (as defined in section 2(1) of that Act).
 
@@ -37,6 +37,7 @@
 - Section 7(2): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 7(2)﻿(a): amended, on 28 June 2013, by section 169(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2)﻿(a): amended, on 8 July 2003, by section 4(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7(3): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 7(5): amended, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 - Section 7(5): amended, on 8 July 2003, by section 4(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 7(6): inserted, on 8 July 2003, by section 4(3) of the Biosecurity Amendment Act 2003 (2003 No 38).

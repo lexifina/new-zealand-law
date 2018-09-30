@@ -14,7 +14,7 @@
 
 ### Officer to deal with
 
-  - **(d)** the Customs and Excise Act 1996:
+  - **(d)** the Customs and Excise Act 2018:
 
   - **(e)** sections 123 and 124 of the Films, Videos, and Publications Classification Act 1993:
 
@@ -51,3 +51,4 @@
 ## History
 
 - Section 117A: inserted, on 18 September 2012, by section 46 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 117A(2)﻿(d): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
