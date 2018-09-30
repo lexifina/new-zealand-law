@@ -18,4 +18,4 @@ Despite sections 8 and 9, a prescribed charge for the processing of travellers b
 
   - **(ii)** leaves the transit, arrival, or departure area of the airport only because of an interruption to a flight caused by unserviceability of an aircraft or other essential facility or caused by any other delay beyond the control of the person or the airline concerned:
 
-- **(g)** any other person or class of persons that the Minister responsible for the administration of the Civil Aviation Act 1990 specifies by notice in the *Gazette* under regulation 20(2)(g) of the Civil Aviation Charges Regulations (No 2) 1991.
+- **(g)** any other person or class of persons that the Minister responsible for the administration of the Civil Aviation Act 1990 specifies by notice in the *Gazette* under regulation 20(2)﻿(g) of the Civil Aviation Charges Regulations (No 2) 1991.

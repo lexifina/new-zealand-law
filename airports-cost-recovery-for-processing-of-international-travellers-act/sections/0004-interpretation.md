@@ -6,11 +6,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the Biosecurity Act 1993, the Ministry for Primary Industries:
 
-- **(b)** the Customs and Excise Act 1996, Customs:
+- **(b)** the Customs and Excise Act 2018, Customs:
 
 - **(c)** the Civil Aviation Act 1990, the Aviation Security Service
 
-**Aviation Security Service** means the Aviation Security Service established and continued by the Civil Aviation Authority under section 72B(2)(ca) of the Civil Aviation Act 1990
+**Aviation Security Service** means the Aviation Security Service established and continued by the Civil Aviation Authority under section 72B(2)﻿(ca) of the Civil Aviation Act 1990
 
 **chief executive** means one of the following:
 
@@ -26,7 +26,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if no period is prescribed, 3 years beginning as stated in section 6(2)
 
-**Customs** means the New Zealand Customs Service specified in section 5 of the Customs and Excise Act 1996
+**Customs** has the meaning given to it in section 5(1) of the Customs and Excise Act 2018
 
 **Director-General** means the chief executive of the Ministry for Primary Industries
 
@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** ensure the safety and security of the civil aviation system; or
 
-- **(c)** the activities carried out at international airports by Customs under the Customs and Excise Act 1996 to—
+- **(c)** the activities carried out at international airports by Customs under the Customs and Excise Act 2018 to—
 
   - **(i)** determine the traveller's eligibility to enter or leave New Zealand; and
 
@@ -75,3 +75,9 @@ In this Act, unless the context otherwise requires,—
 - **(c)** open to use by members of the public
 
 **traveller** means a passenger or another person who arrives in, or departs from, New Zealand on an international flight.
+
+## History
+
+- Section 4 *agency* paragraph (b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4 *Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4 *processing* paragraph (c): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

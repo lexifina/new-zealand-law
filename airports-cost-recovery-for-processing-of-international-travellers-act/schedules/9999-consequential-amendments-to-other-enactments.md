@@ -41,5 +41,3 @@ These regulations do not apply to an activity that is or is part of processing t
 Regulation 20(2): insert after paragraph (f):
 
 - **(fa)** any passenger on an aircraft departing from an international airport to which section 7 of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 applies:
-
-.

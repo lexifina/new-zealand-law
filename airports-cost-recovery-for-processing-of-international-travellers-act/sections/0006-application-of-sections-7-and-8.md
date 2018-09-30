@@ -14,4 +14,4 @@
 
   - **(b)** begins again on the day that the airport resumes operating as an international airport (if applicable).
 
-- **(3)** The grace period in relation to an airport described in subsection (1)(c) begins on the day following the day on which the international airport ceases operating as an international airport.
+- **(3)** The grace period in relation to an airport described in subsection (1)﻿(c) begins on the day following the day on which the international airport ceases operating as an international airport.
