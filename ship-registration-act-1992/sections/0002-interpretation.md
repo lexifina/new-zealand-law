@@ -6,7 +6,7 @@
 
   **beneficial interests** includes interests arising under contract, and other equitable interests
 
-  **certificate of clearance** means a certificate of clearance issued under the Customs and Excise Act 1996
+  **certificate of clearance** means a certificate of clearance issued under the Customs and Excise Act 2018
 
   **certificate of registration** means a certificate of registration granted under section 23(2); but does not include a provisional certificate of registration
 
@@ -20,7 +20,7 @@
 
   - **(c)** the internal waters of New Zealand
 
-  **Customs officer** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
+  **Customs officer** has the meaning given to it by section 5(1) of the Customs and Excise Act 2018
 
   **demise charter**, in relation to a ship, means the demise, letting, hire, or delivery of the ship to the charterer, by virtue of which the charterer has whole possession and control of the ship, including the right to appoint its master and crew
 
@@ -148,9 +148,10 @@
 
 ## History
 
-- Section 2(1) *certificate of clearance*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *certificate of clearance*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *Collector of Customs*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *Customs officer*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *Director*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) *Director*: amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *gross tonnage* paragraph (a): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
