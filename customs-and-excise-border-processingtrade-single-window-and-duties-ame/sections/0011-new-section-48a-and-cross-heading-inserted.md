@@ -36,7 +36,7 @@ After section 48, insert:
 
 - **(5)** The chief executive must as soon as is reasonably practicable agree to or decline each transhipment request made.
 
-- **(6)** A transhipment request agreed to by the chief executive authorises (under section 47(1)(a)) removal of the cargo from a Customs controlled area, for the transhipment purposes, and on the conditions (if any), the chief executive specifies when agreeing to the request.
+- **(6)** A transhipment request agreed to by the chief executive authorises (under section 47(1)﻿(a)) removal of the cargo from a Customs controlled area, for the transhipment purposes, and on the conditions (if any), the chief executive specifies when agreeing to the request.
 
 - **(7)** However, a transhipment request agreed to by the chief executive does not limit or affect enactments in or under other Acts that apply to the cargo (for example, enactments in or under the Biosecurity Act 1993 on uncleared goods).
 

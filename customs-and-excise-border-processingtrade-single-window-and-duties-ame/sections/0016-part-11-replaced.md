@@ -56,9 +56,9 @@ An entity must not access, transmit information to, or receive information from,
 
   - **(b)** convictions for any border-related offence, dishonesty offence, or drugs offence (as those terms are defined by section 132B, or for any corresponding offence against overseas laws) entered against all or any individuals who are, or are representatives or other agents or employees of, or are concerned in the management of, the applicant entity:
 
-  - **(c)** other relevant grounds (including, without limitation, all other relevant grounds prescribed) for considering that the applicant entity (or, as the case requires, a or the nominated representative of the entity) is (in any way, and to any extent) likely to fail to comply with requirements in or under this Act, the Biosecurity Act 1993, or both (including, without limitation, the requirement to comply with conditions imposed under subsection (1)(a)).
+  - **(c)** other relevant grounds (including, without limitation, all other relevant grounds prescribed) for considering that the applicant entity (or, as the case requires, a or the nominated representative of the entity) is (in any way, and to any extent) likely to fail to comply with requirements in or under this Act, the Biosecurity Act 1993, or both (including, without limitation, the requirement to comply with conditions imposed under subsection (1)﻿(a)).
 
-- **(3)** Conditions imposed under subsection (1)(a) may, without limitation, relate to the purposes for which, or otherwise to the extent to which, the applicant entity (including every nominated representative, if any, of the entity) can access, transmit information to, or receive information from, the JBMS.
+- **(3)** Conditions imposed under subsection (1)﻿(a) may, without limitation, relate to the purposes for which, or otherwise to the extent to which, the applicant entity (including every nominated representative, if any, of the entity) can access, transmit information to, or receive information from, the JBMS.
 
 - **(4)** The chief executive must give written notice of his or her decision to the applicant entity.
 
@@ -66,7 +66,7 @@ An entity must not access, transmit information to, or receive information from,
 
 ## 132B: Border-related offence, dishonesty offence, and drugs offence defined
 
-- **(1)** **Border-related offence**, in sections 132A(2)(b) and 135(1)(c), means an offence against this Act, or against an enactment in, or made under, any of the following enactments:
+- **(1)** **Border-related offence**, in sections 132A(2)﻿(b) and 135(1)﻿(c), means an offence against this Act, or against an enactment in, or made under, any of the following enactments:
 
   - **(a)** Agricultural Compounds and Veterinary Medicines Act 1997:
 
@@ -98,9 +98,9 @@ An entity must not access, transmit information to, or receive information from,
 
   - **(o)** any other enactment involving the unlawful entry into, or unlawful removal from, New Zealand, of a person, matter, or thing.
 
-- **(2)** **Dishonesty offence**, in sections 132A(2)(b) and 135(1)(c), means an offence described in Part 10 of the Crimes Act 1961 except for an offence described in sections 267 to 271 of that Act.
+- **(2)** **Dishonesty offence**, in sections 132A(2)﻿(b) and 135(1)﻿(c), means an offence described in Part 10 of the Crimes Act 1961 except for an offence described in sections 267 to 271 of that Act.
 
-- **(3)** **Drugs offence**, in sections 132A(2)(b) and 135(1)(c), means an offence against an enactment in, or made under, the Misuse of Drugs Act 1975.
+- **(3)** **Drugs offence**, in sections 132A(2)﻿(b) and 135(1)﻿(c), means an offence against an enactment in, or made under, the Misuse of Drugs Act 1975.
 
 ## 133: Assignment, use, and security of unique user identifier
 
@@ -164,13 +164,13 @@ An entity must not access, transmit information to, or receive information from,
 
   - **(a)** must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)(j).
+  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)﻿(j).
 
 ## 135: Cancellation or suspension of registration
 
 - **(1)** The chief executive may by written notice to a registered JBMS user (which must state grounds for the cancellation) cancel that registered JBMS user's registration if satisfied that the user (or, as the case requires, a or the nominated representative of the user)—
 
-  - **(a)** has failed to comply with a condition imposed by the chief executive under section 132A(1)(a) or 133(4); or
+  - **(a)** has failed to comply with a condition imposed by the chief executive under section 132A(1)﻿(a) or 133(4); or
 
   - **(b)** has failed to comply with a condition imposed by the chief executive under section 134A(1) within the applicable time frame specified in section 134A(3) and (4); or
 
@@ -180,11 +180,11 @@ An entity must not access, transmit information to, or receive information from,
 
 - **(2)** The chief executive may (despite subsection (1)) by written notice to a registered JBMS user (which must state grounds for the suspension) suspend that registered JBMS user's registration until a date or event specified in the notice if satisfied that the registered JBMS user's registration should not be cancelled, but should instead be suspended until that date or event, because the user (or, as the case requires, a or the nominated representative of the user)—
 
-  - **(a)** has failed to comply with a condition imposed by the chief executive under section 132A(1)(a) or 133(4); or
+  - **(a)** has failed to comply with a condition imposed by the chief executive under section 132A(1)﻿(a) or 133(4); or
 
   - **(b)** has failed to comply with a condition imposed by the chief executive under section 134A(1) within the applicable time frame specified in section 134A(3) and (4).
 
-- **(3)** The date or event specified in the notice under subsection (2) may, but need not, be the date of the event that is or, as the case may be, the event that is, the user's (or, as the case requires, the nominated representative's) compliance with a condition imposed by the chief executive under section 132A(1)(a), 133(4), or 134A(1).
+- **(3)** The date or event specified in the notice under subsection (2) may, but need not, be the date of the event that is or, as the case may be, the event that is, the user's (or, as the case requires, the nominated representative's) compliance with a condition imposed by the chief executive under section 132A(1)﻿(a), 133(4), or 134A(1).
 
 - **(4)** An entity dissatisfied with a decision of the chief executive under this section to cancel or suspend that entity's registration as a JBMS user may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 

@@ -30,7 +30,7 @@ After section 194A, insert:
 
   - **(b)** to ensure that the request contains such information relating to the cargo (being information that is genuine, not erroneous in a material particular, and not misleading) as may be prescribed:
 
-  - **(c)** to ensure that each supporting document that, as required under section 48A(3)(c), accompanies a transhipment request is genuine, not erroneous, and not misleading.
+  - **(c)** to ensure that each supporting document that, as required under section 48A(3)﻿(c), accompanies a transhipment request is genuine, not erroneous, and not misleading.
 
 - **(2)** Every person who commits an offence against this section is liable on conviction,—
 
