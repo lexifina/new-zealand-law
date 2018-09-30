@@ -12,7 +12,7 @@
 
   **court** means the District Court
 
-  **Customs place** has the meaning given to it in section 9(1) of the Customs and Excise Act 1996
+  **Customs place** has the meaning given to it in section 5(1) of the Customs and Excise Act 2018
 
   **detain**, in relation to a person, includes to move the person to a Customs place, Police station, or any other place being used for Police purposes
 
@@ -50,4 +50,5 @@
 
 ## History
 
+- Section 4(1) *Customs place*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) *drug or alcohol condition*: inserted, on 15 May 2017, by section 4 of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
