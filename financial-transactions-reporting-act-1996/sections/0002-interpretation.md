@@ -18,8 +18,6 @@
 
   **Commissioner** means the Commissioner of Police
 
-  **control of the Customs** has the same meaning as it has in section 20 of the Customs and Excise Act 1996, except that, for the purposes of this Act, references in that section to goods shall be read as if they were references to cash
-
   **conveyancing practitioner** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
   **document** has the same meaning as it has in section 2(1) of the Official Information Act 1982
@@ -135,7 +133,7 @@
 - Section 2(1) *cash* paragraph (b): amended, on 17 October 2009, by section 161(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 2(1) *cash report*: repealed, on 17 October 2009, by section 161(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 2(1) *collector*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) *control of the Customs*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *control of the Customs*: repealed, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *conveyancing practitioner*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *Customs officer*: repealed, on 17 October 2009, by section 161(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 2(1) *facility* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

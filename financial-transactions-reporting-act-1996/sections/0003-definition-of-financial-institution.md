@@ -22,7 +22,7 @@
 
   - **(i)**
 
-  - **(j)** the New Zealand Racing Board established by section 7 of the Racing Act 2003:
+  - **(j)** the New Zealand Racing Board established by section 7 of the Racing Act 2003.
 
   - **(k)**
 
@@ -30,7 +30,7 @@
 
   - **(la)**
 
-  - **(m)** an accountant, but only to the extent that the accountant receives funds in the course of that person's business for the purposes of deposit or investment.
+  - **(m)**
 
 - **(2)** A person shall not be regarded as a financial institution for the purposes of this Act merely because that person carries on business as a security technician, security consultant, confidential document destruction agent, or property guard within the meaning of the Private Security Personnel and Private Investigators Act 2010.
 
@@ -49,4 +49,5 @@
 - Section 3(1)﻿(k): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 3(1)﻿(l): repealed, on 1 July 2018, by section 72(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 3(1)﻿(la): repealed, on 1 July 2018, by section 72(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 3(1)﻿(m): repealed, on 1 October 2018, by section 72(5) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 3(2): amended, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
