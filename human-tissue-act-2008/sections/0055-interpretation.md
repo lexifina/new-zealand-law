@@ -2,7 +2,7 @@
 
 In sections 57 to 65, unless the context otherwise requires,—
 
-**appointed entity** means an entity appointed under section 63
+**appointed entity** means an entity appointed under section 63
 
 **blood** means human blood; and—
 

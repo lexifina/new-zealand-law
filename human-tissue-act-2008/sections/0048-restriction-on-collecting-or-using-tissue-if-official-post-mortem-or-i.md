@@ -4,7 +4,7 @@
 
   - **(a)** that a coroner has directed a pathologist to perform a post-mortem of the body, opened an inquiry into the death concerned, or both, or may do either or both; or
 
-  - **(b)** that another competent legal authority specified in section 20(d) has directed or ordered a post-mortem of a body, or may do so; or
+  - **(b)** that another competent legal authority specified in section 20(d) has directed or ordered a post-mortem of a body, or may do so; or
 
   - **(c)** that both paragraphs (a) and (b) apply.
 

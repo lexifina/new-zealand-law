@@ -8,9 +8,9 @@
 
   - **(c)** given freely, and in the light of all information that a reasonable person, in that person’s circumstances, needed in order to give informed consent; and
 
-  - **(d)** given in accordance with the requirements of subparts 4 and 5; and
+  - **(d)** given in accordance with the requirements of subparts 4 and 5; and
 
-  - **(e)** not later revoked in accordance with the requirements of subparts 4 and 5.
+  - **(e)** not later revoked in accordance with the requirements of subparts 4 and 5.
 
 - **(2)** **Informed objection**, in relation to any kind of collection or use of human tissue, means an objection—
 
@@ -20,7 +20,7 @@
 
   - **(c)** raised freely, and in the light of all information that a reasonable person, in that person’s circumstances, needed in order to raise an informed objection; and
 
-  - **(d)** raised in accordance with the requirements of subparts 4 and 5; and
+  - **(d)** raised in accordance with the requirements of subparts 4 and 5; and
 
   - **(e)** not later revoked in accordance with the requirements of subparts 4 and 5.
 
@@ -32,6 +32,6 @@
 
   - **(c)** raised freely, and in the light of all information that a reasonable person, in that person’s circumstances, needed in order to raise an overriding objection; and
 
-  - **(d)** raised in accordance with the requirements of subparts 4 and 5; and
+  - **(d)** raised in accordance with the requirements of subparts 4 and 5; and
 
   - **(e)** not later revoked in accordance with the requirements of subparts 4 and 5.

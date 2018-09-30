@@ -1,6 +1,6 @@
 # Section 47: Standards for collection or use of human tissue for non-therapeutic purposes
 
-- **(1)** A person collecting or using human tissue for non-therapeutic purposes must comply with all relevant quality, safety, and other standards prescribed or approved by regulations under section 74.
+- **(1)** A person collecting or using human tissue for non-therapeutic purposes must comply with all relevant quality, safety, and other standards prescribed or approved by regulations under section 74.
 
 - **(2)** This section applies even if the collection or use of the tissue is required, permitted, or otherwise controlled by law.
 

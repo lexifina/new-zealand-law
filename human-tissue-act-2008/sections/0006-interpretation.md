@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** communicate the decision
 
-**close available relative** has the meaning given to it by section 10
+**close available relative** has the meaning given to it by section 10
 
 **Code** means the Code of Health and Disability Services Consumers’ Rights prescribed by regulations made under section 74(1) of the Health and Disability Commissioner Act 1994
 
@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** approved by the Director-General
 
-**exportation** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+**exportation** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
 **gamete** means—
 
@@ -62,7 +62,7 @@ In this Act, unless the context otherwise requires,—
 
 **health practitioner** has the meaning given to it by section 5(1) of the Health Practitioners Competence Assurance Act 2003
 
-**human tissue** or **tissue** has the meaning given to it by section 7
+**human tissue** or **tissue** has the meaning given to it by section 7
 
 **immediate family**, in relation to a dead individual,—
 
@@ -80,11 +80,11 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** stepchild, step-parent, stepbrother, or stepsister of the individual
 
-**importation** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+**importation** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
-**informed consent** has the meaning given to it by section 9
+**informed consent** has the meaning given to it by section 9
 
-**informed objection** has the meaning given to it by section 9
+**informed objection** has the meaning given to it by section 9
 
 **inspector**, in relation to a school of anatomy, means a person appointed under section 80 to be an inspector of that school of anatomy
 
@@ -96,11 +96,11 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of Health
 
-**national organ and tissue donor register** means any register established or recognised by regulations under section 78
+**national organ and tissue donor register** means any register established or recognised by regulations under section 78
 
-**nomination** means a nomination under section 39
+**nomination** means a nomination under section 39
 
-**nominee** means a person nominated under section 39
+**nominee** means a person nominated under section 39
 
 **non-health-care tissue** means human tissue that is, or is derived from, human tissue that is collected from a living individual, but is neither—
 
@@ -114,15 +114,15 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** information (referred to in the Land Transport Act 1998 as organ donor information) indicating that an applicant for, or holder of, a driver licence has agreed in general terms, or has objected in general terms, to that applicant or holder being an organ donor
 
-**overriding objection** has the meaning given to it by section 9
+**overriding objection** has the meaning given to it by section 9
 
 **post-mortem** means a post-mortem examination
 
 **Registrar** means any Registrar or Deputy-Registrar of the High Court or of the District Court
 
-**responsible person** has the meaning given to it by section 12
+**responsible person** has the meaning given to it by section 12
 
-**school of anatomy** means a school of anatomy whose establishment is authorised by an order made under section 77
+**school of anatomy** means a school of anatomy whose establishment is authorised by an order made under section 77
 
 **secondary purpose**, in relation to any collection or use of human tissue collected from a living individual or that is, or is collected from, a body, means that the collection or use is for a purpose that is not covered by informed consent—
 
@@ -158,4 +158,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 6 *exportation*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 6 *importation*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6 *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

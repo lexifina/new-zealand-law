@@ -4,4 +4,4 @@ Informed consent or an informed objection given or raised in writing, in accorda
 
 - **(a)** the steps taken to consult required by section 40(a):
 
-- **(b)** the grounds for the belief required by section 40(c).
+- **(b)** the grounds for the belief required by section 40(c).

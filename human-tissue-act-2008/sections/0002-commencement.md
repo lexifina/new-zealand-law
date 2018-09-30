@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 2(3): Human Tissue Act 2008 (except sections 1, 2, 87, 88, 89, and the heading above section 87) brought into force, on 1 November 2008, by the Human Tissue Act 2008 Commencement Order 2008 (SR 2008/311).
+- Section 2(3): Human Tissue Act 2008 (except sections 1, 2, 87, 88, 89, and the heading above section 87) brought into force, on 1 November 2008, by clause 2 of the Human Tissue Act 2008 Commencement Order 2008 (SR 2008/311).
