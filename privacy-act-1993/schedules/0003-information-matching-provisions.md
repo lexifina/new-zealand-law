@@ -9,7 +9,7 @@
 | Births, Deaths, Marriages, and Relationships Registration Act 1995 |  | Sections 78A and 78B |
 | Citizenship Act 1977 |  | Section 26A |
 | Corrections Act 2004 |  | Sections 180 to 180D, 181, 182, and 204 |
-| Customs and Excise Act 1996 |  | Sections 280 to 280D, 280K, 280L and 280H |
+| Customs and Excise Act 2018 |  | Sections 306 to 310 |
 | Education Act 1989 |  | Sections 128A, 226A, 238B, and 307D |
 | Electoral Act 1993 |  | Sections 263A and 263B |
 | Electronic Identity Verification Act 2012 |  | Section 39 |
@@ -20,6 +20,8 @@
 | Social Welfare (Transitional Provisions) Act 1990 |  | Section 19D(3)﻿(b) |
 | Student Loan Scheme Act 2011 |  | Section 208 |
 | Tax Administration Act 1994 |  | Sections 46A, 82, 85A, 85B, 85E, and 85H |
+
+> Schedule 3: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 
 > Schedule 3: amended, on 31 August 2017, by section 397(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
@@ -39,8 +41,6 @@
 
 > Schedule 3: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
-> Schedule 3: amended, on 8 August 2008, by section 298 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-
 > Schedule 3: amended, on 9 April 2008, by section 7(3) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 
 > Schedule 3: amended, on 1 April 2007, by section 43(4) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
@@ -48,8 +48,6 @@
 > Schedule 3: amended, on 1 April 2007, by section 43(5) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 > Schedule 3: amended, on 28 March 2007, by section 43(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-
-> Schedule 3: amended, on 28 March 2007, by section 43(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 > Schedule 3: amended, on 1 July 2006, by section 9 of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 
@@ -78,8 +76,6 @@
 > Schedule 3: amended, on 15 November 2000, by section 4(1) of the Privacy Amendment Act 2000 (2000 No 76).
 
 > Schedule 3: amended, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-
-> Schedule 3: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 
 > Schedule 3: amended, on 3 September 1996, by section 3 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
 

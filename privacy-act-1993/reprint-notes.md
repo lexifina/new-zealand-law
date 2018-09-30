@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12(1)
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
 Part 1
 
@@ -158,8 +160,6 @@ Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): section 7(2), 
 
 Limited Partnerships Act 2008 (2008 No 1): section 120
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 298
-
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Privacy Amendment Act 2007
@@ -170,7 +170,7 @@ Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): section 96
 
-Student Loan Scheme Amendment Act 2007 (2007 No 13): section 43(2)–(5)
+Student Loan Scheme Amendment Act 2007 (2007 No 13): section 43(2), (4) and (5)
 
 Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
 
@@ -301,8 +301,6 @@ Privacy Amendment Act 1996 (1996 No 142)
 Fisheries Act 1996 (1996 No 88): section 316(1)
 
 Inspector-General of Intelligence and Security Act 1996 (1996 No 47): sections 32, 33
-
-Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
 Dog Control Act 1996 (1996 No 13): section 79
 

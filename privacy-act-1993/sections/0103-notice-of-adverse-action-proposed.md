@@ -10,7 +10,7 @@
 
   - **(b)** until the expiration of those 5 working days.
 
-- **(1A)** Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the Social Security Act 1964 from immediately suspending sole parent support, the supported living payment, an emergency benefit, jobseeker support, a young parent payment, or a youth payment, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to section 280 of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
+- **(1A)** Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the Social Security Act 1964 from immediately suspending sole parent support, the supported living payment, an emergency benefit, jobseeker support, a young parent payment, or a youth payment, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to section 308 of the Customs and Excise Act 2018, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
 
   - **(a)** specifying particulars of the discrepancy and the suspension of benefit, and any other adverse action the department proposes to take; and
 
@@ -22,13 +22,13 @@
 
 - **(1C)** Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately taking action to recover amounts relating to—
 
-  - **(a)** unpaid amounts owed to the Commissioner by an individual who is in serious default identified in information supplied to the Commissioner under section 280H of the Customs and Excise Act 1996; or
+  - **(a)** unpaid amounts owed to the Commissioner by an individual who is in serious default identified in information supplied to the Commissioner under section 306 of the Customs and Excise Act 2018; or
 
-  - **(b)** financial support under the Child Support Act 1991 owed to the Commissioner by an individual who is identified in information supplied to the Commissioner under section 280K or 280L of the Customs and Excise Act 1996.
+  - **(b)** financial support under the Child Support Act 1991 owed to the Commissioner by an individual who is identified in information supplied to the Commissioner under section 307 or 313 of the Customs and Excise Act 2018.
 
 - **(2)** Nothing in subsection (1) or subsection (1A) prevents an agency from taking adverse action against an individual if compliance with the requirements of that subsection would prejudice any investigation into the commission of an offence or the possible commission of an offence.
 
-- **(2A)** Nothing in subsection (1) prevents any constable or any bailiff from immediately executing a warrant to arrest an individual in respect of the non-payment of the whole or any part of a fine if the discrepancy arises in respect of arrival and departure information supplied under section 280D of the Customs and Excise Act 1996 and if, before executing the warrant, the individual concerned is—
+- **(2A)** Nothing in subsection (1) prevents any constable or any bailiff from immediately executing a warrant to arrest an individual in respect of the non-payment of the whole or any part of a fine if the discrepancy arises in respect of arrival and departure information supplied under section 310 of the Customs and Excise Act 2018 and if, before executing the warrant, the individual concerned is—
 
   - **(a)** informed of the intention to execute the warrant; and
 
@@ -75,14 +75,17 @@
 - Section 103(1): amended, on 9 April 2008, by section 7(2) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Section 103(1): amended, on 10 April 2006, by section 4(1) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(1A): inserted, on 30 June 1993, by section 2(2) of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(1A): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 103(1A): amended, on 15 July 2013, by section 35 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 103(1A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 103(1A): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 103(1B): repealed, on 31 August 2017, by section 396(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 103(1C): replaced, on 30 March 2013, by section 50 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 103(1C)﻿(a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 103(1C)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 103(2): amended, on 31 August 2017, by section 396(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 103(2): amended, on 30 June 1993, by section 2(3)﻿(a) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(2A): inserted, on 10 April 2006, by section 4(2) of the Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(2A): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 103(2A): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 103(3): amended, on 31 August 2017, by section 396(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 103(3): amended, on 30 June 1993, by section 2(3)﻿(b) of the Privacy Amendment Act 1993 (1993 No 59).
