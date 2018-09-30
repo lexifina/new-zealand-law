@@ -19,6 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Maritime Powers Extension Act 2018 (2018 No 38):
+Part 1 subpart 2, Part 2 subpart 2
+
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): section 122(1)
 
 Statutes Amendment Act 2016 (2016 No 104):
@@ -39,7 +44,7 @@ Misuse of Drugs Amendment Act 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
-Search and Surveillance Act 2012 (2012 No 24): sections 332, 333
+Search and Surveillance Act 2012 (2012 No 24): section 332
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
@@ -49,11 +54,11 @@ Misuse of Drugs Amendment Act (No 2) 2011
 
 Misuse of Drugs Amendment Act 2011
 
+Misuse of Drugs Amendment Act 2010
+
 Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009
 
 Misuse of Drugs (Classification of Ketamine) Order 2009
-
-Misuse of Drugs Amendment Act 2010
 
 Policing Act 2008 (2008 No 72): sections 116(a)﻿(i), (ii), (iv), (b), 130(1)
 

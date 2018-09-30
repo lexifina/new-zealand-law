@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): this Act brought into force, on 1 June 1977, by the Misuse of Drugs Act Commencement Order 1977 (SR 1977/36).
+- Section 1(2): this Act brought into force, on 1 June 1977, by clause 2 of the Misuse of Drugs Act Commencement Order 1977 (SR 1977/36).

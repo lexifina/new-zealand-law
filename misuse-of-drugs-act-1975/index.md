@@ -31,6 +31,9 @@
 - [Section 12B: Laundering proceeds of drug offences](sections/0012b-laundering-proceeds-of-drug-offences.md) *(repealed)*
 - [Section 12BA: Charges for money laundering](sections/0012ba-charges-for-money-laundering.md) *(repealed)*
 - [Section 12C: Commission of offences outside New Zealand](sections/0012c-commission-of-offences-outside-new-zealand.md)
+- [Section 12D: Drugs smuggling outside New Zealand, etc: application of sections 12E and 12F, supplementary provisions, and definitions](sections/0012d-drugs-smuggling-outside-new-zealand-etc-application-of-sections-12e-an.md)
+- [Section 12E: Drugs smuggling outside New Zealand, etc: controlled drugs](sections/0012e-drugs-smuggling-outside-new-zealand-etc-controlled-drugs.md)
+- [Section 12F: Drugs smuggling outside New Zealand, etc: prohibited equipment or material](sections/0012f-drugs-smuggling-outside-new-zealand-etc-prohibited-equipment-or-materi.md)
 - [Section 13: Miscellaneous offences](sections/0013-miscellaneous-offences.md)
 - [Section 14: Licences](sections/0014-licences.md)
 - [Section 15: False statements](sections/0015-false-statements.md)
@@ -49,7 +52,7 @@
 - [Section 26: Arrest by Customs officers](sections/0026-arrest-by-customs-officers.md)
 - [Section 27: General penalty](sections/0027-general-penalty.md)
 - [Section 28: Time for filing charging document](sections/0028-time-for-filing-charging-document.md)
-- [Section 28A: Consent of Attorney-General required in proceedings under section 12C](sections/0028a-consent-of-attorney-general-required-in-proceedings-under-section-12c.md)
+- [Section 28A: Consent of Attorney-General required in proceedings under section 12C, 12E, or 12F](sections/0028a-consent-of-attorney-general-required-in-proceedings-under-section-12c.md)
 - [Section 29: Mistake as to nature of controlled drug or precursor substance](sections/0029-mistake-as-to-nature-of-controlled-drug-or-precursor-substance.md)
 - [Section 29A: Issue of usable quantity](sections/0029a-issue-of-usable-quantity.md)
 - [Section 29B: Special provisions where offence relating to cannabis preparations alleged](sections/0029b-special-provisions-where-offence-relating-to-cannabis-preparations-all.md)
@@ -65,7 +68,7 @@
 - [Section 35B: Surrender of offenders](sections/0035b-surrender-of-offenders.md) *(repealed)*
 - [Section 35C: Restrictions on surrender of offenders](sections/0035c-restrictions-on-surrender-of-offenders.md)
 - [Section 35D: Evidence](sections/0035d-evidence.md)
-- [Section 36: Application of Customs and Excise Act 1996](sections/0036-application-of-customs-and-excise-act-1996.md)
+- [Section 36: Application of Customs and Excise Act 2018](sections/0036-application-of-customs-and-excise-act-2018.md)
 - [Section 37: Regulations](sections/0037-regulations.md)
 - [Section 38: Effect on Poisons Act 1960](sections/0038-effect-on-poisons-act-1960.md) *(repealed)*
 - [Section 39: Repeals](sections/0039-repeals.md)
