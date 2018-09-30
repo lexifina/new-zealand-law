@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Dairy Industry Restructuring Amendment Act 2018
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)

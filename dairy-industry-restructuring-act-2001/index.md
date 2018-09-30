@@ -131,7 +131,7 @@
 
 *Enforcement*
 
-- [Section 30: Customs and Excise Act 1996 to apply to prohibited exports](sections/0030-customs-and-excise-act-1996-to-apply-to-prohibited-exports.md)
+- [Section 30: Customs and Excise Act 2018 to apply to prohibited exports](sections/0030-customs-and-excise-act-2018-to-apply-to-prohibited-exports.md)
 - [Section 31: Offences](sections/0031-offences.md)
 - [Section 32: Strict liability](sections/0032-strict-liability.md)
 - [Section 33: Defence available](sections/0033-defence-available.md)
