@@ -16,13 +16,11 @@ and would be affected by the Trans-Tasman mutual recognition principle in relati
 
 The laws specified or described below are excluded from the operation of this Act:
 
-Customs and Excise Act 1996
+Customs and Excise Act 2018
 
-—section 54
+—section 95
 
-—any Order in Council made or deemed to have been made under section 54 and in force
-
-—Schedule 1
+—any Order in Council, so far as relating to imports, made or deemed to have been made under section 96 and in force
 
 Tariff Act 1988
 
@@ -93,6 +91,8 @@ Gaming Duties Act 1971
 Goods and Services Tax Act 1985
 
 Stamp and Cheque Duties Act 1971
+
+> Schedule 1: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 
 > Schedule 1: amended, on 29 November 2017, by section 26(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 

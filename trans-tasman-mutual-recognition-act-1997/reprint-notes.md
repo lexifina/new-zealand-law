@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21): section 26(1)
 
 District Court Act 2016 (2016 No 49): section 261

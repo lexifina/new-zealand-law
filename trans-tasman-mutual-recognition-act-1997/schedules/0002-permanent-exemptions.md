@@ -48,7 +48,7 @@ to the extent that it deals with any requirement described in section 10(2) rela
 
 > Schedule 2: amended, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
 
-> Schedule 2: amended, on 30 April 2010, by regulation 3 of the Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions) Regulations 2010 (SR 2010/85).
+> Schedule 2: amended, on 30 April 2010, by regulation 3 of the Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions) Regulations 2010 (SR 2010/85).
 
 > Schedule 2: amended, on 1 May 2009, by regulation 3(2) of the Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions and Special Exemptions Extension) Regulations 2009 (SR 2009/71).
 

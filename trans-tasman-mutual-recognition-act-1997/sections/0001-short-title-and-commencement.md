@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): this Act brought into force, on 1 May 1998, by the Trans-Tasman Mutual Recognition Act Commencement Order 1998 (SR 1998/61).
+- Section 1(2): this Act brought into force, on 1 May 1998, by clause 2 of the Trans-Tasman Mutual Recognition Act Commencement Order 1998 (SR 1998/61).
