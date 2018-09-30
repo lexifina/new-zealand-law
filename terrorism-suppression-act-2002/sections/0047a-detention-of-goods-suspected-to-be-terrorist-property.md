@@ -4,7 +4,7 @@
 
   - **(a)** the goods came to his or her attention, or into his or her possession, during a search, inspection, audit, or examination under—
 
-    - **(i)** the Customs and Excise Act 1996; or
+    - **(i)** the Customs and Excise Act 2018; or
 
     - **(ia)** subpart 6 of Part 2 and sections 114 and 115 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
 
@@ -30,13 +30,15 @@
 
 - **(2)** In this section and sections 47B to 47G,—
 
-  **authorised person**, **Chief Executive**, **the Customs**, **Customs officer** or **officer**, **exportation**, **goods**, and **importation** have the meanings given to them in section 2(1) of the Customs and Excise Act 1996
+  **authorised person**, **Chief Executive**, **Customs**, **Customs officer**, **exportation**, **goods**, and **importation** have the meanings given to them in section 5(1) of the Customs and Excise Act 2018
 
   **cash equivalents** includes (without limitation) bearer bonds, gemstones, money orders, postal notes, precious metals, and travellers cheques.
 
 ## History
 
 - Section 47A: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47A(1)﻿(a)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 47A(1)﻿(a)﻿(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 47A(1)﻿(c)﻿(ii): amended, on 20 November 2007, by section 25(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 47A(1)﻿(d)﻿(ii): substituted, on 20 November 2007, by section 25(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 47A(2): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
