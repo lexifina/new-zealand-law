@@ -1,6 +1,6 @@
 # Section 5: Proportionate adjustment of rates in Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998
 
-- **(1)** Regulation 3(2)(a) of the Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998 (SR 1998/94) is amended by omitting the expression 13.525 cents, and substituting the expression 17.725 cents.
+- **(1)** Regulation 3(2)﻿(a) of the Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998 (SR 1998/94) is amended by omitting the expression 13.525 cents, and substituting the expression 17.725 cents.
 
 - **(2)** Regulation 4(1) of the Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998 is amended by inserting, after paragraph (c), the following paragraph:
 
