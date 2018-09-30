@@ -12,7 +12,7 @@
 
     - **(iii)** for the purpose of section 91, a notation that the register is limited as to parcels.
 
-- **(2)** The interests referred to in subsection (1)(b)(i) include the Te Urewera easements referred to in paragraphs (a) and (b) of the definition of Te Urewera easements in section 88.
+- **(2)** The interests referred to in subsection (1)﻿(b)﻿(i) include the Te Urewera easements referred to in paragraphs (a) and (b) of the definition of Te Urewera easements in section 88.
 
 - **(3)** The computer freehold register required by subsection (1) must be created not later than 24 months after the settlement date.
 

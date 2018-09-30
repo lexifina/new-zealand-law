@@ -22,7 +22,7 @@
 
   - **(c)** the competent operation of the activity concerned.
 
-- **(3)** For the purposes of subclause (2)(c), the competent operation of an activity includes the necessity for the activity to achieve adequate investment and maintenance.
+- **(3)** For the purposes of subclause (2)﻿(c), the competent operation of an activity includes the necessity for the activity to achieve adequate investment and maintenance.
 
 - **(4)** The Board must not grant an easement over Te Urewera land in a case where a lease, licence, or permit may be granted if the Board considers that a lease, licence, or permit is more appropriate in the circumstances.
 

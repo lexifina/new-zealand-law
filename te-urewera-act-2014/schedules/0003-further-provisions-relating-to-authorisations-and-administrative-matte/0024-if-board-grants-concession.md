@@ -10,7 +10,7 @@
 
     - **(ii)** the specified deadline is reached.
 
-- **(2)** The applicant's right to apply for reconsideration terminates when either of the conditions described in subclause (1)(b) occurs.
+- **(2)** The applicant's right to apply for reconsideration terminates when either of the conditions described in subclause (1)﻿(b) occurs.
 
 - **(3)** Subclause (4) applies if—
 

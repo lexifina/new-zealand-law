@@ -8,7 +8,7 @@
 
   - **(c)** place the dog in the custody of a territorial authority to be impounded under section 69 of the Dog Control Act 1996.
 
-- **(2)** If a dog is held by the chief executive or the Director-General under subclause (1)(b),—
+- **(2)** If a dog is held by the chief executive or the Director-General under subclause (1)﻿(b),—
 
   - **(a)** the chief executive or the Director-General may, in his or her discretion, return the dog to its owner subject to payment by the owner of any charges incurred, unless the chief executive or the Director-General, in his or her discretion, decides to waive or reduce the charges:
 
@@ -22,6 +22,6 @@
 
 - **(3)** The sale, destruction, or other disposal of a dog under these provisions does not relieve a former owner of the dog of the liability to pay any fees incurred for the seizure, sustenance, and holding of the dog.
 
-- **(4)** No offence is committed against section 42 of the Dog Control Act 1996 if the chief executive or the Director-General holds or disposes of a dog under subclause (1)(b) in the case of a dog that ought to be, but is not, registered under that Act.
+- **(4)** No offence is committed against section 42 of the Dog Control Act 1996 if the chief executive or the Director-General holds or disposes of a dog under subclause (1)﻿(b) in the case of a dog that ought to be, but is not, registered under that Act.
 
-- **(5)** Except as provided in subclause (1)(c), nothing in section 69 of the Dog Control Act 1996 affects or limits the provisions of this clause.
+- **(5)** Except as provided in subclause (1)﻿(c), nothing in section 69 of the Dog Control Act 1996 affects or limits the provisions of this clause.

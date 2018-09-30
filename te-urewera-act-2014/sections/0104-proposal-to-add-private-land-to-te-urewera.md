@@ -10,7 +10,7 @@
 
   - **(a)** the agreement to add that land to Te Urewera must be treated as an alienation of the whole or part of a block for the purposes of Part 7 of Te Ture Whenua Maori Act 1993; and
 
-  - **(b)** the agreement is conditional on the Minister making a recommendation under section 105(1)(a); and
+  - **(b)** the agreement is conditional on the Minister making a recommendation under section 105(1)﻿(a); and
 
   - **(c)** the requirements of Te Ture Whenua Maori Act 1993 for alienation of the whole or part of a block must be complied with.
 

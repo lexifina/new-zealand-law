@@ -10,7 +10,7 @@
 
 - **(2)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply.
 
-- **(3)** Clause 11 applies to anything seized under subclause (1)(b) as if it had been seized under that clause.
+- **(3)** Clause 11 applies to anything seized under subclause (1)﻿(b) as if it had been seized under that clause.
 
 - **(4)** In this clause, **authorised officer** means—
 
@@ -18,7 +18,7 @@
 
   - **(b)** a warranted officer employed—
 
-    - **(i)** by the Director-General under section 71(5)(a); or
+    - **(i)** by the Director-General under section 71(5)﻿(a); or
 
     - **(ii)** by the chief executive under that section, but only if the person is specifically authorised in writing by the Minister of Conservation to act under this clause:
 

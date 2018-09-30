@@ -14,6 +14,6 @@
 
 - **(5)** The following provisions of the Local Government Act 1974 do not apply to the stopping of a road under this section:
 
-  - **(a)** section 342(1)(a) (to the extent that it requires the prior consent of the Minister for Land Information to be obtained):
+  - **(a)** section 342(1)﻿(a) (to the extent that it requires the prior consent of the Minister for Land Information to be obtained):
 
   - **(b)** section 345 (which relates to the disposal of land not required for a road).

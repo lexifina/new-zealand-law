@@ -42,7 +42,7 @@
 
   - **(d)** unlawfully alters, obliterates, defaces, pulls up, removes, interferes with, or destroys boundary marks, or a stamp, mark, sign, poster, intentions book, concession, or right or authority issued by the Board, the chief executive, or the Director-General.
 
-- **(3)** Every person commits an offence against this Act who uses, receives, sells, or otherwise disposes of an item specified in subsection (1)(d) or (h) knowing it to have been removed unlawfully from Te Urewera.
+- **(3)** Every person commits an offence against this Act who uses, receives, sells, or otherwise disposes of an item specified in subsection (1)﻿(d) or (h) knowing it to have been removed unlawfully from Te Urewera.
 
 - **(4)** Every person commits an offence against this Act who, without being authorised under this Act,—
 
@@ -54,7 +54,7 @@
 
 - **(5)** If a person is found discharging a firearm in breach of subsection (4), clause 11(8) of Schedule 4 applies to that firearm as if it were illegally in the possession of that person in Te Urewera.
 
-- **(6)** Every person commits an offence against this Act who breaches a bylaw made under section 70 and is liable on conviction to the penalty prescribed under section 70(1)(o).
+- **(6)** Every person commits an offence against this Act who breaches a bylaw made under section 70 and is liable on conviction to the penalty prescribed under section 70(1)﻿(o).
 
 - **(7)** In addition to any penalty for which the person may be liable, a person convicted of an offence under this section is liable to pay the cost of any loss or damage, or expenses caused by or arising from the action constituting the offence (which may include salaries, wages, and incidental expenses incurred in investigating the offence or in remedying the loss or damage caused by that action).
 

@@ -10,7 +10,7 @@
 
     - **(ii)** the annual operational plan for Te Urewera.
 
-- **(2)** Subsection (1)(b) applies only to the extent that the use, occupation, access, maintenance, removal, or demolition of the improvements is not inconsistent with—
+- **(2)** Subsection (1)﻿(b) applies only to the extent that the use, occupation, access, maintenance, removal, or demolition of the improvements is not inconsistent with—
 
   - **(a)** the terms of an existing interest (within the meaning of section 92(1)); or
 

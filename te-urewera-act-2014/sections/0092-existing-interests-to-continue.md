@@ -12,6 +12,6 @@
 
   - **(c)** references to Te Urewera National Park are to be read as references to Te Urewera.
 
-- **(4)** Despite subsection (3)(a), a variation to, or renewal of, an interest relating to Tāwhiuau Maunga must have the written consent of the trustees of Te Rūnanga o Ngāti Manawa.
+- **(4)** Despite subsection (3)﻿(a), a variation to, or renewal of, an interest relating to Tāwhiuau Maunga must have the written consent of the trustees of Te Rūnanga o Ngāti Manawa.
 
 - **(5)** In this section, **Tāwhiuau Maunga** and **trustees of Te Rūnanga o Ngāti Manawa** have the meanings given in section 129.

@@ -26,7 +26,7 @@
 
   - **(c)** consider the views expressed by the other appointer.
 
-- **(5)** Before appointments are made under subsection (1)(b) or (2)(b), the Minister must seek a recommendation from the New Zealand Conservation Authority in relation to 1 of the members to be appointed by the Ministers or Minister, as appropriate.
+- **(5)** Before appointments are made under subsection (1)﻿(b) or (2)﻿(b), the Minister must seek a recommendation from the New Zealand Conservation Authority in relation to 1 of the members to be appointed by the Ministers or Minister, as appropriate.
 
 - **(6)** Any recommendation received under subsection (5) must be considered by the Minister, but the Minister—
 

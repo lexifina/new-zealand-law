@@ -8,4 +8,4 @@
 
   - **(c)** is the owner of a dog or person in charge of a dog, but fails to comply with any condition of a dog control permit.
 
-- **(2)** Without limiting subsection (1)(b), for the purpose of this Act, a dog is not under proper control if it is found at large in Te Urewera.
+- **(2)** Without limiting subsection (1)﻿(b), for the purpose of this Act, a dog is not under proper control if it is found at large in Te Urewera.

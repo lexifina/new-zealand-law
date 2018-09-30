@@ -42,6 +42,6 @@
 
 - **(3)** The annual operational plan may refer to funding that extends over more than 1 year.
 
-- **(4)** The nature and extent of funding referred to in subsection (2)(d) is solely at the discretion of the body or person providing that funding.
+- **(4)** The nature and extent of funding referred to in subsection (2)﻿(d) is solely at the discretion of the body or person providing that funding.
 
-- **(5)** Implementation of the matters identified under subsection (2)(b), (c), and (e) is required only to the extent that funding and other resources make that practicable.
+- **(5)** Implementation of the matters identified under subsection (2)﻿(b), (c), and (e) is required only to the extent that funding and other resources make that practicable.

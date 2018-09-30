@@ -10,7 +10,7 @@
 
     - **(ii)** the specified deadline is reached.
 
-- **(2)** The concessionaire may continue to operate under the existing concession until 1 of the events described in subclause (1)(b)(i) and (ii) occurs.
+- **(2)** The concessionaire may continue to operate under the existing concession until 1 of the events described in subclause (1)﻿(b)﻿(i) and (ii) occurs.
 
 - **(3)** Subclause (4) applies if—
 

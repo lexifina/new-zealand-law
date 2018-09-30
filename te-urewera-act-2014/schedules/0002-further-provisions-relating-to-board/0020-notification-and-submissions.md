@@ -10,7 +10,7 @@
 
     - **(ii)** the Minister and the Director-General; and
 
-    - **(iii)** any person or organisation that provided comment in response to clause 19(1)(d); and
+    - **(iii)** any person or organisation that provided comment in response to clause 19(1)﻿(d); and
 
     - **(iv)** the New Zealand Conservation Authority; and
 

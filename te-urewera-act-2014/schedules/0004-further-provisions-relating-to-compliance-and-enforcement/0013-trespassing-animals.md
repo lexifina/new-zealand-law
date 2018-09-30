@@ -12,7 +12,7 @@
 
 - **(4)** If an animal to which subclause (3) applies is not removed within the stipulated period, the Board may authorise the chief executive or Director-General to destroy, sell, or otherwise dispose of it.
 
-- **(5)** In addition to the penalty for which the person is liable, a person convicted of an offence against section 76(1)(a) is liable to pay—
+- **(5)** In addition to the penalty for which the person is liable, a person convicted of an offence against section 76(1)﻿(a) is liable to pay—
 
   - **(a)** any costs incurred by the chief executive or the Director-General in giving notice under subclause (3); and
 

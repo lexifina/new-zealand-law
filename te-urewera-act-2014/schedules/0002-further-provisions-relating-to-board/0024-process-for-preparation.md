@@ -20,7 +20,7 @@
 
     - **(iii)** meet with the chief executive and the Director-General to discuss the Board's decision:
 
-  - **(b)** rejects the plan in its entirety, take the steps set out in paragraph (a)(i) to (iii).
+  - **(b)** rejects the plan in its entirety, take the steps set out in paragraph (a)﻿(i) to (iii).
 
 - **(5)** The Board, the chief executive, and the Director-General must, in good faith, seek to resolve any disagreement over the draft plan, with the intention to make the whole plan acceptable to the Board as soon as is reasonably possible.
 

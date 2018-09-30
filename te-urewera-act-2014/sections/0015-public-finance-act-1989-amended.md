@@ -6,8 +6,6 @@
 
   - **(bb)** all legal entities named or described in Schedule 6:
 
-  .
-
 - **(3)** After Schedule 5, insert:
 
 ### 6: Legal entities created by Treaty of Waitangi settlement Acts

@@ -1,6 +1,6 @@
 # Section 43: Application of Resource Management Act 1991
 
-Despite section 40,—
+Despite section 41,—
 
 - **(a)** work undertaken within Te Urewera by the Board, chief executive, or Director-General does not require a resource consent under section 9(3) of the Resource Management Act 1991 if that work—
 

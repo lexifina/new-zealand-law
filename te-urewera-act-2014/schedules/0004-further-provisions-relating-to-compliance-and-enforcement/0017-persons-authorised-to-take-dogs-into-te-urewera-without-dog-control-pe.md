@@ -8,7 +8,7 @@
 
   - **(c)** an officer or employee of the chief executive or the Director-General:
 
-  - **(d)** a Customs officer within the meaning of section 2(1) of the Customs and Excise Act 1996:
+  - **(d)** a Customs officer within the meaning of section 5(1) of the Customs and Excise Act 2018:
 
   - **(e)** a search and rescue person.
 
@@ -17,3 +17,7 @@
 - **(3)** A person who uses a companion dog may, without holding a dog control permit, take the companion dog into Te Urewera.
 
 - **(4)** In subclause (3), **companion dog** has the meaning given in section 2 of the National Parks Act 1980.
+
+## History
+
+- Schedule 4 clause 17(1)﻿(d): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

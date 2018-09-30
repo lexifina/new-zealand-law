@@ -4,11 +4,11 @@
 
 - **(2)** The provisions are—
 
-  - **(a)** section 76(1)(a) to (i) and (k):
+  - **(a)** section 76(1)﻿(a) to (i) and (k):
 
-  - **(b)** section 76(2)(a) and (b):
+  - **(b)** section 76(2)﻿(a) and (b):
 
-  - **(c)** section 76(4)(b) and (c):
+  - **(c)** section 76(4)﻿(b) and (c):
 
   - **(d)** section 77(a).
 

@@ -12,7 +12,7 @@
 
   - **(a)** the draft management plan; and
 
-  - **(b)** the summary of submissions and statement referred to in clause 21(1)(c); and
+  - **(b)** the summary of submissions and statement referred to in clause 21(1)﻿(c); and
 
   - **(c)** any comments from the Authority; and
 
@@ -24,9 +24,9 @@
 
   - **(b)** advise the Board of any matters that either of them considers require further consideration or revision.
 
-- **(5)** Both the chair of the trustees and the Minister must agree before a recommendation for approval may be given under subclause (4)(a).
+- **(5)** Both the chair of the trustees and the Minister must agree before a recommendation for approval may be given under subclause (4)﻿(a).
 
-- **(6)** If the chair of the trustees and the Minister do not agree, the matter on which they disagree must be put to the Board as advice under subclause (4)(b).
+- **(6)** If the chair of the trustees and the Minister do not agree, the matter on which they disagree must be put to the Board as advice under subclause (4)﻿(b).
 
 - **(7)** If advice is given under subclause (6), the Board—
 
@@ -38,6 +38,6 @@
 
     - **(i)** with an explanation of how the advice has been dealt with; and
 
-    - **(ii)** with a further request for a recommendation under subclause (4)(a).
+    - **(ii)** with a further request for a recommendation under subclause (4)﻿(a).
 
-- **(8)** Subclauses (4) to (7) apply to a request under subclause (7)(c)(ii).
+- **(8)** Subclauses (4) to (7) apply to a request under subclause (7)﻿(c)﻿(ii).

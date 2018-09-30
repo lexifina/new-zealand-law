@@ -6,13 +6,13 @@
 
 - **(3)** The charge must be dealt with under the Wildlife Act 1953 if the item seized is, or is any part of, protected wildlife, the nest or egg of protected wildlife, or the body of protected wildlife.
 
-- **(4)** If the item seized is a taonga tūturu, it must be delivered to the person who is entitled to its custody under section 11(4)(a)(i) of the Protected Objects Act 1975.
+- **(4)** If the item seized is a taonga tūturu, it must be delivered to the person who is entitled to its custody under section 11(4)﻿(a)﻿(i) of the Protected Objects Act 1975.
 
 - **(5)** If proceedings against the person from whom an item was seized are taken within 6 months of the seizure and the defendant is convicted of the offence relating to the seized item,—
 
   - **(a)** the item is forfeited to the Crown and must be dealt with under the Wildlife Act 1953 if the item, or any part of it, is protected wildlife, the nest or egg of protected wildlife, the body of protected wildlife:
 
-  - **(b)** if the item seized is a taonga tūturu, it must be delivered to the person who is entitled to its custody under section 11(4)(a)(i) of the Protected Objects Act 1975:
+  - **(b)** if the item seized is a taonga tūturu, it must be delivered to the person who is entitled to its custody under section 11(4)﻿(a)﻿(i) of the Protected Objects Act 1975:
 
   - **(c)** in the case of any other item, it is forfeited to the Board.
 

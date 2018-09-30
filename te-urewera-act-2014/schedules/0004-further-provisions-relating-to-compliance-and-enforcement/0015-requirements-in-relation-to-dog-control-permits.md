@@ -1,6 +1,6 @@
 # Clause 15: Requirements in relation to dog control permits
 
-- **(1)** The Board, in exercising its powers under section 85(1) or (3)(b), must have regard to—
+- **(1)** The Board, in exercising its powers under section 85(1) or (3)﻿(b), must have regard to—
 
   - **(a)** any actual or potential risk to protected wildlife vulnerable to dogs that is on or in the vicinity of Te Urewera or any part of Te Urewera:
 
