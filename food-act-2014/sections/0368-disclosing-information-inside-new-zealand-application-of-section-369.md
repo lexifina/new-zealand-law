@@ -42,7 +42,7 @@
 
   - **(k)** the Consumer Guarantees Act 1993; or
 
-  - **(l)** the Customs and Excise Act 1996; or
+  - **(l)** the Customs and Excise Act 2018; or
 
   - **(m)** the Fisheries Act 1996; or
 
@@ -95,3 +95,7 @@
   - **(j)** a person who is an operator of a wine business, as defined in the Wine Act 2003:
 
   - **(k)** any other person who is declared by the Governor-General, by Order in Council made under section 394, to be a person for the purposes of this subsection.
+
+## History
+
+- Section 368(3)﻿(l): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

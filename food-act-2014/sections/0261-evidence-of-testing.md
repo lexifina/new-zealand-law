@@ -1,6 +1,6 @@
 # Section 261: Evidence of testing
 
-- **(1)** This section applies to evidence of a test under this Act or the Agricultural Compounds and Veterinary Medicines Act 1997, Animal Products Act 1999, Biosecurity Act 1993, Customs and Excise Act 1996, Fisheries Act 1996, Hazardous Substances and New Organisms Act 1996, Health Act 1956, or Wine Act 2003.
+- **(1)** This section applies to evidence of a test under this Act or the Agricultural Compounds and Veterinary Medicines Act 1997, Animal Products Act 1999, Biosecurity Act 1993, Customs and Excise Act 2018, Fisheries Act 1996, Hazardous Substances and New Organisms Act 1996, Health Act 1956, or Wine Act 2003.
 
 - **(2)** The evidence may be produced by way of—
 
@@ -31,3 +31,7 @@
   - **(a)** the accuracy of the information contained or referred to in the certificate or summary of evidence; or
 
   - **(b)** the validity of the certificate or summary of evidence.
+
+## History
+
+- Section 261(1): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

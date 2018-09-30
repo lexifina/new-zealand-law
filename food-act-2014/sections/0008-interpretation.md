@@ -44,7 +44,7 @@
 
     - **(i)** a transitional facility or biosecurity control area within the meaning of the Biosecurity Act 1993; and
 
-    - **(ii)** a Customs place or Customs controlled area within the meaning of the Customs and Excise Act 1996
+    - **(ii)** a Customs place or Customs controlled area within the meaning of the Customs and Excise Act 2018
 
   **automated electronic system** means a system that is the subject of an arrangement under section 374
 
@@ -78,7 +78,7 @@
 
   **Crown entity** has the meaning given to it by section 7(1) of the Crown Entities Act 2004
 
-  **Customs** has the meaning given to the term the Customs by section 2(1) of the Customs and Excise Act 1996
+  **Customs** has the meaning given to the term Customs by section 5(1) of the Customs and Excise Act 2018
 
   **district** means a district of a territorial authority
 
@@ -419,3 +419,8 @@
 - **(2)** To avoid doubt, terms and expressions used, but not defined, in the Australia New Zealand Food Standards Code have the same meaning as in this Act.
 
 - **(3)** The Governor-General may, by Order in Council, specify the relevant appointed date for the purposes of any provision of this Act for which an appointed date is required.
+
+## History
+
+- Section 8(1) *authorised place* paragraph (b)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8(1) *Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
