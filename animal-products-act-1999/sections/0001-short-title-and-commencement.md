@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 1(3): Part 2 brought into force, on 20 November 2000, by the Animal Products Act Commencement Order 2000 (SR 2000/206).
+- Section 1(3): Part 2 brought into force, on 20 November 2000, by clause 2 of the Animal Products Act Commencement Order 2000 (SR 2000/206).
 - Section 1(5): amended, on 26 September 2002, by section 3 of the Animal Products Amendment Act 2002 (2002 No 29).
