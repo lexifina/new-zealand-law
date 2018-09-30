@@ -14,7 +14,7 @@
 
     - **(iv)** the Biosecurity Act 1993:
 
-    - **(v)** the Customs and Excise Act 1996,—
+    - **(v)** the Customs and Excise Act 2018,—
 
   that postal operator may detain the postal article for opening and examination in accordance with subsection (2).
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 5(1)﻿(b)﻿(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 5(1)﻿(b)﻿(v): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

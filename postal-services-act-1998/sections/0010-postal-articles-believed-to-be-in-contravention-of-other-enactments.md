@@ -16,7 +16,7 @@
 
   - **(d)** where the postal article is believed to be in contravention, or to have been posted in contravention, of the Biosecurity Act 1993, the postal operator must deliver the postal article to the chief executive of the department of State that is for the time being responsible for the administration of that Act or to such other person as that chief executive directs, and, in any such case, the provisions of that Act, so far as applicable and with all necessary modifications, apply as if the postal article were unauthorised goods that had been seized, pursuant to section 116 of that Act, on the date of that delivery:
 
-  - **(e)** where the postal article is believed to be in contravention, or to have been posted in contravention, of the Customs and Excise Act 1996 or any Order in Council or regulation made under that Act, the postal operator must deliver the postal article to the chief executive of the New Zealand Customs Service or to such other person as the chief executive directs, and the postal article must be dealt with in accordance with that Act, order, or regulation:
+  - **(e)** where the postal article is believed to be in contravention, or to have been posted in contravention, of the Customs and Excise Act 2018 or any Order in Council or regulation made under that Act, the postal operator must deliver the postal article to the chief executive of the New Zealand Customs Service or to such other person as the chief executive directs, and the postal article must be dealt with in accordance with that Act, order, or regulation:
 
   - **(f)** where the postal article is believed to be in contravention, or to have been posted in contravention, of any other enactment (other than this Act),—
 
@@ -27,4 +27,5 @@
 ## History
 
 - Section 10(2)﻿(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(2)﻿(e): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 10(2)﻿(f)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
