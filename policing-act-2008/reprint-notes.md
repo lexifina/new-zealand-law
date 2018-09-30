@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2018 (2018 No 27):
 Part 24
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Policing (Cost Recovery) Amendment Act 2016
