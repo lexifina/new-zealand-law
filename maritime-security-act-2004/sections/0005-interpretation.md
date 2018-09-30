@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** all protocols to that Convention
 
-**Customs officer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
 **declaration of security** means an agreement between a ship and a port facility, or another ship, with which it interfaces that specifies the security measures each must implement
 
@@ -143,3 +143,4 @@ where is the displacement corresponding to the design waterline (m3)
 ## History
 
 - Section 5 *authorised person* paragraph (b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 5 *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
