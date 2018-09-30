@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Electronic Interactions Reform Act 2017 (2017 No 50):
 Part 4 subpart 2
 
@@ -55,8 +57,6 @@ Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
-
-Customs and Excise Amendment Act 2004 (2004 No 55): section 47(4)﻿(c)
 
 Wildlife Amendment Act 2003
 

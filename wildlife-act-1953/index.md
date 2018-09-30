@@ -156,7 +156,7 @@
 - [Section 54: Director-General may authorise hunting or killing of wildlife causing damage](sections/0054-director-general-may-authorise-hunting-or-killing-of-wildlife-causing.md)
 - [Section 55: Keeping of specimens in museums](sections/0055-keeping-of-specimens-in-museums.md)
 - [Section 56: Restrictions on liberation or export of animals, birds, etc](sections/0056-restrictions-on-liberation-or-export-of-animals-birds-etc.md)
-- [Section 56A: Application of Customs and Excise Act 1996](sections/0056a-application-of-customs-and-excise-act-1996.md)
+- [Section 56A: Application of Customs and Excise Act 2018](sections/0056a-application-of-customs-and-excise-act-2018.md)
 - [Section 57: Ownership of animals](sections/0057-ownership-of-animals.md)
 - [Section 58: Homing pigeons](sections/0058-homing-pigeons.md)
 - [Section 59: Entry on land for purposes of Act](sections/0059-entry-on-land-for-purposes-of-act.md)
