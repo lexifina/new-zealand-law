@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 10(1): amended, on 1 July 2011, by section 9 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 10(1): amended, on 1 July 2011, by section 9 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 - Section 10(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

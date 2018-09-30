@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 16(1): amended, on 1 July 2011, by section 12(a) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
-- Section 16(1)(da): inserted, on 1 July 2011, by section 12(b) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
-- Section 16(1)(e): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 16(1): amended, on 1 July 2011, by section 12(a) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 16(1)﻿(da): inserted, on 1 July 2011, by section 12(b) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 16(1)﻿(e): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

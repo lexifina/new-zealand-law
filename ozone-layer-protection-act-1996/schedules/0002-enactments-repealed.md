@@ -1,6 +1,6 @@
 # Schedule 2: Enactments repealed
 
-*Made under s 31(1)*
+*Made under s 31(1)*
 
 ### Ozone Layer Protection Act 1990 (1990 No 50)
 

@@ -23,7 +23,7 @@
 ## History
 
 - Section 23(1): amended, on 1 October 2012, by section 288(1) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 23(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 23(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 23(3): replaced, on 1 October 2012, by section 288(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 23(4): repealed, on 1 October 2012, by section 288(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 23(5): repealed, on 1 October 2012, by section 288(2) of the Search and Surveillance Act 2012 (2012 No 24).

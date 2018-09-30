@@ -38,9 +38,9 @@
 
 ## History
 
-- Section 2(1) *approved form*: inserted, on 1 July 2011, by section 4(1) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
-- Section 2(1) *code of practice*: amended, on 1 July 2011, by section 4(2) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
-- Section 2(1) *Environmental Protection Authority*: inserted, on 1 July 2011, by section 4(1) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
-- Section 2(1) *Minister*: inserted, on 1 July 2011, by section 4(1) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
-- Section 2(1) *officer* paragraph (a): amended, on 1 July 2011, by section 4(3) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
-- Section 2(1) *register*: added, on 1 July 2011, by section 4(1) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 2(1) *approved form*: inserted, on 1 July 2011, by section 4(1) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 2(1) *code of practice*: amended, on 1 July 2011, by section 4(2) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 2(1) *Environmental Protection Authority*: inserted, on 1 July 2011, by section 4(1) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 2(1) *Minister*: inserted, on 1 July 2011, by section 4(1) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 2(1) *officer* paragraph (a): amended, on 1 July 2011, by section 4(3) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 2(1) *register*: added, on 1 July 2011, by section 4(1) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).

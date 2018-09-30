@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 30(1): amended, on 1 July 2011, by section 18(1) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
-- Section 30(2): amended, on 1 July 2011, by section 18(2) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 30(1): amended, on 1 July 2011, by section 18(1) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 30(2): amended, on 1 July 2011, by section 18(2) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).

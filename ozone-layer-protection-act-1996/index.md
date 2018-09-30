@@ -15,17 +15,17 @@
 
 ### Part 2: Controls in respect of ozone depleting substances
 
-> Heading: inserted, on 1 July 2011, by section 8 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+> Heading: inserted, on 1 July 2011, by section 8 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 
-> Heading: inserted, on 1 July 2011, by section 11 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+> Heading: inserted, on 1 July 2011, by section 11 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 
-> Heading: inserted, on 1 July 2011, by section 11 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+> Heading: inserted, on 1 July 2011, by section 11 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 
 
 *Prohibitions*
 
 - [Section 6: Prohibitions in respect of ozone depleting substances](sections/0006-prohibitions-in-respect-of-ozone-depleting-substances.md)
-- [Section 7: Customs and Excise Act 1996 to apply to prohibited exports](sections/0007-customs-and-excise-act-1996-to-apply-to-prohibited-exports.md)
+- [Section 7: Customs and Excise Act 2018 to apply to prohibited exports](sections/0007-customs-and-excise-act-2018-to-apply-to-prohibited-exports.md)
 
 *Exemptions*
 

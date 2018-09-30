@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): Ozone Layer Protection Act 1996 brought into force, on 16 September 1996, by the Ozone Layer Protection Act Commencement Order 1996 (SR 1996/221).
+- Section 1(2): Ozone Layer Protection Act 1996 brought into force, on 16 September 1996, by clause 2 of the Ozone Layer Protection Act Commencement Order 1996 (SR 1996/221).
