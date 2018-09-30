@@ -8,7 +8,7 @@
 
   - **(c)** for a recognised class,—
 
-    - **(i)** notify the class in accordance with section 44ZL of its recognition; and
+    - **(i)** notify the class in accordance with section 44ZL of its recognition; and
 
     - **(ii)** if there was an applicant, give the applicant written notice of the recognition of the class.
 
@@ -16,11 +16,11 @@
 
   - **(a)** the permissible functions and activities for which the recognition is granted; and
 
-  - **(b)** for a recognised class, any members or categories of members that are excluded from the recognised class in accordance with section 44G(5); and
+  - **(b)** for a recognised class, any members or categories of members that are excluded from the recognised class in accordance with section 44G(5); and
 
-  - **(c)** any conditions of recognition imposed under section 44M(1); and
+  - **(c)** any conditions of recognition imposed under section 44M(1); and
 
-  - **(d)** the duration of the recognition under section 44P.
+  - **(d)** the duration of the recognition under section 44P.
 
 ## History
 

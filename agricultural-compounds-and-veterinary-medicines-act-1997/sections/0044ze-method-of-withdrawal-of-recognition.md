@@ -14,7 +14,7 @@
 
   - **(a)** be given to a recognised agency, a recognised person, or an applicant by notice in writing; and
 
-  - **(b)** be given to a recognised class by notifying the class in accordance with section 44ZL; and
+  - **(b)** be given to a recognised class by notifying the class in accordance with section 44ZL; and
 
   - **(c)** specify—
 
@@ -24,11 +24,11 @@
 
     - **(iii)** the specified functions and activities that the withdrawal relates to; and
 
-  - **(d)** if applicable, set out the right of the recognised agency, recognised person, or recognised class (under section 77A) to seek a review of the decision to withdraw the recognition.
+  - **(d)** if applicable, set out the right of the recognised agency, recognised person, or recognised class (under section 77A) to seek a review of the decision to withdraw the recognition.
 
 - **(3)** The Director-General may notify any withdrawal of recognition in the *Gazette*.
 
-- **(4)** An agency or a person who is recognised under any of sections 44C to 44F and whose recognition is withdrawn must return the agency’s or person’s notice of recognition to the Director-General as soon as practicable after the withdrawal of recognition takes effect.
+- **(4)** An agency or a person who is recognised under any of sections 44C to 44F and whose recognition is withdrawn must return the agency’s or person’s notice of recognition to the Director-General as soon as practicable after the withdrawal of recognition takes effect.
 
 - **(5)** An agency or a person whose recognition is withdrawn must, as soon as practicable after the withdrawal of recognition takes effect, take reasonable steps to notify each person who was a client of the agency or person immediately before the withdrawal that the agency's or person’s recognition has been withdrawn.
 

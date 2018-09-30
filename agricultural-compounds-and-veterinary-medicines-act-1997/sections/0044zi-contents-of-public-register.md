@@ -20,7 +20,7 @@
 
       - **(C)** a statement specifying where information about the membership of the class may be obtained; and
 
-    - **(iii)** a list of any members, or a description of any categories of members, within the class that are excluded from the recognised class in accordance with section 44G(5); and
+    - **(iii)** a list of any members, or a description of any categories of members, within the class that are excluded from the recognised class in accordance with section 44G(5); and
 
     - **(iv)** any suspension of the class's recognition; and
 

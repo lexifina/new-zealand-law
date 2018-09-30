@@ -10,21 +10,21 @@
 
   - **(d)** any decision made under section 30A:
 
-  - **(e)** a decision to cancel any registration under section 32A:
+  - **(e)** a decision to cancel any registration under section 32A:
 
-  - **(f)** a decision to refuse an application to recognise an agency under section 44C:
+  - **(f)** a decision to refuse an application to recognise an agency under section 44C:
 
-  - **(g)** a decision to refuse an application to recognise a person under section 44E:
+  - **(g)** a decision to refuse an application to recognise a person under section 44E:
 
-  - **(h)** a decision to refuse an application to recognise a class under section 44G:
+  - **(h)** a decision to refuse an application to recognise a class under section 44G:
 
-  - **(i)** a decision to exclude any members, or categories of members, from the recognition of a class under section 44G(5):
+  - **(i)** a decision to exclude any members, or categories of members, from the recognition of a class under section 44G(5):
 
-  - **(j)** a decision to vary a condition of recognition under section 44M, unless the variation is made on the application of the recognised agency, the recognised person, or a member of the recognised class in accordance with the terms of that application:
+  - **(j)** a decision to vary a condition of recognition under section 44M, unless the variation is made on the application of the recognised agency, the recognised person, or a member of the recognised class in accordance with the terms of that application:
 
-  - **(k)** a decision to suspend, or to extend the suspension of, recognition of an agency, a person, or a class under section 44Y or 44Z:
+  - **(k)** a decision to suspend, or to extend the suspension of, recognition of an agency, a person, or a class under section 44Y or 44Z:
 
-  - **(l)** a decision to withdraw recognition of an agency, a person, or a class under section 44ZC or 44ZD.
+  - **(l)** a decision to withdraw recognition of an agency, a person, or a class under section 44ZC or 44ZD.
 
 - **(2)** A person dissatisfied with any such decision may seek a review of the decision by the Director-General or by a person designated by the Director-General who was not involved in making the original decision.
 

@@ -2,9 +2,9 @@
 
 A surrender takes effect on the later of—
 
-- **(a)** the date specified in the notice given in accordance with section 44ZF(1); or
+- **(a)** the date specified in the notice given in accordance with section 44ZF(1); or
 
-- **(b)** the date on which the Director-General records the surrender in the public register in accordance with section 44ZI(1)﻿(b)﻿(v) or removes the agency or person from the public register in accordance with section 44ZK(3).
+- **(b)** the date on which the Director-General records the surrender in the public register in accordance with section 44ZI(1)﻿(b)﻿(v) or removes the agency or person from the public register in accordance with section 44ZK(3).
 
 ## History
 

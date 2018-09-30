@@ -1,6 +1,6 @@
 # Section 44ZB: Suspension does not limit other actions
 
-A suspension under section 44Y or an extension of a suspension under section 44Z does not affect any other actions that the Director-General may take under this Act.
+A suspension under section 44Y or an extension of a suspension under section 44Z does not affect any other actions that the Director-General may take under this Act.
 
 ## History
 

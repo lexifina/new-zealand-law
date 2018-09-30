@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): this Act brought into force, on 2 July 2001, by the Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001 (SR 2001/100).
+- Section 1(2): this Act brought into force, on 2 July 2001, by clause 2 of the Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001 (SR 2001/100).

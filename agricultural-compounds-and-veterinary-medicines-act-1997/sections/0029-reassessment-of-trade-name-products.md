@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 29(1)﻿(a): amended, on 7 July 2010, by section 5(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
-- Section 29(2): amended, on 7 July 2010, by section 5(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+- Section 29(1)﻿(a): amended, on 7 July 2010, by section 5(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+- Section 29(2): amended, on 7 July 2010, by section 5(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
 - Section 29(3): replaced, on 8 November 2016, by section 5 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).

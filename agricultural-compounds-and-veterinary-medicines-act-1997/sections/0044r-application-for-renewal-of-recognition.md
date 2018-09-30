@@ -1,6 +1,6 @@
 # Section 44R: Application for renewal of recognition
 
-An application for renewal of recognition under section 44Q must—
+An application for renewal of recognition under section 44Q must—
 
 - **(a)** be in the appropriate form and manner provided or approved by the Director-General for that purpose; and
 

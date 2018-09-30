@@ -12,7 +12,7 @@
 
   - **(a)** the decision and the Director-General's reasons for it; and
 
-  - **(b)** if applicable, the members' and the applicant's right to seek a review of that decision under section 77A.
+  - **(b)** if applicable, the members' and the applicant's right to seek a review of that decision under section 77A.
 
 ## History
 

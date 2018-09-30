@@ -6,9 +6,9 @@
 
   - **(a)** the Director-General is unable to contact the registrant after reasonable efforts to do so; or
 
-  - **(b)** there are repeated failures, or there is a serious failure, to comply with any conditions imposed on the registration at a time when the registration is suspended under section 30A; or
+  - **(b)** there are repeated failures, or there is a serious failure, to comply with any conditions imposed on the registration at a time when the registration is suspended under section 30A; or
 
-  - **(c)** a prohibition order has been issued under section 57A for the trade name product.
+  - **(c)** a prohibition order has been issued under section 57A for the trade name product.
 
 - **(3)** The registration may be cancelled if—
 

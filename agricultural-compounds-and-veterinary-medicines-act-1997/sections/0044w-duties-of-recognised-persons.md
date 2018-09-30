@@ -12,9 +12,9 @@ When carrying out his or her specified functions and activities, a recognised pe
 
 - **(e)** reports to the Ministry (or any other specified authority) any matter that a recognised person is required to report in accordance with any applicable requirements of this Act; and
 
-- **(f)** complies with all conditions of recognition imposed under section 44M; and
+- **(f)** complies with all conditions of recognition imposed under section 44M; and
 
-- **(g)** complies with all applicable directions given under section 44U; and
+- **(g)** complies with all applicable directions given under section 44U; and
 
 - **(h)** complies with all applicable requirements of this Act.
 

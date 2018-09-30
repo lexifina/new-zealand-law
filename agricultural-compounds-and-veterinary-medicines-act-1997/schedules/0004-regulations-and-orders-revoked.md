@@ -1,6 +1,6 @@
 # Schedule 4: Regulations and orders revoked
 
-*Made under s 86(2)*
+*Made under s 86(2)*
 
 ### Animal Remedies Amendment Act Commencement Order 1994 (SR 1994/307)
 

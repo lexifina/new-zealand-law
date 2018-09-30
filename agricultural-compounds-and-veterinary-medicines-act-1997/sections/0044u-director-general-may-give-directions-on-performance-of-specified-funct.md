@@ -6,7 +6,7 @@
 
   - **(a)** to a recognised agency or a recognised person by notice in writing; and
 
-  - **(b)** to a recognised class by notifying the class in accordance with section 44ZL.
+  - **(b)** to a recognised class by notifying the class in accordance with section 44ZL.
 
 ## History
 

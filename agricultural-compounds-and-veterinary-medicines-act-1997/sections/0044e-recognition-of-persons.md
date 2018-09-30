@@ -4,7 +4,7 @@
 
 - **(2)** Before recognising an applicant, the Director-General must—
 
-  - **(a)** consider whether to impose a condition under section 44M(1) requiring the applicant to be managed, employed, or engaged by a recognised agency to carry out some or all of the permissible functions and activities for which recognition is sought; and
+  - **(a)** consider whether to impose a condition under section 44M(1) requiring the applicant to be managed, employed, or engaged by a recognised agency to carry out some or all of the permissible functions and activities for which recognition is sought; and
 
   - **(b)** be satisfied that the applicant is a fit and proper person to carry out the permissible functions and activities for which recognition is sought.
 

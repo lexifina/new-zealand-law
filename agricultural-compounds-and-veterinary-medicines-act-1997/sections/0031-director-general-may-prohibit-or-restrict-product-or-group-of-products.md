@@ -4,5 +4,5 @@ Where a decision has been made in accordance with section 29 or section 30 to re
 
 ## History
 
-- Section 31 heading: amended, on 7 July 2010, by section 6(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
-- Section 31: amended, on 7 July 2010, by section 6(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+- Section 31 heading: amended, on 7 July 2010, by section 6(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+- Section 31: amended, on 7 July 2010, by section 6(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).

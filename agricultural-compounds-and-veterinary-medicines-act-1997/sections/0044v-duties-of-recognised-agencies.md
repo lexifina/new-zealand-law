@@ -10,7 +10,7 @@
 
   - **(d)** has systems, processes, and procedures to manage appropriately any conflict of interest that might arise while carrying out those functions and activities; and
 
-  - **(e)** complies with all conditions of recognition imposed under section 44M; and
+  - **(e)** complies with all conditions of recognition imposed under section 44M; and
 
   - **(f)** complies with all applicable directions given under section 44U; and
 

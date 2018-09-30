@@ -14,7 +14,7 @@
 
 - **(3)** Before recognising a class of natural persons, the Director-General must—
 
-  - **(a)** consult the members of the class and the applicant (if any) in accordance with section 44ZM about the application for recognition of the class; and
+  - **(a)** consult the members of the class and the applicant (if any) in accordance with section 44ZM about the application for recognition of the class; and
 
   - **(b)** be satisfied that the class is an appropriate class to carry out the permissible functions and activities for which the class is proposed to be recognised.
 
