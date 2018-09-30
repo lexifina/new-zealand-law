@@ -6,7 +6,7 @@
 
     - **(i)** goods or services on which tax has been charged under section 8(1):
 
-    - **(ii)** goods entered by them for home consumption under the Customs and Excise Act 1996 on which tax has been levied under section 12(1):
+    - **(ii)** goods entered by them for home consumption under the Customs and Excise Act 2018 on which tax has been levied under section 12(1):
 
     - **(iii)** secondhand goods—
 
@@ -44,6 +44,7 @@
 - Section 21B heading: amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 239(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 21B(1)﻿(a): replaced (with effect on 1 April 2011), on 2 November 2012, by section 218(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 21B(1)﻿(a): amended (with effect on 26 February 2015), on 24 February 2016, by section 277 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 21B(1)﻿(a)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 21B(1)﻿(b): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 239(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 21B(2): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 132 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21B(2): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 239(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

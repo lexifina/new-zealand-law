@@ -2,21 +2,21 @@
 
 - **(1)** A supply of goods that is chargeable with tax under section 8 must be charged at the rate of 0% in the following situations:
 
-  - **(a)** the supplier has entered the goods for export under the Customs and Excise Act 1996 and the goods have been exported by the supplier; or
+  - **(a)** the supplier has entered the goods for export under the Customs and Excise Act 2018 and the goods have been exported by the supplier; or
 
-  - **(b)** the goods have been deemed to be entered for export under the Customs and Excise Act 1996 and the goods have been exported by the supplier; or
+  - **(b)** the goods have been deemed to be entered for export under the Customs and Excise Act 2018 and the goods have been exported by the supplier; or
 
   - **(c)** the supplier has satisfied the Commissioner that the goods have been exported by the supplier to a place outside New Zealand; or
 
-  - **(d)** subject to subsection (4), the supplier will enter the goods for export under the Customs and Excise Act 1996 in the course of, or as a condition of, making the supply, and will export the goods; or
+  - **(d)** subject to subsection (4), the supplier will enter the goods for export under the Customs and Excise Act 2018 in the course of, or as a condition of, making the supply, and will export the goods; or
 
-  - **(e)** subject to subsection (4), the goods will be deemed to be entered for export under the Customs and Excise Act 1996 and will be exported by the supplier in the course of, or as a condition of, making the supply; or
+  - **(e)** subject to subsection (4), the goods will be deemed to be entered for export under the Customs and Excise Act 2018 and will be exported by the supplier in the course of, or as a condition of, making the supply; or
 
   - **(eb)** subject to subsection (4), the goods supplied—
 
     - **(i)** are supplied to a recipient who is a non-resident; and
 
-    - **(ii)** have been entered for export under the Customs and Excise Act 1996 by the supplier or will be entered for export by the supplier in the course of or as a condition of making the supply; and
+    - **(ii)** have been entered for export under the Customs and Excise Act 2018 by the supplier or will be entered for export by the supplier in the course of or as a condition of making the supply; and
 
     - **(iii)** are exported by the recipient; and
 
@@ -30,19 +30,19 @@
 
   - **(f)** goods that would otherwise have been exported are destroyed, die or cease to exist in circumstances beyond the control of both the supplier and the recipient; or
 
-  - **(g)** subject to subsection (6), the goods are supplied by a supplier who is licensed under section 12 of the Customs and Excise Act 1996, if—
+  - **(g)** subject to subsection (6), the goods are supplied by a supplier who is licensed under section 59 of the Customs and Excise Act 2018, if—
 
     - **(i)** the supplier has been licensed by the chief executive of the New Zealand Customs Service to operate a sealed bag system; and
 
     - **(ii)** the goods are supplied in accordance with the sealed bag system; and
 
-    - **(iii)** the goods are entered, or are deemed to be entered, for export under the Customs and Excise Act 1996; or
+    - **(iii)** the goods are entered, or are deemed to be entered, for export under the Customs and Excise Act 2018; or
 
   - **(h)** the goods and services are supplied—
 
-    - **(i)** by a supplier who is licensed under section 12 of the Customs and Excise Act 1996; and
+    - **(i)** by a supplier who is licensed under section 59 of the Customs and Excise Act 2018; and
 
-    - **(ii)** within an area licensed under section 12 of the Customs and Excise Act 1996 as a customs controlled area for the processing of persons arriving in or departing from New Zealand; and
+    - **(ii)** within an area licensed under section 59 of the Customs and Excise Act 2018 as a customs controlled area for the processing of persons arriving in or departing from New Zealand; and
 
     - **(iii)** to either—
 
@@ -64,7 +64,7 @@
 
     - **(ii)** are consumable goods that become unusable or worthless as a direct result of being used in the repair, renovation, modification or treatment process; or
 
-  - **(ka)** the goods are supplied for use on, or the use of, a pleasure craft, being a temporary import within the meaning of section 116 of the Customs and Excise Act 1996, that cause or enable the craft to sail, or that ensure the safety of passengers and crew on the craft; or
+  - **(ka)** the goods are supplied for use on, or the use of, a pleasure craft, being a temporary import within the meaning of section 136 of the Customs and Excise Act 2018, that cause or enable the craft to sail, or that ensure the safety of passengers and crew on the craft; or
 
   - **(l)** the goods supplied are consumable stores intended for use on—
 
@@ -76,7 +76,7 @@
 
     - **(iii)** a foreign-going ship; or
 
-    - **(iv)** a pleasure craft that is a temporary import within the meaning of section 116 of the Customs and Excise Act 1996 going to a destination outside New Zealand fisheries waters; or
+    - **(iv)** a pleasure craft that is a temporary import within the meaning of section 136 of the Customs and Excise Act 2018 going to a destination outside New Zealand fisheries waters; or
 
   - **(m)** the supply to a registered person of a taxable activity, or part of a taxable activity, that is a going concern at the time of the supply, if—
 
@@ -97,6 +97,8 @@
     - **(i)** for which there is no payment of a price; and
 
     - **(ii)** that is chargeable at the rate of 0% under section 11A(1)﻿(s) or (t); or
+
+  - **(oa)** the goods are goods referred to in section 137 of the Customs and Excise Act 2018; or
 
   - **(p)** the goods are—
 
@@ -215,21 +217,33 @@
 ## History
 
 - Section 11: substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 90(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 11(1)﻿(a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)﻿(d): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)﻿(e): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(eb): inserted (with effect on 17 May 2007), on 19 December 2007, by section 273(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)﻿(eb)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(f): amended, on 27 March 2001 (applying on and after 10 October 2000), by section 63(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 11(1)﻿(g): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)﻿(g)﻿(iii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)﻿(h)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)﻿(h)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(j): substituted, on 3 April 2006 (applying for supplies made on or after 19 May 2005), by section 288(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 11(1)﻿(k): amended, on 30 March 2017, by section 352(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(1)﻿(ka): inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(1)﻿(ka): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(l): substituted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(1)﻿(l): amended (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)﻿(l)﻿(i): substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)﻿(l)﻿(ii): substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)﻿(l)﻿(iib): inserted (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)﻿(l)﻿(iv): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(m)﻿(i): replaced, on 2 June 2016, by section 185(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(1)﻿(mb): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)﻿(n): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by section 79(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(1)﻿(o): substituted (with effect on 1 July 2010), on 21 December 2010, by section 10(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)﻿(o)﻿(ii): amended, on 1 April 2014, by section 125 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 11(1)﻿(oa): inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(p): inserted, on 1 April 2014, by section 125 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 11(1)﻿(p)﻿(ii): amended, on 30 June 2014, by section 188(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 11(3B): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

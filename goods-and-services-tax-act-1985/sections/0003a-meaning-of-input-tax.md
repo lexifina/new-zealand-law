@@ -4,7 +4,7 @@
 
   - **(a)** tax charged under section 8(1) on a supply of goods or services acquired by the person:
 
-  - **(b)** tax levied under section 12(1) on goods entered for home consumption under the Customs and Excise Act 1996 by the person:
+  - **(b)** tax levied under section 12(1) on goods entered for home consumption under the Customs and Excise Act 2018 by the person:
 
   - **(c)** an amount determined under subsection (3) after applying subsection (2).
 
@@ -14,7 +14,7 @@
 
   - **(b)** the supply is not—
 
-    - **(i)** a supply of goods previously supplied to a registered person who has entered them for home consumption under the Customs and Excise Act 1996, whether the person is registered at the time they enter the goods for home consumption or later; and
+    - **(i)** a supply of goods previously supplied to a registered person who has entered them for home consumption under the Customs and Excise Act 2018, whether the person is registered at the time they enter the goods for home consumption or later; and
 
     - **(ii)** a supply of goods made by a non-resident, whether or not they made the earlier supply referred to in subparagraph (i); and
 
@@ -73,7 +73,9 @@
 - Section 3A: inserted, on 10 October 2000 (applying to supplies made on and after 10 October 2000), by section 85(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3A(1)﻿(a): substituted, on 1 April 2011, by section 5(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(1)﻿(b): substituted, on 1 April 2011, by section 5(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 3A(1)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3A(2)﻿(b): replaced (with effect on 14 September 2011), on 2 November 2012, by section 208(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 3A(2)﻿(b)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3A(2)﻿(c): substituted, on 1 April 2011, by section 5(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3B): inserted, on 1 April 2011, by section 5(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3C): inserted, on 1 April 2011, by section 5(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
