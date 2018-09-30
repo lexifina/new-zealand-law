@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197

@@ -98,9 +98,9 @@
 
   **event** includes a sporting, cultural, religious, or entertainment event, conference, meeting, convention, or exhibition
 
-  **excise duty** means any excise duty payable on motor spirits, compressed natural gas, or liquefied petroleum gas under the Customs and Excise Act 1996
+  **excise duty** means any excise duty payable on motor spirits, compressed natural gas, or liquefied petroleum gas under the Customs and Excise Act 2018
 
-  **excise-equivalent duty** means any excise-equivalent duty payable on motor spirits, compressed natural gas, or liquefied petroleum gas under the Customs and Excise Act 1996
+  **excise-equivalent duty** means any excise-equivalent duty payable on motor spirits, compressed natural gas, or liquefied petroleum gas under the Customs and Excise Act 2018
 
   **excluded passenger service** means a service for the carriage of passengers for hire or reward, and that—
 
@@ -162,7 +162,7 @@
 
   - **(b)** does not include in-house professional services or works associated with a State highway
 
-  **motor spirits** does not include aviation spirits of a kind specified in the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996) as aviation fuel
+  **motor spirits** does not include aviation spirits of a kind specified in the Excise and Excise-equivalent Duties Table (as defined in section 5(1) of the Customs and Excise Act 2018) as aviation fuel
 
   **motor vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
@@ -385,6 +385,8 @@
 - Section 5(1) *concessionaire*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *entity*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *event*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *excise duty*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 5(1) *excise-equivalent duty*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *excluded passenger service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *exempt service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *fees and charges*: repealed, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -401,6 +403,7 @@
 - Section 5(1) *minor and ancillary works* paragraph (a): amended, on 1 August 2008, by section 6(6) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *minor and ancillary works*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *motor spirits*: substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 5(1) *motor spirits*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *national energy efficiency and conservation strategy*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *national land transport account*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *national land transport fund* or *fund*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
