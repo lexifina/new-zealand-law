@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 26(1)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 26(1)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 26(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

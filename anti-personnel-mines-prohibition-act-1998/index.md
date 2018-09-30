@@ -31,7 +31,7 @@
 ### Part 3: Seizure, forfeiture, and deactivation or destruction of anti-personnel mines
 
 - [Section 9: Seizure, forfeiture, and deactivation or destruction of anti-personnel mines](sections/0009-seizure-forfeiture-and-deactivation-or-destruction-of-anti-personnel-m.md)
-- [Section 10: Application of Customs and Excise Act 1996](sections/0010-application-of-customs-and-excise-act-1996.md)
+- [Section 10: Application of Customs and Excise Act 2018](sections/0010-application-of-customs-and-excise-act-2018.md)
 - [Section 11: Minister may authorise anti-personnel mines for certain purposes](sections/0011-minister-may-authorise-anti-personnel-mines-for-certain-purposes.md)
 
 ### Part 4: Information and documents
