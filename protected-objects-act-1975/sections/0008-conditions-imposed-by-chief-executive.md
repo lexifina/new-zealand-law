@@ -15,10 +15,10 @@
 - Section 8 heading: amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 8(1): amended, on 1 November 2006, by section 11 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 8(1): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 8(1)(a): amended, on 1 November 2006, by section 11 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 8(1)(a): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 8(1)(b): amended, on 1 November 2006, by section 11 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 8(1)(b): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 8(1)(c): amended, on 1 November 2006, by section 11 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 8(1)﻿(a): amended, on 1 November 2006, by section 11 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 8(1)﻿(a): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 8(1)﻿(b): amended, on 1 November 2006, by section 11 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 8(1)﻿(b): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 8(1)﻿(c): amended, on 1 November 2006, by section 11 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 8(2): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 8(2): amended, on 1 January 1995, by section 236(1) of the Copyright Act 1994 (1994 No 143).

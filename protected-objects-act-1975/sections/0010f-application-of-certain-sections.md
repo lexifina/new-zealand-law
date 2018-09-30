@@ -10,7 +10,7 @@
 
   - **(b)** the protected foreign object was exported from the relevant reciprocating State during the lifetime of the person who created it or within a period of 50 years following the death of that person.
 
-- **(4)** Despite subsection (3)(b), sections 10A to 10C apply if—
+- **(4)** Despite subsection (3)﻿(b), sections 10A to 10C apply if—
 
   - **(a)** a protected foreign object was made by a member or members of a tribal or indigenous community for traditional or ritual use; and
 

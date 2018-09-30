@@ -12,7 +12,7 @@
 
   - **(b)** 50 years of the date on which that object was stolen.
 
-- **(3)** Subsection (2)(b) does not apply if—
+- **(3)** Subsection (2)﻿(b) does not apply if—
 
   - **(a)** that object—
 
@@ -26,7 +26,7 @@
 
     - **(ii)** is to be returned to that community.
 
-- **(4)** Except as provided in section 10D(2)(b), no compensation is payable for the restitution of a stolen protected foreign object.
+- **(4)** Except as provided in section 10D(2)﻿(b), no compensation is payable for the restitution of a stolen protected foreign object.
 
 - **(5)** Despite anything in the Limitation Act 2010, any claim that the person who possesses the stolen protected foreign object may have against the person from whom that object was acquired may be brought within 2 years of the date on which the order for restitution was made.
 

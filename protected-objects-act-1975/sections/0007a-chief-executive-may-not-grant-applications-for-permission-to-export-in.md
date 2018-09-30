@@ -26,7 +26,7 @@
 
   - **(c)** is of such significance to New Zealand or part of New Zealand that its export from New Zealand would substantially diminish New Zealand’s cultural heritage.
 
-- **(2)** Despite subsection (1), and without limiting section 7(1)(b)(ii) or section 8(1), the chief executive may grant an application that meets the criteria specified in that subsection if the grant is subject to the condition that the object be returned to New Zealand by a specified date.
+- **(2)** Despite subsection (1), and without limiting section 7(1)﻿(b)﻿(ii) or section 8(1), the chief executive may grant an application that meets the criteria specified in that subsection if the grant is subject to the condition that the object be returned to New Zealand by a specified date.
 
 - **(3)** In making a determination under subsection (1), the chief executive must have regard to the advice of 2 or more expert examiners.
 

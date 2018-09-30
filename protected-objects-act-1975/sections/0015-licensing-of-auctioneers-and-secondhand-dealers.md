@@ -46,39 +46,39 @@
 
 ## History
 
-- Section 15(1): amended, on 1 November 2006, by section 22(1)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(1): amended, on 1 November 2006, by section 22(1)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(1): amended, on 1 November 2006, by section 22(1)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(1): amended, on 1 November 2006, by section 22(1)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 15(1): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 15(2)(a): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(a): amended, on 1 November 2006, by section 22(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(a): amended, on 1 November 2006, by section 22(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(b): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(b): amended, on 1 November 2006, by section 22(4)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(b): amended, on 1 November 2006, by section 22(4)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(c): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(c): amended, on 1 November 2006, by section 22(5)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(c) proviso: amended, on 1 November 2006, by section 22(5)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(c) proviso: amended, on 1 November 2006, by section 22(5)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(d): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(d): amended, on 1 November 2006, by section 22(6)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(d): amended, on 1 November 2006, by section 22(6)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(e): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(e): amended, on 1 November 2006, by section 22(7) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(e): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 15(2)(f): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(f): amended, on 1 November 2006, by section 22(8)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(f): amended, on 1 November 2006, by section 22(8)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(f): amended, on 1 July 1992, pursuant to section 34 of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
-- Section 15(2)(g): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(g): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 15(2)(h): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(h): amended, on 1 November 2006, by section 22(9) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 15(2)(h): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 15(2)﻿(a): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(a): amended, on 1 November 2006, by section 22(3)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(a): amended, on 1 November 2006, by section 22(3)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(b): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(b): amended, on 1 November 2006, by section 22(4)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(b): amended, on 1 November 2006, by section 22(4)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(c): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(c): amended, on 1 November 2006, by section 22(5)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(c) proviso: amended, on 1 November 2006, by section 22(5)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(c) proviso: amended, on 1 November 2006, by section 22(5)﻿(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(d): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(d): amended, on 1 November 2006, by section 22(6)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(d): amended, on 1 November 2006, by section 22(6)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(e): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(e): amended, on 1 November 2006, by section 22(7) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(e): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 15(2)﻿(f): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(f): amended, on 1 November 2006, by section 22(8)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(f): amended, on 1 November 2006, by section 22(8)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(f): amended, on 1 July 1992, pursuant to section 34 of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
+- Section 15(2)﻿(g): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(g): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 15(2)﻿(h): amended, on 1 November 2006, by section 22(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(h): amended, on 1 November 2006, by section 22(9) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 15(2)﻿(h): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 15(3): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 15(4): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 15(5): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 15(5)(a): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Section 15(5)(b): amended, on 1 April 2005, by section 89 of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
+- Section 15(5)﻿(a): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 15(5)﻿(b): amended, on 1 April 2005, by section 89 of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
 - Section 15(6): substituted, on 1 November 2006, by section 22(10) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 15(7): added, on 1 November 2006, by section 22(10) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 15(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

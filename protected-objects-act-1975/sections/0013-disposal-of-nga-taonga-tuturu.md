@@ -21,16 +21,16 @@
 ## History
 
 - Section 13 heading: amended, on 1 November 2006, by section 19(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 13(1): amended, on 1 November 2006, by section 19(2)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 13(1): amended, on 1 November 2006, by section 19(2)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 13(1): amended, on 1 November 2006, by section 19(2)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 13(1): amended, on 1 November 2006, by section 19(2)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 13(2): amended, on 1 November 2006, by section 19(3) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 13(2): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 13(3): amended, on 1 November 2006, by section 19(4)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 13(3): amended, on 1 November 2006, by section 19(4)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 13(3): amended, on 1 November 2006, by section 19(4)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 13(3): amended, on 1 November 2006, by section 19(4)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 13(3): amended, on 1 November 2006, by section 19(4)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 13(3): amended, on 1 November 2006, by section 19(4)﻿(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 13(3): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 13(4): substituted, on 1 November 2006, by section 19(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 13(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(5): amended, on 1 November 2006, by section 19(6) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 13(6): amended, on 1 November 2006, by section 19(7)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 13(6): amended, on 1 November 2006, by section 19(7)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 13(6): amended, on 1 November 2006, by section 19(7)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 13(6): amended, on 1 November 2006, by section 19(7)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).

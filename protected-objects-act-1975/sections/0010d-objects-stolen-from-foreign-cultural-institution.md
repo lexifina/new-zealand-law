@@ -10,7 +10,7 @@
 
   - **(a)** at the request of the relevant reciprocating State, ask the New Zealand Customs Service to—
 
-    - **(i)** seize that object pursuant to its powers under the Customs and Excise Act 1996 (except sections 229, 235, 236(2) to (4), and 237 of that Act); and
+    - **(i)** seize that object pursuant to its powers under the Customs and Excise Act 2018 (except sections 182, 188(2), and 189 and clause 6 of Schedule 5 of that Act); and
 
     - **(ii)** transfer that object to the Ministry; and
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 10D: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10D(2)﻿(a)﻿(i): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

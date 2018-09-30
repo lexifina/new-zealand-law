@@ -10,7 +10,7 @@
 
     - **(ii)** subject to any terms and conditions that the chief executive considers appropriate in the circumstances.
 
-- **(2)** If the chief executive grants an application for permission to export, he or she must provide the applicant with written notice of the terms and conditions imposed under subsection (1)(b)(ii) (if any).
+- **(2)** If the chief executive grants an application for permission to export, he or she must provide the applicant with written notice of the terms and conditions imposed under subsection (1)﻿(b)﻿(ii) (if any).
 
 ## History
 

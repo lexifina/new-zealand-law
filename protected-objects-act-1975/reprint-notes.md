@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Auctioneers Act 2013 (2013 No 148): section 28(3)
@@ -29,8 +31,6 @@ Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): section 128
 
 Limitation Act 2010 (2010 No 110): section 58
 
-Customs and Excise Amendment Act (No 3) 2008 (2008 No 68): section 19
-
 Protected Objects Amendment Act 2006 (2006 No 37)
 
 Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): section 89
@@ -38,8 +38,6 @@ Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): section 89
 Archives, Culture, and Heritage Reform Act 2000 (2000 No 32): section 12
 
 Auckland War Memorial Museum Act 1996 (1996 No 4 (L)): section 32(3)
-
-Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
 Copyright Act 1994 (1994 No 143): section 236(1)
 

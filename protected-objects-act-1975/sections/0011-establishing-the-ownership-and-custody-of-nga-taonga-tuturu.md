@@ -45,10 +45,10 @@
 - Section 11 heading: amended, on 1 November 2006, by section 16(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(1): amended, on 1 November 2006, by section 16(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(1) proviso: amended, on 1 November 2006, by section 16(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(2): amended, on 1 November 2006, by section 16(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(2): amended, on 1 November 2006, by section 16(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(2) proviso: amended, on 1 November 2006, by section 16(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(2) proviso: amended, on 1 November 2006, by section 16(3)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(2): amended, on 1 November 2006, by section 16(3)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(2): amended, on 1 November 2006, by section 16(3)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(2) proviso: amended, on 1 November 2006, by section 16(3)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(2) proviso: amended, on 1 November 2006, by section 16(3)﻿(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(3): amended, on 1 November 2006, by section 16(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(3): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 11(3) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

@@ -40,21 +40,21 @@
 
 ## History
 
-- Section 14(1): amended, on 1 November 2006, by section 20(1)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(1): amended, on 1 November 2006, by section 20(1)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(1): amended, on 1 November 2006, by section 20(1)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(1): amended, on 1 November 2006, by section 20(1)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(1): amended, on 1 November 2006, by section 20(1)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(1): amended, on 1 November 2006, by section 20(1)﻿(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(1): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 14(2): amended, on 1 November 2006, by section 20(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(2): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(2)(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Section 14(3)(a): amended, on 1 November 2006, by section 20(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(3)(b): amended, on 1 November 2006, by section 20(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(3)(b): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(3)(c): amended, on 1 November 2006, by section 20(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(3)(c): amended, on 1 November 2006, by section 20(3)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(3)(c): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(3)(d): amended, on 1 November 2006, by section 20(3)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(3)(d): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(2)﻿(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 14(3)﻿(a): amended, on 1 November 2006, by section 20(3)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(3)﻿(b): amended, on 1 November 2006, by section 20(3)﻿(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(3)﻿(b): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(3)﻿(c): amended, on 1 November 2006, by section 20(3)﻿(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(3)﻿(c): amended, on 1 November 2006, by section 20(3)﻿(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(3)﻿(c): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(3)﻿(d): amended, on 1 November 2006, by section 20(3)﻿(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(3)﻿(d): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 14(4): amended, on 1 November 2006, by section 20(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(4): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 14(5): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

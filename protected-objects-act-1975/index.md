@@ -53,7 +53,7 @@
 - [Section 7H: Certificate of permission](sections/0007h-certificate-of-permission.md)
 - [Section 8: Conditions imposed by chief executive](sections/0008-conditions-imposed-by-chief-executive.md)
 - [Section 9: Appeal against chief executive’s decision](sections/0009-appeal-against-chief-executives-decision.md)
-- [Section 10: Application of Customs and Excise Act 1996](sections/0010-application-of-customs-and-excise-act-1996.md)
+- [Section 10: Application of Customs and Excise Act 2018](sections/0010-application-of-customs-and-excise-act-2018.md)
 
 *Unlawfully exported protected foreign objects*
 
