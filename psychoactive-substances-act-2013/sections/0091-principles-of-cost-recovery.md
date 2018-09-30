@@ -1,6 +1,6 @@
 # Section 91: Principles of cost recovery
 
-- **(1)** In determining the most appropriate method of cost recovery under section 90, the Minister must, as far as is reasonably practicable, have regard to the following principles:
+- **(1)** In determining the most appropriate method of cost recovery under section 90, the Minister must, as far as is reasonably practicable, have regard to the following principles:
 
   - **(a)** equity, in that funding for a particular function, power, or service (or a particular class of function, power, or service) should generally, and to the extent practicable, be sourced from the users or beneficiaries of the relevant functions, powers, or services at a level commensurate with their use of or benefit from the function, power, or service:
 

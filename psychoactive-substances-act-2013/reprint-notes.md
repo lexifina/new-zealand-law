@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): section 55
 
 Food Act 2014 (2014 No 32): section 447

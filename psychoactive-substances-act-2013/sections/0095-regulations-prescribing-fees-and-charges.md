@@ -4,7 +4,7 @@
 
 - **(2)** The regulations may—
 
-  - **(a)** prescribe fees or charges of a kind or kinds described in section 92(a) to (f):
+  - **(a)** prescribe fees or charges of a kind or kinds described in section 92(a) to (f):
 
   - **(b)** specify the persons liable for the payment of the fees or charges:
 

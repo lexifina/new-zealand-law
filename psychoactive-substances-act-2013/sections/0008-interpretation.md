@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 **constable** has the same meaning as in section 4 of the Policing Act 2008
 
-**Customs officer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
 **district**, in relation to a territorial authority, has the same meaning as in section 5(1) of the Local Government Act 2002
 
@@ -46,7 +46,7 @@ In this Act, unless the context otherwise requires,—
 
 **hazardous substance** has the same meaning as in section 2(1) of the Hazardous Substances and New Organisms Act 1996
 
-**importation** and **importer** have the same meanings as in section 2(1) of the Customs and Excise Act 1996
+**importation** and **importer** have the same meanings as in section 5(1) of the Customs and Excise Act 2018
 
 **individual** means a natural person, other than a deceased natural person
 
@@ -82,7 +82,7 @@ In this Act, unless the context otherwise requires,—
 
 **minor** means a person under the age of 18 years
 
-**New Zealand resident** has the same meaning as in section YD 1 or YD 2 of the Income Tax Act 2007
+**New Zealand resident** has the same meaning as in section YD 1 or YD 2 of the Income Tax Act 2007
 
 **place** includes any building, conveyance, craft, land, or structure
 
@@ -149,3 +149,8 @@ In this Act, unless the context otherwise requires,—
 **vehicle** means any conveyance that is capable of being moved under a person's control, whether or not the conveyance is used for the carriage of persons or goods, and includes a motor vehicle, aircraft, train, ship, or bicycle
 
 **wholesaler** means a person engaged in any business that includes the sale of approved products by wholesale.
+
+## History
+
+- Section 8 *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8 *importation* and *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

@@ -252,7 +252,7 @@
 *Relationship with other enactments*
 
 - [Section 104: Relationship with Hazardous Substances and New Organisms Act 1996](sections/0104-relationship-with-hazardous-substances-and-new-organisms-act-1996.md)
-- [Section 105: Application of Customs and Excise Act 1996](sections/0105-application-of-customs-and-excise-act-1996.md)
+- [Section 105: Application of Customs and Excise Act 2018](sections/0105-application-of-customs-and-excise-act-2018.md)
 
 *Review of Act*
 
