@@ -10,6 +10,6 @@
 
     - **(ii)** the ability of the Board to take action under section 34 in respect of it; and
 
-  - **(b)** subject to paragraph (a)(i), does not revoke or otherwise affect any allocation already made or set aside under it; and
+  - **(b)** subject to paragraph (a)﻿(i), does not revoke or otherwise affect any allocation already made or set aside under it; and
 
   - **(c)** does not affect the enforcement of any breach of the allocation mechanism occurring before its revocation.

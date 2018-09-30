@@ -16,4 +16,4 @@
 
 - **(4)** A director removed from the Board under subsection (3) must be replaced in accordance with clause 2(3) or (4) (whichever is appropriate) of Schedule 2.
 
-- **(5)** The Crown is not liable for any loss resulting from a removal or suspension under subsection (3)(b) of the Board's authority to issue quota certificates.
+- **(5)** The Crown is not liable for any loss resulting from a removal or suspension under subsection (3)﻿(b) of the Board's authority to issue quota certificates.

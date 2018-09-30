@@ -12,9 +12,9 @@
 
 - **(2)** Subsection (1) applies only to information that is in the Board’s possession.
 
-- **(3)** Information of the kind referred to in subsection (1)(a) may be used only for the purpose of monitoring or auditing the industry-good organisation’s levy returns or receipts, and for no other purpose.
+- **(3)** Information of the kind referred to in subsection (1)﻿(a) may be used only for the purpose of monitoring or auditing the industry-good organisation’s levy returns or receipts, and for no other purpose.
 
-- **(4)** Information of the kinds referred to in subsection (1)(b) and (c) that is acquired by the Board after the commencement of this Act may be supplied to the industry-good organisation only if—
+- **(4)** Information of the kinds referred to in subsection (1)﻿(b) and (c) that is acquired by the Board after the commencement of this Act may be supplied to the industry-good organisation only if—
 
   - **(a)** the information would not allow the organisation to separately identify or deduce data specific to a particular company or other trading entity, or a particular group of associated companies or entities; or
 
@@ -22,7 +22,7 @@
 
   except to the extent that the company or entity or group of companies or entities concerned has given its or their prior approval in writing to the supply of the information.
 
-- **(5)** Information of the kinds referred to in subsection (1)(b) and (c) that was held by the Board at the commencement of this Act and that the Board has supplied to the industry-good organisation may be supplied by the industry-good organisation to any other person only in the manner and circumstances described in subsection (4)(a) and (b), except to the extent that the company or entity or group of companies or entities concerned has given its or their prior approval in writing to the supply of the information.
+- **(5)** Information of the kinds referred to in subsection (1)﻿(b) and (c) that was held by the Board at the commencement of this Act and that the Board has supplied to the industry-good organisation may be supplied by the industry-good organisation to any other person only in the manner and circumstances described in subsection (4)﻿(a) and (b), except to the extent that the company or entity or group of companies or entities concerned has given its or their prior approval in writing to the supply of the information.
 
 - **(6)** The information referred to in subsection (1) includes information of the relevant kind that is—
 

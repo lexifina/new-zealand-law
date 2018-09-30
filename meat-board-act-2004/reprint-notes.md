@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Legislation Act 2012 (2012 No 119): section 77(3)
@@ -27,7 +29,7 @@ Search and Surveillance Act 2012 (2012 No 24): sections 282, 283
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Meat Board Amendment Act 2006
 

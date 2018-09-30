@@ -36,9 +36,9 @@
 
   **industry-selected director** means a director—
 
-  - **(a)** nominated by the industry-good organisation under section 13(2)(a), (b), or (c); or
+  - **(a)** nominated by the industry-good organisation under section 13(2)﻿(a), (b), or (c); or
 
-  - **(b)** nominated by the industry-good organisation under clause 2(4)(a) of Schedule 2; or
+  - **(b)** nominated by the industry-good organisation under clause 2(4)﻿(a) of Schedule 2; or
 
   - **(c)** elected by livestock farmers or meat processors or exporters under regulations made under this Act; or
 
@@ -102,7 +102,7 @@
 
   **quota market** has the meaning given in subsection (2)
 
-  **registered exporter** means an exporter registered under Part 3
+  **registered exporter** means an exporter registered under Part 3
 
   **reserves** means all the net assets of the Board other than—
 

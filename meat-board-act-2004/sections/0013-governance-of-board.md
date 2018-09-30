@@ -16,7 +16,7 @@
 
   - **(d)** 2 directors appointed by the Minister, after consultation with the Board (or the former Board, in the case of the first appointments after the commencement of this Act) and taking into account the need for the Board to have expertise in relation to the international meat trade, quota management, and international trade relations.
 
-- **(3)** The industry-good organisation must notify the Minister in writing of its nomination of directors under subsection (2)(a) to (c), and those directors are deemed to have been appointed as directors on the date of the notification.
+- **(3)** The industry-good organisation must notify the Minister in writing of its nomination of directors under subsection (2)﻿(a) to (c), and those directors are deemed to have been appointed as directors on the date of the notification.
 
 - **(4)** If the industry-good organisation ceases to exist, or if the Minister is satisfied, and certifies accordingly, that—
 
@@ -31,7 +31,7 @@
 - **(5)** The regulations must provide for a majority of the directors of the Board to be elected by livestock farmers.
   They may also specify—
 
-  - **(a)** the procedures the Minister must follow before and consequent upon being satisfied of the matters specified in subsection (4)(a), (b), or (c):
+  - **(a)** the procedures the Minister must follow before and consequent upon being satisfied of the matters specified in subsection (4)﻿(a), (b), or (c):
 
   - **(b)** the number and type of directors to be elected or appointed to the Board:
 
@@ -57,4 +57,4 @@
 
   - **(c)** the Minister may if he or she thinks fit, after consultation with such organisations representing livestock farmers and organisations representing meat processors and exporters as the Minister considers appropriate, appoint interim directors to replace the existing directors nominated by the industry-good organisation, such directors to hold office until replaced by new directors appointed or elected in accordance with regulations made for the purposes of this section; and
 
-  - **(d)** the existing directors appointed by the Minister under subsection (2)(d) continue in office until the new directors are appointed or elected.
+  - **(d)** the existing directors appointed by the Minister under subsection (2)﻿(d) continue in office until the new directors are appointed or elected.

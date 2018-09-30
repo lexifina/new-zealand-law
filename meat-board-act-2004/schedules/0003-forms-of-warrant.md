@@ -1,6 +1,8 @@
 # Schedule 3: Forms of warrant
 
-*Made under ss 42(5), 62*
+*[repealed]*
+
+*Made under ss 42(5), 62*
 
 ## History
 

@@ -28,8 +28,8 @@
 
 - **(10)** In this clause, **farmer-selected director** means a director—
 
-  - **(a)** nominated by the industry-good organisation under section 13(2)(a); or
+  - **(a)** nominated by the industry-good organisation under section 13(2)﻿(a); or
 
-  - **(b)** nominated by the industry-good organisation under clause 2(4)(a), where the director concerned was elected by livestock farmers as a director of the industry-good organisation; or
+  - **(b)** nominated by the industry-good organisation under clause 2(4)﻿(a), where the director concerned was elected by livestock farmers as a director of the industry-good organisation; or
 
   - **(c)** elected by livestock farmers to represent them under regulations made under this Act.

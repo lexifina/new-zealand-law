@@ -34,7 +34,7 @@
 
   - **(b)** it is satisfied that there are good reasons for acting without consultation.
 
-- **(4)** If the Board has taken action under subsection (2) without first consulting the person concerned and telling the person the reasons referred to in subsection (3)(a), it must, as soon as it practicably can after acting, give the person written notice of—
+- **(4)** If the Board has taken action under subsection (2) without first consulting the person concerned and telling the person the reasons referred to in subsection (3)﻿(a), it must, as soon as it practicably can after acting, give the person written notice of—
 
   - **(a)** those reasons; and
 
@@ -42,6 +42,6 @@
 
   - **(c)** in the case only of the cancellation of quota certificates, the certificates cancelled.
 
-- **(5)** In a case where subsection (1)(c) applies, any action taken by the Board under subsection (2) must be limited to such actions as are reasonably practicable to prevent the actions that the Board believes the person in question is intending to take.
+- **(5)** In a case where subsection (1)﻿(c) applies, any action taken by the Board under subsection (2) must be limited to such actions as are reasonably practicable to prevent the actions that the Board believes the person in question is intending to take.
 
 - **(6)** Nothing in section 25 limits or affects this section.

@@ -40,4 +40,4 @@
 
   - **(a)** the same wholly-owned group of companies that includes the former Board and any of its subsidiary companies, for the purposes of subpart IG of the Income Tax Act 1994; and
 
-  - **(b)** the same group of companies that includes the former Board and any of its subsidiary companies, for the purposes of section IG 6(6)(b) of that Act.
+  - **(b)** the same group of companies that includes the former Board and any of its subsidiary companies, for the purposes of section IG 6(6)﻿(b) of that Act.

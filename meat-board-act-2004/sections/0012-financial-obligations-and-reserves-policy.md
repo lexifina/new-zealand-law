@@ -16,4 +16,4 @@
 
 - **(4)** Subsection (3) does not prevent the Board from allocating, without prior consultation, funds from its reserves for the purpose of assisting the meat industry in responding to any major industry crisis.
 
-- **(5)** Subsection (2)(b) does not require the Board to consult livestock farmers on its reserves policy at any time before the first annual general meeting of the Board following the commencement of this Act, but it must consult them on that policy at that meeting.
+- **(5)** Subsection (2)﻿(b) does not require the Board to consult livestock farmers on its reserves policy at any time before the first annual general meeting of the Board following the commencement of this Act, but it must consult them on that policy at that meeting.

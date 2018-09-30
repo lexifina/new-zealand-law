@@ -1,6 +1,6 @@
 # Schedule 1: Provisions applying to directors
 
-*Made under s 15*
+*Made under s 15*
 
 ## Contents
 

@@ -106,7 +106,7 @@
 - [Section 67: Export-related offences](sections/0067-export-related-offences.md)
 - [Section 68: Information-related offences](sections/0068-information-related-offences.md)
 - [Section 69: Obstruction](sections/0069-obstruction.md)
-- [Section 70: Customs and Excise Act 1996 to apply to prohibited exports](sections/0070-customs-and-excise-act-1996-to-apply-to-prohibited-exports.md)
+- [Section 70: Customs and Excise Act 2018 to apply to prohibited exports](sections/0070-customs-and-excise-act-2018-to-apply-to-prohibited-exports.md)
 - [Section 71: Strict liability](sections/0071-strict-liability.md)
 - [Section 72: Defence available](sections/0072-defence-available.md)
 - [Section 73: Liability of companies and persons for actions of agents or employees](sections/0073-liability-of-companies-and-persons-for-actions-of-agents-or-employees.md)
@@ -150,4 +150,4 @@
 
 - [Schedule 1: Provisions applying to directors](schedules/0001-provisions-applying-to-directors/index.md)
 - [Schedule 2: Provisions applying to Board and board of directors](schedules/0002-provisions-applying-to-board-and-board-of-directors/index.md)
-- [Schedule 3: Forms of warrant](schedules/0003-forms-of-warrant.md)
+- [Schedule 3: Forms of warrant](schedules/0003-forms-of-warrant.md) *(repealed)*
