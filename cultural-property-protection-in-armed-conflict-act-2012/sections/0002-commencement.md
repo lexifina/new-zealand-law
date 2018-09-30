@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(1): this Act brought into force, on 1 July 2013, by the Cultural Property (Protection in Armed Conflict) Act Commencement Order 2013 (SR 2013/192).
+- Section 2(1): this Act brought into force, on 1 July 2013, by clause 2 of the Cultural Property (Protection in Armed Conflict) Act Commencement Order 2013 (SR 2013/192).

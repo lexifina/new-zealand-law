@@ -53,7 +53,7 @@
 *Search, seizure, and forfeiture*
 
 - [Section 19: Liability to forfeiture](sections/0019-liability-to-forfeiture.md)
-- [Section 20: Application of Customs and Excise Act 1996](sections/0020-application-of-customs-and-excise-act-1996.md)
+- [Section 20: Application of Customs and Excise Act 2018](sections/0020-application-of-customs-and-excise-act-2018.md)
 - [Section 21: Police powers of entry and search](sections/0021-police-powers-of-entry-and-search.md)
 - [Section 22: Application for search warrant](sections/0022-application-for-search-warrant.md)
 - [Section 23: Form and content of search warrant](sections/0023-form-and-content-of-search-warrant.md)
@@ -62,7 +62,7 @@
 - [Section 26: Duty to give documents to occupier](sections/0026-duty-to-give-documents-to-occupier.md)
 - [Section 27: Inventory of items seized](sections/0027-inventory-of-items-seized.md)
 - [Section 28: Deferral of or dispensation from notice obligations](sections/0028-deferral-of-or-dispensation-from-notice-obligations.md)
-- [Section 29: Seizure to be treated as seizure under Customs and Excise Act 1996](sections/0029-seizure-to-be-treated-as-seizure-under-customs-and-excise-act-1996.md)
+- [Section 29: Seizure to be treated as seizure under Customs and Excise Act 2018](sections/0029-seizure-to-be-treated-as-seizure-under-customs-and-excise-act-2018.md)
 - [Section 30: Relationship with other powers](sections/0030-relationship-with-other-powers.md)
 
 *Retention of seized property*

@@ -4,7 +4,7 @@
 
 - **(2)** The application must be made—
 
-  - **(a)** within the period of 3 months beginning with the date on which notice of seizure is given (or treated as having been given) to the good faith purchaser under section 227 of the Customs and Excise Act 1996; or
+  - **(a)** within the period of 3 months beginning with the date on which notice of seizure is given (or treated as having been given) to the good faith purchaser under section 181 of the Customs and Excise Act 2018; or
 
   - **(b)** if the good faith purchaser does not receive notice under that section, within the period of 6 months beginning with the date of seizure; or
 
@@ -23,3 +23,7 @@
   - **(b)** after the property became smuggled property; and
 
   - **(c)** without knowledge that the property was smuggled property.
+
+## History
+
+- Section 32(2)﻿(a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
