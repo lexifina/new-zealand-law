@@ -102,7 +102,7 @@
 
   - **(c)** excludes a person or class of persons that is declared by regulations not to be a customer for the purposes of this Act
 
-  **Customs officer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+  **Customs officer** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
   **designated business group** means a group of 2 or more persons in which—
 
@@ -648,6 +648,7 @@
 - Section 5(1) *approved entity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *conveyancing practitioner*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *customer* paragraph (b)﻿(ii): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *designated business group*: replaced, on 11 August 2017, by section 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *designated non-financial business or profession*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *domestic physical cash transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).

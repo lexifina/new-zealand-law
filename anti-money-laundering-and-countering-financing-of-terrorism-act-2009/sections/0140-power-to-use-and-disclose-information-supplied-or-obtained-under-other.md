@@ -8,7 +8,7 @@
 
   - **(b)** the Companies Act 1993:
 
-  - **(c)** the Criminal Proceeds (Recovery) Act 2009:
+  - **(c)** the Customs and Excise Act 2018:
 
   - **(d)** the Customs and Excise Act 1996:
 
@@ -56,4 +56,5 @@
 
 - Section 140(1): amended, on 11 August 2017, by section 52(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2): replaced, on 11 August 2017, by section 52(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 140(2)﻿(c): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 140(2)﻿(h): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

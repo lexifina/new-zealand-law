@@ -190,6 +190,10 @@
 
 > Heading: amended, on 11 August 2017, by section 34 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
+> Heading: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+
+> Heading: replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+
 
 *Offence and penalties relating to civil liability act*
 
@@ -226,13 +230,13 @@
 - [Section 112: Penalties](sections/0112-penalties.md)
 - [Section 113: Chief executive of New Zealand Customs Service may deal with cash reporting offences](sections/0113-chief-executive-of-new-zealand-customs-service-may-deal-with-cash-repo.md)
 
-*Relationship with Customs and Excise Act 1996*
+*Relationship with Customs and Excise Act 2018*
 
-- [Section 114: Relationship with Customs and Excise Act 1996](sections/0114-relationship-with-customs-and-excise-act-1996.md)
+- [Section 114: Relationship with Customs and Excise Act 2018](sections/0114-relationship-with-customs-and-excise-act-2018.md)
 
-*Computer searches by Customs officer*
+*Stored value instrument searches by Customs officer*
 
-- [Section 115: Duty of persons with knowledge of computer or computer network or other data storage devices to assist access to Customs officer](sections/0115-duty-of-persons-with-knowledge-of-computer-or-computer-network-or-othe.md)
+- [Section 115: Duty to assist Customs officer to access stored value instruments](sections/0115-duty-to-assist-customs-officer-to-access-stored-value-instruments.md)
 
 #### Subpart 4: Search and seizure
 
