@@ -46,7 +46,7 @@
 
   **Crown entity** has the same meaning as in section 7(1) of the Crown Entities Act 2004
 
-  **Customs officer** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
+  **Customs officer** has the meaning given to it in section 5(1) of the Customs and Excise Act 2018
 
   **District Court Judge** means a Judge appointed under the District Court Act 2016
 
@@ -206,5 +206,6 @@
 
 ## History
 
+- Section 3(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) *District Court Judge*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 3(1) *unlawfully at large* paragraph (g): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

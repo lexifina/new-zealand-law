@@ -19,7 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Maritime Powers Extension Act 2018 (2018 No 38):
+Part 2 subpart 3
+
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): section 11
+
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Food Safety Law Reform Act 2018 (2018 No 3): section 256
 
