@@ -12,7 +12,7 @@
 
 - **(4)** If the land affected by the certificate to which this section applies or any part of it is not subject to the Land Transfer Act 1952, and dealings with the land or part not so subject are not registrable under the Deeds Registration Act 1908, the person in whose favour the right exists must lodge a true copy of the certificate and memorandum in the office of the Chief Surveyor; and the Chief Surveyor must note the existence of the certificate on plans and records of the land district.
 
-- **(5)** No action lies against the Crown or any other person under Part 11 of the Land Transfer Act 1952 by reason of any certificate registered under this section not indicating the true position or course of those parts of the land drainage scheme or water race scheme to which the right relates.
+- **(5)** No action lies against the Crown or any other person under Part 11 of the Land Transfer Act 1952 by reason of any certificate registered under this section not indicating the true position or course of those parts of the land drainage scheme or water race scheme to which the right relates.
 
 - **(6)** Notwithstanding any enactment or rule of law to the contrary, any certificate registered under this section is deemed to be binding on any registered proprietor of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the certificate.
 

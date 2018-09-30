@@ -14,7 +14,7 @@
 
   - **(a)** means,—
 
-    - **(i)** if no Order in Council is in force under subparagraph (ii), engine fuel specified in the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996) as a type of—
+    - **(i)** if no Order in Council is in force under subparagraph (ii), engine fuel specified in the Excise and Excise-equivalent Duties Table (as defined in section 5(1) of the Customs and Excise Act 2018) as a type of—
 
       - **(A)** motor spirit; or
 
@@ -56,5 +56,6 @@
 - Section 181(1) *petroleum*: repealed, on 1 October 2008, by section 5(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(1) *specified engine fuel*: inserted, on 1 October 2008, by section 5(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(1) *specified engine fuel* paragraph (a): replaced, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 181(1) *specified engine fuel* paragraph (a)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 181(1) *wholesale distributor*: replaced, on 1 October 2008, by section 5(3) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(2): inserted, on 1 October 2008, by section 5(4) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

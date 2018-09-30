@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
@@ -95,13 +97,13 @@ Public Audit Act 2001 (2001 No 10): sections 46, 52
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
 
-Local Government Amendment Act (No 5) 1999
+Local Government Amendment Act (No 5) 1999
 
-Local Government Amendment Act (No 4) 1999
+Local Government Amendment Act (No 4) 1999
 
 Stamp Duty Abolition Act 1999 (1999 No 61): section 7
 
-Local Government Amendment Act (No 2) 1999
+Local Government Amendment Act (No 2) 1999
 
 Land Transport Act 1998 (1998 No 110): section 215(1)
 
@@ -117,9 +119,9 @@ Local Government Amendment Act 1997
 
 Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(a)
 
-Local Government Amendment Act (No 3) 1996
+Local Government Amendment Act (No 3) 1996
 
-Local Government Amendment Act (No 2) 1995
+Local Government Amendment Act (No 2) 1995
 
 Local Government Amendment Act 1994
 
@@ -149,7 +151,7 @@ Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27): sectio
 
 Government Roading Powers Act 1989 (1989 No 75): section 116(1), (4)
 
-Local Government Amendment Act (No 2) 1989
+Local Government Amendment Act (No 2) 1989
 
 Local Government Amendment Act (No 3) 1988 (1988 No 109)
 
@@ -161,9 +163,9 @@ Local Government Official Information and Meetings Act 1987 (1987 No 174): sect
 
 Constitution Act 1986 (1986 No 114): section 29(2)
 
-Local Government Amendment Act (No 3) 1986
+Local Government Amendment Act (No 3) 1986
 
-Local Government Amendment Act (No 2) 1986
+Local Government Amendment Act (No 2) 1986
 
 Local Government Amendment Act 1986
 
@@ -189,7 +191,7 @@ Local Government Amendment Act 1979
 
 Local Government Amendment Act 1978
 
-Local Government Amendment Act (No 3) 1977
+Local Government Amendment Act (No 3) 1977
 
 Local Government Amendment Act 1976 (1976 No 55)
 

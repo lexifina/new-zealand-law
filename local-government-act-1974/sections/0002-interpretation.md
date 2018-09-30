@@ -44,7 +44,7 @@
 
   **district** means the district of a local authority; and includes a region
 
-  **district council** means a district council constituted under Part 1A
+  **district council** means a district council constituted under Part 1A
 
   **district health board** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
 
