@@ -2,11 +2,11 @@
 
 - **(1)** Section 56(1) is amended by repealing paragraph (b) and substituting the following paragraphs:
 
-  - **(b)** goods or electronic publications the exportation of which is prohibited by an order under subsection (2)(a) or (b); and
+  - **(b)** goods or electronic publications the exportation of which is prohibited by an order under subsection (2)﻿(a) or (b); and
 
-  - **(c)** goods or electronic publications the exportation of which the Secretary has determined is prohibited under an order under subsection (2)(c).
+  - **(c)** goods or electronic publications the exportation of which the Secretary has determined is prohibited under an order under subsection (2)﻿(c).
 
-- **(2)** Section 56(1A) is amended by omitting subsection (1)(a) and substituting subsection (1).
+- **(2)** Section 56(1A) is amended by omitting subsection (1)﻿(a) and substituting subsection (1).
 
 - **(3)** Section 56(2) is repealed and the following subsections are substituted:
 
@@ -50,21 +50,21 @@
 
     - **(d)** military use or applications; or the development, production, or deployment of military goods or other goods that have a civilian use but that are intended for military use or that may have military applications.
 
-  - **(2B)** An order under subsection (2)(c) must describe goods or electronic publications by reference only to uses that relate (directly or indirectly) to either or both of the following:
+  - **(2B)** An order under subsection (2)﻿(c) must describe goods or electronic publications by reference only to uses that relate (directly or indirectly) to either or both of the following:
 
     - **(a)** where contrary to New Zealand's interests, strategic uses:
 
     - **(b)** terrorist acts (as defined in section 5 of the Terrorism Suppression Act 2002).
 
-  - **(2C)** The Secretary may determine that any goods or electronic publications are goods or electronic publications described by an order under subsection (2)(c).
+  - **(2C)** The Secretary may determine that any goods or electronic publications are goods or electronic publications described by an order under subsection (2)﻿(c).
 
   - **(2D)** As soon as practicable after making a determination under subsection (2C), the Secretary must give notice in writing (which includes, without limitation, by facsimile or electronic means) of the determination to the Chief Executive and to each relevant exporter.
 
   - **(2E)** The relevant exporter is deemed to have received the Secretary's notice under subsection (2D) in accordance with section 285.
 
-  - **(2F)** If any person is aware or should reasonably be aware that any goods or electronic publications the person wishes to export are intended for or may have any of the uses described in an order made under subsection (2)(c), the person must, before exporting the goods or electronic publications, inform the Secretary.
+  - **(2F)** If any person is aware or should reasonably be aware that any goods or electronic publications the person wishes to export are intended for or may have any of the uses described in an order made under subsection (2)﻿(c), the person must, before exporting the goods or electronic publications, inform the Secretary.
 
-  - **(2G)** The Secretary must maintain an up-to-date list of all goods, classes of goods, electronic publications, and classes of electronic publications that are prohibited under subsection (2)(a) and (b) because they have or may have a strategic use.
+  - **(2G)** The Secretary must maintain an up-to-date list of all goods, classes of goods, electronic publications, and classes of electronic publications that are prohibited under subsection (2)﻿(a) and (b) because they have or may have a strategic use.
 
   - **(2H)** The Secretary must make the list maintained under subsection (2G) available by—
 
@@ -74,6 +74,6 @@
 
   - **(2I)** Any failure to publish a list under subsection (2H) does not invalidate the prohibition of goods or electronic publications mentioned in the list.
 
-- **(4)** Section 56(3)(b) is amended by inserting or electronic publications after goods.
+- **(4)** Section 56(3)﻿(b) is amended by inserting or electronic publications after goods.
 
 - **(5)** Section 56(4) is amended by inserting or electronic publications after goods.

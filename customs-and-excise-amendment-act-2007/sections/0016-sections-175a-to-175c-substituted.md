@@ -80,7 +80,7 @@ Section 175A is repealed and the following sections are substituted:
 
     - **(iii)** section 232 or 233 of the Fisheries Act 1996:
 
-    - **(iv)** section 126(4) or 142(1)(d) of the Immigration Act 1987:
+    - **(iv)** section 126(4) or 142(1)﻿(d) of the Immigration Act 1987:
 
     - **(v)** section 37 or 43 of the Medicines Act 1981:
 
@@ -92,7 +92,7 @@ Section 175A is repealed and the following sections are substituted:
 
 - **(4)** The appropriate person referred to in subsection (2) is—
 
-  - **(a)** if the Customs officer believes that subsection (1)(b)(ii), (iv), or (vi) applies to the goods, a member of the police; and
+  - **(a)** if the Customs officer believes that subsection (1)﻿(b)﻿(ii), (iv), or (vi) applies to the goods, a member of the police; and
 
   - **(b)** if the Customs officer believes that another provision of subsection (1) applies to the goods, an appropriately authorised officer who holds office under the Act specified in that provision or is employed by the department of State that administers the Act.
 

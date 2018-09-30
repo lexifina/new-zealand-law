@@ -2,4 +2,4 @@
 
 - **(1)** Section 149BA(2) is repealed.
 
-- **(2)** Section 149BA(5)(a) is amended by omitting Comptroller of Customs and substituting Chief Executive.
+- **(2)** Section 149BA(5)﻿(a) is amended by omitting Comptroller of Customs and substituting Chief Executive.

@@ -12,9 +12,7 @@
 
   - **(d)** any explosive substance or device, or any other injurious substance or device of any kind whatsoever that could be used to endanger a person's safety
 
-  .
-
-- **(2)** The definition of *exportation* in section 2(1) is amended by omitting section 56(1)(a) and substituting section 56.
+- **(2)** The definition of *exportation* in section 2(1) is amended by omitting section 56(1)﻿(a) and substituting section 56.
 
 - **(3)** Paragraph (b) of the definition of *New Zealand* in section 2(1) is amended by inserting 143(1AA), after 140(1),.
 

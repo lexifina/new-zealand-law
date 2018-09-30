@@ -13,5 +13,3 @@ Section 191(1) is amended by repealing paragraph (a) and substituting the follow
   - **(iv)** to proceed to a Customs place; or
 
   - **(v)** to proceed as directed by a Customs officer:
-
-.
