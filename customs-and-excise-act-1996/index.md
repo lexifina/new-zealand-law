@@ -657,7 +657,7 @@
 - [Section 282F: Interim collection of border information](sections/0282f-interim-collection-of-border-information.md) *(repealed)*
 - [Section 282G: Requirement by or under this Act to supply border information is complied with if information is supplied to Ministry or other agency](sections/0282g-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md) *(repealed)*
 - [Section 282H: Interim access to border information](sections/0282h-interim-access-to-border-information.md) *(repealed)*
-- [Section 282I: Expiry of sections 282E to 282H and agreements made under section 282H](sections/0282i-expiry-of-sections-282e-to-282h-and-agreements-made-under-section-282h.md)
+- [Section 282I: Expiry of sections 282E to 282H and agreements made under section 282H](sections/0282i-expiry-of-sections-282e-to-282h-and-agreements-made-under-section-282h.md) *(repealed)*
 
 *Information sharing for joint border management*
 
