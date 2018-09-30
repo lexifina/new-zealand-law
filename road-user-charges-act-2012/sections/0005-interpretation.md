@@ -120,7 +120,7 @@
 
   **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  **motor spirits** has the same meaning as in section 79A of the Customs and Excise Act 1996
+  **motor spirits** has the same meaning as in clause 23(3) of Schedule 3 of the Customs and Excise Act 2018
 
   **motor vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
@@ -132,7 +132,7 @@
 
   **petrol**—
 
-  - **(a)** means any motor spirits (including motor spirits blended with other fuels) or compressed natural gas or liquefied petroleum gas on which excise duty or excise-equivalent duty is payable under the Customs and Excise Act 1996; but
+  - **(a)** means any motor spirits (including motor spirits blended with other fuels) or compressed natural gas or liquefied petroleum gas on which excise duty or excise-equivalent duty is payable under the Customs and Excise Act 2018; but
 
   - **(b)** does not include diesel or electricity
 
@@ -254,4 +254,6 @@
 - Section 5(1) *exempt vehicle* paragraph (b)﻿(ia): inserted, on 1 July 2017, by section 21(1) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 5(1) *gross vehicle mass*: amended, on 11 August 2017, by section 110(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) *heavy electric RUC vehicle*: inserted, on 1 July 2017, by section 21(2) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 5(1) *motor spirits*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *permit*: amended, on 5 December 2013, by section 4 of the Road User Charges Amendment Act 2013 (2013 No 130).
+- Section 5(1) *petrol* paragraph (a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
