@@ -1,6 +1,6 @@
 # Section 190: Special rules regarding surrender of units in relation to post-1989 forest land
 
-- **(1)** Despite section 63, a person who is or was a participant in respect of an activity listed in Part 1 of Schedule 4 is not liable to surrender more units in relation to any carbon accounting area or part of a carbon accounting area than the unit balance of that carbon accounting area or part of a carbon accounting area.
+- **(1)** Despite section 63, a person who is or was a participant in respect of an activity listed in Part 1 of Schedule 4 is not liable to surrender more units in relation to any carbon accounting area or part of a carbon accounting area than the unit balance of that carbon accounting area or part of a carbon accounting area.
 
 - **(2)** The unit balance of a carbon accounting area must be calculated in accordance with the following formula:
 

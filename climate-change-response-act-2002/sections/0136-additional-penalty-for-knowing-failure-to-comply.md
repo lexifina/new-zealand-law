@@ -8,7 +8,7 @@
 
     - **(ii)** an amendment under section 120 or an assessment under section 121 to surrender units (or additional units) or to repay units, in respect of any period covered by, or that should have been covered by, an emissions return; and
 
-  - **(b)** is convicted of an offence under section 132(1)﻿(c) to (f) or 133 that relates to—
+  - **(b)** is convicted of an offence under section 132(1)﻿(c) to (f) or 133 that relates to—
 
     - **(i)** the units allocated and transferred to the person (including, but not limited to, the provision of information); or
 

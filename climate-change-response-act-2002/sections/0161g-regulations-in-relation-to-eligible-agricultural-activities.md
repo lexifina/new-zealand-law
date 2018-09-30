@@ -50,7 +50,7 @@
 
 - **(6)** Despite section 4, in this section and section 161H, **eligible agricultural activity**—
 
-  - **(a)** means any activity or subclass of any activity listed in Part 5 of Schedule 3; but
+  - **(a)** means any activity or subclass of any activity listed in Part 5 of Schedule 3; but
 
   - **(b)** excludes any activity or subclass of any activity listed in subpart 2 or 4 of Part 5 of Schedule 3, unless an Order in Council has been made under section 2A(8) or (9) in respect of any such activity or subclass of activity.
 

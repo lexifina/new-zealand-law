@@ -26,11 +26,13 @@ Owning obligation fuel—
 
 - **(a)** at the time the obligation fuel is—
 
-  - **(i)** removed for home consumption in accordance with the Customs and Excise Act 1996; or
+  - **(i)** removed for home consumption in accordance with the Customs and Excise Act 2018; or
 
   - **(ii)** otherwise removed from a refinery, other than for export; and
 
 - **(b)** if the total amount of the obligation fuel removed under paragraph (a) exceeds 50 000 litres in a year.
+
+> Schedule 3 Part 2 paragraph (a)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 
 ### Part 3: Stationary energy
 

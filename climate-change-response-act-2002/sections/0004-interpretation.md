@@ -166,7 +166,7 @@
 
   - **(b)** an eligible industrial activity
 
-  **eligible agricultural activity** means an activity or subclass of an activity listed in Part 5 of Schedule 3 in respect of which a person is required to surrender units for emissions under this Act
+  **eligible agricultural activity** means an activity or subclass of an activity listed in Part 5 of Schedule 3 in respect of which a person is required to surrender units for emissions under this Act
 
   **eligible industrial activity** means an activity that is specified as an eligible industrial activity in regulations made under section 161A
 
@@ -228,7 +228,7 @@
 
   - **(b)** retired
 
-  **export** has a corresponding meaning to exportation in section 2(1) of the Customs and Excise Act 1996
+  **export** has a corresponding meaning to exportation in section 5(1) of the Customs and Excise Act 2018
 
   **farm dairy** has the same meaning as in section 4(1) of the Animal Products Act 1999
 
@@ -268,9 +268,9 @@
 
   **holding account** means an account in the Registry for the purpose of holding units that have not been retired, surrendered, converted, or cancelled
 
-  **import** has a corresponding meaning to importation in section 2(1) of the Customs and Excise Act 1996
+  **import** has a corresponding meaning to importation in section 5(1) of the Customs and Excise Act 2018
 
-  **importer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+  **importer** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
   **indigenous forest species** means a forest species that occurs naturally in New Zealand or has arrived in New Zealand without human assistance
 
@@ -359,8 +359,6 @@
   - **(b)** liquid hydrocarbons, other than condensate, extracted from wet gas and sold as natural gas liquids, for example, liquid petroleum gas; and
 
   - **(c)** coal seam gas
-
-  **New Zealand Customs Service** and **the Customs** have the same meanings as in section 2(1) of the Customs and Excise Act 1996
 
   **New Zealand unit** means a unit issued by the Registrar and designated as a New Zealand unit
 
@@ -564,6 +562,8 @@
 
   **temporary certified emission reduction unit** means a unit derived from a clean development mechanism project issued by the CDM registry, and designated as a temporary certified emission reduction unit by the CDM registry
 
+  **the Customs** has the same meaning as Customs in section 5(1) of the Customs and Excise Act 2018
+
   **tree weed** means a tree that is defined or designated as—
 
   - **(a)** a pest in a pest management strategy under the Biosecurity Act 1993; or
@@ -720,6 +720,7 @@
 - Section 4(1) *exotic forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *expire* or *expiry*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *export*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *export*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) *farm dairy*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *financial year*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *first commitment period*: inserted, on 1 August 2003, by section 5(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -738,7 +739,9 @@
 - Section 4(1) *holding account*: amended, on 26 September 2008, by section 6(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *holding account*: amended, on 1 August 2003, by section 5(1)﻿(c) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *import*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *import*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) *importer*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) *independent transaction log*: repealed, on 26 September 2008, by section 6(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *indigenous forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *initial assigned amount*: amended, on 26 September 2008, by section 6(13) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -765,7 +768,7 @@
 - Section 4(1) *motor vehicle*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *motor vehicle levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *natural gas*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *New Zealand Customs Service* and *the Customs*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *New Zealand Customs Service* and *the Customs*: repealed, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) *New Zealand unit*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *nominated entity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *obligation fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -812,6 +815,7 @@
 - Section 4(1) *temporary certified emission reduction replacement account*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *temporary certified emission reduction unit*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *temporary certified emission reduction unit*: amended, on 26 September 2008, by section 6(22) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *the Customs*: inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) *tree weed*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *tree weed spread*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *unincorporated body*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 District Court Act 2016 (2016 No 49): section 261
@@ -47,9 +49,9 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Climate Change Response Amendment Act 2011
 
-Climate Change Response (Moderated Emissions Trading) Amendment Act 2009
+Climate Change Response (Moderated Emissions Trading) Amendment Act 2009
 
-Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009
+Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009
 
 Climate Change Response (Emissions Trading) Amendment Act 2008
 

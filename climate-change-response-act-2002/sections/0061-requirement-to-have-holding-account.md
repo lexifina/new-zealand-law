@@ -2,9 +2,9 @@
 
 - **(1)** A participant or an eligible person must have a holding account for the purpose of—
 
-  - **(a)** surrendering units or repaying units as required under this Part or Part 5:
+  - **(a)** surrendering units or repaying units as required under this Part or Part 5:
 
-  - **(b)** receiving New Zealand units to which the participant or eligible person is entitled under this Part or Part 5.
+  - **(b)** receiving New Zealand units to which the participant or eligible person is entitled under this Part or Part 5.
 
 - **(2)** Despite anything in subsection (1), a person who does not have a holding account at the time the person becomes a participant complies with subsection (1) if the person complies with section 56(1)﻿(b) or 57(3), as the case may require.
 

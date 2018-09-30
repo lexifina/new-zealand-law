@@ -14,7 +14,7 @@
 
     - **(i)** publicising and informing people about the operation of this Part and Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
 
-    - **(ii)** administering the operation of this Part and Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+    - **(ii)** administering the operation of this Part and Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
 
     - **(iii)** enforcing and monitoring compliance with this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
 
@@ -28,7 +28,7 @@
 
     - **(i)** the making of emissions rulings; or
 
-    - **(ii)** the administration of this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+    - **(ii)** the administration of this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
 
   - **(c)** the costs of services provided by third parties.
 

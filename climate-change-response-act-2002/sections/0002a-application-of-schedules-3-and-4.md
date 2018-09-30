@@ -14,7 +14,7 @@
 
 - **(2A)** Part 3 of Schedule 4 applies on and after 1 July 2013.
 
-- **(3)** Subpart 1 of Part 2 of Schedule 3 and Part 4 of Schedule 4 apply on and after 1 January 2009.
+- **(3)** Subpart 1 of Part 2 of Schedule 3 and Part 4 of Schedule 4 apply on and after 1 January 2009.
 
 - **(4)** Part 3 of Schedule 3, subpart 1 of Part 4 of Schedule 3, and subpart 1 of Part 2 of Schedule 4 apply on and after 1 January 2010.
 

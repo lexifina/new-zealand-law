@@ -510,7 +510,7 @@
 
 > Part 7: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
-- [Section 226: Overview of functions and responsibilities of EPA and agencies under this Part, Customs and Excise Act 1996, and Land Transport Act 1998](sections/0226-overview-of-functions-and-responsibilities-of-epa-and-agencies-under-t.md)
+- [Section 226: Overview of functions and responsibilities of EPA and agencies under this Part, Customs and Excise Act 2018, and Land Transport Act 1998](sections/0226-overview-of-functions-and-responsibilities-of-epa-and-agencies-under-t.md)
 
 #### Subpart 1: Synthetic greenhouse gas levy
 
@@ -535,8 +535,8 @@
 - [Section 228: Person who registers leviable motor vehicle responsible for paying levy](sections/0228-person-who-registers-leviable-motor-vehicle-responsible-for-paying-lev.md)
 - [Section 229: Importer of leviable goods must pay levy](sections/0229-importer-of-leviable-goods-must-pay-levy.md)
 - [Section 230: Levies are debt due to the Crown](sections/0230-levies-are-debt-due-to-the-crown.md)
-- [Section 231: Penalties for failure to pay levy](sections/0231-penalties-for-failure-to-pay-levy.md)
-- [Section 232: Application of provisions of Customs and Excise Act 1996](sections/0232-application-of-provisions-of-customs-and-excise-act-1996.md)
+- [Section 231: Penalties for failure to pay levy](sections/0231-penalties-for-failure-to-pay-levy.md) *(repealed)*
+- [Section 232: Application of provisions of Customs and Excise Act 2018](sections/0232-application-of-provisions-of-customs-and-excise-act-2018.md)
 
 *Calculation of levy*
 

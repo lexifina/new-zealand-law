@@ -14,7 +14,7 @@
 
     - **(i)** the EPA or an enforcement officer exercising a power conferred on that person under this Part; or
 
-    - **(ii)** the New Zealand Customs Service, a Customs officer, or a Customs Appeal Authority in relation to a power conferred on that person under the Customs and Excise Act 1996 in relation to the goods levy; or
+    - **(ii)** the New Zealand Customs Service, a Customs officer, or a Customs Appeal Authority in relation to a power conferred on that person under the Customs and Excise Act 2018 in relation to the goods levy; or
 
     - **(iii)** the Registrar of Motor Vehicles in relation to a power conferred on him or her under the Land Transport Act 1998 in relation to the motor vehicle levy.
 
@@ -27,4 +27,5 @@
 ## History
 
 - Section 261: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 261(1)﻿(e)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 261(2): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
