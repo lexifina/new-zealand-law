@@ -172,7 +172,7 @@
 
     - **(ii)** the Fair Trading Act 1986; or
 
-    - **(iii)** the Customs and Excise Act 1996; or
+    - **(iii)** the Customs and Excise Act 2018; or
 
     - **(iv)** the Land Transport Act 1998:
 
@@ -277,7 +277,7 @@
 ## History
 
 - Section 6(1) *auction*: inserted, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
-- Section 6(1) *hire purchase agreement*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) *hire purchase agreement*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) *invalid carriage*: repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *licensed car wrecker*: inserted, on 1 October 2010, by section 4 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 6(1) *mobility device*: inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -288,6 +288,7 @@
 - Section 6(1) *motor vehicle* paragraph (b)﻿(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *sales by auction*: repealed, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
+- Section 6(1) *specified offence* paragraph (a)﻿(iii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6(1) *used motor vehicle* paragraph (a): amended, on 17 May 2005, by section 3(1) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) *used motor vehicle* paragraph (a)﻿(i)﻿(B): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)﻿(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).

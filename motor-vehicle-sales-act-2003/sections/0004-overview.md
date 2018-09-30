@@ -2,7 +2,7 @@
 
 In this Act,—
 
-- **(a)** preliminary matters, such as the purpose, application, and interpretation of the Act, are set out in sections 2 to 9:
+- **(a)** preliminary matters, such as the purpose, application, and interpretation of the Act, are set out in sections 2 to 9:
 
 - **(b)** key provisions about motor vehicle trading are set out in sections 10 to 15:
 
