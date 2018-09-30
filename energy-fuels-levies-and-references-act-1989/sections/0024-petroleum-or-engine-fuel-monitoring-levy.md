@@ -4,7 +4,7 @@
 
 - **(2)** The levy must be paid to the New Zealand Customs Service—
 
-  - **(a)** by the person who would be liable to pay any excise duty or excise-equivalent duty on the petroleum or engine fuel under the Customs and Excise Act 1996 if any were payable; and
+  - **(a)** by the person who would be liable to pay any excise duty or excise-equivalent duty on the petroleum or engine fuel under the Customs and Excise Act 2018 if any were payable; and
 
   - **(b)** when any excise duty or excise-equivalent duty would be paid if any were payable.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 24: replaced, on 23 February 2016, by section 5 of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+- Section 24(2)﻿(a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
