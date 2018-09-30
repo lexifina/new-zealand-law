@@ -16,18 +16,31 @@
 
 - **(2)** A Customs officer—
 
-  - **(a)** may—
+  - **(a)** may detain the craft at the place where it is:
 
-    - **(i)** direct that the craft proceed to the nearest Customs place or to any other place that the officer considers appropriate; or
+  - **(b)** may also direct—
 
-    - **(ii)** direct that the craft remain where it is; and
+    - **(i)** that the craft proceed to the nearest Customs place or to any other place that the officer considers appropriate; and
 
-  - **(b)** may detain the craft for any time and for any purposes reasonably necessary to carry out an investigation into the commission of the offence concerned.
+    - **(ii)** that the craft’s detention continue during the craft’s journey to that place, and at that place once the craft arrives there.
 
-- **(3)** Subsection (4) applies if the person in charge of the craft attempts, or threatens, to cause the craft to depart, without a certificate of clearance, from the place—
+- **(2A)** A power in subsection (2) is exercisable only if, and for so long as, a Customs officer is satisfied that the exercise of the power is reasonably necessary to carry out an investigation into the commission of the offence concerned.
 
-  - **(a)** to which the craft is directed to proceed under subsection (2)﻿(a)﻿(i); or
+- **(2B)** If a direction is given under subsection (2)﻿(b), a Customs officer may, for the purpose of implementing the direction, do any of the following:
 
-  - **(b)** at which the craft is directed to remain under subsection (2)﻿(a)﻿(ii).
+  - **(a)** direct any person on the craft to take any specified action:
+
+  - **(b)** take charge of the craft:
+
+  - **(c)** arrange for the craft to be towed by another craft.
+
+- **(3)** Subsection (4) applies if the person in charge of the craft attempts, or threatens, to cause the craft to depart, without a certificate of clearance, from a place where it is detained under subsection (2).
 
 - **(4)** A Customs officer may detain the craft until a certificate of clearance is issued.
+
+## History
+
+- Section 199(2): replaced, on 1 October 2018, by section 11 of the Maritime Powers Extension Act 2018 (2018 No 38).
+- Section 199(2A): inserted, on 1 October 2018, by section 11 of the Maritime Powers Extension Act 2018 (2018 No 38).
+- Section 199(2B): inserted, on 1 October 2018, by section 11 of the Maritime Powers Extension Act 2018 (2018 No 38).
+- Section 199(3): replaced, on 1 October 2018, by section 11 of the Maritime Powers Extension Act 2018 (2018 No 38).

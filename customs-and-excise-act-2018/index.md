@@ -355,6 +355,8 @@
 
 ### Part 4: Customs powers
 
+> Heading: inserted, on 1 October 2018, by section 4 of the Maritime Powers Extension Act 2018 (2018 No 38).
+
 - [Section 190: Exercise of powers in contiguous zone](sections/0190-exercise-of-powers-in-contiguous-zone.md)
 
 *Powers in relation to craft*
@@ -454,6 +456,10 @@
 - [Section 265: Definition for sections 266 and 267](sections/0265-definition-for-sections-266-and-267.md)
 - [Section 266: Controlled delivery](sections/0266-controlled-delivery.md)
 - [Section 267: International controlled delivery](sections/0267-international-controlled-delivery.md)
+
+*Drugs smuggling outside New Zealand, etc*
+
+- [Section 267A: Powers for dealing with drugs smuggling outside New Zealand, etc](sections/0267a-powers-for-dealing-with-drugs-smuggling-outside-new-zealand-etc.md)
 
 ### Part 5: Administrative provisions
 
@@ -776,6 +782,7 @@
 - [Schedule 3: Excise duty and excise-equivalent duty](schedules/0003-excise-duty-and-excise-equivalent-duty/index.md)
 - [Schedule 4: Valuation of goods for purposes of Tariff](schedules/0004-valuation-of-goods-for-purposes-of-tariff/index.md)
 - [Schedule 5: Review of seizure of goods](schedules/0005-review-of-seizure-of-goods/index.md)
+- [Schedule 5A: Powers for dealing with drugs smuggling outside New Zealand, etc](schedules/0005a-powers-for-dealing-with-drugs-smuggling-outside-new-zealand-etc/index.md)
 - [Schedule 6: Customs-approved secure exports schemes](schedules/0006-customs-approved-secure-exports-schemes/index.md)
 - [Schedule 7: Administrative reviews](schedules/0007-administrative-reviews/index.md)
 - [Schedule 8: Customs Appeal Authorities](schedules/0008-customs-appeal-authorities/index.md)

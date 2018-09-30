@@ -86,7 +86,9 @@
 
   - **(t)** any goods, equipment, or apparatus used, or intended for use, in the manufacture of Part A goods in contravention of section 56(1)﻿(a):
 
-  - **(u)** any goods manufactured wholly or partly using any goods, equipment, or apparatus referred to in paragraph (t).
+  - **(u)** any goods manufactured wholly or partly using any goods, equipment, or apparatus referred to in paragraph (t):
+
+  - **(v)** a ship treated as forfeited under clause 8(3) of Schedule 5A.
 
 - **(2)** For the purposes of subsection (1)﻿(b) and (c), prohibited goods are treated as exported when they are placed in or on any craft for exportation.
 
@@ -103,3 +105,7 @@
   - **(a)** the craft is one in respect of which an offence under section 13 or 18(1) is committed; and
 
   - **(b)** that offence was committed to facilitate non-compliance with any requirement in sections 28 to 30 by a person or persons who arrived in New Zealand (in that craft or in any other craft).
+
+## History
+
+- Section 176(1)﻿(v): inserted, on 1 October 2018, by section 10 of the Maritime Powers Extension Act 2018 (2018 No 38).

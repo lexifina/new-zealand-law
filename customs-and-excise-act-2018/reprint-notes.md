@@ -19,4 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Maritime Powers Extension Act 2018 (2018 No 38):
+Part 1 subpart 1;
+Part 2 subpart 1
+
+Customs and Excise Act 2018 Commencement Order 2018
+
 Statutes Amendment Act 2018 (2018 No 27): section 42

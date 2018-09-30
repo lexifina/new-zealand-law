@@ -54,7 +54,7 @@
 
 ### Part 4
 
-- **(5)** Part 4 sets out powers that are given to Customs, including the following:
+- **(5)** Part 4 (including Schedule 5A) sets out powers that are given to Customs, including the following:
 
   - **(a)** powers in relation to craft:
 
@@ -105,3 +105,7 @@
   - **(e)** the repeal of the Customs and Excise Act 1996 and other consequential repeals, revocations, and amendments (subpart 5 (including Schedule 9)).
 
 - **(8)** This section is only a guide to the provisions of this Act.
+
+## History
+
+- Section 4(5): amended, on 1 October 2018, by section 9 of the Maritime Powers Extension Act 2018 (2018 No 38).
