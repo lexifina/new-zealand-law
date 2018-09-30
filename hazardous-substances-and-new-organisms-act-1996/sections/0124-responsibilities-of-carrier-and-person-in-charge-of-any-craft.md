@@ -4,7 +4,7 @@
 
   - **(a)** ensure that any documentation, required by regulations or any EPA notice, in relation to all hazardous substances loaded onto that craft is available:
 
-  - **(b)** on arrival of the craft at a port or airport of entry, produce for inspection such documentation as a Customs officer may lawfully specify.
+  - **(b)** on arrival of the craft at a Customs place, produce for inspection such documentation as a Customs officer may lawfully specify.
 
 - **(2)** The carrier and the person in charge of a craft leaving New Zealand shall—
 
@@ -15,5 +15,5 @@
 ## History
 
 - Section 124(1)﻿(a): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 124(1)﻿(b): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 124(1)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 124(2)﻿(a): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

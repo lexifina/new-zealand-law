@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): section 443(3)
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 Resource Legislation Amendment Act 2017 (2017 No 15): section 123
@@ -107,6 +109,6 @@ Hazardous Substances and New Organisms Act Commencement Order 1996
 
 Hazardous Substances and New Organisms Act 1996 (1996 No 30): sections 142A(6), 152(1)
 
-Customs and Excise Act 1996 (1996 No 27): sections 290(1), 294(2)
+Customs and Excise Act 1996 (1996 No 27): section 294(2)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)

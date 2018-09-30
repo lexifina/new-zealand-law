@@ -68,7 +68,9 @@
 
   - **(b)** includes an organisation named or described in Schedule 4, or a company named in Schedule 4A, of the Public Finance Act 1989
 
-  **Customs officer** means any person holding office as a Customs officer appointed under the Customs and Excise Act 1996
+  **Customs officer** means any person holding office as a Customs officer appointed under the Customs and Excise Act 2018
+
+  **Customs place** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
   **department** has the same meaning as in section 2 of the State Sector Act 1988
 
@@ -176,7 +178,7 @@
 
   and **explosion** has a corresponding meaning
 
-  **exportation** has the same meaning as in section 2(1) of the Customs and Excise Act 1996; and **to export** has a corresponding meaning
+  **exportation** has the same meaning as in section 5(1) of the Customs and Excise Act 2018; and **to export** has a corresponding meaning
 
   **exposure limit** means an environmental exposure limit or a tolerable exposure limit (as these terms are defined in section 77B(6))
 
@@ -254,7 +256,7 @@
 
   **import**, in relation to new organisms, has the same meaning as in section 2(1) of the Biosecurity Act 1993
 
-  **importation**, in relation to hazardous substances, has the same meaning as in section 2(1) of the Customs and Excise Act 1996; and **to import**, in relation to those substances, has a corresponding meaning
+  **importation**, in relation to hazardous substances, has the same meaning as in section 5(1) of the Customs and Excise Act 2018; and **to import**, in relation to those substances, has a corresponding meaning
 
   **incidentally imported new organism** means a new organism that is imported in or on goods, but is not—
 
@@ -437,7 +439,9 @@
 - Section 2(1) *controls*: amended, on 1 December 2017, by section 4(3) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *Crown entity*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) *Crown entity* paragraph (b): amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *Customs officer*: amended, on 1 October 1996, pursuant to section 294(2) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Customs place*: inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *department*: inserted, on 9 April 2008, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) *develop*: substituted, on 9 April 2008, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) *document*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -446,7 +450,7 @@
 - Section 2(1) *environmentally sound disposal*: inserted, on 23 December 2004, by section 4 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 2(1) *EPA control*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *EPA notice*: inserted, on 5 September 2015, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 2(1) *exportation*: amended, on 1 October 1996, pursuant to section 290(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *exportation*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *exposure limit*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *exposure limit*: amended, on 1 December 2017, by section 4(4) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *field test*: amended, on 30 October 2003, by section 4(4) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -456,7 +460,7 @@
 - Section 2(1) *heritable material*: inserted, on 28 May 2002, by section 5 of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
 - Section 2(1) *host organism*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *human cells*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 2(1) *importation*: amended, on 1 October 1996, pursuant to section 290(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *importation*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *incidentally imported new organism*: inserted, on 9 April 2008, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) *innovative medicine application*: inserted, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 2(1) *innovative TNP application*: inserted, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
