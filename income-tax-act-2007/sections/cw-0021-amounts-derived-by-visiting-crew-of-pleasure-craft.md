@@ -6,7 +6,7 @@
 
   - **(a)** the services are performed for a person who is not resident in New Zealand; and
 
-  - **(b)** the pleasure craft is the subject of a security given under section 116 of the Customs and Excise Act 1996; and
+  - **(b)** the pleasure craft is the subject of a security given under section 136 of the Customs and Excise Act 2018; and
 
   - **(c)** the pleasure craft is not owned, wholly or partly or directly or indirectly, by—
 
@@ -34,4 +34,5 @@
 
 ## History
 
+- Section CW 21(1)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section CW 21(2) *non-resident crew member*: amended, on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

@@ -3182,7 +3182,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(a)** is defined in section 3A of the Goods and Services Tax Act 1985; and
 
-- **(b)** includes, for a supply, GST levied on goods entered for home consumption under the Customs and Excise Act 1996
+- **(b)** includes, for a supply, GST levied on goods entered for home consumption under the Customs and Excise Act 2018
 
 **instalment**, in sections FZ 2 to FZ 4 (which relate to specified leases), and in the definitions of **instalment period** and **outstanding balance**, means an amount payable by a lessee, under a lease, by way of—
 
@@ -7770,6 +7770,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *initial provisional tax liability* paragraph (b): amended, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *initial provisional tax liability* paragraph (b)﻿(ii): amended, on 1 April 2017, by section 98(6)﻿(b) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 *initial treatment*: amended, on 1 April 2014, by section 127(15) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 *input tax* paragraph (b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section YA 1 *institution*: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 7(9) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 *insurance* paragraph (b): amended, on 24 February 2016, by section 235(25) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *intellectual property*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(26) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
