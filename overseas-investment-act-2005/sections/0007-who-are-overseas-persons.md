@@ -1,6 +1,6 @@
 # Section 7: Who are overseas persons
 
-- **(1)** The purpose of this definition is to provide that persons are overseas persons if they themselves are overseas persons (for example, not a New Zealand citizen or resident or, for companies, incorporated overseas) or they are 25% (or more) owned or controlled by an overseas person or persons.
+- **(1)** The purpose of this definition is to provide that persons are overseas persons if they themselves are overseas persons (for example, not a New Zealand citizen or ordinarily resident in New Zealand or, for companies, incorporated overseas) or they are 25% (or more) owned or controlled by an overseas person or persons.
 
 - **(2)** In this Act, **overseas person** means—
 
@@ -39,3 +39,7 @@
     - **(i)** the manager or trustee, or both, are overseas persons; or
 
     - **(ii)** an overseas person or persons have a beneficial interest in or entitlement to 25% or more of A's trust property.
+
+## History
+
+- Section 7(1): amended, on 22 October 2018, by section 9 of the Overseas Investment Amendment Act 2018 (2018 No 25).

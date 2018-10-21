@@ -1,0 +1,45 @@
+# Clause 6: Area of forestry right less than 1 000 hectares
+
+- **(1)** A transaction does not require consent for the purposes of section 10(1)﻿(a) to the extent that it will result in an overseas investment in sensitive land (the **relevant forestry investment**) if—
+
+  - **(a)** the relevant forestry investment is the acquisition of a forestry right (the **relevant forestry right**); and
+
+  - **(b)** the area of the relevant forestry right is less than 1 000 hectares.
+
+- **(2)** Subclause (3) applies to a transaction that will result in an overseas investment in sensitive land (the **relevant forestry investment**) if—
+
+  - **(a)** the relevant forestry investment is the acquisition of rights or interests in securities of a person who owns or controls (directly or indirectly) a forestry right that is an interest in land described in section 12(a) (the **relevant forestry right**); and
+
+  - **(b)** the area of the relevant forestry right is less than 1 000 hectares.
+
+- **(3)** To the extent that the transaction will result in the relevant forestry investment, it does not require consent for the purposes of section 10(1)﻿(a) in relation to the relevant forestry right.
+
+- **(4)** Subclause (1) or (3) (as the case may be) does not apply if, immediately after the relevant forestry investment is given effect to, the sum of the following areas is 1 000 hectares or more:
+
+  - **(a)** the area of the relevant forestry right:
+
+  - **(b)** the combined area of all other forestry rights—
+
+    - **(i)** that related forestry investors acquire (or are treated as acquiring) in the same calendar year as that in which the relevant forestry investment is given effect to; and
+
+    - **(ii)** that are for a term of 3 years or more (including rights of renewal, whether of the grantor or grantee).
+
+- **(5)** For the purposes of subclause (4)﻿(b)﻿(i),—
+
+  - **(a)** **related forestry investor** means—
+
+    - **(i)** the person who makes the relevant forestry investment; or
+
+    - **(ii)** any associate of that person; or
+
+    - **(iii)** a body corporate related to that person or to any associate of that person (as determined in accordance with section 12(2) of the Financial Markets Conduct Act 2013); and
+
+  - **(b)** a related forestry investor (**B**) is treated as acquiring a forestry right if—
+
+    - **(i)** B acquires rights or interests in securities of a person (**C**) who owns or controls (directly or indirectly) the forestry right and, as a result of the acquisition, B has (either alone or together with B’s associates) a 25% or more ownership or control interest in C; or
+
+    - **(ii)** the forestry right comes under the ownership or control (direct or indirect) of a person in whom B has (either alone or together with B’s associates) a 25% or more ownership or control interest; and
+
+  - **(c)** it does not matter if a forestry right is acquired (or treated as acquired) by a related forestry investor before the relevant forestry investment is given effect to.
+
+- **(6)** In this clause, **area**, in relation to a forestry right, means the area of land covered by the forestry right (including any right, whether of the grantor or grantee, to have the original area increased).

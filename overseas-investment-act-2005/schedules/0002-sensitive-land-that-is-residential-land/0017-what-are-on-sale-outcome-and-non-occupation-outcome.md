@@ -1,0 +1,23 @@
+# Clause 17: What are on-sale outcome and non-occupation outcome
+
+- **(1)** This clause defines the on-sale outcome and the non-occupation outcome for the purposes of various conditions and related tests.
+
+- **(2)** The **on-sale outcome** is that, within a specified period, the relevant overseas person disposes of all relevant interests in the residential land.
+
+- **(3)** The **non-occupation outcome** is that, for so long as the relevant overseas person has a relevant interest in the residential land, none of the following occupy the land:
+
+  - **(a)** the relevant overseas person (**A**):
+
+  - **(b)** any overseas person (**B**) who has a 25% or more ownership or control interest in A:
+
+  - **(c)** any overseas person (**C**) who occupies the land otherwise than on arm’s-length terms (for example, a relative who occupies rent-free), where **arm’s-length terms** means terms that—
+
+    - **(i)** would be reasonable in the circumstances if the owner of the land (including their property agent) and C (including their associates) were connected or related only by the transaction in question, each acting independently, and each acting in its own best interests; or
+
+    - **(ii)** are less favourable to C than the terms referred to in subparagraph (i):
+
+  - **(d)** any overseas person who has a beneficial interest in, or beneficial entitlement to, the relevant interest in the residential land:
+
+  - **(e)** if A is a trust, a person who may (directly or indirectly) benefit under the trust at the discretion of the trustees.
+
+- **(4)** However, subclause (3)﻿(c) to (e) do not apply to a person who is entitled to occupy the land under any consent or any exemption in this Act or the regulations (for example, a person who has consent on the basis of the commitment to reside in New Zealand test may be entitled to lease a new dwelling in respect of which the developer is subject to a non-occupation outcome under the increased housing test).

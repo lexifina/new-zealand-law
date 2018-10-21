@@ -1,13 +1,13 @@
 # Section 54: Address for service
 
-- **(1)** Every consent holder must—
+Every consent holder, holder of an exemption under section 61D, and holder of an exemption certificate must—
 
-  - **(a)** have a postal or street address in New Zealand for service of documents; and
+- **(a)** have a postal or street address in New Zealand for service of notices and other documents; and
 
-  - **(b)** notify the regulator of that address; and
+- **(b)** notify the regulator of that address; and
 
-  - **(c)** notify the regulator of any change in that address.
+- **(c)** notify the regulator of any change in that address.
 
-- **(2)** Any document that must be served on a consent holder under this Act or for the purposes of any proceeding under this Act is deemed to have been served on the consent holder if it has been sent to the last address for service for the consent holder that has been notified to the regulator.
+## History
 
-- **(3)** Subsection (2) applies despite any other rule or law.
+- Section 54: replaced, on 22 October 2018, by section 45 of the Overseas Investment Amendment Act 2018 (2018 No 25).

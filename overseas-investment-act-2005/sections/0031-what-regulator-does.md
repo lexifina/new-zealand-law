@@ -18,4 +18,18 @@ The regulator's functions are to—
 
 - **(h)** provide general information for the benefit of applicants for consent about New Zealand's overseas investment rules:
 
+- **(ha)** do the following:
+
+  - **(i)** monitor compliance with this Act and the regulations:
+
+  - **(ii)** investigate conduct that constitutes or may constitute a contravention, or an involvement in a contravention, of this Act or the regulations:
+
+  - **(iii)** investigate conduct that constitutes or may constitute an offence under this Act:
+
+  - **(iv)** enforce this Act and the regulations:
+
 - **(i)** do anything else that is necessary for the efficient operation of the rules relating to overseas investment in sensitive New Zealand assets.
+
+## History
+
+- Section 31(ha): inserted, on 22 October 2018, by section 22 of the Overseas Investment Amendment Act 2018 (2018 No 25).

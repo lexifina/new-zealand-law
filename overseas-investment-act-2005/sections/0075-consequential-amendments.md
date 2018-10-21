@@ -1,3 +1,7 @@
 # Section 75: Consequential amendments
 
-The enactments specified in Schedule 2 are consequentially amended in the manner set out in that schedule.
+*[repealed]*
+
+## History
+
+- Section 75: repealed, on 22 October 2018, by section 25 of the Overseas Investment Amendment Act 2018 (2018 No 25).

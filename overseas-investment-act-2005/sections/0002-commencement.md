@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2: Overseas Investment Act 2005 brought into force, on 25 August 2005, by the Overseas Investment Act Commencement Order 2005 (SR 2005/219).
+- Section 2: Overseas Investment Act 2005 brought into force, on 25 August 2005, by clause 2 of the Overseas Investment Act Commencement Order 2005 (SR 2005/219).

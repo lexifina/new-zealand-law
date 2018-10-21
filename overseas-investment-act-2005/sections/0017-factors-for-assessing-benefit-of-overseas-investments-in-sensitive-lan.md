@@ -1,10 +1,10 @@
 # Section 17: Factors for assessing benefit of overseas investments in sensitive land
 
-- **(1)** If section 16(1)﻿(e)﻿(ii) applies, the relevant Ministers—
+- **(1)** For the purposes of section 16A(1)﻿(a) and (b) (including where section 16A(3) is being applied), the relevant Ministers—
 
   - **(a)** must consider all the factors in subsection (2) to determine which factor or factors (or parts of them) are relevant to the overseas investment; and
 
-  - **(b)** must determine whether the criteria in section 16(1)﻿(e)﻿(ii) and (iii) are met after having regard to those relevant factors; and
+  - **(b)** must determine whether the criteria in section 16A(1)﻿(a) and (b) (including where section 16A(3) is being applied) are met after having regard to those relevant factors; and
 
   - **(c)** may, in doing so, determine the relative importance to be given to each relevant factor (or part).
 
@@ -54,4 +54,6 @@
 
 ## History
 
+- Section 17(1): amended, on 22 October 2018, by section 14(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 17(1)﻿(b): amended, on 22 October 2018, by section 14(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 17(2)﻿(d)﻿(ii): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

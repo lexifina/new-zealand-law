@@ -1,14 +1,16 @@
 # Section 46: Offence of false or misleading statement or omission
 
-- **(1)** Every person commits an offence who knowingly or recklessly makes any false or misleading statement or any material omission in—
+- **(1)** Every person commits an offence who knowingly or recklessly makes any statement that is false or misleading in a material particular or any material omission in—
 
   - **(a)** any offer or representation made for the purposes of this Act or regulations; or
+
+  - **(aa)** any statement made under section 51A; or
 
   - **(b)** any information or document provided to the regulator; or
 
   - **(c)** any communication with the regulator.
 
-- **(2)** Every person commits an offence who knowingly or recklessly provides the regulator with a document that is false or misleading.
+- **(2)** Every person commits an offence who knowingly or recklessly provides the regulator with a document that is false or misleading in a material particular.
 
 - **(3)** A person who commits an offence under subsection (1) or subsection (2) is liable on conviction to a fine not exceeding $300,000.
 
@@ -16,5 +18,8 @@
 
 ## History
 
+- Section 46(1): amended, on 22 October 2018, by section 37(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 46(1)﻿(aa): inserted, on 22 October 2018, by section 37(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 46(2): amended, on 22 October 2018, by section 37(3) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 46(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 46(4): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
