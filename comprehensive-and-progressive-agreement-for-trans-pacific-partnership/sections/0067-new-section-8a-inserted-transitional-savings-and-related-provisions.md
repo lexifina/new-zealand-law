@@ -1,7 +1,7 @@
 # Section 67: New section 8A inserted (Transitional, savings, and related provisions)
 
-After section 8, insert:
+*[repealed]*
 
-## 8A: Transitional, savings, and related provisions
+## History
 
-The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+- Section 67: repealed, on 22 October 2018, by section 51(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).

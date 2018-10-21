@@ -88,10 +88,10 @@
 ### Part 6: Amendments to Overseas Investment Act 2005
 
 - [Section 66: Principal Act](sections/0066-principal-act.md)
-- [Section 67: New section 8A inserted (Transitional, savings, and related provisions)](sections/0067-new-section-8a-inserted-transitional-savings-and-related-provisions.md)
+- [Section 67: New section 8A inserted (Transitional, savings, and related provisions)](sections/0067-new-section-8a-inserted-transitional-savings-and-related-provisions.md) *(repealed)*
 - [Section 68: Section 13 amended (What are overseas investments in significant business assets)](sections/0068-section-13-amended-what-are-overseas-investments-in-significant-busine.md)
 - [Section 69: New section 61A inserted (Regulations regarding alternative monetary thresholds for overseas investments in significant business assets)](sections/0069-new-section-61a-inserted-regulations-regarding-alternative-monetary-th.md)
-- [Section 70: New Schedule 1AA inserted](sections/0070-new-schedule-1aa-inserted.md)
+- [Section 70: Schedule 1AA amended](sections/0070-schedule-1aa-amended.md)
 
 ### Part 7: Amendments to Patents Act 2013
 
@@ -149,4 +149,4 @@
 
 - [Schedule 1: Replacing references in sections 175 to 179 and 181 to 189 of Copyright Act 1994](schedules/0001-replacing-references-in-sections-175-to-179-and-181-to-189-of-copyrigh.md)
 - [Schedule 2: New Schedule 1 of Dairy Industry Restructuring Act 2001 inserted](schedules/0002-new-schedule-1-of-dairy-industry-restructuring-act-2001-inserted.md)
-- [Schedule 3: New Schedule 1AA of Overseas Investment Act 2005 inserted](schedules/0003-new-schedule-1aa-of-overseas-investment-act-2005-inserted.md)
+- [Schedule 3: Schedule 1AA of Overseas Investment Act 2005 amended](schedules/0003-schedule-1aa-of-overseas-investment-act-2005-amended.md)
