@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Overseas Investment Amendment Act 2018 (2018 No 25): section 50
+
 Fisheries (Schedule 8) Order 2018
 
 Statutes Amendment Act 2018 (2018 No 27): section 55

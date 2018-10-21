@@ -10,7 +10,7 @@
 
   - **(d)** who administers those provisions is set out in section 57J of this Act and the role of the main regulator is set out in subpart 3 of Part 2 of the Overseas Investment Act 2005:
 
-  - **(e)** the regulator's monitoring powers are set out in subpart 4 of Part 2 of the Overseas Investment Act 2005:
+  - **(e)** the regulator's information-gathering powers are set out in subpart 4 of Part 2 of the Overseas Investment Act 2005:
 
   - **(f)** enforcement matters, including offences, penalties, and the court's powers to make orders for effective enforcement, are set out in subpart 5 of Part 2 of the Overseas Investment Act 2005 and additional forfeiture and other remedies are set out in sections 57K to 58B of this Act:
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 57: substituted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57(1)﻿(e): amended, on 22 October 2018, by section 50(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
