@@ -512,8 +512,6 @@ Solid Energy New Zealand Limited
 
 South Pacific Arts Committee
 
-Sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function
-
 Sport and Recreation New Zealand
 
 State Services Commission
@@ -1070,7 +1068,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Specialist Education Services Board: repealed, on 25 October 2001, by section 94(b) of the Education Standards Act 2001 (2001 No 88).
 
-> Schedule 1 Part 2 Sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function: inserted, on 13 June 2013, by section 49(3) of the Education Amendment Act 2013 (2013 No 34).
+> Schedule 1 Part 2 Sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function: repealed, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
 
 > Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 

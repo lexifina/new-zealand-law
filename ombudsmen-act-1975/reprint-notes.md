@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2018 (2018 No 40): section 24
+
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12
 
 Ombudsmen Act (Schedule 1—Ministry of Housing and Urban Development) Order 2018
@@ -76,8 +78,6 @@ Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013
 Psychoactive Substances Act 2013 (2013 No 53): section 110(1)
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57
-
-Education Amendment Act 2013 (2013 No 34): section 49
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
