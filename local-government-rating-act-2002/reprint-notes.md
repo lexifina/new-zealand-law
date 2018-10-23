@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2018 (2018 No 40): section 24
+
 Local Government (Rating) Amendment Act 2016
 
 District Court Act 2016 (2016 No 49): section 261
@@ -29,8 +31,6 @@ Te Urewera Act 2014 (2014 No 51): section 138
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
-Education Amendment Act 2013 (2013 No 34): section 47
-
 Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): section 128
@@ -39,15 +39,15 @@ Limitation Act 2010 (2010 No 110): section 58
 
 Local Government Act 2002 Amendment Act 2010: section 50
 
-Local Government (Rating) Amendment Act 2006 (2006 No 28)
+Local Government (Rating) Amendment Act 2006
 
 Education Amendment Act 2006 (2006 No 19): section 60(1)
 
 Railways Act 2005 (2005 No 37): section 103(3)
 
-Local Government (Rating) Amendment Act 2004 (2004 No 66)
+Local Government (Rating) Amendment Act 2004
 
-Local Government (Rating) Amendment Act 2003 (2003 No 83)
+Local Government (Rating) Amendment Act 2003
 
 Local Government Act 2002 (2002 No 84): section 262
 

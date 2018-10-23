@@ -1,6 +1,6 @@
 # Schedule 6: Repeals and revocations
 
-*Made under s 138*
+*Made under s 138*
 
 ### Part 1: Enactments repealed
 
