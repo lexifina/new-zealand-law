@@ -20,9 +20,11 @@ After section 118, insert:
 
   - **(b)** matters that must be dealt with in plans:
 
-  - **(c)** when plans must be prepared, submitted, or updated:
+  - **(c)** when plans must be prepared or submitted:
 
   - **(d)** requirements for consultation in the development and implementation of plans:
+
+  - **(da)** requirements for how and when plans are amended or expire:
 
   - **(e)** the information that must be included in a statement of variance under section 87(1)﻿(a):
 
@@ -30,7 +32,7 @@ After section 118, insert:
 
   - **(g)** the information that must be included in an annual report under section 87(2)﻿(a):
 
-  - **(h)** the form of annual reports:
+  - **(h)** the form and contents of annual reports, including financial statements:
 
   - **(i)** the form of reports on the performance of a school’s students:
 
@@ -45,3 +47,9 @@ After section 118, insert:
     - **(iii)** sections 87 to 87AB:
 
     - **(iv)** clauses 7 to 11 of Schedule 6.
+
+## History
+
+- Section 95: amended, on 24 October 2018, by section 23(6) of the Education Amendment Act 2018 (2018 No 40).
+- Section 95: amended, on 24 October 2018, by section 23(7) of the Education Amendment Act 2018 (2018 No 40).
+- Section 95: amended, on 24 October 2018, by section 23(8) of the Education Amendment Act 2018 (2018 No 40).

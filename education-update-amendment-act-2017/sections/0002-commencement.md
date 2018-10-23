@@ -16,8 +16,12 @@
 
   - **(a)** a date appointed by the Governor-General by Order in Council; or
 
-  - **(b)** 1 January 2019.
+  - **(b)** 1 January 2020.
 
 - **(6)** One or more orders may be made under subsections (4) and (5) bringing different provisions into force on different dates.
 
 - **(7)** The rest of this Act comes into force on 19 May 2017.
+
+## History
+
+- Section 2(5)﻿(b): amended, on 24 October 2018, by section 23(2) of the Education Amendment Act 2018 (2018 No 40).

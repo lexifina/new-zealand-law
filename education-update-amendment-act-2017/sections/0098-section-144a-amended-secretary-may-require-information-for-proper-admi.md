@@ -6,7 +6,7 @@
 
     - **(a)** the board of any State school (within the meaning of section 2(1)):
 
-    - **(b)** the sponsor of any partnership school kura hourua:
+    - **(b)**
 
     - **(c)** a community of online learning:
 
@@ -19,3 +19,7 @@
   - **(1)** The individual or body concerned must, within the specified time period, provide all information required that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
 
 - **(2)** In section 144A(2), replace subsection (1) with this section.
+
+## History
+
+- Section 98(1): amended, on 24 October 2018, by section 23(9) of the Education Amendment Act 2018 (2018 No 40).
