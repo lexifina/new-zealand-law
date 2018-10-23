@@ -54,7 +54,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** any integrated school within the meaning of Part 33 of the Education Act 1989; or
 
-  - **(iii)** any tertiary institution (unless the institution is a sponsor within the meaning of section 2(1) of the Education Act 1989 and the employment relates to its functions as a sponsor under that Act or to a partnership school contract (as defined in Part 12A of that Act)); or
+  - **(iii)** any tertiary institution; or
 
   - **(iv)** any other educational institution for which a separate employer for the purposes of this Act is designated by any enactment or by the Minister:
 
@@ -187,6 +187,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *education service*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 *education service* paragraph (a)﻿(ii): amended, on 19 May 2017, by section 161(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2 *education service* paragraph (a)﻿(iii): replaced, on 29 October 2016, by section 107 of the Education Legislation Act 2016 (2016 No 72).
+- Section 2 *education service* paragraph (a)﻿(iii): amended, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
 - Section 2 *education service* paragraph (b): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 2 *education service* paragraph (c): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 2 *employee* paragraph (b): amended, on 18 July 2013, by section 6(5)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
