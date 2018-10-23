@@ -50,7 +50,7 @@
 
   - **(a)** a board as defined in section 60, and for the purposes of Part 7 (control and management of State schools), of the Education Act 1989; or
 
-  - **(b)** a sponsor of a partnership school kura hourua (as those terms are defined in section 2(1) of that Act); or
+  - **(b)**
 
   - **(c)** the manager or managers of a private school that is registered under section 35A of that Act.
 
@@ -71,3 +71,4 @@
 ## History
 
 - Section 15(1) *child*: replaced, on 14 July 2017, by section 7 of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Section 15(1) *school board* paragraph (b): repealed, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
