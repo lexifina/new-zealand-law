@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2018 (2018 No 40): section 24
+
 Food Safety Law Reform Act 2018 (2018 No 3): section 254
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
@@ -38,8 +40,6 @@ Food Act 2014 (2014 No 32): section 447
 Health Amendment Act 2013
 
 Infectious and Notifiable Diseases Order 2013
-
-Education Amendment Act 2013 (2013 No 34): section 44
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
 
