@@ -20,7 +20,7 @@
 
   - **(i)** being a person to whom section 351(1) applies, carries out any of the duties of the teaching position in which he or she is employed; or
 
-  - **(j)** being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of an employer (other than a sponsor) in a teaching position after the sum of the following periods is 20 half-days, or any greater number of half-days the Teaching Council has allowed that person (each being a half-day on which a school or an early childhood education and care service at which the person was then employed was open for instruction):
+  - **(j)** being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of an employer in a teaching position after the sum of the following periods is 20 half-days, or any greater number of half-days the Teaching Council has allowed that person (each being a half-day on which a school or an early childhood education and care service at which the person was then employed was open for instruction):
 
     - **(i)** the period or periods for which that person has already during that year been employed by the employer in a teaching position or teaching positions; and
 
@@ -42,5 +42,6 @@
 
 - Section 374: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
 - Section 374(1)﻿(a): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 374(1)﻿(j): amended, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
 - Section 374(1)﻿(j): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 374(1)﻿(k): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

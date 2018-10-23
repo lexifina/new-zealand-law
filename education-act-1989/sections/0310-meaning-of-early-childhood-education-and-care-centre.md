@@ -18,7 +18,7 @@
 
   - **(e)** hospital care institutions (within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001):
 
-  - **(f)** children's health camps operated by Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development:
+  - **(f)** children’s health camps operated by an organisation funded by a state service to provide an education service to children attending health camps:
 
   - **(g)** premises where all the children present are members of the same family in the care of a member of the family or members of the same family in the care of a caregiver who is not acting for gain or reward:
 
@@ -52,6 +52,7 @@
 
 - Section 310: replaced, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 - Section 310(2)﻿(c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 310(2)﻿(f): replaced, on 24 October 2018, by section 18 of the Education Amendment Act 2018 (2018 No 40).
 - Section 310(2)﻿(ha): inserted, on 21 December 2010, by section 34(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 310(3)﻿(a): amended, on 21 December 2010, by section 34(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 310(3)﻿(b)﻿(i): amended, on 21 December 2010, by section 34(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).

@@ -16,12 +16,12 @@
 
 - **(4)** A principal of a registered school must comply with rules for the time being in force under subsection (3).
 
-- **(5)** In this section, **principal**, in relation to a partnership school kura hourua, means the person to whom the sponsor of the school has assigned the role of managing enrolment records.
+- **(5)**
 
-- **(6)** In subsection (5), **partnership school kura hourua** and **sponsor** have the meanings given by section 2(1).
+- **(6)**
 
 ## History
 
 - Section 77A: inserted, on 19 December 1998, by section 23 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 77A(5): inserted, on 13 June 2013, by section 17 of the Education Amendment Act 2013 (2013 No 34).
-- Section 77A(6): inserted, on 13 June 2013, by section 17 of the Education Amendment Act 2013 (2013 No 34).
+- Section 77A(5): repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
+- Section 77A(6): repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).

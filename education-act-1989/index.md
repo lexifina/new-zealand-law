@@ -142,7 +142,7 @@
 - [Section 32: Hearings of proceedings may be private](sections/0032-hearings-of-proceedings-may-be-private.md)
 - [Section 33: Evidence of school roll, etc](sections/0033-evidence-of-school-roll-etc.md)
 - [Section 34: Burden of proof on parents](sections/0034-burden-of-proof-on-parents.md)
-- [Section 35: Fines to be paid to board or sponsor (as applicable)](sections/0035-fines-to-be-paid-to-board-or-sponsor-as-applicable.md)
+- [Section 35: Fines to be paid to board](sections/0035-fines-to-be-paid-to-board.md)
 
 *Registration of private schools*
 
@@ -361,7 +361,7 @@
 
 > Part 8 heading: amended, on 19 May 2017, by section 66 of the Education (Update) Amendment Act 2017 (2017 No 20).
 
-- [Section 79: Grants for boards or sponsors](sections/0079-grants-for-boards-or-sponsors.md)
+- [Section 79: Grants for boards](sections/0079-grants-for-boards.md)
 - [Section 80: No transfer between grants](sections/0080-no-transfer-between-grants.md) *(repealed)*
 - [Section 81: Payment of teacher salaries from sources other than grants](sections/0081-payment-of-teacher-salaries-from-sources-other-than-grants.md) *(repealed)*
 - [Section 81A: Grants for correspondence schools](sections/0081a-grants-for-correspondence-schools.md)
@@ -716,70 +716,70 @@
 
 ### Part 12A: Partnership schools kura hourua
 
-> Part 12A: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+> Part 12A: repealed, on 24 October 2018, by section 11 of the Education Amendment Act 2018 (2018 No 40).
 
-> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+> Heading: repealed, on 24 October 2018, by section 11 of the Education Amendment Act 2018 (2018 No 40).
 
-> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+> Heading: repealed, on 24 October 2018, by section 11 of the Education Amendment Act 2018 (2018 No 40).
 
-> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+> Heading: repealed, on 24 October 2018, by section 11 of the Education Amendment Act 2018 (2018 No 40).
 
-> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+> Heading: repealed, on 24 October 2018, by section 11 of the Education Amendment Act 2018 (2018 No 40).
 
-> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+> Heading: repealed, on 24 October 2018, by section 11 of the Education Amendment Act 2018 (2018 No 40).
 
-> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+> Heading: repealed, on 24 October 2018, by section 11 of the Education Amendment Act 2018 (2018 No 40).
 
-> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+> Heading: repealed, on 24 October 2018, by section 11 of the Education Amendment Act 2018 (2018 No 40).
 
-- [Section 158A: Interpretation](sections/0158a-interpretation.md)
+- [Section 158A: Interpretation](sections/0158a-interpretation.md) *(repealed)*
 
 *Approval and operation of partnership schools kura hourua*
 
-- [Section 158B: Minister may approve sponsors](sections/0158b-minister-may-approve-sponsors.md)
-- [Section 158C: Minister must appoint advisory group](sections/0158c-minister-must-appoint-advisory-group.md)
-- [Section 158D: Partnership school contracts](sections/0158d-partnership-school-contracts.md)
-- [Section 158E: Complaints](sections/0158e-complaints.md)
-- [Section 158F: Prohibitions on operation of partnership schools kura hourua](sections/0158f-prohibitions-on-operation-of-partnership-schools-kura-hourua.md)
-- [Section 158G: Sponsor's duties](sections/0158g-sponsor-s-duties.md)
-- [Section 158H: Sponsor to control management of partnership school kura hourua](sections/0158h-sponsor-to-control-management-of-partnership-school-kura-hourua.md)
-- [Section 158I: School rules](sections/0158i-school-rules.md)
-- [Section 158J: Sponsor's power to delegate](sections/0158j-sponsor-s-power-to-delegate.md)
-- [Section 158K: Annual financial statements of partnership schools kura hourua](sections/0158k-annual-financial-statements-of-partnership-schools-kura-hourua.md)
-- [Section 158L: Partnership school kura hourua may participate in school risk management scheme](sections/0158l-partnership-school-kura-hourua-may-participate-in-school-risk-manageme.md)
-- [Section 158M: Intervention in partnership school kura hourua by Secretary](sections/0158m-intervention-in-partnership-school-kura-hourua-by-secretary.md)
+- [Section 158B: Minister may approve sponsors](sections/0158b-minister-may-approve-sponsors.md) *(repealed)*
+- [Section 158C: Minister must appoint advisory group](sections/0158c-minister-must-appoint-advisory-group.md) *(repealed)*
+- [Section 158D: Partnership school contracts](sections/0158d-partnership-school-contracts.md) *(repealed)*
+- [Section 158E: Complaints](sections/0158e-complaints.md) *(repealed)*
+- [Section 158F: Prohibitions on operation of partnership schools kura hourua](sections/0158f-prohibitions-on-operation-of-partnership-schools-kura-hourua.md) *(repealed)*
+- [Section 158G: Sponsor's duties](sections/0158g-sponsor-s-duties.md) *(repealed)*
+- [Section 158H: Sponsor to control management of partnership school kura hourua](sections/0158h-sponsor-to-control-management-of-partnership-school-kura-hourua.md) *(repealed)*
+- [Section 158I: School rules](sections/0158i-school-rules.md) *(repealed)*
+- [Section 158J: Sponsor's power to delegate](sections/0158j-sponsor-s-power-to-delegate.md) *(repealed)*
+- [Section 158K: Annual financial statements of partnership schools kura hourua](sections/0158k-annual-financial-statements-of-partnership-schools-kura-hourua.md) *(repealed)*
+- [Section 158L: Partnership school kura hourua may participate in school risk management scheme](sections/0158l-partnership-school-kura-hourua-may-participate-in-school-risk-manageme.md) *(repealed)*
+- [Section 158M: Intervention in partnership school kura hourua by Secretary](sections/0158m-intervention-in-partnership-school-kura-hourua-by-secretary.md) *(repealed)*
 
 *Enrolment in partnership schools kura hourua*
 
-- [Section 158N: Enrolment in partnership schools kura hourua](sections/0158n-enrolment-in-partnership-schools-kura-hourua.md)
-- [Section 158O: Equal rights to primary and secondary education in partnership schools kura hourua](sections/0158o-equal-rights-to-primary-and-secondary-education-in-partnership-schools.md)
-- [Section 158P: Special education in partnership schools kura hourua](sections/0158p-special-education-in-partnership-schools-kura-hourua.md)
+- [Section 158N: Enrolment in partnership schools kura hourua](sections/0158n-enrolment-in-partnership-schools-kura-hourua.md) *(repealed)*
+- [Section 158O: Equal rights to primary and secondary education in partnership schools kura hourua](sections/0158o-equal-rights-to-primary-and-secondary-education-in-partnership-schools.md) *(repealed)*
+- [Section 158P: Special education in partnership schools kura hourua](sections/0158p-special-education-in-partnership-schools-kura-hourua.md) *(repealed)*
 
 *Multiple timetable arrangements*
 
-- [Section 158Q: Multiple timetable arrangements in partnership schools kura hourua](sections/0158q-multiple-timetable-arrangements-in-partnership-schools-kura-hourua.md)
+- [Section 158Q: Multiple timetable arrangements in partnership schools kura hourua](sections/0158q-multiple-timetable-arrangements-in-partnership-schools-kura-hourua.md) *(repealed)*
 
 *Exclusions*
 
-- [Section 158R: Secretary's powers when student younger than 16 is excluded from partnership school kura hourua](sections/0158r-secretary-s-powers-when-student-younger-than-16-is-excluded-from-partn.md)
-- [Section 158S: Re-enrolment by partnership school kura hourua of student excluded or expelled](sections/0158s-re-enrolment-by-partnership-school-kura-hourua-of-student-excluded-or.md)
+- [Section 158R: Secretary's powers when student younger than 16 is excluded from partnership school kura hourua](sections/0158r-secretary-s-powers-when-student-younger-than-16-is-excluded-from-partn.md) *(repealed)*
+- [Section 158S: Re-enrolment by partnership school kura hourua of student excluded or expelled](sections/0158s-re-enrolment-by-partnership-school-kura-hourua-of-student-excluded-or.md) *(repealed)*
 
 *Courses and visits*
 
-- [Section 158T: Courses and visits outside partnership school kura hourua premises](sections/0158t-courses-and-visits-outside-partnership-school-kura-hourua-premises.md)
+- [Section 158T: Courses and visits outside partnership school kura hourua premises](sections/0158t-courses-and-visits-outside-partnership-school-kura-hourua-premises.md) *(repealed)*
 
 *Application of Act to partnership schools kura hourua*
 
-- [Section 158U: Application of this Act to partnership schools kura hourua](sections/0158u-application-of-this-act-to-partnership-schools-kura-hourua.md)
-- [Section 158V: Application of Education (Stand-Down, Suspension, Exclusion, and Expulsion) Rules 1999 to partnership schools kura hourua](sections/0158v-application-of-education-stand-down-suspension-exclusion-and-expulsion.md)
+- [Section 158U: Application of this Act to partnership schools kura hourua](sections/0158u-application-of-this-act-to-partnership-schools-kura-hourua.md) *(repealed)*
+- [Section 158V: Application of Education (Stand-Down, Suspension, Exclusion, and Expulsion) Rules 1999 to partnership schools kura hourua](sections/0158v-application-of-education-stand-down-suspension-exclusion-and-expulsion.md) *(repealed)*
 
 *Application of other Acts to partnership schools kura hourua*
 
-- [Section 158W: Application of New Zealand Bill of Rights Act 1990 to partnership schools kura hourua](sections/0158w-application-of-new-zealand-bill-of-rights-act-1990-to-partnership-scho.md)
-- [Section 158X: Application of Privacy Act 1993 to partnership schools kura hourua](sections/0158x-application-of-privacy-act-1993-to-partnership-schools-kura-hourua.md)
-- [Section 158Y: Official Information Act 1982 not to apply to partnership schools kura hourua](sections/0158y-official-information-act-1982-not-to-apply-to-partnership-schools-kura.md)
-- [Section 158Z: Application of State Sector Act 1988 to institutions sponsoring partnership schools kura hourua](sections/0158z-application-of-state-sector-act-1988-to-institutions-sponsoring-partne.md)
-- [Section 158ZA: Application of Ombudsmen Act 1975 to institutions sponsoring partnership schools kura hourua](sections/0158za-application-of-ombudsmen-act-1975-to-institutions-sponsoring-partnersh.md)
+- [Section 158W: Application of New Zealand Bill of Rights Act 1990 to partnership schools kura hourua](sections/0158w-application-of-new-zealand-bill-of-rights-act-1990-to-partnership-scho.md) *(repealed)*
+- [Section 158X: Application of Privacy Act 1993 to partnership schools kura hourua](sections/0158x-application-of-privacy-act-1993-to-partnership-schools-kura-hourua.md) *(repealed)*
+- [Section 158Y: Official Information Act 1982 not to apply to partnership schools kura hourua](sections/0158y-official-information-act-1982-not-to-apply-to-partnership-schools-kura.md) *(repealed)*
+- [Section 158Z: Application of State Sector Act 1988 to institutions sponsoring partnership schools kura hourua](sections/0158z-application-of-state-sector-act-1988-to-institutions-sponsoring-partne.md) *(repealed)*
+- [Section 158ZA: Application of Ombudsmen Act 1975 to institutions sponsoring partnership schools kura hourua](sections/0158za-application-of-ombudsmen-act-1975-to-institutions-sponsoring-partnersh.md) *(repealed)*
 
 ### Part 13: General provisions relating to tertiary education
 

@@ -14,9 +14,9 @@
 
   - **(a)** a board:
 
-  - **(b)** the managers of a school registered under section 35A:
+  - **(b)** the managers of a school registered under section 35A
 
-  - **(c)** the sponsor of a partnership school kura hourua
+  - **(c)**
 
   **physically restrain**, in relation to a student, means to use physical force to prevent, restrict, or subdue the movement of the student’s body or part of the student’s body
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 139AC: inserted, on 19 May 2017, by section 96 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 139AC(2) *employer* paragraph (c): repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).

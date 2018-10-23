@@ -25,13 +25,15 @@
 | Section 159 |  | Application of acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions rules |
 | Sections 160 to 164 |  | Restrictions on acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions |
 | Section 167 |  | Gifts |
-| Section 168(1) and (2), except that the reference to section 154 must be read as a reference to section 87(3) of the Education Act 1989 |  | Accounting records |
+| Section 168(1) and (2), except that the reference to section 154 must be read as a reference to regulations made under section 118A of the Education Act 1989 |  | Accounting records |
 | Section 173 |  | Regulations |
 | Section 176 |  | Application of provisions of the Public Finance Act 1989 |
 | Section 178 |  | Application of Archives Act 1957 |
 | Section 179 |  | Public Bodies Contracts Act 1959 does not apply |
 | Section 180 |  | Local Authorities (Members' Interests) Act 1968 does not apply |
 | Sections 181, 188, 191, 193, 194, 195, 196, 197, 198, 199, 200 |  | Transitional and savings provisions and associated consequential amendments |
+
+> Schedule 5A: amended, on 24 October 2018, by section 21 of the Education Amendment Act 2018 (2018 No 40).
 
 > Schedule 5A: amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 

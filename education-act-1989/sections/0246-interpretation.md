@@ -14,7 +14,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** a composite school (as that term is defined in section 2(1)); or
 
-- **(ba)** a partnership school kura hourua (as that term is defined in section 2(1)), other than a partnership school kura hourua that is only a primary partnership school kura hourua (as that term is defined in section 2(1)); or
+- **(ba)**
 
 - **(c)** a school that is registered under section 35A, but does not include any school registered under that section only as a primary school (as that term is defined in section 2(1)); or
 
@@ -25,4 +25,4 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 246: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
-- Section 246 *relevant school* paragraph (ba): inserted, on 13 June 2013, by section 32 of the Education Amendment Act 2013 (2013 No 34).
+- Section 246 *relevant school* paragraph (ba): repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).

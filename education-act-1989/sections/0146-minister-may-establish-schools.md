@@ -18,6 +18,8 @@
 
 - **(4)** A notice under subsection (1) establishing a new primary school may designate the school as a contributing school.
 
+- **(5)** Despite section 98 or 98A, the Minister may approve an alternative constitution when establishing a school.
+
 ## History
 
 - Section 146: inserted, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
@@ -25,3 +27,4 @@
 - Section 146(1A): inserted, on 19 May 2017, by section 101 of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 146(3): inserted, on 19 December 1998, by section 34 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 146(4): inserted, on 19 December 1998, by section 34 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 146(5): inserted, on 24 October 2018, by section 9 of the Education Amendment Act 2018 (2018 No 40).

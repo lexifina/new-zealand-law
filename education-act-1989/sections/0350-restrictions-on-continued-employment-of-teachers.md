@@ -18,9 +18,9 @@
 
   - **(d)** any person whose limited authority to teach is suspended under section 404(1)﻿(d).
 
-- **(2)** No employer, other than a sponsor, may continue to employ in any teaching position any person who holds neither a practising certificate nor an authorisation, if that person is not under the general supervision of a person who holds a practising certificate.
+- **(2)** No employer may continue to employ in any teaching position any person who holds neither a practising certificate nor an authorisation, if that person is not under the general supervision of a person who holds a practising certificate.
 
-- **(3)** No employer, other than a sponsor, may in any calendar year continue to employ in any teaching position a person who holds neither a practising certificate nor an authorisation, if the sum of the following periods is not less than the period specified in subsection (4):
+- **(3)** No employer may in any calendar year continue to employ in any teaching position a person who holds neither a practising certificate nor an authorisation, if the sum of the following periods is not less than the period specified in subsection (4):
 
   - **(a)** the period or periods for which that person has already during that year been employed by the employer in a teaching position or positions; and
 
@@ -33,4 +33,6 @@
 ## History
 
 - Section 350: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 350(2): amended, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
+- Section 350(3): amended, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
 - Section 350(4): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

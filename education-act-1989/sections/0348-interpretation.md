@@ -16,7 +16,7 @@ In this Part and Schedule 21, unless the context otherwise requires,—
 
 - **(a)** the board of trustees of a State school:
 
-- **(b)** the sponsor of a partnership school kura hourua:
+- **(b)**
 
 - **(c)** the managers of a school registered under section 35A:
 
@@ -40,15 +40,13 @@ In this Part and Schedule 21, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
-**partnership school kura hourua** has the meaning given by section 2(1)
-
 **practising certificate** means a certificate issued under section 361(2) or (6)
 
 **professional leader** means,—
 
-- **(a)** in the case of a school other than a partnership school kura hourua, the principal:
+- **(a)** the principal:
 
-- **(b)** in the case of a partnership school kura hourua, the person to whom the sponsor has assigned the role of supervising teaching practice:
+- **(b)**
 
 - **(c)** in the case of an early childhood service, the professional leader of the service:
 
@@ -78,7 +76,11 @@ In this Part and Schedule 21, unless the context otherwise requires,—
 
 - Section 348: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
 - Section 348 *Education Council*: repealed, on 29 September 2018, by section 4(1) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 348 *employer* paragraph (b): repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
 - Section 348 *half-day*: inserted, on 29 October 2016, by section 41 of the Education Legislation Act 2016 (2016 No 72).
+- Section 348 *partnership school kura hourua*: repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
+- Section 348 *professional leader* paragraph (a): replaced, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
+- Section 348 *professional leader* paragraph (b): repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
 - Section 348 *satisfactory recent teaching experience* paragraph (a): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 348 *satisfactory recent teaching experience* paragraph (b): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 348 *Teaching Council*: inserted, on 29 September 2018, by section 4(2) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

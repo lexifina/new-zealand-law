@@ -1,6 +1,6 @@
 # Section 376: Purpose of Part
 
-The purpose of this Part is to establish an Teaching Council.
+The purpose of this Part is to establish a Teaching Council.
 
 ## History
 

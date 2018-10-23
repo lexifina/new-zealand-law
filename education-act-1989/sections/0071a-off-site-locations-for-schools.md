@@ -6,7 +6,7 @@
 
 - **(3)** The Minister may issue a notice under subsection (2) only if he or she is satisfied that the board and the owner or occupier of the off-site location have both agreed to that use and the terms of that use.
 
-- **(4)** Except as provided in subsection (2), a school must not—
+- **(4)** Except as provided under this Act, a school must not—
 
   - **(a)** use an off-site location; or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 71A: inserted, on 19 May 2017, by section 47 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 71A(4): amended, on 24 October 2018, by section 6 of the Education Amendment Act 2018 (2018 No 40).

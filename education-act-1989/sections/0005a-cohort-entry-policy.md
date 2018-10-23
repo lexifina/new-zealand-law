@@ -1,6 +1,6 @@
 # Section 5A: Cohort entry policy
 
-- **(1)** A State school, State integrated school, or partnership school kura hourua may adopt or revoke a cohort entry policy if the school consults and gives notice in accordance with section 5C.
+- **(1)** A State school or State integrated school may adopt or revoke a cohort entry policy if the school consults and gives notice in accordance with section 5C.
 
 - **(2)** A cohort entry policy must—
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 5A: inserted, on 3 July 2017, by section 10 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 5A(1): amended, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).

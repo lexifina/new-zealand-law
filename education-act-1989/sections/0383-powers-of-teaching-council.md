@@ -36,7 +36,7 @@
 
 - **(7)** The Teaching Council has all other powers conferred by this Act or reasonably necessary to enable it to perform its functions.
 
-- **(8)** For the purposes of subsection (6), **governing body** means the board of any State school or the sponsor of any partnership school kura hourua or a service provider who operates any licensed early childhood service (within the meaning of section 309) or any certificated playgroup or managers of any school registered under section 35A.
+- **(8)** For the purposes of subsection (6), **governing body** means the board of any State school or a service provider who operates any licensed early childhood service (within the meaning of section 309) or any certificated playgroup or managers of any school registered under section 35A.
 
 ## History
 
@@ -51,3 +51,4 @@
 - Section 383(5): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 383(6): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 383(7): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 383(8): amended, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).

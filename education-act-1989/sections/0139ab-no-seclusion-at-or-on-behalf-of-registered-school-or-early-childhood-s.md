@@ -8,7 +8,7 @@
 
   - **(b)** employed by the managers of a school registered under section 35A; or
 
-  - **(c)** employed by the sponsor of a partnership school kura hourua; or
+  - **(c)**
 
   - **(d)** employed or engaged by the service provider of an early childhood service; or
 
@@ -20,7 +20,7 @@
 
     - **(ii)** the managers of a school registered under section 35A; or
 
-    - **(iii)** the sponsor of a partnership school kura hourua; or
+    - **(iii)**
 
     - **(iv)** the service provider of an early childhood service.
 
@@ -35,3 +35,5 @@
 ## History
 
 - Section 139AB: inserted, on 19 May 2017, by section 96 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 139AB(2)﻿(c): repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
+- Section 139AB(2)﻿(f)﻿(iii): repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).

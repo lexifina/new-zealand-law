@@ -2,9 +2,13 @@
 
 - **(1)** Any person holding an authorisation under subsection (3) may, for the purpose of ensuring that the provisions of this Act and any regulations made under this Act, or the conditions of any licence, certificate, or grant issued or made under any of those provisions, are being complied with, or for the purpose of conducting any audit, at any reasonable time, do all or any of the following:
 
-  - **(a)** enter and inspect any premises that are or contain a licensed early childhood education and care centre or that are used to provide a licensed home-based education and care service or a licensed hospital-based education and care service, or that are used by a certificated playgroup:
+  - **(a)** enter and inspect—
 
-  - **(b)** inspect, photocopy, print out, or copy onto disk any documents (whether held in electronic or paper form) that the person believes on reasonable grounds to be those of the licensed early childhood service or certificated playgroup:
+    - **(i)** any premises that are or contain a licensed early childhood education and care centre or that are used to provide a licensed home-based education and care service or a licensed hospital-based education and care service, or that are used by a certificated playgroup:
+
+    - **(ii)** any offices of a service provider that are related to those premises:
+
+  - **(b)** inspect, photocopy, print out, or copy onto a storage device any documents (whether held in electronic or paper form) that the person believes on reasonable grounds to be those of the licensed early childhood service or certificated playgroup:
 
   - **(c)** remove any document described in paragraph (b), whether in its original form or as an electronic or paper copy.
 
@@ -35,3 +39,5 @@
 ## History
 
 - Section 319B: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 319B(1)﻿(a): replaced, on 24 October 2018, by section 19(1) of the Education Amendment Act 2018 (2018 No 40).
+- Section 319B(1)﻿(b): amended, on 24 October 2018, by section 19(2) of the Education Amendment Act 2018 (2018 No 40).

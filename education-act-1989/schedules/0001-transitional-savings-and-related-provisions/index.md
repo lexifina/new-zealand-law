@@ -53,6 +53,29 @@
 
 - [Clause 11H: Commencement of Teaching Council](0011h-commencement-of-teaching-council.md)
 
+### Part 6: Provisions relating to partnership schools kura hourua
+
+> Schedule 1 Part 6: inserted, on 24 October 2018, by section 20 of the Education Amendment Act 2018 (2018 No 40).
+
+- [Clause 12: Transitional provision for existing partnership schools kura hourua](0012-transitional-provision-for-existing-partnership-schools-kura-hourua.md)
+- [Clause 13: Transitional arrangements for employees of specified partnership schools kura hourua](0013-transitional-arrangements-for-employees-of-specified-partnership-schoo.md)
+- [Clause 14: Minister may specify schools for purposes of clause 13](0014-minister-may-specify-schools-for-purposes-of-clause-13.md)
+
+### Part 7: Provisions relating to tertiary education institutions
+
+> Schedule 1 Part 7: inserted, on 24 October 2018, by section 20 of the Education Amendment Act 2018 (2018 No 40).
+
+- [Clause 15: Interpretation](0015-interpretation.md)
+- [Clause 16: Appointing members to existing councils](0016-appointing-members-to-existing-councils.md)
+- [Clause 17: Existing councils to update constitutions](0017-existing-councils-to-update-constitutions.md)
+- [Clause 18: Draft constitutions to be approved by Minister](0018-draft-constitutions-to-be-approved-by-minister.md)
+- [Clause 19: Minister may establish new constitution if council does not act in time](0019-minister-may-establish-new-constitution-if-council-does-not-act-in-tim.md)
+- [Clause 20: When new constitution established and comes into effect](0020-when-new-constitution-established-and-comes-into-effect.md)
+- [Clause 21: New members to be appointed](0021-new-members-to-be-appointed.md)
+- [Clause 22: Council continues to be same body and membership of council continues](0022-council-continues-to-be-same-body-and-membership-of-council-continues.md)
+- [Clause 23: No compensation for loss of office](0023-no-compensation-for-loss-of-office.md)
+- [Clause 24: Temporary power of direction](0024-temporary-power-of-direction.md)
+
 ## History
 
 - Schedule 1: replaced, on 19 May 2017, by section 156(1) of the Education (Update) Amendment Act 2017 (2017 No 20).

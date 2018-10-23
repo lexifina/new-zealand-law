@@ -112,6 +112,14 @@
 
   **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
+  **permanent member**, in relation to the teaching or general staff of an institution, means a member of the staff who—
+
+  - **(a)** is employed, on either a full-time or part-time basis, for a period ending, unless sooner terminated, on his or her resignation or retirement; or
+
+  - **(b)** has been employed, on either a full-time or part-time basis, whether under an employment agreement for a fixed term or otherwise, for at least 3 months; or
+
+  - **(c)** has been employed, on either a full-time or part-time basis, whether under an employment agreement for a fixed term or otherwise, for less than 3 months and whose employment is, in the opinion of the chief executive of the institution, likely to continue for at least 3 months from the date of commencement of that employment
+
   **personal property** includes money
 
   **plan** means a plan in relation to which funding approval has been given
@@ -249,6 +257,7 @@
 - Section 159(1) *Ministry*: replaced, on 1 January 1992, by section 2(5) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) *nationally recognised award*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *New Zealand apprenticeship committee*: repealed, on 20 May 2010, by section 44 of the Education Amendment Act 2010 (2010 No 25).
+- Section 159(1) *permanent member*: inserted, on 24 October 2018, by section 12 of the Education Amendment Act 2018 (2018 No 40).
 - Section 159(1) *plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *polytechnic council*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *profile*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

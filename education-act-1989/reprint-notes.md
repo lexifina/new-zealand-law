@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2018
+
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018
 
 Education (Tertiary Education and Other Matters) Amendment Act 2018
@@ -137,8 +139,6 @@ Education (Tertiary Reform) Amendment Act 2002
 Public Trust Act 2001 (2001 No 100): section 170(1)
 
 Education Standards Act Commencement Order 2001
-
-Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
 
 Education Standards Act 2001 (2001 No 88)
 

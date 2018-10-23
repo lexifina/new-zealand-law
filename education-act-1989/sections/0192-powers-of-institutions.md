@@ -18,7 +18,7 @@
 
   - **(aa)** in the case of an institution that incorporates another institution or other institutions under section 164(4), functions characteristic of institutions of the class to which the incorporating institution belongs and functions characteristic of institutions of the class or classes to which the incorporated institution or institutions belong; or
 
-  - **(ab)** in the case of an institution that is approved to be a sponsor of a partnership school kura hourua, functions characteristic of a body that is a sponsor (including entering into, and performing functions in relation to, a partnership school contract); or
+  - **(ab)**
 
   - **(b)** functions of a kind that, in the opinion of the institution's council,—
 
@@ -71,7 +71,7 @@
 - Section 192: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 192(1)﻿(ca): inserted, on 29 October 2016, by section 32(1) of the Education Legislation Act 2016 (2016 No 72).
 - Section 192(2)﻿(aa): inserted, on 23 May 1998, by section 4(1) of the Education Amendment Act 1998 (1998 No 21).
-- Section 192(2)﻿(ab): inserted, on 29 October 2016, by section 32(2) of the Education Legislation Act 2016 (2016 No 72).
+- Section 192(2)﻿(ab): repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
 - Section 192(2)﻿(b)﻿(ii): amended, on 23 May 1998, by section 4(2) of the Education Amendment Act 1998 (1998 No 21).
 - Section 192(5)﻿(b): amended, on 1 January 2008, by section 24 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 192(11)﻿(b): amended, on 30 August 2011, by section 20 of the Education Amendment Act 2011 (2011 No 66).

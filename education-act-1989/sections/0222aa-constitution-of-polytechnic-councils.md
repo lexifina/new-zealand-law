@@ -1,10 +1,12 @@
 # Section 222AA: Constitution of polytechnic councils
 
-- **(1)** The council of a designated polytechnic must comprise—
+- **(1)** The council of a designated polytechnic must have a total of 8, 9, or 10 members, as provided in its constitution, comprising—
 
-  - **(a)** 4 members appointed by the Minister:
+  - **(a)** 4 members appointed by the Minister; and
 
-  - **(b)** 4 members appointed by the council in accordance with its statutes.
+  - **(b)** enough members appointed by the council by resolution, in accordance with its statutes, to bring the membership up to that total number.
+
+- **(1A)** However, once the council of a designated polytechnic is established, it may, in accordance with its statutes, vary its size provided that the council has at least 8 members and no more than 10 members.
 
 - **(2)** A person is not eligible for appointment or election as a member of the council of a designated polytechnic if—
 
@@ -33,3 +35,5 @@
 ## History
 
 - Section 222AA: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 222AA(1): replaced, on 24 October 2018, by section 14(1) of the Education Amendment Act 2018 (2018 No 40).
+- Section 222AA(1A): inserted, on 24 October 2018, by section 14(2) of the Education Amendment Act 2018 (2018 No 40).

@@ -18,6 +18,8 @@
 
   - **(c)** for any designated character school, state the constitution of the school’s board.
 
+- **(3A)** The notice establishing a designated character school that is not a Kura Kaupapa Māori may also name a body that has a special affiliation with the school or has responsibility for the different character of the school.
+
 - **(4)** The Minister may from time to time, after consultation with the board of a designated character school, by notice in the *Gazette*,—
 
   - **(a)** for a Kura Kaupapa Māori,—
@@ -26,10 +28,19 @@
 
     - **(ii)** amend the summary of special characteristics of the school:
 
-  - **(b)** for any other type of designated character school, amend the description of the different character of the school:
+  - **(b)** for any other type of designated character school,—
+
+    - **(i)** amend the description of the different character of the school:
+
+    - **(ii)** name a body that has a special affiliation with the school or has responsibility for the different character of the school:
 
   - **(c)** for any designated character school, amend the statement of the constitution of the board.
+
+- **(5)** The Minister must consult any body named under subsection (3A) or (4)﻿(b)﻿(ii) before amending the description of the school’s different character.
 
 ## History
 
 - Section 156AA: inserted, on 19 May 2017, by section 115 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 156AA(3A): inserted, on 24 October 2018, by section 10(1) of the Education Amendment Act 2018 (2018 No 40).
+- Section 156AA(4)﻿(b): replaced, on 24 October 2018, by section 10(2) of the Education Amendment Act 2018 (2018 No 40).
+- Section 156AA(5): inserted, on 24 October 2018, by section 10(3) of the Education Amendment Act 2018 (2018 No 40).
