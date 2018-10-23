@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2018 (2018 No 40): section 24
+
 Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16):
 Part 1
 
@@ -107,8 +109,6 @@ Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 201
 Part 1, section 172
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57
-
-Education Amendment Act 2013 (2013 No 34): section 46
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 
