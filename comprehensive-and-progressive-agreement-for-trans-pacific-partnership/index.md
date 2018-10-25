@@ -1,4 +1,4 @@
-# Trans-Pacific Partnership Agreement Amendment Act 2016
+# Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 
 - Act 2016 No 90
 
@@ -44,6 +44,13 @@
 - [Section 35: Section 198 amended (Criminal liability for making, dealing with, using, or copying illicit recordings)](sections/0035-section-198-amended-criminal-liability-for-making-dealing-with-using-o.md)
 - [Section 36: Section 199 amended (Order for delivery up in criminal proceedings)](sections/0036-section-199-amended-order-for-delivery-up-in-criminal-proceedings.md)
 - [Section 37: New section 201A inserted (Evidence in proceedings)](sections/0037-new-section-201a-inserted-evidence-in-proceedings.md)
+- [Section 37A: Section 226 amended (Definitions of TPM terms)](sections/0037a-section-226-amended-definitions-of-tpm-terms.md)
+- [Section 37B: Section 226D amended (When rights of issuer of TPM work do not apply)](sections/0037b-section-226d-amended-when-rights-of-issuer-of-tpm-work-do-not-apply.md)
+- [Section 37C: Section 226E amended (User’s options if prevented from exercising permitted act by TPM)](sections/0037c-section-226e-amended-users-options-if-prevented-from-exercising-permit.md)
+- [Section 37D: Section 226F replaced (Meaning of copyright management information)](sections/0037d-section-226f-replaced-meaning-of-copyright-management-information.md)
+- [Section 37E: Section 226G amended (Interference with CMI prohibited)](sections/0037e-section-226g-amended-interference-with-cmi-prohibited.md)
+- [Section 37F: Section 226H amended (Commercial dealing in work subject to CMI interference)](sections/0037f-section-226h-amended-commercial-dealing-in-work-subject-to-cmi-interfe.md)
+- [Section 37G: Section 226I amended (Contravention of section 226G or 226H)](sections/0037g-section-226i-amended-contravention-of-section-226g-or-226h.md)
 - [Section 38: Section 226 replaced (Definitions of TPM terms)](sections/0038-section-226-replaced-definitions-of-tpm-terms.md)
 - [Section 39: Section 226A replaced (Prohibited conduct in relation to technological protection measure)](sections/0039-section-226a-replaced-prohibited-conduct-in-relation-to-technological.md)
 - [Section 40: Section 226B amended (Rights of issuer of TPM work)](sections/0040-section-226b-amended-rights-of-issuer-of-tpm-work.md)
@@ -54,10 +61,12 @@
 
 ### Part 2: Amendments to Customs and Excise Act 1996
 
-- [Section 45: Principal Act](sections/0045-principal-act.md)
-- [Section 46: Section 119 amended (Application for Customs ruling)](sections/0046-section-119-amended-application-for-customs-ruling.md)
-- [Section 47: Section 120 amended (Making of Customs ruling)](sections/0047-section-120-amended-making-of-customs-ruling.md)
-- [Section 48: Section 122 amended (Effect of Customs ruling)](sections/0048-section-122-amended-effect-of-customs-ruling.md)
+> Part 2: repealed, on 26 October 2018, by section 10 of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+- [Section 45: Principal Act](sections/0045-principal-act.md) *(repealed)*
+- [Section 46: Section 119 amended (Application for Customs ruling)](sections/0046-section-119-amended-application-for-customs-ruling.md) *(repealed)*
+- [Section 47: Section 120 amended (Making of Customs ruling)](sections/0047-section-120-amended-making-of-customs-ruling.md) *(repealed)*
+- [Section 48: Section 122 amended (Effect of Customs ruling)](sections/0048-section-122-amended-effect-of-customs-ruling.md) *(repealed)*
 
 ### Part 3: Amendments to Dairy Industry Restructuring Act 2001
 
@@ -90,6 +99,7 @@
 - [Section 66: Principal Act](sections/0066-principal-act.md)
 - [Section 67: New section 8A inserted (Transitional, savings, and related provisions)](sections/0067-new-section-8a-inserted-transitional-savings-and-related-provisions.md) *(repealed)*
 - [Section 68: Section 13 amended (What are overseas investments in significant business assets)](sections/0068-section-13-amended-what-are-overseas-investments-in-significant-busine.md)
+- [Section 68A: Section 61 amended (Regulations)](sections/0068a-section-61-amended-regulations.md)
 - [Section 69: New section 61A inserted (Regulations regarding alternative monetary thresholds for overseas investments in significant business assets)](sections/0069-new-section-61a-inserted-regulations-regarding-alternative-monetary-th.md)
 - [Section 70: Schedule 1AA amended](sections/0070-schedule-1aa-amended.md)
 
@@ -142,7 +152,7 @@
 ### Part 11: Amendments to Wine Regulations 2006
 
 - [Section 105: Principal regulations](sections/0105-principal-regulations.md)
-- [Section 106: New regulation 8A inserted (Labelling of grape ice wine for export following entry into force of Trans-Pacific Partnership Agreement)](sections/0106-new-regulation-8a-inserted-labelling-of-grape-ice-wine-for-export-foll.md)
+- [Section 106: New regulation 8A inserted (Labelling of grape ice wine for export)](sections/0106-new-regulation-8a-inserted-labelling-of-grape-ice-wine-for-export.md)
 - [Section 107: Regulation 18 amended (Offences)](sections/0107-regulation-18-amended-offences.md)
 
 ### Schedules

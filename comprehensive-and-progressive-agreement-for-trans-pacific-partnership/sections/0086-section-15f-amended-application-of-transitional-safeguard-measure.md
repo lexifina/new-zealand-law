@@ -24,4 +24,8 @@
 
 - **(8)** After section 15F(6), insert:
 
-  - **(7)** If the Minister applies an emergency action measure under this section, the chief executive must, in respect of each year or part of a year that the measure remains in force, provide a report to the affected TPP party on the action.
+  - **(7)** If the Minister applies an emergency action measure under this section, the chief executive must, in respect of each year or part of a year that the measure remains in force, provide a report to the affected CPTPP or TPP party, as the case may be, on the action.
+
+## History
+
+- Section 86(8): amended, on 26 October 2018, by section 20 of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).

@@ -30,7 +30,7 @@ Clauses 17 to 19 are subject to Part 2 of this schedule.
 
 - **(9)** In Schedule 1, after clause 43, insert:
 
-### 2: Provisions relating to Trans-Pacific Partnership Agreement Amendment Act 2016
+### 2: Provisions relating to Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 
 ### 1: Copyright
 
@@ -40,7 +40,7 @@ In this subpart, unless the context otherwise requires,—
 
 **commencement** means the date on which the TPP copyright duration provisions come into force
 
-**TPP copyright duration provisions** means the provisions of Part 1 of the Trans-Pacific Partnership Agreement Amendment Act 2016.
+**TPP copyright duration provisions** means the provisions of Part 1 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
 
 ## 45: Duration of copyright in works generally
 
@@ -118,17 +118,17 @@ The duration of copyright in a work referred to in clause 45(4) is determined in
 
 In this subpart, unless the context otherwise requires,—
 
-**commencement** means the date on which the TPP performers’ rights provisions come into force
+**commencement** means the date on which the WIPO performers’ rights provisions come into force
 
 **performer’s rights** means the rights of a performer conferred by Part 9 of this Act
 
-**TPP performers’ rights provisions** means the provisions of Part 1 of the Trans-Pacific Partnership Agreement Amendment Act 2016.
+**WIPO performers’ rights provisions** means the provisions of Part 1 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
 
 ### Application
 
 ## 48: Application
 
-- **(1)** If a performance is given on or after commencement, Part 9 (as amended by the TPP performers’ rights provisions) applies to any act done on or after commencement in relation to that performance.
+- **(1)** If a performance is given on or after commencement, Part 9 (as amended by the WIPO performers’ rights provisions) applies to any act done on or after commencement in relation to that performance.
 
 - **(2)** If a performance is given before commencement, Part 9 (as in force immediately before commencement) continues to apply to any act done on or after commencement in relation to that performance.
 
@@ -140,17 +140,17 @@ In this subpart, unless the context otherwise requires,—
 
 ## 49: Duration of performers’ rights generally
 
-- **(1)** If a performer’s rights exist immediately before commencement, the duration of the rights is determined in accordance with section 193 of this Act (as amended by the TPP performers’ rights provisions).
+- **(1)** If a performer’s rights exist immediately before commencement, the duration of the rights is determined in accordance with section 193 of this Act (as amended by the WIPO performers’ rights provisions).
 
-- **(2)** If a performer’s rights come into existence on or after commencement, the duration of the rights is determined in accordance with section 193 of this Act (as amended by the TPP performers’ rights provisions).
+- **(2)** If a performer’s rights come into existence on or after commencement, the duration of the rights is determined in accordance with section 193 of this Act (as amended by the WIPO performers’ rights provisions).
 
-- **(3)** If a performer’s rights have expired before commencement, the TPP performers’ rights provisions do not apply to revive the rights.
+- **(3)** If a performer’s rights have expired before commencement, the WIPO performers’ rights provisions do not apply to revive the rights.
 
 - **(4)** Despite subclause (1), the duration of a performer’s rights is determined in accordance with clause 50 if—
 
   - **(a)** the performer’s rights exist immediately before commencement; and
 
-  - **(b)** the performer’s rights would, but for the TPP performers’ rights provisions, have expired within 8 years after commencement; and
+  - **(b)** the performer’s rights would, but for the WIPO performers’ rights provisions, have expired within 8 years after commencement; and
 
   - **(c)** the duration of the performer’s rights would, immediately before commencement, have been determined in accordance with section 193 (as in force immediately before commencement).
 
@@ -158,4 +158,17 @@ In this subpart, unless the context otherwise requires,—
 
 - **(1)** If the conditions of clause 49(4) are satisfied in relation to a performer’s rights, this clause determines the duration of the rights.
 
-- **(2)** The duration of the rights is determined in accordance with section 193 (as amended by the TPP performers’ rights provisions) except that each reference to 70 years in that section must be read as a reference to 60 years.
+- **(2)** The duration of the rights is determined in accordance with section 193 (as amended by the WIPO performers’ rights provisions) except that each reference to 70 years in that section must be read as a reference to 60 years.
+
+## History
+
+- Section 44(9): amended, on 26 October 2018, by section 9(1) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by section 9(2) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by section 9(3) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by section 9(4) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by section 9(5) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by section 9(6) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by section 9(7) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by section 9(8) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by section 9(9) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by section 9(10) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).

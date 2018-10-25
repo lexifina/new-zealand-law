@@ -1,10 +1,10 @@
-# Trans-Pacific Partnership Agreement Amendment Act 2016: reprint notes
+# Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018: reprint notes
 
 ### Reprints notes
 
 ### 1: General
 
-This is a reprint of the Trans-Pacific Partnership Agreement Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -18,5 +18,7 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018
 
 Overseas Investment Amendment Act 2018 (2018 No 25): section 51

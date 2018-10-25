@@ -6,7 +6,7 @@
 
 *Made under s 5A*
 
-### 1: Provisions relating to Trans-Pacific Partnership Agreement Amendment Act 2016
+### 1: Provisions relating to Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 
 ## 1: Applying Article 2.30.2 of Trans-Pacific Partnership Agreement
 
@@ -15,3 +15,5 @@
 - **(2)** Export licences in respect of the rights are to be allocated for the part of the quota year (despite clause 6 of Schedule 5B).
 
 - **(3)** In this Act, references to an allocation period are to be read, in the case of those export licences, as references to the part of the quota year.
+
+> Schedule 2: amended, on 26 October 2018, by section 25 of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
