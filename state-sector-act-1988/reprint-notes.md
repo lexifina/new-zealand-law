@@ -23,6 +23,9 @@ Education Amendment Act 2018 (2018 No 40): section 24
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12(1)
 
+State Sector and Crown Entities Reform Act 2018 (2018 No 31):
+Part 2
+
 State Sector (Ministry of Housing and Urban Development) Order 2018
 
 State Sector (Oranga Tamariki—Ministry for Children) Order 2017

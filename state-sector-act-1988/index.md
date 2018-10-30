@@ -8,6 +8,7 @@
 - [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Status of examples](sections/0002a-status-of-examples.md)
+- [Section 2B: Transitional, savings, and related provisions](sections/0002b-transitional-savings-and-related-provisions.md)
 
 ### Part 1: State Services Commissioner
 
@@ -28,8 +29,12 @@
 - [Section 7: Powers of Commissioner](sections/0007-powers-of-commissioner.md)
 - [Section 8: Power of Commissioner to conduct inspections and investigations](sections/0008-power-of-commissioner-to-conduct-inspections-and-investigations.md)
 - [Section 9: Power to obtain information](sections/0009-power-to-obtain-information.md)
+- [Section 9A: Application of Inquiries Act 2013](sections/0009a-application-of-inquiries-act-2013.md)
+- [Section 9B: Commissioner’s certificate under section 9A(1)](sections/0009b-commissioners-certificate-under-section-9a-1.md)
+- [Section 9C: Information privacy principles 6 and 7 do not apply during inquiry or investigation in accordance with section 9A](sections/0009c-information-privacy-principles-6-and-7-do-not-apply-during-inquiry-or.md)
+- [Section 9D: Immunities and privileges of participants in inquiry or investigation in accordance with section 9A](sections/0009d-immunities-and-privileges-of-participants-in-inquiry-or-investigation.md)
 - [Section 10: Power to enter premises](sections/0010-power-to-enter-premises.md)
-- [Section 11: Exercise of functions and powers in respect of other State services](sections/0011-exercise-of-functions-and-powers-in-respect-of-other-state-services.md)
+- [Section 11: Functions and powers can be exercised in relation to other State services](sections/0011-functions-and-powers-can-be-exercised-in-relation-to-other-state-servi.md)
 - [Section 12: Deputy State Services Commissioner](sections/0012-deputy-state-services-commissioner.md)
 - [Section 13: Term of office](sections/0013-term-of-office.md)
 - [Section 14: Acting Commissioner or acting Deputy Commissioner](sections/0014-acting-commissioner-or-acting-deputy-commissioner.md)
@@ -43,8 +48,8 @@
 - [Section 22: Remuneration of advisory committees](sections/0022-remuneration-of-advisory-committees.md)
 - [Section 23: Delegation of functions or powers](sections/0023-delegation-of-functions-or-powers.md)
 - [Section 24: Revocation of delegations](sections/0024-revocation-of-delegations.md)
-- [Section 25: Power to summon witnesses](sections/0025-power-to-summon-witnesses.md)
-- [Section 26: Fees and expenses in connection with investigation or inquiry](sections/0026-fees-and-expenses-in-connection-with-investigation-or-inquiry.md)
+- [Section 25: Power to summon witnesses](sections/0025-power-to-summon-witnesses.md) *(repealed)*
+- [Section 26: Fees and expenses in connection with investigation or inquiry](sections/0026-fees-and-expenses-in-connection-with-investigation-or-inquiry.md) *(repealed)*
 
 ### Part 2: The Public Service
 
@@ -122,8 +127,8 @@
 - [Section 56: General principles](sections/0056-general-principles.md)
 - [Section 57: Commissioner may set minimum standards of integrity and conduct](sections/0057-commissioner-may-set-minimum-standards-of-integrity-and-conduct.md)
 - [Section 57A: Agencies must comply with minimum standards except in particular circumstances](sections/0057a-agencies-must-comply-with-minimum-standards-except-in-particular-circu.md)
-- [Section 57B: Breaches of minimum standards](sections/0057b-breaches-of-minimum-standards.md)
-- [Section 57C: Commissioner's powers when setting and enforcing minimum standards](sections/0057c-commissioner-s-powers-when-setting-and-enforcing-minimum-standards.md)
+- [Section 57B: Breaches of minimum standards](sections/0057b-breaches-of-minimum-standards.md) *(repealed)*
+- [Section 57C: Commissioner's powers when setting and enforcing minimum standards](sections/0057c-commissioner-s-powers-when-setting-and-enforcing-minimum-standards.md) *(repealed)*
 - [Section 58: Equal employment opportunities](sections/0058-equal-employment-opportunities.md)
 - [Section 59: Employees of departments](sections/0059-employees-of-departments.md)
 - [Section 60: Appointments on merit](sections/0060-appointments-on-merit.md)
@@ -256,6 +261,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Departments of the Public Service](schedules/0001-departments-of-the-public-service.md)
 - [Schedule 1A: Departmental agencies and their host departments](schedules/0001a-departmental-agencies-and-their-host-departments.md)
 - [Schedule 2: State enterprises](schedules/0002-state-enterprises.md) *(repealed)*

@@ -2,6 +2,12 @@
 
 - **(1)** The Commissioner may from time to time, either generally or particularly, delegate to any person or persons any of the functions or powers of the Commissioner under this Act or any other Act, including functions or powers delegated to the Commissioner under any Act.
 
+- **(1A)** The power conferred by subsection (1) includes (without limitation) power to delegate to any person, either generally or particularly,—
+
+  - **(a)** the conduct of any investigation or inquiry that the Commissioner is required or empowered to conduct under this Act or any other Act:
+
+  - **(b)** all or any of the functions and powers that the Commissioner has under this Act or that other Act in relation to the investigation or inquiry.
+
 - **(2)** Every delegation under this section shall be in writing.
 
 - **(3)** No delegation under this section shall include—
@@ -29,6 +35,7 @@
 ## History
 
 - Section 23: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 23(1A): inserted, on 31 October 2018, by section 12 of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Section 23(3)﻿(c): amended, on 18 July 2013, by section 16 of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 23(3)﻿(d): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 23(3)﻿(e): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

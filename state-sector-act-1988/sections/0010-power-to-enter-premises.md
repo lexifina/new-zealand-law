@@ -20,6 +20,8 @@
 
   - **(a)** entry shall be made only by the Commissioner or by a person specifically or generally authorised in writing by the Commissioner:
 
+  - **(aa)** entry shall be made only if the Commissioner has first obtained the agreement of the Minister:
+
   - **(b)** reasonable notice of the intention to enter shall be given:
 
   - **(c)** entry shall be made at reasonable times:
@@ -29,6 +31,8 @@
     - **(i)** evidence of that person's identity; and
 
     - **(ii)** either evidence that that person is the Commissioner or that person's written authorisation under subsection (1):
+
+    - **(iii)** evidence of the agreement referred to in paragraph (aa):
 
   - **(e)** the person entering shall, on first entering the premises, and, if requested, at any subsequent time, produce to a representative of the department the evidence referred to in paragraph (d).
 
@@ -53,3 +57,5 @@
 ## History
 
 - Section 10: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 10(3)﻿(aa): inserted, on 31 October 2018, by section 10(1) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 10(3)﻿(d)﻿(iii): inserted, on 31 October 2018, by section 10(2) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
