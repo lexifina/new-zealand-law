@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State Sector and Crown Entities Reform Act 2018 (2018 No 31):
+Part 1
+
 Families Commission Act Repeal Act 2018 (2018 No 10): section 11
 
 Education (Update) Amendment Act 2017 (2017 No 20): section 161(2)
