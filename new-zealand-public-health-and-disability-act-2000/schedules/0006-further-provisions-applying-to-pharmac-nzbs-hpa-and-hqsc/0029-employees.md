@@ -12,12 +12,12 @@
 
   - **(b)** revoke any order made under paragraph (a) in order to end an exemption from that requirement for the organisations or organisation concerned.
 
-- **(5)** This clause applies despite section 117 of the Crown Entities Act 2004.
+- **(5)** This clause applies despite section 117(2) to (3) of the Crown Entities Act 2004, but section 117(1) of that Act applies to a chief executive of an organisation.
 
 - **(6)** Despite section 116(2) of the Crown Entities Act 2004, the Governor-General may not make an Order in Council under section 116(1) of that Act in relation to an organisation.
 
 ## History
 
 - Schedule 6 clause 29(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 6 clause 29(5): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 6 clause 29(5): replaced, on 31 October 2018, by section 19 of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Schedule 6 clause 29(6): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

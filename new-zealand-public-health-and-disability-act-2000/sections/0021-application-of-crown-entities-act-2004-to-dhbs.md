@@ -20,7 +20,7 @@
 
   - **(g)** section 100 (acquisition of shares or other interests):
 
-  - **(h)** sections 116 and 117 (employment of employees and chief executives):
+  - **(h)** sections 116 and 117(2) to (3) (employment of employees and chief executives):
 
   - **(i)** sections 120 to 126 (immunities, indemnities, and insurance):
 
@@ -33,4 +33,5 @@
 ## History
 
 - Section 21: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 21(3)﻿(h): replaced, on 31 October 2018, by section 19 of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Section 21(3)﻿(k): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).

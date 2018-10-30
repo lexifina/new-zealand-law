@@ -12,11 +12,11 @@
 
 - **(4)** In respect of any DHB, matters relating to decisions on individual employees (for example, relating to the appointment, promotion, demotion, transfer, personal grievances, disciplining, or cessation of employment, of an employee) are the independent responsibility of the individual for the time being acting as chief executive of that DHB, without any interference from the board of the DHB or from committees of the board (or from members of the board or of committees of the board).
 
-- **(5)** This clause applies despite sections 25 and 117 of the Crown Entities Act 2004.
+- **(5)** This clause applies despite sections 25 and 117(2) to (3) of the Crown Entities Act 2004, but section 117(1) of that Act applies to a chief executive of a DHB.
 
 - **(6)** Despite section 116(2) of the Crown Entities Act 2004, the Governor-General may not make an Order in Council under section 116(1) of that Act in relation to a DHB.
 
 ## History
 
-- Schedule 3 clause 44(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 3 clause 44(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 44(5): replaced, on 31 October 2018, by section 19 of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Schedule 3 clause 44(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
