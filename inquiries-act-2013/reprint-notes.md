@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State Sector and Crown Entities Reform Act 2018 (2018 No 31): section 19
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197

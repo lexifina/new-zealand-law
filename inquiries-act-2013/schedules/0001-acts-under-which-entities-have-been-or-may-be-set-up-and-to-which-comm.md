@@ -48,7 +48,6 @@
 | Social Security Act 1964 |  | s 12M |
 | Soil Conservation and Rivers Control Act 1941 |  | s 33A |
 | Soil Conservation and Rivers Control Amendment Act 1946 |  | s 9 |
-| State Sector Act 1988 |  | ss 25, 26 |
 | Taupiri Drainage and River District Act 1929 |  | ss 3, 11 |
 | Taxation Review Authorities Act 1994 |  | s 15 |
 | Temporary Safeguard Authority Act 1987 |  | s 4 |
@@ -56,6 +55,8 @@
 | Treaty of Waitangi Act 1975 |  | cl 8 of Schedule 2 |
 | Veterinarians Act 2005 |  | s 48 |
 | War Pensions Act 1954 |  | s 13 |
+
+> Schedule 1: amended, on 31 October 2018, by section 19 of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 
 > Schedule 1: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
