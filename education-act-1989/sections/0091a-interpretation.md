@@ -2,7 +2,7 @@
 
 - **(1)** In this Part, unless the context otherwise requires,—
 
-  **application period** means the period commencing on the commencement of the Education Amendment Act 1992, and ending with 31 December 2018 (as from time to time extended under section 91M(1))
+  **application period** means the period commencing on the commencement of the Education Amendment Act 1992, and ending with 31 December 2021 (as from time to time extended under section 91M(1))
 
   **board** means a board of trustees constituted under Part 9; and, in relation to a school, means the school's board
 
@@ -37,7 +37,7 @@
 ## History
 
 - Section 91A: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
-- Section 91A(1) *application period*: the application period is extended to 31 December 2018, on 1 November 2015, by clause 3 of the Education (Extension of Application Period) Order 2015 (LI 2015/191).
+- Section 91A(1) *application period*: the application period is extended to 31 December 2021, on 1 November 2018, by clause 3 of the Education (Extension of Application Period) Order 2018 (LI 2018/128).
 - Section 91A(1) *employment-based trainee teacher*: inserted, on 29 October 2016, by section 16(1) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(1) *employment-based trainee teaching position*: inserted, on 29 October 2016, by section 16(1) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(1) *initial teacher education programme*: inserted, on 29 October 2016, by section 16(1) of the Education Legislation Act 2016 (2016 No 72).

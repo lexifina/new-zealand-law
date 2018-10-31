@@ -23,6 +23,8 @@ Education Amendment Act 2018
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018
 
+Education (Extension of Application Period) Order 2018 (LI 2018/128): clause 3
+
 Education (Tertiary Education and Other Matters) Amendment Act 2018
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
@@ -39,8 +41,6 @@ District Court Act 2016 (2016 No 49): section 261
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): section 7
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
-
-Education (Extension of Application Period) Order 2015 (LI 2015/191): clause 3
 
 Education (Specified Institutions) Order 2015
 
