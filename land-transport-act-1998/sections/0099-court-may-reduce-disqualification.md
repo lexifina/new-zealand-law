@@ -48,7 +48,7 @@
 
   - **(c)** any report of a person conducting such an approved programme on the conduct of the applicant, and on the applicant's awareness of the responsibilities of drivers and suitability to hold or obtain a driver licence; and
 
-  - **(d)** any report which relates to the medical condition of the applicant and which is from a medical practitioner attached to an assessment centre attended by the person other than under an order made under section 65.
+  - **(d)** any report which relates to the medical condition of the applicant and which is from a health practitioner attached to an assessment centre attended by the person other than under an order made under section 65.
 
 - **(4)** If an application under this section is refused,—
 
@@ -74,6 +74,7 @@
 - Section 99(3)﻿(a): substituted, on 16 January 2006, by section 53(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(3)﻿(b): amended, on 16 January 2006, by section 53(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(3)﻿(c): amended, on 16 January 2006, by section 53(6) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)﻿(d): amended, on 7 November 2018, by section 17 of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 99(3)﻿(d): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 99(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 99(5): amended, on 16 January 2006, by section 53(7) of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -2,7 +2,7 @@
 
 - **(1)** Except as provided in section 79, production of a certificate to which this section applies in proceedings for an offence against this Part is sufficient evidence, in the absence of proof to the contrary, of such of the matters as are stated in the certificate and of the sufficiency of the authority and qualifications of the person by whom the certificate is made and, in the case of a certificate referred to in subsection (5), of the person who carried out the analysis.
 
-- **(2)** This section applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying that—
+- **(2)** This section applies to a certificate purporting to be signed by a health practitioner or medical officer and certifying that—
 
   - **(a)** a specimen of venous blood was taken by the practitioner or medical officer in accordance with the blood specimen collecting procedure specified in the certificate from a person named in the certificate; and
 
@@ -18,13 +18,13 @@
 
   - **(e)** the practitioner or medical officer handed each such container to an enforcement officer named in the certificate.
 
-- **(3)** This section also applies to a certificate purporting to be signed by a medical practitioner and certifying that—
+- **(3)** This section also applies to a certificate purporting to be signed by a health practitioner and certifying that—
 
-  - **(a)** the person named in the certificate was in a hospital or doctor's surgery; and
+  - **(a)** the person named in the certificate was in a hospital or medical centre; and
 
-  - **(b)** the practitioner, being a medical practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other medical practitioner or any medical officer from the person under section 73; and
+  - **(b)** the practitioner, being a health practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other health practitioner or any medical officer from the person under section 73; and
 
-  - **(c)** the practitioner has reasonable grounds to suspect that the person is in the hospital or doctor’s surgery as a result of—
+  - **(c)** the practitioner has reasonable grounds to suspect that the person is in the hospital or medical centre as a result of—
 
     - **(i)** an accident or incident involving a motor vehicle:
 
@@ -38,7 +38,7 @@
 
     - **(ii)** if the person was unconscious when the specimen was taken, notified the person in writing as soon as practicable that the blood specimen was taken under section 73 for evidential purposes.
 
-- **(4)** This section also applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying—
+- **(4)** This section also applies to a certificate purporting to be signed by a health practitioner or medical officer and certifying—
 
   - **(a)** all the matters referred to in paragraphs (a) to (d) of subsection (2); and
 
@@ -61,9 +61,15 @@
 ## History
 
 - Section 75(2): substituted, on 5 November 2011, by section 36(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 75(2): amended, on 7 November 2018, by section 14(1) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 75(3): amended, on 7 November 2018, by section 14(2)﻿(a) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(3)﻿(a): amended, on 7 November 2018, by section 14(2)﻿(b) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 75(3)﻿(b): amended, on 7 November 2018, by section 14(2)﻿(a) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(3)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(3)﻿(c): substituted, on 5 November 2011, by section 36(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 75(3)﻿(c): amended, on 7 November 2018, by section 14(2)﻿(b) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 75(4): amended, on 7 November 2018, by section 14(3) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(4)﻿(b): amended, on 5 November 2011, by section 36(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(4)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

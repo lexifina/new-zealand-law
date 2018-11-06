@@ -4,9 +4,9 @@
 
   - **(a)** fails or refuses to permit a blood specimen to be taken after having been required to do so under section 72 by an enforcement officer; or
 
-  - **(b)** fails or refuses to permit a blood specimen to be taken without delay after having been requested to do so under section 72 by a medical practitioner or medical officer; or
+  - **(b)** fails or refuses to permit a blood specimen to be taken without delay after having been requested to do so under section 72 by a health practitioner or medical officer; or
 
-  - **(c)** is a person from whom a medical practitioner or medical officer may take a blood specimen under section 73 and refuses or fails to permit such a person to take a blood specimen; or
+  - **(c)** is a person from whom a health practitioner or medical officer may take a blood specimen under section 73 and refuses or fails to permit such a person to take a blood specimen; or
 
   - **(d)** fails or refuses to undergo a compulsory impairment test under section 71A.
 
@@ -49,7 +49,9 @@
 ## History
 
 - Section 60 heading: amended, on 1 November 2009, by section 10(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 60(1)﻿(b): amended, on 7 November 2018, by section 7(1) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 60(1)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 60(1)﻿(c): amended, on 7 November 2018, by section 7(2) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 60(1)﻿(c): amended, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(1)﻿(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 60(1)﻿(d): added, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).

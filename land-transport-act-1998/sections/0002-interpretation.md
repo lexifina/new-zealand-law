@@ -118,8 +118,6 @@
 
   **design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
 
-  **doctor's surgery** means a medical practitioner's surgery or any other place where a medical examination or medical care or treatment is carried out or given
-
   **drink** means alcoholic drink
 
   **driver**, in relation to a vehicle, includes the rider of the motorcycle or moped or bicycle; and **drive** has a corresponding meaning
@@ -308,17 +306,13 @@
 
   **mass**, in relation to a vehicle, means the quantity of material contained in or on that vehicle that, when subjected to acceleration due to gravity, will exert downwards on a level surface a force that can be measured as the weight of the vehicle
 
-  **medical expenses** means the expenses incurred by a medical practitioner or medical officer in taking a blood specimen
+  **medical centre** means any place where a medical examination or medical care or treatment is carried out or given
+
+  **medical expenses** means the expenses incurred by a health practitioner or medical officer in taking a blood specimen
 
   **medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
 
-  **medical officer** means—
-
-  - **(a)** a person acting in a hospital and who, in the normal course of the person's duties, takes blood specimens; or
-
-  - **(b)** a nurse; or
-
-  - **(c)** a medical laboratory technologist
+  **medical officer** means a person acting in a hospital and who, in the normal course of the person's duties, takes blood specimens
 
   **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -407,8 +401,6 @@
   **offence against this Act** includes an offence against or prescribed by the regulations
 
   **operate**, in relation to a vehicle, means to drive or use the vehicle on a road, or to cause or permit the vehicle to be on a road or to be driven on a road, whether or not the person is present with the vehicle; and **operator** has a corresponding meaning
-
-  **optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry
 
   **organised criminal activity** means an activity that—
 
@@ -956,7 +948,7 @@
 - Section 2(1) *cumulative work day*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work period*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) *doctor's surgery*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *doctor’s surgery*: repealed, on 7 November 2018, by section 4(1) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *driver licence stop order*: inserted, on 1 November 2013, by section 4 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 2(1) *enforcement authority*: substituted, on 28 June 2006, by section 4(1) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *enforcement authority*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -1005,10 +997,12 @@
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *logbook*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *logbook*: amended, on 1 October 2007, by section 4(8) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *medical centre*: inserted, on 7 November 2018, by section 4(2) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *medical expenses*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *medical expenses*: amended, on 7 November 2018, by section 4(3) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *medical laboratory technologist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *medical laboratory technologist*: amended, on 1 August 2011, by clause 8(2) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
-- Section 2(1) *medical officer*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *medical officer*: replaced, on 7 November 2018, by section 4(4) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *member*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *member*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
@@ -1029,7 +1023,7 @@
 - Section 2(1) *national land transport strategy* or *strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *non-serviced area*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *optometrist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *optometrist*: repealed, on 7 November 2018, by section 4(5) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *organised criminal activity*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *outputs*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *over-dimension offence*: inserted, on 11 August 2017, by section 46(7) of the Land Transport Amendment Act 2017 (2017 No 34).

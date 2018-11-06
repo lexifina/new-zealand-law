@@ -6,7 +6,7 @@
 
 - **(3)** In the case of a blood specimen taken under section 72, an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure.
 
-- **(4)** In the case of a blood specimen taken under section 73, the medical practitioner or medical officer by whom the specimen was taken must,—
+- **(4)** In the case of a blood specimen taken under section 73, the health practitioner or medical officer by whom the specimen was taken must,—
 
   - **(a)** within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure; and
 
@@ -51,6 +51,7 @@
 - Section 74(1): substituted, on 5 November 2011, by section 35(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(2): repealed, on 5 November 2011, by section 35(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(3): amended, on 5 November 2011, by section 35(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(4): amended, on 7 November 2018, by section 13 of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 74(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 74(4)﻿(a): amended, on 5 November 2011, by section 35(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4)﻿(b): amended, on 5 November 2011, by section 35(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

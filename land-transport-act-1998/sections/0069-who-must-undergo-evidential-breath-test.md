@@ -50,7 +50,7 @@
 
 - **(6)** An enforcement officer may arrest without warrant a person who contravenes subsection (5).
 
-- **(7)** An enforcement officer may not require a person who is in a hospital or doctor's surgery as a result of an accident involving a motor vehicle to undergo an evidential breath test.
+- **(7)** An enforcement officer may not require a person who is in a hospital or medical centre as a result of an accident involving a motor vehicle to undergo an evidential breath test.
 
 ## History
 
@@ -61,3 +61,4 @@
 - Section 69(1)﻿(ab): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 69(1)﻿(b): repealed, on 7 August 2011, by section 32(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 69(4A): inserted, on 1 December 2014, by section 9 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 69(7): amended, on 7 November 2018, by section 10 of the Land Transport Amendment Act 2016 (2016 No 77).

@@ -1,6 +1,6 @@
 # Section 64: Defences
 
-- **(1)** It is a defence to proceedings for an offence against section 60 (which relates to failing or refusing to supply a blood specimen) if the court is satisfied, on the evidence of a medical practitioner, that the taking of a blood specimen from the defendant would have been prejudicial to the defendant's health.
+- **(1)** It is a defence to proceedings for an offence against section 60 (which relates to failing or refusing to supply a blood specimen) if the court is satisfied, on the evidence of a health practitioner, that the taking of a blood specimen from the defendant would have been prejudicial to the defendant's health.
 
 - **(1AA)** Subsection (1) is subject to section 60(3B) and (3C).
 
@@ -60,6 +60,7 @@
 
 ## History
 
+- Section 64(1): amended, on 7 November 2018, by section 8 of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 64(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 64(1AA): inserted, on 1 December 2014, by section 7 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(1A): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).

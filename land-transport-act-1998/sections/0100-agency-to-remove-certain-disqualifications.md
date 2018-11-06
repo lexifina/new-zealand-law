@@ -4,7 +4,7 @@
 
   - **(a)** the applicant is a fit person to hold a driver licence, having regard to—
 
-    - **(i)** a report which is from a medical practitioner attached to an assessment centre and which is made available to the Agency by the applicant or the assessment centre; and
+    - **(i)** a report which is from a health practitioner attached to an assessment centre and which is made available to the Agency by the applicant or the assessment centre; and
 
     - **(ii)** any other evidence submitted by the applicant or otherwise available to the Agency relating to the medical condition of the applicant.
 
@@ -20,6 +20,7 @@
 
 - Section 100 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 100(1)﻿(a)﻿(i): amended, on 7 November 2018, by section 18 of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 100(1)﻿(a)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(1)﻿(a)﻿(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 - Section 100(1)﻿(a)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
