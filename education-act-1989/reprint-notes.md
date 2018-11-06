@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (National Education and Learning Priorities) Amendment Act 2018
+
 Education Amendment Act 2018
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018
