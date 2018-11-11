@@ -28,8 +28,9 @@
 
 - **(6)** If the Commissioner becomes aware of a base carrying capacity to which section 23E(a)﻿(i) applies or receives a notice referred to in subsection (5) in relation to the base carrying capacity of a pastoral lease, the Commissioner must as soon as practicable advise the Registrar-General of Land of the base carrying capacity of the pastoral lease.
 
-- **(7)** If the Registrar-General of Land receives advice under subsection (6), the Registrar-General of Land must, on any relevant computer register, note a memorial that specifies the base carrying capacity of the pastoral lease.
+- **(7)** If the Registrar-General of Land receives advice under subsection (6), the Registrar-General of Land must, on any relevant record of title, note a memorial that specifies the base carrying capacity of the pastoral lease.
 
 ## History
 
 - Section 23I: inserted, on 6 July 2012, by section 6 of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 23I(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
