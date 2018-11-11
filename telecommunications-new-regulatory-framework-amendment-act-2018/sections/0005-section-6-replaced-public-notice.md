@@ -1,0 +1,21 @@
+# Section 5: Section 6 replaced (Public notice)
+
+Replace section 6 with:
+
+## 6: Public notice
+
+- **(1)** If, under this Act, the Commission is required to give public notice of a matter, the Commission must—
+
+  - **(a)** notify the matter in the *Gazette*; and
+
+  - **(b)** at all reasonable times, ensure that the full text of the matter is available on an Internet site maintained by or on behalf of the Commission.
+
+- **(2)** A notification of a matter for the purpose of subsection (1)﻿(a) must include—
+
+  - **(a)** the text of the matter; or
+
+  - **(b)** a summary of the text and a description of where the full text may be viewed on the Internet (for example, an Internet link).
+
+- **(3)** If a provision of this Act refers to the date on which public notice of a matter is given, the relevant date is the date of its notification in the *Gazette*.
+
+- **(4)** Despite subsections (1) and (2), nothing in this Act requires the Commission to include in a public notice any information that would, in the opinion of the Commission, be likely to unreasonably prejudice the commercial position of the person who supplied, or who is the subject of, the information.
