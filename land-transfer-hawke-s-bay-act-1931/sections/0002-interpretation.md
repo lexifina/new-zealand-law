@@ -14,7 +14,7 @@ In this Act, if not inconsistent with the context,—
 
 **old register** means the register for the district in existence immediately prior to 3 February 1931, and includes the provisional register
 
-**Registrar** means the Registrar-General
+**Registrar** means the Registrar-General of Land
 
 The expressions **transfer**, **mortgage**, and **lease** mean respectively memorandum of transfer, memorandum of mortgage, and memorandum of lease
 
@@ -25,3 +25,4 @@ The expressions **transfer**, **mortgage**, and **lease** mean respectively memo
 ## History
 
 - Section 2 *Registrar*: replaced, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+- Section 2 *Registrar*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
