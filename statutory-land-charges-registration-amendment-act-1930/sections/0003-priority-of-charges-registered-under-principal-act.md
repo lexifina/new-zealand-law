@@ -4,7 +4,7 @@
 
 - **(2)** Where any charge registered before or after the passing of this Act in accordance with the principal Act is entitled, by virtue of any Act or otherwise howsoever, to priority over any other mortgage, encumbrance, charge, or interest then, notwithstanding anything to the contrary in the Deeds Registration Act 1908 or the Land Transfer Act 1952 or the Mining Act 1971, such priority shall not be affected by reason of the registration of the charge under the principal Act:
 
-  Provided that if before registration such charge becomes void against a subsequent purchaser in accordance with the provisions of section 5 of the principal Act, it shall thereupon lose its priority over all mortgages, encumbrances, charges, and interests (if any) that have priority over the interest of such subsequent purchaser.
+  provided that if before registration such charge becomes void against a subsequent purchaser in accordance with the provisions of section 5 of the principal Act, it shall thereupon lose its priority over all mortgages, encumbrances, charges, and interests (if any) that have priority over the interest of such subsequent purchaser.
 
 ## History
 
