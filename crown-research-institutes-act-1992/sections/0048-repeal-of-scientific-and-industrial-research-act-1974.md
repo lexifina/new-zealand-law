@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 48: brought into force, on 10 April 1998, by the Crown Research Institutes Act Commencement Order 1998 (SR 1998/40).
+- Section 48: brought into force, on 10 April 1998, by clause 2 of the Crown Research Institutes Act Commencement Order 1998 (SR 1998/40).

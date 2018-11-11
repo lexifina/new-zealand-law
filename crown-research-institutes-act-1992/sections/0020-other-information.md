@@ -18,5 +18,5 @@
 
 - Section 20(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 20(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 20(4): repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
+- Section 20(4): repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Section 20(4A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

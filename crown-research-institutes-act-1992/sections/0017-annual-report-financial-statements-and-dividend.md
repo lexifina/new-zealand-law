@@ -10,7 +10,7 @@
 
   - **(d)** a statement of responsibility for the financial statements that, with any necessary modifications, complies with section 155 of the Crown Entities Act 2004.
 
-- **(2)** Every report under subsection (1)(a) shall—
+- **(2)** Every report under subsection (1)﻿(a) shall—
 
   - **(a)** contain such information as is necessary to enable an informed assessment of the operations of the Crown Research Institute and its Crown entity subsidiaries, including a comparison of the performance of the Crown Research Institute and Crown entity subsidiaries with the relevant statement of corporate intent; and
 
@@ -22,7 +22,7 @@
 
   - **(e)** include, in respect of the Crown Research Institute and each of its Crown entity subsidiaries, the information in section 152 of the Crown Entities Act 2004.
 
-- **(3)** The shareholding Ministers may, if the Ministers are satisfied that it would be unduly onerous on a parent Crown Research Institute to comply with the requirement, grant an exemption from the requirement for a report under subsection (1)(a) to cover a multi-parent subsidiary, or contain any particular information in relation to a multi-parent subsidiary.
+- **(3)** The shareholding Ministers may, if the Ministers are satisfied that it would be unduly onerous on a parent Crown Research Institute to comply with the requirement, grant an exemption from the requirement for a report under subsection (1)﻿(a) to cover a multi-parent subsidiary, or contain any particular information in relation to a multi-parent subsidiary.
 
 - **(4)** An exemption under subsection (3) may be subject to any conditions the shareholding Ministers think fit (for example, the condition may be that the annual report of one of the parents must cover the multi-parent subsidiary).
 
@@ -31,15 +31,15 @@
 ## History
 
 - Section 17 heading: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 17(1)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 17(1)(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 17(1)(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 17(1)(d): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 17(2)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 17(2)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 17(2)(c): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 17(2)(d): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 17(2)(e): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(1)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(1)﻿(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 17(1)﻿(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(1)﻿(d): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(2)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(2)﻿(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(2)﻿(c): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(2)﻿(d): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(2)﻿(e): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 17(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 17(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 17(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

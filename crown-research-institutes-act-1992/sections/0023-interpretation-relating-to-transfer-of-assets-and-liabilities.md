@@ -26,7 +26,7 @@
 
   - **(a)** liabilities and obligations under any Act or agreement; and
 
-  - **(b)** deposits and other debt securities within the meaning of the Financial Markets Conduct Act 2013; and
+  - **(b)** deposits and other debt securities within the meaning of the Financial Markets Conduct Act 2013; and
 
   - **(c)** contingent liabilities
 

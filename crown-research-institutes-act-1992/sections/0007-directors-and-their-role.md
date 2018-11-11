@@ -30,7 +30,7 @@
 
 - **(6)** In exercising or performing the powers, duties, and functions conferred or imposed on them with respect to the Crown Research Institute, the directors of a Crown Research Institute must have regard to any direction given under section 107 of the Crown Entities Act 2004 that relates to Crown entity companies.
 
-- **(7)** Sections 110 and 114(1)(b) of that Act do not apply in so far as they require a Crown Research Institute to give effect to the direction.
+- **(7)** Sections 110 and 114(1)﻿(b) of that Act do not apply in so far as they require a Crown Research Institute to give effect to the direction.
 
 ## History
 

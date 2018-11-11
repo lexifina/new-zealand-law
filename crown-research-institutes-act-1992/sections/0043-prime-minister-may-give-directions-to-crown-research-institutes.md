@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 43(1)(a): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 43(1)﻿(a): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 43(2): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 43(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 43(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

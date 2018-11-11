@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **constitution**, in relation to a Crown Research Institute, means the constitution of the Crown Research Institute under section 29 of the Companies Act 1993
 
-**Crown entity subsidiary** has the same meaning as in the second column of section 7(1)(c) of the Crown Entities Act 2004
+**Crown entity subsidiary** has the same meaning as in the second column of section 7(1)﻿(c) of the Crown Entities Act 2004
 
 **Crown Research Institute** means a company established as a Crown Research Institute under section 11
 
