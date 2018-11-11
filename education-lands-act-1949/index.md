@@ -44,7 +44,7 @@
 - [Section 14: Exchanges of land held for educational purposes](sections/0014-exchanges-of-land-held-for-educational-purposes.md)
 - [Section 15: Vesting of land in university, etc, for educational purposes, and varying of educational trusts](sections/0015-vesting-of-land-in-university-etc-for-educational-purposes-and-varying.md)
 - [Section 16: Provisions of Land Act 1948 as to renewals of leases to apply to leases of land transferred to or vested in the Crown](sections/0016-provisions-of-land-act-1948-as-to-renewals-of-leases-to-apply-to-lease.md)
-- [Section 17: Cancellation of certificate of title in respect of land transferred to or vested in the Crown](sections/0017-cancellation-of-certificate-of-title-in-respect-of-land-transferred-to.md)
+- [Section 17: Cancellation of record of title in respect of land transferred to or vested in the Crown](sections/0017-cancellation-of-record-of-title-in-respect-of-land-transferred-to-or-v.md)
 - [Section 18: Director-General of Lands may certify transfers to Crown](sections/0018-director-general-of-lands-may-certify-transfers-to-crown.md)
 - [Section 19: Act not to apply to Taranaki Scholarship lands](sections/0019-act-not-to-apply-to-taranaki-scholarship-lands.md)
 - [Section 20: Act not to derogate from Servicemen's Settlement and Land Sales Act 1943](sections/0020-act-not-to-derogate-from-servicemen-s-settlement-and-land-sales-act-19.md) *(repealed)*

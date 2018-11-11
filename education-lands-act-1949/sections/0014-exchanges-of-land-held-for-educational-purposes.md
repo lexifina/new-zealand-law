@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 14(1): amended, on 16 October 1957, pursuant to section 3(2)(b) of the New Zealand University Amendment Act 1957 (1957 No 23).
+- Section 14(1): amended, on 16 October 1957, pursuant to section 3(2)﻿(b) of the New Zealand University Amendment Act 1957 (1957 No 23).

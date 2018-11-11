@@ -217,6 +217,7 @@
 | Part Lot 63, Plan 1618, Awamoa Estate, being Part Section 44, Block IV, Oamaru Survey District |  | 33 |  | 0 |  | 0 |  | 265/291 |
 | Section 9, Block XXVI, Town of Palmerston |  | 0 |  | 1 |  | 4 |  | 4/297 |
 | Section 5A, Block X, Awamoko Survey District |  | 117 |  | 2 |  | 17 |  | 126/76 |
+|  |  |  |  |  |  |  |  |  |
 | *Otago Boys' and Girls' High School Reserves* |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  | (Otago Registry in each case) |
 | Sections 8, 19 to 29 of Block VI, Sections 5 to 16 and 20 to 31 of Block VII, Sections 5 to 17 and 21 to 33 of Block VIII, Sections 1, 2, 7, 8, 13, 14, 15, 17, 18, 20, 22 to 28, and 31 to 35, of Block IX, Sections 2 to 22 and 25 to 37 of Block X, Town of Arden |  | 29 |  | 1 |  | 38.8 |  | 69/201 |
@@ -301,6 +302,9 @@
 | Run 161A, Blocks V, VI, VIII, X, and XI, Mokoreta Survey District |  | 7 550 |  | 0 |  | 0 |  | (no certificate of title issued) |
 | Section 23, Block IV, Mokoreta Survey District |  | 130 |  | 1 |  | 24 |  | 46/186 |
 | Section 1 of Block I, Sections 12 and 13 of Block IV, Sections 6 to 9, 18, and 19 of Block V, Sections 4 to 9 and 13 of Block IX, Sections 2, 11, 12, and 13 and part Sections 9, 10, 14, 15, 16, Block X, Sections 5, 6, and 12 to 17, and part Sections 10, 11, Block XI, Sections 1 to 16, Block XVI, Sections 1 to 16, Block XVII, Sections 1 to 14, Part Sections 15, 16, Block XVIII, Town of Mokoreta |  | 19 |  | 2 |  | 22.2 |  | 27/65 |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
 | *Southland Boys' and Girls' High Schools Reserves* |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  | (Southland Registry in each case) |
 | Section 12, Block LII, Town of Invercargill |  | 0 |  | 1 |  | 0 |  | 97/183 |
