@@ -24,24 +24,36 @@
 
     provided that where it is not practicable to show the true position or course, the position or course shall be indicated as nearly as possible, and, until the contrary is proved, the position or course so indicated shall be deemed to be the true position or course; and
 
-  - **(c)** subject to subsection (7), be lodged by the person in whose favour the right continues or the Minister, as the case may require, in the office of the District Land Registrar who shall—
+  - **(c)** subject to subsection (7), be lodged by the person in whose favour the right continues or the Minister, as the case may require, in the office of the Registrar-General of Land who shall—
 
-    - **(i)** if the land affected or any part of it is not subject to the Land Transfer Act 1952, cause an entry of the instrument, document, or notice to be made under the proper heading or title in the index book of the Deeds Register Office; or
+    - **(i)** if the land affected or any part of it is not subject to the Land Transfer Act 2017, cause an entry of the instrument, document, or notice to be made under the proper heading or title in the index book of the Deeds Register Office; or
 
-    - **(ii)** if the land affected or any part of it is subject to the Land Transfer Act 1952, register the instrument, document, or notice against the title to the land or part so subject.
+    - **(ii)** if the land affected or any part of it is subject to the Land Transfer Act 2017, register the instrument, document, or notice against the title to the land or part so subject.
 
-- **(7)** If the land affected by any instrument, document, or notice to which this section applies or any part of it is not subject to the Land Transfer Act 1952, and dealings with the land or part not so subject are not registrable under the Deeds Registration Act 1908, the person in whose favour the right continues or the Minister, as the case may require, shall lodge a true copy of the instrument, document, or notice in the office of the Chief Surveyor; and the Chief Surveyor shall note the existence of the instrument, document, or notice on the proper plans and records of the land district.
+- **(7)** If the land affected by any instrument, document, or notice to which this section applies or any part of it is not subject to the Land Transfer Act 2017, and dealings with the land or part not so subject are not registrable under the Deeds Registration Act 1908, the person in whose favour the right continues or the Minister, as the case may require, shall lodge a true copy of the instrument, document, or notice in the office of the Chief Surveyor; and the Chief Surveyor shall note the existence of the instrument, document, or notice on the proper plans and records of the land district.
 
-- **(8)** Where any instrument, document, or notice to which this section applies has endorsed on it or refers to a diagram or plan to which the proviso to subsection (6)(b) applies and it is subsequently shown by a plan deposited by the District Land Registrar or approved by the Chief Surveyor that the true position or course of those parts of the irrigation scheme to which the right relates differs from the position or course shown on the first-mentioned diagram or plan, the District Land Registrar or the Chief Surveyor, as the case may require, shall endorse on the instrument, document, or notice lodged in his or her office and on any other appropriate titles, plans, or records a reference to the deposited or approved plan; and the instrument, document, or notice shall thereupon be deemed to have referred to the deposited or approved plan from the date on which it was executed or signed.
+- **(8)** Where any instrument, document, or notice to which this section applies has endorsed on it or refers to a diagram or plan to which the proviso to subsection (6)﻿(b) applies and it is subsequently shown by a plan deposited by the Registrar-General of Land or approved by the Chief Surveyor that the true position or course of those parts of the irrigation scheme to which the right relates differs from the position or course shown on the first-mentioned diagram or plan, the Registrar-General of Land or the Chief Surveyor, as the case may require, shall endorse on the instrument, document, or notice lodged in his or her office and on any other appropriate titles, plans, or records a reference to the deposited or approved plan; and the instrument, document, or notice shall thereupon be deemed to have referred to the deposited or approved plan from the date on which it was executed or signed.
 
-- **(9)** Every right continued in force pursuant to subsection (1) or subsection (2) shall expire on the expiry of a period of 5 years commencing on the date of commencement of this Act unless, before the expiry of that period, an instrument, document, or notice relating to the right has been lodged in the office of the District Land Registrar or Chief Surveyor in accordance with this section.
+- **(9)** Every right continued in force pursuant to subsection (1) or subsection (2) shall expire on the expiry of a period of 5 years commencing on the date of commencement of this Act unless, before the expiry of that period, an instrument, document, or notice relating to the right has been lodged in the office of the Registrar-General of Land or Chief Surveyor in accordance with this section.
 
-- **(10)** No action shall lie against the Crown or any other person under Part 11 of the Land Transfer Act 1952 by reason of any instrument, document, or notice registered under this section not indicating the true position or course of those parts of the irrigation scheme to which the right relates.
+- **(10)** No action shall lie against the Crown or any other person under subpart 3 of Part 2 of the Land Transfer Act 2017 by reason of any instrument, document, or notice registered under this section not indicating the true position or course of those parts of the irrigation scheme to which the right relates.
 
-- **(11)** Notwithstanding any enactment or rule of law to the contrary, any instrument, document, or notice registered under this section shall be deemed to be binding on any registered proprietor of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the instrument, document, or notice.
+- **(11)** Notwithstanding any enactment or rule of law to the contrary, any instrument, document, or notice registered under this section shall be deemed to be binding on any registered owner of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the instrument, document, or notice.
 
-- **(12)** Without limiting the provisions of this section, any right referred to in any instrument, document, or notice registered by the District Land Registrar under this section may be transferred, by a memorandum of transfer to be registered under the provisions of the Land Transfer Act 1952, to any person to whom any irrigation scheme has been sold or otherwise disposed of.
+- **(12)** Without limiting the provisions of this section, any right referred to in any instrument, document, or notice registered by the Registrar-General of Land under this section may be transferred, by a transfer instrument to be registered under the provisions of the Land Transfer Act 2017, to any person to whom any irrigation scheme has been sold or otherwise disposed of.
 
 - **(13)** On and after the commencement of this section, nothing in Part 5 of the Public Works Act 1981 shall apply to or in respect of any right to which subsection (1) or subsection (2) applies:
 
   provided that nothing in this section shall prejudice or affect any claim for compensation under the said Part 5 made before the commencement of this section.
+
+## History
+
+- Section 4(6)﻿(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(6)﻿(c)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(6)﻿(c)﻿(ii): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(8): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(9): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(10): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(11): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(12): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

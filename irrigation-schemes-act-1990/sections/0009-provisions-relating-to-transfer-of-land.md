@@ -2,7 +2,7 @@
 
 - **(1)** Notwithstanding any Act or rule of law, where an irrigation scheme is sold or otherwise disposed of by the Crown pursuant to this Part, the Minister may, subject to Part 4A of the Conservation Act 1987, enter into an agreement to transfer any land or interest in land owned by the Crown, required for the purposes of the scheme, to the person to whom the scheme is sold or otherwise disposed of.
 
-- **(2)** Crown land within the meaning of the Land Act 1948, and any land of the Crown not registered under the Land Transfer Act 1952, that is to be transferred by the Crown to any person pursuant to this Part shall—
+- **(2)** Crown land within the meaning of the Land Act 1948, and any land of the Crown not registered under the Land Transfer Act 2017, that is to be transferred by the Crown to any person pursuant to this Part shall—
 
   - **(a)** be identified by an adequate legal description, or on plans lodged in the office of the Chief Surveyor for the land district in which the land is situated (being plans certified as correct for the purposes of this section by that Chief Surveyor); and
 
@@ -23,3 +23,7 @@
   - **(d)** sections 6 and 8 of the Mining Act 1971:
 
   - **(e)** sections 5 and 261 of the Coal Mines Act 1979.
+
+## History
+
+- Section 9(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
