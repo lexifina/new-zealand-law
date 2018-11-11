@@ -36,9 +36,9 @@
 
 ## History
 
-- Section 5(1)(ba): inserted, on 30 March 1987, by section 2(1) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
-- Section 5(1)(ea): inserted, on 30 March 1987, by section 2(2) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
-- Section 5(1)(eb): inserted, on 30 March 1987, by section 2(2) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+- Section 5(1)﻿(ba): inserted, on 30 March 1987, by section 2(1) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+- Section 5(1)﻿(ea): inserted, on 30 March 1987, by section 2(2) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+- Section 5(1)﻿(eb): inserted, on 30 March 1987, by section 2(2) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
 - Section 5(2): substituted, on 30 March 1987, by section 2(3) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
 - Section 5(3): amended, on 30 March 1987, by section 2(4) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
-- Section 5(5)(b): amended, on 30 March 1987, by section 2(5) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+- Section 5(5)﻿(b): amended, on 30 March 1987, by section 2(5) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).

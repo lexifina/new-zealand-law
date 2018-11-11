@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 13(2)(a): substituted, on 12 June 1991, by section 8 of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
-- Section 13(2)(b): repealed, on 12 June 1991, by section 8 of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 13(2)﻿(a): substituted, on 12 June 1991, by section 8 of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 13(2)﻿(b): repealed, on 12 June 1991, by section 8 of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).

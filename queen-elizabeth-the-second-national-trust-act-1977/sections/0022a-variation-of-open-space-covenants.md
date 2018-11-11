@@ -10,9 +10,9 @@
 
 - **(3)** Any consent required by section 22 to the execution of an open space covenant shall also be required in the case of any variation of that covenant under this section.
 
-- **(4)** On application by the board, the District Land Registrar for the land registration district concerned shall enter in the appropriate folium of the register relating to the land that is subject to the burden of the covenant a notification of a memorandum of variation executed under this section.
+- **(4)** On application by the board, the Registrar-General of Land must note the variation instrument executed under this section on the register.
 
-- **(5)** Where the variation of a covenant alters the area of the land to which the covenant relates and that land comprises part of the land in a certificate or instrument of title, the District Land Registrar may require the deposit of a plan in accordance with section 167 of the Land Transfer Act 1952; or, in lieu of such a plan the District Land Registrar may accept a document incorporating the variation, so long as the document is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the variation is adequately described and properly defined—
+- **(5)** Where the variation of a covenant alters the area of the land to which the covenant relates and that land comprises part of the land in a record or other instrument of title, the Registrar-General of Land may require the deposit of a plan in accordance with section 224 of the Land Transfer Act 2017; or, in lieu of such a plan the Registrar-General of Land may accept a document incorporating the variation, so long as the document is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the variation is adequately described and properly defined—
 
   - **(a)** for the nature of the covenant; and
 
@@ -23,4 +23,6 @@
 ## History
 
 - Section 22A: inserted, on 12 June 1991, by section 14 of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 22A(4): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 22A(5): substituted, on 13 March 1996, by section 3 of the Queen Elizabeth the Second National Trust Amendment Act 1996 (1996 No 5).
+- Section 22A(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

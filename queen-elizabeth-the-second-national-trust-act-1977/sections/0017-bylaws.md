@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 17(1)(f): amended, on 12 June 1991, by section 10 of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 17(1)﻿(f): amended, on 12 June 1991, by section 10 of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).

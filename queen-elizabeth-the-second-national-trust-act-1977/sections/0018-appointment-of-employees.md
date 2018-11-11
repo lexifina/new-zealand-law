@@ -10,9 +10,9 @@
 
 - **(3)** Any office held by any person appointed under subsection (1) may be held in conjunction with any office held in the Public Service.
 
-- **(4)** Any person appointed under subsection (1)(a) shall be employed on such terms and conditions of employment as the board from time to time determines in agreement with the State Services Commission.
+- **(4)** Any person appointed under subsection (1)﻿(a) shall be employed on such terms and conditions of employment as the board from time to time determines in agreement with the State Services Commission.
 
-- **(5)** The persons appointed under subsection (1)(b) shall be employed on such terms and conditions of employment as the board from time to time determines after consultation with the State Services Commission.
+- **(5)** The persons appointed under subsection (1)﻿(b) shall be employed on such terms and conditions of employment as the board from time to time determines after consultation with the State Services Commission.
 
 - **(6)** Subject to the rules of the Trust, the board may from time to time enter into contracts with persons, on such terms and conditions as it thinks fit, to provide such services or perform such work for the Trust as the board may require.
 

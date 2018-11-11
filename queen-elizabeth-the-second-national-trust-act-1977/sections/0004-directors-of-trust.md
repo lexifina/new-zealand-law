@@ -6,7 +6,7 @@
 
   - **(b)** 2 directors elected by the members of the Trust in accordance with its rules.
 
-- **(2)** Subject to subsection (3), the appointments to be made by the Minister under subsection (1)(a) shall be made—
+- **(2)** Subject to subsection (3), the appointments to be made by the Minister under subsection (1)﻿(a) shall be made—
 
   - **(a)** following a public invitation that calls for nominations from interested agencies and organisations; and
 
@@ -18,11 +18,11 @@
 
     - **(iii)** the interests of the Maori community.
 
-- **(3)** Before making any appointment under subsection (1)(a), the Minister—
+- **(3)** Before making any appointment under subsection (1)﻿(a), the Minister—
 
-  - **(a)** shall consult the Minister of Agriculture and Federated Farmers of New Zealand (Incorporated) on the interests referred to in subsection (2)(b)(ii); and
+  - **(a)** shall consult the Minister of Agriculture and Federated Farmers of New Zealand (Incorporated) on the interests referred to in subsection (2)﻿(b)﻿(ii); and
 
-  - **(b)** shall consult the Minister of Maori Affairs on the interests referred to in subsection (2)(b)(iii).
+  - **(b)** shall consult the Minister of Maori Affairs on the interests referred to in subsection (2)﻿(b)﻿(iii).
 
 - **(4)** The board shall have the executive control and management of the affairs of the Trust, and shall exercise and perform the functions, powers, and duties of the Trust in its behalf, and shall be responsible for its effective and efficient administration.
 

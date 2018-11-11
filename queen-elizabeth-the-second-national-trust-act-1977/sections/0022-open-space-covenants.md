@@ -10,11 +10,11 @@
 
 - **(5)** An open space covenant may be executed to have effect in perpetuity or for a specified term, according to the nature of the interest in land to which it applies and the terms and conditions of the agreement between the Trust and the owner.
 
-- **(6)** Notwithstanding any rule of law or equity to the contrary, every open space covenant shall run with and bind the land that is subject to the burden of the covenant, and shall be deemed to be an interest in the land for the purposes of the Land Transfer Act 1952.
+- **(6)** Notwithstanding any rule of law or equity to the contrary, every open space covenant shall run with and bind the land that is subject to the burden of the covenant, and shall be deemed to be an interest in the land for the purposes of the Land Transfer Act 2017.
 
-- **(7)** The District Land Registrar for the land registration district in which the land is situated shall on the application of the board enter in the appropriate folium of the register relating to the land that is subject to the burden of the covenant a notification of the covenant.
+- **(7)** On application by the board, the Registrar-General of Land must note the covenant on the register.
 
-- **(8)** Where the burden of the covenant applies to land comprising part of the land in a certificate or instrument of title, the District Land Registrar may require the deposit of a plan in accordance with section 167 of the Land Transfer Act 1952; or, in lieu of such a plan, the District Land Registrar may accept a document incorporating the covenant, so long as the document is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the covenant is adequately described and properly defined—
+- **(8)** Where the burden of the covenant applies to land comprising part of the land in a record or other instrument of title, the Registrar-General of Land may require the deposit of a plan in accordance with section 224 of the Land Transfer Act 2017; or, in lieu of such a plan, the Registrar-General of Land may accept a document incorporating the covenant, so long as the document is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the covenant is adequately described and properly defined—
 
   - **(a)** for the nature of the covenant; and
 
@@ -25,4 +25,7 @@
 ## History
 
 - Section 22(3): substituted, on 12 June 1991, by section 13 of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 22(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 22(7): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 22(8): substituted, on 13 March 1996, by section 2 of the Queen Elizabeth the Second National Trust Amendment Act 1996 (1996 No 5).
+- Section 22(8): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
