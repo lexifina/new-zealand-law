@@ -1,6 +1,6 @@
 # Section 124: Payment of purchase money
 
-- **(1)** If the lessee elects to purchase for cash, he shall within 3 months after the delivery of the notice required to be given to him by subsection (8) of section 122, or, as the case may be, within 3 months after the making of the order of the Land Valuation Tribunal (where the lessee has required the values referred to in subsection (5) of that section to be determined by the Tribunal), pay the purchase price together with all rent accrued and accruing due under the lease up to the date of receipt of that payment by the Commissioner and the balance of purchase price owing by the lessee in respect of the purchase by the lessee from the lessor of any improvements on the land included in the lease, and not secured by any encumbrance registered against the lease, and upon those payments being made in full the purchase shall be deemed to have been completed and the lessee shall be entitled to a certificate of title in respect of the land purchased.
+- **(1)** If the lessee elects to purchase for cash, he shall within 3 months after the delivery of the notice required to be given to him by subsection (8) of section 122, or, as the case may be, within 3 months after the making of the order of the Land Valuation Tribunal (where the lessee has required the values referred to in subsection (5) of that section to be determined by the Tribunal), pay the purchase price together with all rent accrued and accruing due under the lease up to the date of receipt of that payment by the Commissioner and the balance of purchase price owing by the lessee in respect of the purchase by the lessee from the lessor of any improvements on the land included in the lease, and not secured by any encumbrance registered against the lease, and upon those payments being made in full the purchase shall be deemed to have been completed and the lessee shall be entitled to a record of title in respect of the land purchased.
 
 - **(2)** If the lessee elects to purchase upon deferred payments, the following provisions shall apply:
 
@@ -12,6 +12,7 @@
 
 ## History
 
+- Section 124(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 124(1): amended, on 1 September 1977, by section 6(3) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 124(1): amended, on 1 January 1971, by section 8 of the Land Amendment Act 1970 (1970 No 122).
 - Section 124(1): amended, on 5 December 1951, by section 8(4) of the Land Amendment Act 1951 (1951 No 60).

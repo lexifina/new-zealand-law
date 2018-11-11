@@ -15,7 +15,7 @@
 
   provided that no part of the said lands shall be set apart as a reserve without the approval of the Minister of Transport.
 
-- **(6)** A copy of any notice by the Minister of Conservation under subsection (1) and published in the *Gazette* may be forwarded to the District Land Registrar or the Registrar of Deeds, as the case may require, who shall thereupon, without payment of any fee, record the copy of the notice and register it against the appropriate title (if any).
+- **(6)** A copy of any notice by the Minister of Conservation under subsection (1) and published in the *Gazette* may be forwarded to the Registrar-General of Land or the Registrar of Deeds, as the case may require, who shall thereupon, without payment of any fee, record the copy of the notice and register it against the appropriate title (if any).
 
 ## History
 
@@ -27,4 +27,5 @@
 - Section 167(4): amended, on 1 October 1954, by section 4(3) of the Public Works Amendment Act 1954 (1954 No 85).
 - Section 167(5): amended, on 1 September 1972, pursuant to section 6(2)﻿(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
 - Section 167(6): inserted, on 1 April 1954, by section 11(2) of the Land Amendment Act 1953 (1953 No 67).
+- Section 167(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 167(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

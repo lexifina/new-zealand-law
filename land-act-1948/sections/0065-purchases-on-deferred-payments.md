@@ -17,7 +17,7 @@
 
 - **(8)** The payment of any half-yearly instalment of the purchase money made under the last preceding subsection shall not affect the periodical continuity of half-yearly instalments, but the amount of purchase money and interest included in the succeeding instalments shall be computed in accordance with subsection (4) as if the half-yearly periods corresponding to the instalments so paid had expired, and the term during which instalments of purchase money and interest would otherwise have been payable shall be reduced accordingly.
 
-- **(9)** Upon payment of the purchase money in full and of all interest thereon the purchase shall be deemed to be completed, and the licensee shall be entitled to a certificate of title in respect of the land purchased.
+- **(9)** Upon payment of the purchase money in full and of all interest thereon the purchase shall be deemed to be completed, and the licensee shall be entitled to a record of title in respect of the land purchased.
 
 ## History
 
@@ -25,3 +25,4 @@
 - Section 65(4): replaced, on 1 January 1969, by section 5(1) of the Land Amendment Act 1968 (1968 No 50).
 - Section 65(6): replaced, on 25 October 1956, by section 5 of the Land Amendment Act 1956 (1956 No 42).
 - Section 65(8): amended, on 1 January 1969, by section 5(2) of the Land Amendment Act 1968 (1968 No 50).
+- Section 65(9): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

@@ -286,7 +286,7 @@
 - [Section 157: Appeal against Board's determination](sections/0157-appeal-against-board-s-determination.md)
 - [Section 158: Determination of 1942 basic value by Land Valuation Tribunal](sections/0158-determination-of-1942-basic-value-by-land-valuation-tribunal.md)
 - [Section 159: No second review](sections/0159-no-second-review.md)
-- [Section 160: Adjustments to be endorsed on certificate of title](sections/0160-adjustments-to-be-endorsed-on-certificate-of-title.md)
+- [Section 160: Adjustments to be endorsed on record of title](sections/0160-adjustments-to-be-endorsed-on-record-of-title.md)
 - [Section 161: Adjustment of mortgages and agreements for sale and purchase](sections/0161-adjustment-of-mortgages-and-agreements-for-sale-and-purchase.md) *(repealed)*
 - [Section 162: Board’s determination to be final if no appeal filed](sections/0162-boards-determination-to-be-final-if-no-appeal-filed.md) *(repealed)*
 - [Section 163: No second review](sections/0163-no-second-review.md) *(repealed)*
@@ -310,7 +310,7 @@
 - [Section 170: Registration of memorandum of renewal or variation instead of renewal or new lease or licence](sections/0170-registration-of-memorandum-of-renewal-or-variation-instead-of-renewal.md)
 - [Section 170A: Variation of covenants in leases and licences](sections/0170a-variation-of-covenants-in-leases-and-licences.md)
 - [Section 170B: Rates of interest](sections/0170b-rates-of-interest.md)
-- [Section 171: Issue of certificate of title where fee simple of several leases acquired; and amalgamation of leases](sections/0171-issue-of-certificate-of-title-where-fee-simple-of-several-leases-acqui.md)
+- [Section 171: Issue of record of title where fee simple of several leases acquired; and amalgamation of leases](sections/0171-issue-of-record-of-title-where-fee-simple-of-several-leases-acquired-a.md)
 - [Section 172: No title by user or adverse possession](sections/0172-no-title-by-user-or-adverse-possession.md)
 - [Section 173: No certiorari](sections/0173-no-certiorari.md)
 - [Section 174: Valuer to make declaration](sections/0174-valuer-to-make-declaration.md)
@@ -330,4 +330,4 @@
 ### Schedules
 
 - [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
-- [Schedule 2: Certificate under section 116 of the Land Act 1948 for the issue of a certificate of title under the Land Transfer Act 1952](schedules/0002-certificate-under-section-116-of-the-land-act-1948-for-the-issue-of-a.md)
+- [Schedule 2: Certificate under section 116 of the Land Act 1948 for the issue of a record of title under Land Transfer Act 2017](schedules/0002-certificate-under-section-116-of-the-land-act-1948-for-the-issue-of-a.md)
