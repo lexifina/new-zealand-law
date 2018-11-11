@@ -18,4 +18,4 @@ Replace section 156T with:
 
     - **(ii)** the scheme provider fails to achieve the purpose set out in section 248.
 
-- **(2)** The Minister may not recommend the making of an Order in Council under subsection (1)﻿(a) to (c) unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 156ZJ.
+- **(2)** The Minister may not recommend the making of an Order in Council under subsection (1) unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 156ZJ.
