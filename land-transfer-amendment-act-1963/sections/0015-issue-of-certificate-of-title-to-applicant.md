@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 1 February 1999, by section 43(2) Land Transfer (Automation) Amendment Act 1998 (1998 No 123) by substituting the word is for the words and the Examiner are.
+- Subsection (1)﻿(b) was amended, as from 1 February 1999, by section 43(2) Land Transfer (Automation) Amendment Act 1998 (1998 No 123) by substituting the word is for the words and the Examiner are.

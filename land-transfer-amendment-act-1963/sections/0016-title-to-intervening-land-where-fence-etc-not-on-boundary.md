@@ -25,5 +25,5 @@
 ## History
 
 - Subsection (2) was amended, as from 10 December 1991, by section 2(3) Land Transfer Amendment Act 1991 (1991 No 118) by omitting the words , without fee or on payment of the prescribed fee as the Registrar thinks fit.
-- Subsection (2)(a) was amended, as from 1 June 2002, by section 68(1) Cadastral Survey Act 2002 (2002 No 12), by substituting the words licensed cadastral surveyor for the words registered surveyor.
+- Subsection (2)﻿(a) was amended, as from 1 June 2002, by section 68(1) Cadastral Survey Act 2002 (2002 No 12), by substituting the words licensed cadastral surveyor for the words registered surveyor.
 - Subsection (4) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84), by substituting the words Resource Management Act 1991 for the words Local Government Act 1974. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

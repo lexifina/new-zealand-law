@@ -1,27 +1,17 @@
 # Land Transfer Amendment Act 1963: reprint notes
 
-### Contents
-
-- **(1)** General
-
-- **(2)** About this eprint
-
-- **(3)** List of amendments incorporated in this eprint (most recent first)
-
-### Notes
+### Eprint notes
 
 ### 1: General
 
-This is an eprint of the Land Transfer Amendment Act 1963.
-It incorporates all the amendments to the Land Transfer Amendment Act 1963 as at 1 January 2008.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transfer Amendment Act 1963 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: About this eprint
 
-This eprint has not been officialised.
-For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
 
-### 3: List of amendments incorporated in this eprint(most recent first)
+### 3: Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): section 248(1)
 
 Property Law Act 2007 (2007 No 91): section 364(1)
