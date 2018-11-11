@@ -22,8 +22,6 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** any other fortification, camping ground, training ground, parade ground, rifle, artillery, tank, weapon, or bomb range, or other work however designated which is constructed or intended to be used for the purpose of defence, and all roads or other works which may be requisite for approach to or otherwise necessary or convenient for the purposes of any such defence work
 
-**District Land Registrar** means the District Land Registrar of the district within which any land to be dealt with or affected is situated; and includes the Registrar of Deeds of that district
-
 **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
 
 **Environment Court** means the Environment Court constituted under the Resource Management Act 1991
@@ -62,6 +60,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** all telephone, electric telegraph, or other communications installations used in connection with a railway
 
+**Registrar-General of Land** means the Registrar-General of Land referred to in section 231 of the Land Transfer Act 2017, and includes the Registrar of Deeds
+
 **road** means a road as defined in section 121
 
 **State highway** means a State highway declared as such under section 103 of the Land Transport Management Act 2003
@@ -84,6 +84,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *airport authority*: inserted, on 18 December 1986, by section 9 of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 2 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2 *District Land Registrar*: repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 *essential work*: repealed, on 31 March 1987, by section 2(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Government work*: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
@@ -107,6 +108,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *public work* and *work*: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *public work* and *work* paragraph (c): amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2 *railway* paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 *Registrar-General of Land*: inserted, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 *State highway*: amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment act 2013 (2013 No 35).
 - Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

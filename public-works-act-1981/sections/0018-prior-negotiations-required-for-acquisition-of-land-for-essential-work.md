@@ -4,7 +4,7 @@
 
   - **(a)** serve notice of his or its desire to acquire the land on every person having a registered interest in the land; and
 
-  - **(b)** lodge a notice of desire to acquire the land with the District Land Registrar who shall register it, without fee, against the certificate of title affected; and
+  - **(b)** lodge a notice of desire to acquire the land with the Registrar-General of Land who shall register it, without fee, against the record of title affected; and
 
   - **(c)** invite the owner to sell the land to him or it, and, following a valuation carried out by a registered valuer, advise the owner of the estimated amount of compensation to which he would be entitled under this Act or the betterment that he may be liable to pay; and
 
@@ -36,7 +36,7 @@
 
   - **(b)** has been deemed to be withdrawn by virtue of subsection (3)﻿(b)—
 
-  the Minister or local authority, as the case may require, shall give notice to that effect to the District Land Registrar who shall register it, without fee, against the title to the land.
+  the Minister or local authority, as the case may require, shall give notice to that effect to the Registrar-General of Land who shall register it, without fee, against the title to the land.
 
 - **(5)** If the land required is—
 
@@ -61,7 +61,7 @@
 
   - **(d)** the owner of the land is under a legal disability and he has no person to represent him; or
 
-  - **(e)** the land is subject to a right of way by virtue of section 168 of the Land Transfer Act 1952 and the owner of the land has consented to the acquisition—
+  - **(e)** the land is subject to a right of way by virtue of section 168 of the Land Transfer Act 1952 (as it was before the repeal of that Act) and the owner of the land has consented to the acquisition—
 
   the Minister or local authority, as the case may be, may, without complying with the provisions of subsection (1) or subsection (2), proceed to take the land under this Act.
 
@@ -70,6 +70,9 @@
 ## History
 
 - Section 18(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 18(1)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(5): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 18(5)﻿(a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 18(7)﻿(e): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(8): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

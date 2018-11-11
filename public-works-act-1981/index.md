@@ -88,7 +88,7 @@
 - [Section 44: Application of purchase money](sections/0044-application-of-purchase-money.md)
 - [Section 45: Land held for public work may be leased, etc](sections/0045-land-held-for-public-work-may-be-leased-etc.md)
 - [Section 46: Sale and removal of timber and coal from land held for public work](sections/0046-sale-and-removal-of-timber-and-coal-from-land-held-for-public-work.md)
-- [Section 47: Issue of certificates of title to land held for public work](sections/0047-issue-of-certificates-of-title-to-land-held-for-public-work.md)
+- [Section 47: Issue of record of title to land held for public work](sections/0047-issue-of-record-of-title-to-land-held-for-public-work.md)
 - [Section 48: Easement may be granted over land held for public work](sections/0048-easement-may-be-granted-over-land-held-for-public-work.md)
 - [Section 49: Dealing with strata](sections/0049-dealing-with-strata.md)
 - [Section 50: Transfer of existing public works](sections/0050-transfer-of-existing-public-works.md)

@@ -12,7 +12,7 @@
 
 - **(4)** If the land to be vested pursuant to subsection (3) adjoins land that is settled as a joint family home under the Joint Family Homes Act 1964, and the land to be so vested is intended to be included in the land so settled, it may be vested in the settlor or settlors of the joint family home.
 
-- **(5)** Before any land is so vested or disposed of, the Chief Surveyor shall allocate a new description to the land comprising the stopped road, and shall forward to the District Land Registrar a copy of that description, and the Registrar shall amend his records accordingly.
+- **(5)** Before any land is so vested or disposed of, the Chief Surveyor shall allocate a new description to the land comprising the stopped road, and shall forward to the Registrar-General of Land a copy of that description, and the Registrar shall amend his records accordingly.
 
 - **(6)** All land disposed of under this section by way of lease or licence in exchange for land held under lease or licence from the Crown shall be deemed to be incorporated in that lease or licence from the Crown, and shall, subject to any consequential adjustment of rent, be held on the same tenure and upon the same terms and conditions, and be subject to the same rights, titles, interests, and encumbrances, as the other land comprised in that lease or licence.
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 117(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 117(8): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).

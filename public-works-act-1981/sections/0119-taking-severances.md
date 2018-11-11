@@ -4,7 +4,7 @@
 
 - **(2)** On the declaration of the taking of any land under subsection (1), the land shall vest—
 
-  - **(a)** in the registered proprietor or proprietors of the land comprised in the certificate of title specified in the notice as that in which the land taken is to be incorporated; or
+  - **(a)** in the registered owner or owners of the land comprised in the record of title specified in the notice as that in which the land taken is to be incorporated; or
 
   - **(b)** if no such title is specified, in the territorial authority specified in that behalf in the notice; or
 
@@ -19,3 +19,7 @@
   - **(a)** the territorial authority, may be dealt with by the territorial authority in all respects as if it had been comprised in a road stopped under section 116:
 
   - **(b)** the Crown, shall be deemed to be stopped Government road.
+
+## History
+
+- Section 119(2)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

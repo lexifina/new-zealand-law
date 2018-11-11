@@ -34,11 +34,11 @@
 
   - **(b)** in any other case, be administered and disposed of under the Land Act 1948 as if it were Crown land subject to that Act.
 
-- **(6)** Any land disposed of under section 40 or under this section may be transferred by a memorandum of transfer under the Land Transfer Act 1952.
-  Any such memorandum of transfer may contain a recital that the land being transferred shall be amalgamated with any other land in an existing certificate of title; and that recital shall be sufficient authority to the District Land Registrar to amend such certificate of title accordingly, without fee.
-  On such amendment the land transferred shall become subject to and, where applicable, receive the benefit of, all encumbrances, easements, and other interests noted on the certificate of title.
+- **(6)** Any land disposed of under section 40 or under this section may be transferred by a transfer instrument under the Land Transfer Act 2017.
+  Any such transfer instrument may contain a recital that the land being transferred shall be amalgamated with any other land in an existing record of title; and that recital shall be sufficient authority to the Registrar-General of Land to amend such record of title accordingly, without fee.
+  On such amendment the land transferred shall become subject to and, where applicable, receive the benefit of, all encumbrances, easements, and other interests noted on the record of title.
 
-- **(7)** Within 1 month after the registration of the memorandum of transfer, the transferor shall give to the Chief Surveyor written notice of the registration and of the full name, address, and occupation of the transferee.
+- **(7)** Within 1 month after the registration of the transfer instrument, the transferor shall give to the Chief Surveyor written notice of the registration and of the full name, address, and occupation of the transferee.
 
 ## History
 
@@ -50,4 +50,6 @@
 - Section 42(4)﻿(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 42(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 42(6): substituted, on 16 December 1983, by section 2 of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 42(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(7): added, on 16 December 1983, by section 2 of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 42(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

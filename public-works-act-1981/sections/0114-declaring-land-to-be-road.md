@@ -21,7 +21,7 @@
 
   - **(h)** the territorial authority in whose district the land is situated, in the case of a road or proposed road, as defined in section 315 of the Local Government Act 1974:
 
-  - **(i)** all other persons who have any registered interest in the land, or any other interest disclosed by a register under the Land Transfer Act 1952 or the Deeds Registration Act 1908.
+  - **(i)** all other persons who have any registered interest in the land, or any other interest disclosed by a register under the Land Transfer Act 2017 or the Deeds Registration Act 1908.
 
 - **(3)** On the date of the publication in the *Gazette* of a notice issued under subsection (1), or on such later date as may be specified in that notice as the date on which it shall take effect, all land to which the notice relates shall—
 
@@ -34,3 +34,4 @@
 - Section 114(2)﻿(e): substituted, on 1 April 1988, by section 31(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 114(2)﻿(f): repealed, on 1 April 1988, by section 31(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 114(2)﻿(g): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 114(2)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

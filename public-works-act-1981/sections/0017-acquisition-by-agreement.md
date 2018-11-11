@@ -2,7 +2,7 @@
 
 - **(1)** The Minister or a local authority may enter into an agreement to purchase any land for any public work for which the Crown or local authority, as the case may be, is responsible.
 
-- **(2)** Any agreement to sell land to the Crown or a local authority for public work under this section may be implemented by a declaration under section 20 or by a memorandum of transfer under the Land Transfer Act 1952 for the stated public work.
+- **(2)** Any agreement to sell land to the Crown or a local authority for public work under this section may be implemented by a declaration under section 20 or by a transfer instrument under the Land Transfer Act 2017 for the stated public work.
 
 - **(3)**
 
@@ -30,6 +30,7 @@
 ## History
 
 - Section 17(1): substituted, on 1 April 1988, by section 7 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 17(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 17(3): repealed, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 17(4)﻿(a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 17(6): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
