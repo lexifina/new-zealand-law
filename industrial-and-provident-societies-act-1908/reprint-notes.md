@@ -12,6 +12,8 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 District Court Act 2016 (2016 No 49): section 261
 
 Companies Amendment Act 2013 (2013 No 111): section 14
