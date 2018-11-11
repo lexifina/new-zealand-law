@@ -86,7 +86,7 @@
 
   **interim trustee**, in relation to a Board, means a person who holds office pursuant to section 4 or section 8 in respect of that Board
 
-  **land** has the meaning assigned to it in section 2 of the Land Transfer Act 1952
+  **land** has the meaning assigned to it in section 5(1) of the Land Transfer Act 2017
 
   **liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
@@ -154,6 +154,7 @@
 - Section 2(1) *gas*: amended, on 1 April 1993, by section 58(2) of the Gas Act 1992 (1992 No 124).
 - Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *Inland Revenue Acts*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) *land*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *rules*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *special consultative procedure*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

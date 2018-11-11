@@ -5,5 +5,3 @@ An establishment plan prepared by an establishing authority may provide for the 
 - **(f)** except where section 42(1) will apply in respect of the relevant energy company, contain, in draft form, a statement of corporate intent for that energy company; and
 
 - **(fa)** specify the amendments (if any) that are intended to be made to the memorandum of association and articles of association of the relevant energy company; and
-
-.

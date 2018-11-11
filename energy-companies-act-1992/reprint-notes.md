@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -31,11 +33,11 @@ Electoral (Administration) Amendment Act 2011 (2011 No 57): section 56
 
 Electricity Industry Act 2010 (2010 No 116): section 166
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Insolvency Act 2006 (2006 No 55): section 445
 
-Income Tax Act 2004 (2004 No 35): section YA 2
+Income Tax Act 2004 (2004 No 35): section YA 2
 
 Local Government Act 2002 (2002 No 84): sections 262, 266, 267(a)
 

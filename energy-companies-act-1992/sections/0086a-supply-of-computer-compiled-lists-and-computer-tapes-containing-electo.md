@@ -26,7 +26,7 @@
 
   - **(c)** the purposes described in paragraphs (a) and (b) of subsection (1) were purposes for which the supply of information was authorised under section 113(9) of the Electoral Act 1993.
 
-- **(3A)** **Electoral Commission**, in this section, means the Electoral Commission established by section 4B of the Electoral Act 1993.
+- **(3A)** **Electoral Commission**, in this section, means the Electoral Commission established by section 4B of the Electoral Act 1993.
 
 - **(4)** In this section, expressions (other than Electoral Commission) defined in the Electoral Act 1993 have the meanings so defined.
 
