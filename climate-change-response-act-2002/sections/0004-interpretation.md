@@ -470,13 +470,9 @@
 
   **registered lease**,—
 
-  - **(a)** in relation to a lease in respect of land registered under the Land Transfer Act 1952,—
+  - **(a)** in relation to a lease in respect of land registered under the Land Transfer Act 2017, means a lease registered under that Act:
 
-    - **(i)** means a lease registered under that Act; and
-
-    - **(ii)** includes a lease registered under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002:
-
-  - **(b)** in relation to a lease in respect of land that is not registered under the Land Transfer Act 1952, means a lease registered under the Deeds Registration Act 1908
+  - **(b)** in relation to a lease in respect of land that is not registered under the Land Transfer Act 2017, means a lease registered under the Deeds Registration Act 1908
 
   **Registrar** means the person appointed under section 11
 
@@ -793,7 +789,7 @@
 - Section 4(1) *recycle*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *registered*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *registered forestry right*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *registered lease*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *registered lease*: replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 4(1) *Registrar*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *Registrar of Motor Vehicles*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *relevant commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).

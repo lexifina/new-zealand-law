@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 District Court Act 2016 (2016 No 49): section 261
