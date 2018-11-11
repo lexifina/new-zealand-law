@@ -184,10 +184,10 @@
 - [Section 82: Lodging of certificates of extension](sections/0082-lodging-of-certificates-of-extension.md) *(repealed)*
 - [Section 83: Notation of access rights on land titles](sections/0083-notation-of-access-rights-on-land-titles.md)
 - [Section 84: Entry of permit and access particulars acts as notice only](sections/0084-entry-of-permit-and-access-particulars-acts-as-notice-only.md)
-- [Section 85: Land Transfer Act 1952 not to limit or affect rights under permits or rights of access](sections/0085-land-transfer-act-1952-not-to-limit-or-affect-rights-under-permits-or.md)
+- [Section 85: Land Transfer Act 2017 not to limit or affect rights under permits or rights of access](sections/0085-land-transfer-act-2017-not-to-limit-or-affect-rights-under-permits-or.md)
 - [Section 86: Notation of mineral ownership on land titles](sections/0086-notation-of-mineral-ownership-on-land-titles.md)
 - [Section 87: Certified copies of documents to be evidence](sections/0087-certified-copies-of-documents-to-be-evidence.md)
-- [Section 88: Recorded documents to be open for search](sections/0088-recorded-documents-to-be-open-for-search.md)
+- [Section 88: Recorded documents to be open for search](sections/0088-recorded-documents-to-be-open-for-search.md) *(repealed)*
 - [Section 89: Revision of records](sections/0089-revision-of-records.md)
 
 *Registers, records, and use of information*

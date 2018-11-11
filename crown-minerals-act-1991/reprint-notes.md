@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Resource Legislation Amendment Act 2017 (2017 No 15): section 206
 
 District Court Act 2016 (2016 No 49): section 261
@@ -55,7 +57,7 @@ Public Trust Act 2001 (2001 No 100): section 170(1)
 
 Forests (West Coast Accord) Act 2000 (2000 No 45): section 22
 
-Crown Minerals Amendment Act (No 2) 1997
+Crown Minerals Amendment Act (No 2) 1997
 
 Crown Minerals Amendment Act 1997
 

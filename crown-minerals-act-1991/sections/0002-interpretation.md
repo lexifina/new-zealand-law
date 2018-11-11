@@ -54,7 +54,7 @@
 
   **Crown land** means all land held in allodium by, or the fee simple title to which is vested in, the Crown whether by virtue of Crown prerogative, operation of law, any enactment, or any deed or instrument; and includes—
 
-  - **(a)** land alienated by way of lease or licence under section 66, section 68, or section 69 of the Land Act 1948; and
+  - **(a)** land alienated by way of lease or licence under section 66, section 68, or section 69 of the Land Act 1948; and
 
   - **(b)** Crown land within the meaning of paragraphs (a) to (f) of the definition of the term Crown land in section 2 of the Land Act 1948
 
@@ -70,7 +70,7 @@
 
   **discovery** means the discovery of a deposit or occurrence of a mineral
 
-  **draft minerals programme** means a programme prepared or in the course of preparation under section 15
+  **draft minerals programme** means a programme prepared or in the course of preparation under section 15
 
   **dwellinghouse** means any building, whether permanent or temporary, that is occupied, in whole or in part, as a residence; and includes any structure or outdoor living area that is accessory to, and used wholly or principally for the purposes of, the residence; but does not include the land upon which the residence is sited
 
@@ -218,7 +218,7 @@
 
   - **(a)** in relation to Crown land, the appropriate Minister within the meaning of subsection (2); and
 
-  - **(b)** in relation to land other than Crown land, the person or persons who hold the fee simple title to the land; and includes, except for the purposes of sections 8 and 49 to 52, the person or persons (other than the Crown) who owns or own the minerals in the land
+  - **(b)** in relation to land other than Crown land, the person or persons who hold the fee simple title to the land; and includes, except for the purposes of sections 8 and 49 to 52, the person or persons (other than the Crown) who owns or own the minerals in the land
 
   **participating interest** means an undivided share of a permit that is expressed as a percentage recorded on the permit
 
@@ -242,7 +242,7 @@
 
   - **(c)** any naturally occurring mixture of 1 or more hydrocarbons (other than coal) whether in a gaseous, liquid, or solid state, and 1 or more of the following, namely hydrogen sulphide, nitrogen, helium, or carbon dioxide—
 
-  and, except in sections 10 and 11, includes any petroleum as so defined which has been mined or otherwise recovered from its natural condition, or which has been so mined or otherwise recovered but which has been returned to a natural reservoir for storage purposes
+  and, except in sections 10 and 11, includes any petroleum as so defined which has been mined or otherwise recovered from its natural condition, or which has been so mined or otherwise recovered but which has been returned to a natural reservoir for storage purposes
 
   **petroleum mining permit** means a mining permit for petroleum
 
@@ -272,7 +272,7 @@
 
   **public notice**, when given by the Minister, means notice published in 1 or more daily newspapers circulating in the main metropolitan areas
 
-  **railway** means a railway within the meaning of the New Zealand Railways Corporation Act 1981 and also within the meaning of section 2 of the Public Works Act 1981
+  **railway** means a railway within the meaning of the New Zealand Railways Corporation Act 1981 and also within the meaning of section 2 of the Public Works Act 1981
 
   **regulations** means regulations made under this Act
 
@@ -298,9 +298,9 @@
 
   **road** means—
 
-  - **(a)** a road within the meaning of section 121 of the Public Works Act 1981 or section 315 of the Local Government Act 1974:
+  - **(a)** a road within the meaning of section 121 of the Public Works Act 1981 or section 315 of the Local Government Act 1974:
 
-  - **(b)** a motorway within the meaning of section 2 of the Public Works Act 1981:
+  - **(b)** a motorway within the meaning of section 2 of the Public Works Act 1981:
 
   - **(c)** a limited access road within the meaning of section 153 of the Public Works Act 1981 or section 346 of the Local Government Act 1974:
 
@@ -338,7 +338,7 @@
 
   **submission** means a written submission
 
-  **subsequent permit** means a permit granted in accordance with section 32
+  **subsequent permit** means a permit granted in accordance with section 32
 
   **territorial sea** means the territorial sea of New Zealand as defined by section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
@@ -407,7 +407,7 @@
 - Section 2(1) *mining operations*: replaced, on 24 May 2013, by section 9(8) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *mining permit*: amended, on 28 September 1993, by section 2(2)﻿(d) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *Minister*: replaced, on 24 May 2013, by section 9(9) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *occupier* paragraph (a): amended, on 21 August 2003, by section 3 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 2(1) *occupier* paragraph (a): amended, on 21 August 2003, by section 3 of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 2(1) *occupier* paragraph (b): amended, on 24 May 2013, by section 9(10) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *offshore*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *owner* paragraph (b): amended, on 28 September 1993, by section 2(2)﻿(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).

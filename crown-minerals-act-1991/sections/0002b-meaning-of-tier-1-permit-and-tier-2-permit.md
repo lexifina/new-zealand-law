@@ -10,7 +10,7 @@
 
   - **(d)** a mining permit that relates to a mineral listed in the first column of Schedule 5, if, in any 1 permit year in the next 5 permit years of its life, the annual royalty or annual production in relation to the permit will be, in the Minister's estimation, equal to or more than the amount specified in the third or fourth column of that schedule:
 
-  - **(e)** a permit that (irrespective of the type of mineral to which the permit relates, the year of the permit's life, or any threshold amounts specified for the mineral to which the permit relates in Schedule 5)—
+  - **(e)** a permit that (irrespective of the type of mineral to which the permit relates, the year of the permit's life, or any threshold amounts specified for the mineral to which the permit relates in Schedule 5)—
 
     - **(i)** relates to an underground operation or an operation that is (whether wholly or partially) 50 metres or more beyond the seaward side of the mean high-water mark; and
 

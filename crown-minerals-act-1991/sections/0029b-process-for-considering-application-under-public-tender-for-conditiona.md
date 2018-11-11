@@ -2,9 +2,9 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a Tier 1 permit for exploration is offered for allocation by public tender under section 24(1); and
+  - **(a)** a Tier 1 permit for exploration is offered for allocation by public tender under section 24(1); and
 
-  - **(b)** a tender made in response to the offer under section 24(1) states that it is to be considered in accordance with this section; and
+  - **(b)** a tender made in response to the offer under section 24(1) states that it is to be considered in accordance with this section; and
 
   - **(c)** the proposed work programme provided with the tender contains an exploration drilling committal date.
 
