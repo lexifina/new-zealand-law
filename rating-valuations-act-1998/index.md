@@ -12,9 +12,9 @@
 - [Section 3: Valuer-General](sections/0003-valuer-general.md)
 - [Section 4: Functions and powers of Valuer-General](sections/0004-functions-and-powers-of-valuer-general.md)
 - [Section 5: Valuer-General may make rules setting requirements in relation to valuations and district valuation rolls](sections/0005-valuer-general-may-make-rules-setting-requirements-in-relation-to-valu.md)
-- [Section 5A: Meaning of certificate of title](sections/0005a-meaning-of-certificate-of-title.md)
-- [Section 5B: What constitutes rating unit if there is certificate of title](sections/0005b-what-constitutes-rating-unit-if-there-is-certificate-of-title.md)
-- [Section 5C: What constitutes rating unit if there is no certificate of title](sections/0005c-what-constitutes-rating-unit-if-there-is-no-certificate-of-title.md)
+- [Section 5A: Meaning of record of title](sections/0005a-meaning-of-record-of-title.md)
+- [Section 5B: What constitutes rating unit if there is record of title](sections/0005b-what-constitutes-rating-unit-if-there-is-record-of-title.md)
+- [Section 5C: What constitutes rating unit if there is no record of title](sections/0005c-what-constitutes-rating-unit-if-there-is-no-record-of-title.md)
 
 ### Part 2: District valuation rolls
 
