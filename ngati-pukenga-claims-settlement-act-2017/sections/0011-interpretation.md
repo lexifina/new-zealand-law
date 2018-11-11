@@ -98,12 +98,11 @@
 
   - **(d)** the days observed as the anniversaries of the provinces of Auckland and Wellington.
 
-- **(2)** In this Act, unless the context otherwise requires, until the Land Transfer Act 1952 is repealed by the Land Transfer Act 2017,—
+- **(2)**
 
-  - **(a)** a reference to the Land Transfer Act 2017 is a reference to the Land Transfer Act 1952:
+- **(3)**
 
-  - **(b)** a reference to a record of title is a reference to a computer register or, as appropriate, to a computer freehold register, computer interest register, or certificate of title:
+## History
 
-  - **(c)** a reference to a provision of the Land Transfer Act 2017 is a reference to the provision of the Land Transfer Act 1952 that is replaced by, or corresponds to, that provision of the Land Transfer Act 2017.
-
-- **(3)** This subsection and subsection (2) are repealed on the date on which the Land Transfer Act 1952 is repealed.
+- Section 11(2): repealed, on 12 November 2018, by section 11(3).
+- Section 11(3): repealed, on 12 November 2018, by section 11(3).
