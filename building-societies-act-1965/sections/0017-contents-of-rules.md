@@ -76,7 +76,7 @@
 
   - **(a)** before issuing the shares, give to the Registrar a statement in writing setting out the terms on which the shares are to be issued and on which they may be withdrawn:
 
-  - **(b)** before 31 March 1982, amend its rules pursuant to section 19 to expressly authorise the issue of shares not inconsistent with the provisions of this Act.
+  - **(b)** before 31 March 1982, amend its rules pursuant to section 19 to expressly authorise the issue of shares not inconsistent with the provisions of this Act.
 
 - **(5B)** Notwithstanding anything to the contrary in a society's rules, no society shall, on or after 1 April 1981, issue shares on terms which give the society any right—
 

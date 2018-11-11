@@ -16,7 +16,7 @@
 
 - **(4)** The registration by the Registrar of notice of the union or transfer shall operate, by virtue of this subsection and without further assurance, as an effectual transfer and assignment, as at the date of the registration, to the united society or, as the case may be, to the society to which the engagements are transferred, of the funds, property, and assets of the relevant society, or, as the case may be, of such part of those funds, property, and assets as are provided for by the resolution to approve the union or to effect the transfer, as the case may be.
 
-- **(5)** Where by virtue of subsection (4) any land or interest in land becomes vested in the united society or, as the case may require, the society to which the engagements are transferred, the District Land Registrar, on the request of the said society and on payment of the appropriate fee, and on being satisfied, by statutory declaration or otherwise, of the title of the said society, shall make such entries in the register and on any outstanding documents of title and generally do such things as may be necessary to give effect to that subsection.
+- **(5)** Where by virtue of subsection (4) any land or interest in land becomes vested in the united society or, as the case may require, the society to which the engagements are transferred, the Registrar-General of Land, on the request of the said society and on payment of the appropriate fee, and on being satisfied, by statutory declaration or otherwise, of the title of the said society, shall make such entries in the register and generally do such things as may be necessary to give effect to that subsection.
 
 - **(6)** The union or transfer of engagements shall not affect the rights of any creditor of the relevant society.
 
@@ -26,3 +26,4 @@
 
 - Section 34: replaced, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 34(3): replaced, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 34(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

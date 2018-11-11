@@ -44,7 +44,7 @@
 
   - **(b)** a licensee's interest under—
 
-    - **(i)** a licence to occupy (within the meaning of section 121A of the Land Transfer Act 1952); or
+    - **(i)** a licence to occupy (within the meaning of section 122 of the Land Transfer Act 2017); or
 
     - **(ii)** a deferred payment licence (within the meaning of section 2 of the Land Act 1948)
 
@@ -60,7 +60,7 @@
 
   **officer**, in relation to a society, includes a director, manager, or secretary
 
-  **permanent society** has the meaning assigned to it by section 10
+  **permanent society** has the meaning assigned to it by section 10
 
   **prescribed** means prescribed by regulations made under this Act
 
@@ -84,7 +84,7 @@
 
   **share** includes stock
 
-  **special resolution** has the meaning assigned to it by section 81
+  **special resolution** has the meaning assigned to it by section 81
 
   **terminating society** has the meaning assigned to it by section 10; and, where a permanent society in existence at the commencement of this Act had, on 1 August 1965, shareholders in terminating groups, includes that part of the society's activities which relates to terminating groups.
 
@@ -108,6 +108,7 @@
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 5(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *land*: replaced, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 2(1) *land* paragraph (b)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) *licensed auditor*: repealed, on 1 April 2014, by section 5(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *Minister*: replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) *participatory security*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

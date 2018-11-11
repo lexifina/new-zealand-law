@@ -2,7 +2,7 @@
 
 - **(1)** No company into which a society has become converted in accordance with this Part, and no person acting on behalf of any such company, shall, at any time after the expiry of 3 years from the conversion date, conduct any ballot for the purpose of ascertaining the entitlement of any person to receive prizes.
 
-- **(2)** Every company that, at any time after its conversion from a society pursuant to this Part, is under a liability to any person to hold ballots for the purpose of ascertaining the entitlement of any person to receive prizes shall, before the expiry of 3 years from the conversion date, except to the extent that such liabilities may have been otherwise discharged, discharge those liabilities in accordance with regulations made under section 113Q.
+- **(2)** Every company that, at any time after its conversion from a society pursuant to this Part, is under a liability to any person to hold ballots for the purpose of ascertaining the entitlement of any person to receive prizes shall, before the expiry of 3 years from the conversion date, except to the extent that such liabilities may have been otherwise discharged, discharge those liabilities in accordance with regulations made under section 113Q.
 
 - **(3)** Every company, and every person acting on behalf of a company, commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 

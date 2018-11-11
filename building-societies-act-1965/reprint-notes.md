@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
 Part 1 subpart 1
 
@@ -76,7 +78,7 @@ Judicature Amendment Act 1979 (1979 No 124): section 12
 
 Reserve Bank of New Zealand Amendment Act 1973 (1973 No 16): section 14(2)
 
-Age of Majority Act 1970 (1970 No 137): section 6
+Age of Majority Act 1970 (1970 No 137): section 6
 
 Building Societies Amendment Act 1970
 
