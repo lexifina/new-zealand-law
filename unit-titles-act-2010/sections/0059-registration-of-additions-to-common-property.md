@@ -14,7 +14,7 @@
 
 - **(5)** The Registrar must register any transfer to which subsection (1) refers by—
 
-  - **(a)** entering a memorial of the transfer on the relevant computer register; and
+  - **(a)** entering a memorial of the transfer on the relevant record of title; and
 
   - **(b)** noting a memorial of the transfer on the supplementary record sheet.
 
@@ -25,3 +25,7 @@
   - **(b)** subject to any instrument of mortgage, encumbrance, charge, lease, or sublease affecting the owner's unit as if the beneficial interest in the transferred land had been included in the instrument expressly.
 
 - **(7)** Nothing in this section restricts section 47.
+
+## History
+
+- Section 59(5)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

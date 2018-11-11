@@ -2,11 +2,11 @@
 
 - **(1)** A unit plan for the subdivision of land must not be deposited—
 
-  - **(a)** while the computer register to any land to which it relates is limited in any manner referred to in Part 12 of the Land Transfer Act 1952:
+  - **(a)** while the record of title to any land to which it relates is limited in any manner referred to in subpart 4 of Part 4 of the Land Transfer Act 2017, or is a qualified record of title under that Act:
 
-  - **(b)** while the land to which it relates is held in more than 1 computer register created under the Land Transfer Act 1952:
+  - **(b)** while the land to which it relates is held in more than 1 record of title created under the Land Transfer Act 2017:
 
-  - **(c)** unless the land to which it relates is the whole of the land in a computer register created under the Land Transfer Act 1952:
+  - **(c)** unless the land to which it relates is the whole of the land in a record of title created under the Land Transfer Act 2017:
 
   - **(d)** unless the grantor of the lease or licence, if the land is held under a lease or licence, the registered owner of any mortgage, encumbrance, or charge affecting the land or any part of it, and every caveator whose caveat against the land was lodged with the Registrar before deposit of the plan, have consented in writing to its being deposited.
 
@@ -30,5 +30,8 @@
 
 ## History
 
+- Section 32(1)﻿(a): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 32(1)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 32(1)﻿(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 32(2)﻿(b): amended, on 30 May 2017, by section 15(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 32(3)﻿(b): repealed, on 30 May 2017, by section 15(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

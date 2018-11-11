@@ -81,12 +81,14 @@
 - [Section 41: Reassessment of ownership interest and utility interest](sections/0041-reassessment-of-ownership-interest-and-utility-interest.md)
 - [Section 42: Registrar to be notified of reassessment](sections/0042-registrar-to-be-notified-of-reassessment.md)
 
-#### Subpart 6: Computer registers, etc
+#### Subpart 6: Records of title, etc
 
-- [Section 43: Creation of computer registers where land subdivided to create unit title development](sections/0043-creation-of-computer-registers-where-land-subdivided-to-create-unit-ti.md)
-- [Section 44: Creation of computer register where principal unit subdivided to create subsidiary unit title development](sections/0044-creation-of-computer-register-where-principal-unit-subdivided-to-creat.md)
-- [Section 45: No computer registers for base land, subdivided principal unit, or component parts of stratum estate](sections/0045-no-computer-registers-for-base-land-subdivided-principal-unit-or-compo.md)
-- [Section 46: No computer register to be created for common property](sections/0046-no-computer-register-to-be-created-for-common-property.md)
+> Subpart 6 heading: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+
+- [Section 43: Creation of records of title where land subdivided to create unit title development](sections/0043-creation-of-records-of-title-where-land-subdivided-to-create-unit-titl.md)
+- [Section 44: Creation of record of title where principal unit subdivided to create subsidiary unit title development](sections/0044-creation-of-record-of-title-where-principal-unit-subdivided-to-create.md)
+- [Section 45: No records of title for base land, subdivided principal unit, or component parts of stratum estate](sections/0045-no-records-of-title-for-base-land-subdivided-principal-unit-or-compone.md)
+- [Section 46: No record of title to be created for common property](sections/0046-no-record-of-title-to-be-created-for-common-property.md)
 - [Section 47: Supplementary record sheets](sections/0047-supplementary-record-sheets.md)
 - [Section 48: Noting of subsidiary unit title development](sections/0048-noting-of-subsidiary-unit-title-development.md)
 - [Section 49: New unit plans](sections/0049-new-unit-plans.md)
@@ -142,7 +144,7 @@
 
 #### Subpart 11: Miscellaneous provisions relating to creation of, and dealings with, unit title developments
 
-- [Section 72: Application of Land Transfer Act 1952 to stratum estates](sections/0072-application-of-land-transfer-act-1952-to-stratum-estates.md)
+- [Section 72: Application of Land Transfer Act 2017 to stratum estates](sections/0072-application-of-land-transfer-act-2017-to-stratum-estates.md)
 - [Section 73: Incidental rights](sections/0073-incidental-rights.md)
 
 *Scheme following destruction or damage*
@@ -358,7 +360,7 @@
 - [Section 197: Consents to deposit of plan](sections/0197-consents-to-deposit-of-plan.md)
 - [Section 198: Mortgages and charges to be discharged before deposit of unit plan](sections/0198-mortgages-and-charges-to-be-discharged-before-deposit-of-unit-plan.md)
 - [Section 199: Effect of deposit of unit plan](sections/0199-effect-of-deposit-of-unit-plan.md)
-- [Section 200: Creation of computer register in respect of units](sections/0200-creation-of-computer-register-in-respect-of-units.md)
+- [Section 200: Creation of record of title in respect of units](sections/0200-creation-of-record-of-title-in-respect-of-units.md)
 
 ### Part 5: General provisions
 

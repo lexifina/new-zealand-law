@@ -10,8 +10,12 @@
 
     - **(ii)** the fee simple estate, or (as the case may be) the estate as lessee or licensee, in that part of the principal unit that immediately before the cancellation comprised units:
 
-  - **(b)** except as provided in paragraph (c), an easement or covenant of a kind referred to in section 62 continues and must be registered against the computer register of the principal unit:
+  - **(b)** except as provided in paragraph (c), an easement or covenant of a kind referred to in section 62 continues and must be registered against the record of title of the principal unit:
 
   - **(c)** every easement or covenant over any unit and every easement or covenant appurtenant to a unit is cancelled.
 
 - **(3)** This section is subject to section 182.
+
+## History
+
+- Section 181(2)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

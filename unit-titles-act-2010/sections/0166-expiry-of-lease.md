@@ -16,7 +16,7 @@
 
   - **(a)** cancel the unit plan; and
 
-  - **(b)** cancel the computer register for each of the units; and
+  - **(b)** cancel the record of title for each of the units; and
 
   - **(c)** enter a memorial to the effect that the lease has expired.
 
@@ -29,4 +29,5 @@
 - Section 166(1): amended, on 5 December 2013, by section 19(1) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 166(3): amended, on 5 December 2013, by section 19(2) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 166(5): amended, on 5 December 2013, by section 19(3) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 166(5)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 166(7): replaced, on 5 December 2013, by section 19(4) of the Unit Titles Amendment Act 2013 (2013 No 140).

@@ -2,7 +2,7 @@
 
 - **(1)** The instrument of transfer of the whole or any part or parts of the common property must, when lodged for registration, be accompanied by a new unit plan in substitution for the existing unit plan.
 
-- **(2)** The requirements of subsection (1) are in addition to any plan that the Registrar may require to be deposited under section 167 of the Land Transfer Act 1952.
+- **(2)** The requirements of subsection (1) are in addition to any plan that the Registrar may require to be deposited under section 224 of the Land Transfer Act 2017.
 
 - **(3)** If a unit plan referred to in this section includes a stage unit plan,—
 
@@ -16,6 +16,11 @@
 
   - **(a)** noting a memorial of the transfer on the supplementary record sheet and any other appropriate record; and
 
-  - **(b)** creating in the name of the transferee a computer register for the land transferred free from any incidental rights existing over the land under section 73.
+  - **(b)** creating in the name of the transferee a record of title for the land transferred free from any incidental rights existing over the land under section 73.
 
 - **(6)** Nothing in this section restricts section 47.
+
+## History
+
+- Section 57(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 57(5)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

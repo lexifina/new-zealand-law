@@ -107,7 +107,7 @@
 
 ### General provisions
 
-  - **(l)** subparts 2 to 5 of Part 5 contain general provisions, including provisions providing for relief for members of the body corporate who represent the minority when voting at a body corporate meeting, and transitional provisions (*see also* Schedule 1AA for further transitional provisions).
+  - **(l)** subparts 2 to 5 of Part 5 contain general provisions, including provisions providing for relief for members of the body corporate who represent the minority when voting at a body corporate meeting, and transitional provisions (*see also* Schedule 1AA for further transitional provisions).
 
 - **(2)** This section is by way of explanation only.
   If a provision of this or any other Act is inconsistent with this section, the other provision prevails.

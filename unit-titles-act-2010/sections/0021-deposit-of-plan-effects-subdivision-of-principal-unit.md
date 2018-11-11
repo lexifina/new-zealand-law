@@ -1,6 +1,6 @@
 # Section 21: Deposit of plan effects subdivision of principal unit
 
-- **(1)** The subdivision of a principal unit to create a subsidiary unit title development is effected by the deposit under the Land Transfer Act 1952 of a unit plan—
+- **(1)** The subdivision of a principal unit to create a subsidiary unit title development is effected by the deposit under the Land Transfer Act 2017 of a unit plan—
 
   - **(a)** identifying the principal unit to be subdivided; and
 
@@ -15,3 +15,7 @@
   - **(b)** accompanied by a copy of the resolution required by section 20(4).
 
 - **(3)** Despite section 216, in relation to an application under subsection (2), the certificate required by section 216 must be lodged with the Registrar by the person making the application to deposit the plan.
+
+## History
+
+- Section 21(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

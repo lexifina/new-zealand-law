@@ -62,8 +62,6 @@
 
   **complete unit plan** means a plan described in section 25(3)
 
-  **computer register** has the meaning given to it by section 4 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; and includes a certificate of title
-
   **control period** has the meaning given to it in section 6
 
   **covenant** means a positive covenant or a restrictive covenant within the meaning of section 4 of the Property Law Act 2007
@@ -88,7 +86,7 @@
 
   **infrastructure** includes pipes, wires, ducts, conduits, gutters, watercourses, cables, channels, flues, conducting, or transmission equipment necessary for the provision of water, sewerage, drainage, stormwater removal, gas, electricity, oil, shelter, protection from fire, security, rubbish collection, air, telephone connection, Internet access, radio reception, television reception, or any other services or utilities to or from a unit or to or from the common property
 
-  **land** means land within the meaning of the Land Transfer Act 1952
+  **land** means land within the meaning of the Land Transfer Act 2017
 
   **layered unit title development** has the meaning given to it in section 19(1)
 
@@ -102,7 +100,7 @@
 
   **owner**, in relation to any unit,—
 
-  - **(a)** means the person or persons for the time being registered as proprietor of the stratum estate in the unit under the Land Transfer Act 1952; and
+  - **(a)** means the person or persons for the time being registered as owner of the stratum estate in the unit under the Land Transfer Act 2017; and
 
   - **(b)** in sections 105, 124, 126, 127, and 163, includes a person in actual occupation of a unit under a binding and unconditional agreement for sale and purchase
 
@@ -128,7 +126,7 @@
 
   **registered valuer** means a registered valuer within the meaning of the Valuers Act 1948
 
-  **Registrar**, in relation to any land, means the Registrar-General of Land as defined in the Land Transfer Act 1952
+  **Registrar**, in relation to any land, means the Registrar-General of Land as defined in the Land Transfer Act 2017
 
   **regulations** means regulations in force under this Act
 
@@ -154,11 +152,11 @@
 
   **supplementary record sheet**, in relation to any unit plan and body corporate, means the supplementary record sheet created by the Registrar under section 47 in relation to that unit plan and body corporate
 
-  **to register** means to register under the Land Transfer Act 1952
+  **to register** means to register under the Land Transfer Act 2017
 
   **unit**, in relation to any land, means a part of the land consisting of a space of any shape situated below, on, or above the surface of the land, or partly in one such situation and partly in another or others, all the dimensions of which are limited, and that is designed for separate ownership
 
-  **unit plan** means a plan that has been or is intended to be deposited under the Land Transfer Act 1952 in accordance with this Act, and includes—
+  **unit plan** means a plan that has been or is intended to be deposited under the Land Transfer Act 2017 in accordance with this Act, and includes—
 
   - **(a)** a proposed unit development plan:
 
@@ -184,7 +182,13 @@
 
 - Section 5(1) *access lot*: replaced, on 5 December 2013, by section 4 of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 5(1) *body corporate operational rules*: replaced, on 30 May 2017, by section 10(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) *computer register*: repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(1) *land*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(1) *owner* paragraph (a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(1) *ownership interest*: inserted, on 30 May 2017, by section 10(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 5(1) *ownership interest* and *proposed ownership interest*: repealed, on 30 May 2017, by section 10(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 5(1) *proposed ownership interest*: replaced, on 30 May 2017, by section 10(3) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) *Registrar*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(1) *to register*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(1) *unit plan*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(1) *utility interest*: replaced, on 30 May 2017, by section 10(4) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

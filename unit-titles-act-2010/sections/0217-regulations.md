@@ -26,7 +26,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(l)** prescribing the form and content of certificates:
 
-- **(m)** prescribing for matters relating to the computer register and requirements for depositing unit plans and amendments to unit plans with the Registrar:
+- **(m)** prescribing for matters relating to the register and requirements for depositing unit plans and amendments to unit plans with the Registrar:
 
 - **(n)** imposing fees and charges for anything authorised by this Act:
 
@@ -37,3 +37,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - **(q)** prescribing forms for the purposes of this Act:
 
 - **(r)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+## History
+
+- Section 217(m): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

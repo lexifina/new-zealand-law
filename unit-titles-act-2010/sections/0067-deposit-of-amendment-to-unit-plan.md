@@ -14,12 +14,14 @@
 
 - **(3)** On the deposit of the amendment to the unit plan and the registration of any transfers or other instruments, the Registrar must—
 
-  - **(a)** cancel the existing computer registers for the units affected by the amended boundaries; and
+  - **(a)** cancel the existing records of title for the units affected by the amended boundaries; and
 
-  - **(b)** create separate computer registers in accordance with the amendment to the unit plan for the units affected by the amended boundaries; and
+  - **(b)** create separate records of title in accordance with the amendment to the unit plan for the units affected by the amended boundaries; and
 
   - **(c)** enter a reference to the amended unit plan on the supplementary record sheet.
 
 ## History
 
 - Section 67(1)﻿(b)﻿(i): amended, on 30 May 2017, by section 28 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 67(3)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 67(3)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

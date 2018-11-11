@@ -36,13 +36,13 @@
 
   - **(a)** note on the supplementary record sheet a memorial of the merger; and
 
-  - **(b)** enter on the existing computer register for the base land a memorial of the merger; and
+  - **(b)** enter on the existing record of title for the base land a memorial of the merger; and
 
-  - **(c)** cancel the existing computer register in respect of the stratum estate in leasehold in each of the units and create a computer register in respect of the stratum estate in freehold in each of the units to the person entitled to it in accordance with subsection (4)﻿(a) or (b); and
+  - **(c)** cancel the existing record of title in respect of the stratum estate in leasehold in each of the units and create a record of title in respect of the stratum estate in freehold in each of the units to the person entitled to it in accordance with subsection (4)﻿(a) or (b); and
 
-  - **(d)** in the case of any registered interest, caveat, or notice of claim existing on a computer register for the stratum estate in leasehold in a unit immediately before cancellation, enter that registered interest, caveat, or notice of claim on the new computer register for the stratum estate in freehold for that unit; and
+  - **(d)** in the case of any registered interest, caveat, or notice of claim existing on a record of title for the stratum estate in leasehold in a unit immediately before cancellation, enter that registered interest, caveat, or notice of claim on the new record of title for the stratum estate in freehold for that unit; and
 
-  - **(e)** cancel the existing computer register for the base land.
+  - **(e)** cancel the existing record of title for the base land.
 
 - **(6)** The merger has no effect on any easement or covenant to which the base land is subject or on any easement or covenant that is appurtenant to the base land.
 
@@ -54,5 +54,7 @@
 - Section 169(3): replaced, on 30 May 2017, by section 40 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 169(4): replaced, on 30 May 2017, by section 40 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 169(5): replaced, on 30 May 2017, by section 40 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 169(5)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 169(5)﻿(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 169(6): inserted, on 30 May 2017, by section 40 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 169(7): inserted, on 30 May 2017, by section 40 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

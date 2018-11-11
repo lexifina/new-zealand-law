@@ -12,6 +12,11 @@
 
   - **(b)** as tenants in common in shares corresponding to the shares in which the unit of which they were the owners was vested in them immediately before the cancellation, if that unit was then vested in them as tenants in common.
 
-- **(3)** If subsection (1) applies, the Registrar must create a computer register for the land in accordance with section 180(2) or 182.
+- **(3)** If subsection (1) applies, the Registrar must create a record of title for the land in accordance with section 180(2) or 182.
 
-- **(4)** If subsection (2) applies, the Registrar must create a computer register for the principal unit in accordance with section 181 or 182.
+- **(4)** If subsection (2) applies, the Registrar must create a record of title for the principal unit in accordance with section 181 or 182.
+
+## History
+
+- Section 184(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 184(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
