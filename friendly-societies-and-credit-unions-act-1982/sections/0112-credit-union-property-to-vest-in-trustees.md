@@ -14,10 +14,12 @@
 
   - **(c)** section 31 (which relates to the delegation of duties by a trustee); and
 
-  - **(d)** section 32 (which requires a District Land Registrar to be advised of the names of trustees); and
+  - **(d)** section 32 (which requires the Registrar-General of Land to be advised of the names of trustees); and
 
-  - **(e)** section 33 (which relates to dealing with land under the Land Transfer Act 1952).
+  - **(e)** section 33 (which relates to dealing with land under the Land Transfer Act 2017).
 
 ## History
 
 - Section 112(1A): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 112(3)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 112(3)﻿(e): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

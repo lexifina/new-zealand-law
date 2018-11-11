@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Electronic Interactions Reform Act 2017 (2017 No 50):
 Part 3 subpart 8
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
 Part 1 subpart 9
 

@@ -52,7 +52,7 @@
 - [Section 29: Property to vest in trustees](sections/0029-property-to-vest-in-trustees.md)
 - [Section 30: Registrar may authorise transfer of property to existing trustees](sections/0030-registrar-may-authorise-transfer-of-property-to-existing-trustees.md)
 - [Section 31: Delegation of duties by trustee](sections/0031-delegation-of-duties-by-trustee.md)
-- [Section 32: Notice to District Land Registrar of names of trustees](sections/0032-notice-to-district-land-registrar-of-names-of-trustees.md)
+- [Section 32: Notice to Registrar-General of Land of names of trustees](sections/0032-notice-to-registrar-general-of-land-of-names-of-trustees.md)
 - [Section 33: Dealing with land under Land Transfer Act](sections/0033-dealing-with-land-under-land-transfer-act.md)
 - [Section 34: Officers required to give security](sections/0034-officers-required-to-give-security.md)
 - [Section 35: Duty of officers to account](sections/0035-duty-of-officers-to-account.md)
