@@ -4,4 +4,4 @@ In carrying out their functions and duties under this Act, the Board and every i
 
 ## History
 
-- Section 156: amended, on 1 April 2010, by section 18 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 156: amended, on 1 April 2010, by section 18 of the Electricity Amendment Act 2006 (2006 No 70).

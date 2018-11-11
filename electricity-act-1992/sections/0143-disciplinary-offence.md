@@ -30,4 +30,4 @@ For the purposes of this Part, a person to whom this Part applies is guilty of a
 
 ## History
 
-- Section 143: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 143: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

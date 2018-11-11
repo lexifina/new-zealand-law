@@ -4,4 +4,4 @@ Subject to any order of the court, every decision, direction, or order of the Bo
 
 ## History
 
-- Section 147ZG: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147ZG: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

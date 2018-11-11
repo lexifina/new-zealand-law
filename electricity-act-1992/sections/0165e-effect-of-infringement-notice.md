@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 165E: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 165E: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).

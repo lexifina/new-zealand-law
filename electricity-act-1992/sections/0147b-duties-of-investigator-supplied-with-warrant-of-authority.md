@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 147B: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147B: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 147B(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 167: substituted, on 1 April 2010, by section 25 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 167: substituted, on 1 April 2010, by section 25 of the Electricity Amendment Act 2006 (2006 No 70).

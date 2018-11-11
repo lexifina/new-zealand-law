@@ -4,4 +4,4 @@ No person shall be deemed to be employed in the service of the Crown for the pur
 
 ## History
 
-- Schedule 2 clause 14: amended, on 1 April 2010, by section 28(f) of the Electricity Amendment Act 2006 (2006 No 70).
+- Schedule 2 clause 14: amended, on 1 April 2010, by section 28(f) of the Electricity Amendment Act 2006 (2006 No 70).

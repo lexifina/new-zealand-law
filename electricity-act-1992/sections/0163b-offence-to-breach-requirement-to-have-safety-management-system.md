@@ -4,5 +4,5 @@ Every person who, being an electricity generator or an electricity distributor, 
 
 ## History
 
-- Section 163B: inserted, on 1 April 2010, by section 22 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 163B: inserted, on 1 April 2010, by section 22 of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 163B: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

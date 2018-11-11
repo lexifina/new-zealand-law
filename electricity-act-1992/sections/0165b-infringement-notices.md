@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 165B: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 165B: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 165B(1): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 165B(1)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 165B(1)﻿(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

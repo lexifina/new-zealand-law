@@ -14,4 +14,4 @@ An individual is entitled to be registered under this subpart if the individual 
 
 ## History
 
-- Section 91: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 91: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

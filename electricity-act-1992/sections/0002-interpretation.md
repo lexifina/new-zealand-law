@@ -274,7 +274,7 @@
 
     - **(ii)** any person with a greater interest in the property than the consumer (such as the consumer's landlord); or
 
-    - **(iii)** any body corporate under the Unit Titles Act 2010 or the registered proprietor of the land to which the unit plan relates; and
+    - **(iii)** any body corporate under the Unit Titles Act 2010 or the registered owner of the land to which the unit plan relates; and
 
   - **(b)** entered into by the electricity distributor or the electricity retailer; and
 
@@ -309,12 +309,12 @@
 ## History
 
 - Section 2(1) *all practicable steps*: repealed, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
-- Section 2(1) *applicable minimum standards for registration*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *applicable minimum standards for registration*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *Commission*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *Commission's board* or *board*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
-- Section 2(1) *Committee*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *Committee*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *community trust*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
-- Section 2(1) *condition*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *condition*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 29(2)﻿(a) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 29(2)﻿(b) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *corporation*: replaced, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
@@ -330,14 +330,14 @@
 - Section 2(1) *electricity governance regulations*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *electricity operator*: substituted, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
 - Section 2(1) *electricity operator* paragraph (b): amended, on 22 October 2003, by section 3 of the Electricity Amendment Act 2003 (2003 No 72).
-- Section 2(1) *employer licence*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *employer licence*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *fire brigade*: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) *GPS objectives and outcomes*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *industry participant*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
-- Section 2(1) *infringement fee*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *infringement notice*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *infringement offence*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *investigator*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *infringement fee*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *infringement notice*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *infringement offence*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *investigator*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *level crossing*: substituted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *lines*: inserted, on 18 October 2004, by section 4(2) of the Electricity Amendment Act 2004 (2004 No 80).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
@@ -346,22 +346,22 @@
 - Section 2(1) *national grid*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *official standard* paragraph (a): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 2(1) *performance standards*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
-- Section 2(1) *place*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *Plumbers, Gasfitters, and Drainlayers Board*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *place*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *Plumbers, Gasfitters, and Drainlayers Board*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *point of supply*: substituted, on 8 August 2001, by section 7(1) of the Electricity Amendment Act 2001 (2001 No 40).
-- Section 2(1) *practising licence*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *prescribed electrical work* paragraph (a): amended, on 1 April 2010, by section 6(6) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *prescribed electrical work* paragraph (d): amended, on 1 April 2010, by section 6(6) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *prescribed electrical work* paragraph (e): added, on 1 April 2010, by section 6(7) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *provisional licence*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *practising licence*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *prescribed electrical work* paragraph (a): amended, on 1 April 2010, by section 6(6) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *prescribed electrical work* paragraph (d): amended, on 1 April 2010, by section 6(6) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *prescribed electrical work* paragraph (e): added, on 1 April 2010, by section 6(7) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *provisional licence*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *publicise*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
-- Section 2(1) *qualified engineer*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *qualifying experience*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *qualified engineer*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *qualifying experience*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *reasonably practicable*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
-- Section 2(1) *recognised certificate*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *register*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *registered*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *registered person*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *recognised certificate*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *register*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *registered*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *registered person*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *report date*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *reporting period*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *reserve energy*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
@@ -376,19 +376,20 @@
 - Section 2(1) *serious harm*: inserted, on 5 December 2006, by section 6(1) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *serious harm* paragraph (c): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *subsidiary*: repealed, on 28 September 1993, by section 2(1) of the Electricity Amendment Act 1993 (1993 No 143).
-- Section 2(1) *supervision*: amended, on 1 April 2010, by section 6(8) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *supervisor of electrical work*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *supervision*: amended, on 1 April 2010, by section 6(8) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *supervisor of electrical work*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *telecommunications line*: amended, on 20 December 2001, by section 158 of the Telecommunications Act 2001 (2001 No 103).
-- Section 2(1) *tradesperson*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *trainee*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *tradesperson*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *trainee*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *Transpower*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *works* paragraph (b): substituted, on 1 November 2010, by section 162(2) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *WorkSafe*: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 2(2): repealed, on 1 April 2010, by section 6(9) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(2): repealed, on 1 April 2010, by section 6(9) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(3): substituted, on 8 August 2001, by section 7(3) of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 2(3) *property* paragraph (c): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2011 No 22).
+- Section 2(3) *specific agreement* paragraph (a)﻿(iii): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(3) *specific agreement* paragraph (a)﻿(iii): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2011 No 22).
 - Section 2(4): added, on 8 August 2001, by section 7(3) of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 2(5): added, on 8 August 2001, by section 7(3) of the Electricity Amendment Act 2001 (2001 No 40).

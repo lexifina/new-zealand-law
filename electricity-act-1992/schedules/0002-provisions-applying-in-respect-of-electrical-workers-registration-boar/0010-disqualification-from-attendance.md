@@ -4,5 +4,5 @@ No member of the Board shall be entitled to be present or vote or otherwise part
 
 ## History
 
-- Schedule 2 clause 10: amended, on 1 April 2010, by section 28(b) of the Electricity Amendment Act 2006 (2006 No 70).
-- Schedule 2 clause 10: amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).
+- Schedule 2 clause 10: amended, on 1 April 2010, by section 28(b) of the Electricity Amendment Act 2006 (2006 No 70).
+- Schedule 2 clause 10: amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).

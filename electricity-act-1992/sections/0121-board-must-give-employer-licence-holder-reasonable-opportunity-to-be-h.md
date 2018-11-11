@@ -8,4 +8,4 @@ The Board must not take any of the actions referred to in section 120 unless it 
 
 ## History
 
-- Section 121: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 121: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

@@ -18,4 +18,4 @@ In prescribing matters under section 84 or 85, the Board must be guided by the f
 
 ## History
 
-- Section 87: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 87: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

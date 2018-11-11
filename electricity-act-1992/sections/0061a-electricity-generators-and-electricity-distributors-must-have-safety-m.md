@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 61A: inserted, on 1 April 2010, by section 12 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 61A: inserted, on 1 April 2010, by section 12 of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 61A(1): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 61A(1A): inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

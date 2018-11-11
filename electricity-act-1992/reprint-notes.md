@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16): section 19
@@ -87,7 +89,7 @@ Telecommunications Act 2001 (2001 No 103): section 158
 
 Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 
-Electricity Amendment Act (No 2) 2001
+Electricity Amendment Act (No 2) 2001
 
 Electricity Amendment Act 2001
 

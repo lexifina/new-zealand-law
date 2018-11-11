@@ -10,4 +10,4 @@ Any notice given by an investigator under section 147(1)﻿(b) is sufficiently g
 
 ## History
 
-- Section 147E: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147E: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

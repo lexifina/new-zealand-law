@@ -6,5 +6,5 @@
 
 ## History
 
-- Schedule 2 clause 13(1): amended, on 1 April 2010, by section 28(f) of the Electricity Amendment Act 2006 (2006 No 70).
-- Schedule 2 clause 13(2): amended, on 1 April 2010, by section 28(g) of the Electricity Amendment Act 2006 (2006 No 70).
+- Schedule 2 clause 13(1): amended, on 1 April 2010, by section 28(f) of the Electricity Amendment Act 2006 (2006 No 70).
+- Schedule 2 clause 13(2): amended, on 1 April 2010, by section 28(g) of the Electricity Amendment Act 2006 (2006 No 70).

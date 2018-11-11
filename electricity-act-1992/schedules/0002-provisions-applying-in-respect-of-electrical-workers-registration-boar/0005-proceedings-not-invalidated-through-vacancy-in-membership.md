@@ -4,5 +4,5 @@ No act or proceeding of the Board, or of any person acting as a member of the Bo
 
 ## History
 
-- Schedule 2 clause 5: amended, on 1 April 2010, by section 28(b) of the Electricity Amendment Act 2006 (2006 No 70).
-- Schedule 2 clause 5: amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).
+- Schedule 2 clause 5: amended, on 1 April 2010, by section 28(b) of the Electricity Amendment Act 2006 (2006 No 70).
+- Schedule 2 clause 5: amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).

@@ -183,13 +183,13 @@
 
 ### Part 9: Restrictions on electrical work
 
-> Part 9: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Part 9: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 - [Section 74: Restrictions on doing or assisting with prescribed electrical work](sections/0074-restrictions-on-doing-or-assisting-with-prescribed-electrical-work.md)
 
@@ -213,28 +213,28 @@
 
 ### Part 10: Registration and licensing of electrical workers and employer licences
 
-> Part 10: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Part 10: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 
 #### Subpart 1: Electrical worker registration and licensing
 
-> Subpart 1 heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Subpart 1 heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 
 *Classes of registration*
@@ -294,7 +294,7 @@
 
 #### Subpart 2: Employer licences
 
-> Subpart 2 heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Subpart 2 heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 - [Section 115: Employer licence](sections/0115-employer-licence.md)
 - [Section 116: Requirements treated as satisfied if person obtains certification from approved person](sections/0116-requirements-treated-as-satisfied-if-person-obtains-certification-from.md)
@@ -308,7 +308,7 @@
 
 #### Subpart 3: Register of electrical workers
 
-> Subpart 3 heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Subpart 3 heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 - [Section 124: Register of electrical workers](sections/0124-register-of-electrical-workers.md)
 - [Section 125: Registrar must enter matters in register](sections/0125-registrar-must-enter-matters-in-register.md)
@@ -331,21 +331,21 @@
 
 ### Part 11: Disciplinary provisions
 
-> Part 11: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Part 11: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 
 *Preliminary provisions*
@@ -403,7 +403,7 @@
 
 ### Part 12: Appeals
 
-> Part 12: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Part 12: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 - [Section 147ZA: Appeals](sections/0147za-appeals.md)
 - [Section 147ZB: Time for lodging appeal](sections/0147zb-time-for-lodging-appeal.md)
@@ -416,7 +416,7 @@
 
 ### Part 13: Administration
 
-> Heading: repealed, on 1 April 2010, by section 17(1) of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: repealed, on 1 April 2010, by section 17(1) of the Electricity Amendment Act 2006 (2006 No 70).
 
 
 *Electrical Workers Registration Board*
@@ -452,7 +452,7 @@
 
 > Heading: repealed, on 1 November 2010, by section 164(4) of the Electricity Industry Act 2010 (2010 No 116).
 
-> Heading: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
 
 > Heading: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 

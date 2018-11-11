@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 147ZH: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147ZH: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 147ZH(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 147ZH(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

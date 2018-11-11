@@ -14,4 +14,4 @@ A registered person is entitled to be issued with a practising licence under thi
 
 ## History
 
-- Section 99: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 99: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

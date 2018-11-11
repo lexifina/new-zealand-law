@@ -4,4 +4,4 @@ Every fine imposed under section 147M, and any sum payable to the Board under se
 
 ## History
 
-- Section 147O: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147O: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

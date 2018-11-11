@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 147ZC: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147ZC: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 147ZC(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 147ZC(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

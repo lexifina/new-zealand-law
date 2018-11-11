@@ -10,5 +10,5 @@
 
 ## History
 
-- Schedule 2 clause 8(1): amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).
-- Schedule 2 clause 8(4): repealed, on 1 April 2010, by section 28(d) of the Electricity Amendment Act 2006 (2006 No 70).
+- Schedule 2 clause 8(1): amended, on 1 April 2010, by section 28(c) of the Electricity Amendment Act 2006 (2006 No 70).
+- Schedule 2 clause 8(4): repealed, on 1 April 2010, by section 28(d) of the Electricity Amendment Act 2006 (2006 No 70).

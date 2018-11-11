@@ -22,7 +22,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 - Section 20 heading: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 20: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 20: amended, on 1 April 2010, by section 11(1) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 20: amended, on 1 April 2010, by section 11(1) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 20(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 20(b)﻿(i): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 20(b)﻿(ii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
@@ -30,4 +30,4 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 - Section 20(b)﻿(iv): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 20(c): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 20(d): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 20(d): amended, on 1 April 2010, by section 11(2) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 20(d): amended, on 1 April 2010, by section 11(2) of the Electricity Amendment Act 2006 (2006 No 70).
