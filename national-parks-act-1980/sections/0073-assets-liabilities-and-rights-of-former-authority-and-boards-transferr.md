@@ -26,10 +26,11 @@
 
   shall, in the absence of proof to the contrary, be sufficient evidence that the property is vested in the Crown.
 
-- **(6)** Except as provided in subsections (3) and (5), nothing in this section shall derogate from the provisions of the Land Transfer Act 1952.
+- **(6)** Except as provided in subsections (3) and (5), nothing in this section shall derogate from the provisions of the Land Transfer Act 2017.
 
 ## History
 
 - Section 73(2): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 73(3): amended, on 1 June 2002, pursuant to section 38(2) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 73(5): amended, on 1 June 2002, pursuant to section 38(2) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 73(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

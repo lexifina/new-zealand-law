@@ -156,7 +156,7 @@
 - [Section 73: Assets, liabilities, and rights of former Authority and boards transferred to Crown](sections/0073-assets-liabilities-and-rights-of-former-authority-and-boards-transferr.md)
 - [Section 74: Director-General may execute documents on behalf of the Crown](sections/0074-director-general-may-execute-documents-on-behalf-of-the-crown.md)
 - [Section 75: Director-General may act in proceedings on behalf of the Crown](sections/0075-director-general-may-act-in-proceedings-on-behalf-of-the-crown.md)
-- [Section 76: Certificates of title in respect of national parks](sections/0076-certificates-of-title-in-respect-of-national-parks.md)
+- [Section 76: Records of title in respect of national parks](sections/0076-records-of-title-in-respect-of-national-parks.md)
 - [Section 77: Approval under this Act not to authorise actions in contravention of other Acts](sections/0077-approval-under-this-act-not-to-authorise-actions-in-contravention-of-o.md)
 - [Section 78: Mining operations in national parks](sections/0078-mining-operations-in-national-parks.md) *(repealed)*
 - [Section 79: Certain other Acts unaffected](sections/0079-certain-other-acts-unaffected.md)

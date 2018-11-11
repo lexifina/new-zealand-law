@@ -24,7 +24,7 @@
 
 - **(2)** The Minister shall not make any recommendation under subsection (1) except on the recommendation of the Authority made after consultation with the appropriate Board (if any).
 
-- **(2A)** Before making a recommendation under subsection (1)﻿(d), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa under section 27(2) or 30 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008, as the case may be.
+- **(2A)** Before making a recommendation under subsection (1)﻿(d), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa under section 27(2) or 30 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008, as the case may be.
 
 - **(3)**
 

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 123
 
 National Parks Amendment Act 2015
@@ -36,7 +38,7 @@ Search and Surveillance Act 2012 (2012 No 24): section 285
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-National Parks Amendment Act 2010
+National Parks Amendment Act 2010
 
 Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
@@ -54,7 +56,7 @@ Local Government Act 2002 (2002 No 84): section 262
 
 Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): section 38(2)
 
-Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
+Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
 
 Forests (West Coast Accord) Act 2000 (2000 No 45): section 22
 
@@ -80,7 +82,7 @@ Conservation Law Reform Act 1990 (1990 No 31): sections 109, 111, 112(2), 113, 
 
 Ministry of Energy (Abolition) Act 1989 (1989 No 140): section 4(a)
 
-Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130): section 21(2)
+Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130): section 21(2)
 
 Public Finance Act 1989 (1989 No 44): sections 83(7), 86(1)
 

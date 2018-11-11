@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 **Authority** means the New Zealand Conservation Authority established under section 6A of the Conservation Act 1987
 
-**Board** means a Conservation Board established under section 6L of the Conservation Act 1987
+**Board** means a Conservation Board established under section 6L of the Conservation Act 1987
 
 **boat** means every description of vessel (including barges, rafts, lighters, and like vessels) however propelled; and includes a hovercraft
 
@@ -66,7 +66,7 @@ under section 49
 
 **indigenous animal** means a native animal
 
-**land district** means a land district constituted under section 22 of the Land Act 1948
+**land district** means a land district constituted under section 22 of the Land Act 1948
 
 **lease**—
 
@@ -168,7 +168,7 @@ and **permit holder** has a corresponding meaning
 
   - **(i)** is a warranted officer appointed under section 59 of the Conservation Act 1987; or
 
-  - **(ii)** is a person deemed, by section 59(2) or section 59(9) of the Conservation Act 1987, to be a warranted officer for the purposes of that Act; and
+  - **(ii)** is a person deemed, by section 59(2) or section 59(9) of the Conservation Act 1987, to be a warranted officer for the purposes of that Act; and
 
 - **(b)** is acting on or in respect of any matter or thing arising, situated, or formerly situated, in the district, area, or areas for which the person is appointed or is deemed to be a warranted officer
 
