@@ -6,7 +6,7 @@
 
 - **(2)** Where any property has been sold under any such order, the High Court may, on the application of the purchaser or the Commissioner, make an order vesting the property in the purchaser.
 
-- **(3)** Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order; and in the case of land which is subject to the Land Transfer Act 1952 the purchaser's title thereto shall be registered accordingly.
+- **(3)** Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order; and in the case of land which is subject to the Land Transfer Act 2017 the purchaser's title thereto shall be registered accordingly.
 
 - **(4)** The court may, at any time after making a receiving order, vary or discharge the order.
 
@@ -16,4 +16,5 @@
 
 - Section 187(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 187(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 187(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 187(3): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

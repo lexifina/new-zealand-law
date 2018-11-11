@@ -10,7 +10,7 @@
 
 - **(5)** Nothing in section 131 of the Workers' Compensation Act 1956 or in section 89 of the Accident Compensation Act 1982 shall apply to any charge constituted under this section.
 
-- **(6)** Where a charging order is made in respect of the registered estate or interest of the respondent in any land, a duplicate or copy of the order under the seal of the court may be delivered for registration to the appropriate District Land Registrar if the title to the land is under the Land Transfer Act 1952, or to the appropriate Registrar of Deeds if the title to the land is not under that Act, or, in the case of a mining privilege within the meaning of the Mining Act 1971, may be delivered for recording to the District Land Registrar in whose office the mining privilege is recorded.
+- **(6)** Where a charging order is made in respect of the registered estate or interest of the respondent in any land, a duplicate or copy of the order under the seal of the court may be delivered for registration to the Registrar-General of Land if the title to the land is under the Land Transfer Act 2017, or to the appropriate Registrar of Deeds if the title to the land is not under that Act, or, in the case of a mining privilege within the meaning of the Mining Act 1971, may be delivered for recording to the Registrar-General of Land.
 
 - **(7)** The Registrar to whom the duplicate or copy is delivered shall, without fee, record it in the register against the appropriate folium of the register book and against any relevant instrument or title, or record it and note its particulars on the filed copy of the mining privilege to which it relates, as the case may require.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 184(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 184(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

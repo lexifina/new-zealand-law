@@ -26,6 +26,8 @@ Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Reme
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): section 383
 
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): section 122(1)

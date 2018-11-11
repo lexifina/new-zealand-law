@@ -19,7 +19,7 @@
 
 - **(5)** For the purpose of this section, **registration Act**, in relation to any property, includes—
 
-  - **(a)** the Statutory Land Charges Registration Act 1928 in every case where the property is land or an interest in land (including a mortgage):
+  - **(a)** subpart 5 of Part 3 of the Land Transfer Act 2017 in every case where the property is land or an interest in land (including a mortgage):
 
   - **(b)** the Personal Property Securities Act 1999.
 
@@ -37,7 +37,7 @@
 
 - **(10)** Where any property has been sold under any such order, the Family Court or, as the case may be, the District Court may, on the application of the purchaser or the Commissioner, make an order vesting the property in the purchaser.
 
-- **(11)** Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order; and in the case of land which is subject to the Land Transfer Act 1952 the purchaser's title thereto shall be registered accordingly.
+- **(11)** Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order; and in the case of land which is subject to the Land Transfer Act 2017 the purchaser's title thereto shall be registered accordingly.
 
 - **(12)** This section shall apply subject to section 167.
 
@@ -49,9 +49,11 @@
 - Section 169(4): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(4B): inserted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(5): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(5)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 169(6): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(6B): inserted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(7): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(7B): inserted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(9): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 169(11): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 169(11): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
