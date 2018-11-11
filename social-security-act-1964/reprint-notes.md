@@ -28,6 +28,8 @@ Part 1 sections 42, 43, Part 2
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017
 
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): section 122(1)

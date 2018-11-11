@@ -60,7 +60,7 @@
 
   - **(ba)** a licence to occupy, where the premises are a residential unit in a retirement village (as those terms are defined in the Retirement Villages Act 2003); or
 
-  - **(c)** a licence to occupy under Part 7A of the Land Transfer Act 1952; or
+  - **(c)** a licence to occupy under subpart 6 of Part 3 of the Land Transfer Act 2017; or
 
   - **(d)** a deferred payment licence under the Land Act 1948—
 
@@ -121,7 +121,7 @@
 - Section 61E(1) *deferred payment disposition*: replaced, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 61E(1) *mortgage security* paragraph (b): amended, on 1 July 1994, pursuant to section 3 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 61E(1) *owner* paragraph (ba): inserted, on 1 July 2005, by section 4(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 61E(1) *owner* paragraph (c): amended, on 1 July 1994, pursuant to section 3 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 61E(1) *owner* paragraph (c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 61E(1) *service costs*: inserted, on 24 August 2010, by section 14(3) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61E(1) *weekly accommodation costs* paragraph (b): amended, on 7 July 2010, by section 6 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 61E(2): inserted (with effect on 1 October 1995), on 1 April 1997, by section 29(1) of the Social Security Amendment Act 1996 (1996 No 20).
