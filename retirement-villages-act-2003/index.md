@@ -44,7 +44,7 @@
 
 *Memorials*
 
-- [Section 21: Memorial on certificates of title of retirement villages](sections/0021-memorial-on-certificates-of-title-of-retirement-villages.md)
+- [Section 21: Memorial on records of title of retirement villages](sections/0021-memorial-on-records-of-title-of-retirement-villages.md)
 - [Section 22: Effect of memorial](sections/0022-effect-of-memorial.md)
 - [Section 23: Memorial and loss of registration](sections/0023-memorial-and-loss-of-registration.md)
 

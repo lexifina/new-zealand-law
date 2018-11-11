@@ -8,7 +8,7 @@
 
   - **(c)** evict any resident or exclude any resident from the use of any facilities or any part of the retirement village to which that resident is ordinarily entitled.
 
-- **(2)** Subsection (1) applies whether or not the security interest is registered against the certificate of title.
+- **(2)** Subsection (1) applies whether or not the security interest is registered against the record of title.
 
 - **(3)** The holder of the security interest, or any receiver or liquidator or statutory manager of property comprising the retirement village or of an operator of the village, may apply to the High Court for an exemption from any requirement of subsection (1), and that exemption may be granted subject to any conditions that the court considers appropriate.
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 22(1)﻿(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 22(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

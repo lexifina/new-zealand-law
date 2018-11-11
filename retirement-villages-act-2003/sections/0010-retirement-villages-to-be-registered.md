@@ -12,9 +12,9 @@
 
   - **(b)** a full legal description of the part of the property, building, or premises comprising the retirement village, together with—
 
-    - **(i)** copies of any certificates of title, plans, deeds, leases, or other documents evidencing that description, and identifying any computer registers on which the certificates of title are recorded; and
+    - **(i)** copies of any records of title, plans, deeds, leases, or other documents evidencing that description; and
 
-    - **(ii)** the address of the holder of any security interest registered against any of those certificates of title; and
+    - **(ii)** the address of the holder of any security interest registered against any of those records of title; and
 
   - **(c)** unless the operator of the retirement village is exempt, under section 41, from the requirement to appoint a statutory supervisor, the name of the statutory supervisor, a copy of the statutory supervisor's consent to act, and a copy of the deed of supervision; and
 
@@ -38,4 +38,6 @@
 
 ## History
 
+- Section 10(2)﻿(b)﻿(i): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(2)﻿(b)﻿(ii): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 10(3)﻿(b): amended, on 15 December 2005, by section 3 of the Retirement Villages Amendment Act 2005 (2005 No 113).
