@@ -5,5 +5,5 @@ The power of recovering expenses given to the Chief Surveyor by section 7, and a
 ## History
 
 - Section 46: amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
-- Section 46: amended, by section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 46: amended, by section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 46: amended, by section 2(2) of the Maori Purposes Act 1947 (1947 No 59).

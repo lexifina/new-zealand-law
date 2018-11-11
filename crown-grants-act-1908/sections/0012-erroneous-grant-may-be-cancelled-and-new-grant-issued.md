@@ -10,4 +10,4 @@
 
 - Section 12(2): amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 12).
 - Section 12(3): amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 12).
-- Section 12(3): amended, on 27 November 1947, by section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 12(3): amended, on 27 November 1947, by section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
