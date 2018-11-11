@@ -80,4 +80,4 @@ Insert, after the word upon in the second place where it appears, the words or r
 
 Repeal forms B to U.
 
-> The item relating to section 139 was repealed, as from 17 May 2005, by section 17 Land Transfer Amendment Act 2005 (2005 No 58).
+> The item relating to section 139 was repealed, as from 17 May 2005, by section 17 of the Land Transfer Amendment Act 2005 (2005 No 58).

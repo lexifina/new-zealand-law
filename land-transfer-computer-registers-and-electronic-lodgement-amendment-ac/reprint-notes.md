@@ -12,6 +12,8 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+Land Transfer Act 2017 (2017 No 30): section 248(1)
+
 Land Transfer Amendment Act 2015 (2015 No 82): section 9
 
 Unit Titles Act 2010 (2010 No 22): section 233(1)
