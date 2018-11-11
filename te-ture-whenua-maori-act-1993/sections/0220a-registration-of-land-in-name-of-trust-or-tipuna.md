@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to land or an interest in land that constitutes the whole or part of the property of a trust.
 
-- **(2)** The trustees of a trust may give a direction that land that is registered or registrable under the Land Transfer Act 1952—
+- **(2)** The trustees of a trust may give a direction that land that is registered or registrable under the Land Transfer Act 2017—
 
   - **(a)** be registered in the name of—
 
@@ -26,7 +26,7 @@
 
   - **(c)** evidence of a resolution of beneficiaries approving the direction.
 
-- **(5)** Subsections (2) and (3) apply despite anything in the Land Transfer Act 1952 or any other Act or rule of law.
+- **(5)** Subsections (2) and (3) apply despite anything in the Land Transfer Act 2017 or any other Act or rule of law.
 
 - **(6)** If the documents received under subsection (4) comply with that subsection, the Registrar must—
 
@@ -57,3 +57,5 @@
 ## History
 
 - Section 220A: inserted, on 1 July 2002, by section 31 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 220A(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 220A(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

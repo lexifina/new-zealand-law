@@ -1,9 +1,16 @@
 # Section 139: Registration of vesting orders where land formerly Maori customary land
 
-- **(1)** The land to which any vesting order made under section 132 applies shall, on the making of the order, become subject to the Land Transfer Act 1952.
+- **(1)** The land to which any vesting order made under section 132 applies shall, on the making of the order, become subject to the Land Transfer Act 2017.
 
-- **(2)** Every such order, when sealed, shall be transmitted to the District Land Registrar of the district in which the land is situated.
+- **(2)** Every such order, when sealed, shall be transmitted to the Registrar-General of Land.
 
-- **(3)** If the land is situated in 2 or more districts, duplicates or certified copies of the order shall be transmitted to the District Land Registrar of each such district, and shall be dealt with by each such Registrar, so far as the order relates to land in that Registrar’s district, in accordance with subsection (4).
+- **(3)**
 
-- **(4)** On receipt of the order, the District Land Registrar shall embody the order as a folium in the provisional register, and all the provisions of the Land Transfer Act 1952 as to provisional registration shall, subject to this Act, apply accordingly.
+- **(4)** On receipt of the order, the Registrar-General of Land must issue a qualified record of title for the land, and all the provisions of the Land Transfer Act 2017 as to qualified records of title, subject to this Act, apply accordingly.
+
+## History
+
+- Section 139(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 139(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 139(3): repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 139(4): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

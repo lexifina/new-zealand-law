@@ -8,4 +8,8 @@
 
 - **(4)** The land so included in any instrument of title shall thereupon vest in the owner or owners as if it had been originally included in it, and shall become subject to any reservations, trusts, rights, titles, interests, or encumbrances to which the land comprised in that instrument of title is then subject.
 
-- **(5)** Any order made under this section shall, upon production, be registered by the District Land Registrar or the Registrar of Deeds, as the case may be, and where necessary the District Land Registrar shall amend any certificate of title so as to conform to the amendments made by the court under this section in any existing instrument of title.
+- **(5)** Any order made under this section shall, upon production, be registered by the Registrar-General of Land or the Registrar of Deeds, as the case may be, and where necessary the Registrar-General of Land shall amend any record of title so as to conform to the amendments made by the court under this section in any existing instrument of title.
+
+## History
+
+- Section 324(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

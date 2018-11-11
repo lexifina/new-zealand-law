@@ -6,11 +6,11 @@
 
 - **(3)** Where the whole of the land comprised in any separate title is subject to any lease, licence, mortgage, charge, or other encumbrance, the court shall not make an amalgamation order without the consent of the lessee, licensee, mortgagee, or other person entitled to the benefit of the encumbrance, unless it is satisfied that the rights and interests of that person would not be detrimentally affected by the making of the order.
 
-- **(4)** Where an order is made in respect of land subject to any lease, licence, mortgage, or other encumbrance, the court may make such order as it thinks proper for the apportionment or adjustment of the rights and obligations of any person under any such lease, licence, mortgage, or other encumbrance; and every order of apportionment or adjustment shall have effect according to its tenor in the same manner in all respects as if all necessary transfers, releases, covenants, and other dispositions or agreements had been duly made in that behalf by all persons concerned, and may be registered under the Land Transfer Act 1952 accordingly.
+- **(4)** Where an order is made in respect of land subject to any lease, licence, mortgage, or other encumbrance, the court may make such order as it thinks proper for the apportionment or adjustment of the rights and obligations of any person under any such lease, licence, mortgage, or other encumbrance; and every order of apportionment or adjustment shall have effect according to its tenor in the same manner in all respects as if all necessary transfers, releases, covenants, and other dispositions or agreements had been duly made in that behalf by all persons concerned, and may be registered under the Land Transfer Act 2017 accordingly.
 
 - **(5)** Notwithstanding anything to the contrary in section 41, an amalgamation order may be made to take effect on a date specified by the court, which may be a date earlier or later than the date of the minute of the order entered in the records of the court.
 
-- **(6)** Subject to subsection (7), every amalgamation order shall, upon registration under the Land Transfer Act 1952, constitute the title to the land included in it, without any transfer or other instrument of assurance.
+- **(6)** Subject to subsection (7), every amalgamation order shall, upon registration under the Land Transfer Act 2017, constitute the title to the land included in it, without any transfer or other instrument of assurance.
 
 - **(7)** Where the land is vested in trust for the owners in the Māori Trustee or any other person, the order shall affect only the equitable estate of the beneficial owners.
 
@@ -27,4 +27,6 @@
 ## History
 
 - Section 307(1): amended, on 1 July 1994, by section 22 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 307(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 307(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 307(7): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

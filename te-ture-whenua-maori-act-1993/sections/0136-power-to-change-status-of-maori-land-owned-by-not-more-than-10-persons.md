@@ -6,7 +6,7 @@ The Maori Land Court may make a status order under section 135 where it is satis
 
 - **(b)** neither the land nor any interest is subject to any trust (other than a trust imposed by section 250(4)); and
 
-- **(c)** the title to the land is registered under the Land Transfer Act 1952 or is capable of being so registered; and
+- **(c)** the title to the land is registered under the Land Transfer Act 2017 or is capable of being so registered; and
 
 - **(d)** the land can be managed or utilised more effectively as General land; and
 
@@ -15,3 +15,4 @@ The Maori Land Court may make a status order under section 135 where it is satis
 ## History
 
 - Section 136: amended, on 1 July 1994, by section 22 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 136(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

@@ -22,7 +22,7 @@
 
 - **(6)** Notwithstanding any of the provisions of this Act as to the alienation of Maori land, a receiver appointed under this section for the purpose of enforcing a charge may, in the receiver’s own name and with the leave of the court, grant leases of any land so charged, or licences to remove timber, flax, kauri gum, minerals, or other substances from the land, for any term not exceeding 21 years (including any term or terms of renewal), on such conditions and for such rent or other consideration as the receiver thinks fit.
 
-- **(7)** Any lease or licence so granted in respect of land subject to the Land Transfer Act 1952 may be registered under that Act, and the District Land Registrar may register the same accordingly without requiring the production of any certificate of title.
+- **(7)** Any lease or licence so granted in respect of land subject to the Land Transfer Act 2017 may be registered under that Act.
 
 - **(8)** Where a receiver has performed the functions for which he or she was appointed, or where the court is satisfied for any other reason that the receiver should be discharged, the court may make an order for the discharge of the receiver, and may, if necessary, appoint some other person to be a receiver in place of the receiver so discharged.
 
@@ -34,4 +34,5 @@
 - Section 83(2): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 83(3): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 83(6): amended, on 11 April 2001, by section 8 of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 83(7): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 83(9): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

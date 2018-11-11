@@ -4,7 +4,7 @@
 
 - **(2)** Any application under this section shall be dealt with by the court without notification or appearance of any person, and, subject to the provisions of this section, the court shall make the order sought as a matter of course.
 
-- **(3)** Any order made by the court pursuant to this section shall take effect and may be registered under the Land Transfer Act 1952.
+- **(3)** Any order made by the court pursuant to this section shall take effect and may be registered under the Land Transfer Act 2017.
 
 - **(4)** Notwithstanding any provision to the contrary in the Insolvency Act 2006, no beneficial freehold interests in Maori freehold land of a bankrupt shall vest or be deemed to have vested in the Official Assignee otherwise than by an order made pursuant to this section, and the Official Assignee shall have no power to disclaim any interest vested in the Official Assignee by such an order.
 
@@ -13,5 +13,6 @@
 ## History
 
 - Section 343(1): amended, on 1 July 1994, by section 20 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 343(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 343(4): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 343(5): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

@@ -6,4 +6,8 @@
 
 - **(3)** No person lending money to a Maori incorporation shall be concerned to inquire as to the necessity for the loan or as to the application of the proceeds of it.
 
-- **(4)** Where any instrument of alienation purporting to be executed on behalf of a Maori incorporation is presented for registration under the Land Transfer Act 1952, the Registrar shall not be concerned to inquire whether the alienation has been authorised by a resolution of the shareholders duly passed and confirmed by the court in accordance with this Act.
+- **(4)** Where any instrument of alienation purporting to be executed on behalf of a Maori incorporation is presented for registration under the Land Transfer Act 2017, the Registrar shall not be concerned to inquire whether the alienation has been authorised by a resolution of the shareholders duly passed and confirmed by the court in accordance with this Act.
+
+## History
+
+- Section 271(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

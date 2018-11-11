@@ -28,7 +28,7 @@
 
 - **(4B)** The Registrar of the Maori Land Court shall note the effect of every order on the records held in that court in relation to the incorporation of every Maori incorporation to which the order relates.
 
-- **(4C)** The District Land Registrar is hereby authorised and directed to cancel or amend any existing certificate of title and to issue any new certificate of title that may be necessary to give effect to an order made under subsection (4).
+- **(4C)** The Registrar-General of Land is hereby authorised and directed to cancel or amend any existing record of title and to issue any new record of title that may be necessary to give effect to an order made under subsection (4).
 
 - **(5)** Where a Maori incorporation acquires any land out of the original land of the incorporation (whether in substitution or by way of exchange for any other land belonging to the incorporation or otherwise), the land so acquired shall, unless the court otherwise orders, form part of the corpus of the incorporation.
 
@@ -38,4 +38,5 @@
 - Section 256(4A): inserted, on 1 July 1994, by section 15(1) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 - Section 256(4B): inserted, on 1 July 1994, by section 15(1) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 - Section 256(4C): inserted, on 1 July 1994, by section 15(1) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 256(4C): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 256(5): amended, on 1 July 1994, by section 15(2) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).

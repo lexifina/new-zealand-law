@@ -6,6 +6,10 @@
 
 - **(3)** The provisions of subsection (1) shall extend to apply in any case where the road was laid out over Crown land, and the land adjoining the road or portion of the road that has been closed is Maori freehold land or General land owned by Maori.
 
-- **(4)** By the same or a subsequent order, the court may amend any existing title to include in it the land comprised in the road or portion of the road that has been closed, and the District Land Registrar is hereby authorised to make all necessary entries or amendments in any certificate of title or register.
+- **(4)** By the same or a subsequent order, the court may amend any existing title to include in it the land comprised in the road or portion of the road that has been closed, and the Registrar-General of Land is hereby authorised to make all necessary entries or amendments in any record of title.
 
 - **(5)** Unless the court otherwise orders, any land that is vested in any Maori pursuant to this section shall thereupon become Maori freehold land.
+
+## History
+
+- Section 325(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

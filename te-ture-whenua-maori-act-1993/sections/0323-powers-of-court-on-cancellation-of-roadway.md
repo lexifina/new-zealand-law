@@ -6,4 +6,8 @@
 
 - **(3)** The foregoing provisions of this section as to the cancellation of orders shall, as far as they are applicable and with any necessary modifications, apply to the variation pursuant to section 322 of an order of the court as to roadways.
 
-- **(4)** Any order made by the court under this section shall, upon production, be registered by the District Land Registrar or the Registrar of Deeds, as the case may be; and the District Land Registrar is hereby authorised to make such amendments in any instrument of title as may be necessary to give effect to any order under this section.
+- **(4)** Any order made by the court under this section shall, upon production, be registered by the Registrar-General of Land or the Registrar of Deeds, as the case may be; and the Registrar-General of Land is hereby authorised to make such amendments in any instrument of title as may be necessary to give effect to any order under this section.
+
+## History
+
+- Section 323(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

@@ -12,8 +12,9 @@
 
 - **(6)** Subject to any determination made in accordance with section 256 and to any order made in accordance with section 358, all land vested in an incorporation, whether by virtue of the order of incorporation or by virtue of section 357 or otherwise, shall, while so vested, continue to be or be deemed to be Maori freehold land.
 
-- **(7)** The District Land Registrar shall cancel or amend any existing certificate of title that may be necessary to give effect to any order incorporating the owners of any land under this Part.
+- **(7)** The Registrar-General of Land shall cancel or amend any existing record of title that may be necessary to give effect to any order incorporating the owners of any land under this Part.
 
 ## History
 
 - Section 250(6): substituted, on 1 July 1994, by section 14 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 250(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

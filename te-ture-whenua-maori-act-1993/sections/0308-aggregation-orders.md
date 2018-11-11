@@ -2,11 +2,11 @@
 
 - **(1)** Where the court is satisfied that any 2 or more areas of land to which this Part applies could be more conveniently worked or dealt with if they were held in common ownership, but that there is no reason to cancel the existing titles, it may make an aggregation order vesting the areas of land in the aggregate of the owners of those areas.
 
-- **(2)** Upon registration under the Land Transfer Act 1952, an aggregation order made under this section shall take effect according to its tenor to vest the land described in the order in the persons and in the shares named in the order.
+- **(2)** Upon registration under the Land Transfer Act 2017, an aggregation order made under this section shall take effect according to its tenor to vest the land described in the order in the persons and in the shares named in the order.
 
 - **(3)** Any Crown land that, pursuant to this section, is vested in any Maori shall thereupon become Maori freehold land and the aggregation order shall so state.
 
-- **(4)** Subject to subsection (5), the court may at any time cancel any aggregation order made under this section or under the corresponding provisions of any former enactment, whether or not that order has been registered under the Land Transfer Act 1952; and, in every such case,—
+- **(4)** Subject to subsection (5), the court may at any time cancel any aggregation order made under this section or under the corresponding provisions of any former enactment, whether or not that order has been registered under the Land Transfer Act 2017; and, in every such case,—
 
   - **(a)** each area of the land comprised in the order shall be deemed to be held by those persons who held it at the time of the making of the order or by their successors in title, and in the same relative shares; and
 
@@ -26,6 +26,8 @@
 
 ## History
 
+- Section 308(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 308(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 308(4): amended, on 11 April 2001, by section 15(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 308(5): added, on 11 April 2001, by section 15(2) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 308(6): added, on 11 April 2001, by section 15(2) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).

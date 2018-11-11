@@ -12,7 +12,7 @@
 
   - **(e)** the powers of the court under Part 16 as to Maori land; and
 
-  - **(f)** the carrying out of any survey that may be required by the Registrar-General of Land before the Registrar-General of Land will issue, in respect of any piece of land affected by the order, a certificate of title free of any limitations as to title or parcels within the meaning of Part 12 of the Land Transfer Act 1952; and
+  - **(f)** the carrying out of any survey that may be required by the Registrar-General of Land before the Registrar-General of Land will issue, in respect of any piece of land affected by the order, a record of title that is not qualified under section 17 of the Land Transfer Act 2017; and
 
   - **(g)** the time in which any work necessary to give effect to the order is to be carried out; and
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 326C: inserted, on 1 July 2002, by section 51 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 326C(1)﻿(f): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

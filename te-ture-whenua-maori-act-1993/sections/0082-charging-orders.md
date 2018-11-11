@@ -20,9 +20,9 @@
 
 - **(5)** Nothing in section 123 of the Accident Compensation Act 2001 applies to any charge constituted under this section.
 
-- **(6)** Where a charging order is made in respect of a registered estate or interest in any land, a duplicate or copy of the order under the seal of the court may be delivered for registration to the appropriate District Land Registrar if the title to the land is under the Land Transfer Act 1952, or to the appropriate Registrar of Deeds if the title to the land is not under that Act, or, in the case of a mining privilege within the meaning of the Mining Act 1971, may be delivered for recording to the District Land Registrar in whose office the mining privilege is recorded.
+- **(6)** Where a charging order is made in respect of a registered estate or interest in any land, a duplicate or copy of the order under the seal of the court may be delivered for registration to the Registrar-General of Land if the title to the land is under the Land Transfer Act 2017, or to the Registrar of Deeds if the title to the land is not under that Act, or, in the case of a mining privilege within the meaning of the Mining Act 1971, may be delivered for recording to the Registrar-General of Land.
 
-- **(7)** The Registrar to whom the duplicate or copy is delivered shall, without fee, record it in the register against the appropriate folium of the register book and against any relevant instrument of title, or record it and note its particulars on the filed copy of the mining privilege to which it relates, as the case may require.
+- **(7)** The Registrar to whom the duplicate or copy is delivered shall, without fee, record it in the register against the appropriate record of title, or in the Deeds Register Office, or record it and note its particulars on the filed copy of the mining privilege to which it relates, as the case may require.
 
 - **(8)** An order discharging or varying a charging order may be registered or recorded in the same manner as the charging order.
 
@@ -30,3 +30,5 @@
 
 - Section 82(5): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 82(5): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 82(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 82(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

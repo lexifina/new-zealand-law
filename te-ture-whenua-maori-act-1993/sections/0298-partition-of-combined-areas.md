@@ -8,6 +8,11 @@
 
 - **(4)** Where, by a partition order under this section, any General land is acquired by a Maori in severalty or in common with any other person or persons (whether or not Maori), it shall, unless otherwise specified in the order, become Maori freehold land.
 
-- **(5)** For the purpose of giving effect to any order of partition under this section, the court may cancel or vary any existing partition order or other order, although that order has already been registered or provisionally registered under the Land Transfer Act 1952.
+- **(5)** For the purpose of giving effect to any order of partition under this section, the court may cancel or vary any existing partition order or other order, although that order has already been registered under the Land Transfer Act 2017.
 
-- **(6)** The provisions of section 88 shall apply with respect to the cancellation or variation of any partition order or other order under this section, and to any consequential amendments required to be made in the register by the District Land Registrar.
+- **(6)** The provisions of section 88 shall apply with respect to the cancellation or variation of any partition order or other order under this section, and to any consequential amendments required to be made in the register by the Registrar-General of Land.
+
+## History
+
+- Section 298(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 298(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
