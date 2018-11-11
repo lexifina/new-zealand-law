@@ -8,13 +8,13 @@
 
   - **(c)** is not an employee (other than an employee of an incorporated law firm in which he or she is the only voting shareholder) who, in the course of his or her employment, provides regulated services.
 
-- **(2)** Nothing in this section, section 118B, or section 119 limits or affects appointments, under the Royal prerogative (as preserved by section 119C(1) and (2)), to the office of Queen’s Counsel of a person who, when appointed to that office, is all or any of the following:
+- **(2)** Nothing in this section, section 118B, or section 119 limits or affects appointments, under the Royal prerogative (as preserved by section 119C(1) and (2)), to the office of Queen’s Counsel of a person who, when appointed to that office, is all or any of the following:
 
   - **(a)** a person who is not in the category in subsection (1):
 
   - **(b)** a person who is appointed otherwise than in accordance with regulations under section 119(1)﻿(a) and (b), guidelines of the kind specified in section 119(2)﻿(b), or both:
 
-  - **(c)** a person who does not possess all or any of the qualifications and experience that guidelines of the kind specified in section 119(2)﻿(a) indicate should be possessed by candidates for appointment as Queen's Counsel.
+  - **(c)** a person who does not possess all or any of the qualifications and experience that guidelines of the kind specified in section 119(2)﻿(a) indicate should be possessed by candidates for appointment as Queen's Counsel.
 
 ## History
 

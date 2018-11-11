@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 31(4): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 31(4): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).

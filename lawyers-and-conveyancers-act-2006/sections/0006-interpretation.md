@@ -54,11 +54,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** includes any legal services that are incidental to, or ancillary to, any work of a kind described in paragraph (a) or paragraph (b); and
 
-- **(d)** includes, in particular, the presenting of any instrument for registration under the Land Transfer Act 1952 or the Deeds Registration Act 1908 and the carrying out of any other work required by either of those Acts to be performed by, or on behalf of, persons seeking to effect registration of instruments; but
+- **(d)** includes, in particular, the presenting of any instrument for registration under the Land Transfer Act 2017 or the Deeds Registration Act 1908 and the carrying out of any other work required by either of those Acts to be performed by, or on behalf of, persons seeking to effect registration of instruments; but
 
 - **(e)** does not include the legal work involved in the preparation or drafting of a will; and
 
-- **(f)** despite paragraph (d), does not include the work (not being legal work) involved in an agent of a practitioner or incorporated firm presenting an instrument for registration under the Land Transfer Act 1952 or the Deeds Registration Act 1908
+- **(f)** despite paragraph (d), does not include the work (not being legal work) involved in an agent of a practitioner or incorporated firm presenting an instrument for registration under the Land Transfer Act 2017 or the Deeds Registration Act 1908
 
 **conveyancing practitioner** means a person who holds a current practising certificate issued by the New Zealand Society of Conveyancers
 
@@ -448,7 +448,9 @@ whether of New Zealand or any other country
 
 ## History
 
-- Section 6 *community law centre*: substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 6 *community law centre*: substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 6 *conveyancing* paragraph (d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 6 *conveyancing* paragraph (f): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 6 *employee*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 6 *employer organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 *health professional organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

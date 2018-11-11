@@ -1,6 +1,6 @@
 # Schedule 4: Provisions applying in relation to Disciplinary Tribunal
 
-*Made under s 260*
+*Made under s 260*
 
 ## Contents
 

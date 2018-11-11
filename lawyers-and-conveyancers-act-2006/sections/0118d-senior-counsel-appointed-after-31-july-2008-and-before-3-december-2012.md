@@ -8,7 +8,7 @@
 
   - **(b)** may instead use, in relation to himself or herself, the words Queen's Counsel and the abbreviation QC.
 
-- **(3)** The precedence to which the person is entitled is not affected by sections 118 to 119C (as substituted by section 6 of the Lawyers and Conveyancers Amendment Act 2012).
+- **(3)** The precedence to which the person is entitled is not affected by sections 118 to 119C (as substituted by section 6 of the Lawyers and Conveyancers Amendment Act 2012).
 
 - **(4)** After 2 December 2012, the person is not precluded, by reason only of the fact that he or she holds that rank,—
 

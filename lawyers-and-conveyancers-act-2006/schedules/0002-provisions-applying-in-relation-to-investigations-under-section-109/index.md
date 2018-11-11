@@ -1,6 +1,6 @@
 # Schedule 2: Provisions applying in relation to investigations under section 109
 
-*Made under s 109(5)*
+*Made under s 109(5)*
 
 ## Contents
 

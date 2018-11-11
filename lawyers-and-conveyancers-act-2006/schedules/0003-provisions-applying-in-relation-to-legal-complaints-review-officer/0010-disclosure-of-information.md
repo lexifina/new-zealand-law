@@ -22,7 +22,7 @@
 
   - **(c)** to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
 
-  - **(d)** to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the Land Transfer Act 1952 or any other enactment; or
+  - **(d)** to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the Land Transfer Act 2017 or any other enactment; or
 
   - **(e)** in evidence in any court.
 
@@ -32,3 +32,4 @@
 - Schedule 3 clause 10(2)﻿(b)﻿(iv): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Schedule 3 clause 10(2)﻿(b)﻿(iv): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Schedule 3 clause 10(2)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
+- Schedule 3 clause 10(2)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

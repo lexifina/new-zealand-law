@@ -48,9 +48,9 @@
 
 ## History
 
-- Section 307(4)﻿(a): substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
-- Section 307(4)﻿(b): substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
-- Section 307(4)﻿(c): substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 307(4)﻿(a): substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 307(4)﻿(b): substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 307(4)﻿(c): substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 307(4)﻿(d): amended (with effect from 1 August 2008), on 4 August 2008, by section 9 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 307(4)﻿(e): added (with effect from 1 August 2008), on 4 August 2008, by section 9 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 307(4)﻿(f): added (with effect from 1 August 2008), on 4 August 2008, by section 9 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

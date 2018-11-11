@@ -25,4 +25,4 @@
 - Section 255(1)﻿(a): amended, on 20 November 2012, by section 20(1) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 255(1)﻿(c): amended, on 20 November 2012, by section 20(2) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 255(3): amended, on 20 November 2012, by section 20(3) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 255(5): added, on 1 July 2011, by section 143 of the Legal Services Act 2011 (2011 No 4).
+- Section 255(5): added, on 1 July 2011, by section 143 of the Legal Services Act 2011 (2011 No 4).

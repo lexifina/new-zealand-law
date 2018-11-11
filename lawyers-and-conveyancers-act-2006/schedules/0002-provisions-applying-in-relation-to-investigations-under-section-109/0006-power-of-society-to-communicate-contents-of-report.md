@@ -12,10 +12,11 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 
 - **(e)** to a constable or member of the Serious Fraud Office acting in the performance of his or her duty:
 
-- **(f)** to the Registrar-General of Land if the society considers that the communication of the contents of the report, or of part of the contents of the report, to the Registrar-General of Land is relevant to the discharge by the Registrar-General of Land of his or her duties under the Land Transfer Act 1952 or any other enactment.
+- **(f)** to the Registrar-General of Land if the society considers that the communication of the contents of the report, or of part of the contents of the report, to the Registrar-General of Land is relevant to the discharge by the Registrar-General of Land of his or her duties under the Land Transfer Act 2017 or any other enactment.
 
 ## History
 
 - Schedule 2 clause 6(d): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Schedule 2 clause 6(d): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Schedule 2 clause 6(e): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 clause 6(f): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

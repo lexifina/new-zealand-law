@@ -6,7 +6,7 @@
 
   - **(b)** his or her name is struck off the roll.
 
-- **(2)** Nothing in sections 118 to 119C (as substituted by section 6 of the Lawyers and Conveyancers Amendment Act 2012) abrogates the power of the Crown to revoke, under the Royal prerogative, the appointment of any person who was appointed as a Queen's Counsel for New Zealand.
+- **(2)** Nothing in sections 118 to 119C (as substituted by section 6 of the Lawyers and Conveyancers Amendment Act 2012) abrogates the power of the Crown to revoke, under the Royal prerogative, the appointment of any person who was appointed as a Queen's Counsel for New Zealand.
 
 ## History
 

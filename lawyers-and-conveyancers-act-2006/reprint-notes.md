@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): section 8
 
 District Court Act 2016 (2016 No 49): section 261
@@ -37,7 +39,7 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
-Lawyers and Conveyancers Amendment Act (No 2) 2012
+Lawyers and Conveyancers Amendment Act (No 2) 2012
 
 Lawyers and Conveyancers Amendment Act 2012
 

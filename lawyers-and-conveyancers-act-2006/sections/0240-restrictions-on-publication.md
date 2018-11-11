@@ -34,7 +34,7 @@
 
   - **(b)** the publication pursuant to section 256 of a notice in the *Gazette*.
 
-- **(4)** For the purposes of exercising the Disciplinary Tribunal's powers under subsections (1)﻿(c) and (2) to make or revoke, before the start of the hearing of the charge, an order prohibiting the publication of the name or any particulars of the affairs of the person charged or any other person, the quorum at any sitting of the Disciplinary Tribunal or a division of the Disciplinary Tribunal is, despite section 235(1), the 3-member quorum specified in section 235(5).
+- **(4)** For the purposes of exercising the Disciplinary Tribunal's powers under subsections (1)﻿(c) and (2) to make or revoke, before the start of the hearing of the charge, an order prohibiting the publication of the name or any particulars of the affairs of the person charged or any other person, the quorum at any sitting of the Disciplinary Tribunal or a division of the Disciplinary Tribunal is, despite section 235(1), the 3-member quorum specified in section 235(5).
 
 ## History
 

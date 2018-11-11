@@ -20,7 +20,7 @@ A Standards Committee that receives a report from an investigator may, in its di
 
 - **(g)** any Police employee or member of the Serious Fraud Office acting in the performance of his or her duty:
 
-- **(h)** the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the Land Transfer Act 1952 or any other enactment:
+- **(h)** the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the Land Transfer Act 2017 or any other enactment:
 
 - **(i)** any client of the practitioner or former practitioner to whom, or of the incorporated firm or former incorporated firm to which, the report relates.
 
@@ -28,3 +28,4 @@ A Standards Committee that receives a report from an investigator may, in its di
 
 - Section 150(f): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 150(g): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 150(h): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

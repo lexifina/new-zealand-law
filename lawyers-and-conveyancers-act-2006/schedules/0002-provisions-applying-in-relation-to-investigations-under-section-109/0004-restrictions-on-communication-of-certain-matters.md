@@ -16,10 +16,11 @@ A person appointed under section 109 must not communicate any matter that may co
 
 - **(g)** to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
 
-- **(h)** to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the Land Transfer Act 1952 or any other enactment; or
+- **(h)** to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the Land Transfer Act 2017 or any other enactment; or
 
 - **(i)** in evidence in any court.
 
 ## History
 
 - Schedule 2 clause 4(g): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 clause 4(h): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

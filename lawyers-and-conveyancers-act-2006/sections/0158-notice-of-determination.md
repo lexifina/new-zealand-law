@@ -25,4 +25,4 @@
 ## History
 
 - Section 158(2A): inserted, on 20 November 2012, by section 13 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 158(3): added, on 1 July 2011, by section 140 of the Legal Services Act 2011 (2011 No 4).
+- Section 158(3): added, on 1 July 2011, by section 140 of the Legal Services Act 2011 (2011 No 4).
