@@ -27,13 +27,13 @@
 
 - **(8)** Where any property has been sold under any such order, the High Court may, on the application of the purchaser or the Commissioner, make an order vesting the property in the purchaser.
 
-- **(9)** Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order, and in the case of land which is subject to the Land Transfer Act 1952 the purchaser's title to that land shall be registered accordingly.
+- **(9)** Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order, and in the case of land which is subject to the Land Transfer Act 2017 the purchaser's title to that land shall be registered accordingly.
 
 - **(10)** This section shall apply subject to section 167.
 
 - **(11)** In this section, **registration Act**, in relation to any property, includes—
 
-  - **(a)** the Statutory Land Charges Registration Act 1928, in every case where the property is land or an interest in land (including a mortgage):
+  - **(a)** subpart 5 of Part 3 of the Land Transfer Act 2017, in every case where the property is land or an interest in land (including a mortgage):
 
   - **(b)** the Personal Property Securities Act 1999.
 
@@ -54,5 +54,7 @@
 - Section 169(4): replaced, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 169(4B): inserted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 169(5): replaced, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(9): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 169(9): amended, on 25 November 2003, by section 137(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 169(11): replaced, on 25 November 2003, by section 137(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(11)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

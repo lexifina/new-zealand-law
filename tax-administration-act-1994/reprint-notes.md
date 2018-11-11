@@ -31,6 +31,8 @@ Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): sections 25–40
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Taxation (Disclosure of Information to Approved Credit Reporting Agencies) Regulations 2017 (LI 2017/112): regulation 3

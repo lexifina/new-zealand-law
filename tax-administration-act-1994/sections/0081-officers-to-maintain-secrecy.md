@@ -222,7 +222,7 @@
 
   - **(u)** communicating to a person's fund provider under section 220B of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section:
 
-  - **(v)** communicating to the chief executive, or an authorised employee, of Land Information New Zealand under section 156J of the Land Transfer Act 1952 any information specified in subsection (1) of that section for the purpose set out in that subsection:
+  - **(v)** communicating to the chief executive, or an authorised employee, of Land Information New Zealand under section 86 of the Land Transfer Act 2017 any information specified in subsection (1) of that section for the purpose set out in that subsection:
 
   - **(w)** communicating to an officer, employee, or agent of Callaghan Innovation, information for the purpose of administering subpart MX of the Income Tax Act 2007:
 
@@ -370,6 +370,7 @@
 - Section 81(4)﻿(u): inserted, on 21 December 2010, by section 150 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(4)﻿(u): amended, on 1 April 2016, by section 255(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81(4)﻿(v): inserted, on 1 October 2015, by section 6 of the Tax Administration Amendment Act 2015 (2015 No 83).
+- Section 81(4)﻿(v): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 81(4)﻿(w): inserted, on 1 April 2016, by section 255(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81(4)﻿(x): inserted, on 1 April 2016, by section 255(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81(4)﻿(y): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
