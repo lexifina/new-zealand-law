@@ -30,8 +30,13 @@
 
   - **(c)** describe any encumbrances or restrictions imposed on the interest; and
 
-  - **(d)** where the interest vested is a freehold interest and in any other case where the Minister considers it appropriate, be sent by the Minister to the Registrar, with a request that a computer register be issued accordingly; and
+  - **(d)** where the interest vested is a freehold interest and in any other case where the Minister considers it appropriate, be sent by the Minister to the Registrar, with a request that a record of title be issued accordingly; and
 
   - **(e)** where the Registrar receives a request under paragraph (d), be registered by the Registrar after receipt from the Minister.
 
-- **(7)** The Registrar must, in accordance with a request made under subsection (6)﻿(d), issue a computer register under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 in respect of the interest in the land vested by the *Gazette* notice.
+- **(7)** The Registrar must, in accordance with a request made under subsection (6)﻿(d), issue a record of title in respect of the interest in the land vested by the *Gazette* notice.
+
+## History
+
+- Section 43(6)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 43(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

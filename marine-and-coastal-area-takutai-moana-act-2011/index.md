@@ -40,8 +40,8 @@
 - [Section 19: Crown deemed to be owner of abandoned structures](sections/0019-crown-deemed-to-be-owner-of-abandoned-structures.md)
 - [Section 20: Act does not affect existing resource consents or lawful activities](sections/0020-act-does-not-affect-existing-resource-consents-or-lawful-activities.md)
 - [Section 21: Certain proprietary interests to continue](sections/0021-certain-proprietary-interests-to-continue.md)
-- [Section 22: Provisions relating to computer freehold registers wholly in common marine and coastal area](sections/0022-provisions-relating-to-computer-freehold-registers-wholly-in-common-ma.md)
-- [Section 23: Provisions relating to computer freehold register to land in common marine and coastal area and land above line of mean high-water springs](sections/0023-provisions-relating-to-computer-freehold-register-to-land-in-common-ma.md)
+- [Section 22: Provisions relating to records of title wholly in common marine and coastal area](sections/0022-provisions-relating-to-records-of-title-wholly-in-common-marine-and-co.md)
+- [Section 23: Provisions relating to record of title to land in common marine and coastal area and land above line of mean high-water springs](sections/0023-provisions-relating-to-record-of-title-to-land-in-common-marine-and-co.md)
 - [Section 24: Exclusion of interests in marine and coastal area founded on adverse possession or prescriptive title](sections/0024-exclusion-of-interests-in-marine-and-coastal-area-founded-on-adverse-p.md)
 - [Section 25: Local authorities may apply to Minister for redress for loss of divested areas](sections/0025-local-authorities-may-apply-to-minister-for-redress-for-loss-of-divest.md)
 

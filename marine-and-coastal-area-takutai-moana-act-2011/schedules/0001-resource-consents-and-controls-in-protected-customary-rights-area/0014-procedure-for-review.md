@@ -6,7 +6,7 @@
 
     - **(i)** to carry out an adverse effects assessment; and
 
-    - **(ii)** prepare an adverse effects report under clauses 8 to 12; or
+    - **(ii)** prepare an adverse effects report under clauses 8 to 12; or
 
   - **(b)** notify the regional council that the Minister will carry out an adverse effects assessment under clause 5(5).
 

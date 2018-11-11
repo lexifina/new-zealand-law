@@ -1,6 +1,6 @@
 # Section 50: Stranded marine mammals
 
-- **(1)** In this section **marine mammal** has the same meaning as in section 2 of the Marine Mammals Protection Act 1978.
+- **(1)** In this section **marine mammal** has the same meaning as in section 2 of the Marine Mammals Protection Act 1978.
 
 - **(2)** This section applies if marine mammals are stranded in or on the common marine and coastal area.
 

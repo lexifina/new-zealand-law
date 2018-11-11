@@ -192,9 +192,9 @@
 
   **regional document** has the meaning given in section 92
 
-  **register** means the marine and coastal area register that must be kept by the chief executive in accordance with subpart 3 of Part 4
+  **register** means the marine and coastal area register that must be kept by the chief executive in accordance with subpart 3 of Part 4
 
-  **Registrar** means the Registrar-General of Land appointed under section 4 of the Land Transfer Act 1952
+  **Registrar** means the Registrar-General of Land appointed in accordance with section 231 of the Land Transfer Act 2017
 
   **resource consent** has the meaning given in section 2(1) of the Resource Management Act 1991
 
@@ -220,7 +220,7 @@
 
   - **(b)** set apart as a Maori reservation under Te Ture Whenua Maori Act 1993; or
 
-  - **(c)** registered under the Land Transfer Act 1952 and in which a person other than the Crown or a local authority has an estate in fee simple that is registered under that Act; or
+  - **(c)** registered under the Land Transfer Act 2017 and in which a person other than the Crown or a local authority has an estate in fee simple that is registered under that Act; or
 
   - **(d)** subject to the Deeds Registration Act 1908 and in which a person other than the Crown or a local authority has an estate in fee simple under an instrument that is registered under that Act
 
@@ -248,4 +248,6 @@
 
 - Section 9(1) *High Court Rules*: repealed, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
 - Section 9(1) *privilege* paragraph (a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 9(1) *Registrar*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(1) *specified freehold land* paragraph (c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 9(1) *wāhi tapu* and *wāhi tapu area*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

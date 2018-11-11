@@ -12,7 +12,7 @@
 
 - **(3)** When an Order in Council made under this section comes into force, the defined area to which it relates ceases to be part of the common marine and coastal area.
 
-- **(4)** Every Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** Every Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

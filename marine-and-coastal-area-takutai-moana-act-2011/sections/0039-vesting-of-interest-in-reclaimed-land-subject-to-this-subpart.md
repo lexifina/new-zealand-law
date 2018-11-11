@@ -16,16 +16,22 @@
 
   - **(c)** describe any encumbrances or restrictions imposed on the interest, including any restrictions that apply under section 44; and
 
-  - **(d)** where the interest vested is a freehold interest and in any other case where the Minister considers it appropriate, be sent by the Minister to the Registrar, with a request that a computer register be issued accordingly; and
+  - **(d)** where the interest vested is a freehold interest and in any other case where the Minister considers it appropriate, be sent by the Minister to the Registrar, with a request that a record of title be issued accordingly; and
 
   - **(e)** where the Registrar receives a request under paragraph (d), be registered by the Registrar after receipt from the Minister.
 
 - **(3)** The Registrar must, in accordance with a request made under subsection (2)﻿(d),—
 
-  - **(a)** issue a computer register under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 in respect of the interest in the land vested by the *Gazette* notice; and
+  - **(a)** issue a record of title in respect of the interest in the land vested by the *Gazette* notice; and
 
-  - **(b)** record on that computer register—
+  - **(b)** record on that record of title—
 
     - **(i)** that the land is reclaimed land subject to subpart 3 of Part 2 of the Marine and Coastal Area (Takutai Moana) Act 2011; and
 
     - **(ii)** where the interest vested is a freehold interest, that the disposition of the freehold interest in that land is restricted by that subpart.
+
+## History
+
+- Section 39(2)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 39(3)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 39(3)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
