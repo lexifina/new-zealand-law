@@ -18,4 +18,8 @@
 
   **Land Valuation Tribunal** has the meaning given to it by section 2 of the Land Valuation Proceedings Act 1948
 
-  **Lessor** means, in relation to land under the Land Transfer Act 1952, the registered proprietor of the land.
+  **Lessor** means, in relation to land under the Land Transfer Act 2017, the registered owner of the land.
+
+## History
+
+- Section 15(4) *Lessor*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

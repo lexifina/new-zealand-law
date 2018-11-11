@@ -22,4 +22,8 @@
 
 - **(3)** The compensation payable to a lessor under subsection (1) or subsection (2) must be determined in accordance with Schedule 2.
 
-- **(4)** In this section, the term **lessor** means, in relation to land under the Land Transfer Act 1952, the registered proprietor of the land.
+- **(4)** In this section, the term **lessor** means, in relation to land under the Land Transfer Act 2017, the registered owner of the land.
+
+## History
+
+- Section 13(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

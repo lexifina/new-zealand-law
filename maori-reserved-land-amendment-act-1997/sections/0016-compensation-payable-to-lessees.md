@@ -20,6 +20,11 @@
 
 - **(4)** In this section, the term **lessee** means,—
 
-  - **(a)** In relation to a lease registered under the Land Transfer Act 1952, the person registered as the lessee of the lease; and
+  - **(a)** In relation to a lease registered under the Land Transfer Act 2017, the person registered as the lessee of the lease; and
 
-  - **(b)** In relation to any other lease, the person entitled to be registered under the Land Transfer Act 1952 as the lessee of the land to which the lease relates.
+  - **(b)** In relation to any other lease, the person entitled to be registered under the Land Transfer Act 2017 as the lessee of the land to which the lease relates.
+
+## History
+
+- Section 16(4)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 16(4)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

@@ -20,8 +20,8 @@
 - [Section 8: Acquisition of relevant interest in lessors or lessees that are companies](sections/0008-acquisition-of-relevant-interest-in-lessors-or-lessees-that-are-compan.md)
 - [Section 9: Acquisition of beneficial interests in trusts that are lessors or lessees](sections/0009-acquisition-of-beneficial-interests-in-trusts-that-are-lessors-or-less.md)
 - [Section 10: Lessees that are executors or administrators](sections/0010-lessees-that-are-executors-or-administrators.md)
-- [Section 11: District Land Registrar to note certificate of title and lease](sections/0011-district-land-registrar-to-note-certificate-of-title-and-lease.md)
-- [Section 12: District Land Registrar not to register transfer in certain cases](sections/0012-district-land-registrar-not-to-register-transfer-in-certain-cases.md)
+- [Section 11: Registrar-General of Land to note record of title and lease](sections/0011-registrar-general-of-land-to-note-record-of-title-and-lease.md)
+- [Section 12: Registrar-General of Land not to register transfer in certain cases](sections/0012-registrar-general-of-land-not-to-register-transfer-in-certain-cases.md)
 
 ### Part 3: Compensation
 
