@@ -4,4 +4,8 @@
 
 - **(2)** Any such memorandum may be in the form or to the effect of Schedule 1, or as near thereto as circumstances will allow, and may be given and shall be received as evidence in all courts and proceedings in the same manner and on the like proof as deeds, and shall be evidence of the truth of the several matters therein stated.
 
-- **(3)** Every memorandum made under this section of an appointment of new trustees shall, if it affects land under the Land Transfer Act 1952, be filed in a Land Registry Office; and, as regards land in any land registration district, the appointment shall not have any operative effect until after the filing in the Land Registry Office of that district of the memorandum or of a copy thereof certified by the District Land Registrar in whose office the memorandum has been filed.
+- **(3)** Every memorandum made under this section of an appointment of new trustees must, if it affects land under the Land Transfer Act 2017, be lodged with the Registrar-General of Land; and, as regards that land, the appointment has no operative effect until the memorandum or a copy of it has been certified by the Registrar-General of Land.
+
+## History
+
+- Section 4(3): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
