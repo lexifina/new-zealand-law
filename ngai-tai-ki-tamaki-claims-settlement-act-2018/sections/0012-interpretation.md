@@ -120,16 +120,14 @@
 
   - **(b)** a reference to the transfer of a transfer property, or the transfer of the fee simple estate in such property, includes the transfer of an undivided share of the fee simple estate in the property.
 
-- **(3)** In this Act, unless the context otherwise requires, until the Land Transfer Act 1952 is repealed under the Land Transfer Act 2017,—
+- **(3)**
 
-  - **(a)** a reference to the Land Transfer Act 2017 is a reference to the Land Transfer Act 1952:
+- **(4)**
 
-  - **(b)** a reference to a record of title is a reference to a computer register or, if appropriate, to a computer freehold register, computer interest register, or certificate of title:
+- **(5)**
 
-  - **(c)** a reference to an owner is a reference to a proprietor:
+## History
 
-  - **(d)** a reference to a provision in the Land Transfer Act 2017 is a reference to the provision in the Land Transfer Act 1952 that is replaced by, or corresponds to, that provision in the Land Transfer Act 2017.
-
-- **(4)** In subsection (3), the terms **computer register, computer freehold register, and computer interest register** have the meanings given to those terms in section 4 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
-
-- **(5)** This subsection and subsections (3) and (4) are repealed on the date on which the Land Transfer Act 1952 is repealed.
+- Section 12(3): repealed, on 12 November 2018, by section 12(5).
+- Section 12(4): repealed, on 12 November 2018, by section 12(5).
+- Section 12(5): repealed, on 12 November 2018, by section 12(5).
