@@ -1,6 +1,6 @@
 # Section 74C: Exemption for gifts in respect of amalgamating companies
 
-- **(1)** No gift shall constitute a dutiable gift where the donor is an amalgamating company (as defined in section YA 1 of the Income Tax Act 2007), the donee is the amalgamated company (as so defined), and the gift occurs as part of the amalgamation (as so defined).
+- **(1)** No gift shall constitute a dutiable gift where the donor is an amalgamating company (as defined in section YA 1 of the Income Tax Act 2007), the donee is the amalgamated company (as so defined), and the gift occurs as part of the amalgamation (as so defined).
 
 - **(2)** No gift shall constitute a dutiable gift where the donor is a shareholder in an amalgamating company, the donee is the amalgamated company or a company which directly or indirectly wholly owns the amalgamated company, the gift occurs as part of the amalgamation, and the amalgamation occurs under section 222 of the Companies Act 1993.
 

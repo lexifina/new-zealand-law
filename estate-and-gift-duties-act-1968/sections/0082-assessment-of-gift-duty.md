@@ -27,4 +27,4 @@
 - Section 82(6): replaced, on 24 May 1999, by section 9 of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 82(6A): inserted, on 24 May 1999, by section 9 of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 82(6B): inserted, on 24 May 1999, by section 9 of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 82(7): replaced, on 1 October 1996, by section 3 of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+- Section 82(7): replaced, on 1 October 1996, by section 3 of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).

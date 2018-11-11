@@ -58,11 +58,11 @@
 
   - **(l)** any gift to the New Zealand Antarctic Institute for the purposes of the New Zealand Antarctic Institute Act 1996:
 
-  - **(m)** any gift to the trustee of the Tokelau International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust:
+  - **(m)** any gift to the trustee of the Tokelau International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust:
 
-  - **(n)** any gift to the trustee of the Niue International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust:
+  - **(n)** any gift to the trustee of the Niue International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust:
 
-  - **(o)** any gift to an organisation that is a donee organisation as defined in section YA 1 of the Income Tax Act 2007.
+  - **(o)** any gift to an organisation that is a donee organisation as defined in section YA 1 of the Income Tax Act 2007.
 
 ## History
 

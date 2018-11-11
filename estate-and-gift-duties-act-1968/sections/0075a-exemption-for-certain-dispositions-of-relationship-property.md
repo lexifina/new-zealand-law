@@ -4,11 +4,11 @@
 
   **agreement** means an agreement made under Part 6 of the Property (Relationships) Act 1976
 
-  **child of the civil union** has the meaning given to it by section 2 of the Property (Relationships) Act 1976
+  **child of the civil union** has the meaning given to it by section 2 of the Property (Relationships) Act 1976
 
   **child of the de facto relationship** has the meaning given to it by section 2 of the Property (Relationships) Act 1976
 
-  **child of the marriage** has the meaning given to it by section 2 of the Property (Relationships) Act 1976
+  **child of the marriage** has the meaning given to it by section 2 of the Property (Relationships) Act 1976
 
   **de facto partner** has the meaning given to it by section 2 of the Property (Relationships) Act 1976
 

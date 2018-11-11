@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
@@ -29,7 +31,7 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): section 245
 
-Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): section 13
+Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): section 13
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): section 195
 
@@ -39,7 +41,7 @@ Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 269
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Protected Objects Amendment Act 2006 (2006 No 37): section 35
 
@@ -90,7 +92,7 @@ Estate and Gift Duties Amendment Act 1993
 
 Estate and Gift Duties Amendment Act (No 2) 1992 (1992 No 117)
 
-Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): section 31
+Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): section 31
 
 Estate and Gift Duties Amendment Act 1992 (1992 No 3)
 
