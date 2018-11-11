@@ -106,9 +106,9 @@
 
   - **(b)** if the land or improvement to land is a leasehold estate in land, the market value of the leasehold estate which the person may establish by a valuation that is or has been made by a registered valuer no more than 3 years before the end of the income year:
 
-  - **(c)** if different activities are carried out on the land on a single certificate of title within the meaning of the Land Transfer Act 1952, the value applying under paragraph (a) or (b), as applicable, adjusted as follows:
+  - **(c)** if different activities are carried out on the land on a single record of title within the meaning of the Land Transfer Act 2017, the value applying under paragraph (a) or (b), as applicable, adjusted as follows:
 
-    - **(i)** by multiplying the value by the percentage that the area of land that is the portion of the land used in relation to the asset to which this subpart applies bears to the total land area described in the certificate of title:
+    - **(i)** by multiplying the value by the percentage that the area of land that is the portion of the land used in relation to the asset to which this subpart applies bears to the total land area described in the record of title:
 
     - **(ii)** by a valuation that is or has been made by a registered valuer no more than 3 years before the end of the income year, of the portion of land used in relation to the asset to which this subpart applies.
 
@@ -156,4 +156,6 @@
 - Section DG 11(8)﻿(a): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 55(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DG 11(8B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 55(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DG 11(8B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 55(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11(8B)﻿(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section DG 11(8B)﻿(c)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section DG 11 example: replaced (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

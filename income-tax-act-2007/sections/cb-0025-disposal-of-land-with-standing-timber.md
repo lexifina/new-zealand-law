@@ -10,7 +10,7 @@
 
   - **(a)** trees that are ornamental or incidental, as evidenced by a certificate given under section 44C of the Tax Administration Act 1994; or
 
-  - **(b)** trees in a crop subject to a forestry right, as defined in section 2 of the Forestry Rights Registration Act 1983, registered under the Land Transfer Act 1952; or
+  - **(b)** trees in a crop subject to a forestry right, as defined in section 2 of the Forestry Rights Registration Act 1983, registered under the Land Transfer Act 2017; or
 
   - **(c)** trees subject to a right to take a benefit (in the form of a profit a prendre) granted before 1 January 1984.
 
@@ -19,3 +19,7 @@
 - **(3)** The amount that the person derives from disposing of the standing timber is income of the person.
 
 *Defined in this Act: amount, dispose, income, standing timber*
+
+## History
+
+- Section CB 25(2)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

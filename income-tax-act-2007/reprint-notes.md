@@ -37,6 +37,8 @@ Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): sections 146, 149
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14):

@@ -1919,7 +1919,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** include a right, whether direct or through a trustee or otherwise, to—
 
-  - **(i)** the possession of the land (for example: a licence to occupy, as that term is defined in section 121A(1) of the Land Transfer Act 1952):
+  - **(i)** the possession of the land (for example: a licence to occupy, as that term is defined in section 122 of the Land Transfer Act 2017):
 
   - **(ii)** the receipt of the rents or profits from the land:
 
@@ -7572,6 +7572,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *ESCT rate threshold amount*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(59) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *established activity*: repealed, on 1 April 2018, by section 243(27) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *estate*: replaced (with effect on 1 October 2015), on 16 November 2015, by section 19(6) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 *estate* paragraph (b)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section YA 1 *ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(60) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(61) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *excess credit amount*: repealed, on 1 April 2017, by section 288(28) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

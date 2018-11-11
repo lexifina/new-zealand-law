@@ -23,7 +23,7 @@
 
     - **(i)** trees that are ornamental or incidental, as evidenced by a certificate given under section 44C of the Tax Administration Act 1994; or
 
-    - **(ii)** timber subject to a forestry right, as defined in section 2 of the Forestry Rights Registration Act 1983, registered under the Land Transfer Act 1952; or
+    - **(ii)** timber subject to a forestry right, as defined in section 2 of the Forestry Rights Registration Act 1983, registered under the Land Transfer Act 2017; or
 
     - **(iii)** timber subject to a profit a prendre granted before 1 January 1984.
 
@@ -36,3 +36,4 @@
 ## History
 
 - Section EB 24(1): amended (with effect on 1 April 2008), on 7 September 2010, by section 27(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EB 24(4)﻿(b)﻿(ii): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

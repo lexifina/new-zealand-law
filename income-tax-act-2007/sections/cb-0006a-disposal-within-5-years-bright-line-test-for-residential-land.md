@@ -6,9 +6,9 @@
 
   - **(a)** the date on which the instrument to transfer the land to the person was registered—
 
-    - **(i)** under the Land Transfer Act 1952; or
+    - **(i)** under the Land Transfer Act 2017; or
 
-    - **(ii)** under foreign laws of a similar nature to the Land Transfer Act 1952, if the land is outside New Zealand; or
+    - **(ii)** under foreign laws of a similar nature to the Land Transfer Act 2017, if the land is outside New Zealand; or
 
   - **(b)** their date of acquisition of the land, if an instrument to transfer the land to the person is not registered on or before the bright-line date.
 
@@ -18,9 +18,9 @@
 
   - **(a)** the date on which the instrument to transfer the undivided land to the person was registered—
 
-    - **(i)** under the Land Transfer Act 1952; or
+    - **(i)** under the Land Transfer Act 2017; or
 
-    - **(ii)** under foreign laws of a similar nature to the Land Transfer Act 1952, if the land is outside New Zealand; or
+    - **(ii)** under foreign laws of a similar nature to the Land Transfer Act 2017, if the land is outside New Zealand; or
 
   - **(b)** their date of acquisition of the undivided land, if the land is not registered as described in paragraph (a) at the bright-line date.
 
@@ -84,7 +84,11 @@
 - Section CB 6A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 6(1)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CB 6A(1) heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 6(1)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CB 6A(1): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 6(1)﻿(c) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 6A(1)﻿(a)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section CB 6A(1)﻿(a)﻿(ii): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section CB 6A(2): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 6(1)﻿(d) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 6A(2)﻿(a)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section CB 6A(2)﻿(a)﻿(ii): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section CB 6A(3): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 6(1)﻿(e) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CB 6A(3): amended (with effect on 1 October 2015), on 13 May 2016, by section 40(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section CB 6A(4): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 6(1)﻿(f) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
