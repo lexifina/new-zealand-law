@@ -10,7 +10,7 @@
 
   - **(d)** the transfer of any Crown forestry asset.
 
-- **(2)** The taking of possession of any land pursuant to section 17(4)(c)(iv) is not a subdivision of land for the purposes of Part 10 of the Resource Management Act 1991.
+- **(2)** The taking of possession of any land pursuant to section 17(4)﻿(c)﻿(iv) is not a subdivision of land for the purposes of Part 10 of the Resource Management Act 1991.
 
 - **(3)** A right of access granted or reserved by, or created as ancillary to, a Crown forestry licence shall be deemed not to be the grant of a right of way under section 348 of the Local Government Act 1974.
 

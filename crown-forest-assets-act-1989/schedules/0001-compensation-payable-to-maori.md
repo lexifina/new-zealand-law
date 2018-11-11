@@ -1,6 +1,6 @@
 # Schedule 1: Compensation payable to Maori
 
-*Made under s 36*
+*Made under s 36*
 
 ## 1
 
@@ -34,7 +34,7 @@ For the purposes of clause 3(c), if the land to be returned is included within a
 
 - **(b)** where the lot concerned had an average age of less than 5 years, the average price applied shall be the average price of all lots transferred within the same Crown Forestry Management Limited administrative district existing at the time of transfer.
 
-> Schedule 1 clause 4(b): amended, on 31 May 1996, by clause 3 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
+> Schedule 1 clause 4(b): amended, on 31 May 1996, by clause 3 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 
 ## 5
 

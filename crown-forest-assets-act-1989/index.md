@@ -12,7 +12,7 @@
 
 - [Section 4: Status of Crown forest land](sections/0004-status-of-crown-forest-land.md)
 - [Section 5: Crown forest land not subject to Land Act 1948 or section 6 of Coal Mines Act 1979](sections/0005-crown-forest-land-not-subject-to-land-act-1948-or-section-6-of-coal-mi.md)
-- [Section 6: Certificates of title for Crown forest land](sections/0006-certificates-of-title-for-crown-forest-land.md)
+- [Section 6: Records of title for Crown forest land](sections/0006-records-of-title-for-crown-forest-land.md)
 - [Section 7: Certification of Crown forest land](sections/0007-certification-of-crown-forest-land.md)
 - [Section 8: Easements, leases, exchanges, etc](sections/0008-easements-leases-exchanges-etc.md)
 - [Section 8A: Registration of easements](sections/0008a-registration-of-easements.md)

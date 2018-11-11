@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 29A: inserted (with effect on 25 October 1989), on 19 December 1995, by section 3 of the Crown Forest Assets Amendment Act 1995 (1995 No 94).
+- Section 29A: inserted (with effect on 25 October 1989), on 19 December 1995, by section 3 of the Crown Forest Assets Amendment Act 1995 (1995 No 94).

@@ -12,9 +12,10 @@
 
 - **(6)** No delegation shall prevent the exercise by the responsible Ministers of any of the functions, duties, and powers conferred by this Act.
 
-- **(7)** A copy of any instrument of delegation or instrument of appointment under this section may be lodged with a District Land Registrar or Chief Surveyor and shall, for the purposes of the Land Transfer Act 1952, be conclusive evidence of the authority of the person named in the instrument to exercise the powers delegated or conferred, as the case may be.
+- **(7)** A copy of any instrument of delegation or instrument of appointment under this section may be lodged with the Registrar-General of Land or Surveyor-General and shall, for the purposes of the Land Transfer Act 2017, be conclusive evidence of the authority of the person named in the instrument to exercise the powers delegated or conferred, as the case may be.
 
 ## History
 
-- Section 10(1): amended, on 1 October 1998, by section 42 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 10(1): amended, on 31 May 1996, by clause 3 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
+- Section 10(1): amended, on 1 October 1998, by section 42 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 10(1): amended, on 31 May 1996, by clause 3 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
+- Section 10(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

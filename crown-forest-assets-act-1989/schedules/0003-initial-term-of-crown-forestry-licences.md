@@ -1,6 +1,6 @@
 # Schedule 3: Initial term of Crown forestry licences
 
-*Made under s 17*
+*Made under s 17*
 
 | *District or forest* | *Initial fixed term* |  |
 | --- | --- | --- |

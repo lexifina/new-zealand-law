@@ -1,6 +1,6 @@
 # Schedule 2: Maori owned land that is not Crown forest land
 
-*Made under s 2(1)*
+*Made under s 2(1)*
 
 | *Lessor* |  | *Description* |  | *Area (hectares)* |  | *Date of lease* |
 | --- | --- | --- | --- | --- | --- | --- |
