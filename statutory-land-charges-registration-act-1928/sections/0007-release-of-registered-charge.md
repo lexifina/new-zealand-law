@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 7 was substituted by section 2(1) of the Statutory Land Charges Registration Amendment Act 1980.
+- Section 7: replaced, on 13 January 1981, by section 2 of the Statutory Land Charges Registration Amendment Act 1980 (1980 No 143).
