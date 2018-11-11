@@ -2,7 +2,7 @@
 
 - **(1)** Where by a deed a new trustee is appointed to perform any trust, then—
 
-  - **(a)** if the deed contains a declaration by the appointor to the effect that any estate or interest in any land that is subject to the trust and is not under the Land Transfer Act 1952 or excluded from the operation of this section by subsection (4) thereof or in any chattel so subject, or the right to recover or receive any debt or other thing in action so subject, shall vest in the persons who by virtue of the deed become or are the trustees for performing the trust, the deed shall operate, without any conveyance or assignment, to vest in those persons as joint tenants and for the purposes of the trust the estate or interest or right to which the declaration relates; and
+  - **(a)** if the deed contains a declaration by the appointor to the effect that any estate or interest in any land that is subject to the trust and is not under the Land Transfer Act 2017 or excluded from the operation of this section by subsection (4) thereof or in any chattel so subject, or the right to recover or receive any debt or other thing in action so subject, shall vest in the persons who by virtue of the deed become or are the trustees for performing the trust, the deed shall operate, without any conveyance or assignment, to vest in those persons as joint tenants and for the purposes of the trust the estate or interest or right to which the declaration relates; and
 
   - **(b)** if the deed is made after the commencement of this Act and does not contain such a declaration, the deed shall, subject to any express provision to the contrary therein contained, operate as if it had contained such a declaration by the appointor extending to all the estates, interests, and rights with respect to which a declaration could have been made.
 
@@ -23,3 +23,7 @@
   - **(c)** to any share, stock, annuity, or property which is transferable only in books kept by a company or other body, or in manner directed by or under any Act.
 
 - **(5)** For purposes of registration of the deed in any registry, the person or persons making the declaration expressly or impliedly shall be deemed the conveying party or parties, and the conveyance shall be deemed to be made by him or them under a power conferred by this Act.
+
+## History
+
+- Section 47(1)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

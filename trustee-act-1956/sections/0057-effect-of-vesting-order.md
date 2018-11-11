@@ -8,4 +8,8 @@
 
   and shall in every other case have the same effect as if the trustee or other person or description or class of persons to whose rights or supposed rights the said provisions respectively relate had been an ascertained and existing person of full age and full mental capacity and had executed a conveyance or release to the effect intended by the order.
 
-- **(2)** This section shall, as regards land under the Land Transfer Act 1952, be read and construed subject to section 99 of that Act.
+- **(2)** This section shall, as regards land under the Land Transfer Act 2017, be read and construed subject to section 89 of that Act.
+
+## History
+
+- Section 57(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
