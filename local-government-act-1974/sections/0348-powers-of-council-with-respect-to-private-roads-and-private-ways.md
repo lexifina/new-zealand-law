@@ -9,7 +9,7 @@
   - **(b)** require the owner or owners to whom permission is given to enter into a bond to comply with any conditions imposed by the council.
     Every such bond shall be deemed—
 
-    - **(i)** to be an instrument creating an interest in each parcel of land to which the conditions apply within the meaning of section 62 of the Land Transfer Act 1952, and may be registered accordingly; and
+    - **(i)** to be an instrument creating an interest in each parcel of land to which the conditions apply within the meaning of section 51 of the Land Transfer Act 2017, and may be registered accordingly; and
 
     - **(ii)** to be a covenant running with each such parcel of land, and shall bind subsequent owners.
 
@@ -31,5 +31,6 @@
 
 - Section 348: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 348(1): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 348(2)﻿(b)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 348(3): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
 - Section 348(6): inserted, on 1 August 2003, by section 98(2) of the Resource Management Amendment Act 2003 (2003 No 23).

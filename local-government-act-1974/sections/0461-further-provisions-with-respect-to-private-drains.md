@@ -12,9 +12,9 @@
 
   - **(e)** a right to the recovery from the owners or occupiers of other lands through which that drain passes but which are not served by the drain of the cost of any repairs to the drain necessitated by any wilful or negligent act of those owners or occupiers,—
 
-  and those rights, upon a certificate being furnished by the principal administrative officer that any of the lands is actually served by that drain, together with such plans (if any) as the District Land Registrar requires, shall be registered by the District Land Registrar against the titles to all the other lands so served by the drain, and also, in the case of the right to free and uninterrupted use of the drain and the right to enter upon land to effect necessary relaying or repairs, or to recover under paragraph (e) the cost of any repairs to the drain, against the titles to the lands through which the drain passes.
+  and those rights, upon a certificate being furnished by the principal administrative officer that any of the lands is actually served by that drain, together with such plans (if any) as the Registrar-General of Land requires, shall be registered by the Registrar-General of Land against the titles to all the other lands so served by the drain, and also, in the case of the right to free and uninterrupted use of the drain and the right to enter upon land to effect necessary relaying or repairs, or to recover under paragraph (e) the cost of any repairs to the drain, against the titles to the lands through which the drain passes.
 
-- **(2)** The District Land Registrar, on the receipt by him of a certificate signed by the principal administrative officer that any of the said lands is actually served by that private drain, shall enter on the register and upon the outstanding duplicate certificate of title for that land, which certificate of title shall be produced to him for that purpose,—
+- **(2)** The Registrar-General of Land, on the receipt by him of a certificate signed by the principal administrative officer that any of the said lands is actually served by that private drain, shall enter on the record of title,—
 
   - **(a)** particulars of the certificate given by the principal administrative officer; and
 
@@ -25,8 +25,10 @@
 ## History
 
 - Section 461: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 461(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 461(1): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 461(1): amended, on 19 January 1981, by section 39 of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 461(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 461(2): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 461(2)﻿(a): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 461(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

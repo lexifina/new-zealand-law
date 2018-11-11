@@ -58,7 +58,9 @@ Two copies of that notice and of the plans hereinbefore referred to shall be tra
 
 ## 10
 
-The Chief Surveyor shall allocate a new description of the land comprising the stopped road, and shall forward to the District Land Registrar or the Registrar of Deeds, as the case may require, a copy of that description and a copy of the notice and the plans transmitted to him by the council, and the Registrar shall amend his records accordingly.
+The Chief Surveyor shall allocate a new description of the land comprising the stopped road, and shall forward to the Registrar-General of Land or the Registrar of Deeds, as the case may require, a copy of that description and a copy of the notice and the plans transmitted to him by the council, and the Registrar shall amend his records accordingly.
+
+> Schedule 10 clause 10: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 
 ### *Temporary prohibition of traffic*
 

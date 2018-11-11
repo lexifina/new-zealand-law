@@ -23,6 +23,8 @@ Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 District Court Act 2016 (2016 No 49): section 261

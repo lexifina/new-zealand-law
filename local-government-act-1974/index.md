@@ -1382,7 +1382,7 @@
 - [Section 346E: Authorisation of crossing places](sections/0346e-authorisation-of-crossing-places.md)
 - [Section 346F: Restricting movement to or from a limited access road](sections/0346f-restricting-movement-to-or-from-a-limited-access-road.md)
 - [Section 346G: Limited access road not a road for purpose of subdivision or sale](sections/0346g-limited-access-road-not-a-road-for-purpose-of-subdivision-or-sale.md)
-- [Section 346H: Certificate of land affected to be forwarded to District Land Registrar](sections/0346h-certificate-of-land-affected-to-be-forwarded-to-district-land-registra.md)
+- [Section 346H: Certificate of land affected to be forwarded to Registrar-General of Land](sections/0346h-certificate-of-land-affected-to-be-forwarded-to-registrar-general-of-l.md)
 - [Section 346I: Compensation](sections/0346i-compensation.md)
 - [Section 346J: Offences](sections/0346j-offences.md)
 
@@ -1393,7 +1393,7 @@
 - [Section 349: Council may declare private road or right of way to be public road](sections/0349-council-may-declare-private-road-or-right-of-way-to-be-public-road.md)
 - [Section 350: Penalty for laying out private road or private way in contravention of this Act](sections/0350-penalty-for-laying-out-private-road-or-private-way-in-contravention-of.md)
 - [Section 351: Illegal private road or private way not to be registered](sections/0351-illegal-private-road-or-private-way-not-to-be-registered.md)
-- [Section 352: Conditions to be noted on title by Registrar](sections/0352-conditions-to-be-noted-on-title-by-registrar.md)
+- [Section 352: Conditions to be noted on title by Registrar-General of Land](sections/0352-conditions-to-be-noted-on-title-by-registrar-general-of-land.md)
 
 *Safety provisions as to roads*
 
