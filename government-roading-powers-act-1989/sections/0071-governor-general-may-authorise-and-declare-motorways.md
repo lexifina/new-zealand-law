@@ -18,7 +18,7 @@
 
 - **(3A)** The Agency must be satisfied after such consultation that the request should be made.
 
-- **(4)** The Minister shall cause a copy of every Order in Council made under subsection (1)﻿(b), and of every plan referred to in it, to be deposited in the office of the District Land Registrar; and on receipt of it the District Land Registrar shall note the Order in Council upon the appropriate folio of the proper register.
+- **(4)** The Minister must cause a copy of every Order in Council made under subsection (1)﻿(b), and of every plan referred to in it, to be deposited in the office of the Registrar-General of Land; and on receipt of it the Registrar-General of Land must record the Order in Council against the relevant record of title.
 
 - **(5)** Where any land affected by any Order in Council made under subsection (1)﻿(b) is Maori land, the Minister shall cause a copy of that order to be deposited in the office of the Registrar of the Maori Land Court who shall record it in the records of the court.
 
@@ -32,3 +32,4 @@
 - Section 71(3)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 71(3A): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 71(3A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 71(4): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

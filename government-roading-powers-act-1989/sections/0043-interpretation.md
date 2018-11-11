@@ -6,8 +6,6 @@
 
   **Crown land** means all land included within that term in the Land Act 1948, except lands held or occupied by any person under the Crown on deferred payment, occupation with right of purchase, perpetual lease, lease in perpetuity, renewable lease, or under any other kind of lease or licence, or for any other estate or interest
 
-  **District Land Registrar** means the District Land Registrar of the District within which any land to be dealt with or affected is situated; and includes the Registrar of Deeds of that district
-
   **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
 
   **Environment Court** means the Environment Court constituted under the Resource Management Act 1991
@@ -50,6 +48,7 @@
 
 ## History
 
+- Section 43(1) *District Land Registrar*: repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 43(1) *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) *road* paragraph (c): amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).

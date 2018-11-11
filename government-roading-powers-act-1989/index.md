@@ -233,7 +233,7 @@
 - [Section 92: Restricting movement to or from limited access road](sections/0092-restricting-movement-to-or-from-limited-access-road.md)
 - [Section 93: Limited access road not a road for certain purposes](sections/0093-limited-access-road-not-a-road-for-certain-purposes.md)
 - [Section 94: Requirements relating to declaration of limited access road](sections/0094-requirements-relating-to-declaration-of-limited-access-road.md)
-- [Section 95: Certificate of land affected to be forwarded to District Land Registrar](sections/0095-certificate-of-land-affected-to-be-forwarded-to-district-land-registra.md)
+- [Section 95: Certificate of land affected to be forwarded to Registrar-General of Land](sections/0095-certificate-of-land-affected-to-be-forwarded-to-registrar-general-of-l.md)
 - [Section 96: Administration of limited access roads](sections/0096-administration-of-limited-access-roads.md)
 - [Section 97: Offences](sections/0097-offences.md)
 - [Section 98: Compensation](sections/0098-compensation.md)
