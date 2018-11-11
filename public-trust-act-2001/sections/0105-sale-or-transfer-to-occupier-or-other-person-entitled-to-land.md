@@ -16,7 +16,7 @@
 
   - **(b)** affects the liability of the occupier to the owner of the land.
 
-- **(3)** Public Trust may transfer land it manages under this Part to the person equitably entitled to it, if it is satisfied that the registered proprietor of the land has—
+- **(3)** Public Trust may transfer land it manages under this Part to the person equitably entitled to it, if it is satisfied that the registered owner of the land has—
 
   - **(a)** sold the land; and
 
@@ -26,6 +26,11 @@
 
   - **(a)** Public Trust may, before the transfer, require the payment of an appropriate fee, plus charges and expenses incurred or payable by Public Trust:
 
-  - **(b)** the transfer may be made without requiring any payment on behalf of the registered proprietor:
+  - **(b)** the transfer may be made without requiring any payment on behalf of the registered owner:
 
   - **(c)** the transfer does not affect the rights that any other person may have in respect of the land.
+
+## History
+
+- Section 105(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 105(4)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

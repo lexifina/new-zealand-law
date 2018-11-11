@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 103(1)(b)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 103(1)﻿(b)﻿(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

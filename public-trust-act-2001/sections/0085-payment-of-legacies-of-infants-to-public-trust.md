@@ -28,7 +28,7 @@
 
   - **(b)** where applicable, furnish along with it a true copy of the will or trust instrument affecting the legacy or share.
 
-- **(4)** Public Trust must act in accordance with the trusts in the will or instrument (if any) referred to in subsection (3)(b), but—
+- **(4)** Public Trust must act in accordance with the trusts in the will or instrument (if any) referred to in subsection (3)﻿(b), but—
 
   - **(a)** is not under any obligation to inquire into the accuracy of the trustee's certificate; and
 

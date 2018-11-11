@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may by Order in Council make regulations prescribing—
 
-  - **(a)** amounts for the purposes of sections 86(3), 93(1)(b) and (7), 94(1)(c) and (5), 101(1), 126, and 127(1):
+  - **(a)** amounts for the purposes of sections 86(3), 93(1)﻿(b) and (7), 94(1)﻿(c) and (5), 101(1), 126, and 127(1):
 
   - **(b)** the form of the declaration of fidelity and secrecy for the purposes of section 34:
 
@@ -22,7 +22,7 @@
 
   - **(e)** such other matters as may be contemplated by or necessary or desirable for the purposes of this Act.
 
-- **(2)** Regulations made under subsection (1)(c) may—
+- **(2)** Regulations made under subsection (1)﻿(c) may—
 
   - **(a)** prescribe different disclosure requirements for different classes of investment or fund or investor:
 

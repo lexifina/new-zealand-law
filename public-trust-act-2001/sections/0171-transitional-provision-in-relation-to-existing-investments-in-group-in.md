@@ -6,7 +6,7 @@
 
 - **(3)** Public Trust may not, however, charge, demand, receive, or retain any management fees under section 71 in respect of any existing funds until it has made initial disclosure of the fees in accordance with the disclosure regulations, except in circumstances where—
 
-  - **(a)** section 71(2)(b) applies (investment statement under the Securities Act 1978); or
+  - **(a)** section 71(2)﻿(b) applies (investment statement under the Securities Act 1978); or
 
   - **(b)** the disclosure regulations dispense with the requirement for initial disclosure of management fees.
 

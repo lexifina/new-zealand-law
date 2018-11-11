@@ -16,7 +16,7 @@
 
 - **(3)** Investments made from the common fund are not made on account of, and do not belong to, any particular estate.
 
-- **(4)** For the purposes of subsection (1)(a), a power or direction to invest money in 1 or some only of any specified investments or classes of investments is not to be treated as an express prohibition against investment in the common fund, unless there is an express direction to the contrary.
+- **(4)** For the purposes of subsection (1)﻿(a), a power or direction to invest money in 1 or some only of any specified investments or classes of investments is not to be treated as an express prohibition against investment in the common fund, unless there is an express direction to the contrary.
 
 - **(5)** Nothing in this section prevents Public Trust from applying money belonging to an estate constituting part of the common fund for any purpose involved in the exercise of any power or authority conferred on Public Trust by or under—
 

@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 71(2)(ba): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 71(2)﻿(ba): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

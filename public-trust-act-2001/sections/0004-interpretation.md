@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 **court**, in relation to any matter, means a court having jurisdiction in that matter; and includes a Judge of that court
 
-**Crown entity subsidiary** has the same meaning as in the second column of section 7(1)(c) of the Crown Entities Act 2004
+**Crown entity subsidiary** has the same meaning as in the second column of section 7(1)﻿(c) of the Crown Entities Act 2004
 
 **estate** means any property administered or held, managed, or controlled by Public Trust, whether as administrator or other trustee or as guardian, committee, manager, liquidator, receiver, agent, or attorney, or in any other capacity
 

@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 61(4)(b): substituted, on 10 September 2008, by section 14(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 61(4)﻿(b): substituted, on 10 September 2008, by section 14(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

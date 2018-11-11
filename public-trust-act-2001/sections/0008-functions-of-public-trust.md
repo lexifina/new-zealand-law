@@ -10,9 +10,9 @@
 
   - **(d)** develop, promote, conduct, or otherwise participate in such other business as Public Trust determines with the approval of the Minister, acting in agreement with the Minister of Finance.
 
-- **(1A)** For the avoidance of doubt, a request under section 8(1)(c) is not a direction by the Minister for the purposes of section 112 of the Crown Entities Act 2004.
+- **(1A)** For the avoidance of doubt, a request under section 8(1)﻿(c) is not a direction by the Minister for the purposes of section 112 of the Crown Entities Act 2004.
 
-- **(2)** Any request by the Minister and agreement by Public Trust under subsection (1)(c), and any determination of Public Trust and approval of the Minister under subsection (1)(d), must be in writing.
+- **(2)** Any request by the Minister and agreement by Public Trust under subsection (1)﻿(c), and any determination of Public Trust and approval of the Minister under subsection (1)﻿(d), must be in writing.
 
 - **(3)** As soon as practicable after any such request or determination is made and is agreed or approved, the Minister must—
 

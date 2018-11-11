@@ -8,7 +8,7 @@
 
   - **(c)** Public Trust Office (Investments) Order 1969 (SR 1969/122).
 
-- **(2)** Despite subsection (1)(b), regulations 4 and 8 and Schedule 1 of the Public Trust Office Regulations 1958 continue to have effect, until revoked by regulations made under this Act, as if—
+- **(2)** Despite subsection (1)﻿(b), regulations 4 and 8 and Schedule 1 of the Public Trust Office Regulations 1958 continue to have effect, until revoked by regulations made under this Act, as if—
 
   - **(a)** references in those provisions to the Public Trustee, the Public Trust Office, and the Public Trust Investment Board were references to Public Trust; and
 

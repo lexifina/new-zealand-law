@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Crown Entities Amendment Act 2013 (2013 No 51): sections 42, 72
@@ -41,8 +43,8 @@ Local Government Act 2002 (2002 No 84): section 262
 
 Securities Markets Amendment Act 2002 (2002 No 44): section 30
 
-Public Trust Commencement Order (No 2) 2002
+Public Trust Commencement Order (No 2) 2002
 
-Public Trust Commencement Order 2002
+Public Trust Act Commencement Order 2002
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)

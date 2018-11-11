@@ -20,7 +20,7 @@
 
   - **(b)** the validity of any act or thing done by Public Trust while it was manager of the property.
 
-- **(3)** Unless Public Trust consents, the court may not make an order under subsection (1)(a) until Public Trust has been paid—
+- **(3)** Unless Public Trust consents, the court may not make an order under subsection (1)﻿(a) until Public Trust has been paid—
 
   - **(a)** all amounts to which it is entitled under this Part in respect of all expenditure, fees, costs, commission, charges, interest, and expenses incurred by or payable to Public Trust as manager of the property; and
 

@@ -20,7 +20,7 @@
 
 - **(3)** A certificate under this section is sufficient for the purpose of registering Public Trust as proprietor of—
 
-  - **(a)** an estate or interest in land under the Land Transfer Act 1952; or
+  - **(a)** an estate or interest in land under the Land Transfer Act 2017; or
 
   - **(b)** a mining privilege under the Mining Act 1971; or
 
@@ -35,3 +35,7 @@
   - **(b)** it is not necessary to register that relevant document or authority.
 
 - **(6)** A statement of the purport of any trust instrument, order, power of attorney, or other document or authority in any certificate under this section is sufficient evidence of that purport, and no-one is concerned to inquire beyond that statement.
+
+## History
+
+- Section 144(3)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

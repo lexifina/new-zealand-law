@@ -18,7 +18,7 @@
 
   - **(c)** Public Trust may at any time, without notice, sell, mortgage, charge, or otherwise deal with the share against which the advances are made, for the purpose of obtaining repayment of the money advanced and all associated interest, costs, charges, and expenses that have accrued.
 
-- **(5)** If a person is beneficially entitled to a share in more than 1 estate administered by Public Trust, Public Trust may exercise the powers conferred by subsection (4)(b) in respect of the person's share or interest in all or any of the estates.
+- **(5)** If a person is beneficially entitled to a share in more than 1 estate administered by Public Trust, Public Trust may exercise the powers conferred by subsection (4)﻿(b) in respect of the person's share or interest in all or any of the estates.
 
 - **(6)** A certificate by Public Trust as to the following matters is sufficient evidence of the facts stated until the contrary is proved:
 
