@@ -150,13 +150,13 @@
 - Section 2(1) *employee*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *Health Benefits Limited*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *HPA*: inserted, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
-- Section 2(1) *HQSC*: inserted, on 9 November 2010, by section 29(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 2(1) *HQSC*: inserted, on 9 November 2010, by section 29(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 2(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *predecessor in title*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *publicly-owned health and disability organisation*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
-- Section 2(1) *publicly-owned health and disability organisation*: amended, on 9 November 2010, by section 29(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 2(1) *publicly-owned health and disability organisation*: amended, on 9 November 2010, by section 29(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 2(1) *publicly-owned health and disability organisation*: amended, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 2(1) *RHMU*: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 2(1) *transfer* paragraph (f): amended, on 1 January 2001, by section 5(3) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).

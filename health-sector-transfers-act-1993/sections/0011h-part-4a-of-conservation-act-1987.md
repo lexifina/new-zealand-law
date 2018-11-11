@@ -18,7 +18,7 @@
 
   - **(c)** is land being transferred to or vested in the Crown.
 
-- **(3)** Despite subsection (1), the Registrar-General of Land is not obliged to take any action under section 24D of the Conservation Act 1987 upon the registration of any disposition by a transferee of any land under the Land Transfer Act 1952 unless a certificate complying with subsection (4) is lodged with the instrument by which the disposition is being effected.
+- **(3)** Despite subsection (1), the Registrar-General of Land is not obliged to take any action under section 24D of the Conservation Act 1987 upon the registration of any disposition by a transferee of any land under the Land Transfer Act 2017 unless a certificate complying with subsection (4) is lodged with the instrument by which the disposition is being effected.
 
 - **(4)** The certificate required by subsection (3) must—
 
@@ -28,10 +28,12 @@
 
   - **(c)** state the action that the Registrar-General of Land is required to take under section 24D of the Conservation Act 1987 upon the registration of that disposition; and
 
-  - **(d)** specify the certificate of title upon which the Registrar-General of Land is to record the statements required by section 24D of the Conservation Act 1987.
+  - **(d)** specify the record of title upon which the Registrar-General of Land is to record the statements required by section 24D of the Conservation Act 1987.
 
 - **(5)** Nothing in this section limits the provisions of clause 6 of Schedule 1.
 
 ## History
 
 - Section 11H: inserted, on 1 January 2001, by section 10 of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11H(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 11H(4)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

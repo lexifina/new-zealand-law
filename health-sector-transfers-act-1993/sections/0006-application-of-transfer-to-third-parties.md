@@ -20,7 +20,7 @@
 
 - **(2)** Where an asset or liability of a transferor is transferred from a transferor to a transferee under this Act,—
 
-  - **(a)** where the transfer is registrable (other than under the Land Transfer Act 1952), the person responsible for keeping the register shall register the transfer forthwith after written notice of the transfer is received by him or her from any person authorised for this purpose by the Minister of Health:
+  - **(a)** where the transfer is registrable (other than under the Land Transfer Act 2017), the person responsible for keeping the register shall register the transfer forthwith after written notice of the transfer is received by him or her from any person authorised for this purpose by the Minister of Health:
 
   - **(b)** the laying before the House of Representatives of any agreement or proposal relating to the transfer shall be deemed to be notice of the transfer, and any third party shall with effect from the commencement of the transfer date (or such other time as is specified in the agreement, proposal, or Order in Council) deal with the transferee in place of the transferor:
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 6(1): amended, on 1 January 2001, by section 7 of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 6(2)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

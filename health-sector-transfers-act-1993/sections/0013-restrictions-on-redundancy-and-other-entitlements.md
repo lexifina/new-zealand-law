@@ -10,7 +10,7 @@
 
 - **(3)** In fixing a scale for the purposes of subsection (2), the Minister shall have regard to the period that has elapsed between the employee ceasing to be employed by the transferor and becoming an employee of a transferee.
 
-- **(4)** Every amount payable by an employee under subsection (2)(b) shall constitute a debt due from the employee to the person who paid it (or, if that person was an area health board, to the Crown Health Financing Agency) and may be recovered accordingly.
+- **(4)** Every amount payable by an employee under subsection (2)﻿(b) shall constitute a debt due from the employee to the person who paid it (or, if that person was an area health board, to the Crown Health Financing Agency) and may be recovered accordingly.
 
 - **(5)** The Minister may vary a scale in respect of a particular employee where the Minister is satisfied that—
 
