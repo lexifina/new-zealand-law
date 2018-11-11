@@ -33,6 +33,8 @@ Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39): section 16
 
 Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 (2017 No 38): section 16
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 88
 
 Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100): section 16
