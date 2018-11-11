@@ -6,7 +6,7 @@
 
 - **(3)** A grant of legal aid may be subject to the condition that the aided person must authorise a charge to be registered in favour of the Commissioner over specified property of the aided person as security for the interim repayment or the repayment, or both.
 
-- **(4)** The Commissioner may lodge a caveat under section 137 of the Land Transfer Act 1952 on property over which a charge could be registered in favour of the Commissioner, regardless of whether the aided person has complied with any condition imposed under subsection (3).
+- **(4)** The Commissioner may lodge a caveat under section 138 of the Land Transfer Act 2017 on property over which a charge could be registered in favour of the Commissioner, regardless of whether the aided person has complied with any condition imposed under subsection (3).
 
 - **(5)** Subsection (1), the provisions of subsection (3) relating to a charge as security for payment of an interim repayment required by a condition referred to in subsection (1), and subsection (4)—
 
@@ -30,4 +30,5 @@
 
 ## History
 
+- Section 18(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(7): replaced, on 2 September 2013, by section 9 of the Legal Services Amendment Act 2013 (2013 No 43).

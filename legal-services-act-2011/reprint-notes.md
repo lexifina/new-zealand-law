@@ -23,6 +23,8 @@ Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): section 68
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): section 122(1)
 
 District Court Act 2016 (2016 No 49): section 261

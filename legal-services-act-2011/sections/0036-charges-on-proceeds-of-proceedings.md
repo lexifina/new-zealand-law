@@ -8,8 +8,12 @@
 
 - **(4)** A charge created by this section may be registered,—
 
-  - **(a)** in the case of land, against that land in accordance with the Statutory Land Charges Registration Act 1928; or
+  - **(a)** in the case of land, against that land in accordance with subpart 5 of Part 3 of the Land Transfer Act 2017; or
 
   - **(b)** in the case of any other property, against that property in accordance with the Chattels Transfer Act 1924, the Personal Property Securities Act 1999, or the Motor Vehicle Securities Act 1989, as appropriate.
 
 - **(5)** Subsection (1) does not apply to property returned, transferred, or granted to an aided person as a result of proceedings before the Waitangi Tribunal.
+
+## History
+
+- Section 36(4)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
