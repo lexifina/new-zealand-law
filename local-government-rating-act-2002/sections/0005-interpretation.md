@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 **land** means all land, tenements, and hereditaments, whether corporeal or incorporeal, in New Zealand, and all chattel or other interests in the land, and all trees growing or standing on the land
 
-**land transfer register** means the register kept under section 33 of the Land Transfer Act 1952
+**land transfer register** means the register kept under section 9 of the Land Transfer Act 2017
 
 **land value** has the meaning set out in section 2(1) of the Rating Valuations Act 1998
 
@@ -124,6 +124,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *funding impact statement*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *funding impact statement* paragraph (a): substituted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 *funding impact statement* paragraph (b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5 *land transfer register*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 5 *long-term council community plan*: repealed, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 *long-term plan*: inserted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 *lump sum contribution*: inserted, on 28 June 2006, by section 4(1) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).

@@ -6,7 +6,7 @@
 
   - **(b)** the lessee of the rating unit under a lease that—
 
-    - **(i)** is registered, after the commencement of this section, under section 115 of the Land Transfer Act 1952; and
+    - **(i)** is registered, after the commencement of this section, under section 91 of the Land Transfer Act 2017; and
 
     - **(ii)** is for a term (including renewals) of not less than 10 years; and
 
@@ -26,7 +26,7 @@
 
       - **(A)** precludes the renegotiation of rent or any other payments that would allow the owner to be reimbursed if the owner were directly liable to pay the rates due on the unit; or
 
-      - **(B)** is a lease registered under section 115 of the Land Transfer Act 1952.
+      - **(B)** is a lease registered under section 91 of the Land Transfer Act 2017.
 
 - **(3)** Subsection (1) is subject to subsection (2).
 
@@ -34,8 +34,14 @@
 
   - **(a)** in the case of a lease under subsection (2)﻿(b)﻿(iii)﻿(A), the owner has provided a statutory declaration to the local authority that those provisions apply:
 
-  - **(b)** in the case of a lease under subsection (2)﻿(b)﻿(iii)﻿(B), the owner has provided a certified copy of the certificate of title in relation to the unit that shows the lease has been registered.
+  - **(b)** in the case of a lease under subsection (2)﻿(b)﻿(iii)﻿(B), the owner has provided a certified copy of the record of title in relation to the unit that shows the lease has been registered.
 
 - **(5)** For the purposes of subsection (2)﻿(b)﻿(ii), a lease must be treated as remaining in force if the lessee has exercised a right to renew the lease on the same terms and conditions.
 
 - **(6)** In this section, **lessee** includes a person to whom the lessee transfers or assigns the lessee’s interest in the lease.
+
+## History
+
+- Section 11(1)﻿(b)﻿(i): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 11(2)﻿(b)﻿(iii)﻿(B): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 11(4)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

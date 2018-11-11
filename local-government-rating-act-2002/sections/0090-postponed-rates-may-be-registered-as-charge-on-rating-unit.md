@@ -32,7 +32,7 @@
 
 - **(6)** For the purposes of subsection (3)﻿(b)﻿(ii), the land comprising a rating unit is sufficiently identified—
 
-  - **(a)** in the case of land for which there is a certificate of title (as defined in section 5A of the Rating Valuations Act 1998) or an instrument (as defined in section 5C(7) of the Rating Valuations Act 1998), by reference to the certificate of title or instrument; and
+  - **(a)** in the case of land for which there is a record of title (as defined in section 5A of the Rating Valuations Act 1998) or an instrument (as defined in section 5C(7) of the Rating Valuations Act 1998), by reference to the record of title or instrument; and
 
   - **(b)** in any other case, by a description adequate for the purposes of this section which may include a plan.
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 90: substituted, on 7 July 2004, by section 8 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 90(6)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

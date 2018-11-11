@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education Amendment Act 2018 (2018 No 40): section 24
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Local Government (Rating) Amendment Act 2016
 
 District Court Act 2016 (2016 No 49): section 261
