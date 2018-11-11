@@ -1,6 +1,6 @@
 # Schedule 8: Regulations and notice revoked
 
-*Made under s 81(2)*
+*Made under s 81(2)*
 
 ### National Provident Fund Regulations 1943 (SR 1943/115)
 

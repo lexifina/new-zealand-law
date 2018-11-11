@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 73(1)(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 73(1)(f): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 73(1)(g): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 73(1)﻿(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 73(1)﻿(f): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 73(1)﻿(g): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).

@@ -1,6 +1,6 @@
 # Schedule 6: Enactments consequentially amended
 
-*Made under s 80*
+*Made under s 80*
 
 ### Accident Compensation Act 1982 (1982 No 181)
 

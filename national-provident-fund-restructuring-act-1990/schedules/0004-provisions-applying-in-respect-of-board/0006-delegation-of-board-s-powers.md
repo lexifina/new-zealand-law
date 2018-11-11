@@ -14,4 +14,4 @@
 
 ## History
 
-- Schedule 4 clause 6: substituted, on 22 August 2001, by section 38(4) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 4 clause 6: substituted, on 22 August 2001, by section 38(4) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

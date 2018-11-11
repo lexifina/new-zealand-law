@@ -8,7 +8,7 @@
 
 - **(2)** The trust deed for the global asset trust shall be in a form approved by the Minister.
 
-- **(3)** The participatory securities referred to in subsection (1)(b)—
+- **(3)** The participatory securities referred to in subsection (1)﻿(b)—
 
   - **(a)** shall be of such class and number as is determined in accordance with the proposal; and
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 24(3)(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 24(3)(c): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 24(3)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 24(3)﻿(c): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

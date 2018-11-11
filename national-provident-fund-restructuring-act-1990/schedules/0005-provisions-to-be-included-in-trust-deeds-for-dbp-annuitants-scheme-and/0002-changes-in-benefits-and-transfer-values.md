@@ -16,9 +16,9 @@
 
   - **(b)** take into account only the financial position of the DBP contributors scheme.
 
-- **(2)** In the event that a change in benefits is implemented under subclause (1)(a), there shall be a transfer between the DBP contributors scheme and the DBP annuitants scheme of such property as is necessary to ensure that the resulting financial position of each scheme is fair and equitable to the members and other beneficiaries of the scheme, the corporate contributors, and the Crown as guarantor.
+- **(2)** In the event that a change in benefits is implemented under subclause (1)﻿(a), there shall be a transfer between the DBP contributors scheme and the DBP annuitants scheme of such property as is necessary to ensure that the resulting financial position of each scheme is fair and equitable to the members and other beneficiaries of the scheme, the corporate contributors, and the Crown as guarantor.
 
-- **(3)** In the event that a change in benefits under the DBP annuitants scheme is implemented under subclause (1)(b), there shall be a transfer from the DBP contributors scheme to the DBP annuitants scheme of property having a market value equal to the consequential increase in the actuarial liability of the DBP annuitants scheme.
+- **(3)** In the event that a change in benefits under the DBP annuitants scheme is implemented under subclause (1)﻿(b), there shall be a transfer from the DBP contributors scheme to the DBP annuitants scheme of property having a market value equal to the consequential increase in the actuarial liability of the DBP annuitants scheme.
 
 - **(4)** Any person (including the Board and the Crown) considering, determining, or directing a change in benefits in terms of subclause (1)—
 
@@ -28,7 +28,7 @@
 
   - **(c)** shall have regard to the practice of not improving benefits from a superannuation scheme unless there is an actuarial surplus in that scheme.
 
-- **(5)** To the extent that the terms of the DBP contributors scheme and DBP annuitants scheme provide for the payment of any amounts on transfer of a member or other beneficiary to another superannuation scheme (*transfer values*) then, without limiting any existing rights of any members or other beneficiaries or the considerations other than the financial position that may be taken into account, any person (including the Board and the Crown) considering, determining, or directing any matter in respect of transfer values shall take into account the combined financial position of the DBP annuitants scheme and DBP contributors scheme as if subparagraphs (i) to (v) of subclause (1)(a) applied.
+- **(5)** To the extent that the terms of the DBP contributors scheme and DBP annuitants scheme provide for the payment of any amounts on transfer of a member or other beneficiary to another superannuation scheme (*transfer values*) then, without limiting any existing rights of any members or other beneficiaries or the considerations other than the financial position that may be taken into account, any person (including the Board and the Crown) considering, determining, or directing any matter in respect of transfer values shall take into account the combined financial position of the DBP annuitants scheme and DBP contributors scheme as if subparagraphs (i) to (v) of subclause (1)﻿(a) applied.
 
 - **(6)** Following the payment of any transfer values determined in accordance with subclause (5), there shall be a transfer between the DBP contributors scheme and DBP annuitants scheme of such property as is necessary to ensure that the resulting financial position of each scheme is fair and equitable to the members and other beneficiaries of the scheme, the corporate contributors, and the Crown as guarantor.
 

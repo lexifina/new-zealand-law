@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 40A: inserted, on 29 October 1997, by section 4 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
+- Section 40A: inserted, on 29 October 1997, by section 4 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).

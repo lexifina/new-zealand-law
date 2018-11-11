@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 72A: inserted, on 8 May 1992, by section 10 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 72A: inserted, on 8 May 1992, by section 10 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).

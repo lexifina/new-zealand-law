@@ -13,5 +13,5 @@
 ## History
 
 - Section 57: substituted (with effect on 7 September 1990), on 8 May 1992, by section 7(1) of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
-- Section 57(1)(a): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 57(1)﻿(a): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 57(2): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

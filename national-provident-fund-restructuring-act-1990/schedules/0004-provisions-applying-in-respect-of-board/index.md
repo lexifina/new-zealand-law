@@ -1,6 +1,6 @@
 # Schedule 4: Provisions applying in respect of Board
 
-*Made under s 17*
+*Made under s 17*
 
 ## Contents
 

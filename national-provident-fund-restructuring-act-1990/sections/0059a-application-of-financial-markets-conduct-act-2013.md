@@ -12,7 +12,7 @@
 
     - **(i)** section 133, but only in respect of the requirement under section 127 that its governing document comply with the provisions of sections 135 to 137 that apply to it:
 
-    - **(ii)** sections 135 (other than subsection (1)(a), (d), (g), (j), and (k)) to 141 (governing documents), except that the documents referred to in section 141 must be lodged with the FMA rather than the Registrar:
+    - **(ii)** sections 135 (other than subsection (1)﻿(a), (d), (g), (j), and (k)) to 141 (governing documents), except that the documents referred to in section 141 must be lodged with the FMA rather than the Registrar:
 
     - **(iii)** sections 142 to 147, and 151 (manager functions and duties), but subject to paragraphs (e) and (f):
 
@@ -30,7 +30,7 @@
 
     - **(x)** section 228, in respect of the provisions of Part 4 that apply to it; and
 
-  - **(e)** the duty on the manager under section 143(1)(b) of that Act applies only after taking account of the Crown's interest as guarantor of the benefits and liabilities under the existing scheme and investment arrangements; and
+  - **(e)** the duty on the manager under section 143(1)﻿(b) of that Act applies only after taking account of the Crown's interest as guarantor of the benefits and liabilities under the existing scheme and investment arrangements; and
 
   - **(f)** the duty under section 144 of that Act is subject to section 53 of this Act.
 

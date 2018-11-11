@@ -4,4 +4,4 @@ Where contributions are made by a government department on behalf of the employe
 
 ## History
 
-- Section 71: substituted, on 8 May 1992, by section 9 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 71: substituted, on 8 May 1992, by section 9 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).

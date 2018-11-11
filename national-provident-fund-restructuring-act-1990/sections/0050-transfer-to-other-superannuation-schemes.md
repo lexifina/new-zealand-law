@@ -16,10 +16,10 @@
 
 - **(3)** No such provision in a trust deed shall limit any right contained in the existing terms and conditions of the scheme to transfer to any other superannuation scheme.
 
-- **(4)** For the purposes of subsection (2)(a), **reserves** means amounts that are shown in the accounts of the Board as being reserves attributable to a particular scheme whether or not forming part of any reserve account of the scheme.
+- **(4)** For the purposes of subsection (2)﻿(a), **reserves** means amounts that are shown in the accounts of the Board as being reserves attributable to a particular scheme whether or not forming part of any reserve account of the scheme.
 
 - **(5)** This section is subject to section 42.
 
 ## History
 
-- Section 50: substituted, on 8 May 1992, by section 5(1) of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 50: substituted, on 8 May 1992, by section 5(1) of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).

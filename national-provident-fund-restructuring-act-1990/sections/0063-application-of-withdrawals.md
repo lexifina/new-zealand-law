@@ -8,5 +8,5 @@ For the purposes of section 61, where any person has deposited money with the Bo
 
 ## History
 
-- Section 63: amended, on 8 May 1992, by section 8(2)(a) of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
-- Section 63: amended, on 8 May 1992, by section 8(2)(b) of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 63: amended, on 8 May 1992, by section 8(2)﻿(a) of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 63: amended, on 8 May 1992, by section 8(2)﻿(b) of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).

@@ -8,4 +8,4 @@ Every amount payable by a person to the Board in respect of an existing scheme u
 
 ## History
 
-- Section 40D: inserted, on 29 October 1997, by section 5 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
+- Section 40D: inserted, on 29 October 1997, by section 5 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).

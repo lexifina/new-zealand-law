@@ -6,8 +6,8 @@
 
   - **(b)** restricting or prohibiting the winding up of the scheme.
 
-- **(2)** Every provision under subsection (1)(a) shall provide for the distribution of the property of the scheme on a winding up.
+- **(2)** Every provision under subsection (1)﻿(a) shall provide for the distribution of the property of the scheme on a winding up.
 
 ## History
 
-- Section 56(1)(a): substituted (with effect on 7 September 1990), on 8 May 1992, by section 6 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 56(1)﻿(a): substituted (with effect on 7 September 1990), on 8 May 1992, by section 6 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).

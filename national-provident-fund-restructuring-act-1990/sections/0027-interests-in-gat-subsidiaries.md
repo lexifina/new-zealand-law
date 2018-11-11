@@ -8,4 +8,4 @@
 
 - **(4)** Any participatory securities referred to in subsection (3) shall be deemed to be participatory securities for the purposes of section 3 of the Goods and Services Tax Act 1985.
 
-- **(5)** Nothing in section 60(1)(b) or section 60(2) of the Companies Act 1955 shall apply in respect of any issue of equity securities to which this section applies.
+- **(5)** Nothing in section 60(1)﻿(b) or section 60(2) of the Companies Act 1955 shall apply in respect of any issue of equity securities to which this section applies.

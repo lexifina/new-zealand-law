@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 16(2)(a): amended (with effect on 1 April 1991), on 7 November 1991, by section 3 of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
+- Section 16(2)﻿(a): amended (with effect on 1 April 1991), on 7 November 1991, by section 3 of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
 - Section 16(3): added, on 22 August 2001, by section 38(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

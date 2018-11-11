@@ -1,6 +1,6 @@
 # Schedule 5: Provisions to be included in trust deeds for DBP annuitants scheme and DBP contributors scheme
 
-*Made under s 42*
+*Made under s 42*
 
 ## Contents
 

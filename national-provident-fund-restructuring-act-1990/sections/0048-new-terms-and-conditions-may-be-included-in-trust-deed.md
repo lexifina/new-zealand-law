@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 48(2): substituted, on 8 May 1992, by section 4 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
-- Section 48(3): added, on 8 May 1992, by section 4 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 48(2): substituted, on 8 May 1992, by section 4 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 48(3): added, on 8 May 1992, by section 4 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).

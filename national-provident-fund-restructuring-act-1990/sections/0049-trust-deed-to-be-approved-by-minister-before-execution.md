@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 49(2)(a)(iii): amended (with effect on 7 September 1990), on 7 November 1991, by section 7 of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
+- Section 49(2)﻿(a)﻿(iii): amended (with effect on 7 September 1990), on 7 November 1991, by section 7 of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).

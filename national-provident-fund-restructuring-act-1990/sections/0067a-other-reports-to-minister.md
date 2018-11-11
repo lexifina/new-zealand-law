@@ -4,4 +4,4 @@ In addition to the duties imposed on the Board by section 67, the Board shall re
 
 ## History
 
-- Section 67A: inserted, on 21 December 1992, by section 42 of the Public Finance Amendment Act 1992 (1992 No 142).
+- Section 67A: inserted, on 21 December 1992, by section 42 of the Public Finance Amendment Act 1992 (1992 No 142).

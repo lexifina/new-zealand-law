@@ -20,7 +20,7 @@
 
 - **(2)** Where any property which is vested under the proposal in the Board as trustee of the global asset trust or a GAT subsidiary consists of shares or an interest in shares, those shares shall not, by reason of that vesting, be treated as having ceased to be held by or on behalf of the same persons for the purposes of determining whether—
 
-  - **(a)** any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+  - **(a)** any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
 
   - **(b)** any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
 
@@ -44,7 +44,7 @@
 
 - Section 35(1): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 35(2): amended (with effect on 1 April 1991), on 7 November 1991, by section 4 of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
-- Section 35(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 35(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 35(2)(b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 35(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 35(2)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 35(2)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 35(2)﻿(b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 35(2)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

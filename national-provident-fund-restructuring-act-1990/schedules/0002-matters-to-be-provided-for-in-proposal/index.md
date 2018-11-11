@@ -1,6 +1,6 @@
 # Schedule 2: Matters to be provided for in proposal
 
-*Made under s 5*
+*Made under s 5*
 
 ## Contents
 

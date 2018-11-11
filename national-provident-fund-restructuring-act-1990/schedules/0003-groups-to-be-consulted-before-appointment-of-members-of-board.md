@@ -1,6 +1,6 @@
 # Schedule 3: Groups to be consulted before appointment of members of Board
 
-*Made under s 15(1)(a)*
+*Made under s 15(1)﻿(a)*
 
 Air New Zealand Limited
 

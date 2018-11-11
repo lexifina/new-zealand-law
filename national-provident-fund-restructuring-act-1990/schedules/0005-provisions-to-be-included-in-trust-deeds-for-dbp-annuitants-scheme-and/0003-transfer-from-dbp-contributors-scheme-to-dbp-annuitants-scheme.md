@@ -4,4 +4,4 @@ Upon any member of the DBP contributors scheme ceasing to be a contributor but r
 
 ## History
 
-- Schedule 5 clause 3: amended, on 7 November 1991, by section 14(4) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
+- Schedule 5 clause 3: amended, on 7 November 1991, by section 14(4) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).

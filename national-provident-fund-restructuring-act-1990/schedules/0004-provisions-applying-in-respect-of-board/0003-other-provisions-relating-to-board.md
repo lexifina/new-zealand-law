@@ -26,9 +26,9 @@
 
 ## History
 
-- Schedule 4 clause 3(1): substituted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 4 clause 3(1A): substituted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 4 clause 3(1B): inserted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 4 clause 3(1C): inserted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 4 clause 3(1D): inserted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 4 clause 3(1E): inserted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 4 clause 3(1): substituted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 4 clause 3(1A): substituted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 4 clause 3(1B): inserted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 4 clause 3(1C): inserted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 4 clause 3(1D): inserted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 4 clause 3(1E): inserted, on 22 August 2001, by section 38(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

@@ -12,5 +12,5 @@ The Board may, in incorporating the existing terms and conditions of a scheme in
 
 ## History
 
-- Section 47(ba): inserted, on 7 November 1991, by section 6(1) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
-- Section 47(c): amended (with effect on 7 September 1990), on 7 November 1991, by section 6(2) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
+- Section 47(ba): inserted, on 7 November 1991, by section 6(1) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
+- Section 47(c): amended (with effect on 7 September 1990), on 7 November 1991, by section 6(2) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).

@@ -9,6 +9,6 @@
 
   - **(b)** the investment of the property of the scheme had been appropriate to its liabilities; and
 
-  - **(c)** subparagraphs (ii) and (iii) of clause 2(1)(a) applied,—
+  - **(c)** subparagraphs (ii) and (iii) of clause 2(1)﻿(a) applied,—
 
   such assessment to be made by an actuary appointed by the Board and approved by the Crown.

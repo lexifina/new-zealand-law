@@ -16,7 +16,7 @@
 
 ## History
 
-- Schedule 4 clause 5(1): substituted, on 22 August 2001, by section 38(3) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 4 clause 5(1A): inserted, on 22 August 2001, by section 38(3) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 4 clause 5(1): substituted, on 22 August 2001, by section 38(3) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 4 clause 5(1A): inserted, on 22 August 2001, by section 38(3) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Schedule 4 clause 5(2): substituted (with effect on 1 April 1991), on 7 November 1991, by section 13(3) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
 - Schedule 4 clause 5(3): added (with effect on 1 April 1991), on 7 November 1991, by section 13(3) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).

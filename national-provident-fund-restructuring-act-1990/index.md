@@ -72,9 +72,9 @@
 
 ### Part 4: Restructuring of National Provident schemes
 
-> Heading: inserted, on 29 October 1997, by section 4 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
+> Heading: inserted, on 29 October 1997, by section 4 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
 
-> Heading: inserted, on 29 October 1997, by section 5 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
+> Heading: inserted, on 29 October 1997, by section 5 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
 
 > Heading: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 

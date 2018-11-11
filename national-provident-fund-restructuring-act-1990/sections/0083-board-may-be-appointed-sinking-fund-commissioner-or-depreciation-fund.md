@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 83(1): amended, on 7 November 1991, by section 11 of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
+- Section 83(1): amended, on 7 November 1991, by section 11 of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).

@@ -1,6 +1,6 @@
 # Schedule 7: Enactments repealed
 
-*Made under s 81(1)*
+*Made under s 81(1)*
 
 ### Fees and Travelling Allowances Act 1951 (1951 No 79) (RS Vol 6, p 403)
 

@@ -4,4 +4,4 @@ Every person who is liable to pay contributions to the Board in respect of an ex
 
 ## History
 
-- Section 40B: inserted, on 29 October 1997, by section 5 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
+- Section 40B: inserted, on 29 October 1997, by section 5 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).

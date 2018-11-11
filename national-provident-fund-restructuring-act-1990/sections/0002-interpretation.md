@@ -26,9 +26,9 @@ In this Act, unless the context otherwise requires,—
 
 **Crown** means Her Majesty the Queen in right of New Zealand
 
-**DBP annuitants scheme** means the scheme to be established under section 41(2)(a)
+**DBP annuitants scheme** means the scheme to be established under section 41(2)﻿(a)
 
-**DBP contributors scheme** means the scheme to be established under section 41(2)(b)
+**DBP contributors scheme** means the scheme to be established under section 41(2)﻿(b)
 
 **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
@@ -120,7 +120,7 @@ and **manage** and **manager** have corresponding meanings
 
 **Minister** means the Minister of Finance
 
-**NPF group company** means any company that, at any time before the date on which this Act receives the Royal assent, was a subsidiary of the Board within the meaning of section 158 of the Companies Act 1955, or would have been so if subsection (3)(a) of that section did not apply
+**NPF group company** means any company that, at any time before the date on which this Act receives the Royal assent, was a subsidiary of the Board within the meaning of section 158 of the Companies Act 1955, or would have been so if subsection (3)﻿(a) of that section did not apply
 
 **old public scheme** means any of the following schemes:
 
@@ -136,7 +136,7 @@ and **manage** and **manager** have corresponding meanings
 
 **participatory security** has the same meaning as in section 2 of the Securities Act 1978
 
-**pool**, in relation to the global asset trust or a GAT subsidiary which is a unit trust, means a pool of property and liabilities forming, subject to section 25(1)(b), a separate and distinct fund of the global asset trust or unit trust
+**pool**, in relation to the global asset trust or a GAT subsidiary which is a unit trust, means a pool of property and liabilities forming, subject to section 25(1)﻿(b), a separate and distinct fund of the global asset trust or unit trust
 
 **property** means property of every kind, whether tangible or intangible, real or personal, corporeal or incorporeal, and includes, without limiting the generality of the foregoing,—
 
