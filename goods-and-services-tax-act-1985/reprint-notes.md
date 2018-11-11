@@ -25,6 +25,8 @@ Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Reme
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197

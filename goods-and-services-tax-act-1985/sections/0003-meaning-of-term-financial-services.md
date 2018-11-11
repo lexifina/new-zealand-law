@@ -90,7 +90,7 @@
 
   - **(b)**
 
-  - **(c)** a share in the share capital of a flat-owning or office-owning company (as defined in section 121A of the Land Transfer Act 1952):
+  - **(c)** a share in the share capital of a flat or office owning company to which subpart 6 of Part 3 of the Land Transfer Act 2017 applies:
 
   - **(d)** an interest in a retirement scheme.
 
@@ -127,7 +127,7 @@
 - Section 3(2) *retirement scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(2) *superannuation scheme*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(3)﻿(b): repealed, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by section 284(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(3)﻿(c): amended (with effect on 1 July 1994), on 25 November 2003, by section 142 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3(3)﻿(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 3(3)﻿(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(3B): inserted (with effect on 1 April 2005), on 3 April 2006, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(3C): inserted (with effect on 1 April 2005), on 3 April 2006, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

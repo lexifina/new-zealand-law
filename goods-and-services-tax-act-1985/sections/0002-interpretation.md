@@ -164,7 +164,7 @@
 
     - **(iii)** an option to acquire land or an estate or interest in land:
 
-    - **(iv)** a share in the share capital of a flat-owning or office-owning company, as defined in section 121A of the Land Transfer Act 1952:
+    - **(iv)** a share in the share capital of a flat or office owning company to which subpart 6 of Part 3 of the Land Transfer Act 2017 applies:
 
   - **(b)** does not include—
 
@@ -470,6 +470,7 @@
 - Section 2(1) *input tax*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *land*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *land*: amended (with effect on 1 April 2011), on 2 November 2012, by section 207(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1) *land* paragraph (a)﻿(iv): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) *land* paragraph (b)﻿(iii): repealed (with effect on 1 April 2011), on 2 November 2012, by section 207(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *late payment penalty*: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(3) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *licence to occupy*: inserted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by section 2(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
