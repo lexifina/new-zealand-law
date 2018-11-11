@@ -16,6 +16,6 @@
 
   - **(c)** may have regard to whether any other information indicates that there are significant housing supply and affordability issues in the region or district.
 
-- **(4)** The Minister must not make a recommendation to delete the name of a region or district from Schedule 1 unless the Minister is satisfied that the region or district is no longer experiencing significant housing supply and affordability issues.
+- **(4)** The Minister must not make a recommendation to delete the name of a region or district from Schedule 1 unless the Minister is satisfied that the region or district is no longer experiencing significant housing supply and affordability issues.
 
 - **(5)** In determining whether a region or district is no longer experiencing significant housing supply and affordability issues, the Minister must have regard to the matters in subsection (3)﻿(a) and (b) and may have regard to the matter in subsection (3)﻿(c).

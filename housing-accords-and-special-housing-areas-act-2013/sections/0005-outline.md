@@ -2,13 +2,13 @@
 
 - **(1)** The general scheme and effect of this Act are set out in the following subsections.
 
-- **(2)** Subpart 1 of this Part deals with preliminary matters, including specifying the purpose of this Act, repealing certain of its provisions after 3 years, interpretation, and providing for the power to amend Schedule 1.
+- **(2)** Subpart 1 of this Part deals with preliminary matters, including specifying the purpose of this Act, repealing certain of its provisions after 3 years, interpretation, and providing for the power to amend Schedule 1.
 
 - **(3)** Subpart 2 of this Part deals with—
 
-  - **(a)** matters relating to housing accords (which may be entered into between the Minister and territorial authorities in the regions or districts listed in Schedule 1 and which provide for the Minister and the relevant territorial authority to work together to address housing supply and affordability issues in the district of the territorial authority):
+  - **(a)** matters relating to housing accords (which may be entered into between the Minister and territorial authorities in the regions or districts listed in Schedule 1 and which provide for the Minister and the relevant territorial authority to work together to address housing supply and affordability issues in the district of the territorial authority):
 
-  - **(b)** matters relating to qualifying developments in special housing areas (to which the powers in Part 2 to grant resource consents, change plans, and vary proposed plans apply), including—
+  - **(b)** matters relating to qualifying developments in special housing areas (to which the powers in Part 2 to grant resource consents, change plans, and vary proposed plans apply), including—
 
     - **(i)** the criteria that must be met for a development to be a qualifying development in a special housing area; and
 

@@ -21,12 +21,14 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Housing Accords and Special Housing Areas (Schedule 1) Order 2017
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
 
 Housing Legislation Amendment Act 2016 (2016 No 41):
 Part 1
 
-Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014
+Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014
 
 Housing Accords and Special Housing Areas (Schedule 1) Order 2014
 

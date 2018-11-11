@@ -6,4 +6,8 @@
 
   - **(b)** with all other necessary modifications.
 
-- **(2)** The survey plan referred to in subsection (1) is a survey plan that relates to a subdivision for a qualifying development, by or on behalf of a Minister of the Crown, of land not subject to the Land Transfer Act 1952.
+- **(2)** The survey plan referred to in subsection (1) is a survey plan that relates to a subdivision for a qualifying development, by or on behalf of a Minister of the Crown, of land not subject to the Land Transfer Act 2017.
+
+## History
+
+- Section 47(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

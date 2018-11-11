@@ -24,7 +24,7 @@
 
     - **(v)** contain an evaluation in accordance with section 32(3) to (4) of the Resource Management Act 1991 for any objectives, policies, rules, or other methods proposed; and
 
-    - **(vi)** if environmental effects are anticipated, describe those effects, taking into account the provisions of Schedule 4 of the Resource Management Act 1991, in a degree of detail that corresponds with the scale and significance of the actual or potential environmental effects anticipated from implementation of the change or variation.
+    - **(vi)** if environmental effects are anticipated, describe those effects, taking into account the provisions of Schedule 4 of the Resource Management Act 1991, in a degree of detail that corresponds with the scale and significance of the actual or potential environmental effects anticipated from implementation of the change or variation.
 
 - **(4)** The authorised agency, when considering a request for a plan change or variation to a proposed plan under this section, must have regard to the following matters, giving weight to them (greater to lesser) in the order listed:
 

@@ -27,6 +27,6 @@
 - **(6)** Subpart 5 deals with rights of appeal and objection in relation to decisions of an authorised agency, procedures for appeals and objections, and matters relating to hearings and decisions on appeals and objections.
 
 - **(7)** Subpart 6 contains miscellaneous provisions.
-  These include provisions for the chief executive to delegate the chief executive's functions and powers under this Part, provisions for an accord territorial authority or a regional council to delegate its functions and powers under this Part, and a provision applying the transitional provisions set out in Schedule 3 for the purposes of the Act.
+  These include provisions for the chief executive to delegate the chief executive's functions and powers under this Part, provisions for an accord territorial authority or a regional council to delegate its functions and powers under this Part, and a provision applying the transitional provisions set out in Schedule 3 for the purposes of the Act.
 
 - **(8)** This section is a guide only to the scheme and effect of this Part and does not limit or affect the other provisions of the Act.
