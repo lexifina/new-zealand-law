@@ -6,7 +6,7 @@
 
   - **(b)** the institution becomes, by force of this subsection, liable to pay and discharge all the debts, liabilities and obligations of the previous governing body that existed immediately before that commencement.
 
-- **(2)** Where any land vests in an institution under this section, the District Land Registrar for the land registration district in which the land is situated, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
+- **(2)** Where any land vests in an institution under this section, the Registrar-General of Land, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
 
 - **(3)** Any contract or other instrument subsisting, or any proceeding pending, immediately before the commencement of this section to which the then governing body of an existing non-university institution was a party has effect after that commencement as if—
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 204: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 204(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

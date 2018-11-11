@@ -31,6 +31,8 @@ Education (Tertiary Education and Other Matters) Amendment Act 2018
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Education (Update) Amendment Act 2017
 
 Intelligence and Security Act 2017 (2017 No 10): section 260

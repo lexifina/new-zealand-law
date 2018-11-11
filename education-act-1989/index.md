@@ -1079,7 +1079,7 @@
 - [Section 208: Title to land](sections/0208-title-to-land.md)
 - [Section 209: Land certification](sections/0209-land-certification.md)
 - [Section 210: Maori land claims](sections/0210-maori-land-claims.md)
-- [Section 211: District Land Registrar to register necessary memorial](sections/0211-district-land-registrar-to-register-necessary-memorial.md)
+- [Section 211: Registrar-General of Land to register necessary memorial](sections/0211-registrar-general-of-land-to-register-necessary-memorial.md)
 - [Section 212: Resumption of land on recommendations of Waitangi Tribunal](sections/0212-resumption-of-land-on-recommendations-of-waitangi-tribunal.md)
 - [Section 213: Resumption of land to be effected under Public Works Act 1981](sections/0213-resumption-of-land-to-be-effected-under-public-works-act-1981.md)
 - [Section 214: Resumption of Wahi Tapu](sections/0214-resumption-of-wahi-tapu.md)

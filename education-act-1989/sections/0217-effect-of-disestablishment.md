@@ -32,7 +32,7 @@
 
 - **(7)** Where any real or personal property that was held by a disestablished institution on trust vests in the Minister under subsection (6)﻿(a), the Minister may appoint another institution to be the trustee of that property.
 
-- **(8)** Where any land vests in an institution or in the Minister under this section, the District Land Registrar for the land registration district in which the land is situated, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
+- **(8)** Where any land vests in an institution or in the Minister under this section, the Registrar-General of Land, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
 
 - **(9)** Any contract or other instrument (other than a contract of, or instrument relating to, employment) subsisting, or any proceeding pending, immediately before the disestablishment of an institution to which the institution was a party has effect after the disestablishment as if—
 
@@ -52,4 +52,5 @@
 
 - Section 217: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 217(4): amended, on 30 August 2011, by section 21 of the Education Amendment Act 2011 (2011 No 66).
+- Section 217(8): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 217(10): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

@@ -1,6 +1,6 @@
 # Section 207: Provisions relating to transfer of land
 
-- **(1)** Notwithstanding any other provision of this Act, Crown land within the meaning of the Land Act 1948 and any lands of the Crown other than lands registered under the Land Transfer Act 1952 that are to be transferred to an institution shall—
+- **(1)** Notwithstanding any other provision of this Act, Crown land within the meaning of the Land Act 1948 and any lands of the Crown other than lands registered under the Land Transfer Act 2017 that are to be transferred to an institution shall—
 
   - **(a)** be identified by an adequate legal description, or on plans lodged in the office of the Chief Surveyor for the land district in which the land is situated (being plans certified as correct for the purposes of this section by that Chief Surveyor); and
 
@@ -37,5 +37,6 @@
 ## History
 
 - Section 207: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 207(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 207(5)﻿(f): inserted, on 20 May 2010, by section 47 of the Education Amendment Act 2010 (2010 No 25).
 - Section 207(5)﻿(g): inserted, on 20 May 2010, by section 47 of the Education Amendment Act 2010 (2010 No 25).
