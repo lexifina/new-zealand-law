@@ -124,7 +124,7 @@ In this Act, unless the context otherwise requires,—
 
 **registered interest**—
 
-- **(a)** means an estate or interest in land registered under the Land Transfer Act 1952; and
+- **(a)** means an estate or interest in land registered under the Land Transfer Act 2017; and
 
 - **(b)** includes a mortgage or charge registered under that Act
 
@@ -163,3 +163,7 @@ In this Act, unless the context otherwise requires,—
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 
 - **(c)** a day in the period commencing with 20 December in any year and ending with 10 January in the following year.
+
+## History
+
+- Section 6 *registered interest* paragraph (a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
