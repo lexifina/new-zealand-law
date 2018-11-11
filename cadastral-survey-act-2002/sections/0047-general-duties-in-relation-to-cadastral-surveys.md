@@ -6,7 +6,7 @@
 
 - **(3)** A cadastral surveyor is responsible for a cadastral survey conducted by a person acting under his or her direction.
 
-- **(4)** Subsection (2) applies subject to subsection (5) and section 167 of the Land Transfer Act 1952.
+- **(4)** Subsection (2) applies subject to subsection (5) and section 224 of the Land Transfer Act 2017.
 
 - **(5)** If the Surveyor-General considers in a particular case that compliance with the requirements of any standards or rules under this Part is impractical or unreasonable, the Surveyor-General may—
 
@@ -15,3 +15,7 @@
   - **(b)** specify alternative requirements.
 
 - **(6)** Compliance with alternative requirements must be treated as compliance with subsection (2).
+
+## History
+
+- Section 47(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

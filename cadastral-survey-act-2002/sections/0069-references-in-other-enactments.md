@@ -10,6 +10,11 @@
 
   - **(b)** a reference to a plan approved by a chief surveyor or the Surveyor-General:
 
-  - **(c)** a reference to a plan deposited under the Land Transfer Act 1952:
+  - **(c)** a reference to a plan deposited under the Land Transfer Act 2017 or any enactment it replaced:
 
-  - **(d)** a reference to a plan to be noted, notified, registered, or recorded in the register under the Land Transfer Act 1952.
+  - **(d)** a reference to a plan to be noted, notified, registered, or recorded in the register under the Land Transfer Act 2017 or any enactment it replaced.
+
+## History
+
+- Section 69(3)﻿(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 69(3)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

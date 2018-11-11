@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 65(3): 26 August 2002 date appointed for the purposes of section 65(3) of the Cadastral Survey Act 2002, on 26 July 2002, by the Cadastral Survey (Dissolution of New Zealand Institute of Surveyors) Order 2002 (SR 2002/214).
+- Section 65(3): 26 August 2002 date appointed for the purposes of section 65(3) of the Cadastral Survey Act 2002, on 26 July 2002, by clause 2 of the Cadastral Survey (Dissolution of New Zealand Institute of Surveyors) Order 2002 (SR 2002/214).
