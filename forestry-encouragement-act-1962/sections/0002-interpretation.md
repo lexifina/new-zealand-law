@@ -10,7 +10,7 @@
 
   **Minister** means the Minister of Forests
 
-  **Registrar**, in relation to any land the title to which is registered in the Land Transfer Office or the Deeds Register Office (including the land comprised in a mining privilege that is registered under the Land Transfer Act 1952), means the District Land Registrar or the Registrar of Deeds, as the case may require, for the land registration district within which the land is situated; and, in relation to any land comprised in a mining privilege that is not registered under the Land Transfer Act 1952, or in relation to a coal-mining lease or coal-mining right under the Coal Mines Act 1925 that is recorded in the office of a Mining Registrar, means the Mining Registrar in whose office the mining privilege or lease or right is registered or recorded.
+  **Registrar**, in relation to any land the title to which is registered in the Land Transfer Office or the Deeds Register Office (including the land comprised in a mining privilege that is registered under the Land Transfer Act 2017), means the Registrar-General of Land or the Registrar of Deeds, as the case may require, and, in relation to any land comprised in a mining privilege that is not registered under the Land Transfer Act 2017, or in relation to a coal-mining lease or coal-mining right under the Coal Mines Act 1925 that is recorded in the office of a Mining Registrar, means the Mining Registrar in whose office the mining privilege or lease or right is registered or recorded.
 
 - **(2)** For the purposes of this Act all land which is not otherwise occupied shall be deemed to be in the occupation of the owner in fee simple thereof.
 
@@ -19,3 +19,4 @@
 - Section 2(1) *forestry encouragement agreement*: inserted, on 28 October 1965, by section 6(2) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
 - Section 2(1) *lease*: amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *lease*: amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 2(1) *Registrar*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
