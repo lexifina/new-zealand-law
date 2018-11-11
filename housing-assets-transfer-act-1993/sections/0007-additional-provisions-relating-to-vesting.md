@@ -12,7 +12,7 @@
 
   - **(e)** shall invalidate or discharge any contract or security.
 
-- **(2)** District Land Registrars and other persons charged with the keeping of books or registers shall make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any housing assets in the Corporation under this Act.
+- **(2)** The Registrar-General of Land and all other persons charged with the keeping of books or registers shall make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any housing assets in the Corporation under this Act.
 
 - **(3)** A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in the Corporation pursuant to this Act, shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
 
@@ -26,4 +26,5 @@
 
 ## History
 
+- Section 7(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 7(4): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

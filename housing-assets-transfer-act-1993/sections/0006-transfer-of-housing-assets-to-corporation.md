@@ -10,7 +10,7 @@
 
   - **(c)** be laid before the House of Representatives by the responsible Minister within 12 sitting days of its being signed.
 
-- **(3)** For the purposes of subsection (2)(a), a group or class of housing assets includes a group or class of such assets other than any particular asset or assets.
+- **(3)** For the purposes of subsection (2)﻿(a), a group or class of housing assets includes a group or class of such assets other than any particular asset or assets.
 
 - **(4)** The Governor-General may, at any time or times, by Order in Council, vest in the Corporation on a date specified in the order the housing assets specified in the order, being assets set out in a list prepared under subsection (1) and which is referred to in the order.
 
