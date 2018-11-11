@@ -37,8 +37,7 @@
 | Industrial and Provident Societies Act 1908 |  | Section 3D |
 | Insolvency Act 2006 |  | Sections 62, 354, and 368 |
 | Insurance (Prudential Supervision) Act 2010 |  | Section 226 |
-| Land Transfer Act 1952 |  | Sections 33 and 50 |
-| Land Transfer Regulations 2002 |  | Regulation 31 |
+| Land Transfer Act 2017 |  | Section 9 |
 | Land Transport Act 1998 |  | Sections 199 and 234 |
 | Limited Partnerships Act 2008 |  | Section 54 |
 | Local Electoral Act 2001 |  | Sections 38 and 109 |
@@ -60,6 +59,8 @@
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 
 > Schedule 2 Part 1: amended, on 24 February 2017, by section 8 of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 

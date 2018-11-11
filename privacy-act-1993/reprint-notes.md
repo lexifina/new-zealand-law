@@ -32,6 +32,8 @@ Privacy (Information Sharing Agreement between Inland Revenue and Ministry of So
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Outer Space and High-altitude Activities Act 2017 (2017 No 29): section 93
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 396, 397
