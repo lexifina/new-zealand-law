@@ -12,7 +12,7 @@
 
   - **(e)** shall invalidate or discharge any contract or security.
 
-- **(2)** District Land Registrars and other persons charged with the keeping of books or registers are hereby authorised to make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any State housing assets or liabilities and Corporation assets or liabilities in the company under this Part.
+- **(2)** The Registrar-General of Land or any other person charged with the keeping of books or registers is hereby authorised to make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any State housing assets or liabilities and Corporation assets or liabilities in the company under this Part.
 
 - **(3)** A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in the company pursuant to this Part shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
 
@@ -28,4 +28,5 @@
 
 ## History
 
+- Section 25(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 25(4)﻿(a): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

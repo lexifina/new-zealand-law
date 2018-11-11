@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): section 41
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 District Court Act 2016 (2016 No 49): section 261
@@ -64,5 +66,3 @@ Housing Corporation Amendment Act 2001 (2001 No 37): sections 24(1), 25(1)﻿(c
 Housing Restructuring (Income-Related Rents) Amendment Act 2000
 
 Housing Restructuring Act Commencement Order 1999
-
-Survey Amendment Act 1996 (1996 No 55): section 5
