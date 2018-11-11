@@ -60,9 +60,9 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *trustee company*: amended, on 1 September 1991, by section 16(1) of the New Zealand Permanent Trustees Limited Act 1991 (1991 No 2 (P)).
 - Section 2 *trustee company*: amended, on 1 May 1989, by section 19(1) of the PGG Trust Limited Act 1989 (1989 No 1 (P)).
 - Section 2 *trustee company*: amended, on 1 April 1988, by section 15(1) of the AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)).
-- Section 2 *trustee company*: amended, on 1 April 1983, by section 20(1)(a) of the New Zealand Guardian Trust Company Act 1982 (1982 No 3 (P)).
-- Section 2 *trustee company*: amended, on 1 April 1983, by section 20(1)(b) of the New Zealand Guardian Trust Company Act 1982 (1982 No 3 (P)).
-- Section 2 *trustee company*: amended, on 1 April 1983, by section 20(1)(c) of the New Zealand Guardian Trust Company Act 1982 (1982 No 3 (P)).
+- Section 2 *trustee company*: amended, on 1 April 1983, by section 20(1)﻿(a) of the New Zealand Guardian Trust Company Act 1982 (1982 No 3 (P)).
+- Section 2 *trustee company*: amended, on 1 April 1983, by section 20(1)﻿(b) of the New Zealand Guardian Trust Company Act 1982 (1982 No 3 (P)).
+- Section 2 *trustee company*: amended, on 1 April 1983, by section 20(1)﻿(c) of the New Zealand Guardian Trust Company Act 1982 (1982 No 3 (P)).
 - Section 2 *trustee company Act*: inserted, on 13 October 1972, by section 2(2) of the Trustee Companies Amendment Act 1972 (1972 No 28).
 - Section 2 *trustee company Act*: amended, on 1 July 2006, by section 10(2) of the Trustees Executors Limited Amendment Act 2006 (2006 No 2 (P)).
 - Section 2 *trustee company Act*: amended, on 1 September 1991, by section 16(2) of the New Zealand Permanent Trustees Limited Act 1991 (1991 No 2 (P)).

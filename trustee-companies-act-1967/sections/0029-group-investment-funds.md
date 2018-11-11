@@ -43,4 +43,4 @@
 ## History
 
 - Section 29(2): replaced, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
-- Section 29(3)(b): amended, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 29(3)﻿(b): amended, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).

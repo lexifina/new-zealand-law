@@ -21,4 +21,4 @@
 ## History
 
 - Section 32A: inserted, on 1 July 2003, by section 5(1) of the Trustee Companies Amendment Act 2002 (2002 No 48).
-- Section 32A(2)(ba): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 32A(2)﻿(ba): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

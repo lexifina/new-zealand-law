@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Auctioneers Act 2013 (2013 No 148): section 28(3)
 
 Companies Amendment Act 2013 (2013 No 111): section 14

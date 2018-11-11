@@ -27,4 +27,4 @@
 ## History
 
 - Section 18: replaced, on 30 November 1979, by section 2 of the Trustee Companies Amendment Act 1979 (1979 No 51).
-- Section 18(3)(a): amended, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 18(3)﻿(a): amended, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).

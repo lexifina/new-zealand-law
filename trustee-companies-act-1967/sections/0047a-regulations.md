@@ -14,7 +14,7 @@
 
   - **(c)** such other matters as may be contemplated by or necessary or desirable for the purposes of this Act.
 
-- **(2)** Regulations made under subsection (1)(b) may—
+- **(2)** Regulations made under subsection (1)﻿(b) may—
 
   - **(a)** prescribe different disclosure requirements for different classes of investment or fund or investor:
 

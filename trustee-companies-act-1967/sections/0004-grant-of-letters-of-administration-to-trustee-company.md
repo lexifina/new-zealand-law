@@ -8,6 +8,10 @@
 
 - **(4)** Where any interest in any estate which was vested in a syndic on behalf of a trustee company acting as administrator under letters of administration of a deceased person became, by virtue of section 3 of the Statutes Amendment Act 1945, vested in the trustee company, the syndic shall be kept indemnified by the company in respect of that interest.
 
-- **(5)** All securities registered or subscribed in the name of a syndic on behalf of a trustee company or any estate or interest in land registered under the Deeds Registration Act 1908 or under the Land Transfer Act 1952 in the name of a syndic shall be transferred by the syndic to the trustee company or as it directs.
+- **(5)** All securities registered or subscribed in the name of a syndic on behalf of a trustee company or any estate or interest in land registered under the Deeds Registration Act 1908 or under the Land Transfer Act 2017 in the name of a syndic shall be transferred by the syndic to the trustee company or as it directs.
 
 - **(6)** This section shall have effect whether the testator or the intestate died before or after the commencement of this Act, and no such vesting or transfer as aforesaid shall operate or be deemed to have operated as a breach of any covenant or condition against alienation or give or be deemed to have given rise to forfeiture.
+
+## History
+
+- Section 4(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
