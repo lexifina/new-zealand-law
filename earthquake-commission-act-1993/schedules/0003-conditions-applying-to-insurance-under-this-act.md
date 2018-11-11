@@ -32,7 +32,7 @@ The Commission may decline (or meet part only of) a claim made under any insuran
 
   the property was not constructed in accordance with standards considered appropriate for that property at the time of construction, and the failure to meet those standards has caused or exacerbated the natural disaster damage; or
 
-- **(d)** the certificate of title for the land comprising the property, or on which the property is situated, contains an entry under section 36(2) of the Building Act 1991 or an entry under section 74 of the Building Act 2004; or
+- **(d)** the record of title for the land comprising the property, or on which the property is situated, contains an entry under section 36(2) of the Building Act 1991 or an entry under section 74 of the Building Act 2004; or
 
 - **(e)** there is or has been on the part of the insured person (whether to the Commission or its agents or to the insurance company concerned)—
 
@@ -43,6 +43,8 @@ The Commission may decline (or meet part only of) a claim made under any insuran
 - **(f)** the claim is in any respect fraudulent; or
 
 - **(g)** the natural disaster damage is caused or contributed to by the wilful act or negligence of the insured person, or of any previous owner or occupier of the property where the insured person was aware of that wilful act or negligence at the time the insured person acquired the property.
+
+> Schedule 3 clause 3(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 
 > Schedule 3 clause 3(d): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 
