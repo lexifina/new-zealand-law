@@ -14,9 +14,10 @@
 
 - **(6)** No order made by the court under this section shall affect any valid lease, mortgage, charge, or other encumbrance to which the land is subject at the date of the making of the order, or the right of any person to enforce any valid contract made with respect to the land before that date.
 
-- **(7)** The District Land Registrar is hereby authorized and directed to make all such alterations and amendments in the register, and to issue such new certificates of title, as may be necessary to give effect to any order made by the court pursuant to the provisions of this section.
+- **(7)** The Registrar-General of Land is hereby authorized and directed to make all such alterations and amendments in the register, and to issue such new records of title, as may be necessary to give effect to any order made by the court pursuant to the provisions of this section.
 
 ## History
 
 - Section 87(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 87(3): amended, on 1 April 1978, pursuant to section 125(1) of the Reserves Act 1977 (1977 No 66).
+- Section 87(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
