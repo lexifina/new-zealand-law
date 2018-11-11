@@ -1,23 +1,18 @@
 # Incorporated Societies Act 1908: reprint notes
 
-### Reprints notes
+### Eprint notes
 
 ### 1: General
 
-This is a reprint of the Incorporated Societies Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is an eprint of the Incorporated Societies Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2: Legal status
+### 2: About this eprint
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
-A printed version of the reprint produced directly from this official electronic version also has official status.
+This eprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
 
-### 3: Editorial and format changes
+### 3: Amendments incorporated in this eprint
 
-Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
-See also http://www.pco.parliament.govt.nz/editorial-conventions/.
-
-### 4: Amendments incorporated in this reprint
+Land Transfer Act 2017 (2017 No 30): section 250
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
@@ -27,4 +22,32 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Incorporated Societies Amendment Act 2010
 
-Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): section 164
+Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): section 164
+
+Incorporated Societies Amendment Act 2005
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
+
+Income Tax Act 1994 (1994 No 164): section YB 1
+
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
+
+Incorporated Societies Amendment Act 1993
+
+Official Information Amendment Act 1987 (1987 No 8): section 25(1)
+
+Incorporated Societies Amendment Act 1983 (1983 No 54)
+
+Incorporated Societies Amendment Act 1981 (1981 No 41)
+
+Incorporated Societies Amendment Act 1976 (1976 No 93)
+
+Stamp and Cheque Duties Act 1971 (1971 No 51): section 101(1)
+
+Incorporated Societies Amendment Act 1971 (1971 No 43)
+
+Incorporated Societies Amendment Act 1953
+
+Incorporated Societies Amendment Act 1951 (1951 No 38)
+
+Incorporated Societies Amendment Act 1922

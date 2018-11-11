@@ -6,7 +6,7 @@ The Registrar, if satisfied that the requirements of this Act have been met, mus
 
 - **(b)** issue a certificate, sealed by the Registrar, that the society is incorporated under this Act; and
 
-- **(c)** register the rules of the society by sealing them with the Registrar's seal.
+- **(c)** register the rules of the society by sealing them with the Registrar’s seal.
 
 ## History
 

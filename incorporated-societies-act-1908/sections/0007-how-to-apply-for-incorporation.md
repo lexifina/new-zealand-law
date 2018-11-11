@@ -20,7 +20,7 @@
 
   - **(a)** witnessed by a person who has not signed the rules; and
 
-  - **(b)** accompanied by the member's address.
+  - **(b)** accompanied by the member’s address.
 
 - **(3)** In the case of a corporate subscriber that has a seal, the seal may also be affixed as part of its signature.
 

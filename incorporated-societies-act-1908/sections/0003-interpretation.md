@@ -6,7 +6,7 @@ In this Act, except where a contrary intention appears,—
 
 **Registrar** means the Registrar of Incorporated Societies under this Act
 
-**Society** means a society incorporated under this Act.
+**society** means a society incorporated under this Act.
 
 ## History
 

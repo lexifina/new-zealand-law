@@ -10,6 +10,6 @@ Persons shall not be deemed to be associated for pecuniary gain merely by reason
 
 - **(d)** that any member of the society derives pecuniary gain from the society by way of salary as the servant or officer of the society:
 
-- **(e)** that any member of the society derives from the society any pecuniary gain to which he would be equally entitled if he were not a member of the society:
+- **(e)** that any member of the society derives from the society any pecuniary gain to which he or she would be equally entitled if he or she were not a member of the society:
 
 - **(f)** that the members of the society compete with each other for trophies or prizes other than money prizes.

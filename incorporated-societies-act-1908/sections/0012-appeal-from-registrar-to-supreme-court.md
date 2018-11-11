@@ -1,4 +1,4 @@
-# Section 12: Appeal from Registrar to High Court
+# Section 12: Appeal from Registrar to Supreme Court
 
 *[repealed]*
 

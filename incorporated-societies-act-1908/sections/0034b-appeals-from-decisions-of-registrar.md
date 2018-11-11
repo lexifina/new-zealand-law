@@ -1,6 +1,6 @@
 # Section 34B: Appeals from decisions of Registrar
 
-- **(1)** Any person who is aggrieved by the refusal of the Registrar to register a society, or to register or receive any document submitted to him under this Act, or who is aggrieved by any other act or decision of the Registrar under this Act, may appeal to the High Court within 21 days after the date of the refusal or other act or decision, or within such further time as the High Court may allow.
+- **(1)** Any person who is aggrieved by the refusal of the Registrar to register a society, or to register or receive any document submitted to him or her under this Act or who is aggrieved by any other act or decision of the Registrar under this Act, may appeal to the High Court within 21 days after the date of the refusal or other act or decision, or within such further time as the High Court may allow.
 
 - **(2)** On hearing the appeal, the High Court may confirm the refusal or other act or decision of the Registrar, or give such directions or make such determination in the matter as the High Court thinks fit.
 
@@ -10,13 +10,13 @@
 
   - **(b)** that is declared by this Act to be conclusive or final, or that is embodied in any document declared by this Act to be conclusive evidence of any act, decision, matter, or thing.
 
-- **(4)** Notwithstanding any other provision of any Act or any rule of law, where a person appeals or applies to the High Court in respect of an act or decision of the Registrar under section 34A of this Act, until a decision on the appeal or application is given, the Registrar, and any person authorised by him under that section for the purpose, may continue to exercise his powers under that section as if no such appeal or application had been made, and no person shall be excused from fulfilling his obligations under that section by reason of that appeal or application:
+- **(4)** Notwithstanding any other provision of any Act or any rule of law, where a person appeals or applies to the High Court in respect of an act or decision of the Registrar under section 34A, until a decision on the appeal or application is given, the Registrar, and any person authorised by him or her under that section for the purpose, may continue to exercise his or her powers under that section as if no such appeal or application had been made, and no person shall be excused from fulfilling his or her obligations under that section by reason of that appeal or application:
 
-  Provided that, to the extent that an appeal or application in respect of any such act or decision is allowed or granted, as the case may be,—
+  provided that, to the extent that an appeal or application in respect of any such act or decision is allowed or granted, as the case may be,—
 
-  - **(a)** the Registrar shall ensure that, forthwith after the decision on the appeal or application is given, all records made by him, or by a person authorised by him for that purpose, under section 34A(1)﻿(c) of this Act in respect of that act or decision are destroyed or expunged; and
+  - **(a)** the Registrar shall ensure that, forthwith after the decision on the appeal or application is given, all records made by him or her, or by a person authorised by him or her for that purpose, under section 34A(1)﻿(c) in respect of that act or decision are destroyed or expunged; and
 
-  - **(b)** no information acquired under paragraph (a) or paragraph (b) of section 34A(1) of this Act in respect of that act or decision shall be admissible in evidence in any proceedings.
+  - **(b)** no information acquired under paragraph (a) or paragraph (b) of section 34A(1) in respect of that act or decision shall be admissible in evidence in any proceedings.
 
 ## History
 

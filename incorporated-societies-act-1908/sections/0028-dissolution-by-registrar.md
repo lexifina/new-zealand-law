@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 28: substituted, on 7 July 2010, by section 4 of the Incorporated Societies Amendment Act 2010 (2010 No 68).
+- Section 28: replaced, on 7 July 2010, by section 4 of the Incorporated Societies Amendment Act 2010 (2010 No 68).

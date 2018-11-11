@@ -2,7 +2,7 @@
 
 - **(1)** Every society shall have a registered office to which all communications may be addressed.
 
-- **(2)** Notice of the situation of that office, and of any change therein, shall be given to the Registrar and recorded by him.
+- **(2)** Notice of the situation of that office, and of any change therein, shall be given to the Registrar and recorded by him or her.
 
 - **(3)** Until that notice is given, the society shall be deemed not to have complied with the provisions of this section as to having a registered office.
 

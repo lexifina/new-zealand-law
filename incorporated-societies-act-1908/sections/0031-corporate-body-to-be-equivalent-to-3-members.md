@@ -2,9 +2,9 @@
 
 In estimating—
 
-- **(a)** the number of subscribers to the rules of a society for the purposes of section 4 or section 7 of this Act, or to the rules of a branch or group of branches for the purposes of section 3 of the Incorporated Societies Amendment Act 1920; or
+- **(a)** the number of subscribers to the rules of a society for the purposes of section 4 or section 7, or to the rules of a branch or group of branches for the purposes of section 3 of the Incorporated Societies Amendment Act 1920; or
 
-- **(b)** the number of members of a society for the purposes of section 4 or section 25 of this Act or of a branch for the purposes of section 2 or section 3 of the Incorporated Societies Amendment Act 1920,—
+- **(b)** the number of members of a society for the purposes of section 4 or section 25 or of a branch for the purposes of section 2 or section 3 of the Incorporated Societies Amendment Act 1920—
 
 every corporate body that is a subscriber or member shall be taken as the equivalent of 3 subscribers or 3 members, as the case may require.
 
