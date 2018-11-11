@@ -8,6 +8,11 @@
 
 - **(3)** Subject to the provisions of Part 5, a crematorium may be erected within the boundaries of a denominational burial ground for the cremation of human remains of such persons or classes of person as the managers of the burial ground think fit.
 
-- **(4)** A copy of any notice under subsection (1) may be forwarded to the District Land Registrar who shall thereupon, if he is satisfied that the provisions of that subsection have been complied with, without payment of any fee register it against the appropriate title, and such registration shall, subject to the provisions of this Act, have the effect of a perpetual caveat to restrain any dealing with the land manifestly inconsistent with such notice.
+- **(4)** A copy of any notice under subsection (1) may be forwarded to the Registrar-General of Land who shall thereupon, if he is satisfied that the provisions of that subsection have been complied with, without payment of any fee register it against the appropriate title, and such registration shall, subject to the provisions of this Act, have the effect of a perpetual caveat to restrain any dealing with the land manifestly inconsistent with such notice.
 
-- **(5)** If any land which is the subject of a notice under subsection (1) is only part of the land comprised in a certificate of title, such notice may, at the discretion of the District Land Registrar, be deemed to be a transfer of the land for the purposes of sections 92 to 94 and section 167 of the Land Transfer Act 1952.
+- **(5)** If any land which is the subject of a notice under subsection (1) is only part of the land comprised in a record of title, that record may, at the discretion of the Registrar-General of Land, be deemed to be a transfer of the land for the purposes of sections 74 and 224 of the Land Transfer Act 2017.
+
+## History
+
+- Section 31(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 31(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
