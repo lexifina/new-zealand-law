@@ -46,7 +46,7 @@
 - [Section 26: Land certification](sections/0026-land-certification.md)
 - [Section 26A: Certification of easements](sections/0026a-certification-of-easements.md)
 - [Section 27: Maori land claims](sections/0027-maori-land-claims.md)
-- [Section 27A: District Land Registrar to register necessary memorial](sections/0027a-district-land-registrar-to-register-necessary-memorial.md)
+- [Section 27A: Registrar-General of Land to register necessary memorial](sections/0027a-registrar-general-of-land-to-register-necessary-memorial.md)
 - [Section 27B: Resumption of land on recommendation of Waitangi Tribunal](sections/0027b-resumption-of-land-on-recommendation-of-waitangi-tribunal.md)
 - [Section 27C: Resumption of land to be effected under Public Works Act 1981](sections/0027c-resumption-of-land-to-be-effected-under-public-works-act-1981.md)
 - [Section 27D: Resumption of wahi tapu](sections/0027d-resumption-of-wahi-tapu.md)

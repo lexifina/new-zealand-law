@@ -1,6 +1,6 @@
 # Section 24: Provisions relating to transfer of land
 
-- **(1)** Notwithstanding any other provision of this Act, Crown land within the meaning of the Land Act 1948 and any lands of the Crown other than lands registered under the Land Transfer Act 1952 that are to be transferred to a State enterprise pursuant to this Act shall—
+- **(1)** Notwithstanding any other provision of this Act, Crown land within the meaning of the Land Act 1948 and any lands of the Crown other than lands registered under the Land Transfer Act 2017 that are to be transferred to a State enterprise pursuant to this Act shall—
 
   - **(a)** be identified by an adequate legal description, or on plans lodged in the office of the Chief Surveyor for the land district in which the land is situated (being plans certified as correct for the purposes of this section by that Chief Surveyor); and
 
@@ -28,6 +28,7 @@
 
 ## History
 
+- Section 24(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 24(1)﻿(b): substituted, on 10 April 1992, by section 5(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Section 24(1A): inserted, on 10 April 1992, by section 5(2) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Section 24(2): amended (with effect on 1 April 1987), on 1 July 1987, by section 7(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).

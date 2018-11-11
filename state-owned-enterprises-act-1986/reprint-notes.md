@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2018 (2018 No 27):
 Part 28
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Companies Amendment Act 2013 (2013 No 111): section 14
