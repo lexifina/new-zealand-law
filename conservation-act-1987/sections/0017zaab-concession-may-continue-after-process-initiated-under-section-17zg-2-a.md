@@ -4,7 +4,7 @@
 
   - **(a)** a concession is due to expire; and
 
-  - **(b)** the Minister has exercised a power under section 17ZG(2)﻿(a) to initiate a process that relates to an application for a concession; and
+  - **(b)** the Minister has exercised a power under section 17ZG(2)﻿(a) to initiate a process that relates to an application for a concession; and
 
   - **(c)** an application by the concessionaire for a new concession for the same activity would be inconsistent with the process if the application were made when written notice is given under paragraph (d); and
 
@@ -24,9 +24,9 @@
 
 - **(4)** The concessionaire may continue to operate under the existing concession until—
 
-  - **(a)** the Minister has decided to grant or to decline to grant a concession for each application made in accordance with the process initiated under section 17ZG(2)﻿(a); and
+  - **(a)** the Minister has decided to grant or to decline to grant a concession for each application made in accordance with the process initiated under section 17ZG(2)﻿(a); and
 
-  - **(b)** each applicant's right to apply for reconsideration under section 17ZJ has been resolved as described in subsection (6), (8), (10), or (12).
+  - **(b)** each applicant's right to apply for reconsideration under section 17ZJ has been resolved as described in subsection (6), (8), (10), or (12).
 
 ### Minister decides to grant applicant's concession
 
@@ -34,7 +34,7 @@
 
   - **(a)** the Minister decides to grant the applicant's concession; and
 
-  - **(b)** the applicant does not apply for reconsideration under section 17ZJ(b) before 1 of the following things happens:
+  - **(b)** the applicant does not apply for reconsideration under section 17ZJ(b) before 1 of the following things happens:
 
     - **(i)** the concession document is signed by the parties:
 
@@ -46,7 +46,7 @@
 
   - **(a)** the Minister decides to grant the applicant's concession; and
 
-  - **(b)** the applicant applies for reconsideration under section 17ZJ(b) before 1 of the following things happens:
+  - **(b)** the applicant applies for reconsideration under section 17ZJ(b) before 1 of the following things happens:
 
     - **(i)** the concession document is signed by the parties:
 
@@ -64,7 +64,7 @@
 
   - **(a)** the Minister declines to grant the applicant's concession; and
 
-  - **(b)** the applicant does not apply for reconsideration under section 17ZJ(a) before the specified deadline.
+  - **(b)** the applicant does not apply for reconsideration under section 17ZJ(a) before the specified deadline.
 
 - **(10)** The applicant's right to apply for reconsideration is resolved when the specified deadline is reached.
 
@@ -72,11 +72,11 @@
 
   - **(a)** the Minister declines to grant the applicant's concession; and
 
-  - **(b)** the applicant applies for reconsideration under section 17ZJ(a) before the specified deadline.
+  - **(b)** the applicant applies for reconsideration under section 17ZJ(a) before the specified deadline.
 
 - **(12)** The applicant's right to apply for reconsideration is resolved when the Minister completes or declines to carry out the reconsideration.
 
-- **(13)** This section does not apply to an existing concession if section 17ZAA already applies to the concession.
+- **(13)** This section does not apply to an existing concession if section 17ZAA already applies to the concession.
 
 ### Meaning of specified deadline
 
@@ -84,7 +84,7 @@
 
   - **(a)** the end of the day that is 1 month after the day of the Minister's decision to grant or to decline to grant the relevant applicant's concession:
 
-  - **(b)** the end of any time limit for the relevant applicant to apply for reconsideration under section 17ZJ that is prescribed by regulations made under section 48AA, including any extension of the time limit.
+  - **(b)** the end of any time limit for the relevant applicant to apply for reconsideration under section 17ZJ that is prescribed by regulations made under section 48AA, including any extension of the time limit.
 
 ## History
 

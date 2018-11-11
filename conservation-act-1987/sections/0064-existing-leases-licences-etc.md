@@ -18,9 +18,9 @@
 
 - **(4A)** Where a lessee or licensee of any land vested in Landcorp Farming Limited, being land that was acquired from the Crown, exercises under that person's lease or licence a right to acquire the freehold title for that land, the exercise of that right shall not constitute a disposition for the purposes of section 16 or Part 4A.
 
-- **(5)** Where the freehold title of any land referred to in subsection (4A) is transferred to the lessee or licensee of the land pursuant to the exercise of a right to acquire that title, the District Land Registrar or the Chief Surveyor shall, without fee,—
+- **(5)** Where the freehold title of any land referred to in subsection (4A) is transferred to the lessee or licensee of the land pursuant to the exercise of a right to acquire that title, the Registrar-General of Land or the Chief Surveyor shall, without fee,—
 
-  - **(a)** remove from the certificate of title, or proper plans and records, of the land any record or notation made in accordance with subsection (1) or subsection (2) of section 24D; and
+  - **(a)** remove from the record of title, or proper plans and records, of the land any record or notation made in accordance with subsection (1) or subsection (2) of section 24D; and
 
   - **(b)** remove from any such proper plans any reference to the marginal strip formerly reserved in respect of the land.
 
@@ -33,3 +33,5 @@
 - Section 64(4A): amended, on 13 March 1996, by section 45(1)﻿(a) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 64(4A): amended, on 13 March 1996, by section 45(1)﻿(b) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 64(5): added, on 13 March 1996, by section 45(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 64(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 64(5)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

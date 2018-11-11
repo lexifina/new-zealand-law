@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 26P: brought into force, on 19 July 1990, by the Conservation Act Commencement Order (No 2) 1990 (SR 1990/169).
+- Section 26P: brought into force, on 19 July 1990, by clause 2 of the Conservation Act Commencement Order (No 2) 1990 (SR 1990/169).
 - Section 26P: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26P heading: substituted, on 25 November 1994, by section 13 of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 26P(2): added, on 25 November 1994, by section 13 of the Conservation Amendment Act 1994 (1994 No 108).

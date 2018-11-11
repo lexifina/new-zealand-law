@@ -18,12 +18,15 @@
 
   and the concessionaire shall be bound by every such variation.
 
-- **(4)** Subject to subsection (5), a memorandum of any variation or extension shall be executed by the Minister and by the concessionaire and, if it relates to a lease or licence or easement registered with the District Land Registrar, shall be registered with the District Land Registrar who shall enter an appropriate memorial on the register book copy of the lease or licence or easement and on the outstanding copy thereof.
+- **(4)** An instrument of any variation or extension must be executed by the Minister and by the concessionaire and, if it relates to a lease or licence or easement registered under the Land Transfer Act 2017, must be registered under that Act.
 
-- **(5)** Notwithstanding anything to the contrary in section 66 of the Land Transfer Act 1952, a memorial of variation of any lease in respect of which a certificate of title has been issued under that section shall be entered on all relevant instruments and on that certificate of title, which shall have full validity, subject to that variation.
+- **(5)** If the instrument of variation or extension relates to a lease for which a record of title has been issued, the memorandum must be noted on the record of title.
 
-- **(6)** If the interest of the concessionaire is at the time of registration of the memorandum of variation or extension subject to a mortgage, the memorandum shall not be binding on the mortgagee unless the mortgagee has consented to the variation or extension in writing in the memorandum.
+- **(6)** If the interest of the concessionaire is at the time of registration of the instrument of variation or extension subject to a mortgage, the instrument shall not be binding on the mortgagee unless the mortgagee has consented to the variation or extension in writing in the instrument.
 
 ## History
 
 - Section 17ZC: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17ZC(4): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 17ZC(5): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 17ZC(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

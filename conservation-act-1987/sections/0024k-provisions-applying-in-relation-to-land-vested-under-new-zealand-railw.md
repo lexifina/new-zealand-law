@@ -22,7 +22,7 @@
 
 - **(5)** In giving an approval under subsection (3)﻿(b) the Minister may impose such conditions as he or she thinks fit in connection with the construction of the proposed alterations to the railway line.
 
-- **(6)** Where, in relation to land of the kind referred to in subsection (3)﻿(b), a statement that the land is subject to this Part has, in accordance with section 24D, been recorded on the certificate of title to the land or on the proper plans and records of the land registration district affected, the District Land Registrar of the land registration district affected or the Chief Surveyor, as the case may be, shall make such alterations to any existing certificates of title for that land or to the plans and records of the land registration district, as the case may be, as shall be necessary for the purpose of recording the fact that the land is no longer subject to this Part.
+- **(6)** Where, in relation to land of the kind referred to in subsection (3)﻿(b), a statement that the land is subject to this Part has, in accordance with section 24D, been recorded on the record of title to the land or on the proper plans and records of the land registration district affected, the Registrar-General of Land or the Chief Surveyor, as the case may be, shall make such alterations to any existing records of title for that land or to the plans and records of the land registration district, as the case may be, as shall be necessary for the purpose of recording the fact that the land is no longer subject to this Part.
 
 - **(7)** Where, in relation to any land of the kind referred to in subsection (3),—
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 24K: inserted, on 28 August 1990, by section 3 of the Conservation Amendment Act 1990 (1990 No 106).
+- Section 24K(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

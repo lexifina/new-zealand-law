@@ -20,9 +20,9 @@
 
   - **(b)** specifying the interest and the revenue (or, where the interest was disposed of by way of exchange or part exchange, the consideration) received for it.
 
-- **(6)** Any disposal under this section may be effected by transfer under the Land Transfer Act 1952.
+- **(6)** Any disposal under this section may be effected by transfer under the Land Transfer Act 2017.
 
-- **(7)** A District Land Registrar shall accept any such transfer as conclusive evidence that the land or interest concerned is no longer required for conservation purposes.
+- **(7)** The Registrar-General of Land shall accept any such transfer as conclusive evidence that the land or interest concerned is no longer required for conservation purposes.
 
 - **(8)** Nothing in this section shall affect any application for or grant of any concession under Part 3B over a stewardship area or an interest in a stewardship area.
 
@@ -34,5 +34,7 @@
 - Section 26(4): amended, on 10 April 1990, by section 16(1)﻿(d) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26(5): amended, on 10 April 1990, by section 16(1)﻿(e) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26(6): added, on 10 April 1990, by section 16(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 26(7): added, on 10 April 1990, by section 16(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 26(8): added, on 1 July 1996, by section 14 of the Conservation Amendment Act 1996 (1996 No 1).

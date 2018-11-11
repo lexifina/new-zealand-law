@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 6L: brought into force, on 19 July 1990, by the Conservation Act Commencement Order (No 2) 1990 (SR 1990/169).
+- Section 6L: brought into force, on 19 July 1990, by clause 2 of the Conservation Act Commencement Order (No 2) 1990 (SR 1990/169).
 - Section 6L: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).

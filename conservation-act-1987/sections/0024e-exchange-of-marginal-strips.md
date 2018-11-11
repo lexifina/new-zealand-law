@@ -10,8 +10,9 @@
 
 - **(5)** The Minister or the Director-General may, on behalf of the Crown, do all such things as may be necessary to effect any exchange authorised under this section.
 
-- **(6)** District Land Registrars are hereby authorised and directed to make such entries in registers and do all such other things as may be necessary to give effect to exchanges authorised under this section.
+- **(6)** The Registrar-General of Land is hereby authorised and directed to make such entries in registers and do all such other things as may be necessary to give effect to exchanges authorised under this section.
 
 ## History
 
 - Section 24E: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24E(6): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

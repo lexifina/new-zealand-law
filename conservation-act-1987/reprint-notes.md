@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Electronic Interactions Reform Act 2017 (2017 No 50):
 Part 4 subpart 1
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Resource Legislation Amendment Act 2017 (2017 No 15): sections 200–205
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 122
@@ -56,7 +58,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): sections 127(2), 128
 
-Conservation Amendment Act (No 2) 2010
+Conservation Amendment Act (No 2) 2010
 
 Conservation Amendment Act 2010
 
@@ -83,8 +85,6 @@ Gambling Act 2003 (2003 No 51): section 374
 Local Government Act 2002 (2002 No 84): section 262
 
 Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
-
-Cadastral Survey Act 2002 (2002 No 12): section 68(2)
 
 Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 
@@ -160,7 +160,7 @@ Conservation Amendment Act 1990 (1990 No 106)
 
 Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
-Conservation Act Commencement Order (No 2) 1990
+Conservation Act Commencement Order (No 2) 1990
 
 Conservation Act Commencement Order 1990
 

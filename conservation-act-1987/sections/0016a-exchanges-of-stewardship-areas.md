@@ -16,9 +16,10 @@
 
 - **(7A)** Nothing in section 40 of the Public Works Act 1981 applies to the exchange of land under this section.
 
-- **(8)** District Land Registrars are hereby authorised and directed to make such entries in registers and do all such other things as may be necessary to give effect to exchanges authorised under this section.
+- **(8)** The Registrar-General of Land is hereby authorised and directed to make such entries in registers and do all such other things as may be necessary to give effect to exchanges authorised under this section.
 
 ## History
 
 - Section 16A: inserted, on 10 April 1990, by section 11 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 16A(7A): inserted, on 25 November 1994, by section 5 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 16A(8): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

@@ -349,7 +349,7 @@
 - [Section 60C: Indirect applications](sections/0060c-indirect-applications.md)
 - [Section 60D: Royalties, etc, may be required in certain circumstances](sections/0060d-royalties-etc-may-be-required-in-certain-circumstances.md)
 - [Section 60E: Payments](sections/0060e-payments.md)
-- [Section 60F: Certificate of title in respect of conservation areas](sections/0060f-certificate-of-title-in-respect-of-conservation-areas.md)
+- [Section 60F: Record of title in respect of conservation areas](sections/0060f-record-of-title-in-respect-of-conservation-areas.md)
 
 ### Part 8: Transitional, consequential amendments, and savings
 

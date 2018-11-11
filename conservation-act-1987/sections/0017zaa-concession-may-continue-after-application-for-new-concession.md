@@ -26,7 +26,7 @@
 
   - **(a)** the Minister decides to grant the new concession; and
 
-  - **(b)** the concessionaire does not apply for reconsideration under section 17ZJ(b) before 1 of the following things happens:
+  - **(b)** the concessionaire does not apply for reconsideration under section 17ZJ(b) before 1 of the following things happens:
 
     - **(i)** the new concession document is signed by the parties:
 
@@ -38,7 +38,7 @@
 
   - **(a)** the Minister decides to grant the new concession; and
 
-  - **(b)** the concessionaire applies for reconsideration under section 17ZJ(b) before 1 of the following things happens:
+  - **(b)** the concessionaire applies for reconsideration under section 17ZJ(b) before 1 of the following things happens:
 
     - **(i)** the new concession document is signed by the parties:
 
@@ -56,7 +56,7 @@
 
   - **(a)** the Minister declines to grant the new concession; and
 
-  - **(b)** the concessionaire does not apply for reconsideration under section 17ZJ(a) before the specified deadline.
+  - **(b)** the concessionaire does not apply for reconsideration under section 17ZJ(a) before the specified deadline.
 
 - **(9)** The concessionaire may continue to operate under the existing concession until the specified deadline.
 
@@ -64,11 +64,11 @@
 
   - **(a)** the Minister declines to grant the new concession; and
 
-  - **(b)** the concessionaire applies for reconsideration under section 17ZJ(a) before the specified deadline.
+  - **(b)** the concessionaire applies for reconsideration under section 17ZJ(a) before the specified deadline.
 
 - **(11)** The concessionaire may continue to operate under the existing concession until the Minister completes or declines to carry out the reconsideration.
 
-- **(12)** This section does not apply to an existing concession if section 17ZAAB already applies to the concession.
+- **(12)** This section does not apply to an existing concession if section 17ZAAB already applies to the concession.
 
 ### Meaning of specified deadline
 
@@ -76,7 +76,7 @@
 
   - **(a)** the end of the day that is 1 month after the day of the Minister's decision to grant or to decline to grant the new concession:
 
-  - **(b)** the end of any time limit for the concessionaire to apply for reconsideration under section 17ZJ that is prescribed by regulations made under section 48AA, including any extension of the time limit.
+  - **(b)** the end of any time limit for the concessionaire to apply for reconsideration under section 17ZJ that is prescribed by regulations made under section 48AA, including any extension of the time limit.
 
 ## History
 
