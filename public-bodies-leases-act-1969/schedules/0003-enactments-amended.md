@@ -1,6 +1,6 @@
 # Schedule 3: Enactments amended
 
-*Made under s 28(2)*
+*Made under s 28(2)*
 
 ### Counties Act 1956 (1956 No 64) (1957 Reprint, Vol 3, p 1)
 

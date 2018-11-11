@@ -1,6 +1,6 @@
 # Schedule 2: Provisions of lease granted under section 7(1)﻿(f)
 
-*Made under s 7(1)﻿(f)*
+*Made under s 7(1)﻿(f)*
 
 A lease granted under section 7(1)﻿(f) may contain the following provisions, or any provisions substantially to the same effect:
 
@@ -11,16 +11,16 @@ The rent for subsequent periods of [*number*] years of the term of the lease sha
 
 ## 2
 
-As soon as possible after the said valuations have been made, the lessor shall give to the lessee notice in writing informing him of the amount of those valuations and requiring him to notify the lessor in writing within 2 calendar months whether he agrees to the amount of those valuations or requires those valuations or either of them to be determined by arbitration in accordance with clause 3.
+As soon as possible after the said valuations have been made, the lessor shall give to the lessee notice in writing informing him of the amount of those valuations and requiring him to notify the lessor in writing within 2 calendar months whether he agrees to the amount of those valuations or requires those valuations or either of them to be determined by arbitration in accordance with clause 3.
 
 ## 3
 
 Within 2 calendar months after the giving of that notice to the lessee, he shall give notice in writing to the lessor stating whether he agrees to the valuations specified in the notice given to him or requires those valuations or either of them to be determined by arbitration.
-If he so requires, those valuations or that valuation, as the case may be, shall be determined accordingly in accordance with the provisions of clauses 5 to 9.
+If he so requires, those valuations or that valuation, as the case may be, shall be determined accordingly in accordance with the provisions of clauses 5 to 9.
 
 ## 4
 
-If the lessee fails to give to the lessor within the time specified in clause 3 the notice referred in that clause, he shall be deemed to have agreed to the valuations set out in the notice given to him under clause 2.
+If the lessee fails to give to the lessor within the time specified in clause 3 the notice referred in that clause, he shall be deemed to have agreed to the valuations set out in the notice given to him under clause 2.
 
 ## 5
 
@@ -44,7 +44,7 @@ The provisions herein contained for the making of a valuation or valuations shal
 
 ## 10
 
-Before the expiry by effluxion of time of the term hereby granted, the right to a lease of the land hereby demised for a further term of [*the period specified in clause 1 of these presents*], containing the same covenants and provisions as are contained in this lease (including the provisions herein contained for valuations and for the offer of a new lease for sale by auction, and all clauses auxiliary or in relation thereto), shall be offered by the lessor by public auction at the upset annual rent of the said land [*where the rent is to be reviewed at periodic intervals, insert* for the first [*number*] years of the term of the lease] as determined as aforesaid, without the buildings and improvements so valued as aforesaid, subject to the payment by the purchaser of the value of the said buildings and improvements as determined as aforesaid. [*Where the rent is to be reviewed at periodic intervals, add* The rent for subsequent periods of [*number*] years of the term of the lease shall be determined in accordance with section 22 of the Public Bodies Leases Act 1969.]
+Before the expiry by effluxion of time of the term hereby granted, the right to a lease of the land hereby demised for a further term of [*the period specified in clause 1 of these presents*], containing the same covenants and provisions as are contained in this lease (including the provisions herein contained for valuations and for the offer of a new lease for sale by auction, and all clauses auxiliary or in relation thereto), shall be offered by the lessor by public auction at the upset annual rent of the said land [*where the rent is to be reviewed at periodic intervals, insert* for the first [*number*] years of the term of the lease] as determined as aforesaid, without the buildings and improvements so valued as aforesaid, subject to the payment by the purchaser of the value of the said buildings and improvements as determined as aforesaid. [*Where the rent is to be reviewed at periodic intervals, add* The rent for subsequent periods of [*number*] years of the term of the lease shall be determined in accordance with section 22 of the Public Bodies Leases Act 1969.]
 
 ## 11
 

@@ -34,9 +34,12 @@ Within 2 calendar months after the giving of that notice to the lessee, he shall
 
 If the lessee fails to give to the lessor within the time specified in clause 5 the notice referred to in that clause, he shall be deemed to have agreed to accept a renewal lease at the rent specified in the notice given to him by the lessor.
 
-| 7 | Where the valuation of the rent payable under a renewal lease is to be determined by arbitration, that valuation shall be made by 2 persons as arbitrators, each such person being reasonably believed by the party appointing him to be competent to make the valuation, one of whom shall be appointed by the lessor and the other by the lessee: |
-| --- | --- |
-|  | provided that where, in the opinion of the lessor, the annual rent payable under a renewal lease would not exceed $400, the lessor shall so advise the lessee and the lessee may agree to accept the renewal lease at such rent as may be agreed upon between the lessor and the lessee or, in default of agreement, as may be fixed by the valuation of one independent person to be appointed by agreement between the lessor and the lessee. In default of agreement on such appointment, the rent shall be fixed by arbitration in the manner provided for in the foregoing provisions of this clause. |
+## 7
+
+Where the valuation of the rent payable under a renewal lease is to be determined by arbitration, that valuation shall be made by 2 persons as arbitrators, each such person being reasonably believed by the party appointing him to be competent to make the valuation, one of whom shall be appointed by the lessor and the other by the lessee:
+
+provided that where, in the opinion of the lessor, the annual rent payable under a renewal lease would not exceed $400, the lessor shall so advise the lessee and the lessee may agree to accept the renewal lease at such rent as may be agreed upon between the lessor and the lessee or, in default of agreement, as may be fixed by the valuation of one independent person to be appointed by agreement between the lessor and the lessee.
+In default of agreement on such appointment, the rent shall be fixed by arbitration in the manner provided for in the foregoing provisions of this clause.
 
 > Schedule 1 clause 7 proviso: inserted, on 13 January 1981, by section 2(1) of the Public Bodies Leases Amendment Act 1980 (1980 No 132).
 

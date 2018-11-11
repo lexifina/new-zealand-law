@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 4(1): amended, on 1 April 1978, by section 7(3) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 4(2): repealed, on 1 April 1978, by section 7(3) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 4(1): amended, on 1 April 1978, by section 7(3) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 4(2): repealed, on 1 April 1978, by section 7(3) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).

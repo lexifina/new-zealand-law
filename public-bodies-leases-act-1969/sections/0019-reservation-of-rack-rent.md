@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 19(2): inserted, on 1 April 1978, by section 7(3) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 19(2): inserted, on 1 April 1978, by section 7(3) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).

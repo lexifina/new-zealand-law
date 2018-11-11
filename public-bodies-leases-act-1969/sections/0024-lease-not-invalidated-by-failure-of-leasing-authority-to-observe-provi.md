@@ -7,4 +7,4 @@
 ## History
 
 - Section 24(1): amended, on 7 July 2004, by section 22(2) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 24(1): amended, on 1 April 1978, by section 7(3) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 24(1): amended, on 1 April 1978, by section 7(3) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
