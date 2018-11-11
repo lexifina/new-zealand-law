@@ -74,7 +74,7 @@
 
   **offensive trade** means any trade, business, manufacture, or undertaking for the time being specified in Schedule 3
 
-  **owner**, in relation to any land or premises, means the person for the time being entitled to receive the rent of the land or premises, whether on his own account or as the agent of or trustee for any other person, or who would be so entitled if the land or premises were let at a rent, and includes any person for the time being registered under the Land Transfer Act 1952 as the proprietor of the land or premises
+  **owner**, in relation to any land or premises, means the person for the time being entitled to receive the rent of the land or premises, whether on his own account or as the agent of or trustee for any other person, or who would be so entitled if the land or premises were let at a rent, and includes any person for the time being registered under the Land Transfer Act 2017 as owner of the land or premises
 
   **passenger**, in relation to a craft means any person in or on it who is not a member of its crew
 
@@ -139,6 +139,7 @@
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *Ministry of Health*: inserted, on 1 July 1993, by section 2(7) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) *noxious or offensive gas*: repealed, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
+- Section 2(1) *owner*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) *passenger*: inserted, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) *personal health*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) *personal health services*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

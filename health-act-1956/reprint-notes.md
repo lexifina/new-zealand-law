@@ -25,6 +25,8 @@ Food Safety Law Reform Act 2018 (2018 No 3): section 254
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 District Court Act 2016 (2016 No 49): section 261
