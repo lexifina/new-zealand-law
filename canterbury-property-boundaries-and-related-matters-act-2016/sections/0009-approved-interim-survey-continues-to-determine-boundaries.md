@@ -12,8 +12,15 @@
 
   - **(b)** any boundaries as redefined by section 8 or as determined by another approved interim survey.
 
-- **(3)** Subsection (1) does not prevent a boundary conflict from being resolved, and a boundary conflict between the boundaries that define land for the purposes of registration under the Land Transfer Act 1952 (meaning the boundaries shown on a plan deposited under section 167 of that Act or otherwise incorporated in the register kept under that Act) is to be treated as an error for the purposes of—
+- **(3)** Subsection (1) does not prevent a boundary conflict from being resolved, and a boundary conflict between the boundaries that define land for the purposes of registration under the Land Transfer Act 2017 is to be treated as an error or unlawful alteration to the register for the purposes of—
 
-  - **(a)** section 81 of that Act, which gives the Registrar-General of Land a power to correct a computer register:
+  - **(a)** section 21 of that Act, which gives the Registrar-General of Land a power to alter the register; and
 
-  - **(b)** section 172 of that Act, which gives a person who sustains certain losses a right to sue the Crown for damages.
+  - **(b)** sections 58 and 59 of that Act, which give a person who sustains certain losses a right to claim compensation from the Crown.
+
+- **(4)** For the purpose of subsection (3), **boundaries that define land for the purposes of registration under the Land Transfer Act 2017** means the boundaries shown on a plan deposited under section 224 of that Act or otherwise incorporated in the register kept under that Act.
+
+## History
+
+- Section 9(3): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(4): inserted, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
