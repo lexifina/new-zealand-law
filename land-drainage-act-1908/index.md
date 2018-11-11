@@ -122,7 +122,7 @@
 - [Section 68: Assent of adjoining owner](sections/0068-assent-of-adjoining-owner.md)
 - [Section 69: Where adjoining owner under disability](sections/0069-where-adjoining-owner-under-disability.md)
 - [Section 70: Compensation to other persons interested](sections/0070-compensation-to-other-persons-interested.md)
-- [Section 71: Deed of assent to be filed in Registry Office](sections/0071-deed-of-assent-to-be-filed-in-registry-office.md)
+- [Section 71: Deed of assent to be filed with Registrar-General of Land](sections/0071-deed-of-assent-to-be-filed-with-registrar-general-of-land.md)
 - [Section 72: Dissent of adjoining owner](sections/0072-dissent-of-adjoining-owner.md)
 - [Section 73: Result of decision of District Court Judge](sections/0073-result-of-decision-of-district-court-judge.md)
 - [Section 74: Application of compensation in case of owners under disability](sections/0074-application-of-compensation-in-case-of-owners-under-disability.md)
