@@ -4,9 +4,9 @@
 
 - **(2)** The Corporation may execute on behalf of the Crown a transfer to any purchaser of the estate or interest of the Crown in any land which has been sold to that purchaser either before or after the commencement of this Act (whether that estate or interest is an estate in fee simple or a lesser estate or interest in the land) if immediately before the sale the land was State housing land.
 
-- **(3)** For the purposes of section 47 of the Public Works Act 1981, any request made by the Corporation to any District Land Registrar shall have the same effect as a like request made by the Minister of Lands.
+- **(3)** For the purposes of section 47 of the Public Works Act 1981, any request made by the Corporation to the Registrar-General of Land shall have the same effect as a like request made by the Minister of Lands.
 
-- **(4)** Notwithstanding anything to the contrary in any Act or rule of law, it shall not be necessary for any memorandum of transfer to the Crown of any land acquired for State housing purposes to be executed by or on behalf of the transferee.
+- **(4)** Notwithstanding anything to the contrary in any Act or rule of law, it shall not be necessary for any transfer instrument to the Crown of any land acquired for State housing purposes to be executed by or on behalf of the transferee.
 
 - **(5)** For the purposes of the Fencing Act 1908, the occupier of any State housing land shall be deemed to include the Corporation and the Minister; and no person shall be concerned to inquire into the validity of any notice purporting to be signed by or on behalf of the Corporation or the Minister.
 
@@ -15,3 +15,5 @@
 - Section 36(2): amended, on 8 December 1971, by section 2(a) of the Housing Amendment Act 1971 (1971 No 101).
 - Section 36(2) proviso: repealed, on 8 December 1971, by section 2(b) of the Housing Amendment Act 1971 (1971 No 101).
 - Section 36(3): replaced, on 1 April 1988, by section 2 of the Housing Amendment Act 1988 (1988 No 66).
+- Section 36(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 36(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

@@ -19,12 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Housing Legislation Amendment Act 2016 (2016 No 41):
 Part 2
 
 Housing Amendment Act 2016
-
-Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): section 5(2)﻿(a)
 

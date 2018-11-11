@@ -10,7 +10,7 @@
 
 - **(2)** In addition to its powers under subsection (1), the Corporation may at any time issue a pipeline certificate in any case where a section of the pipeline referred to in the certificate has been or is to be constructed over or through land that at the time of the registration of the certificate was not State housing land, if—
 
-  - **(a)** the consent of the owner of that land and of every person having a registered interest therein is endorsed on the certificate in a manner satisfactory to the District Land Registrar or the Registrar of Deeds; or
+  - **(a)** the consent of the owner of that land and of every person having a registered interest therein is endorsed on the certificate in a manner satisfactory to the Registrar-General of Land or the Registrar of Deeds; or
 
   - **(b)** the right to construct the pipeline was reserved at the time of the disposal of the land by the Crown; or
 
@@ -37,10 +37,12 @@
     provided that, where relaying or repairs are rendered necessary by the act or default of any 1 or more of the owners, he or they shall bear the whole cost thereof.
 
 - **(5)** Where it is not practicable to show the true course of any pipeline in any pipeline certificate, its position shall be indicated as nearly as possible in the certificate; and, until the contrary is proved, the course so indicated shall be deemed to be the true course.
-  No action shall lie against the Crown under Part 11 of the Land Transfer Act 1952 by reason of any pipeline certificate registered under this Part not indicating the true course of any pipeline referred to therein.
+  No action shall lie against the Crown under subpart 3 of Part 2 of the Land Transfer Act 2017 by reason of any pipeline certificate registered under this Part not indicating the true course of any pipeline referred to therein.
 
 ## History
 
 - Section 26(1)﻿(b): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(2)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 26(3)﻿(b): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
 - Section 26(3)﻿(d): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
