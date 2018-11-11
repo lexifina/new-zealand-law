@@ -18,7 +18,7 @@
 
   - **(d)** the reason for the closure.
 
-- **(3)** A closure is not invalid merely because a notice required under subsection (1)(b)—
+- **(3)** A closure is not invalid merely because a notice required under subsection (1)﻿(b)—
 
   - **(a)** was not published; or
 

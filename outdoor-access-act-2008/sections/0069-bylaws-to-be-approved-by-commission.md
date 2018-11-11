@@ -6,7 +6,7 @@
 
   - **(b)** published in the *Gazette*.
 
-- **(2)** Publication under subsection (1)(b) is, in the absence of proof to the contrary, evidence that the bylaws have been properly made and approved under this Part.
+- **(2)** Publication under subsection (1)﻿(b) is, in the absence of proof to the contrary, evidence that the bylaws have been properly made and approved under this Part.
 
 - **(3)** Despite the requirement for approval and publication of a bylaw by the Commission under subsection (1), a controlling authority may, by resolution that is publicly notified, make minor changes to, or correct errors in, a bylaw, but only if the changes or corrections do not affect—
 

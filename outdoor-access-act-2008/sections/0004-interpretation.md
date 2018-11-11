@@ -94,9 +94,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** does not include any road
 
-**register** has the same meaning as in section 2 of the Land Transfer Act 1952
+**register** means the register kept under section 9 of the Land Transfer Act 2017
 
-**Registrar-General** means the Registrar-General of Land appointed in accordance with section 4 of the Land Transfer Act 1952
+**Registrar-General** means the Registrar-General of Land appointed in accordance with section 231 of the Land Transfer Act 2017
 
 **river** means a continuously or intermittently flowing body of fresh water, and includes a stream or modified watercourse
 
@@ -143,3 +143,8 @@ In this Act, unless the context otherwise requires,—
 - **(b)** includes any part of a walkway; and
 
 - **(c)** includes any walkway, established or administered under the New Zealand Walkways Act 1990, that was in existence immediately before this Act came into force.
+
+## History
+
+- Section 4 *register*: replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 *Registrar-General*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

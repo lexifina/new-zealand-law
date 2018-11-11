@@ -6,4 +6,8 @@
 
 - **(3)** The plan must be lodged with the chief executive and recorded in the cadastre.
 
-- **(4)** To avoid doubt, this section and section 29 do not override the requirements under any other Act that apply to the transfer of the fee simple estate in, or the lease of, only part of the land held in a computer register.
+- **(4)** To avoid doubt, this section and section 29 do not override the requirements under any other Act that apply to the transfer of the fee simple estate in, or the lease of, only part of the land held in a record of title.
+
+## History
+
+- Section 28(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

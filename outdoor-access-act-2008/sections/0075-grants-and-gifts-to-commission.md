@@ -6,4 +6,4 @@
 
   - **(b)** must be applied for the purposes for which the money was granted or gifted.
 
-- **(2)** The vesting referred to in subsection (1)(a) occurs on the commencement of this Act.
+- **(2)** The vesting referred to in subsection (1)﻿(a) occurs on the commencement of this Act.
