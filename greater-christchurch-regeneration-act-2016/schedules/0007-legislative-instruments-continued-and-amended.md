@@ -16,7 +16,7 @@ Replace clause 21(5)﻿(a)﻿(i) with:
 
 - **(i)** it would be unable to make a decision on the proposal by 16 December 2016; or
 
-### Canterbury Earthquake (Earthquake Commission Act) Order 2012 (SR 2012/63)
+### Canterbury Earthquake (Earthquake Commission Act) Order 2012 (SR 2012/63)
 
 Replace clause 3 with:
 

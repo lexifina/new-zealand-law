@@ -12,9 +12,9 @@
 
 - **(4)** If practicable, a copy of the notice must be given to—
 
-  - **(a)** every person who has an interest in the land on which the works are situated that is registered under the Land Transfer Act 1952; and
+  - **(a)** every person who has an interest in the land on which the works are situated that is registered under the Land Transfer Act 2017; and
 
-  - **(b)** every person claiming an interest in the land that is protected by a caveat lodged and in force under section 137 of the Land Transfer Act 1952.
+  - **(b)** every person claiming an interest in the land that is protected by a caveat lodged and in force under section 138 of the Land Transfer Act 2017.
 
 - **(5)** A notice under this section is sufficiently served if it is delivered personally to the person or sent to the person at the person's usual or last known place of residence or business.
 
@@ -23,3 +23,8 @@
 - **(7)** A notice or other document sent by post to a person in accordance with subsection (5) or (6) must be treated as having been received by that person on the fourth day after it was posted.
 
 - **(8)** A notice under this section must be given at least 1 month in advance, but there is no right of appeal or objection against the notice.
+
+## History
+
+- Section 78(4)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 78(4)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
