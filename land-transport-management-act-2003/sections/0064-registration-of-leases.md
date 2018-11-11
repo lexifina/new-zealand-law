@@ -1,3 +1,7 @@
 # Section 64: Registration of leases
 
-Despite anything in the Land Transfer Act 1952, if a lease under section 63 is in the form of a deed and the lease is granted over land for which no certificate of title or computer register has been issued or created under that Act or the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002, the Minister may request the Registrar-General of Land to register the deed by constituting it as a computer interest register under section 9 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; and the Registrar-General of Land must register the deed accordingly.
+If a lease under section 63 is in the form of a deed and no record of title has been issued, the Minister may request the Registrar-General of Land to register the lease by issuing a record of title for it pursuant to section 12 of the Land Transfer Act 2017.
+
+## History
+
+- Section 64: replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
