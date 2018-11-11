@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(1): this Act brought into force, on 1 January 1984, by the Forestry Rights Registration Act Commencement Order 1983 (SR 1983/265).
+- Section 2(1): this Act brought into force, on 1 January 1984, by clause 2 of the Forestry Rights Registration Act Commencement Order 1983 (SR 1983/265).

@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 2A: inserted, on 3 June 1998, by section 3 of the Forestry Rights Registration Amendment Act 1998 (1998 No 47).
-- Section 2A(2)(b): amended, on 26 September 2008, by section 55(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 2A(2)(b): amended, on 14 November 2006, by section 32(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 2A: inserted, on 3 June 1998, by section 3 of the Forestry Rights Registration Amendment Act 1998 (1998 No 47).
+- Section 2A(2)﻿(b): amended, on 26 September 2008, by section 55(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 2A(2)﻿(b): amended, on 14 November 2006, by section 32(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
