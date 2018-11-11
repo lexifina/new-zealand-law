@@ -6,8 +6,6 @@
 
   **Director-General of Lands** means the Director-General of Lands constituted under the Land Act 1948
 
-  **District Land Registrar** means the District Land Registrar for the land registration district within which any land to be dealt with or affected is situated
-
   **licence** means—
 
   - **(a)** a business site licence or residence site licence in respect of land in a mining district granted under the Mining Act 1926 or any former Mining Act, or under subsection (4) of section 55 of the Land Act 1948 or the corresponding provisions of any former Land Act, and registered in the office of the Mining Registrar:
@@ -30,7 +28,7 @@
 
   - **(a)** subsection (1) of section 6 of the Mining Amendment Act 1953; or
 
-  - **(b)** subsection (6) of section 6 of the Mining Amendment Act 1953 or subsection (2) of section 2 of the Mining Amendment Act 1961 in renewal of a licence that has not been brought under the Land Transfer Act 1952 pursuant to this Act,—
+  - **(b)** subsection (6) of section 6 of the Mining Amendment Act 1953 or subsection (2) of section 2 of the Mining Amendment Act 1961 in renewal of a licence that has not been brought under Land Transfer Act 2017 pursuant to this Act,—
 
   as if the licence or renewal licence, as the case may be, had been registered in the office of the Mining Registrar at the commencement of this Act.
 
@@ -40,5 +38,7 @@
 
 - Section 2(1) *Commissioner of Crown Lands* or *Commissioner*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *Director-General of Lands*: inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) *District Land Registrar*: repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) *Land Settlement Board*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *territorial authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(4)﻿(b): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

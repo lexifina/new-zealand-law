@@ -1,4 +1,4 @@
-# Schedule 3: Provisions of Land Act 1948 that apply to licences of unalienated Crown land (not being Maori ceded land) registered under the Land Transfer Act 1952
+# Schedule 3: Provisions of Land Act 1948 that apply to licences of unalienated Crown land (not being Maori ceded land) registered under the Land Transfer Act 2017
 
 *Made under s 14(1)﻿(b)*
 
@@ -19,10 +19,16 @@
 | 149 | Reoffering of land after forfeiture |
 | 150 | Improvements to be purchased by incoming lessee or licensee |
 | 151 | Provision where land not again opened for acquisition |
-| 171(1) (2) | Issue of certificate of title where fee simple of several leases acquired; and amalgamation of leases |
+| 171(1) (2) | Issue of record of title where fee simple of several leases acquired; and amalgamation of leases |
+
+> Schedule 3: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 
 > Schedule 3: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 
 > Schedule 3: amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
 
 > Schedule 3: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+
+## History
+
+- Schedule 3 heading: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

@@ -25,16 +25,16 @@
 - [Section 19: Residence site used as a business site to be treated as a business site](sections/0019-residence-site-used-as-a-business-site-to-be-treated-as-a-business-sit.md)
 - [Section 20: Special provisions as to residence area grants](sections/0020-special-provisions-as-to-residence-area-grants.md)
 - [Section 21: Fee simple may not be acquired in certain cases](sections/0021-fee-simple-may-not-be-acquired-in-certain-cases.md)
-- [Section 22: Issue of certificate of title or renewable lease limited as to parcels](sections/0022-issue-of-certificate-of-title-or-renewable-lease-limited-as-to-parcels.md)
+- [Section 22: Issue of record of title or renewable lease limited as to parcels](sections/0022-issue-of-record-of-title-or-renewable-lease-limited-as-to-parcels.md)
 - [Section 23: Provisions of Land Act 1948 as to land on seashore, lakes, and rivers, and as to minerals reserved from sale, to apply to dispositions under this Act](sections/0023-provisions-of-land-act-1948-as-to-land-on-seashore-lakes-and-rivers-an.md)
 - [Section 24: Acquisition of fee simple or renewable lease of land having no frontage to an existing road or street](sections/0024-acquisition-of-fee-simple-or-renewable-lease-of-land-having-no-frontag.md)
-- [Section 25: District Land Registrar may enter memorial of licence on certificate of title](sections/0025-district-land-registrar-may-enter-memorial-of-licence-on-certificate-o.md)
+- [Section 25: Registrar-General of Land may enter memorial of licence on record of title](sections/0025-registrar-general-of-land-may-enter-memorial-of-licence-on-record-of-t.md)
 - [Section 26: Service of notices](sections/0026-service-of-notices.md)
 - [Section 27: Regulations](sections/0027-regulations.md)
 
 ### Schedules
 
 - [Schedule 1](schedules/0001.md)
-- [Schedule 2: Provisions of Mining Act 1926 and its amendments that do not apply to licences of unalienated Crown land (not being Maori ceded land) registered under Land Transfer Act 1952](schedules/0002-provisions-of-mining-act-1926-and-its-amendments-that-do-not-apply-to.md)
-- [Schedule 3: Provisions of Land Act 1948 that apply to licences of unalienated Crown land (not being Maori ceded land) registered under the Land Transfer Act 1952](schedules/0003-provisions-of-land-act-1948-that-apply-to-licences-of-unalienated-crow.md)
-- [Schedule 4: Provisions of Mining Act 1926 that do not apply to licences of Maori land (including Maori ceded land) or private General land registered under Land Transfer Act 1952](schedules/0004-provisions-of-mining-act-1926-that-do-not-apply-to-licences-of-maori-l.md)
+- [Schedule 2: Provisions of Mining Act 1926 and its amendments that do not apply to licences of unalienated Crown land (not being Maori ceded land) registered under Land Transfer Act 2017](schedules/0002-provisions-of-mining-act-1926-and-its-amendments-that-do-not-apply-to.md)
+- [Schedule 3: Provisions of Land Act 1948 that apply to licences of unalienated Crown land (not being Maori ceded land) registered under the Land Transfer Act 2017](schedules/0003-provisions-of-land-act-1948-that-apply-to-licences-of-unalienated-crow.md)
+- [Schedule 4: Provisions of Mining Act 1926 that do not apply to licences of Maori land (including Maori ceded land) or private General land registered under Land Transfer Act 2017](schedules/0004-provisions-of-mining-act-1926-that-do-not-apply-to-licences-of-maori-l.md)

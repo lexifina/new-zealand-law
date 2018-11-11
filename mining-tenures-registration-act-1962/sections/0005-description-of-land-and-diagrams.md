@@ -8,4 +8,8 @@
 
 - **(4)** For the purposes of this section, the Chief Surveyor may, by notice in writing served on the licensee, call upon him to produce for inspection by the Chief Surveyor any plan, search notes, or other document in his possession or under his control evidencing or tending to evidence in any manner the description, boundaries, extent, or position of the land comprised in the licence.
 
-- **(5)** Subject to the provisions of sections 10 and 22, the description and diagram of the land comprised in any licence as certified by the Chief Surveyor under this section shall for the purposes of this Act and the Land Transfer Act 1952 be deemed to be the correct description of the land for which the licence was granted.
+- **(5)** Subject to the provisions of sections 10 and 22, the description and diagram of the land comprised in any licence as certified by the Chief Surveyor under this section shall for the purposes of this Act and the Land Transfer Act 2017 be deemed to be the correct description of the land for which the licence was granted.
+
+## History
+
+- Section 5(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

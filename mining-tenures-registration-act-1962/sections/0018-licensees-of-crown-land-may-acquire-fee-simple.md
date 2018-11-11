@@ -1,6 +1,6 @@
 # Section 18: Licensees of Crown land may acquire fee simple
 
-- **(1)** Subject to the provisions of sections 21 and 23, the licensee under a licence that includes any unalienated Crown land (not being Maori ceded land) and is registered under the Land Transfer Act 1952 pursuant to this Act (not being a licence of land that is subject to the Westland and Nelson Coal Fields Administration Act 1877) who has paid all rent, licence fees, and other money for the time being payable in respect of his licence may at any time during the currency of that licence acquire the fee simple of any unalienated Crown land (not being Maori ceded land) described in the licence in accordance with the provisions of this section.
+- **(1)** Subject to the provisions of sections 21 and 23, the licensee under a licence that includes any unalienated Crown land (not being Maori ceded land) and is registered under the Land Transfer Act 2017 pursuant to this Act (not being a licence of land that is subject to the Westland and Nelson Coal Fields Administration Act 1877) who has paid all rent, licence fees, and other money for the time being payable in respect of his licence may at any time during the currency of that licence acquire the fee simple of any unalienated Crown land (not being Maori ceded land) described in the licence in accordance with the provisions of this section.
 
 - **(2)** Subject to subsection (2A), the purchase price of the land shall be as follows:
 
@@ -32,14 +32,15 @@
 
 - **(6)** The delivery of that notice shall constitute a contract between the licensee and the Crown for the purchase and sale of the land.
 
-- **(7)** The licensee shall pay to the Commissioner of Crown Lands the purchase price, together with all rent, licence fees, and other money payable under the licence accrued to the date of receipt of that payment by the Commissioner and the fees payable under the Land Act 1948 in respect of the issue of the certificate of title, and upon those payments being made in full the purchase shall be deemed to have been completed, and the licensee shall be entitled to a certificate of title in respect of the land.
+- **(7)** The licensee shall pay to the Commissioner of Crown Lands the purchase price, together with all rent, licence fees, and other money payable under the licence accrued to the date of receipt of that payment by the Commissioner and the fees payable under the Land Act 1948 in respect of the issue of the record of title, and upon those payments being made in full the purchase shall be deemed to have been completed, and the licensee shall be entitled to a record of title in respect of the land.
 
-- **(8)** Where under this section the licensee acquires the fee simple of any unalienated Crown land comprised in a licence, then, as from the date of the issue of a certificate of title for that land, the licence shall be deemed to be cancelled in respect of that land.
+- **(8)** Where under this section the licensee acquires the fee simple of any unalienated Crown land comprised in a licence, then, as from the date of the issue of a record of title for that land, the licence shall be deemed to be cancelled in respect of that land.
 
 - **(9)** The Te Aroha Crown Leases Act 1920 is hereby repealed.
 
 ## History
 
+- Section 18(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(2): amended, on 7 October 1983, by section 2(1) of the Mining Tenures Registration Amendment Act 1983 (1983 No 26).
 - Section 18(2)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 18(2A): inserted, on 7 October 1983, by section 2(2) of the Mining Tenures Registration Amendment Act 1983 (1983 No 26).
@@ -49,3 +50,5 @@
 - Section 18(4): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 18(4): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 18(4): amended, on 23 December 1977, pursuant to section 6(7A) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 18(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(8): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

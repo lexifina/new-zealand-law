@@ -34,7 +34,7 @@
 
 - **(6)** Without limiting the powers of the Warden to make any order under subsection (2), the Warden may under that subsection grant a new licence to any person occupying the whole or part of the land comprised in an existing licence, if he is satisfied that—
 
-  - **(a)** the occupier would, if the land were freehold land subject to the Land Transfer Act 1952, be entitled if application were made under the Trustee Act 1956 to an order vesting in him the whole or part of the land; or
+  - **(a)** the occupier would, if the land were freehold land subject to the Land Transfer Act 2017, be entitled if application were made under the Trustee Act 1956 to an order vesting in him the whole or part of the land; or
 
   - **(b)** the occupier had been in possession of the land comprised in the licence, or part of that land, as the case may be, for a period of not less than 12 years and that his possession had been adverse to the title of the registered licensee; or
 
@@ -57,4 +57,5 @@
 
 ## History
 
+- Section 4(6)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 4(11): amended, on 1 April 1978, by section 23 of the Ministry of Energy Act 1977 (1977 No 33).

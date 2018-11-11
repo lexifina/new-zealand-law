@@ -1,4 +1,4 @@
-# Schedule 2: Provisions of Mining Act 1926 and its amendments that do not apply to licences of unalienated Crown land (not being Maori ceded land) registered under Land Transfer Act 1952
+# Schedule 2: Provisions of Mining Act 1926 and its amendments that do not apply to licences of unalienated Crown land (not being Maori ceded land) registered under Land Transfer Act 2017
 
 *Made under s 14(1)﻿(a)*
 
@@ -33,3 +33,7 @@
 | 2 | Surrender of business site and residence site licences |
 |  | *Mining Amendment Act 1941* |
 | 5 | Provisions as to defaced or dilapidated licences |
+
+## History
+
+- Schedule 2 heading: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
