@@ -10,8 +10,13 @@
 
 - **(4)** Unless the agreement between the Minister and the owner or lessee or licensee of the land specifically provides otherwise, the agreement shall, when the notice under subsection (2) has been recorded against the title, be binding on the successors in title of that owner or lessee.
 
-- **(5)** Where an agreement under this section applies to land comprising part of the land in a certificate or instrument of title, the District Land Registrar may require the deposit of a plan in accordance with section 167 of the Land Transfer Act 1952.
+- **(5)** Where an agreement under this section applies to land comprising part of the land in a record or instrument of title, the Registrar-General of Land may require the deposit of a plan under section 224 of the Land Transfer Act 2017.
 
-- **(6)** The District Land Registrar, on the application of the Commissioner, shall enter in the appropriate folium of the register relating to the land that is declared to be protected private land a notification thereof.
+- **(6)** On the application of the Commissioner, the Registrar-General of Land must note on the register the declaration that the land is protected private land.
 
 - **(7)** The Minister may, with the consent of the owner or lessee, as the case may be, from time to time take such steps as he or she thinks necessary or desirable for the management and preservation of any protected private land, and cause such steps to be taken as in the Minister's opinion are necessary to make it readily accessible, under proper conditions, to the public.
+
+## History
+
+- Section 76(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 76(6): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

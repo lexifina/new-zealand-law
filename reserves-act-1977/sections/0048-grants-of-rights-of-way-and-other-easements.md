@@ -24,9 +24,9 @@
 
   by the establishment and lawful exercise of the right of way or other easement.
 
-- **(4)** The District Land Registrar for the land registration district in which is situated any reserve in respect of which any right or easement has been granted under this section shall, on the application of the administering body, register the instrument granting the right or easement against any certificate of title that may have been issued for the reserve, and, if the reserve is held on registered lease or licence, any such instrument may be registered in the same way as any dealing with the lease or licence.
+- **(4)** The Registrar-General of Land must, on the application of the administering body, register the instrument granting the right or easement against any record of title that may have been issued for the reserve, and, if the reserve is held on registered lease or licence, any such instrument may be registered in the same way as any dealing with the lease or licence.
 
-- **(5)** Where no certificate of title has been issued for any reserve over which a right or easement has been granted under this section, the instrument granting the right or easement may be registered with the District Land Registrar in the same manner and with any necessary modifications as any lease or licence of Crown land may be registered under the Land Act 1948.
+- **(5)** Where no record of title has been issued for any reserve over which a right or easement has been granted under this section, the instrument granting the right or easement may be registered with the Registrar-General of Land in the same manner and with any necessary modifications as any lease or licence of Crown land may be registered under the Land Act 1948.
 
 - **(6)** Rights of way and other easements may be granted under this section to any person, including, notwithstanding any rule of law to the contrary, the administering body in which the reserve is vested, and, where the right of way or other easement is granted to the administering body, covenants and agreements in respect of any such transaction may be entered into by the administering body in the one capacity so as to bind or benefit the administering body in the other capacity as fully and effectually as if the administering body were a separate person in each capacity.
 
@@ -34,3 +34,5 @@
 
 - Section 48: replaced, on 1 July 1996, by section 6(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 48(1)﻿(c): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 48(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 48(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

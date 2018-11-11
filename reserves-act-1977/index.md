@@ -196,11 +196,11 @@
 
 - [Section 110: Removal and disposal of vehicles and boats](sections/0110-removal-and-disposal-of-vehicles-and-boats.md)
 - [Section 111: Road reserve may be dedicated as a road](sections/0111-road-reserve-may-be-dedicated-as-a-road.md)
-- [Section 112: District Land Registrar not to give effect to dealings not in conformity with trusts](sections/0112-district-land-registrar-not-to-give-effect-to-dealings-not-in-conformi.md)
+- [Section 112: Registrar-General of Land not to give effect to dealings not in conformity with trusts](sections/0112-registrar-general-of-land-not-to-give-effect-to-dealings-not-in-confor.md)
 - [Section 113: Form of leases and licences of reserves](sections/0113-form-of-leases-and-licences-of-reserves.md)
 - [Section 114: Variation of covenants, terms, and conditions in leases and licences](sections/0114-variation-of-covenants-terms-and-conditions-in-leases-and-licences.md)
 - [Section 115: Transfers, subleases, and mortgages](sections/0115-transfers-subleases-and-mortgages.md)
-- [Section 116: Certificate of title in respect of reserves](sections/0116-certificate-of-title-in-respect-of-reserves.md)
+- [Section 116: Record of title in respect of reserves](sections/0116-record-of-title-in-respect-of-reserves.md)
 - [Section 117: Commissioner may execute documents on behalf of the Crown](sections/0117-commissioner-may-execute-documents-on-behalf-of-the-crown.md)
 - [Section 118: Commissioner may act in proceedings on behalf of the Crown](sections/0118-commissioner-may-act-in-proceedings-on-behalf-of-the-crown.md)
 - [Section 119: Notices](sections/0119-notices.md)

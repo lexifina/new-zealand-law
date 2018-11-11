@@ -41,4 +41,4 @@
 - Section 74(3): amended, on 27 December 1983, by section 9(2) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 74(3A): replaced, on 1 July 1996, by section 13(4) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 74(3B): inserted, on 1 July 1996, by section 13(5) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 74(4): amended, on 20 April 2010, by section 4 of the Reserves Amendment Act 2010 (2010 No 20).
+- Section 74(4): amended, on 20 April 2010, by section 4 of the Reserves Amendment Act 2010 (2010 No 20).

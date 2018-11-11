@@ -8,7 +8,7 @@
 
     provided that no Maori land or interest in Maori land may be taken under this paragraph without the consent of the Minister of Maori Affairs:
 
-  provided also that, notwithstanding anything in subsection (2) of section 23 of the Public Works Act 1981, where any Maori land in multiple ownership is proposed to be taken under the Public Works Act 1981 for the purposes of a reserve and the title to the land is not registered under the Land Transfer Act 1952, a copy of the notice and description referred to in subsection (1) of the said section 23 shall be served on the Registrar of the Maori Land Court in accordance with Part 10 of Te Ture Whenua Maori Act 1993, and the provisions of that Part shall apply accordingly.
+  provided also that, notwithstanding anything in subsection (2) of section 23 of the Public Works Act 1981, where any Maori land in multiple ownership is proposed to be taken under the Public Works Act 1981 for the purposes of a reserve and the title to the land is not registered under the Land Transfer Act 2017, a copy of the notice and description referred to in subsection (1) of the said section 23 shall be served on the Registrar of the Maori Land Court in accordance with Part 10 of Te Ture Whenua Maori Act 1993, and the provisions of that Part shall apply accordingly.
 
 - **(2)** All land or interests in land acquired by way of purchase or gift or taken as aforesaid shall vest in the Sovereign for the purposes of this Act as a reserve or as an addition to or for the purposes of an existing reserve, as the case may require, and all land acquired by the Minister by way of lease under this section shall during the term of the lease be subject to this Act.
 
@@ -28,6 +28,7 @@
 
 ## History
 
+- Section 12(1) proviso: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 12(1) proviso: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 12(1) proviso: amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 12(1)﻿(b): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).

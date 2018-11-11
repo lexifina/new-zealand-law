@@ -17,13 +17,7 @@
 
 - **(6)** The land acquired by the Crown or by the administering body, as the case may be, by way of that exchange shall be held as a reserve under this Act or as part of an existing reserve, as the case may be, subject to the same control and management and for the same objects and purposes as those for which the land given in exchange was held.
 
-- **(7)** Where—
-
-  - **(a)** for the purpose of giving effect to any exchange under this section a memorandum of transfer affecting the whole or part of the land comprised in any reserve is presented to the District Land Registrar for registration; and
-
-  - **(b)** there is a certificate of title for the land or any part thereof under the Land Transfer Act 1952, but pursuant to section 116 no duplicate certificate of title has been issued or the duplicate certificate of title has been cancelled—
-
-  the District Land Registrar shall, on registration of the memorandum of transfer, issue and deliver to the person entitled to the custody thereof a duplicate certificate of title in respect of the land or part thereof, as the case may be, and shall note the copy in the register accordingly.
+- **(7)**
 
 - **(8)** Nothing in section 40 of the Public Works Act 1981 applies to the exchange of land under this section.
 
@@ -31,4 +25,5 @@
 
 - Section 15 heading: amended, on 19 April 2017, by section 186(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 15(2) proviso: amended, on 19 April 2017, by section 186(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 15(7): repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 15(8): inserted, on 25 November 1994, by section 2 of the Reserves Amendment Act 1994 (1994 No 110).

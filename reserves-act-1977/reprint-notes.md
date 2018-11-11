@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Resource Legislation Amendment Act 2017 (2017 No 15):
 Part 2
 
@@ -49,33 +51,33 @@ New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30
 
 Reserves Amendment Act 2008
 
-Protected Objects Amendment Act 2006 (2006 No 37): section 35
+Protected Objects Amendment Act 2006 (2006 No 37): section 35
 
-Reserves Amendment Act 2005
+Reserves Amendment Act 2005
 
-Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
+Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
-Resource Management Amendment Act 2003 (2003 No 23): section 99
+Resource Management Amendment Act 2003 (2003 No 23): section 99
 
 Local Government Act 2002 (2002 No 84): section 262
 
-Local Government (Rating) Act 2002 (2002 No 6): section 137(1)
+Local Government (Rating) Act 2002 (2002 No 6): section 137(1)
 
 Fishing Industry Board Repeal Act 2001 (2001 No 34):  section 5(3)
 
 Public Audit Act 2001 (2001 No 10): sections 52, 53
 
-Forests (West Coast Accord) Act 2000 (2000 No 45): section 22
+Forests (West Coast Accord) Act 2000 (2000 No 45): section 22
 
 Crown Pastoral Land Act 1998 (1998 No 65): section 103
 
-Local Government Amendment Act (No 3) 1996 (1996 No 83): section 16(1)
+Local Government Amendment Act (No 3) 1996 (1996 No 83): section 16(1)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
 Conservation Amendment Act (No 2) 1996 (1996 No 14): section 9
 
-Reserves Amendment Act 1996
+Reserves Amendment Act 1996
 
 Reserves Amendment Act 1994 (1994 No 110)
 

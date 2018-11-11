@@ -10,12 +10,13 @@
 
   provided that in their application to any such land or interest sections 93 to 105 shall be read subject to the terms and conditions set out in the conservation covenant.
 
-- **(4)** Notwithstanding any rule of law or equity to the contrary, every conservation covenant shall run with and bind the land which is subject to the burden of the covenant, and shall be deemed an interest in the land for the purposes of the Land Transfer Act 1952.
-  The District Land Registrar, on the application of the Commissioner in the case of an agreement to which the Minister is a party and of the local authority in the case of an agreement to which a local authority is a party, shall enter in the appropriate folium of the register relating to the land that is subject to the burden of the covenant a notification thereof.
+- **(4)** Notwithstanding any rule of law or equity to the contrary, every conservation covenant runs with and binds the land that is subject to the burden of the covenant, and is deemed to be an interest in the land for the purposes of the Land Transfer Act 2017.
 
-- **(5)** Where the burden of a covenant under this section applies to land comprising part of the land in a certificate or instrument of title, a District Land Registrar shall not enter in any register a notification of the covenant unless—
+- **(4A)** On the application of the Commissioner in the case of an agreement to which the Minister is a party, and of the local authority in the case of an agreement to which a local authority is a party, the Registrar-General of Land must note the covenant on the register.
 
-  - **(a)** the land to which the covenant relates is defined on an existing plan approved under the Land Transfer Act 1952 or a new plan approved under that Act; or
+- **(5)** Where the burden of a covenant under this section applies to land comprising part of the land in a record or instrument of title, the Registrar-General of Land shall not enter in any register a notification of the covenant unless—
+
+  - **(a)** the land to which the covenant relates is defined on an existing plan approved under the Land Transfer Act 2017 or a new plan approved under that Act; or
 
   - **(b)** the document incorporating the covenant is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the covenant is adequately described and properly defined—
 
@@ -33,4 +34,8 @@
 
 - Section 77(1): amended, on 1 January 1980, by section 22 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 77(1) proviso: replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 77(4): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 77(4A): inserted, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 77(5): replaced, on 25 November 1994, by section 5 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 77(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 77(5)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

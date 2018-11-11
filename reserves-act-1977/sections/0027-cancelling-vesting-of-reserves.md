@@ -8,7 +8,10 @@
 
 - **(4)** If the Minister is of the opinion that the vesting should be cancelled, or if within that period of 2 months the administering body does not show cause as aforesaid, the Minister may, by notice in the *Gazette*, cancel the vesting, and thereupon the reserve shall revest in the Crown subject to the trusts affecting the same and to any valid leases, rights, or easements subsisting thereover at the date of revesting.
 
-- **(5)** On the cancellation as aforesaid of any vesting, any certificate or other instrument of title issued in respect of the reserve shall, upon the written request of the Commissioner, be noted accordingly by the District Land Registrar, who may require the copy of any such instrument then in the possession or control of the former administering body to be delivered up to him or her.
-  Omission so to deliver up any such instrument shall not in any way affect the cancellation.
+- **(5)** On the cancellation of any vesting, any record of title or other instrument of title issued in respect of the reserve must, on the written request of the Commissioner, be noted accordingly by the Registrar-General of Land.
 
 - **(6)** Subsection (1) shall extend and apply with respect to reserves the control of which has been vested in the Minister of Tourism, but subject to the consent of that Minister, and any notice issued cancelling that vesting of control shall have the effect both of removing the land concerned from the control of that Minister and also of removing the land concerned from the operation and provisions of the Tourist and Health Resorts Control Act 1908.
+
+## History
+
+- Section 27(5): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
