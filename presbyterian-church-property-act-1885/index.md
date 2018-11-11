@@ -20,7 +20,7 @@
 - [Section 14: Common seal](sections/0014-common-seal.md)
 - [Section 15: Property to vest in trustees](sections/0015-property-to-vest-in-trustees.md)
 - [Section 16: Persons in whom property vested to convey same to trustees](sections/0016-persons-in-whom-property-vested-to-convey-same-to-trustees.md)
-- [Section 17: Freehold property to be transferred to trustees](sections/0017-freehold-property-to-be-transferred-to-trustees.md)
+- [Section 17: Transfer of freehold property to trustees](sections/0017-transfer-of-freehold-property-to-trustees.md)
 - [Section 18: On investment of property in trustees rights of original holders to cease](sections/0018-on-investment-of-property-in-trustees-rights-of-original-holders-to-ce.md)
 - [Section 19: Existing contracts, and rights, remedies, etc, to be exercised and enforced by trustees](sections/0019-existing-contracts-and-rights-remedies-etc-to-be-exercised-and-enforce.md)
 - [Section 20: Property held in trust for particular congregation, how administered](sections/0020-property-held-in-trust-for-particular-congregation-how-administered.md)

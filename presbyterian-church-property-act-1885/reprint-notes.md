@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Presbyterian Church Property Amendment Act 1996
 
 Presbyterian Church Property Amendment Act 1974 (1974 No 7 (P))
