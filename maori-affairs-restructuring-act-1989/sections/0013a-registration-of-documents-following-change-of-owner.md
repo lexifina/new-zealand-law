@@ -10,8 +10,9 @@
 
   shall, in the absence of proof to the contrary, be sufficient evidence that the property is vested in the Agency or General Manager.
 
-- **(2)** Except as provided in subsection (1), nothing in this Act shall derogate from the provisions of the Land Transfer Act 1952.
+- **(2)** Except as provided in subsection (1), nothing in this Act shall derogate from the provisions of the Land Transfer Act 2017.
 
 ## History
 
 - Section 13A: inserted, on 20 June 1991, by section 2 of the Maori Affairs Restructuring Amendment Act 1991 (1991 No 42).
+- Section 13A(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
