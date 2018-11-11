@@ -4,7 +4,7 @@
 
 - **(1A)** For the purposes of subsection (1), in determining whether on the cancellation of the settlement the land originally settled together with the additional land could be resettled under this Act, the registered proprietors or registered proprietor of the additional land shall be deemed to be the settlors or, as the case may require, the settlor, of the original settlement.
 
-- **(2)** In any such case, all the provisions of this Act that would have applied on the resettlement of all the land under this Act shall apply on the settlement of the additional land as part of the existing joint family home, except that for the purposes of the second proviso to paragraph (d) of subsection (2) of section 9,—
+- **(2)** In any such case, all the provisions of this Act that would have applied on the resettlement of all the land under this Act shall apply on the settlement of the additional land as part of the existing joint family home, except that for the purposes of the second proviso to paragraph (d) of subsection (2) of section 9,—
 
   - **(a)** that additional land shall be deemed to have been settled by a separate settlement:
 

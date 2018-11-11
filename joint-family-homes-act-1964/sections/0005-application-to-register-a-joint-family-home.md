@@ -10,7 +10,7 @@
 
   - **(c)** held under agreement for sale or licence to occupy under Part 1 of the Housing Act 1955; or
 
-  - **(d)** held under a licence within the meaning of Part 7A of the Land Transfer Act 1952; or
+  - **(d)** held under a licence within the meaning of subpart 6 of Part 3 of the Land Transfer Act 2017; or
 
   - **(e)** held under an agreement for sale under section 554 of the Local Government Act 1974; or
 
@@ -18,7 +18,7 @@
 
 - **(2)** The person or persons who make any such application shall produce or cause to be produced to the Registrar:
 
-  - **(a)** the certificate of title or other instrument of title in respect of all land being settled; and
+  - **(a)** the record of title or other instrument of title in respect of all land being settled; and
 
   - **(b)** the share certificates in respect of relative shares (if any).
 
@@ -39,9 +39,10 @@
 
 ## History
 
-- Section 5(1) proviso paragraph (d): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 5(1) proviso paragraph (d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(1) proviso paragraph (e): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) proviso paragraph (f): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(2)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(4): amended, on 8 November 1974, by section 3(1)﻿(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 5(4): amended, on 8 November 1974, by section 3(1)﻿(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 5(4A): inserted, on 8 November 1974, by section 3(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).

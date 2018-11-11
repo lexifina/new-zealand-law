@@ -9,7 +9,8 @@ This is a reprint of the Joint Family Homes Act 1964 that incorporates all the a
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -18,11 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 District Court Act 2016 (2016 No 49): section 261
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
-Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 

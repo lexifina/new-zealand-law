@@ -1,6 +1,6 @@
 # Section 9: Effect of registration
 
-- **(1)** Upon the signing by the Registrar, in accordance with section 7, of a memorandum in terms of paragraph (a) or paragraph (b) of that section in respect of any land, and (where that land is comprised in a lease or licence from a flat-owning company to the holder of the relative shares) a memorandum in terms of paragraph (c) of that section in respect of the relative shares,—
+- **(1)** Upon the signing by the Registrar, in accordance with section 7, of a memorandum in terms of paragraph (a) or paragraph (b) of that section in respect of any land, and (where that land is comprised in a lease or licence from a flat-owning company to the holder of the relative shares) a memorandum in terms of paragraph (c) of that section in respect of the relative shares,—
 
   - **(a)** the land to which the memorandum relates shall become settled as a joint family home under this Act and, where that land is comprised in a lease or licence from a flat-owning company to the holder of the relative shares as aforesaid, the relative shares shall be deemed to have become settled as part of the property included in the settlement for the purposes of this Act, notwithstanding any prohibition or restriction in the constitution of the company relating to the transfer or ownership of shares:
 

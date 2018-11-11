@@ -2,7 +2,7 @@
 
 - **(1)** Where the Registrar is satisfied that the application has been duly made under this Act, and (in the case of any application in respect of which the Registrar has given notice as aforesaid) when the time limited for lodging a caveat against any such application has expired and all caveats lodged under section 6 have been withdrawn or removed, and (in the case of any application to which section 5(4) applies) the surviving husband or wife is still alive, the Registrar shall cause a memorandum to be entered on the respective instruments of title in the following manner:
 
-  - **(a)** where the land being settled or any part of it is subject to the provisions of the Land Transfer Act 1952 or is a mining residence site, the Registrar shall cause to be entered and shall sign in his register, and on the duplicate grant, certificate of title, lease, licence, or other instrument of title, a memorandum to the effect that the said land or part is included in a settlement under this Act, which memorandum shall specify:
+  - **(a)** where the land being settled or any part of it is subject to the provisions of the Land Transfer Act 2017 or is a mining residence site, the Registrar shall cause to be entered and shall sign in his register a memorandum to the effect that the said land or part is included in a settlement under this Act, which memorandum shall specify:
 
     - **(i)** the husband and wife on whom the said land or part is settled; and
 
@@ -23,6 +23,7 @@
 ## History
 
 - Section 7(1): amended, on 8 November 1974, by section 4(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 7(1)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 7(1)﻿(c): amended, on 15 November 1968, by section 2(1)﻿(a) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 7(1)﻿(c): amended, on 15 November 1968, by section 2(1)﻿(b) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 7(2): inserted (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).

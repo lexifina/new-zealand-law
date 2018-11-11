@@ -8,13 +8,13 @@ In this Act, unless the context otherwise requires,—
 
 **flat** means a part of a building that is used as a separate dwelling; but does not include any right, easement, or appurtenance which is held and enjoyed with the flat
 
-**flat-owning company** means a flat-owning company within the meaning of Part 7A of the Land Transfer Act 1952
+**flat-owning company** means a flat or office owning company to which subpart 6 of Part 3 of the Land Transfer Act 2017 applies
 
 **husband and wife**, in relation to any settled property, means the husband and wife on whom the property is settled under this Act; and every reference in this Act to a husband and wife must be taken to include any 2 people (of any sex) who are married
 
 **joint family home** means any land settled as a joint family home under this Act
 
-**land** means all estates and interests, whether freehold or chattel, in real property; and includes the licensee's interest under a licence (within the meaning of Part 7A of the Land Transfer Act 1952) to occupy a flat
+**land** means all estates and interests, whether freehold or chattel, in real property; and includes the licensee's interest under a licence (within the meaning of subpart 6 of Part 3 of the Land Transfer Act 2017) to occupy a flat
 
 **mining residence site** means any residence site in respect of which there exists a licence granted under the Mining Act 1926 or under any former Mining Act; and includes—
 
@@ -24,9 +24,9 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by this Act or by regulations made under this Act
 
-**registered proprietor**, in relation to any mining residence site which is not registered under the Land Transfer Act 1952, means the person registered in the office of a Mining Registrar as the licensee or lessee of the site; and, in relation to any other land, means the person registered as proprietor of the land under the Land Transfer Act 1952, or the person entitled to the land under any instrument registered under the Deeds Registration Act 1908; and, in relation to any shares in a flat-owning company, means the person who is the registered holder of shares according to the company's share register
+**registered proprietor**, in relation to any mining residence site which is not registered under the Land Transfer Act 2017, means the person registered in the office of a Mining Registrar as the licensee or lessee of the site; and, in relation to any other land, means the registered owner under the Land Transfer Act 2017, or the person entitled to the land under any instrument registered under the Deeds Registration Act 1908; and, in relation to any shares in a flat-owning company, means the person who is the registered holder of shares according to the company's share register
 
-**Registrar**, in relation to any mining residence site which is not registered under the Land Transfer Act 1952, means the Mining Registrar in whose office the licence or lease is registered; and, in relation to any other land, means the District Land Registrar or the Registrar of Deeds for the district in which the land is situated
+**Registrar**, in relation to any mining residence site which is not registered under the Land Transfer Act 1952, means the Mining Registrar in whose office the licence or lease is registered; and, in relation to any other land, means the Registrar-General of Land or the Registrar of Deeds
 
 **relative shares**, in relation to any lease or licence granted in respect of a flat by a flat-owning company, means the shares the ownership of which, pursuant to the constitution of the company, entitles the lessee or licensee to the lease or licence
 
@@ -43,9 +43,12 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *constitution*: inserted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 *constitution*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 *flat-owning company*: replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 *flat-owning company*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 *husband and wife*: amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
-- Section 2 *land*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 *land*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 2 *registered proprietor*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 *registered proprietor*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 *Registrar*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 *relative shares*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 *share certificate*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 *share register*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

@@ -37,17 +37,13 @@
 
 - **(6)** The cancellation of any settlement under this Act shall be effected—
 
-  - **(a)** in the case of any land which is subject to the Land Transfer Act 1952, by the Registrar causing a memorial of the cancellation to be entered in the register against the appropriate title:
+  - **(a)** in the case of any land which is subject to the Land Transfer Act 2017, by the Registrar causing a memorial of the cancellation to be entered in the register against the appropriate title:
 
   - **(b)** in the case of any land which is subject to the Deeds Registration Act 1908, by the Registrar causing an entry thereof to be made under the proper head or title in the index book in the Deeds Register Office:
 
   - **(c)** in the case of a mining residence site, by the Registrar causing a memorial of the cancellation to be entered in the register against the record copy of the licence.
 
-- **(7)** In any case where the land in respect of which a settlement is cancelled comprises a lease or licence from a flat-owning company,—
-
-  - **(a)** upon the cancellation being effected in respect of the land in accordance with subsection (6), it shall be deemed to have been effected in respect of the relative shares:
-
-  - **(b)** if the Registrar is able to obtain production of the share certificate in respect of the relative shares, he shall make an appropriate entry on the share certificate to evidence the cancellation of the settlement.
+- **(7)** In any case where the land in respect of which a settlement is cancelled comprises a lease or licence from a flat owning company, upon the cancellation being effected in respect of the land in accordance with subsection (6), it is deemed to have been effected in respect of the relative shares.
 
 - **(8)** Upon the cancellation as aforesaid of a settlement as to any property, that property shall cease to be settled under this Act.
 
@@ -65,5 +61,7 @@
 - Section 10(3)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(3)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 10(6)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(7): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 10(8): inserted, on 8 November 1974, by section 6(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 10(9): inserted, on 8 November 1974, by section 6(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
