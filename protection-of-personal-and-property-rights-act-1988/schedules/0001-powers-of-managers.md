@@ -12,7 +12,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
   - **(ii)** to take proceedings to cause to be adjudicated a bankrupt or placed in liquidation any person or company indebted to the person subject to a property order, or to make any application for or in relation to a summary instalment order in respect of any such person under subpart 3 of Part 5 of the Insolvency Act 2006; and to vote and act either personally or by proxy at all meetings of creditors and in all other matters relating to the bankruptcy or liquidation or summary instalment order:
 
-  - **(iii)** in the name and on behalf of the person subject to a property order, to lodge a caveat under the Land Transfer Act 1952 or a notice of claim under section 42 of the Property (Relationships) Act 1976:
+  - **(iii)** in the name and on behalf of the person subject to a property order, to lodge a caveat under the Land Transfer Act 2017 or a notice of claim under section 42 of the Property (Relationships) Act 1976:
 
   - **(iv)** to compromise or otherwise settle any claims or demands made by or against the person subject to a property order, or by or against the manager of the estate, on such terms as the manager thinks fit and on such evidence as the manager considers sufficient; and to submit such claims or demands to arbitration; and to do all acts and things necessary to render any such compromise or arbitration effectual:
 
@@ -20,7 +20,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
   - **(vi)** to make any election arising out of or give directions with reference to the right, title, share, or interest of the person subject to the property order in or under any policy of assurance, or any pension, superannuation, benefit, benevolent, or other fund, or in any money arising from any such policy or fund:
 
-  - **(vii)** to make an application under section 122 of the Land Transfer Act 1952 to have a transmission registered where the manager believes that the person subject to a property order is entitled to any estate or interest in land by virtue of that transmission:
+  - **(vii)** to make an application under section 87 of the Land Transfer Act 2017 to have a transmission registered where the manager believes that the person subject to a property order is entitled to any estate or interest in land by virtue of that transmission:
 
 - **(b)** apply and expend in the manager's discretion, and to such extent as the manager thinks fit, any money belonging to the person subject to the property order including any money borrowed or advanced by the manager for any 1 or more of the following purposes:
 
@@ -124,9 +124,13 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 > Schedule 1 clause 1(a)﻿(ii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
+> Schedule 1 clause 1(a)﻿(iii): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+
 > Schedule 1 clause 1(a)﻿(iii): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 > Schedule 1 clause 1(a)﻿(vii): added, on 1 July 1994, by section 13 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+
+> Schedule 1 clause 1(a)﻿(vii): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 
 > Schedule 1 clause 1(b)﻿(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
