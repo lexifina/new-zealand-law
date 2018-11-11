@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Electronic Interactions Reform Act 2017 (2017 No 50):
 Part 3 subpart 4
 
+Land Transfer Act 2017 (2017 (No 30): section 250
+
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 90
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): section 12

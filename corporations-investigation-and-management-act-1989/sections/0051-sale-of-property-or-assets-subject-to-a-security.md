@@ -42,13 +42,13 @@
 
 ## History
 
-- Section 51(2): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 51(2): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(2)﻿(b)﻿(i): substituted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 51(2)﻿(b)﻿(ii): substituted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 51(4): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 51(5): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 51(6): added, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 51(4): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 51(5): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 51(6): added, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(6): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 51(6)﻿(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 51(6)﻿(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 51(7): added, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 51(7): added, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).

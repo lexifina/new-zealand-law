@@ -46,7 +46,7 @@
 
 ## History
 
-- Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *Minister*: substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) *subsidiary*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(2)﻿(b): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

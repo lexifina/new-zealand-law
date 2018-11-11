@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 34(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 34(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

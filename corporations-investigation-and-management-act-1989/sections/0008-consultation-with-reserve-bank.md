@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 8: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 8: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 8(1) *covered bond SPV*: inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 8(3): amended, on 1 May 2014, by section 90 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 8(3): amended, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
-- Section 8(3): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 8(3): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

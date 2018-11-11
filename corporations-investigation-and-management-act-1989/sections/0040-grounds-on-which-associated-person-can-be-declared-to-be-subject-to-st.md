@@ -8,4 +8,4 @@ The FMA shall not make a recommendation under section 38 in respect of an associ
 
 ## History
 
-- Section 40: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 40: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

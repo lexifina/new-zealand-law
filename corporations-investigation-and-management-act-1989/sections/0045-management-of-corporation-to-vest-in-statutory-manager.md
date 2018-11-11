@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 45(1): amended, on 26 April 1999, by section 5 of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 45(1): amended, on 26 April 1999, by section 5 of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 45(3): inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).

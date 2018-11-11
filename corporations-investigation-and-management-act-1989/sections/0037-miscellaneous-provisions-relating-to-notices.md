@@ -14,4 +14,4 @@
 
 - Section 37(1): replaced, on 16 December 2017, by section 59 of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 37(1A): inserted, on 16 December 2017, by section 59 of the Electronic Interactions Reform Act 2017 (2017 No 50).
-- Section 37(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 37(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

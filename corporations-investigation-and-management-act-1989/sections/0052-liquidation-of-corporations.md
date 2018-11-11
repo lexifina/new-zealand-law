@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 52: substituted, on 1 July 1994, by section 3 of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
+- Section 52: substituted, on 1 July 1994, by section 3 of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
 - Section 52(1)﻿(a): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

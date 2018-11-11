@@ -56,17 +56,17 @@
 
 ## History
 
-- Section 42(1)﻿(c): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 42(1)﻿(c): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 42(1)﻿(c): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 42(1)﻿(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 42(1)﻿(g): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 42(5): amended, on 26 April 1999, by section 3(1) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 42(6): amended, on 26 April 1999, by section 3(1) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 42(7): added, on 26 April 1999, by section 3(2) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 42(5): amended, on 26 April 1999, by section 3(1) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 42(6): amended, on 26 April 1999, by section 3(1) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 42(7): added, on 26 April 1999, by section 3(2) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 42(7): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 42(8): added, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 42(8): added, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 42(8): amended, on 24 November 2009, by section 13(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 42(8)﻿(b)﻿(i): amended, on 24 November 2009, by section 13(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 42(8A): inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
-- Section 42(9): added, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 42(9): added, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 42(9): amended, on 24 November 2009, by section 13(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).

@@ -13,9 +13,9 @@
 
 ## History
 
-- Section 44(3): amended, on 26 April 1999, by section 4(1) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 44(4): added, on 26 April 1999, by section 4(2) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 44(3): amended, on 26 April 1999, by section 4(1) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 44(4): added, on 26 April 1999, by section 4(2) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 44(4): amended, on 24 November 2009, by section 14 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 44(4): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 44(4): amended, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 44(4): amended, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 44(5): inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).

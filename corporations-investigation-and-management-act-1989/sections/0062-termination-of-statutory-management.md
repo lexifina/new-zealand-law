@@ -36,16 +36,16 @@
 
 ## History
 
-- Section 62(1): amended, on 26 April 1999, by section 7(a) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 62(2): substituted, on 1 July 1994, by section 8(1) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
-- Section 62(3): amended, on 1 July 1994, by section 8(2) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
-- Section 62(3)﻿(a): amended, on 26 April 1999, by section 7(b) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 62(3)﻿(b): amended, on 26 April 1999, by section 7(b) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 62(3)﻿(c): amended, on 26 April 1999, by section 7(b) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 62(4): amended, on 26 April 1999, by section 7(c) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 62(4)﻿(a): amended, on 26 April 1999, by section 7(d) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 62(4)﻿(b): substituted, on 1 July 1994, by section 8(3) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
-- Section 62(4)﻿(b): amended, on 26 April 1999, by section 7(d) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 62(5)﻿(a): amended, on 26 April 1999, by section 7(e) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 62(5)﻿(b): amended, on 26 April 1999, by section 7(f) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 62(5)﻿(c): amended, on 26 April 1999, by section 7(f) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(1): amended, on 26 April 1999, by section 7(a) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(2): substituted, on 1 July 1994, by section 8(1) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
+- Section 62(3): amended, on 1 July 1994, by section 8(2) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
+- Section 62(3)﻿(a): amended, on 26 April 1999, by section 7(b) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(3)﻿(b): amended, on 26 April 1999, by section 7(b) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(3)﻿(c): amended, on 26 April 1999, by section 7(b) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(4): amended, on 26 April 1999, by section 7(c) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(4)﻿(a): amended, on 26 April 1999, by section 7(d) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(4)﻿(b): substituted, on 1 July 1994, by section 8(3) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
+- Section 62(4)﻿(b): amended, on 26 April 1999, by section 7(d) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(5)﻿(a): amended, on 26 April 1999, by section 7(e) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(5)﻿(b): amended, on 26 April 1999, by section 7(f) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(5)﻿(c): amended, on 26 April 1999, by section 7(f) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).

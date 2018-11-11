@@ -1,6 +1,6 @@
 # Schedule: Enactments repealed
 
-*Made under s 73*
+*Made under s 73*
 
 ### Companies Special Investigations Act 1958 (1958 No 23) (RS Vol 6, p 59)
 
