@@ -10,7 +10,7 @@
 
   - **(c)** all the contracts, debts, and liabilities of the State Advances Corporation immediately before the commencement of this Act (including every guarantee and indemnity continuing to have effect, immediately before the commencement of this Act, under subsection (3) of section 2 of the State Advances Corporation Amendment Act 1970) shall become the contracts, debts, and liabilities of the Corporation.
 
-- **(3)** A District Land Registrar shall, on written application by the Corporation, register it as the proprietor of any estate or interest that is registered in his land registration district under the Land Transfer Act 1952 and is vested in the Corporation by this section.
+- **(3)** The Registrar-General of Land must, on written application by the Corporation, register it as the owner of any estate or interest that is registered under the Land Transfer Act 2017 and is vested in the Corporation by this section.
 
 - **(4)** In the financial year ending with 31 March 1975, the Corporation and the State Advances Corporation of New Zealand shall be deemed to be the same body corporate for the purposes of sections 41 and 42, so that one set of accounts and one general report may be prepared, delivered to the Minister, and laid before Parliament by the Corporation, for that financial year.
 
@@ -19,5 +19,5 @@
 - Section 49(1): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 49(2)﻿(b): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 49(2)﻿(c): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 49(3): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 49(3): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 49(4): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).

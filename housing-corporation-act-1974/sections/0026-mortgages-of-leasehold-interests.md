@@ -8,8 +8,9 @@
 
   **mortgage** includes a charge
 
-  **registered** means registered under the Land Transfer Act 1952.
+  **registered** means registered under the Land Transfer Act 2017.
 
 ## History
 
 - Section 26(2) *Corporation*: inserted, on 8 August 1991, by section 9 of the Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 26(2) *registered*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

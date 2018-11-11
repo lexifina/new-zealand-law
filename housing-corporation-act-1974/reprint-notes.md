@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Statutes Amendment Act 2018 (2018 No 27): section 59
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Housing Corporation (Social Housing Reform) Amendment Act 2016
 
 Housing Corporation (Social Housing Reform) Amendment Act 2015
