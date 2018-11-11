@@ -1,0 +1,17 @@
+# Section 9: New section 50A inserted (Restricted access to Taranaki conservation land)
+
+After section 50, insert:
+
+## 50A: Restricted access to Taranaki conservation land
+
+- **(1)** No permit holder (or employee, agent, or contractor of a permit holder) may enter Taranaki conservation land for a purpose in connection with a permit for petroleum other than as set out in sections 49 and 50 (carrying out a minimum impact activity).
+
+- **(2)** Subsection (1) applies despite anything to the contrary in this Act (including sections 1A and 53 to 80).
+
+- **(3)** However, this section does not prevent prospecting, exploration, or mining carried out below the surface of Taranaki conservation land in accordance with section 57.
+
+- **(4)** In this section, **Taranaki conservation land** means land in the onshore Taranaki region that is held or managed—
+
+  - **(a)** under the Conservation Act 1987; or
+
+  - **(b)** under an Act listed in Schedule 1 of that Act.
