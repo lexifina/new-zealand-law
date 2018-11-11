@@ -28,7 +28,7 @@
 
   **former licensee** means a person who was, but is no longer, a licensee, and includes a person who was a real estate agent, branch manager, or salesperson under the Real Estate Agents Act 1976
 
-  **land** includes all estates and interests, whether freehold or chattel, in real property, and includes any building and any part of a building, and any licence that is registrable under the Land Transfer Act 1952, and any occupation right agreement within the meaning of the Retirement Villages Act 2003; and, in relation to any transaction relating to land that also relates to any goods, chattels, or other property, also includes those goods or chattels and that other property
+  **land** includes all estates and interests, whether freehold or chattel, in real property, and includes any building and any part of a building, and any licence that is registrable under the Land Transfer Act 2017, and any occupation right agreement within the meaning of the Retirement Villages Act 2003; and, in relation to any transaction relating to land that also relates to any goods, chattels, or other property, also includes those goods or chattels and that other property
 
   **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
@@ -80,10 +80,16 @@
 
   - **(b)** the grant, sale, purchase, or other disposal or acquisition of a leasehold estate or interest in land (other than a tenancy to which the Residential Tenancies Act 1986 applies):
 
-  - **(c)** the grant, sale, purchase, or other disposal or acquisition of a licence that is registrable under the Land Transfer Act 1952:
+  - **(c)** the grant, sale, purchase, or other disposal or acquisition of a licence that is registrable under the Land Transfer Act 2017:
 
   - **(d)** the grant, sale, purchase, or other disposal or acquisition of an occupation right agreement within the meaning of the Retirement Villages Act 2003:
 
   - **(e)** the sale, purchase, or other disposal or acquisition of any business (either with or without any interest in land).
 
-- **(2)** To avoid doubt, the sale, purchase, or other disposal or acquisition of shares comes within the definition of transaction in subsection (1) if, and only if, the shares entitle the holder to a licence that is registrable under Part 7A of the Land Transfer Act 1952.
+- **(2)** To avoid doubt, the sale, purchase, or other disposal or acquisition of shares comes within the definition of transaction in subsection (1) if, and only if, the shares entitle the holder to a licence that is registrable under subpart 6 of Part 3 of the Land Transfer Act 2017.
+
+## History
+
+- Section 4(1) *land*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(1) *transaction* paragraph (c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
