@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): New Zealand Railways Staff Welfare Society Dissolution Act 1999 brought into force, on 1 July 1999, by the New Zealand Railways Staff Welfare Society Dissolution Act Commencement Order 1999 (SR 1999/136).
+- Section 1(2): New Zealand Railways Staff Welfare Society Dissolution Act 1999 brought into force, on 1 July 1999, by clause 2 of the New Zealand Railways Staff Welfare Society Dissolution Act Commencement Order 1999 (SR 1999/136).
