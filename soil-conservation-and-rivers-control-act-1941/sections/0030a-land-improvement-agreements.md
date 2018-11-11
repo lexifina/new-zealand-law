@@ -7,7 +7,6 @@
 - **(3)** Where the owner or occupier of any land has entered into a land improvement agreement, that agreement may be registered against the title of that owner or occupier to the whole or any part of the land to which the agreement relates.
   Registration of a land improvement agreement may be effected by depositing with the Registrar a duplicate of the agreement, certified under the hand of the authorised officer specified in subsection (14), together with an application for the registration of the agreement, which application shall be signed by the authorised officer and shall specify the land against which it is desired to register the agreement, and shall certify that the agreement is one that may be registered against the land under this section.
   On receipt of the duplicate agreement and application as aforesaid, and on payment of a fee of 50c, the Registrar shall enter a memorial of the agreement upon the register against the title to the land of the owner or occupier who is a party to the agreement specified in the application.
-  In any such case it shall not be necessary for the Registrar to record the like memorial on the duplicate certificate of title or lease.
   The memorial may sufficiently describe the agreement as a land improvement agreement under the Soil Conservation and Rivers Control Act 1941.
 
 - **(4)** Any land improvement agreement which varies or is in substitution for an earlier land improvement agreement (whether that agreement is registered or not) may be registered under this section.
@@ -46,14 +45,16 @@
 
   - **(c)** **lease** means a registered lease and any lease or licence, registered or unregistered, from the Crown, including a registered or unregistered licence from the Crown to occupy any land pending the completion of the purchase of that land under a system of deferred payment:
 
-  - **(d)** **Registrar**, in relation to any land (including the land comprised in a mining privilege that is registered under the Land Transfer Act 1952), means the District Land Registrar or the Registrar of Deeds, as the case may require, for the land registration district within which the land is situated; and, in relation to any land comprised in a mining privilege that is not registered under the Land Transfer Act 1952, or in relation to a coal mining lease or coal mining right under the Coal Mines Act 1925 that is recorded in the office of a Mining Registrar, means the Mining Registrar in whose office the mining privilege or lease or right is registered or recorded.
+  - **(d)** **Registrar**, in relation to any land (including the land comprised in a mining privilege that is registered under the Land Transfer Act 2017), means the Registrar-General of Land or the Registrar of Deeds, as the case may require; and, in relation to any land comprised in a mining privilege that is not registered under the Land Transfer Act 2017, or in relation to a coal mining lease or coal mining right under the Coal Mines Act 1925 that is recorded in the office of a Mining Registrar, means the Mining Registrar in whose office the mining privilege or lease or right is registered or recorded.
 
 ## History
 
 - Section 30A: inserted, on 21 October 1959, by section 10 of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 - Section 30A(1): amended, on 1 April 1988, by section 15 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 30A(2): amended, on 1 April 1988, by section 15 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30A(3): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 30A(5): replaced, on 23 November 1982, by section 2 of the Soil Conservation and Rivers Control Amendment Act 1982 (1982 No 100).
 - Section 30A(6): amended, on 1 April 1988, by section 15 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 30A(13): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 30A(14)﻿(b): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 30A(14)﻿(d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

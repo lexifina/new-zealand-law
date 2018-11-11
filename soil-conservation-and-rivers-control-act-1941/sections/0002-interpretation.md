@@ -64,8 +64,8 @@
 - Section 2(1) *constituent district* paragraph (c): repealed, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 2(1) *constituent district* paragraph (d): inserted, on 26 October 1967, by section 3(2) of the Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
 - Section 2(1) *Council*: repealed, on 1 April 1984, by section 3(2) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Section 2(1) *defence against water*: replaced, on 21 October 1959, by section 2(1) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Section 2(1) *local governing authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *defence against water*: replaced, on 21 October 1959, by section 2(1) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 2(1) *local governing authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *Minister*: replaced, on 1 April 1988, by section 2(3) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 2(1) *Secretary*: inserted, on 19 November 1948, by section 2(1)﻿(b) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
 - Section 2(1) *territorial authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

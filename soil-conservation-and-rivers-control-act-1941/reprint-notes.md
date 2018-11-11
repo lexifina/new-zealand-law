@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 District Court Act 2016 (2016 No 49): section 261
 
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
