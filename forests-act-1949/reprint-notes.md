@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): section 250
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Forests Amendment Act 2015
@@ -48,8 +50,6 @@ Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 Forests Amendment Act 2004
 
 Biosecurity Amendment Act 2003 (2003 No 38): section 28
-
-Cadastral Survey Act 2002 (2002 No 12): section 68(1)
 
 Ministry of Agriculture and Forestry (Restructuring) Act 1998 (1998 No 106): section 9(1), (2)
 

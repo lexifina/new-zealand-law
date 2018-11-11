@@ -161,7 +161,7 @@
 - [Section 67H: Secretary's power to require amendments to plans](sections/0067h-secretary-s-power-to-require-amendments-to-plans.md)
 - [Section 67I: Other provisions relating to review and amendment of sustainable forest management plans](sections/0067i-other-provisions-relating-to-review-and-amendment-of-sustainable-fores.md)
 - [Section 67J: Matters to be incorporated in sustainable forest management plans](sections/0067j-matters-to-be-incorporated-in-sustainable-forest-management-plans.md)
-- [Section 67K: Sustainable forest management plan to be recorded against certificate of title](sections/0067k-sustainable-forest-management-plan-to-be-recorded-against-certificate.md)
+- [Section 67K: Sustainable forest management plan to be recorded against record of title](sections/0067k-sustainable-forest-management-plan-to-be-recorded-against-record-of-ti.md)
 - [Section 67L: Plan not to constitute subdivision](sections/0067l-plan-not-to-constitute-subdivision.md)
 
 *Miscellaneous provisions*

@@ -8,7 +8,7 @@
 
 - **(4)** All expenses incurred by the Minister under this section may be paid out of moneys appropriated by Parliament for the purpose, and all fees and other moneys received by him in respect of services rendered by him while acting as agent under this section shall be paid into a Crown Bank Account.
 
-- **(5)** Notwithstanding anything contained in Te Ture Whenua Maori Act 1993, the provisions of this section shall apply to Maori land as defined by that Act, and the assembled owners of any such land may pass, in the manner prescribed by Part 9 of that Act, a resolution appointing the Minister or Crown Forestry Management Limited as their agent.
+- **(5)** Notwithstanding anything contained in Te Ture Whenua Maori Act 1993, the provisions of this section shall apply to Maori land as defined by that Act, and the assembled owners of any such land may pass, in the manner prescribed by Part 9 of that Act, a resolution appointing the Minister or Crown Forestry Management Limited as their agent.
 
 - **(6)** Where the Minister is appointed under this section to act as agent for any purpose in connection with any land, forest, timber, or other forest produce—
 

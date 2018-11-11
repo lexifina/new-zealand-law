@@ -1,6 +1,6 @@
 # Section 67ZE: The Crown may register charges with respect to land subject to forest sink covenants in certain circumstances
 
-- **(1)** The Minister may register a charge under the Statutory Land Charges Registration Act 1928 against land subject to a forest sink covenant if—
+- **(1)** The Minister may register a charge under subpart 5 of Part 3 of the Land Transfer Act 2017 against land subject to a forest sink covenant if—
 
   - **(a)** liabilities are owed to the Crown by an owner of a landholding arising from the emission of greenhouse gases in relation to the forest sink on that land:
 
@@ -22,7 +22,7 @@
 
 - **(3)** If the owner of a landholding pays the statutory debt (including any deemed increase) or the Crown releases the owner of the landholding from the obligation to pay the debt, the Minister must release the relevant charge on the land (if any).
 
-- **(4)** For the purposes of this section, a charge that is registered by the Minister under the Statutory Land Charges Registration Act 1928 against land subject to a forest sink covenant—
+- **(4)** For the purposes of this section, a charge that is registered by the Minister under subpart 5 of Part 3 of the Land Transfer Act 2017 against land subject to a forest sink covenant—
 
   - **(a)** has priority over any subsequently registered mortgages, charges, and encumbrances with respect to that land; but
 
@@ -31,3 +31,5 @@
 ## History
 
 - Section 67ZE: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67ZE(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZE(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

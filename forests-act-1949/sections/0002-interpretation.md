@@ -30,7 +30,7 @@
 
   - **(a)** the chief executive of the Ministry:
 
-  - **(b)** any person appointed as a forestry officer under section 11
+  - **(b)** any person appointed as a forestry officer under section 11
 
   **forestry sector** means all matters and activities concerned with or affecting the production and use of goods from or on all forest land that is devoted primarily to commercial production; and shall include protection from disease and fire of all forests, the protective effects of forests, the harvesting and processing of trees and other forest plants, and other matters associated with commercial forestry production
 
