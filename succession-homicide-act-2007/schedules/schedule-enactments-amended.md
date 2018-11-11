@@ -18,8 +18,6 @@ Section 47(1): insert after paragraph (e):
 
 - **(ea)** under the Succession (Homicide) Act 2007:
 
-.
-
 Section 47: add:
 
 - **(5)** Subsection (4) does not apply to protect an administrator who, at the time of making a distribution, had reason to suspect that the death of the deceased was a homicide and the person to whom the distribution was made was a killer of the deceased.
