@@ -214,6 +214,8 @@
 
   **offshore** means anywhere that is the seaward side of the mean high-water mark
 
+  **onshore Taranaki region** means the Taranaki Region as constituted by clause 4 of the Local Government (Taranaki Region) Reorganisation Order 1989, but excludes any part of that region that is offshore
+
   **owner** means—
 
   - **(a)** in relation to Crown land, the appropriate Minister within the meaning of subsection (2); and
@@ -410,6 +412,7 @@
 - Section 2(1) *occupier* paragraph (a): amended, on 21 August 2003, by section 3 of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 2(1) *occupier* paragraph (b): amended, on 24 May 2013, by section 9(10) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *offshore*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *onshore Taranaki region*: inserted, on 13 November 2018, by section 4 of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
 - Section 2(1) *owner* paragraph (b): amended, on 28 September 1993, by section 2(2)﻿(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *participating interest*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *permit holder*: replaced, on 24 May 2013, by section 9(11) of the Crown Minerals Amendment Act 2013 (2013 No 14).

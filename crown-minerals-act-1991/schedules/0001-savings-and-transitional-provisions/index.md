@@ -38,6 +38,28 @@
 
 - [Clause 21: Existing reservations of land](0021-existing-reservations-of-land.md)
 
+### Part 2: Provisions relating to Crown Minerals (Petroleum) Amendment Act 2018
+
+> Schedule 1 Part 2: inserted, on 13 November 2018, by section 10 of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
+
+- [Clause 22: Interpretation](0022-interpretation.md)
+
+#### Subpart 1: Existing permits, subsequent permits, and existing applications for permits for petroleum
+
+- [Clause 23: Existing permits unaffected](0023-existing-permits-unaffected.md)
+- [Clause 24: Applications for subsequent permits unaffected](0024-applications-for-subsequent-permits-unaffected.md)
+- [Clause 25: Subsequent permits unaffected](0025-subsequent-permits-unaffected.md)
+- [Clause 26: Existing applications for permits for petroleum determined in accordance with Act as amended](0026-existing-applications-for-permits-for-petroleum-determined-in-accordan.md)
+
+#### Subpart 2: Other matters unaffected
+
+- [Clause 27: Existing privileges unaffected](0027-existing-privileges-unaffected.md)
+- [Clause 28: Specified proceedings unaffected](0028-specified-proceedings-unaffected.md)
+
+#### Subpart 3: Changes to minerals programme
+
+- [Clause 29: Changes to minerals programme](0029-changes-to-minerals-programme.md)
+
 ## History
 
 - Schedule 1: replaced, on 24 May 2013, by section 60 of the Crown Minerals Amendment Act 2013 (2013 No 14).

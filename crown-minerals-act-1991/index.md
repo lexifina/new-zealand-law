@@ -141,6 +141,7 @@
 
 - [Section 49: Entry on land for minimum impact activity](sections/0049-entry-on-land-for-minimum-impact-activity.md)
 - [Section 50: Entry on special classes of land for minimum impact activity](sections/0050-entry-on-special-classes-of-land-for-minimum-impact-activity.md)
+- [Section 50A: Restricted access to Taranaki conservation land](sections/0050a-restricted-access-to-taranaki-conservation-land.md)
 - [Section 51: Entry on Maori land for minimum impact activity](sections/0051-entry-on-maori-land-for-minimum-impact-activity.md)
 - [Section 52: Permit holder may obtain order](sections/0052-permit-holder-may-obtain-order.md)
 

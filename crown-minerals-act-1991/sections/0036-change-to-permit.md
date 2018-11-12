@@ -18,6 +18,8 @@
 
   - **(d)** extend the duration of the permit.
 
+- **(2A)** However, the land to which a permit for petroleum relates cannot be extended to include any land outside the onshore Taranaki region.
+
 - **(3)** An application under subsection (1)﻿(b) to extend the duration of an exploration permit for petroleum may only be made as provided by section 35A.
 
 - **(4)** An application under subsection (1)﻿(b) to extend the duration of a mining permit in accordance with this section, or to extend the duration of an exploration permit under section 35A, must be received by the Minister not later than 6 months before the expiry of the permit.
@@ -64,6 +66,7 @@
 
 - Section 36(1): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(2): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(2A): inserted, on 13 November 2018, by section 8 of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
 - Section 36(3): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4A): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).

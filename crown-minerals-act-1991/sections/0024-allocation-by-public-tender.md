@@ -24,6 +24,16 @@
 
 - **(5)** The Minister may decline to grant any permit pursuant to a tender.
 
+- **(5A)** The following provisions apply to offers of permits for petroleum under subsection (1):
+
+  - **(a)** an offer may be made in respect of any land in the onshore Taranaki region only:
+
+  - **(b)** the Minister must not accept a tender for a permit for petroleum in respect of any land outside the onshore Taranaki region:
+
+  - **(c)** a person may submit a tender for a permit for petroleum only in accordance with an offer (if any) made in accordance with this section:
+
+  - **(d)** this subsection applies despite anything to the contrary in this Act (including section 1A).
+
 - **(6)** A permit granted pursuant to a tender shall be subject to the relevant conditions specified in the notice, unless otherwise agreed with the applicant.
 
 ## History
@@ -32,3 +42,4 @@
 - Section 24(2)﻿(ca): inserted, on 24 May 2013, by section 20A(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(2)﻿(cb): inserted, on 24 May 2013, by section 20A(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(4A): inserted, on 24 May 2013, by section 20A(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 24(5A): inserted, on 13 November 2018, by section 6 of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
