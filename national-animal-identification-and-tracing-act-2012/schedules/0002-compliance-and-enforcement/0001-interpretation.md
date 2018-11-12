@@ -6,7 +6,7 @@
 
   **access information** includes codes, passwords, and encryption keys, and any related information that enables access to a computer system or any other data storage device
 
-  **call associated data** has the meaning given in section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013
+  **call associated data** has the meaning given in section 3 of the Telecommunications (Interception Capability and Security) Act 2013
 
   **computer system**—
 
@@ -34,7 +34,7 @@
 
   **law enforcement agency** means the Ministry or the NAIT organisation
 
-  **network operator** has the meaning given in section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013
+  **network operator** has the meaning given in section 3 of the Telecommunications (Interception Capability and Security) Act 2013
 
   **Registrar** and **Deputy Registrar** mean the Registrar and Deputy Registrar of the District Court
 
@@ -58,6 +58,8 @@
 
 ## History
 
+- Schedule 2 clause 1(1) *call associated data*: amended, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Schedule 2 clause 1(1) *call associated data*: amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Schedule 2 clause 1(1) *network operator*: amended, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Schedule 2 clause 1(1) *network operator*: amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
 - Schedule 2 clause 1(1) *search power*: replaced, on 23 August 2018, by section 8(1) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
