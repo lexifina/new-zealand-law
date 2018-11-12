@@ -28,7 +28,7 @@ In this subpart, unless the context otherwise requires,—
 
     - **(F)** billing information and records:
 
-    - **(G)** call associated data (within the meaning of section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013):
+    - **(G)** call associated data (within the meaning of section 3 of the Telecommunications (Interception Capability and Security) Act 2013):
 
     - **(H)** device-related information:
 
@@ -78,6 +78,12 @@ In this subpart, unless the context otherwise requires,—
 
 **financial service provider** has the meaning given to it by section 4 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-**telecommunication** has the meaning given to it by section 5 of the Telecommunications Act 2001
+**telecommunication** has the meaning given to it by section 3 of the Telecommunications (Interception Capability and Security) Act 2013
 
-**telecommunications network operator** means a network operator as defined in section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013.
+**telecommunications network operator** means a network operator as defined in section 3 of the Telecommunications (Interception Capability and Security) Act 2013.
+
+## History
+
+- Section 144 *business records* paragraph (a)﻿(i)﻿(G): amended, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 144 *telecommunication*: replaced, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 144 *telecommunications network operator*: amended, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

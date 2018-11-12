@@ -36,7 +36,7 @@
 
 - **(6)** Despite subsection (5), any information obtained by the Government Communications Security Bureau in carrying out information assurance and cybersecurity activities under section 11 may—
 
-  - **(a)** be used for any other purpose authorised by an authorisation under Part 4:
+  - **(a)** be used for any other purpose authorised by an authorisation under Part 4:
 
   - **(b)** if publicly available, be used for any other purpose relevant to its functions.
 
