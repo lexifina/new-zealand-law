@@ -1,6 +1,6 @@
 # Section 321: New section 25C inserted (Online publication of information about procedures, time frames, and progress of decisions)
 
-After section 25C, insert:
+After section 25B, insert:
 
 ## 25C: Online publication of information about procedures, time frames, and progress of decisions
 
