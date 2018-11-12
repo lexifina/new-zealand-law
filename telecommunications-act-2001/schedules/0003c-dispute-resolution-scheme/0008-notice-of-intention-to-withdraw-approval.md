@@ -26,7 +26,7 @@
 
     - **(i)** a report of a review as required by clause 14:
 
-    - **(ii)** any further information requested by the Minister under clause 15:
+    - **(ii)** any further information requested by the Minister under clause 15:
 
   - **(f)** the provider has not notified the Minister before changing the rules of the scheme as required by clause 7:
 

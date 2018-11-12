@@ -1,6 +1,6 @@
 # Clause 11: Final report of recommendation of Commission
 
-- **(1)** The Commission must make reasonable efforts to do the following things not later than 60 working days after the date of giving public notice under clause 8(4):
+- **(1)** The Commission must do the following things not later than 120 working days after the date of giving public notice under clause 8(4):
 
   - **(a)** prepare a final report regarding the proposed omission and addition:
 
@@ -28,6 +28,10 @@
 
 - **(4)** The Commission may, if it thinks fit, identify any recommendations included in the final report that it considers to be sufficiently related to each other that they ought to be considered together by the Minister.
 
+- **(5)** A failure by the Commission to comply with subclause (1) does not invalidate a final report prepared by the Commission.
+
 ## History
 
+- Schedule 3 clause 11(1): amended, on 13 November 2018, by section 15(12) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Schedule 3 clause 11(4): added, on 22 December 2006, by section 58 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 3 clause 11(5): inserted, on 13 November 2018, by section 15(13) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

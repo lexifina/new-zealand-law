@@ -1,7 +1,7 @@
 # Section 69ZE: Publication of Commission's information disclosure requirements
 
-The Commission must give public notice of requirements made under this Part.
+*[repealed]*
 
 ## History
 
-- Section 69ZE: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69ZE: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

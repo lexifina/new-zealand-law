@@ -26,8 +26,9 @@
 
   - **(d)** procedures for, or restrictions on, assignment of the service.
 
-- **(3)** The Commission must identify which of the terms (if any) specified in a standard terms determination are allowed to be varied, on an application made under section 30V by a party to that determination, under a residual terms determination.
+- **(3)**
 
 ## History
 
 - Section 30O: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 30O(3): repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

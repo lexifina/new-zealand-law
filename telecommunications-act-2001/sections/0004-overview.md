@@ -18,7 +18,7 @@ In this Act,—
 
 - **(ea)** provisions concerning the structural separation of Telecom are set out in Part 2A; and
 
-- **(eb)** provisions about the preparation and disclosure of information are set out in Part 2B; and
+- **(eb)**
 
 - **(f)** provisions about the supply of certain telecommunications services under TSO instruments, the enforcement of those instruments, and contributions payable by certain telecommunications service providers to the suppliers of those telecommunications services are set out in Part 3; and
 
@@ -45,7 +45,7 @@ In this Act,—
 - Section 4(c)﻿(ii): amended, on 22 December 2006, by section 4(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 4(e): amended, on 22 December 2006, by section 4(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 4(ea): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 61 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 4(eb): inserted, on 22 December 2006, by section 4(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(eb): repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 4(gaaa): inserted, on 9 June 2017, by section 4 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 - Section 4(gaab): inserted, on 3 May 2017, by section 4 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 - Section 4(gaa): inserted, on 1 July 2011, by section 88 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

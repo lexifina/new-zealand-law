@@ -1,7 +1,7 @@
 # Section 69Z: Parameters of Part
 
-The Commission's requirements under this Part must be reasonable, having regard to the purpose of this Part, the confidentiality of the information in question, and the time required to prepare the information.
+*[repealed]*
 
 ## History
 
-- Section 69Z: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69Z: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

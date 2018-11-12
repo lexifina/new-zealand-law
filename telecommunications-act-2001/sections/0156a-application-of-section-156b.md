@@ -22,9 +22,9 @@
 
   - **(fb)** fails, without reasonable excuse, to comply with a notice under section 69H:
 
-  - **(g)** fails, without reasonable excuse, to comply with an information disclosure requirement made under section 69ZC(4), 69ZF(2), or 156AU:
+  - **(g)** fails, without reasonable excuse, to comply with an information disclosure requirement made under section 156AU:
 
-  - **(h)** knowingly provides false or misleading information or documents under Part 2B:
+  - **(h)**
 
   - **(i)** fails, without reasonable excuse, to provide to the Commission, not later than the time specified by it, the information or documents referred to in section 81(2):
 
@@ -56,7 +56,13 @@
 
   - **(ma)** fails, without reasonable excuse, to comply with section 156AK:
 
-  - **(n)** fails, without reasonable excuse, to comply with any regulations made under section 157(ch) in relation to emergency call services.
+  - **(n)** fails, without reasonable excuse, to comply with any regulations made under section 157(ch) in relation to emergency call services:
+
+  - **(o)** fails, without reasonable excuse, to comply with a Commission RSQ code:
+
+  - **(p)** fails, without reasonable excuse, to comply with the Commission 111 contact code:
+
+  - **(q)** fails, without reasonable excuse, to comply with the copper withdrawal code.
 
 - **(2)** Section 156B also applies as provided in—
 
@@ -69,7 +75,9 @@
 - Section 156A: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 156A(1)﻿(fa): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 64(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156A(1)﻿(fb): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 64(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)﻿(g): amended, on 13 November 2018, by section 39(10) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 156A(1)﻿(g): amended, on 1 July 2011, by section 82(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)﻿(h): repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 156A(1)﻿(i): substituted, on 1 July 2011, by section 24(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156A(1)﻿(ia): inserted, on 1 July 2011, by section 24(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156A(1)﻿(ib): inserted, on 1 July 2011, by section 24(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
@@ -82,4 +90,7 @@
 - Section 156A(1)﻿(lc): inserted, on 1 July 2011, by section 24(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156A(1)﻿(ld): inserted, on 1 July 2011, by section 24(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156A(1)﻿(ma): amended, on 1 July 2011, by section 82(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156A(1)﻿(o): inserted, on 13 November 2018, by section 28 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 156A(1)﻿(p): inserted, on 13 November 2018, by section 28 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 156A(1)﻿(q): inserted, on 13 November 2018, by section 28 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 156A(2): added, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 64(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

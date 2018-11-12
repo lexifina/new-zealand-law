@@ -52,7 +52,7 @@
 
     - **(ii)** 1 January 2026 for the UFB 2 part of the relevant network
 
-  **UFB 1** has the same meaning as in paragraph (a) of the definition of UFB initiative in section 156AB.
+  **UFB 1** has the same meaning as in paragraph (a) of the definition of UFB initiative.
 
 ## History
 
@@ -61,3 +61,4 @@
 - Section 156AD(2)﻿(c)﻿(ii): amended, on 3 May 2017, by section 15(1) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 - Section 156AD(2)﻿(c)﻿(iii): amended, on 3 May 2017, by section 15(1) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 - Section 156AD(6): inserted, on 3 May 2017, by section 15(2) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 156AD(6) *UFB 1*: amended, on 13 November 2018, by section 39(9) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

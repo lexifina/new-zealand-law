@@ -1,17 +1,7 @@
 # Section 30ZD: Matters to be included in residual terms determination
 
-A residual terms determination must include—
-
-- **(a)** the terms on which the service must be supplied; and
-
-- **(b)** the reasons for the determination; and
-
-- **(c)** the terms and conditions (if any) on which the determination is made; and
-
-- **(d)** the actions (if any) that a party to the determination must take or refrain from taking; and
-
-- **(e)** the expiry date of the determination.
+*[repealed]*
 
 ## History
 
-- Section 30ZD: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 30ZD: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

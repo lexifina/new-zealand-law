@@ -52,16 +52,6 @@ In this Part, unless the context otherwise requires,—
 
 **UFB 2** has the same meaning as in paragraph (b)﻿(i) of the definition of UFB initiative
 
-**UFB initiative**—
-
-- **(a)** means the competitive tender programme, known as the Ultra-fast Broadband Initiative, to develop fibre-to-the-premises broadband networks connecting 75% of New Zealand households, with the support of $1.5 billion of Crown investment funding; and
-
-- **(b)** includes—
-
-  - **(i)** the extension to that programme known as UFB 2, to develop fibre-to-the-premises networks connecting at least 80% of New Zealand households; and
-
-  - **(ii)** any other extension to that programme
-
 **UFB partner** means a successful tenderer in the UFB initiative
 
 **undertaking** means an undertaking under this Part.
@@ -72,4 +62,4 @@ In this Part, unless the context otherwise requires,—
 - Section 156AB *relevant service* paragraph (b): amended, on 3 May 2017, by section 14(1) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 - Section 156AB *relevant service* paragraph (c): inserted, on 3 May 2017, by section 14(2) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 - Section 156AB *UFB 2*: inserted, on 3 May 2017, by section 14(3) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
-- Section 156AB *UFB initiative*: replaced, on 3 May 2017, by section 14(3) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 156AB *UFB initiative*: repealed, on 13 November 2018, by section 39(8) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

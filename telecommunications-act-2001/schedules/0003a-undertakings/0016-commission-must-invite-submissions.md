@@ -10,4 +10,8 @@
 
 - **(2)** The closing date for submissions must not be earlier than 10 working days after the date on which public notice is given under subclause (1)﻿(a).
 
-- **(3)** Before determining the application, the Commission must give the access provider who made the application a reasonable opportunity to amend it in light of any submissions received by the Commission under this clause.
+- **(3)**
+
+## History
+
+- Schedule 3A clause 16(3): repealed, on 13 November 2018, by section 16(3) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

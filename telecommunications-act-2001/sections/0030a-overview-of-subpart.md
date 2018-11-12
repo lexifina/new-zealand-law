@@ -10,12 +10,13 @@
 
   - **(c)** specifies how a standard terms determination is to apply (section 30S):
 
-  - **(d)** clarifies the interface between a determination made under section 27 and a standard terms determination (section 30T):
+  - **(d)** clarifies the interface between a determination made under section 27 and a standard terms determination (section 30T).
 
-  - **(e)** provides a mechanism that allows parties to a standard terms determination to apply for a residual terms determination if they wish to adjust, as between themselves, the application of terms specified in the standard terms determination (sections 30U to 30ZD).
+  - **(e)**
 
 - **(3)** This section is intended only as a guide to the general scheme and effect of this subpart.
 
 ## History
 
 - Section 30A: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 30A(2)﻿(e): repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

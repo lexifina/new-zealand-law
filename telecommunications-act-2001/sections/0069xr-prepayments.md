@@ -2,11 +2,11 @@
 
 - **(1)** For the purposes of the Income Tax Act 2007,—
 
-  - **(a)** for the vesting year, the relevant Telecom company is treated as having an unexpired amount of expenditure under section EA 3 of that Act (the **unexpired portion**) for expenditure connected with the designated assets and liabilities, calculated by applying section EA 3(4) to (7) of that Act as if the day before the appointed day were the end of an income year:
+  - **(a)** for the vesting year, the relevant Telecom company is treated as having an unexpired amount of expenditure under section EA 3 of that Act (the **unexpired portion**) for expenditure connected with the designated assets and liabilities, calculated by applying section EA 3(4) to (7) of that Act as if the day before the appointed day were the end of an income year:
 
   - **(b)** the relevant Telecom company has, for the vesting year, income under section CH 2 of that Act for the unexpired portion described in paragraph (a):
 
-  - **(c)** for an income year starting after the appointed day, the relevant Telecom company is not allowed a deduction for the unexpired portion under section DB 50 of that Act, and no part of the unexpired portion is income under section CH 2 of that Act:
+  - **(c)** for an income year starting after the appointed day, the relevant Telecom company is not allowed a deduction for the unexpired portion under section DB 50 of that Act, and no part of the unexpired portion is income under section CH 2 of that Act:
 
   - **(d)** the relevant Chorus company has, for the vesting year, a deduction for the unexpired portion described in paragraph (a) under section DB 50 of that Act:
 

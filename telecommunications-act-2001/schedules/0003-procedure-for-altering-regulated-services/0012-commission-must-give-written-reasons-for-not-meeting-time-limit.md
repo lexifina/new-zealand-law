@@ -1,3 +1,7 @@
 # Clause 12: Commission must give written reasons for not meeting time limit
 
-If, despite making reasonable efforts, the Commission is unable to do all of the things set out in clause 11(1) within the time limit specified in that subclause, the Commission must give to the Minister written reasons for not meeting that time limit.
+*[repealed]*
+
+## History
+
+- Schedule 3 clause 12: repealed, on 13 November 2018, by section 15(14) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

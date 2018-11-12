@@ -1,12 +1,12 @@
 # Section 69H: Commission's monitoring, investigation, and enforcement powers
 
-- **(1)** The Commission may, by notice in writing, require Telecom and Chorus to prepare and disclose information consisting of, or about, the following:
+- **(1)** The Commission may, by notice in writing, require Spark and Chorus to prepare and disclose information consisting of, or about, the following:
 
   - **(a)** the terms, execution, or performance of a sharing arrangement:
 
   - **(b)** any report, agreement, or other information relating to the sharing arrangement that the Commission considers necessary for the purpose of monitoring compliance with this subpart.
 
-- **(2)** Telecom and Chorus must prepare and disclose the information required within the period specified in the notice.
+- **(2)** Spark and Chorus must prepare and disclose the information required within the period specified in the notice.
 
 - **(3)** A notice under this section may require either or both of the following:
 
@@ -23,3 +23,5 @@
 ## History
 
 - Section 69H: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69H(1): amended, on 13 November 2018, by section 37(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 69H(2): amended, on 13 November 2018, by section 37(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

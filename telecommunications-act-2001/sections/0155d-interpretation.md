@@ -74,8 +74,6 @@
 
   **property** means real property in respect of which more than 1 person has a legal right
 
-  **UFB initiative** has the same meaning as in section 156AB
-
   **unit owner** includes a person who is a shareholder in a flat or office owning company (within the meaning of Part 7A of the Land Transfer Act 1952) and who has a licence to occupy or use a specified residential flat or office forming part of a building under a licence from the company
 
   **unit title development** has the same meaning as in section 5(1) of the Unit Titles Act 2010.
@@ -85,3 +83,4 @@
 ## History
 
 - Section 155D: replaced, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155D(1) *UFB initiative*: repealed, on 13 November 2018, by section 39(7) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

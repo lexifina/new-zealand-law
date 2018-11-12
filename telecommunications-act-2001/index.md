@@ -28,11 +28,12 @@
 - [Section 9: Appointment of Telecommunications Commissioner](sections/0009-appointment-of-telecommunications-commissioner.md)
 - [Section 9A: Functions of Commission in relation to sector monitoring and information dissemination](sections/0009a-functions-of-commission-in-relation-to-sector-monitoring-and-informati.md)
 - [Section 10: Performance of Commission's functions](sections/0010-performance-of-commission-s-functions.md)
+- [Section 10A: Power to require supply of information to support functions of monitoring and reporting on retail service quality](sections/0010a-power-to-require-supply-of-information-to-support-functions-of-monitor.md)
 
 *Levy*
 
 - [Section 11: Levy](sections/0011-levy.md)
-- [Section 12: Levy for first financial year or part financial year](sections/0012-levy-for-first-financial-year-or-part-financial-year.md)
+- [Section 12: Levy for appropriation period beginning 1 July 2018](sections/0012-levy-for-appropriation-period-beginning-1-july-2018.md)
 - [Section 13: Minister must consult before making recommendation under section 11(3) or section 12(4)](sections/0013-minister-must-consult-before-making-recommendation-under-section-11-3.md)
 - [Section 14: Late payment of levy](sections/0014-late-payment-of-levy.md)
 
@@ -97,7 +98,7 @@
 
 > Heading: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> Heading: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
 
 *Preliminary*
@@ -140,16 +141,16 @@
 
 *Residual terms determination*
 
-- [Section 30U: Purpose of residual terms determination](sections/0030u-purpose-of-residual-terms-determination.md)
-- [Section 30V: Application for residual terms determination](sections/0030v-application-for-residual-terms-determination.md)
-- [Section 30W: When application may not be made](sections/0030w-when-application-may-not-be-made.md)
-- [Section 30X: Requirements for application](sections/0030x-requirements-for-application.md)
-- [Section 30Y: Commission must notify parties](sections/0030y-commission-must-notify-parties.md)
-- [Section 30Z: Commission must decide whether to investigate](sections/0030z-commission-must-decide-whether-to-investigate.md)
-- [Section 30ZA: Consultation or conferences](sections/0030za-consultation-or-conferences.md)
-- [Section 30ZB: Preparation of residual terms determination](sections/0030zb-preparation-of-residual-terms-determination.md)
-- [Section 30ZC: Requirements for residual terms determination](sections/0030zc-requirements-for-residual-terms-determination.md)
-- [Section 30ZD: Matters to be included in residual terms determination](sections/0030zd-matters-to-be-included-in-residual-terms-determination.md)
+- [Section 30U: Purpose of residual terms determination](sections/0030u-purpose-of-residual-terms-determination.md) *(repealed)*
+- [Section 30V: Application for residual terms determination](sections/0030v-application-for-residual-terms-determination.md) *(repealed)*
+- [Section 30W: When application may not be made](sections/0030w-when-application-may-not-be-made.md) *(repealed)*
+- [Section 30X: Requirements for application](sections/0030x-requirements-for-application.md) *(repealed)*
+- [Section 30Y: Commission must notify parties](sections/0030y-commission-must-notify-parties.md) *(repealed)*
+- [Section 30Z: Commission must decide whether to investigate](sections/0030z-commission-must-decide-whether-to-investigate.md) *(repealed)*
+- [Section 30ZA: Consultation or conferences](sections/0030za-consultation-or-conferences.md) *(repealed)*
+- [Section 30ZB: Preparation of residual terms determination](sections/0030zb-preparation-of-residual-terms-determination.md) *(repealed)*
+- [Section 30ZC: Requirements for residual terms determination](sections/0030zc-requirements-for-residual-terms-determination.md) *(repealed)*
+- [Section 30ZD: Matters to be included in residual terms determination](sections/0030zd-matters-to-be-included-in-residual-terms-determination.md) *(repealed)*
 
 #### Subpart 3: Determinations for designated multinetwork services
 
@@ -242,6 +243,39 @@
 - [Section 68A: Application of Schedule 3A](sections/0068a-application-of-schedule-3a.md)
 - [Section 69: Regulations](sections/0069-regulations.md)
 
+### Part 2AA: Deregulating copper fixed line access services
+
+> Part 2AA: inserted, on 13 November 2018, by section 8 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+
+#### Subpart 1: Purpose
+
+> Subpart 1: inserted, on 13 November 2018, by section 8 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 69AA: Purpose](sections/0069aa-purpose.md)
+
+#### Subpart 2: Deregulating copper fixed line access services
+
+> Subpart 2: inserted, on 13 November 2018, by section 8 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 69AB: Specified fibre areas](sections/0069ab-specified-fibre-areas.md)
+- [Section 69AC: Withdrawal of copper fixed line access services](sections/0069ac-withdrawal-of-copper-fixed-line-access-services.md)
+- [Section 69AD: Withdrawal of certain designated access services](sections/0069ad-withdrawal-of-certain-designated-access-services.md)
+- [Section 69AE: Application of certain TSO instruments in specified fibre areas](sections/0069ae-application-of-certain-tso-instruments-in-specified-fibre-areas.md)
+- [Section 69AF: Copper withdrawal code](sections/0069af-copper-withdrawal-code.md)
+
+#### Subpart 3: Price regulated copper services
+
+> Subpart 3: inserted, on 13 November 2018, by section 8 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 69AG: Continued application of certain standard terms determinations](sections/0069ag-continued-application-of-certain-standard-terms-determinations.md)
+
+#### Subpart 4: Investigation
+
+> Subpart 4: inserted, on 13 November 2018, by section 8 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 69AH: Schedule 3 modified for investigation of certain copper services](sections/0069ah-schedule-3-modified-for-investigation-of-certain-copper-services.md)
+
 ### Part 2A: Structural separation of Telecom
 
 > Part 2A: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
@@ -280,6 +314,8 @@
 - [Section 69Q: Variations to, and removals from, register](sections/0069q-variations-to-and-removals-from-register.md)
 - [Section 69R: No services above layer 2](sections/0069r-no-services-above-layer-2.md)
 - [Section 69S: No end-to-end services](sections/0069s-no-end-to-end-services.md)
+- [Section 69SA: Exemptions from sections 69R and 69S](sections/0069sa-exemptions-from-sections-69r-and-69s.md)
+- [Section 69SB: Other provisions relating to exemptions](sections/0069sb-other-provisions-relating-to-exemptions.md)
 - [Section 69T: Enforcement of breaches of sections 69O and 69S](sections/0069t-enforcement-of-breaches-of-sections-69o-and-69s.md)
 - [Section 69U: Application of line of business restrictions to related parties of Chorus](sections/0069u-application-of-line-of-business-restrictions-to-related-parties-of-cho.md)
 - [Section 69V: Injunctions may be granted by High Court for certain contraventions](sections/0069v-injunctions-may-be-granted-by-high-court-for-certain-contraventions.md)
@@ -349,18 +385,18 @@
 
 ### Part 2B: Information disclosure requirements
 
-> Part 2B: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Part 2B: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
-- [Section 69Y: Purpose](sections/0069y-purpose.md)
-- [Section 69Z: Parameters of Part](sections/0069z-parameters-of-part.md)
-- [Section 69ZA: Interpretation](sections/0069za-interpretation.md)
+- [Section 69Y: Purpose](sections/0069y-purpose.md) *(repealed)*
+- [Section 69Z: Parameters of Part](sections/0069z-parameters-of-part.md) *(repealed)*
+- [Section 69ZA: Interpretation](sections/0069za-interpretation.md) *(repealed)*
 - [Section 69ZB: Accounting separation of Telecom](sections/0069zb-accounting-separation-of-telecom.md) *(repealed)*
-- [Section 69ZC: Information disclosure by all access providers](sections/0069zc-information-disclosure-by-all-access-providers.md)
-- [Section 69ZD: Miscellaneous provisions relating to Commission's information disclosure requirements](sections/0069zd-miscellaneous-provisions-relating-to-commission-s-information-disclosu.md)
-- [Section 69ZE: Publication of Commission's information disclosure requirements](sections/0069ze-publication-of-commission-s-information-disclosure-requirements.md)
-- [Section 69ZF: Information to be supplied to Commission](sections/0069zf-information-to-be-supplied-to-commission.md)
-- [Section 69ZG: Commission to publish summaries](sections/0069zg-commission-to-publish-summaries.md)
-- [Section 69ZH: Reasonable charge may be imposed for providing copies of statements](sections/0069zh-reasonable-charge-may-be-imposed-for-providing-copies-of-statements.md)
+- [Section 69ZC: Information disclosure by all access providers](sections/0069zc-information-disclosure-by-all-access-providers.md) *(repealed)*
+- [Section 69ZD: Miscellaneous provisions relating to Commission's information disclosure requirements](sections/0069zd-miscellaneous-provisions-relating-to-commission-s-information-disclosu.md) *(repealed)*
+- [Section 69ZE: Publication of Commission's information disclosure requirements](sections/0069ze-publication-of-commission-s-information-disclosure-requirements.md) *(repealed)*
+- [Section 69ZF: Information to be supplied to Commission](sections/0069zf-information-to-be-supplied-to-commission.md) *(repealed)*
+- [Section 69ZG: Commission to publish summaries](sections/0069zg-commission-to-publish-summaries.md) *(repealed)*
+- [Section 69ZH: Reasonable charge may be imposed for providing copies of statements](sections/0069zh-reasonable-charge-may-be-imposed-for-providing-copies-of-statements.md) *(repealed)*
 
 ### Part 3: Telecommunications service obligations
 
@@ -418,6 +454,7 @@
 *Amount of revenue received by liable persons in relation to TSO instrument*
 
 - [Section 85: Matters to be included in draft liability allocation determination](sections/0085-matters-to-be-included-in-draft-liability-allocation-determination.md)
+- [Section 85A: Certain revenue from broadcasting services must be excluded from qualified revenue](sections/0085a-certain-revenue-from-broadcasting-services-must-be-excluded-from-quali.md)
 
 *General provision relating to TSO cost allocation determination and TSO cost calculation determination*
 
@@ -509,7 +546,7 @@
 - [Section 100BA: Commission must include information about spending of TSO charges paid in relation to deemed TSO instrument](sections/0100ba-commission-must-include-information-about-spending-of-tso-charges-paid.md)
 - [Section 100C: Duties of Commission in complying with sections 100B and 100BA](sections/0100c-duties-of-commission-in-complying-with-sections-100b-and-100ba.md)
 - [Section 101: Regulations](sections/0101-regulations.md)
-- [Section 101A: Review of local service TSO arrangements](sections/0101a-review-of-local-service-tso-arrangements.md)
+- [Section 101A: Review of local service TSO arrangements](sections/0101a-review-of-local-service-tso-arrangements.md) *(repealed)*
 
 ### Part 4: Networks
 
@@ -542,7 +579,7 @@
 *Misuse of network*
 
 - [Section 112: Misuse of telephone device](sections/0112-misuse-of-telephone-device.md)
-- [Section 113: Indecent telephone calls for pecuniary gain](sections/0113-indecent-telephone-calls-for-pecuniary-gain.md)
+- [Section 113: Indecent telephone calls for pecuniary gain](sections/0113-indecent-telephone-calls-for-pecuniary-gain.md) *(repealed)*
 - [Section 114: Interception of telecommunications for authorised purposes](sections/0114-interception-of-telecommunications-for-authorised-purposes.md) *(repealed)*
 - [Section 115: Offence to use or disclose certain information for unauthorised purposes](sections/0115-offence-to-use-or-disclose-certain-information-for-unauthorised-purpos.md) *(repealed)*
 
@@ -842,6 +879,7 @@
 - [Section 156AL: Variation of undertaking](sections/0156al-variation-of-undertaking.md)
 - [Section 156AM: Procedure for variation of undertaking](sections/0156am-procedure-for-variation-of-undertaking.md)
 - [Section 156AN: Clarification of undertaking](sections/0156an-clarification-of-undertaking.md)
+- [Section 156ANA: Amendment or consolidation of undertaking](sections/0156ana-amendment-or-consolidation-of-undertaking.md)
 - [Section 156AO: Termination of undertaking](sections/0156ao-termination-of-undertaking.md)
 
 *Effect of undertakings in relation to unbundling of certain services*
@@ -873,9 +911,9 @@
 
 #### Subpart 5: Commerce Act 1986 authorisations in respect of Rural Broadband Initiative
 
-> Subpart 5: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+> Subpart 5: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
-- [Section 156AZA: Restrictive trade practices authorisations in respect of Telecom and Vodafone participation in Rural Broadband Initiative](sections/0156aza-restrictive-trade-practices-authorisations-in-respect-of-telecom-and-v.md)
+- [Section 156AZA: Restrictive trade practices authorisations in respect of Telecom and Vodafone participation in Rural Broadband Initiative](sections/0156aza-restrictive-trade-practices-authorisations-in-respect-of-telecom-and-v.md) *(repealed)*
 
 #### Subpart 6: Commerce Act 1986 authorisations in respect of Ultra-fast Broadband Initiative
 
@@ -903,16 +941,28 @@
 
 > Heading: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
+> Heading: inserted, on 13 November 2018, by section 31 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
 > Heading: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 > Heading: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 13 November 2018, by section 32 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+> Heading: inserted, on 13 November 2018, by section 32 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
 
 *Preliminary*
 
 - [Section 156A: Application of section 156B](sections/0156a-application-of-section-156b.md)
 - [Section 156B: Enforcement actions that Commission may take](sections/0156b-enforcement-actions-that-commission-may-take.md)
+- [Section 156BA: Enforcement actions that end-user may take](sections/0156ba-enforcement-actions-that-end-user-may-take.md)
 - [Section 156C: Matters that Commission must take into account in deciding what enforcement action to take](sections/0156c-matters-that-commission-must-take-into-account-in-deciding-what-enforc.md)
+
+*Enforceable undertakings in relation to Commission RSQ code or copper withdrawal code*
+
+- [Section 156CA: Commission may accept undertakings](sections/0156ca-commission-may-accept-undertakings.md)
+- [Section 156CB: Enforcement of undertakings](sections/0156cb-enforcement-of-undertakings.md)
 
 *Civil infringement notice*
 
@@ -930,6 +980,16 @@
 - [Section 156L: Pecuniary penalty](sections/0156l-pecuniary-penalty.md)
 - [Section 156M: Further penalty may be imposed for continuing breach](sections/0156m-further-penalty-may-be-imposed-for-continuing-breach.md)
 
+*Additional remedies in relation to breach of Commission RSQ code*
+
+- [Section 156MA: Order to disclose information or publish advertisement](sections/0156ma-order-to-disclose-information-or-publish-advertisement.md)
+- [Section 156MB: Other orders for breach of Commission code](sections/0156mb-other-orders-for-breach-of-commission-code.md)
+
+*Additional remedies in relation to breach of copper withdrawal code*
+
+- [Section 156MC: Other orders for breach of copper withdrawal code](sections/0156mc-other-orders-for-breach-of-copper-withdrawal-code.md)
+- [Section 156MD: Injunctions for breach of copper withdrawal code](sections/0156md-injunctions-for-breach-of-copper-withdrawal-code.md)
+
 #### Subpart 2: Enforcement of determinations, approved codes, and undertakings
 
 > Subpart 2: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
@@ -944,20 +1004,204 @@
 
 ### Part 5: Miscellaneous
 
-- [Section 157AA: Minister must review regulatory framework](sections/0157aa-minister-must-review-regulatory-framework.md)
+- [Section 157AA: Minister must review regulatory framework](sections/0157aa-minister-must-review-regulatory-framework.md) *(repealed)*
 - [Section 157: Regulations](sections/0157-regulations.md)
-- [Section 158: Enactments amended](sections/0158-enactments-amended.md)
-- [Section 159: Certain provisions in 1987 Act repealed](sections/0159-certain-provisions-in-1987-act-repealed.md)
+- [Section 158: Enactments amended](sections/0158-enactments-amended.md) *(repealed)*
+- [Section 159: Certain provisions in 1987 Act repealed](sections/0159-certain-provisions-in-1987-act-repealed.md) *(repealed)*
 - [Section 160: Transitional provision for declarations made under section 2A of 1987 Act](sections/0160-transitional-provision-for-declarations-made-under-section-2a-of-1987.md)
-- [Section 161: Transitional provision relating to repeal of section 5C of 1987 Act](sections/0161-transitional-provision-relating-to-repeal-of-section-5c-of-1987-act.md)
+- [Section 161: Transitional provision relating to repeal of section 5C of 1987 Act](sections/0161-transitional-provision-relating-to-repeal-of-section-5c-of-1987-act.md) *(repealed)*
+
+### Part 6: Fibre fixed line access services
+
+> Part 6: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+
+#### Subpart 1: General
+
+> Subpart 1: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 162: Purpose](sections/0162-purpose.md)
+- [Section 163: Overview](sections/0163-overview.md)
+- [Section 164: Interpretation](sections/0164-interpretation.md)
+- [Section 165: Meaning and application of claw-back](sections/0165-meaning-and-application-of-claw-back.md)
+- [Section 166: Matters to be considered by Commission and Minister](sections/0166-matters-to-be-considered-by-commission-and-minister.md)
+
+#### Subpart 2: Regulating fibre fixed line access services
+
+> Subpart 2: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 167: Regulation of fibre fixed line access services](sections/0167-regulation-of-fibre-fixed-line-access-services.md)
+- [Section 168: Information disclosure regulation](sections/0168-information-disclosure-regulation.md)
+- [Section 169: Price-quality regulation](sections/0169-price-quality-regulation.md)
+- [Section 170: Determinations by Commission under this section](sections/0170-determinations-by-commission-under-this-section.md)
+- [Section 171: Determinations must reflect actual costs of Crown financing](sections/0171-determinations-must-reflect-actual-costs-of-crown-financing.md)
+- [Section 172: When Commission must make initial section 170 determinations](sections/0172-when-commission-must-make-initial-section-170-determinations.md)
+- [Section 173: Amendment of section 170 determination](sections/0173-amendment-of-section-170-determination.md)
+
+#### Subpart 3: Input methodologies
+
+> Subpart 3: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+> Heading: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+> Heading: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+
+*Input methodologies*
+
+- [Section 174: Purpose of input methodologies](sections/0174-purpose-of-input-methodologies.md)
+- [Section 175: How input methodologies apply](sections/0175-how-input-methodologies-apply.md)
+- [Section 176: Matters covered by input methodologies](sections/0176-matters-covered-by-input-methodologies.md)
+- [Section 177: Initial value of fibre assets](sections/0177-initial-value-of-fibre-assets.md)
+- [Section 178: When input methodologies must be determined](sections/0178-when-input-methodologies-must-be-determined.md)
+- [Section 179: Commission process for determining input methodologies](sections/0179-commission-process-for-determining-input-methodologies.md)
+- [Section 180: Publication of input methodologies](sections/0180-publication-of-input-methodologies.md)
+- [Section 181: Changes to input methodologies](sections/0181-changes-to-input-methodologies.md)
+- [Section 182: Review and date of publication of input methodologies](sections/0182-review-and-date-of-publication-of-input-methodologies.md)
+
+*Appeals against input methodology determinations*
+
+- [Section 183: Appeals against input methodology determinations](sections/0183-appeals-against-input-methodology-determinations.md)
+- [Section 184: Process for appeals](sections/0184-process-for-appeals.md)
+- [Section 185: Input methodology applies pending outcome of appeal](sections/0185-input-methodology-applies-pending-outcome-of-appeal.md)
+
+#### Subpart 4: Information disclosure regulation
+
+> Subpart 4: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 186: Purpose of information disclosure regulation](sections/0186-purpose-of-information-disclosure-regulation.md)
+- [Section 187: Effect of being subject to information disclosure regulation](sections/0187-effect-of-being-subject-to-information-disclosure-regulation.md)
+- [Section 188: Section 170 determination to set out information disclosure requirements](sections/0188-section-170-determination-to-set-out-information-disclosure-requiremen.md)
+- [Section 189: Consolidated information may also be required](sections/0189-consolidated-information-may-also-be-required.md)
+- [Section 190: Charge for providing copies to public](sections/0190-charge-for-providing-copies-to-public.md)
+- [Section 191: Limited exception to obligation to apply input methodologies](sections/0191-limited-exception-to-obligation-to-apply-input-methodologies.md)
+
+#### Subpart 5: Price-quality regulation
+
+> Subpart 5: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 192: Purpose of price-quality regulation](sections/0192-purpose-of-price-quality-regulation.md)
+- [Section 193: Effect of being subject to price-quality regulation](sections/0193-effect-of-being-subject-to-price-quality-regulation.md)
+- [Section 194: Section 170 determination to set out price-quality path requirements](sections/0194-section-170-determination-to-set-out-price-quality-path-requirements.md)
+- [Section 195: Maximum revenues specified in initial price-quality paths](sections/0195-maximum-revenues-specified-in-initial-price-quality-paths.md)
+- [Section 196: Wash-up mechanism for maximum revenues specified in initial price-quality paths](sections/0196-wash-up-mechanism-for-maximum-revenues-specified-in-initial-price-qual.md)
+- [Section 197: Smoothing revenues and prices](sections/0197-smoothing-revenues-and-prices.md)
+- [Section 198: Anchor services](sections/0198-anchor-services.md)
+- [Section 199: Direct fibre access services](sections/0199-direct-fibre-access-services.md)
+- [Section 200: Unbundled fibre services](sections/0200-unbundled-fibre-services.md)
+- [Section 201: Geographically consistent pricing](sections/0201-geographically-consistent-pricing.md)
+- [Section 202: Exceptions from section 201 for trials](sections/0202-exceptions-from-section-201-for-trials.md)
+- [Section 203: Making new section 170 determination](sections/0203-making-new-section-170-determination.md)
+- [Section 204: What happens to price-quality path if input methodologies change](sections/0204-what-happens-to-price-quality-path-if-input-methodologies-change.md)
+- [Section 205: Application of Commerce Act 1986](sections/0205-application-of-commerce-act-1986.md)
+- [Section 206: Modification of undertakings under section 156AD](sections/0206-modification-of-undertakings-under-section-156ad.md)
+
+#### Subpart 6: Regulatory periods
+
+> Subpart 6: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 207: Regulatory periods](sections/0207-regulatory-periods.md)
+
+#### Subpart 7: Reviews
+
+> Subpart 7: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 208: Anchor services review](sections/0208-anchor-services-review.md)
+- [Section 209: Price-quality review](sections/0209-price-quality-review.md)
+- [Section 210: Deregulation review](sections/0210-deregulation-review.md)
+- [Section 211: Application of Schedule 3](sections/0211-application-of-schedule-3.md)
+
+#### Subpart 8: Enforcement and miscellaneous provisions
+
+> Subpart 8: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 212: Pecuniary penalty for contravening information disclosure requirement](sections/0212-pecuniary-penalty-for-contravening-information-disclosure-requirement.md)
+- [Section 213: Order requiring information disclosure requirement to be complied with](sections/0213-order-requiring-information-disclosure-requirement-to-be-complied-with.md)
+- [Section 214: Offences relating to information disclosure regulation](sections/0214-offences-relating-to-information-disclosure-regulation.md)
+- [Section 215: Pecuniary penalty for contravening price-quality requirements](sections/0215-pecuniary-penalty-for-contravening-price-quality-requirements.md)
+- [Section 216: Compensation for contravention of price-quality requirement](sections/0216-compensation-for-contravention-of-price-quality-requirement.md)
+- [Section 217: Offence relating to price-quality regulation](sections/0217-offence-relating-to-price-quality-regulation.md)
+- [Section 218: Injunction and other orders relating to price-quality regulation](sections/0218-injunction-and-other-orders-relating-to-price-quality-regulation.md)
+- [Section 219: Proceedings for pecuniary penalties](sections/0219-proceedings-for-pecuniary-penalties.md)
+- [Section 220: Evidence not otherwise admissible](sections/0220-evidence-not-otherwise-admissible.md)
+- [Section 221: Powers of Commission under this Part](sections/0221-powers-of-commission-under-this-part.md)
+- [Section 222: Power to exempt disclosure of commercially sensitive information](sections/0222-power-to-exempt-disclosure-of-commercially-sensitive-information.md)
+- [Section 223: Material may be incorporated by reference](sections/0223-material-may-be-incorporated-by-reference.md)
+
+#### Subpart 9: Appeals from Commission determinations
+
+> Subpart 9: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 224: Appeals in relation to Commission determinations](sections/0224-appeals-in-relation-to-commission-determinations.md)
+
+#### Subpart 10: Orders and regulations
+
+> Subpart 10: inserted, on 13 November 2018, by section 24 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 225: Order for reset date](sections/0225-order-for-reset-date.md)
+- [Section 226: Persons subject to regulation under Part 6](sections/0226-persons-subject-to-regulation-under-part-6.md)
+- [Section 227: Anchor services](sections/0227-anchor-services.md)
+- [Section 228: Direct fibre access services](sections/0228-direct-fibre-access-services.md)
+- [Section 229: Unbundled fibre services](sections/0229-unbundled-fibre-services.md)
+- [Section 230: Regulations under sections 228 and 229 may modify undertaking under section 156AD](sections/0230-regulations-under-sections-228-and-229-may-modify-undertaking-under-se.md)
+- [Section 231: Specified points of interconnection](sections/0231-specified-points-of-interconnection.md)
+
+### Part 7: Consumer matters
+
+> Part 7: inserted, on 13 November 2018, by section 36 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+> Heading: inserted, on 13 November 2018, by section 36 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+> Heading: inserted, on 13 November 2018, by section 36 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+> Heading: inserted, on 13 November 2018, by section 36 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+> Heading: inserted, on 13 November 2018, by section 36 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+> Heading: inserted, on 13 November 2018, by section 36 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+- [Section 232: Interpretation](sections/0232-interpretation.md)
+
+*Retail service quality codes*
+
+- [Section 233: Purpose of retail service quality code](sections/0233-purpose-of-retail-service-quality-code.md)
+- [Section 234: Commission may issue guidelines](sections/0234-commission-may-issue-guidelines.md)
+- [Section 235: Commission review of industry retail service quality codes](sections/0235-commission-review-of-industry-retail-service-quality-codes.md)
+- [Section 236: Commission retail service quality code](sections/0236-commission-retail-service-quality-code.md)
+- [Section 237: Contents of Commission retail service quality code](sections/0237-contents-of-commission-retail-service-quality-code.md)
+
+*Commission 111 contact code*
+
+- [Section 238: Commission 111 contact code](sections/0238-commission-111-contact-code.md)
+
+*Process for making Commission codes*
+
+- [Section 239: Process for making or amending Commission code](sections/0239-process-for-making-or-amending-commission-code.md)
+
+*Dispute resolution schemes*
+
+- [Section 240: Dispute resolution scheme](sections/0240-dispute-resolution-scheme.md)
+- [Section 241: Disputes may be referred to industry dispute resolution scheme](sections/0241-disputes-may-be-referred-to-industry-dispute-resolution-scheme.md)
+- [Section 242: Determinations binding on scheme members and certain other parties](sections/0242-determinations-binding-on-scheme-members-and-certain-other-parties.md)
+- [Section 243: Appeals against determinations](sections/0243-appeals-against-determinations.md)
+- [Section 244: Procedure on appeal](sections/0244-procedure-on-appeal.md)
+- [Section 245: Compliance with rules, binding settlements, and determinations](sections/0245-compliance-with-rules-binding-settlements-and-determinations.md)
+
+*Commission review of industry dispute resolution schemes*
+
+- [Section 246: Commission review of industry dispute resolution schemes](sections/0246-commission-review-of-industry-dispute-resolution-schemes.md)
+- [Section 247: Purpose of dispute resolution scheme](sections/0247-purpose-of-dispute-resolution-scheme.md)
+- [Section 248: Purpose of dispute resolution provider](sections/0248-purpose-of-dispute-resolution-provider.md)
+- [Section 249: Interrelationship of remedies](sections/0249-interrelationship-of-remedies.md)
 
 ### Schedules
 
 - [Schedule 1AA: Transitional, savings, and related matters](schedules/0001aa-transitional-savings-and-related-matters/index.md)
 - [Schedule 1: Designated services and specified services](schedules/0001-designated-services-and-specified-services/index.md)
 - [Schedule 2: Telecommunications access codes](schedules/0002-telecommunications-access-codes/index.md)
+- [Schedule 2A: Copper withdrawal code](schedules/0002a-copper-withdrawal-code/index.md)
 - [Schedule 3: Procedure for altering regulated services](schedules/0003-procedure-for-altering-regulated-services/index.md)
 - [Schedule 3A: Undertakings](schedules/0003a-undertakings/index.md)
 - [Schedule 3B: Annual telecommunications development levy](schedules/0003b-annual-telecommunications-development-levy.md)
 - [Schedule 3C: Dispute resolution scheme](schedules/0003c-dispute-resolution-scheme/index.md)
-- [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)
+- [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md) *(repealed)*

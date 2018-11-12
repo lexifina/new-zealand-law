@@ -2,11 +2,11 @@
 
 - **(1)** This Part—
 
-  - **(a)** requires providers of wholesale telecommunications services that are provided using a fibre optic communications network that is constructed, in whole or in part, with Crown investment funding provided as part of the Ultra-fast Broadband Initiative, or that provide access to unbundled elements of such a network, to give enforceable undertakings providing for non-discrimination, equivalence, and other matters in relation to the supply of those services (subpart 2); and
+  - **(a)** requires providers of wholesale telecommunications services that are provided using a fibre optic communications network that is constructed, in whole or in part, with Crown investment funding provided as part of the Ultra-fast Broadband Initiative, or that provide access to unbundled elements of such a network, to give enforceable undertakings providing for non-discrimination, equivalence, and other matters in relation to the supply of those services (subpart 2); and
 
-  - **(b)** restricts unbundling of point-to-multipoint layer 1 services before 1 January 2020 in respect of those service providers (section 156AP); and
+  - **(b)** restricts unbundling of point-to-multipoint layer 1 services before 1 January 2020 in respect of those service providers (section 156AP); and
 
-  - **(c)** requires those service providers to disclose information concerning costs and other matters in accordance with requirements of the Commission (subpart 3); and
+  - **(c)** requires those service providers to disclose information concerning costs and other matters in accordance with requirements of the Commission (subpart 3); and
 
   - **(d)** enables providers of wholesale telecommunications services provided using a network that is constructed, in whole or in part, with Crown investment funding as part of the Rural Broadband Initiative to give enforceable undertakings that provide for non-discrimination and other matters in relation to those services (subpart 4); and
 

@@ -1,13 +1,7 @@
 # Section 69ZA: Interpretation
 
-In this Part, unless the context otherwise requires,—
-
-**disclose** means to publish or make publicly available or otherwise supply, as may be required by the Commission
-
-**information** and **disclosed information** includes any statements, certificates, or other information required to be disclosed under this Act
-
-**prescribed** means prescribed by the Commission.
+*[repealed]*
 
 ## History
 
-- Section 69ZA: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69ZA: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

@@ -1,11 +1,7 @@
 # Section 69Y: Purpose
 
-The purpose of this Part is to promote competition in telecommunications markets for the long-term benefit of end-users of telecommunications services in New Zealand by requiring that reliable and timely information prescribed by the Commission is made publicly available—
-
-- **(a)** by Telecom, so that a wide range of people are informed about the operation and behaviour of Telecom's network, wholesale, and retail business activities and services; and
-
-- **(b)** by access providers, including Telecom, so that a wide range of people are informed about the operation and behaviour of prescribed businesses that provide prescribed services, in order to monitor and facilitate compliance with prescribed applicable access principles.
+*[repealed]*
 
 ## History
 
-- Section 69Y: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69Y: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

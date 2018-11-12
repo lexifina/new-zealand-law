@@ -24,6 +24,8 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 - **(ch)** setting out minimum requirements for emergency call services and specifying which persons are subject to those requirements:
 
+- **(ci)** prescribing matters for the purposes of the copper withdrawal code:
+
 - **(d)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 ## History
@@ -36,3 +38,4 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - Section 157(cf): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 157(cg): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 157(ch): inserted, on 22 December 2006, by section 55 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(ci): inserted, on 13 November 2018, by section 11 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

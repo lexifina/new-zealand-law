@@ -1,7 +1,7 @@
 # Section 30ZA: Consultation or conferences
 
-If the Commission considers that persons other than the parties to the determination have a material interest in the residual terms determination, the Commission may either consult those persons or hold conferences in relation to the matter.
+*[repealed]*
 
 ## History
 
-- Section 30ZA: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 30ZA: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

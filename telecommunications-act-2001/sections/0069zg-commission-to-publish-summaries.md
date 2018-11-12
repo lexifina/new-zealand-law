@@ -1,11 +1,7 @@
 # Section 69ZG: Commission to publish summaries
 
-The Commission must, as soon as practicable after the Commission is supplied with information under section 69ZF, publish a summary and analysis of the disclosed information for the purpose of promoting greater understanding of—
-
-- **(a)** the operation and behaviour of the relevant prescribed businesses of Telecom and access providers; and
-
-- **(b)** the changes in operation and behaviour over time.
+*[repealed]*
 
 ## History
 
-- Section 69ZG: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69ZG: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

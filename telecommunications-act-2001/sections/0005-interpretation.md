@@ -8,13 +8,25 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means, in relation to a designated service or specified service, the person named or described in Part 2, or Part 3, of Schedule 1 as the access provider for the designated service or specified service; and
 
-- **(b)** means, in relation to a service that is supplied under a registered undertaking, the person that provided the undertaking under Schedule 3A
+- **(b)** means, in relation to a service that is supplied under a registered undertaking, the person that provided the undertaking under Schedule 3A; and
+
+- **(c)** means, in relation to a fibre fixed line access service, the regulated fibre service provider who provides the service
 
 **access seeker**—
 
 - **(a)** means, in relation to a designated service or specified service, the person named or described in Part 2, or Part 3, of Schedule 1 as the access seeker for the designated service or specified service; and
 
-- **(b)** means, in relation to a service that is supplied under a registered undertaking, a service provider who seeks access to the service and who complies with any conditions set out in the registered undertaking for eligibility as an access seeker
+- **(b)** means, in relation to a service that is supplied under a registered undertaking, a service provider who seeks access to the service and who complies with any conditions set out in the registered undertaking for eligibility as an access seeker; and
+
+- **(c)** means, in section 155ZZD, a person who seeks access to a fibre optic cable that must be provided on an open access basis under that section; and
+
+- **(d)** means, in relation to a fibre fixed line access service, a person who seeks access to the service from the regulated fibre service provider
+
+**annual CPI adjustment** means, in relation to a price, an annual adjustment to the price that is equal to any percentage movement in the CPI as measured between—
+
+- **(a)** the CPI for the quarter that ended most recently before the price adjustment; and
+
+- **(b)** the CPI for the equivalent quarter in the preceding year
 
 **applicable access principles**, in relation to a designated access service or specified service, means the access principles described in subpart 1 of Part 2, or Part 3, of Schedule 1 as the access principles for the designated access service or specified service
 
@@ -23,6 +35,12 @@ In this Act, unless the context otherwise requires,—
 **applicable final pricing principle**, in relation to a designated access service, means the final pricing principle described in subpart 1 of Part 2 of Schedule 1 as the final pricing principle for the designated access service
 
 **applicable initial pricing principle**, in relation to a designated access service, means the initial pricing principle described in subpart 1 of Part 2 of Schedule 1 as the initial pricing principle for the designated access service
+
+**appropriation period** means, in relation to a cost,—
+
+- **(a)** a financial year; or
+
+- **(b)** if the cost will be incurred under the authority of a multi-year appropriation or of a multi-year appropriation proposed in any Estimates, the financial years to which the multi-year appropriation applies
 
 **approved code**—
 
@@ -34,11 +52,25 @@ In this Act, unless the context otherwise requires,—
 
 **broadcasting** has the same meaning as in section 2(1) of the Broadcasting Act 1989
 
-**chief executive** means the chief executive of the Ministry of Economic Development
-
 **Commission** means the Commerce Commission established by section 8 of the Commerce Act 1986
 
+**Commission 111 contact code** means a code made by the Commission under section 238
+
+**Commission code** means either of the following:
+
+- **(a)** a Commission 111 contact code:
+
+- **(b)** a Commission retail service quality code
+
+**Commission retail service quality code** or **Commission RSQ code** means a retail service quality code made by the Commission under Part 7
+
 **computer record** has the meaning set out in section 116(2)
+
+**copper fixed line access services** means the following (as they are described in subpart 1 of Part 2 of Schedule 1):
+
+- **(a)** Chorus’s unbundled bitstream access:
+
+- **(b)** Chorus’s unbundled copper low frequency service
 
 **CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand
 
@@ -49,6 +81,8 @@ In this Act, unless the context otherwise requires,—
 **designated multinetwork service** means a service described in subpart 2 of Part 2 of Schedule 1
 
 **designated service** means a designated access service or designated multinetwork service
+
+**document**, except in section 69XQ, has the same meaning as in section 2(1) of the Commerce Act 1986
 
 **draft code**—
 
@@ -64,6 +98,12 @@ In this Act, unless the context otherwise requires,—
 
 **end-user**, in relation to a telecommunications service, means a person who is the ultimate recipient of that service or of another service whose provision is dependent on that service
 
+**Estimates** means—
+
+- **(a)** Estimates as defined in section 2(1) of the Public Finance Act 1989; and
+
+- **(b)** Supplementary Estimates as defined in section 2(1) of that Act
+
 **existing lines**—
 
 - **(a)** means any lines constructed by Telecom or any of its former subsidiaries before 1 April 1989; and
@@ -78,13 +118,29 @@ In this Act, unless the context otherwise requires,—
 
 **existing works**—
 
-- **(a)** means any works relating to the provision of telecommunications under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; and
+- **(a)** means any works relating to the provision of telecommunications under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; but
 
-- **(b)** includes, for the purposes of subpart 2 of Part 4, any works relating to any conveyance that constitutes broadcasting under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; but
+- **(b)**
 
 - **(c)** does not include any works that, after that date, have been altered or moved or added to in a way that substantially alters their character or location, as the case may be; and
 
 - **(d)** in subpart 4 of Part 4, has the same meaning as in section 155ZS
+
+**fibre fixed line access service**—
+
+- **(a)** means a telecommunications service that enables access to, and interconnection with, a regulated fibre service provider’s fibre network; but
+
+- **(b)** does not include the following:
+
+  - **(i)** a telecommunications service provided by a regulated fibre service provider (**F**) if the ultimate recipient of the service is F or a related party of F (as if the test for related parties were the same as the test in section 69U, applied with any necessary modifications):
+
+  - **(ii)** a telecommunications service provided, in any part other than a part located within an end-user’s premises or building, over a copper line:
+
+  - **(iii)** a telecommunications service used exclusively in connection with a service described in paragraph (ii)
+
+**fibre handover point** means the external network-to-network interface (or equivalent facility) located at the specified point of interconnection for the relevant end-user’s premises, building, or other access point that enables access to, and interconnection with, a regulated fibre service provider’s fibre network
+
+**fibre network** means a network structure used to deliver telecommunications services over fibre media that connects the user-network interface (or equivalent facility) of an end-user’s premises, building, or other access point to a regulated fibre service provider’s fibre handover point
 
 **fibre-to-the-premises access network** has the meaning set out in section 156AB
 
@@ -106,6 +162,14 @@ In this Act, unless the context otherwise requires,—
 
 **Forum** means the Telecommunications Industry Forum, which is a group that consists of at least 75% of all persons who are, for the time being, registered with the Commission for the purpose of voting on a draft code under clause 4 of Schedule 2
 
+**implementation date** means the later of—
+
+- **(a)** 1 January 2020; and
+
+- **(b)** any date specified by the Minister in accordance with clause 9 of Part 2 of Schedule 1AA
+
+**industry retail service quality code** or **industry RSQ code** means a retail service quality code made by the Forum
+
 **liability allocation determination** means a determination of the Commission prepared in accordance with section 87(1)﻿(a)
 
 **liable person** means a person who provides a telecommunications service in New Zealand by means of some component of a PTN that is operated by the person
@@ -125,6 +189,8 @@ In this Act, unless the context otherwise requires,—
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **Ministry** means the Ministry responsible for administering this Act
+
+**multi-year appropriation** means an appropriation authorised to apply for more than 1 financial year (*see* section 10 of the Public Finance Act 1989)
 
 **net cost**,—
 
@@ -146,7 +212,7 @@ In this Act, unless the context otherwise requires,—
 
 **party** or **parties** means,—
 
-- **(a)** for a determination made under section 27 or a residual terms determination made under section 30ZB, the access seeker and the access provider of the service; and
+- **(a)** for a determination made under section 27, the access seeker and the access provider of the service; and
 
 - **(b)** for a standard terms determination made under section 30M, a designated multinetwork service determination made under section 39, or an approved code under Schedule 2, all access seekers and all access providers of the service (whether they became an access seeker or an access provider before or after the determination was made or the code was approved); and
 
@@ -182,7 +248,7 @@ In this Act, unless the context otherwise requires,—
 
 **qualified auditor** means a person who is qualified for appointment as an auditor in accordance with any prescribed requirements or, if there are no prescribed requirements, any requirements of the Commission
 
-**qualified revenue** means the revenue (as determined in accordance with any specifications set by the Commission) that a liable person receives during a financial year for supplying either or both of the following (excluding any amount paid to the liable person by the Crown as compensation for the cost of complying with a TSO instrument that contains a specified amount):
+**qualified revenue** means the revenue (as determined in accordance with any specifications set by the Commission) that a liable person receives during a financial year for supplying either or both of the following (excluding any amount paid to the liable person by the Crown as compensation for the cost of complying with a TSO instrument that contains a specified amount and excluding any amount under section 85A):
 
 - **(a)** telecommunications services by means of its PTN:
 
@@ -191,6 +257,30 @@ In this Act, unless the context otherwise requires,—
 **radio frequency** means electromagnetic waves of frequencies between 9 kilohertz and 3 000 gigahertz, propagated in space without artificial guide
 
 **registered undertaking** has the meaning set out in clause 1 of Schedule 3A
+
+**regulated fibre service provider** means a person who is prescribed in regulations made under section 226 as being subject to 1 or both of the following:
+
+- **(a)** information disclosure regulation:
+
+- **(b)** price-quality regulation
+
+**retail service quality**, in relation to a telecommunications service, means the quality of retail service provided to an end-user of the service, including in relation to the following:
+
+- **(a)** customer service and fault service levels:
+
+- **(b)** installation issues:
+
+- **(c)** contract issues:
+
+- **(d)** product disclosure:
+
+- **(e)** billing:
+
+- **(f)** the switching process and related information:
+
+- **(g)** service performance, speed, and availability
+
+**retail service quality code** means a code of conduct relating to retail service quality that applies to the provision of 1 or more types of telecommunications service
 
 **road** includes—
 
@@ -202,7 +292,17 @@ In this Act, unless the context otherwise requires,—
 
 **service provider**, except in subpart 3 of Part 4 and Part 4AA, means a provider of a telecommunications service
 
+**Spark**—
+
+- **(a)** means Spark New Zealand Limited (the company previously known, before 8 August 2014, as Telecom); and
+
+- **(b)** includes any of its subsidiaries
+
 **specified amount** has the meaning set out in section 71A
+
+**specified fibre area** means an area that has been declared by the Commission, under section 69AB, to be a specified fibre area
+
+**specified point of interconnection** means a point of interconnection prescribed under section 231
 
 **specified service** means a service described in Part 3 of Schedule 1
 
@@ -214,13 +314,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes any of its subsidiaries
 
-**telecommunication**—
-
-- **(a)** means the conveyance by electromagnetic means from one device to another of any encrypted or non-encrypted sign, signal, impulse, writing, image, sound, instruction, information, or intelligence of any nature, whether for the information of any person using the device or not; and
-
-- **(b)** for the purposes of subpart 2 of Part 4, includes any conveyance that constitutes broadcasting; but
-
-- **(c)** for all other purposes, does not include any conveyance that constitutes broadcasting
+**telecommunication** means the conveyance by electromagnetic means from one device to another of any encrypted or non-encrypted sign, signal, impulse, writing, image, sound, instruction, information, or intelligence of any nature, whether for the information of any person using the device or not
 
 **telecommunication link** means any line, radio frequency, or other medium used for telecommunication
 
@@ -248,6 +342,16 @@ In this Act, unless the context otherwise requires,—
 
 **TSO provider** or **telecommunications service obligation provider** means a provider of a telecommunications service under a TSO instrument
 
+**UFB initiative**—
+
+- **(a)** means the competitive tender programme, known as the Ultra-fast Broadband Initiative, to develop fibre-to-the-premises broadband networks connecting 75% of New Zealand households, with the support of $1.5 billion of Crown investment funding; and
+
+- **(b)** includes—
+
+  - **(i)** the extension to that programme known as UFB 2, to develop fibre-to-the-premises networks connecting at least 80% of New Zealand households (which, to avoid doubt, includes the extension to UFB 2 known as UFB 2+); and
+
+  - **(ii)** any other extension to the programme
+
 **wireless works** means any works relating to the provision of any wireless or mobile telecommunications services
 
 **working day** means a day of the week other than—
@@ -273,15 +377,36 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 5 *access provider*: substituted, on 22 December 2006, by section 5(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *access provider* paragraph (b): amended, on 13 November 2018, by section 4(2) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *access provider* paragraph (c): inserted, on 13 November 2018, by section 4(3) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *access seeker*: substituted, on 22 December 2006, by section 5(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *access seeker* paragraph (b): amended, on 13 November 2018, by section 4(4) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *access seeker* paragraph (c): inserted, on 13 November 2018, by section 4(5) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *access seeker* paragraph (d): inserted, on 13 November 2018, by section 4(5) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *annual CPI adjustment*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *appropriation period*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *chief executive*: repealed, on 13 November 2018, by section 4(8) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *Commission 111 contact code*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *Commission code*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *Commission retail service quality code* or*Commission RSQ code*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *constitution of Telecom*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *copper fixed line access services*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *CPI*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *document*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *Estimates*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *existing residential line*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *existing works*: substituted, on 17 May 2005, by section 3(1) of the Telecommunications Amendment Act 2005 (2005 No 70).
+- Section 5 *existing works* paragraph (a): amended, on 13 November 2018, by section 39(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *existing works* paragraph (b): repealed, on 13 November 2018, by section 39(2) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *existing works* paragraph (c): amended, on 3 May 2017, by section 5(1) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 - Section 5 *existing works* paragraph (d): inserted, on 3 May 2017, by section 5(2) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 5 *fibre fixed line access service*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *fibre handover point*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *fibre network*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *fibre-to-the-premises access network*: inserted, on 1 July 2011, by section 88 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *financial year*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *implementation date*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *industry retail service quality code* or *industry RSQ code*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *KSO*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *liability allocation determination*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *liable person*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
@@ -289,6 +414,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *local loop network*: repealed, on 22 December 2006, by section 5(6) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 5 *Ministry*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *multi-year appropriation*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *net cost*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *net cost* paragraph (b): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 52(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *net cost* paragraph (c): added, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 52(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
@@ -296,19 +422,28 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *network operator*: amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 63(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *original KSO*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *party* or *parties*: substituted, on 22 December 2006, by section 5(7) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *party* or *parties* paragraph (a): amended, on 13 November 2018, by section 39(3) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *price*: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 62 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *PTN* or *public telecommunications network*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *qualified revenue*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *qualified revenue*: amended, on 13 November 2018, by section 4(6) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *registered undertaking*: inserted, on 22 December 2006, by section 5(8) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *regulated fibre service provider*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *retail service quality*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *retail service quality code*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *service provider*: amended, on 1 July 2011, by section 88 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *Spark*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *specified amount*: amended, on 22 December 2006, by section 5(9) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *telecommunication*: substituted, on 17 May 2005, by section 3(2) of the Telecommunications Amendment Act 2005 (2005 No 70).
+- Section 5 *specified fibre area*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *specified point of interconnection*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 *telecommunication*: replaced, on 13 November 2018, by section 4(7) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *TSO charges*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *TSO cost calculation determination*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *TSO instrument* or *telecommunications service obligation instrument*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *TSO provider* or *telecommunications service obligation provider*: inserted, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 5 *TSO provider's TSO-qualified revenue*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *TSP* or *telecommunications service provider*: repealed, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *UFB initiative*: inserted, on 13 November 2018, by section 4(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 *wireless works*: inserted, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *working day* paragraph (e): replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 5 *working day* paragraph (f): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

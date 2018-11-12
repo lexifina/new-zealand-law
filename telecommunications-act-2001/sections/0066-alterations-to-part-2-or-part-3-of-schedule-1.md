@@ -18,7 +18,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
   - **(v)** in the case of a service being added to subpart 1 of Part 2 of Schedule 1,—
 
-    - **(A)** the applicable initial pricing principle; and
+    - **(A)** any applicable initial pricing principle; and
 
     - **(B)** the applicable final pricing principle; and
 
@@ -42,8 +42,13 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
   - **(vi)** the description of the limits (if any) on the applicable access principles:
 
-  - **(vii)** the applicable initial pricing principle and the applicable final pricing principle:
+  - **(vii)** any applicable initial pricing principle and the applicable final pricing principle:
 
   - **(viii)** any requirement referred to in section 45 for the applicable final pricing principle:
 
   - **(ix)** any additional matters that must be considered regarding the application of section 18.
+
+## History
+
+- Section 66(a)﻿(v)﻿(A): amended, on 13 November 2018, by section 7(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 66(c)﻿(vii): amended, on 13 November 2018, by section 7(2) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

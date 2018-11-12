@@ -14,7 +14,7 @@
 
   - **(d)** the person authorised to enter must produce evidence of his or her authority and identity if asked to do so.
 
-- **(2)** In subsection (1), **evidence of authority** has the same meaning as in section 118, with any necessary modifications.
+- **(2)** In subsection (1), **evidence of authority** has the same meaning as in section 118, with any necessary modifications.
 
 ## History
 

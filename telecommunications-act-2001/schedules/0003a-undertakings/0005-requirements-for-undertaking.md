@@ -12,4 +12,8 @@
 
   - **(e)** provide for any other prescribed matters.
 
-- **(2)** An undertaking must not be amended after the Commission has made a recommendation under clause 3(2) in respect of that undertaking.
+- **(2)** An undertaking must not be amended.
+
+## History
+
+- Schedule 3A clause 5(2): amended, on 13 November 2018, by section 16(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

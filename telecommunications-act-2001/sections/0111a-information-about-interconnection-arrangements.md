@@ -8,7 +8,7 @@
 
 - **(2)** In this section, **major supplier**—
 
-  - **(a)** means Telecom; and
+  - **(a)** means Spark; and
 
   - **(b)** includes a person who is declared by the Governor-General, by Order in Council made on the recommendation of the Minister, to be a major supplier for the purposes of this section.
 
@@ -19,3 +19,4 @@
 - Section 111A: inserted, on 22 December 2006, by section 53 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 111A(1)﻿(a): amended, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 111A(1)﻿(b): amended, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 111A(2)﻿(a): amended, on 13 November 2018, by section 37(1) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

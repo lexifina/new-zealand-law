@@ -2,9 +2,9 @@
 
 - **(1)** If the Minister accepts the Commission's recommendation that the Minister's decision be deferred for any period that the Commission thinks fit,—
 
-  - **(a)** the Minister must refer the recommendation back to the Commission for a report at the end of the period on whether the recommendation should be amended; and
+  - **(a)** the Minister must refer the recommendation back to the Commission for a report after the end of the period on whether the recommendation should be amended; and
 
-  - **(b)** the Commission must, at the end of that period,—
+  - **(b)** the Commission must, after the end of that period,—
 
     - **(i)** prepare a draft report stating that the period has expired and setting out any amendments it wishes to make to the recommendation; or
 
@@ -23,3 +23,5 @@
 ## History
 
 - Schedule 3 clause 7: substituted, on 22 December 2006, by section 58 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 3 clause 7(1)﻿(a): amended, on 13 November 2018, by section 15(9) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Schedule 3 clause 7(1)﻿(b): amended, on 13 November 2018, by section 15(10) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

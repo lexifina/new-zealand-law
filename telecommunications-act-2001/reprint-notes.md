@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Telecommunications (New Regulatory Framework) Amendment Act 2018
+
 Telecommunications (Property Access and Other Matters) Amendment Act 2017
 
 District Court Act 2016 (2016 No 49): section 261
@@ -51,7 +53,7 @@ Telecommunications Amendment Act 2010
 
 Telecommunications (National Roaming) Order 2008
 
-Telecommunications Amendment Act (No 2) 2006
+Telecommunications Amendment Act (No 2) 2006
 
 Telecommunications Amendment Act 2005
 

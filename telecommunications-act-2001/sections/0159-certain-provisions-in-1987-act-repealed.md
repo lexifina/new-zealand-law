@@ -1,7 +1,7 @@
 # Section 159: Certain provisions in 1987 Act repealed
 
-- **((1), (2))** *Amendment(s) incorporated in the Act(s)*.
+*[repealed]*
 
-- **((3))** After the commencement of this Act, the 1987 Act is called the Telecommunications (Residual Provisions) Act 1987.
+## History
 
-- **((4))** *Amendment(s) incorporated in the Act(s)*.
+- Section 159: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).

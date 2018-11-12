@@ -1,13 +1,7 @@
 # Section 30ZB: Preparation of residual terms determination
 
-After investigating the matter, the Commission must—
-
-- **(a)** prepare a residual terms determination; and
-
-- **(b)** give a copy of the determination to the parties to the determination; and
-
-- **(c)** give public notice of the determination.
+*[repealed]*
 
 ## History
 
-- Section 30ZB: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 30ZB: repealed, on 13 November 2018, by section 38 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
