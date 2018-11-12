@@ -28,7 +28,7 @@
 
   - **(f)** that an enforcement officer carrying out the activities authorised by the warrant may use any assistance that is reasonable in the circumstances:
 
-  - **(g)** that an enforcement officer who, while carrying out the activities authorised by the warrant, obtains the content of a telecommunication may direct the relevant network operator to provide call associated data (as defined in section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013) that is—
+  - **(g)** that an enforcement officer who, while carrying out the activities authorised by the warrant, obtains the content of a telecommunication may direct the relevant network operator to provide call associated data (as defined in section 3 of the Telecommunications (Interception Capability and Security) Act 2013) that is—
 
     - **(i)** a document within the meaning of section 70; and
 
@@ -48,4 +48,5 @@
 
 ## History
 
+- Section 55(3)﻿(g): amended, on 13 November 2018, by section 40 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 55(3)﻿(g): amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
