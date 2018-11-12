@@ -1,0 +1,7 @@
+# Section 2: Commencement
+
+- **(1)** This Act (except sections 7, 10, 12 to 24, 28, 31, 32, 35, 36, 39, 48, 64, 68, 72, 73, 74, 75(1), 76 to 78, and 80 to 83 and Schedule 3) comes into force on the day after the date on which it receives the Royal assent.
+
+- **(2)** Sections 7, 10, 12 to 24, 28, 31, 32, 35, 36, 39, 48, 64, 68, 72, 73, 74, 75(1), 76 to 78, and 80 to 83 and Schedule 3 come into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
+
+- **(3)** Any provision that has not earlier been brought into force under subsection (2) comes into force on 1 July 2020.
