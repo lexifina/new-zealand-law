@@ -86,11 +86,11 @@ The Commission must give public notice that it has initiated the standard terms 
 
   - **(b)** give public notice of that requirement.
 
-- **(2)** The Commission may include in the written notice under subsection (1)(a) any additional requirements that it thinks fit to specify, having regard to any relevant matters (for example, the terms and conditions of any commercial agreement or regulated terms for any service in New Zealand or overseas).
+- **(2)** The Commission may include in the written notice under subsection (1)﻿(a) any additional requirements that it thinks fit to specify, having regard to any relevant matters (for example, the terms and conditions of any commercial agreement or regulated terms for any service in New Zealand or overseas).
 
-- **(3)** An access provider of the designated access service or specified service to whom written notice is given under subsection (1)(a) must comply with the requirement or requirements contained in that notice.
+- **(3)** An access provider of the designated access service or specified service to whom written notice is given under subsection (1)﻿(a) must comply with the requirement or requirements contained in that notice.
 
-- **(4)** The written notice under subsection (1)(a) must be accompanied by a copy of—
+- **(4)** The written notice under subsection (1)﻿(a) must be accompanied by a copy of—
 
   - **(a)** section 30G; and
 
@@ -116,7 +116,7 @@ The Commission must give public notice that it has initiated the standard terms 
 
   - **(f)** comply with any additional requirements that the Commission has specified under section 30F(2).
 
-- **(2)** The terms referred to in subsection (1)(a)—
+- **(2)** The terms referred to in subsection (1)﻿(a)—
 
   - **(a)** must include the price payable for the supply of the service if that price has been determined in accordance with the applicable initial pricing principle or the applicable final pricing principle in a previous determination made under section 27; or
 
@@ -136,7 +136,7 @@ The Commission must give public notice that it has initiated the standard terms 
 
   - **(b)** prepare a draft standard terms determination under section 30K even though it has not received a standard terms proposal from an access provider or an access seeker of the service.
 
-- **(2)** The written notice under subsection (1)(a) must be accompanied by a copy of—
+- **(2)** The written notice under subsection (1)﻿(a) must be accompanied by a copy of—
 
   - **(a)** section 30G; and
 
@@ -206,7 +206,7 @@ If the Commission considers that persons other than the parties to the determina
 
 ## 30M: Standard terms determination
 
-As soon as practicable after completing any consultation or conferences under section 30L, or if there is no consultation or there are no conferences, after the closing date for submissions under section 30K(1)(e), the Commission must—
+As soon as practicable after completing any consultation or conferences under section 30L, or if there is no consultation or there are no conferences, after the closing date for submissions under section 30K(1)﻿(e), the Commission must—
 
 - **(a)** prepare a standard terms determination; and
 
@@ -226,7 +226,7 @@ As soon as practicable after completing any consultation or conferences under se
 
   - **(b)** a separate standard terms determination for each designated access service or specified service.
 
-- **(2)** Instead of preparing a standard terms determination in each case, the Commission may also comply with section 30M(a) by adding a separate schedule that contains terms of specific application to a particular designated access service or specified service to an existing standard terms determination of the kind referred to in subsection (1)(a).
+- **(2)** Instead of preparing a standard terms determination in each case, the Commission may also comply with section 30M(a) by adding a separate schedule that contains terms of specific application to a particular designated access service or specified service to an existing standard terms determination of the kind referred to in subsection (1)﻿(a).
 
 ## 30O: Matters to be included in standard terms determination: general
 
@@ -390,7 +390,7 @@ A standard terms determination must not include an expiry date for the determina
 
   - **(e)** the applicable conditions in relation to the service (if any) have not been met.
 
-- **(2)** However, subsection (1)(d) does not prevent an access seeker from applying for a residual terms determination at any time before the access provider begins to supply the service on the terms specified in a standard terms determination in accordance with a request made by the access seeker under section 30S(1).
+- **(2)** However, subsection (1)﻿(d) does not prevent an access seeker from applying for a residual terms determination at any time before the access provider begins to supply the service on the terms specified in a standard terms determination in accordance with a request made by the access seeker under section 30S(1).
 
 ## 30X: Requirements for application
 
@@ -426,7 +426,7 @@ On receiving an application made in accordance with section 30X, the Commission 
 
   - **(d)** request the parties to the residual terms determination to make submissions on the matter by written notice to the Commission not later than 10 working days after receipt of the notice of decision from the Commission.
 
-- **(2)** Subsection (1)(d) applies only if the Commission has decided under subsection (1)(a) to investigate the matter.
+- **(2)** Subsection (1)﻿(d) applies only if the Commission has decided under subsection (1)﻿(a) to investigate the matter.
 
 ## 30ZA: Consultation or conferences
 

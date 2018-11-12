@@ -92,7 +92,7 @@ Repeal and substitute:
 
     - **(ii)** prepare a final report that includes a recommendation that the Minister should accept an undertaking under Schedule 3A and deliver that report to the Minister.
 
-- **(2)** If subclause (1)(b)(i) applies, the Commission must also—
+- **(2)** If subclause (1)﻿(b)﻿(i) applies, the Commission must also—
 
   - **(a)** give public notice of the draft report; and
 
@@ -100,7 +100,7 @@ Repeal and substitute:
 
   - **(c)** prepare, as soon as is reasonably practicable after the closing date for submissions, a final report to the Minister that contains the matters set out in the draft report and summarises, and makes recommendations on, the submissions received on the draft report.
 
-- **(3)** Clause 6 again applies to the report referred to in subclause (1)(b)(ii) or (2)(c), as the case may be.
+- **(3)** Clause 6 again applies to the report referred to in subclause (1)﻿(b)﻿(ii) or (2)﻿(c), as the case may be.
 
 *Clause 11*
 
@@ -168,7 +168,7 @@ Repeal and substitute:
 
     - **(ii)** prepare a final report that includes a recommendation that the Minister should accept an undertaking under Schedule 3A and deliver that report to the Minister.
 
-- **(2)** If subclause (1)(b)(i) applies, the Commission must also—
+- **(2)** If subclause (1)﻿(b)﻿(i) applies, the Commission must also—
 
   - **(a)** give public notice of the draft report; and
 
@@ -176,4 +176,4 @@ Repeal and substitute:
 
   - **(c)** prepare, as soon as is reasonably practicable after the closing date for submissions, a final report to the Minister that contains the matters set out in the draft report and summarises, and makes recommendations on, the submissions received on the draft report.
 
-- **(3)** Clause 6 applies to the report referred to in subclause (1)(b)(ii) or (2)(c), as the case may be.
+- **(3)** Clause 6 applies to the report referred to in subclause (1)﻿(b)﻿(ii) or (2)﻿(c), as the case may be.

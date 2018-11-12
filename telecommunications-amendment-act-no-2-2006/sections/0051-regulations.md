@@ -10,8 +10,8 @@
 
     - **(iii)** determining the net cost referred to in section 93E:
 
-    - **(iv)** preparing a draft determination of the amount of revenue referred to in section 88(1)(a) or (b):
+    - **(iv)** preparing a draft determination of the amount of revenue referred to in section 88(1)﻿(a) or (b):
 
-    - **(v)** determining the amount of revenue referred to in section 91(1)(a) or (b).
+    - **(v)** determining the amount of revenue referred to in section 91(1)﻿(a) or (b).
 
 - **(2)** Section 101(2) is amended by omitting TSP and substituting TSO provider.

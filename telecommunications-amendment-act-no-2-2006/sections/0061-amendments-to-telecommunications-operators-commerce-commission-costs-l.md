@@ -10,8 +10,6 @@
 
   - **(b)** all liable persons' TSO-qualified revenues
 
-  .
-
 - **(3)** Regulation 4 is amended by revoking the definition of *revenue amount* and substituting the following definition:
 
   **revenue amount**, in relation to a telecommunications operator, means—
@@ -20,10 +18,6 @@
 
   - **(b)** as the case may be, the amount of a liable person's TSO-qualified revenue
 
-  .
-
-- **(4)** Regulation 9(2)(c) is amended by revoking subparagraph (i) and substituting the following subparagraph:
+- **(4)** Regulation 9(2)﻿(c) is amended by revoking subparagraph (i) and substituting the following subparagraph:
 
   - **(i)** any costs of the Commission in relation to a determination or application for a determination that are met by the parties to the determination under section 55 of the Act; and.
-
-  .

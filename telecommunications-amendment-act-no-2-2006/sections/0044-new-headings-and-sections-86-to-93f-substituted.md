@@ -40,7 +40,7 @@ The Commission must make reasonable efforts to do the following things not later
 
   - **(g)** the reasons for the determination.
 
-- **(2)** To avoid doubt, the Commission may determine what revenue basis to use for the purposes of subsection (1)(c) (for example, a net-revenue basis).
+- **(2)** To avoid doubt, the Commission may determine what revenue basis to use for the purposes of subsection (1)﻿(c) (for example, a net-revenue basis).
 
 ## 89: Conferences on draft TSO cost allocation determination
 
@@ -76,7 +76,7 @@ The Commission must make reasonable efforts to do the following things not later
 
   - **(f)** the percentage of the net cost under section 93E(a) or, as the case may be, the specified amount to be paid by each liable person in relation to the TSO instrument to the TSO provider in respect of the financial year calculated in accordance with section 93F.
 
-- **(2)** To avoid doubt, the Commission may determine what revenue basis to use for the purposes of subsection (1)(c) (for example, a net-revenue basis).
+- **(2)** To avoid doubt, the Commission may determine what revenue basis to use for the purposes of subsection (1)﻿(c) (for example, a net-revenue basis).
 
 ### TSO cost calculation determination
 
@@ -172,11 +172,11 @@ The amount payable by a liable person in relation to a TSO instrument that must 
 
   where—
 
-  - **(a)** is the amount of the liable person's TSO-qualified revenue that is referred to in section 91(1)(b) (excluding any part of that revenue that was received for performing any obligation under a TSO instrument that contains a specified amount)
+  - **(a)** is the amount of the liable person's TSO-qualified revenue that is referred to in section 91(1)﻿(b) (excluding any part of that revenue that was received for performing any obligation under a TSO instrument that contains a specified amount)
 
-  - **(b)** is the amount of the TSO provider's TSO-qualified revenue referred to in section 91(1)(a) (excluding any part of that revenue that was received for performing any obligation under a TSO instrument that contains a specified amount)
+  - **(b)** is the amount of the TSO provider's TSO-qualified revenue referred to in section 91(1)﻿(a) (excluding any part of that revenue that was received for performing any obligation under a TSO instrument that contains a specified amount)
 
-  - **(c)** is the sum of the amounts of each liable person's TSO-qualified revenue referred to in section 91(1)(b)
+  - **(c)** is the sum of the amounts of each liable person's TSO-qualified revenue referred to in section 91(1)﻿(b)
 
   - **(d)** is the specified amount
 

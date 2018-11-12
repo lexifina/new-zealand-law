@@ -12,6 +12,4 @@ The following section is inserted after section 9:
 
   - **(c)** must make available reports, summaries, and information about the things referred to in paragraphs (a) and (b).
 
-- **(2)** The function in subsection (1)(c) does not require the Commission to release all documents that the Commission produces or acquires under this section.
-
-.
+- **(2)** The function in subsection (1)﻿(c) does not require the Commission to release all documents that the Commission produces or acquires under this section.

@@ -16,7 +16,7 @@ Section 79 is repealed and the following section substituted:
 
   - **(e)** a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of each of them.
 
-- **(2)** For the purposes of subsection (1)(c), a body corporate is an associate of another if that body corporate is able, whether directly or indirectly, to exert a substantial degree of influence over the activities of the other.
+- **(2)** For the purposes of subsection (1)﻿(c), a body corporate is an associate of another if that body corporate is able, whether directly or indirectly, to exert a substantial degree of influence over the activities of the other.
 
 - **(3)** A body corporate is not able to exert a substantial degree of influence over another body corporate for the purposes of subsection (2) just because—
 

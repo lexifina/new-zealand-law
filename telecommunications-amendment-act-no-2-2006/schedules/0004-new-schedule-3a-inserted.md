@@ -22,11 +22,11 @@ In this schedule, unless the context otherwise requires,—
 
   - **(ii)** as the case may be, an undertaking
 
-**proposed addition** has the meaning set out in clause 8(1)(b) of Schedule 3
+**proposed addition** has the meaning set out in clause 8(1)﻿(b) of Schedule 3
 
 **proposed alteration** has the meaning set out in clause 1(1) of Schedule 3
 
-**proposed omission** has the meaning set out in clause 8(1)(a) of Schedule 3
+**proposed omission** has the meaning set out in clause 8(1)﻿(a) of Schedule 3
 
 **proposed regulatory change** means—
 
@@ -128,7 +128,7 @@ If the Minister accepts the Commission's recommendation that the Minister should
 
   - **(b)** any further period that the Commission and the relevant access provider may agree.
 
-- **(2)** The Commission must consult with every person who has a material interest in the matter before agreeing to a further period under subclause (1)(b).
+- **(2)** The Commission must consult with every person who has a material interest in the matter before agreeing to a further period under subclause (1)﻿(b).
 
 - **(3)** Despite subclause (1), the Commission may make a recommendation in the final report to the Minister that, having regard to the matters specified in subclause (4), the registration of an undertaking should expire earlier than the 5-year period referred to in subclause (1).
 
@@ -256,6 +256,6 @@ An application under clause 13 must—
 
   - **(c)** consider those submissions.
 
-- **(2)** The closing date for submissions must not be earlier than 10 working days after the date on which public notice is given under subclause (1)(a).
+- **(2)** The closing date for submissions must not be earlier than 10 working days after the date on which public notice is given under subclause (1)﻿(a).
 
 - **(3)** Before determining the application, the commission must give the access provider who made the application a reasonable opportunity to amend it in light of any submissions received by the Commission under this clause.

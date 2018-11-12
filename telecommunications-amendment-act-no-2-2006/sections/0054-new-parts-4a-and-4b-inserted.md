@@ -22,9 +22,9 @@ Section 156B applies to a person who commits any of the following breaches:
 
 - **(e)** fails, without reasonable excuse, to provide to the Commission not later than the time specified by it—
 
-  - **(i)** the statement referred to in section 45(2)(b)(i):
+  - **(i)** the statement referred to in section 45(2)﻿(b)﻿(i):
 
-  - **(ii)** all the information referred to in section 45(2)(b) (ii):
+  - **(ii)** all the information referred to in section 45(2)﻿(b) (ii):
 
 - **(f)** knowingly provides false or misleading information or documents under section 45 or under the notice requirement (if any) set out in subpart 1 of Part 2 of Schedule 1 in respect of the applicable final pricing principle:
 
@@ -116,7 +116,7 @@ In making a decision about what action to take under section 156B, the Commissio
 
   - **(c)** promptly give written notice of its decision and the reasons for its decision to the person who made the objection.
 
-- **(2)** If the Commission refuses the objection, the notice under subsection (1)(c) must also contain the following particulars:
+- **(2)** If the Commission refuses the objection, the notice under subsection (1)﻿(c) must also contain the following particulars:
 
   - **(a)** the address at which the pecuniary penalty may be paid or an explanation of how payment of the pecuniary penalty is to be made, or both:
 
@@ -126,7 +126,7 @@ In making a decision about what action to take under section 156B, the Commissio
 
   - **(d)** a statement of the person's right to appeal, under section 156I, against the Commission's decision to refuse the objection.
 
-- **(3)** If the Commission accepts the objection, the notice under subsection (1)(c) must also contain a statement that the civil infringement notice has been withdrawn.
+- **(3)** If the Commission accepts the objection, the notice under subsection (1)﻿(c) must also contain a statement that the civil infringement notice has been withdrawn.
 
 ## 156G: Effect of withdrawal of civil infringement notice
 
@@ -144,7 +144,7 @@ In making a decision about what action to take under section 156B, the Commissio
 
   - **(a)** is served with a civil infringement notice; and
 
-  - **(b)** fails to pay the whole, or any part, of the pecuniary penalty on or before the later of the time specified in that notice or in the notice under section 156F(1)(c).
+  - **(b)** fails to pay the whole, or any part, of the pecuniary penalty on or before the later of the time specified in that notice or in the notice under section 156F(1)﻿(c).
 
 - **(2)** The consequence is that the Commission may recover from the person, as a debt due to the Commission, in a District Court,—
 
@@ -158,7 +158,7 @@ In making a decision about what action to take under section 156B, the Commissio
 
 - **(1)** A person may appeal to a District Court if the person is dissatisfied with a decision of the Commission to refuse the person's objection to a civil infringement notice.
 
-- **(2)** An appeal under subsection (1) must be brought within 20 working days after the date on which the notice under section 156F(1)(c) is given.
+- **(2)** An appeal under subsection (1) must be brought within 20 working days after the date on which the notice under section 156F(1)﻿(c) is given.
 
 - **(3)** An appeal under subsection (1) does not operate as a stay of the civil infringement notice.
 
@@ -212,7 +212,7 @@ In making a decision about what action to take under section 156B, the Commissio
 
 - **(3)** The amount of ally pecuniary penalty for each act or omission must not exceed—
 
-  - **(a)** $10 million for a breach referred to in subsection (1)(a); and
+  - **(a)** $10 million for a breach referred to in subsection (1)﻿(a); and
 
   - **(b)** $1 million for a breach referred to in section 156A(g) in relation to the accounting separation requirements in section 69ZB; and
 
@@ -230,7 +230,7 @@ In making a decision about what action to take under section 156B, the Commissio
 
 - **(1)** In addition to a pecuniary penalty imposed under section 156L, the High Court may, for a continuing breach of any of the provisions referred to in section 156L(1), impose for each day or part of a day during which the breach continues a further penalty of—
 
-  - **(a)** $500,000 for a breach referred to in section 156L(1)(a); and
+  - **(a)** $500,000 for a breach referred to in section 156L(1)﻿(a); and
 
   - **(b)** $50,000 for a breach referred to in section 156A(g) in relation to an information disclosure requirement made under section 69ZB(7), 69ZC(4), or 69ZF(2); and
 
@@ -280,19 +280,19 @@ In sections 156O to 156R,—
 
     - **(ii)** to take, or join another party in taking, enforcement action for the enforceable matter in the High Court under section 156P.
 
-- **(3)** In deciding whether to take the action referred to in subsection (2)(b)(i), the Commission must consult with interested parties.
+- **(3)** In deciding whether to take the action referred to in subsection (2)﻿(b)﻿(i), the Commission must consult with interested parties.
 
-- **(4)** In deciding whether to take the action referred to in subsection (2)(b)(ii), the Commission—
+- **(4)** In deciding whether to take the action referred to in subsection (2)﻿(b)﻿(ii), the Commission—
 
   - **(a)** must consider the purpose set out in section 18; and
 
   - **(b)** may consider the financial means of the complainant.
 
-- **(5)** For the purposes of subsection (2)(b)(i), section 58 applies to the enforceable matter with any necessary modifications.
+- **(5)** For the purposes of subsection (2)﻿(b)﻿(i), section 58 applies to the enforceable matter with any necessary modifications.
 
 - **(6)** The Commission must promptly give written notice to the complainant of the Commission's decision on the complaint.
 
-- **(7)** Subsection (2)(b)(i) does not apply in the case of a separation undertaking under Part 2A.
+- **(7)** Subsection (2)﻿(b)﻿(i) does not apply in the case of a separation undertaking under Part 2A.
 
 ## 156P: Enforcement by High Court
 
@@ -340,19 +340,21 @@ The amount of any pecuniary penalty imposed under section 156Q(2) must not excee
 
 ## 156T: Process to apply before Part may be commenced
 
-- **(1)** The Minister may recommend the making of an Order in Council under section 156S(1) only if the Minister is satisfied, at the time of making the recommendation, that—
+- **(1)** The Minister may recommend the making of an Order in Council under section 156S(1) only if the Minister is satisfied, at the time of making the recommendation, that any of the following applies:
 
-  - **(a)** a reasonable period of time has elapsed since the commencement of the Telecommunications Amendment Act 2006 to enable the telecommunications industry to establish its own complaints resolution system; and
+  - **(a)** no industry-based complaints resolution system has been established:
 
-  - **(b)** any of the following applies:
+  - **(b)** an industry-based complaints resolution system has been established, but in the Minister's opinion it has failed to achieve the purpose of this Part set out in section 156U and the objectives of a consumer complaints system set out in section 156X:
 
-    - **(i)** no industry-based complaints resolution system has been established during that period; or
+  - **(c)** the provisions being brought into force by the Order in Council are necessary to implement Government policy:
 
-    - **(ii)** an industry-based complaints resolution system has been established during that period, but in the Minister's opinion it has failed to achieve the purpose of this Part set out in section 156U and the objectives of a consumer complaints system set out in section 156X; or
+  - **(d)** the Commission has reported to the Minister under section 246(5)﻿(c) that, in relation to an industry dispute resolution scheme (as defined in Part 7),—
 
-    - **(iii)** the provisions are necessary to implement Government policy.
+    - **(i)** the scheme fails to achieve the purpose set out in section 247; or
 
-- **(2)** The Minister may not recommend the making of an Order in Council under section 156S(1) unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 156ZJ.
+    - **(ii)** the scheme provider fails to achieve the purpose set out in section 248.
+
+- **(2)** The Minister may not recommend the making of an Order in Council under subsection (1)﻿(a) to (c) unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 156ZJ.
 
 ## 156U: Purpose of this Part
 
@@ -376,7 +378,11 @@ The amount of any pecuniary penalty imposed under section 156Q(2) must not excee
 
   - **(c)** set rules about the funding of the system.
 
-- **(2)** To avoid doubt, this Part does not preclude the existence of 1 or more industry-based complaints resolution systems in addition to 1 or more systems appointed under this Part.
+- **(2)** To avoid doubt, this Part does not preclude—
+
+  - **(a)** the existence of 1 or more industry-based complaints resolution systems in addition to 1 or more systems appointed under this Part; and
+
+  - **(b)** the dispute resolution scheme provider for a Commission RSQ code being the person responsible for a consumer complaints system.
 
 ## 156V: Interpretation
 
@@ -446,6 +452,8 @@ In this Part, unless the context otherwise requires,—
 
   - **(b)** on an Internet site in an electronic form that is publicly available at all reasonable times.
 
+- **(4)** To avoid doubt, a consumer complaints system may resolve complaints by consumers against service providers in relation to a Commission RSQ code.
+
 ## 156YA: Obligation to publish rules
 
 The person responsible for an appointed consumer complaints system must make copies of the rules about the system available for inspection by the public, free of charge,—
@@ -466,7 +474,7 @@ The person responsible for an appointed consumer complaints system must notify t
 
   - **(b)** considers the proposed change is not adequate and does not comply with the principles listed in section 156X(2).
 
-- **(2)** If subsection (1)(b) applies, the rule change must not be made.
+- **(2)** If subsection (1)﻿(b) applies, the rule change must not be made.
 
 - **(3)** If the Minister does not notify the person responsible for the system in accordance with subsection (1) within 45 working days of the notification of the change of rules, the change is treated as having been approved by the Minister.
 
@@ -572,7 +580,7 @@ The functions and duties of the consumer complaints adjudicator are—
 
     - **(ii)** take any remedial action that the adjudicator thinks fit.
 
-- **(2)** Any compensation ordered to be paid under subsection (1)(b)(i) must not exceed $12,000.
+- **(2)** Any compensation ordered to be paid under subsection (1)﻿(b)﻿(i) must not exceed $12,000.
 
 ## 156ZF: Right of appeal
 
@@ -660,4 +668,7 @@ The purpose of this subpart is to provide for the recovery from applicable servi
 
 ## History
 
+- Section 54: amended, on 13 November 2018, by section 33 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 54: amended, on 13 November 2018, by section 34 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 54: amended, on 13 November 2018, by section 35 of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 54: amended, on 1 July 2011, by section 26(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27)

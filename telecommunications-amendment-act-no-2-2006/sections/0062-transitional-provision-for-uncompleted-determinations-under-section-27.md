@@ -12,4 +12,4 @@
 
   - **(b)** subpart 2A of Part 2 of the principal Act (as inserted by this Act) as if the determination under section 27 were a standard terms determination.
 
-- **(3)** For the purposes of subsection (2)(b), the provisions of subpart 2A of Part 2 of the principal Act (as inserted by this Act) apply with any necessary modifications.
+- **(3)** For the purposes of subsection (2)﻿(b), the provisions of subpart 2A of Part 2 of the principal Act (as inserted by this Act) apply with any necessary modifications.

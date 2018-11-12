@@ -8,8 +8,6 @@ Insert above clause 1:
 
 ### 1: Telecommunications access codes prepared by Forum
 
-.
-
 *Clause 1*
 
 Add as subclause (2):
@@ -74,8 +72,6 @@ Paragraph (d): repeal and substitute:
 
   - **(ii)** is supported by at least 75% of eligible persons who voted on the draft code; and
 
-.
-
 *Clause 8*
 
 Insert before subclause (1):
@@ -122,13 +118,11 @@ Despite clauses 9 and 10, the Con-mission must refuse to approve a draft code if
 
 *Clause 12*
 
-Subclause (2)(a): repeal and substitute:
+Subclause (2)﻿(a): repeal and substitute:
 
 - **(a)** requested to do so by 75% of eligible persons who voted on the approved code; and
 
-.
-
-Subclause (2)(b): insert or clause 3A after clause 3.
+Subclause (2)﻿(b): insert or clause 3A after clause 3.
 
 New subclause (3): add:
 

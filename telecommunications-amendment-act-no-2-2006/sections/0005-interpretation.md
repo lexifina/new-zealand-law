@@ -8,8 +8,6 @@
 
   - **(b)** means, in relation to a service that is supplied under a registered undertaking, the person that provided the undertaking under Schedule 3A
 
-  .
-
 - **(2)** Section 5 is amended by repealing the definition of *access seeker* and substituting the following definition:
 
   **access seeker**—
@@ -21,8 +19,6 @@
 - **(3)** Section 5 is amended by repealing the definition of *financial year* and substituting the following definition:
 
   **financial year**, in relation to a TSO provider, means a period of 12 months beginning on 1 July in any year and ending on 30 June in the following year during some or all of which a TSO provider supplies services under a TSO instrument
-
-  .
 
 - **(4)** The definition of *liable person* in section 5 is amended by omitting TSP and substituting TSO provider.
 
@@ -36,8 +32,6 @@
 
   - **(c)** directory services in respect of PSTN numbers
 
-  .
-
 - **(6)** The definition of *local loop network* in section 5 is repealed.
 
 - **(7)** Section 5 is amended by repealing the definition of *party* or *parties* and substituting the following definition:
@@ -50,13 +44,9 @@
 
   - **(c)** for a registered undertaking under Schedule 3A, the access provider of the service and the Commission
 
-  .
-
 - **(8)** Section 5 is amended by inserting the following definition in its appropriate alphabetical order:
 
   **registered undertaking** has the meaning set out in clause 1 of Schedule 3A
-
-  .
 
 - **(9)** The definition of *specified amount* in section 5 is amended by omitting section 70(5) and substituting section 71A.
 
@@ -77,5 +67,3 @@
   - **(b)** telecommunications services by means that rely primarily on the existence of its PSTN or any other PSTN:
 
   - **(c)** directory services in respect of PSTN numbers
-
-  .

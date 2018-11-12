@@ -94,7 +94,7 @@ In this Part, unless the context otherwise requires,—
 
 ## 69E: Meaning of equivalence
 
-Section 69D(1)(f) requires equivalence of supply of wholesale telecommunications services and access to Telecom's network so that third party access seekers are treated in the same or an equivalent way to Telecom's own business operations, including in relation to pricing, procedures, operational support, supply of information, and other relevant matters.
+Section 69D(1)﻿(f) requires equivalence of supply of wholesale telecommunications services and access to Telecom's network so that third party access seekers are treated in the same or an equivalent way to Telecom's own business operations, including in relation to pricing, procedures, operational support, supply of information, and other relevant matters.
 
 ## 69F: Minister must determine further requirements for separation plan
 
@@ -108,7 +108,7 @@ Section 69D(1)(f) requires equivalence of supply of wholesale telecommunications
 
   - **(c)** the matters that must be addressed in the separation undertakings, and the minimum requirements for those undertakings.
 
-- **(3)** In specifying the relevant services under subsection (2)(b), the Minister is not required to list individual named services and may instead—
+- **(3)** In specifying the relevant services under subsection (2)﻿(b), the Minister is not required to list individual named services and may instead—
 
   - **(a)** provide a general description of the type or class of service, for example, all broadband services:
 
@@ -172,11 +172,11 @@ Section 69D(1)(f) requires equivalence of supply of wholesale telecommunications
 
 ## 69J: Amendment of separation plan after public comments
 
-- **(1)** The Minister must, as soon as practicable after the date specified in section 69I(1)(c), give Telecom a copy of all written comments that the Minister receives under that section.
+- **(1)** The Minister must, as soon as practicable after the date specified in section 69I(1)﻿(c), give Telecom a copy of all written comments that the Minister receives under that section.
 
 - **(2)** Telecom must, in consultation with the Minister, prepare an amended separation plan.
 
-- **(3)** Telecom must, not later than 15 working days after the date specified in section 69I(1)(c) (or a later date that the Minister may allow), give to the Minister—
+- **(3)** Telecom must, not later than 15 working days after the date specified in section 69I(1)﻿(c) (or a later date that the Minister may allow), give to the Minister—
 
   - **(a)** an amended separation plan; and
 
@@ -200,7 +200,7 @@ Section 69D(1)(f) requires equivalence of supply of wholesale telecommunications
 
 ## 69L: Minister may amend separation plan to give better effect to this Part
 
-- **(1)** As soon as practicable after receiving an amended separation plan under section 69K(2)(c), the Minister must—
+- **(1)** As soon as practicable after receiving an amended separation plan under section 69K(2)﻿(c), the Minister must—
 
   - **(a)** approve the plan; or
 
@@ -216,7 +216,7 @@ Section 69D(1)(f) requires equivalence of supply of wholesale telecommunications
 
   - **(a)** a draft separation plan within the time specified in section 69H(2); or
 
-  - **(b)** an amended separation plan within the time specified in section 69J(3) or 69K(2)(c).
+  - **(b)** an amended separation plan within the time specified in section 69J(3) or 69K(2)﻿(c).
 
 - **(2)** This Part applies to a separation plan prepared under subsection (1) with necessary modifications.
 
@@ -464,7 +464,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(k)** make requirements in respect of all or part of the relevant business.
 
-- **(2)** Subsection (1)(j) does not limit section 16 of the Interpretation Act 1999.
+- **(2)** Subsection (1)﻿(j) does not limit section 16 of the Interpretation Act 1999.
 
 ## 69ZE: Publication of Commission's information disclosure requirements
 
@@ -478,7 +478,7 @@ The Commission must give public notice of requirements made under this Part.
 
   - **(b)** any further statements, reports, agreements, particulars, and other information requested in writing by the Commission for the purpose of monitoring the person's compliance with the requirements made under this Part.
 
-- **(2)** Every person to whom a request is made under subsection (1)(b) must comply with that request within the period specified by the Commission.
+- **(2)** Every person to whom a request is made under subsection (1)﻿(b) must comply with that request within the period specified by the Commission.
 
 - **(3)** The Commission may require all or any statements, reports, agreements, particulars, and other information supplied under subsection (1) to be either or both—
 
@@ -499,5 +499,3 @@ The Commission must, as soon as practicable after the Commission is supplied wit
 - **(1)** Any person who is required under this Part to provide copies of information, on request, to the public may charge for providing those copies.
 
 - **(2)** A charge must be no more than is reasonably required to recover the costs of providing those copies.
-
-.

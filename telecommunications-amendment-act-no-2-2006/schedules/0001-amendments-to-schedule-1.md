@@ -10,8 +10,6 @@ Insert, in its appropriate alphabetical order:
 
 **local loop network** means that part of Telecom's copper network that connects the end user's building (or, where relevant, the building distribution frames) to the handover point in Telecom's local telephone exchange or distribution cabinet (or equivalent facility)
 
-.
-
 *Clause 5*
 
 Add:
@@ -167,7 +165,7 @@ Omit from the item *Interconnection with fixed PSTN other than Telecom's* the it
 
 *Part 3 of Schedule 1*
 
-Omit from the item *National Roaming* paragraph (d)(ii) of the item *Conditions* and substitute the following item:
+Omit from the item *National Roaming* paragraph (d)﻿(ii) of the item *Conditions* and substitute the following item:
 
 |  |  | (ii) | the provision for roll-out of a new national cellular mobile telephone network before the date on which the Commission must next consider, under clause 1(3) of Schedule 3, whether there are reasonable grounds for commencing an investigation into whether the national roaming service should be omitted from this schedule under section 66(b): |
 | --- | --- | --- | --- |
