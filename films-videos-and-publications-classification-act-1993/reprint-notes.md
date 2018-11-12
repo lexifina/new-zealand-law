@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): section 40
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 15
 
