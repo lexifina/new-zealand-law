@@ -28,7 +28,7 @@
 
 - **(4)** For the purposes of this section, Part 3 of the Summary Proceedings Act 1957 (which relates to the enforcement of fines) applies, with any necessary modifications, to a fine imposed by the ICC.
 
-- **(5)** Despite subsection (4), an order may not be made under Part 3 of the Summary Proceedings Act 1957—
+- **(5)** Despite subsection (4), an order may not be made under Part 3 of the Summary Proceedings Act 1957—
 
   - **(a)** imposing a sentence for non-payment of a fine imposed by the ICC; or
 

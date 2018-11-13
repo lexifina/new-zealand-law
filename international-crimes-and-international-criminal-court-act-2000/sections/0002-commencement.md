@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(1): sections 6, 7, 14 to 23, Parts 3 to 10, sections 178 to 180, 183, 184, 186, 187, and the Schedule brought into force, on 1 July 2002, by the International Crimes and International Criminal Court Act Commencement Order 2002 (SR 2002/131).
+- Section 2(1): sections 6, 7, 14 to 23, Parts 3 to 10, sections 178 to 180, 183, 184, 186, 187, and the Schedule brought into force, on 1 July 2002, by section 2 of the International Crimes and International Criminal Court Act Commencement Order 2002 (SR 2002/131).

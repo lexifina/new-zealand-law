@@ -36,7 +36,7 @@
 
   - **(b)** Part 6 of the High Court Rules 2016 apply, with any necessary modifications, to an order referred to in subsection (3)﻿(b)﻿(iii).
 
-- **(5)** Despite subsection (4), an order may not be made under Part 3 of the Summary Proceedings Act 1957—
+- **(5)** Despite subsection (4), an order may not be made under Part 3 of the Summary Proceedings Act 1957—
 
   - **(a)** imposing a sentence for non-payment of an order of the ICC requiring monetary payment; or
 

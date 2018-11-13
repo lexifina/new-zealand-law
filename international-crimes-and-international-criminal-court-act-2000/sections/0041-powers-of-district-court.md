@@ -18,7 +18,7 @@
 
 - **(4)**
 
-- **(5)** Section 169 of the Criminal Procedure Act 2011 and sections 27, 30 to 33, 35, 37 to 39, 44, 45, and 52 of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under section 46 or section 49.
+- **(5)** Section 169 of the Criminal Procedure Act 2011 and sections 27, 30 to 33, 35, 37 to 39, 41 to 43 and 52 of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under section 46 or section 49.
 
 - **(6)** To avoid doubt, if an application is made for the variation of conditions of bail of a person who is detained under section 46 or section 49, the procedure in section 40(1) and (2) applies.
 
@@ -34,5 +34,6 @@
 - Section 41(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(4): repealed, on 19 December 2002, by section 4(3) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
 - Section 41(5): substituted, on 19 December 2002, by section 4(4) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(5): amended, on 14 November 2018, by section 101 of the Courts Matters Act 2018 (2018 No 50).
 - Section 41(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(6): added, on 19 December 2002, by section 4(4) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).

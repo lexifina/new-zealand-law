@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 112(1): substituted, on 1 December 2009, by section 198 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 112(1): substituted, on 1 December 2009, by section 198 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
