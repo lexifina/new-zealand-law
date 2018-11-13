@@ -1,6 +1,6 @@
 # Section 16: Hearing of proceedings
 
-- **(1)** The procedure for the institution, hearing, and determination of any proceedings before an Authority shall, subject to the provisions of the Act authorising the hearing and determination of the objection or challenge by an Authority, be in accordance with the provisions of this Act and with any regulations relating to those proceedings, and, subject to those provisions, an Authority may determine the Authority’s own procedure.
+- **(1)** The procedure for the institution, hearing, and determination of any proceedings before an Authority shall, subject to the provisions of the Act authorising the hearing and determination of the objection or challenge by an Authority, be in accordance with the provisions of this Act and with any regulations relating to those proceedings, and, subject to those provisions and any practice notes issued under section 25B, an Authority may determine the Authority’s own procedure.
 
 - **(2)** For the purpose of hearing and determining any objection or challenge, an Authority shall have all the powers, duties, functions, and discretions of the Commissioner in making the determination.
 
@@ -15,6 +15,7 @@
 ## History
 
 - Section 16 heading: substituted, on 26 July 1996 (applying on and after 1 October 1996), by section 4 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 16(1): amended, on 14 November 2018, by section 315 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 16(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(1)﻿(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 16(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(1)﻿(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 16(2): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(2) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).

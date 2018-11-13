@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
+Part 1 subpart 21
+
 District Court Act 2016 (2016 No 49): section 261
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 213–217

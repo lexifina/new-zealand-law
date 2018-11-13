@@ -28,7 +28,7 @@
 
   - **(b)** a co-operative dairy company within the meaning of the Co-operative Dairy Companies Act 1949 or Part 3 of the Co-operative Companies Act 1996
 
-  **widely-held company** has the same meaning as in section YA 1 of the Income Tax Act 2007.
+  **widely-held company** has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
 ## History
 
@@ -42,4 +42,4 @@
 - Section 17(2C): amended, on 23 September 1997, by section 122(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 17(3): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
 - Section 17(4) *co-operative company*: substituted, on 1 September 1996, by section 51 of the Co-operative Companies Act 1996 (1996 No 24).
-- Section 17(4) *widely-held company*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 17(4) *widely-held company*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
