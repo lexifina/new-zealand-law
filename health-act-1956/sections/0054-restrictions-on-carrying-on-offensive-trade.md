@@ -4,7 +4,7 @@
   For the purposes of this subsection a person who recommences an offensive trade in any premises after not less than 2 years' disuse of those premises for the purposes of any such trade shall be deemed to establish an offensive trade.
 
 - **(2)** Where any local authority consents to the establishment of any offensive trade under this section, and the premises or proposed premises on which the offensive trade is to be carried on are or will be situated within 8 kilometres of any part of the boundary of the district of any other local authority, the consenting local authority shall forthwith give notice in writing to that other local authority of the fact that the consent has been given.
-  In any such case, the consent shall not take effect until after the expiry of 3 months from the date of the notice or, if within that period that other local authority gives notice of appeal under section 55, until the appeal is heard and the consent is confirmed by the Board of Appeal:
+  In any such case, the consent shall not take effect until after the expiry of 3 months from the date of the notice or, if within that period that other local authority gives notice of appeal under section 55, until the appeal is heard and the consent is confirmed by the District Court:
 
   provided that if within the said period of 3 months that other local authority notifies the consenting local authority that it does not intend to appeal against the consent, the consent shall thereupon take effect.
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 54(2): amended, on 14 November 2018, by section 72 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 54(2): amended, on 23 November 1973, by section 4(1) of the Health Amendment Act 1973 (1973 No 111).
 - Section 54(5) proviso: repealed, on 1 April 1974, by section 4(2) of the Health Amendment Act 1973 (1973 No 111).
 - Section 54(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

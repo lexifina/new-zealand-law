@@ -1,4 +1,0 @@
-# Section 59: Appeal against decision of local authority or medical officer of health
-
-Any person who is aggrieved by the refusal of any local authority or of the medical officer of health to consent to the establishment or extension of any stock saleyard, or by the refusal of any local authority to register or renew the registration of any premises, under section 58 may, within 3 months after being notified of the refusal, give notice of appeal, in writing, to the Minister, who shall take all steps necessary to constitute a board of appeal under section 124, and the provisions of that section shall apply accordingly.
-One of the assessors under that section shall be appointed on the recommendation of the local authority or, as the case may require, the Director-General, and the other on the recommendation of the appellant.

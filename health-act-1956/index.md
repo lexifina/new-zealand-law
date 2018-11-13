@@ -135,14 +135,14 @@
 *Offensive trades*
 
 - [Section 54: Restrictions on carrying on offensive trade](sections/0054-restrictions-on-carrying-on-offensive-trade.md)
-- [Section 55: Appeal against decision of local authority or medical officer of health](sections/0055-appeal-against-decision-of-local-authority-or-medical-officer-of-healt.md)
+- [Section 55: Appeal against decision refusing consent for offensive trade or refusing registration of premises for offensive trade](sections/0055-appeal-against-decision-refusing-consent-for-offensive-trade-or-refusi.md)
 - [Section 56: Local authority to notify medical officer of health of registered chemical works](sections/0056-local-authority-to-notify-medical-officer-of-health-of-registered-chem.md) *(repealed)*
 
 *Animals*
 
 - [Section 57: Local authority may restrict keeping of animals](sections/0057-local-authority-may-restrict-keeping-of-animals.md) *(repealed)*
 - [Section 58: Restrictions on establishment of stock saleyards](sections/0058-restrictions-on-establishment-of-stock-saleyards.md)
-- [Section 59: Appeal against decision of local authority or medical officer of health](sections/0059-appeal-against-decision-of-local-authority-or-medical-officer-of-healt.md)
+- [Section 59: Appeal against decision refusing consent for stock saleyard or refusing registration of premises for stock saleyard](sections/0059-appeal-against-decision-refusing-consent-for-stock-saleyard-or-refusin.md)
 
 *Pollution of watercourses, etc*
 
@@ -626,7 +626,7 @@
 
 - [Section 123: Powers of Director-General on default by local authority](sections/0123-powers-of-director-general-on-default-by-local-authority.md)
 - [Section 123A: Mandamus](sections/0123a-mandamus.md)
-- [Section 124: Constitution and powers of boards of appeal](sections/0124-constitution-and-powers-of-boards-of-appeal.md)
+- [Section 124: Constitution and powers of boards of appeal](sections/0124-constitution-and-powers-of-boards-of-appeal.md) *(repealed)*
 - [Section 125: Medical examination of children](sections/0125-medical-examination-of-children.md)
 - [Section 126: Infirm and neglected persons](sections/0126-infirm-and-neglected-persons.md)
 - [Section 126A: Persons attempting to commit suicide](sections/0126a-persons-attempting-to-commit-suicide.md) *(repealed)*
