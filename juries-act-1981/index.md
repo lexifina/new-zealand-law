@@ -34,7 +34,7 @@
 - [Section 15: Registrar's discretion and duty to excuse from jury service on particular occasion](sections/0015-registrar-s-discretion-and-duty-to-excuse-from-jury-service-on-particu.md)
 - [Section 15A: Registrar's discretion and duty to excuse from jury service permanently](sections/0015a-registrar-s-discretion-and-duty-to-excuse-from-jury-service-permanentl.md)
 - [Section 16: Judge's discretion to excuse from jury service on particular occasion](sections/0016-judge-s-discretion-to-excuse-from-jury-service-on-particular-occasion.md)
-- [Section 16AA: Judge may discharge summons of person with disability or language difficulty](sections/0016aa-judge-may-discharge-summons-of-person-with-disability-or-language-diff.md)
+- [Section 16AA: Judge may cancel summons of person with disability or language difficulty](sections/0016aa-judge-may-cancel-summons-of-person-with-disability-or-language-difficu.md)
 - [Section 16A: Judge may order removal of trial if no courtroom available](sections/0016a-judge-may-order-removal-of-trial-if-no-courtroom-available.md)
 
 *Constitution of jury*

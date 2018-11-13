@@ -18,7 +18,7 @@
 
   - **(b)** the Registrar has, under section 15, excused the person from jury service on a particular occasion; or
 
-  - **(ba)** the Registrar has, under section 15A, excused the person from jury service permanently (unless the person's permanent excusal is cancelled under section 15A(3) before the person is summoned for jury service); or
+  - **(ba)** the Registrar has, under section 15A, excused the person from jury service permanently (unless the person's permanent excusal is cancelled under section 15A(3) before the person is summoned for jury service); or
 
   - **(c)** a Judge has, under section 16, excused the person from jury service on a particular occasion; or
 

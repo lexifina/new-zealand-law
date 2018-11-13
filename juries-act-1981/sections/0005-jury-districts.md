@@ -18,13 +18,21 @@
 
   - **(b)** no place included in a jury district for a court town is more than 45 km by the most practicable route from the courthouse in that town.
 
-- **(5)** In considering what advice he should give for the purposes of subsection (4) in respect of any place to which that subsection applies, the Minister of the Crown who is responsible for the Ministry of Justice shall have regard to—
+- **(5)** In considering what advice he or she should give for the purposes of subsection (4) in respect of any place to which that subsection applies, the Minister of the Crown who is responsible for the Ministry of Justice shall have regard to—
 
   - **(a)** the convenience of the residents in getting to and from a court for jury service; and
 
   - **(b)** the principle in criminal cases that, so far as practicable, the jury should be drawn from the community in which the alleged offence occurred; and
 
   - **(c)** the desirability of ensuring that, so far as practicable, the number of persons on the respective jury lists for different districts is roughly equal.
+
+- **(6)** If jury districts for the relevant High Court and District Court Registries are co-extensive jury districts, the same jury list can be used—
+
+  - **(a)** to compile jury lists for trials in both the High Court and the District Court held within the jury district; and
+
+  - **(b)** to create a jury panel and to summon and empanel jurors; and
+
+  - **(c)** for any related purpose.
 
 ## History
 
@@ -33,5 +41,7 @@
 - Section 5(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(3A): repealed (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(4): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(3) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(5): amended, on 14 November 2018, by section 142(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 5(5): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 5(5): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 5(6): inserted, on 14 November 2018, by section 142(2) of the Courts Matters Act 2018 (2018 No 50).

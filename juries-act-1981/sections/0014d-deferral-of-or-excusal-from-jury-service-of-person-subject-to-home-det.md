@@ -8,9 +8,9 @@
 
 - **(2)** The Registrar must, despite any provision of this Act to the contrary,—
 
-  - **(a)** permit the person to defer the person's attendance to serve as a juror under section 14B to a date after the person has ceased to be subject to the sentence of home detention; or
+  - **(a)** permit the person to defer the person's attendance to serve as a juror under section 14B to a date after the person has ceased to be subject to the sentence of home detention; or
 
-  - **(b)** excuse that person from serving as a juror on that occasion under section 15.
+  - **(b)** excuse that person from serving as a juror on that occasion under section 15.
 
 ## History
 

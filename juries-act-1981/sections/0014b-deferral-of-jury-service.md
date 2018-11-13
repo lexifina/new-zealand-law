@@ -10,7 +10,7 @@
 
 - **(2)** However, the Registrar may exercise that power—
 
-  - **(a)** only in respect of a summons that is not a replacement summons under section 14C(1)﻿(d); and
+  - **(a)** only in respect of a summons that is not a replacement summons under section 14C(1)﻿(c); and
 
   - **(b)** only once for each summons of that kind; and
 
@@ -20,6 +20,8 @@
 
   - **(a)** the nature of that person's occupation or business, or of any special and pressing commitment arising in the course of that person's occupation or business:
 
+  - **(aa)** that the person has difficulties in understanding or communicating in the English language, so that they are not capable of acting effectively as a juror:
+
   - **(b)** that person's disability:
 
   - **(c)** that person's state of health, or family commitments, or other personal circumstances.
@@ -27,3 +29,5 @@
 ## History
 
 - Section 14B: inserted, on 4 October 2010, by section 11(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14B(2)﻿(a): amended, on 14 November 2018, by section 144(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 14B(3)﻿(aa): inserted, on 14 November 2018, by section 144(2) of the Courts Matters Act 2018 (2018 No 50).

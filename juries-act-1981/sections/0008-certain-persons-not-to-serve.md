@@ -55,7 +55,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 8(h): replaced, on 30 July 2000, by section 6(2) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(h)﻿(iii): repealed, on 1 October 2003, by section 12(2) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 8(h)﻿(iv): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 8(haa): repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 8(haa): repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 8(ha): inserted, on 30 July 2000, by section 6(2) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(ha): amended, on 8 December 2009, by section 8(2) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 8(ha): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

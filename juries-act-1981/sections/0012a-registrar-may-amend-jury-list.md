@@ -10,7 +10,7 @@
 
   - **(d)** otherwise prevented or excused from serving on a jury by this Act or by order of a Judge; or
 
-  - **(da)** an applicant for deferral of jury service, under section 14B, whose application has been accepted but who has not yet been issued with a replacement summons under section 14C(1)﻿(d); or
+  - **(da)** an applicant for deferral of jury service, under section 14B, whose application has been accepted but who has not yet been issued with a replacement summons under section 14C(1)﻿(d); or
 
   - **(e)** dead.
 

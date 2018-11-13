@@ -14,7 +14,7 @@
 
   - **(a)** who, according to the electoral roll, holds any office, or is engaged in any occupation, referred to in section 8:
 
-  - **(b)** in respect of whom a direction is in force under section 115 of the Electoral Act 1993 that his or her name, residence, and occupation not be published.
+  - **(b)** in respect of whom a direction is in force under section 115 of the Electoral Act 1993 that his or her name, residence, and occupation not be published.
 
 ## History
 

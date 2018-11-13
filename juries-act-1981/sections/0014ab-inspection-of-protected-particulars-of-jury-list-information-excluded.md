@@ -1,6 +1,6 @@
 # Section 14AB: Inspection of protected particulars of jury list information excluded from panel
 
-- **(1)** The Registrar must comply with a request to make a copy of protected particulars excluded from a panel under section 13(1A) available for inspection by an eligible person if the request is made—
+- **(1)** The Registrar must comply with a request to make a copy of protected particulars excluded from a panel under section 13(1A) available for inspection by an eligible person if the request is made—
 
   - **(a)** by that eligible person; and
 

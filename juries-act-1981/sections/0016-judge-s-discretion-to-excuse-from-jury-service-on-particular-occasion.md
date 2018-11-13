@@ -20,7 +20,7 @@
 
   - **(a)** permit the person to defer jury service under section 14B:
 
-  - **(b)** excuse the person from attending as a juror (whether on that occasion, or in any court on any occasion) under section 15 or 15A.
+  - **(b)** excuse the person from attending as a juror (whether on that occasion, or in any court on any occasion) under section 15 or 15A.
 
 ## History
 
