@@ -2,11 +2,11 @@
 
 - **(1)** A debt or liquidated demand may be the subject of a declaration under section 10(1)﻿(b), but, subject to subsection (2) of this section, a claim for a debt or liquidated demand is not within the jurisdiction conferred by section 10(1)﻿(a) unless—
 
-  - **(a)** the applicant satisfies the Registrar, before the claim is lodged in the Tribunal, that the claim, or a part of the claim, is in dispute; or
+  - **(a)** the applicant satisfies a Registrar, before the claim is lodged in the Tribunal, that the claim, or a part of the claim, is in dispute; or
 
   - **(b)** the applicant either—
 
-    - **(i)** satisfies the Registrar before the claim is lodged in the Tribunal; or
+    - **(i)** satisfies a Registrar before the claim is lodged in the Tribunal; or
 
     - **(ii)** not having lodged or attempted to lodge the claim pursuant to subparagraph (i), satisfies the Tribunal at a hearing—
 
@@ -50,6 +50,8 @@
 
 ## History
 
+- Section 11(1)﻿(a): amended, on 14 November 2018, by section 63 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 11(1)﻿(b)﻿(i): amended, on 14 November 2018, by section 63 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 11(1)﻿(b)﻿(i): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 11(1)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 11(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

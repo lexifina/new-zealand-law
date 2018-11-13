@@ -14,7 +14,7 @@
 
 - **(4)** Upon a rehearing being granted,—
 
-  - **(a)** the Registrar shall notify all parties to the proceedings of the making of the order and of the time and place appointed for the rehearing; and
+  - **(a)** a Registrar shall notify all parties to the proceedings of the making of the order and of the time and place appointed for the rehearing; and
 
   - **(b)** the order or approval or variation made or given by the Tribunal upon the first hearing shall cease to have effect.
 
@@ -26,3 +26,4 @@
 
 - Section 49(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 49(2)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 49(4)﻿(a): amended, on 14 November 2018, by section 63 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

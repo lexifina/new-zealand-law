@@ -24,10 +24,20 @@
 
   - **(a)** that Referee's successor comes into office; or
 
-  - **(b)** the chief executive of the responsible department notifies that Referee that no successor to that Referee is to be appointed.
+  - **(b)** the chief executive notifies that Referee that no successor to that Referee is to be appointed.
+
+- **(7)** A Referee who continues in office for any period under subsection (6), unless he or she was removed from office, may act as a Referee during that period for the purpose of—
+
+  - **(a)** completing any proceedings partly or wholly heard by the Referee before the expiry of his or her term of office:
+
+  - **(b)** hearing any other proceedings.
+
+- **(8)** A Referee who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
 
 ## History
 
 - Section 7(3): amended, on 5 December 2013, by section 4 of the Disputes Tribunals Amendment Act 2013 (2013 No 113).
 - Section 7(4): amended, on 3 July 1998, by section 4 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
-- Section 7(6)﻿(b): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 7(6)﻿(b): amended, on 14 November 2018, by section 33(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 7(7): inserted, on 14 November 2018, by section 33(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 7(8): inserted, on 14 November 2018, by section 33(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

@@ -6,7 +6,7 @@
 
 - **(3)** Where, in any proceedings before the Tribunal, an acknowledgement from the applicant's insurer is lodged pursuant to subsection (1),—
 
-  - **(a)** notwithstanding anything in section 28(3), the Registrar shall not be required to give notice of those proceedings to that insurer; and
+  - **(a)** notwithstanding anything in section 28(3), a Registrar shall not be required to give notice of those proceedings to that insurer; and
 
   - **(b)** that insurer shall be deemed, for the purposes of this Act, to be a party to those proceedings.
 
@@ -14,3 +14,4 @@
 
 - Section 29(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 29(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 29(3)﻿(a): amended, on 14 November 2018, by section 63 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

@@ -14,7 +14,25 @@
 
   - **(f)** where it appears to the Tribunal that an agreement between the parties has been induced by fraud, misrepresentation, or mistake, or any writing purporting to express the agreement between the parties does not accord with their true agreement, the Tribunal may make an order varying, or setting aside, the agreement or the writing (either wholly or in part):
 
-  - **(g)** the Tribunal may make an order dismissing the claim.
+  - **(g)** the Tribunal may make an order dismissing the claim:
+
+  - **(h)** the Tribunal may strike out, in whole or in part, a proceeding if satisfied that it—
+
+    - **(i)** discloses no reasonable cause of action; or
+
+    - **(ii)** is likely to cause prejudice or delay; or
+
+    - **(iii)** is frivolous or vexatious; or
+
+    - **(iv)** is otherwise an abuse of process:
+
+  - **(i)** if a party is neither present nor represented at the hearing of a proceeding, the Tribunal may,—
+
+    - **(i)** if the party is required to be present, strike out the proceeding; or
+
+    - **(ii)** determine the proceeding in the absence of the party; or
+
+    - **(iii)** adjourn the hearing.
 
 - **(1A)** The Tribunal may record in an order made under subsection (1)﻿(a) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the District Court Act 2016 if—
 
@@ -71,6 +89,8 @@
 ## History
 
 - Section 19(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 19(1)﻿(h): inserted, on 14 November 2018, by section 40(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(1)﻿(i): inserted, on 14 November 2018, by section 40(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 19(1A): inserted, on 14 April 2014, by section 5 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
 - Section 19(1A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 19(1B): inserted, on 14 April 2014, by section 5 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).

@@ -1,6 +1,6 @@
 # Section 25: Notice of claim and of hearing
 
-- **(1)** When a claim is lodged in accordance with section 24, the Registrar shall—
+- **(1)** When a claim is lodged in accordance with section 24, a Registrar shall—
 
   - **(a)** fix a time and place of hearing and give notice of those details in the prescribed form to the applicant; and
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 25(1): amended, on 14 November 2018, by section 63 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 25(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -2,9 +2,9 @@
 
 - **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
-  - **(a)** wilfully assaults, insults, or obstructs a Referee, or any witness or any officer of the Tribunal during a sitting of the Tribunal or while a Referee, a witness, or an officer is going to, or returning from, a sitting of the Tribunal; or
+  - **(a)** wilfully insults or obstructs a Referee, or any witness or any officer of the Tribunal during a sitting of the Tribunal or while a Referee, a witness, or an officer is going to, or returning from, a sitting of the Tribunal; or
 
-  - **(b)** wilfully assaults, insults, or obstructs any person in attendance at a sitting of the Tribunal; or
+  - **(b)** wilfully insults or obstructs any person in attendance at a sitting of the Tribunal; or
 
   - **(c)** wilfully interrupts, or otherwise misbehaves at, a sitting of the Tribunal; or
 
@@ -15,7 +15,9 @@
 ## History
 
 - Section 56(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(1)﻿(a): amended, on 14 November 2018, by section 59 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 56(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 56(1)﻿(b): amended, on 14 November 2018, by section 59 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 56(1)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 56(1)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 56(1)﻿(d): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

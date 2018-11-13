@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
+Part 1 subpart 4
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Interest on Money Claims Act 2016 (2016 No 51): section 29
@@ -60,8 +63,6 @@ Hire Purchase Amendment Act 1999 (1999 No 6): section 3(a)
 Credit Contracts Amendment Act 1999 (1999 No 2): section 3
 
 Disputes Tribunals Amendment Act 1998
-
-Department of Justice (Restructuring) Act 1995 (1995 No 39): section 3(1)﻿(b)
 
 Disputes Tribunals Amendment Act 1995 (1995 No 8)
 
