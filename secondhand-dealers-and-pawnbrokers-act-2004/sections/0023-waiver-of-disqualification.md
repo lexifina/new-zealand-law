@@ -1,6 +1,6 @@
 # Section 23: Waiver of disqualification
 
-- **(1)** The Licensing Authority may waive disqualification under section 22 if—
+- **(1)** A Licensing Authority may waive disqualification under section 22 if—
 
   - **(a)** the disqualified person applies in writing to the Licensing Authority for a waiver; and
 
@@ -14,4 +14,9 @@
 
 - **(3)** A waiver expires on the expiry of any certificate or licence to which it relates.
 
-- **(4)** The Licensing Authority may, at any time, cancel a waiver, by notice in writing (with reasons) to the person concerned, if satisfied on reasonable grounds that the waiver should no longer apply.
+- **(4)** A Licensing Authority may, at any time, cancel a waiver, by notice in writing (with reasons) to the person concerned, if satisfied on reasonable grounds that the waiver should no longer apply.
+
+## History
+
+- Section 23(1): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 23(4): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

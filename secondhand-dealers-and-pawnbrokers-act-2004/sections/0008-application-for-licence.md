@@ -6,9 +6,9 @@
 
   - **(a)** in a form approved by the Licensing Authority; and
 
-  - **(b)** supported by a statutory declaration; and
+  - **(b)**
 
-  - **(c)** accompanied by the prescribed fee.
+  - **(c)** accompanied by any prescribed fee.
 
 - **(3)** An application by an individual must be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner, and must include the following information:
 
@@ -35,3 +35,8 @@
   - **(d)** the full name and date of birth of every person concerned in the management of the company:
 
   - **(e)** any other prescribed matters.
+
+## History
+
+- Section 8(2)﻿(b): repealed, on 14 November 2018, by section 276(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 8(2)﻿(c): amended, on 14 November 2018, by section 276(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

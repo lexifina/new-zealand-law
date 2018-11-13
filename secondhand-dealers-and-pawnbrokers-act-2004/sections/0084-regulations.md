@@ -16,9 +16,11 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - **(e)** prescribing a class or classes of secondhand dealers who are not engaged in business as secondhand dealers for the purposes of this Act:
 
-- **(f)** prescribing fees for the purposes of this Act:
+- **(f)** prescribing the matters for which fees are payable under this Act and the amount of those fees:
 
-- **(g)** prescribing the size or form of photographs that are required to accompany applications, and prescribing the manner in which they are to be authenticated:
+- **(fa)** providing for the exemption from fees, in whole or in part:
+
+- **(g)** prescribing the size or form of the photograph that is required to accompany an application, and prescribing the manner in which it is to be authenticated:
 
 - **(h)** prescribing alternative places in which, or arrangements under which, employee records, dealers records, pawnbrokers records, promoters records, and Internet auction providers records may be kept:
 
@@ -50,6 +52,13 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
   - **(b)** pawnbrokers are to be permitted under section 63(2)﻿(b) to dispose of goods through that Internet auction website:
 
-- **(p)** prescribing the matters to be included in the annual report of the Licensing Authority:
+- **(p)** prescribing the matters to be included in the annual report of the Licensing Authorities:
 
 - **(q)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+## History
+
+- Section 84(f): replaced, on 14 November 2018, by section 303 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 84(fa): inserted, on 14 November 2018, by section 303 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 84(g): replaced, on 14 November 2018, by section 303 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 84(p): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

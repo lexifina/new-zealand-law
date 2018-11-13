@@ -14,4 +14,8 @@
 
 - **(5)** A renewed licence is to be treated for all purposes as a new licence issued under section 9 or section 10, as applicable.
 
-- **(6)** A licence holder may, at any time, return his or her licence to the Licensing Authority, in which case the licence expires on the date on which the licence (and all certified copies) are received by the Licensing Authority.
+- **(6)** A licence holder may, at any time, return his or her licence to a Licensing Authority, in which case the licence expires on the date on which the licence (and all certified copies) are received by the Licensing Authority.
+
+## History
+
+- Section 15(6): amended, on 14 November 2018, by section 278 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

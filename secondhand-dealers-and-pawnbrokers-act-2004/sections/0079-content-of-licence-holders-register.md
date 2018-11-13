@@ -16,4 +16,8 @@ The licence holders register must contain the following information in relation 
 
 - **(g)** the street address of every place of business used by the licence holder:
 
-- **(h)** the licence holder’s email address, but only if the licence holder supplies that information and agrees to the Licensing Authority including it in the register.
+- **(h)** the licence holder’s email address, but only if the licence holder supplies that information and agrees to a Licensing Authority including it in the register.
+
+## History
+
+- Section 79(h): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

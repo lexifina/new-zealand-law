@@ -10,4 +10,8 @@
 
 - **(5)** A renewed certificate is to be treated for all purposes as a new certificate issued under section 28.
 
-- **(6)** A certificate holder may, at any time, return his or her certificate to the Licensing Authority, in which case the certificate expires on the date it is received by the Licensing Authority.
+- **(6)** A certificate holder may, at any time, return his or her certificate to a Licensing Authority, in which case the certificate expires on the date it is received by the Licensing Authority.
+
+## History
+
+- Section 30(6): amended, on 14 November 2018, by section 284 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

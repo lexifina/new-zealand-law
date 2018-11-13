@@ -1,6 +1,6 @@
 # Section 10: Issue of licence: company applicant
 
-- **(1)** The Licensing Authority must issue a licence to an applicant that is a company if—
+- **(1)** A Licensing Authority must issue a licence to an applicant that is a company if—
 
   - **(a)** the company is not disqualified under subsection (3) from holding a licence; and
 
@@ -20,4 +20,9 @@
 
   - **(b)** has had a licence cancelled within the past 5 years.
 
-- **(4)** For the purpose of checking whether or not a company is disqualified from holding a licence, the Licensing Authority may seek information about the company’s criminal convictions.
+- **(4)** For the purpose of checking whether or not a company is disqualified from holding a licence, a Licensing Authority may seek information about the company’s criminal convictions.
+
+## History
+
+- Section 10(1): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 10(4): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

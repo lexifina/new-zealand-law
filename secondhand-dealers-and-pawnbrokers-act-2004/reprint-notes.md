@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
+Part 1 subpart 19
+
 District Court Act 2016 (2016 No 49): section 261
 
 Auctioneers Act 2013 (2013 No 148): section 28(3)

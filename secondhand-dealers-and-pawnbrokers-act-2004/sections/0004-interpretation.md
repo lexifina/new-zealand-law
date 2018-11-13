@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 **certificate** means a certificate of approval issued under section 28
 
-**certified copy** means a copy, certified by the Licensing Authority, of a licence
+**certified copy** means a copy, certified by a Licensing Authority, of a licence
 
 **contact address** means, in relation to a person, the person’s postal address and also, if the person’s residential address is different from the postal address, the person’s residential address
 
@@ -30,7 +30,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** **licensed pawnbroker** means a pawnbroker who holds a current licence
 
-**Licensing Authority** means the Licensing Authority of secondhand dealers and pawnbrokers appointed under section 70; and includes a Deputy Licensing Authority
+**Licensing Authority** or **Authority** means a Licensing Authority of secondhand dealers and pawnbrokers appointed under section 70 and includes a Deputy Licensing Authority appointed under section 71, and the terms **Licensing Authorities**, **Authorities**, and **Deputy Licensing Authorities** have corresponding meanings
 
 **pawnbroker** means a person—
 
@@ -52,7 +52,7 @@ In this Act, unless the context otherwise requires,—
 
 **registered auctioneer** means a person who is registered as an auctioneer under the Auctioneers Act 2013
 
-**responsible Minister** means the Minister of the Crown who is responsible for the department that is authorised by the Prime Minister to provide administrative support to the Licensing Authority
+**responsible Minister** means the Minister of the Crown who is responsible for the department that is authorised by the Prime Minister to provide administrative support to the Licensing Authorities
 
 **scrap metal** does not include copper in any form, but includes—
 
@@ -90,6 +90,10 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *certified copy*: amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 4 *Licensing Authority*: repealed, on 14 November 2018, by section 275 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 4 *Licensing Authority* or *Authority*: inserted, on 14 November 2018, by section 275 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 4 *public auction*: replaced, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 - Section 4 *registered auctioneer*: inserted, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
+- Section 4 *responsible Minister*: amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 4 *secondhand dealer* paragraph (a): replaced, on 18 December 2013, by section 4 of the Secondhand Dealers and Pawnbrokers Amendment Act 2013 (2013 No 146).

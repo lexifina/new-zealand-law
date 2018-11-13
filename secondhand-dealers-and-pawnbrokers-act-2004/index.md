@@ -95,7 +95,7 @@
 *Secondhand dealing*
 
 - [Section 46: Secondhand dealers not to enter into buyback contracts](sections/0046-secondhand-dealers-not-to-enter-into-buyback-contracts.md)
-- [Section 47: Articles to be kept for 14 days](sections/0047-articles-to-be-kept-for-14-days.md)
+- [Section 47: Articles to be kept for 10 working days](sections/0047-articles-to-be-kept-for-10-working-days.md)
 - [Section 48: Articles to be labelled](sections/0048-articles-to-be-labelled.md)
 - [Section 49: Modification of rules where groups of articles acquired as single item](sections/0049-modification-of-rules-where-groups-of-articles-acquired-as-single-item.md)
 - [Section 50: Offences relating to secondhand dealing](sections/0050-offences-relating-to-secondhand-dealing.md)
@@ -134,27 +134,37 @@
 - [Section 68: Promoters record](sections/0068-promoters-record.md)
 - [Section 69: Internet auction providers record](sections/0069-internet-auction-providers-record.md)
 
-### Part 4: Licensing Authority of secondhand dealers and pawnbrokers, and miscellaneous provisions
+### Part 4: Licensing Authorities of secondhand dealers and pawnbrokers, and miscellaneous provisions
+
+> Part 4 heading: amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+> Heading: amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 
-*Licensing Authority and Deputy Licensing Authority*
+*Licensing Authorities and Deputy Licensing Authorities*
 
-- [Section 70: Appointment of Licensing Authority](sections/0070-appointment-of-licensing-authority.md)
+- [Section 70: Appointment of Licensing Authorities](sections/0070-appointment-of-licensing-authorities.md)
 - [Section 71: Deputy Licensing Authorities](sections/0071-deputy-licensing-authorities.md)
 - [Section 72: Remuneration, and status under certain Acts](sections/0072-remuneration-and-status-under-certain-acts.md)
 - [Section 73: Immunity](sections/0073-immunity.md)
-- [Section 74: Functions of Licensing Authority](sections/0074-functions-of-licensing-authority.md)
-- [Section 75: Administrative support for Licensing Authority](sections/0075-administrative-support-for-licensing-authority.md)
+- [Section 74: Functions of Licensing Authorities](sections/0074-functions-of-licensing-authorities.md)
+- [Section 74A: Orderly and efficient operation](sections/0074a-orderly-and-efficient-operation.md)
+- [Section 74B: Contempt of Licensing Authority](sections/0074b-contempt-of-licensing-authority.md)
+- [Section 75: Administrative support for Licensing Authorities](sections/0075-administrative-support-for-licensing-authorities.md)
 - [Section 76: Delegations](sections/0076-delegations.md)
+- [Section 76A: Procedure](sections/0076a-procedure.md)
+- [Section 76B: Hearing on papers](sections/0076b-hearing-on-papers.md)
+- [Section 76C: Suppression orders](sections/0076c-suppression-orders.md)
 - [Section 77: Annual report](sections/0077-annual-report.md)
+- [Section 77A: Practice notes](sections/0077a-practice-notes.md)
 
 *Registers*
 
-- [Section 78: Public registers of licence holders and of certificate holders](sections/0078-public-registers-of-licence-holders-and-of-certificate-holders.md)
+- [Section 78: Public registers of licence holders and certificate holders](sections/0078-public-registers-of-licence-holders-and-certificate-holders.md)
 - [Section 79: Content of licence holders register](sections/0079-content-of-licence-holders-register.md)
 - [Section 80: Content of certificate holders register](sections/0080-content-of-certificate-holders-register.md)
 - [Section 81: Public access to public registers](sections/0081-public-access-to-public-registers.md)
-- [Section 82: Police access to other information held by Licensing Authority](sections/0082-police-access-to-other-information-held-by-licensing-authority.md)
+- [Section 82: Police access to other information held by Licensing Authorities](sections/0082-police-access-to-other-information-held-by-licensing-authorities.md)
 
 *Defences to certain charges*
 

@@ -1,5 +1,9 @@
 # Section 72: Remuneration, and status under certain Acts
 
-- **(1)** The Licensing Authority and any Deputy Licensing Authority must be paid fees and expenses in accordance with the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies, as if the Licensing Authority were the chairperson of a statutory body and any Deputy Licensing Authority were a member of that body.
+- **(1)** All Licensing Authorities and any Deputy Licensing Authority must be paid fees and expenses in accordance with the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies, as if each Licensing Authority were the chairperson of a statutory body and any Deputy Licensing Authority were a member of that body.
 
 - **(2)** For the purposes of the State Sector Act 1988 and the Government Superannuation Fund Act 1956, a Licensing Authority or Deputy Licensing Authority is not, by reason merely of that appointment, employed in the service of the Crown.
+
+## History
+
+- Section 72(1): replaced, on 14 November 2018, by section 293 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

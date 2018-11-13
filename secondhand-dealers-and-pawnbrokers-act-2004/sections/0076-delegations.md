@@ -1,6 +1,6 @@
 # Section 76: Delegations
 
-- **(1)** The Licensing Authority may, in writing, delegate to any person any function, duty, or power under this Act, except the following:
+- **(1)** A Licensing Authority may, in writing, delegate to any person any function, duty, or power under this Act, except the following:
 
   - **(a)** the power to conduct hearings into Police objections and Police complaints:
 
@@ -18,6 +18,12 @@
 
 - **(4)** A delegation may be made to a specified person or to persons of a specified class, or may be made to the holder or holders for the time being of a specified office or specified classes of offices.
 
-- **(5)** A delegation is revocable in writing at will, and a delegation does not prevent the exercise of any function, duty, or power by the Licensing Authority.
+- **(5)** A delegation is revocable in writing at will, and a delegation does not prevent the exercise of any function, duty, or power by a Licensing Authority.
 
-- **(6)** A delegation continues in force according to its tenor until revoked, even if the Licensing Authority who made it has ceased to hold office.
+- **(6)** A delegation continues in force according to its tenor until revoked, even if a Licensing Authority who made it has ceased to hold office.
+
+## History
+
+- Section 76(1): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 76(5): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 76(6): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

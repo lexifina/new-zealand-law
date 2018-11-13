@@ -18,4 +18,8 @@
 
   - **(c)** any other prescribed information.
 
-- **(3)** On receipt of an application, the Licensing Authority may make whatever inquiries he or she considers necessary in order to determine whether or not the applicant is disqualified from holding a certificate.
+- **(3)** On receipt of an application, a Licensing Authority may make whatever inquiries he or she considers necessary in order to determine whether or not the applicant is disqualified from holding a certificate.
+
+## History
+
+- Section 21(3): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

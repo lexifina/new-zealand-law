@@ -1,6 +1,6 @@
 # Section 16: Cancellation of licences
 
-- **(1)** The Licensing Authority must cancel a licence,—
+- **(1)** A Licensing Authority must cancel a licence,—
 
   - **(a)** in the case of a licence held by an individual, if the licence holder ceases to be eligible to hold a certificate; or
 
@@ -12,9 +12,9 @@
 
   - **(c)** in either case, if the Licensing Authority is satisfied that the licence was issued by fraud or mistake.
 
-- **(2)** The Licensing Authority must cancel a licence held by a company if the company is convicted of an offence (other than an offence punishable by no more than a fine not exceeding $2,000) under this Act, unless the Licensing Authority is satisfied that there are special reasons why the company’s licence should not be cancelled.
+- **(2)** A Licensing Authority must cancel a licence held by a company if the company is convicted of an offence (other than an offence punishable by no more than a fine not exceeding $2,000) under this Act, unless the Licensing Authority is satisfied that there are special reasons why the company’s licence should not be cancelled.
 
-- **(3)** The Licensing Authority may not cancel a company’s licence under subsection (1)﻿(b)﻿(i) if—
+- **(3)** A Licensing Authority may not cancel a company’s licence under subsection (1)﻿(b)﻿(i) if—
 
   - **(a)** the person concerned in the management of a company has joined the company since it obtained its licence; and
 
@@ -28,8 +28,12 @@
 
 - **(4)** A cancellation must be in writing, with reasons, and state the date on which the cancellation takes effect.
 
-- **(5)** A licence holder commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to return a cancelled licence, and every certified copy of it, to the Licensing Authority immediately upon cancellation of the licence.
+- **(5)** A licence holder commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to return a cancelled licence, and every certified copy of it, to a Licensing Authority immediately upon cancellation of the licence.
 
 ## History
 
+- Section 16(1): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 16(2): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 16(3): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 16(5): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 16(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
