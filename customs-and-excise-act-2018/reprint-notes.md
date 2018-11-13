@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
+Part 1 subpart 3
+
 Maritime Powers Extension Act 2018 (2018 No 38):
 Part 1 subpart 1;
 Part 2 subpart 1

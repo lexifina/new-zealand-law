@@ -11,11 +11,12 @@
 - [Clause 2: Suspension or removal](0002-suspension-or-removal.md)
 - [Clause 3: Oath to be taken by Authority](0003-oath-to-be-taken-by-authority.md)
 - [Clause 4: Remuneration and travelling expenses](0004-remuneration-and-travelling-expenses.md)
-- [Clause 5: Sickness or incapacity](0005-sickness-or-incapacity.md)
-- [Clause 6: Validity of appointment not to be questioned in proceedings](0006-validity-of-appointment-not-to-be-questioned-in-proceedings.md)
+- [Clause 5: Appointment of temporary acting Authority](0005-appointment-of-temporary-acting-authority.md)
+- [Clause 6: Validity of appointment not to be questioned in proceedings](0006-validity-of-appointment-not-to-be-questioned-in-proceedings.md) *(repealed)*
 - [Clause 7: Authority not personally liable](0007-authority-not-personally-liable.md)
 - [Clause 8: Registrars of Authorities](0008-registrars-of-authorities.md)
 - [Clause 9: Seal](0009-seal.md)
+- [Clause 9A: Orderly and efficient operation](0009a-orderly-and-efficient-operation.md)
 
 ### Part 2: Appeals and cases stated
 
@@ -41,8 +42,10 @@
 - [Clause 26: Decision of Authority](0026-decision-of-authority.md)
 - [Clause 27: Power to award costs](0027-power-to-award-costs.md)
 - [Clause 28: Authority may dismiss frivolous or vexatious appeal](0028-authority-may-dismiss-frivolous-or-vexatious-appeal.md)
+- [Clause 28A: Authority may strike out, determine, or adjourn proceeding](0028a-authority-may-strike-out-determine-or-adjourn-proceeding.md)
 - [Clause 29: Witnesses’ allowances](0029-witnesses-allowances.md)
 - [Clause 30: Payment of witnesses’ allowances](0030-payment-of-witnesses-allowances.md)
+- [Clause 30A: Practice notes](0030a-practice-notes.md)
 
 *Appeals to High Court*
 

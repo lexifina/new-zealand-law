@@ -44,3 +44,9 @@
 - [Clause 35: Excise and excise-equivalent duty: application of Part 5 of Schedule 3](0035-excise-and-excise-equivalent-duty-application-of-part-5-of-schedule-3.md)
 - [Clause 36: Part 4 of Schedule 9 not to limit powers to amend or revoke](0036-part-4-of-schedule-9-not-to-limit-powers-to-amend-or-revoke.md)
 - [Clause 37: Power to make transitional and savings provisions](0037-power-to-make-transitional-and-savings-provisions.md)
+
+### Part 2: Provisions relating to Tribunals Powers and Procedures Legislation Act 2018
+
+> Schedule 1 Part 2: inserted, on 14 November 2018, by section 23 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+- [Clause 38: Authorities appointed for more than 5 years continue in office](0038-authorities-appointed-for-more-than-5-years-continue-in-office.md)

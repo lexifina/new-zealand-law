@@ -1,3 +1,7 @@
 # Clause 6: Validity of appointment not to be questioned in proceedings
 
-No appointment of a person under clause 5(1), and no act done by any person because of that appointment, may in any proceedings be questioned on the ground that the occasion of the appointment had not arisen or had ceased.
+*[repealed]*
+
+## History
+
+- Schedule 8 clause 6: repealed, on 14 November 2018, by section 24(4) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
