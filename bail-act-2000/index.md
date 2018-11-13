@@ -108,8 +108,8 @@
 
 - [Section 31: Release of defendant granted bail](sections/0031-release-of-defendant-granted-bail.md)
 - [Section 32: Warrant of deliverance](sections/0032-warrant-of-deliverance.md) *(repealed)*
-- [Section 33: Variation of conditions of bail in District Court](sections/0033-variation-of-conditions-of-bail-in-district-court.md)
-- [Section 34: Variation of conditions of bail in High Court, Court of Appeal, or Supreme Court](sections/0034-variation-of-conditions-of-bail-in-high-court-court-of-appeal-or-supre.md)
+- [Section 33: Variation of conditions of bail](sections/0033-variation-of-conditions-of-bail.md)
+- [Section 34: Consequences of variation of conditions of bail](sections/0034-consequences-of-variation-of-conditions-of-bail.md)
 - [Section 34A: Surrender of defendant on bail with EM condition](sections/0034a-surrender-of-defendant-on-bail-with-em-condition.md)
 - [Section 35: Defendant on bail may be arrested without warrant in certain circumstances](sections/0035-defendant-on-bail-may-be-arrested-without-warrant-in-certain-circumsta.md)
 - [Section 36: Arrest of defendant charged with drug dealing offence](sections/0036-arrest-of-defendant-charged-with-drug-dealing-offence.md)
@@ -129,45 +129,45 @@
 
 > Subpart 3 heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
-> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+> Heading: repealed, on 14 November 2018, by section 95 of the Courts Matters Act 2018 (2018 No 50).
 
-> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+> Heading: repealed, on 14 November 2018, by section 95 of the Courts Matters Act 2018 (2018 No 50).
 
-> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+> Heading: repealed, on 14 November 2018, by section 95 of the Courts Matters Act 2018 (2018 No 50).
 
-> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+> Heading: repealed, on 14 November 2018, by section 95 of the Courts Matters Act 2018 (2018 No 50).
 
-> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+> Heading: repealed, on 14 November 2018, by section 95 of the Courts Matters Act 2018 (2018 No 50).
 
 > Heading: inserted, on 4 September 2013, by section 37 of the Bail Amendment Act 2013 (2013 No 66).
 
 
 *Appeals from decisions of Justices or Community Magistrates*
 
-- [Section 41: Appeals from decisions of Justices or Community Magistrates relating to bail](sections/0041-appeals-from-decisions-of-justices-or-community-magistrates-relating-t.md)
-- [Section 42: Procedure relating to appeal under section 41](sections/0042-procedure-relating-to-appeal-under-section-41.md)
-- [Section 43: Execution of decision of District Court on appeal relating to bail](sections/0043-execution-of-decision-of-district-court-on-appeal-relating-to-bail.md)
+- [Section 41: Interpretation](sections/0041-interpretation.md)
+- [Section 42: Appeal against decision relating to bail](sections/0042-appeal-against-decision-relating-to-bail.md)
+- [Section 43: Procedure relating to appeal under section 42](sections/0043-procedure-relating-to-appeal-under-section-42.md)
 
 *Appeals from decisions of District Court Judges*
 
-- [Section 44: Appeal from decision of District Court Judge relating to bail](sections/0044-appeal-from-decision-of-district-court-judge-relating-to-bail.md)
-- [Section 45: Procedure relating to appeal under section 44](sections/0045-procedure-relating-to-appeal-under-section-44.md)
-- [Section 46: Execution of decision of High Court on appeal relating to bail](sections/0046-execution-of-decision-of-high-court-on-appeal-relating-to-bail.md)
+- [Section 44: Execution of decision of appeal court on appeal relating to bail under section 42](sections/0044-execution-of-decision-of-appeal-court-on-appeal-relating-to-bail-under.md)
+- [Section 45: Procedure relating to appeal under section 44](sections/0045-procedure-relating-to-appeal-under-section-44.md) *(repealed)*
+- [Section 46: Execution of decision of High Court on appeal relating to bail](sections/0046-execution-of-decision-of-high-court-on-appeal-relating-to-bail.md) *(repealed)*
 
 *Appeals from decisions of High Court*
 
-- [Section 47: Appeal from decision of High Court relating to bail](sections/0047-appeal-from-decision-of-high-court-relating-to-bail.md)
-- [Section 48: Procedure relating to appeal under section 47](sections/0048-procedure-relating-to-appeal-under-section-47.md)
-- [Section 49: Execution of decision of Court of Appeal on appeal relating to bail](sections/0049-execution-of-decision-of-court-of-appeal-on-appeal-relating-to-bail.md)
+- [Section 47: Appeal from decision of High Court relating to bail](sections/0047-appeal-from-decision-of-high-court-relating-to-bail.md) *(repealed)*
+- [Section 48: Procedure relating to appeal under section 47](sections/0048-procedure-relating-to-appeal-under-section-47.md) *(repealed)*
+- [Section 49: Execution of decision of Court of Appeal on appeal relating to bail](sections/0049-execution-of-decision-of-court-of-appeal-on-appeal-relating-to-bail.md) *(repealed)*
 
 *Appeals from decisions of Court of Appeal on appeal*
 
-- [Section 50: Execution of decision of Supreme Court on appeal relating to bail](sections/0050-execution-of-decision-of-supreme-court-on-appeal-relating-to-bail.md)
+- [Section 50: Execution of decision of Supreme Court on appeal relating to bail](sections/0050-execution-of-decision-of-supreme-court-on-appeal-relating-to-bail.md) *(repealed)*
 
 *Appeal against entry of non-performance of condition of bail*
 
-- [Section 51: Appeal against entry by Justice or Community Magistrate of non-performance of condition of bail in court record](sections/0051-appeal-against-entry-by-justice-or-community-magistrate-of-non-perform.md)
-- [Section 52: Appeal against entry by District Court Judge or High Court Judge of non-performance of condition of bail in court record](sections/0052-appeal-against-entry-by-district-court-judge-or-high-court-judge-of-no.md)
+- [Section 51: Appeal against entry by Justice or Community Magistrate of non-performance of condition of bail in court record](sections/0051-appeal-against-entry-by-justice-or-community-magistrate-of-non-perform.md) *(repealed)*
+- [Section 52: Appeal against entry by District Court Judge or High Court Judge of non-performance of condition of bail in court record](sections/0052-appeal-against-entry-by-district-court-judge-or-high-court-judge-of-no.md) *(repealed)*
 
 *Issue of warrant for detention in custody*
 
@@ -178,8 +178,9 @@
 > Subpart 4 heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
 - [Section 53: Granting of bail to appellant in custody or on home detention pending appeal to District Court presided over by District Court Judge](sections/0053-granting-of-bail-to-appellant-in-custody-or-on-home-detention-pending.md)
-- [Section 54: Granting of bail to appellant in custody or on home detention pending appeal to High Court](sections/0054-granting-of-bail-to-appellant-in-custody-or-on-home-detention-pending.md)
-- [Section 55: Granting of bail to appellant in custody or on home detention pending appeal to Court of Appeal or Supreme Court](sections/0055-granting-of-bail-to-appellant-in-custody-or-on-home-detention-pending.md)
+- [Section 54: Granting of bail to appellant in custody or on home detention pending appeal to High Court, Court of Appeal, or Supreme Court](sections/0054-granting-of-bail-to-appellant-in-custody-or-on-home-detention-pending.md)
+- [Section 54A: Appeal against entry by court of non-performance of condition of bail in court record](sections/0054a-appeal-against-entry-by-court-of-non-performance-of-condition-of-bail.md)
+- [Section 55: When person is in custody or on home detention for purposes of section 54](sections/0055-when-person-is-in-custody-or-on-home-detention-for-purposes-of-section.md)
 - [Section 56: Appeals on questions of law](sections/0056-appeals-on-questions-of-law.md)
 - [Section 57: Intermediate effects of appeal](sections/0057-intermediate-effects-of-appeal.md)
 - [Section 58: Time on bail pending appeal not to be taken as time served](sections/0058-time-on-bail-pending-appeal-not-to-be-taken-as-time-served.md)
