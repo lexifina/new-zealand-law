@@ -14,7 +14,7 @@
 
   - **(f)** prescribing the manner and form in which complaints may be made to the Authority about licensees or former licensees:
 
-  - **(g)** prescribing any act or thing necessary to supplement or render more effectual the provisions of this Act as to the conduct of proceedings before the Disciplinary Tribunal:
+  - **(g)** prescribing any act or thing necessary to supplement or render more effectual the provisions of this Act as to the conduct of proceedings before the Disciplinary Tribunal, or prescribing any fees in relation to the functions of the Disciplinary Tribunal:
 
   - **(h)** prescribing for the appointment of auditors, auditing requirements, and conferring such powers, including the power of inspection of documents and records, as may be necessary or desirable for the purposes of carrying out an audit:
 
@@ -48,4 +48,5 @@
 
 ## History
 
+- Section 156(1)﻿(g): amended: on 14 November 2018, by section 253 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 156(1)﻿(j): repealed, on 7 July 2010, by section 5 of the Real Estate Agents Amendment Act 2010 (2010 No 82).

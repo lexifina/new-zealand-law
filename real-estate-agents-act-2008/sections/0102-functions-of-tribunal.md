@@ -8,4 +8,10 @@ The functions of the Tribunal are—
 
 - **(c)** to hear any appeal under section 111 against a determination by the Committee (including a determination to take no action):
 
-- **(d)** to conduct any review, under section 112, of a decision of the Registrar.
+- **(d)** to conduct any review, under section 112, of a decision of the Registrar:
+
+- **(e)** any other functions conferred by this Act.
+
+## History
+
+- Section 102(e): inserted, on 14 November 2018, by section 236 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

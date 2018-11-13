@@ -6,6 +6,8 @@
 
   - **(a)** a copy of the notification; and
 
+  - **(ab)** the prescribed fee, if any; and
+
   - **(b)** any other information that the applicant wishes the Tribunal to consider in relation to the appeal.
 
 - **(3)** The review must be conducted on the papers unless the applicant requests to be heard in his or her application.
@@ -13,3 +15,7 @@
 - **(4)** After conducting the review, the Tribunal may confirm, reverse, or modify the decision of the Registrar.
 
 - **(5)** If the Tribunal reverses or modifies a determination of the Registrar, it may exercise any of the powers that the Registrar could have exercised.
+
+## History
+
+- Section 112(2)﻿(ab): inserted, on 14 November 2018, by section 246 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

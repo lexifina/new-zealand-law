@@ -4,9 +4,9 @@
 
 - **(2)** The Tribunal consists of—
 
-  - **(a)** a person to act as chair of the Tribunal, who must be a barrister or solicitor with not less than 7 years’ legal experience; and
+  - **(a)** a person to act as chairperson of the Tribunal, who must be a barrister or solicitor with not less than 7 years’ legal experience; and
 
-  - **(b)** up to 5 other members, at least one of whom must be a licensee.
+  - **(b)** at least 3 other members, at least one of whom must be a licensee.
 
 - **(3)** The members of the Tribunal are appointed by the Minister.
 
@@ -16,4 +16,5 @@
 
 ## History
 
-- Section 100(2)﻿(b): amended, on 12 December 2012, by section 6 of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+- Section 100(2)﻿(a): amended, on 14 November 2018, by section 234(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 100(2)﻿(b): amended, on 14 November 2018, by section 234(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

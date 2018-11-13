@@ -20,8 +20,12 @@
 
   - **(g)** order the licensee to pay to the Authority a fine not exceeding $10,000 in the case of an individual or $20,000 in the case of a company:
 
-  - **(h)** order the licensee, or the agent for whom the person complained about works, to make his or her business available for inspection or take advice in relation to management from persons specified in the order:
+  - **(h)** order the licensee, or the agent for whom the person complained about works, to make his or her or its business available for inspection or take advice in relation to management from persons specified in the order:
 
   - **(i)** order the licensee to pay the complainant any costs or expenses incurred in respect of the inquiry, investigation, or hearing by the Committee.
 
 - **(2)** An order under this section may be made on and subject to any terms and conditions that the Committee thinks fit.
+
+## History
+
+- Section 93(1)﻿(h): amended, on 14 November 2018, by section 233(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

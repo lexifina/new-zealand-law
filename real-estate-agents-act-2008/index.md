@@ -185,23 +185,29 @@
 - [Section 104: Further provisions in relation to Tribunal and its proceedings](sections/0104-further-provisions-in-relation-to-tribunal-and-its-proceedings.md)
 - [Section 105: Proceeding before Tribunal](sections/0105-proceeding-before-tribunal.md)
 - [Section 106: Representation before Disciplinary Tribunal](sections/0106-representation-before-disciplinary-tribunal.md)
-- [Section 107: Hearings to be in public](sections/0107-hearings-to-be-in-public.md)
+- [Section 107: Hearings](sections/0107-hearings.md)
+- [Section 107A: Hearing on papers](sections/0107a-hearing-on-papers.md)
 - [Section 108: Restrictions on publication](sections/0108-restrictions-on-publication.md)
 - [Section 109: Evidence](sections/0109-evidence.md)
+- [Section 109A: Disciplinary Tribunal may strike out, determine, or adjourn proceeding](sections/0109a-disciplinary-tribunal-may-strike-out-determine-or-adjourn-proceeding.md)
 - [Section 110: Determination of charges and orders that may be made if charge proved](sections/0110-determination-of-charges-and-orders-that-may-be-made-if-charge-proved.md)
+- [Section 110A: Costs](sections/0110a-costs.md)
 - [Section 111: Appeal to Tribunal against determination by Committee](sections/0111-appeal-to-tribunal-against-determination-by-committee.md)
 - [Section 112: Application to Tribunal to review determination by Registrar](sections/0112-application-to-tribunal-to-review-determination-by-registrar.md)
 - [Section 113: Notification by Tribunal](sections/0113-notification-by-tribunal.md)
 - [Section 114: Enforcement of order](sections/0114-enforcement-of-order.md)
 - [Section 115: Suspension of licence pending outcome of hearing](sections/0115-suspension-of-licence-pending-outcome-of-hearing.md)
+- [Section 115A: Practice notes](sections/0115a-practice-notes.md)
 
 *Appeals against decisions of Tribunal*
 
 - [Section 116: Right of appeal](sections/0116-right-of-appeal.md)
+- [Section 116A: Time for appeal to High Court](sections/0116a-time-for-appeal-to-high-court.md)
 - [Section 117: High Court may make interim order](sections/0117-high-court-may-make-interim-order.md)
 - [Section 118: Duties of Registrar if interim order made](sections/0118-duties-of-registrar-if-interim-order-made.md)
 - [Section 119: Determination of appeal](sections/0119-determination-of-appeal.md)
 - [Section 120: Appeal to Court of Appeal on question of law](sections/0120-appeal-to-court-of-appeal-on-question-of-law.md)
+- [Section 120A: Time for appeal to Court of Appeal](sections/0120a-time-for-appeal-to-court-of-appeal.md)
 
 ### Part 5: Duties relating to real estate agency work
 
@@ -240,6 +246,8 @@
 
 #### Subpart 1: Offences and penalties
 
+> Heading: inserted, on 14 November 2018, by section 251 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
 - [Section 138: General penalty](sections/0138-general-penalty.md)
 - [Section 139: Forfeiture for certain offences](sections/0139-forfeiture-for-certain-offences.md)
 - [Section 140: Offences to be punishable on summary conviction](sections/0140-offences-to-be-punishable-on-summary-conviction.md) *(repealed)*
@@ -271,6 +279,11 @@
 *Offences relating to investigation*
 
 - [Section 153: Offence to resist, obstruct, etc](sections/0153-offence-to-resist-obstruct-etc.md)
+
+*Offences relating to witness summonses and contempt of Tribunal*
+
+- [Section 153A: Offence to fail to comply with summons](sections/0153a-offence-to-fail-to-comply-with-summons.md)
+- [Section 153B: Contempt of Tribunal](sections/0153b-contempt-of-tribunal.md)
 
 #### Subpart 2: Service
 

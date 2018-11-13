@@ -7,6 +7,7 @@
 - [Clause 1: Oath of office](0001-oath-of-office.md)
 - [Clause 2: Term of office](0002-term-of-office.md)
 - [Clause 3: Vacation of office](0003-vacation-of-office.md)
+- [Clause 3A: Appointment of temporary acting chairperson, deputy chairperson, or member](0003a-appointment-of-temporary-acting-chairperson-deputy-chairperson-or-memb.md)
 - [Clause 4: Remuneration](0004-remuneration.md)
 - [Clause 5: Members of Tribunal](0005-members-of-tribunal.md)
 - [Clause 6: Witness summons](0006-witness-summons.md)
