@@ -4,6 +4,10 @@
 
   - **(a)** the defendant or, as the case requires, the defendant's representative has, for the purpose of entering into the arrangement, supplied false or misleading information about the financial position of the defendant or, as the case requires, the defendant's representative; or
 
+  - **(aa)** the defendant’s or his or her representative’s financial position has improved significantly since the arrangement was entered into; or
+
+  - **(ab)** the defendant or his or her representative entered into the arrangement for the purpose of avoiding interception at a New Zealand airport before departing from New Zealand and the defendant intends to leave New Zealand for an extended period within the next 10 days; or
+
   - **(b)** the financial position of the defendant or, as the case requires, the defendant's representative has changed significantly since the date on which the arrangement was entered into; or
 
   - **(c)** the defendant has, in connection with the making of the attachment order, supplied false or misleading information about the financial position of the defendant; or
@@ -36,7 +40,11 @@
 
   - **(b)** the defendant defaults in the payment of the subsequent fine.
 
-- **(5)** If subsection (1)﻿(a) or (b), (2)﻿(b)﻿(ii), or (3)﻿(b)﻿(ii) applies, the Registrar must, before he or she makes a determination in relation to the arrangement,—
+- **(4A)** If, under subsection (1)﻿(a), (aa), or (ab), an arrangement extending the time to pay is cancelled, the cancellation may be made without notice and takes effect immediately.
+
+- **(4B)** If the Registrar, after cancelling an arrangement extending the time to pay under subsection (1)﻿(a), (aa), or (ab), becomes aware (whether as a result of new information or otherwise) that there were no or inadequate grounds for cancelling the arrangement, the Registrar must reinstate the arrangement and it continues in force as if it had not been cancelled.
+
+- **(5)** Unless subsection (4A) applies, if subsection (1)﻿(a), (aa), (ab), or (b), (2)﻿(b)﻿(ii), or (3)﻿(b)﻿(ii) applies, the Registrar must, before he or she makes a determination in relation to the arrangement,—
 
   - **(a)** notify the defendant or, as the case requires, the defendant's representative—
 
@@ -58,9 +66,9 @@
 
 - **(7)** In no case may a fine to which a determination relates remain unpaid for more than 5 years after the date on which the determination takes effect.
 
-- **(8)** A determination under this section takes effect on the following dates:
+- **(8)** Unless subsection (4A) applies, a determination under this section takes effect on the following dates:
 
-  - **(a)** where subsection (1)﻿(a) or (b), (2)﻿(b)﻿(ii), or (3)﻿(b)﻿(ii) applies,—
+  - **(a)** where subsection (1)﻿(a), (aa), (ab), or (b), (2)﻿(b)﻿(ii), or (3)﻿(b)﻿(ii) applies,—
 
     - **(i)** if the Registrar receives neither a request to make an oral submission nor a written submission within the 10-day period referred to in subsection (5)﻿(a)﻿(iii) or (iv), on the date on which that period expires; or
 
@@ -70,7 +78,7 @@
 
   - **(c)** where subsection (1)﻿(c) or (d), (2)﻿(b)﻿(i), (3)﻿(b)﻿(i), or (4) applies, on a date specified by the Registrar.
 
-- **(9)** In this section and sections 86C, 86D, 87, and 87AA, **arrangement extending the time to pay a fine** means an arrangement that—
+- **(9)** In this section and sections 86C, 86D, 86DA, 87, and 87AA, **arrangement extending the time to pay a fine** means an arrangement that—
 
   - **(a)** allows for either or both of the following:
 
@@ -82,8 +90,19 @@
 
     - **(i)** a Registrar under section 86; or
 
+    - **(ia)** the chief executive under section 86DA;
+
     - **(ii)** a bailiff under section 86C (in which case the arrangement must have come into force in accordance with that section).
 
 ## History
 
 - Section 86A: replaced, on 13 February 2012, by section 18 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 86A(1)﻿(aa): inserted, on 14 November 2018, by section 60(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(1)﻿(ab): inserted, on 14 November 2018, by section 60(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(4A): inserted, on 14 November 2018, by section 60(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(4B): inserted, on 14 November 2018, by section 60(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(5): amended, on 14 November 2018, by section 60(3) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(8): amended, on 14 November 2018, by section 60(4) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(8)﻿(a): amended, on 14 November 2018, by section 60(5) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(9): amended, on 14 November 2018, by section 60(6) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(9)﻿(b)﻿(ia): inserted, on 14 November 2018, by section 60(7) of the Courts Matters Act 2018 (2018 No 50).

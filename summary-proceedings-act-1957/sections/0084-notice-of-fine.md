@@ -12,9 +12,9 @@
 
   - **(d)** inform the defendant of the defendant's rights of appeal:
 
-  - **(e)** inform the defendant that a Registrar or bailiff may enter into an arrangement with the defendant for an extension of time to pay, whether by instalments or otherwise:
+  - **(e)** inform the defendant that a Registrar, a bailiff, or the chief executive may enter into an arrangement with the defendant for an extension of time to pay, whether by instalments or otherwise:
 
-  - **(f)** inform the defendant that if the fine is not paid within 28 days after the day on which it was imposed, and no order has been made under section 81(1)﻿(a) and no arrangement has been entered into under section 86 or 86C, the following kinds of enforcement may be taken (which must be explained in general terms):
+  - **(f)** inform the defendant that if the fine is not paid within 28 days after the day on which it was imposed, and no order has been made under section 81(1)﻿(a) and no arrangement has been entered into under section 86, 86C, or 86DA, the following kinds of enforcement may be taken (which must be explained in general terms):
 
     - **(i)** a warrant to seize property:
 
@@ -22,9 +22,15 @@
 
     - **(iii)** a deduction notice:
 
+    - **(iiia)** the fine may be added to an existing arrangement, an attachment order, or a deduction notice under section 86DB:
+
     - **(iv)** a driver licence stop order:
 
-  - **(g)** notify the defendant that, instead of taking the kinds of enforcement action described in paragraph (f), the Registrar may issue a warrant to arrest the defendant and have the defendant brought before a District Court Judge:
+    - **(v)** a statutory land charge:
+
+    - **(vi)** a sale order:
+
+  - **(g)** notify the defendant that, instead of taking the kinds of enforcement action described in paragraph (f), the Registrar may issue a warrant to arrest the defendant and have the defendant brought before a District Court Judge, Community Magistrate, or Registrar:
 
   - **(h)** notify the defendant that any default balance of the defendant will be disclosed to recognised users (within the meaning of section 92A) who are authorised to receive that information.
 
@@ -38,9 +44,16 @@
 
   - **(b)** an order is made under section 81(1)﻿(a) or 83(1); or
 
-  - **(c)** an arrangement is entered into under section 86 or 86C.
+  - **(c)** an arrangement is entered into under section 86, 86C, or 86DA.
 
 ## History
 
 - Section 84: replaced, on 13 February 2012, by section 16 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 84(1): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 84(2)﻿(e): amended, on 14 November 2018, by section 58(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(2)﻿(f): amended, on 14 November 2018, by section 58(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(2)﻿(f)﻿(iiia): inserted, on 14 November 2018, by section 58(3) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(2)﻿(f)﻿(v): inserted, on 14 November 2018, by section 58(4) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(2)﻿(f)﻿(vi): inserted, on 14 November 2018, by section 58(4) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(2)﻿(g): amended, on 14 November 2018, by section 58(5) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(5)﻿(c): amended, on 14 November 2018, by section 58(6) of the Courts Matters Act 2018 (2018 No 50).

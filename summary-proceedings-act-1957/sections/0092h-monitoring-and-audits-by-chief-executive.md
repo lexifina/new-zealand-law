@@ -2,7 +2,7 @@
 
 - **(1)** The chief executive must—
 
-  - **(a)** monitor the compliance of recognised users with sections 92D and 92F, with regulations made under section 92I, and with conditions imposed on recognised users by the chief executive:
+  - **(a)** monitor the compliance of recognised users with sections 92D and 92F, with regulations made under section 92I, and with conditions or restrictions imposed on recognised users by the chief executive:
 
   - **(b)** in accordance with regulations made under section 92I, audit the records of recognised users for that compliance.
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 92H: inserted, on 13 February 2012, by section 31 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92H(1)﻿(a): amended, on 14 November 2018, by section 71 of the Courts Matters Act 2018 (2018 No 50).

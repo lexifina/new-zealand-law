@@ -18,6 +18,9 @@
 
 - **(4)** This section does not limit any other provision of this Act.
 
+- **(5)** For the purposes of this Act, a warrant to arrest is issued when a Registrar enters the details of that warrant into a computer system accessible to the Police or a bailiff.
+
 ## History
 
 - Section 88AA: inserted, on 13 February 2012, by section 25 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88AA(5): inserted, on 14 November 2018, by section 67 of the Courts Matters Act 2018 (2018 No 50).

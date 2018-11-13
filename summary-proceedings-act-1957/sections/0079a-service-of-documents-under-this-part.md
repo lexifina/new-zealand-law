@@ -22,7 +22,9 @@
 
   - **(c)** if the recipient has a known electronic address, by sending it to the recipient at that address in electronic form:
 
-  - **(d)** if authorised by regulations made under section 212, by the Registrar or the chief executive conveying, in accordance with those regulations, the contents of the document to the recipient orally (including by telephone).
+  - **(d)** if authorised by rules or regulations made under section 212(2)﻿(e), by the Registrar or the chief executive communicating, in accordance with those rules or regulations, the contents of the document to the recipient orally (including by telephone):
+
+  - **(e)** by complying with a means of service prescribed by rules or regulations made under section 212(2)﻿(f).
 
 - **(2)** However, a District Court Judge or Justice or Community Magistrate or the Registrar may, if he or she thinks fit, direct that a document must be served in accordance with subsection (1)﻿(a)﻿(i).
 
@@ -42,7 +44,9 @@
 
   - **(d)** a person or a member of a class of persons authorised by a District Court Judge or Registrar to serve documents either generally or in respect of a particular case or class of case; or
 
-  - **(e)** an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under this Part
+  - **(e)** an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under this Part; or
+
+  - **(f)** an individual who is authorised by the Secretary for Justice to serve documents under this Part
 
   **officer**, in relation to a body corporate or Crown organisation, includes a person involved in the decision making or management of the body or organisation
 
@@ -57,3 +61,7 @@
 ## History
 
 - Section 79A: inserted, on 13 February 2012, by section 10 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 79A(1)﻿(d): replaced, on 14 November 2018, by section 56(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79A(1)﻿(e): inserted, on 14 November 2018, by section 56(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79A(5) *authorised process server* paragraph (e): amended, on 14 November 2018, by section 56(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79A(5) *authorised process server* paragraph (f): inserted, on 14 November 2018, by section 56(3) of the Courts Matters Act 2018 (2018 No 50).

@@ -62,19 +62,21 @@
 
   **person who is registered**, in relation to a motor vehicle, means the person who is registered under the Land Transport Act 1998 in respect of the vehicle, and where several persons are so registered, means any one of those persons
 
-  **property** includes money and negotiable instruments
+  **property** has the same meaning as in section 4 of the Property Law Act 2007
 
   **resolved**, in relation to a defendant's obligation to pay a fine, means that—
 
   - **(a)** the fine is being reduced, or is to be reduced,—
 
-    - **(i)** by an arrangement under any of sections 81, 86, and 86C; or
+    - **(i)** by an arrangement under any of sections 81, 86, 86C, and 86DA; or
 
-    - **(ii)** by a deduction notice issued under section 83(1B)﻿(b), 83(2)﻿(c), 87(2)﻿(c), 87B(1A), or 88AE(1)﻿(a); or
+    - **(ii)** by a deduction notice issued under section 83(1B)﻿(b), 83(2)﻿(c), 86DB, 87(2)﻿(c), 87B(1A), or 88AE(1)﻿(a); or
 
-    - **(iii)** by an attachment order issued under section 87(2)﻿(b) or 88AE(1)﻿(a); or
+    - **(iii)** by an attachment order issued under section 86DB, 87(2)﻿(b), or 88AE(1)﻿(a); or
 
     - **(iv)** in accordance with a direction given under section 88AE(1)﻿(h); or
+
+    - **(v)** by a sale order under section 88AE(1)﻿(ab); or
 
   - **(b)** the defendant is currently subject to a substituted sentence in respect of that fine; or
 
@@ -96,11 +98,23 @@
 
   - **(f)** a benefit
 
-  **secured party** has the same meaning as in section 16 of the Personal Property Securities Act 1999, except that the reference to security interest is a reference to security interest as defined by this subsection
+  **secured party** includes—
 
-  **security agreement** has the same meaning as in section 16 of the Personal Property Securities Act 1999, but does not include a lease
+  - **(a)** a secured party (within the meaning of section 16(1) of the Personal Property Securities Act 1999), which applies as if the reference to a security interest is a reference to a security interest under this section; and
 
-  **security interest** has the same meaning as in section 17 of the Personal Property Securities Act 1999, but does not include a lease
+  - **(b)** a mortgagee (within the meaning of section 4 of the Property Law Act 2007)
+
+  **security agreement** includes—
+
+  - **(a)** a security agreement (within the meaning of section 16(1) of the Personal Property Securities Act 1999) other than a lease; and
+
+  - **(b)** a mortgage (within the meaning of section 4 of the Property Law Act 2007)
+
+  **security interest** includes—
+
+  - **(a)** a security agreement (within the meaning of section 16(1) of the Personal Property Securities Act 1999) other than a lease; and
+
+  - **(b)** a mortgage (within the meaning of section 4 of the Property Law Act 2007)
 
   **substituted sentence** means a warrant of commitment issued under section 83(2)﻿(a) or 88AE(1)﻿(b) or any sentence imposed under section 88AE(1)﻿(c) to (e)
 
@@ -143,4 +157,12 @@
 - Section 79: replaced, on 13 February 2012, by section 10 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 79(1) *order of reparation* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 79(1) *order of reparation* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 79(1) *property*: replaced, on 14 November 2018, by section 55(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) *resolved* paragraph (a)﻿(i): amended, on 14 November 2018, by section 55(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) *resolved* paragraph (a)﻿(ii): amended, on 14 November 2018, by section 55(3) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) *resolved* paragraph (a)﻿(iii): amended, on 14 November 2018, by section 55(4) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) *resolved* paragraph (a)﻿(v): inserted, on 14 November 2018, by section 55(5) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) *secured party*: replaced, on 14 November 2018, by section 55(6) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) *security agreement*: replaced, on 14 November 2018, by section 55(6) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) *security interest*: replaced, on 14 November 2018, by section 55(6) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) *traffic offence* paragraph (a): amended, on 26 March 2015, by section 6 of the Summary Proceedings Amendment Act 2015 (2015 No 35).

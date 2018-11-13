@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Courts Matters Act 2018 (2018 No 50):
+Part 3 (except for sections 64, 68, 72, 73, 74, 75(1), 76 to 78, and 80 to 83)
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Food Safety Law Reform Act 2018 (2018 No 3): section 253
@@ -154,8 +157,6 @@ Misuse of Drugs Amendment Act 2005 (2005 No 81): section 23
 Citizenship Amendment Act 2005 (2005 No 43): section 16
 
 Crimes Amendment Act 2005 (2005 No 41): section 10
-
-Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): section 46
 
@@ -343,8 +344,6 @@ Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191)
 
 Criminal Justice Act 1985 (1985 No 120): section 150(1)
 
-Summary Proceedings Amendment Act 1985 (1985 No 51)
-
 Arms Act 1983 (1983 No 44): section 75
 
 Crimes Amendment Act (No 2) 1982 (1982 No 157): section 5
@@ -358,8 +357,6 @@ Summary Offences Act 1981 (1981 No 113): section 48(2)
 Credit Contracts Act 1981 (1981 No 27): section 48(1)﻿(i)
 
 Transport Amendment Act 1980 (1980 No 96): sections 15–18
-
-Summary Proceedings Amendment Act 1980 (1980 No 84)
 
 Summary Proceedings Amendment Act 1979 (1979 No 126)
 
@@ -391,8 +388,6 @@ Trustee Companies Management Act 1975 (1975 No 25): section 20(3)
 
 Cornish Companies Management Act 1974 (1974 No 27): section 22(3)
 
-Summary Proceedings Amendment Act 1973 (1973 No 117)
-
 Fire Services Act 1972 (1972 No 119): section 100(1)
 
 Summary Proceedings Amendment Act 1969 (1969 No 43)
@@ -400,8 +395,6 @@ Summary Proceedings Amendment Act 1969 (1969 No 43)
 Criminal Justice Amendment Act 1969 (1969 No 17): section 3
 
 Mental Health Act 1969 (1969 No 16): section 129(4)
-
-Summary Proceedings Amendment Act 1968 (1968 No 108)
 
 Costs in Criminal Cases Act 1967 (1967 No 129): section 14(2)
 

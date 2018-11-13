@@ -1,3 +1,7 @@
 # Section 26: Mode of service of documents on person other than defendant
 
-Every summons calling on any person to appear as a witness, and every other document which is required to be served on any person other than the defendant, shall be served on that person in accordance with the provisions of section 24 as if references in that section to the defendant were references to the person required to be served.
+*[repealed]*
+
+## History
+
+- Section 26: repealed, on 14 November 2018, by section 52 of the Courts Matters Act 2018 (2018 No 50).

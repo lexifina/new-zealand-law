@@ -6,6 +6,7 @@
 
 - [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Application of certain provisions of Crimes Act 1961](sections/0003-application-of-certain-provisions-of-crimes-act-1961.md) *(repealed)*
 
 ### Part 1: Criminal jurisdiction of District Court
@@ -34,6 +35,8 @@
 > Heading: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 
 > Heading: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+
+> Heading: inserted, on 14 November 2018, by section 54 of the Courts Matters Act 2018 (2018 No 50).
 
 > Heading: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 
@@ -78,13 +81,16 @@
 
 *Service of documents*
 
-- [Section 23A: Service of documents: sections 24 to 29 not to apply to Part 3](sections/0023a-service-of-documents-sections-24-to-29-not-to-apply-to-part-3.md)
-- [Section 24: Mode of service of documents on defendant](sections/0024-mode-of-service-of-documents-on-defendant.md)
-- [Section 25: Who may serve documents on defendant](sections/0025-who-may-serve-documents-on-defendant.md)
-- [Section 26: Mode of service of documents on person other than defendant](sections/0026-mode-of-service-of-documents-on-person-other-than-defendant.md)
-- [Section 27: Who may serve documents on person other than defendant](sections/0027-who-may-serve-documents-on-person-other-than-defendant.md)
-- [Section 28: Mode of service in particular cases](sections/0028-mode-of-service-in-particular-cases.md)
-- [Section 29: Proof of service](sections/0029-proof-of-service.md)
+- [Section 23A: Service of documents under this Part](sections/0023a-service-of-documents-under-this-part.md)
+- [Section 24: Ways documents may be served](sections/0024-ways-documents-may-be-served.md)
+- [Section 25: Who may serve documents on defendant](sections/0025-who-may-serve-documents-on-defendant.md) *(repealed)*
+- [Section 26: Mode of service of documents on person other than defendant](sections/0026-mode-of-service-of-documents-on-person-other-than-defendant.md) *(repealed)*
+- [Section 27: Who may serve documents on person other than defendant](sections/0027-who-may-serve-documents-on-person-other-than-defendant.md) *(repealed)*
+- [Section 28: Service provisions modified in special cases](sections/0028-service-provisions-modified-in-special-cases.md)
+- [Section 29: Proof of service of documents](sections/0029-proof-of-service-of-documents.md)
+
+*Use of Māori language*
+
 - [Section 30: Translation of documents into Maori language](sections/0030-translation-of-documents-into-maori-language.md)
 
 *Special provisions for taking evidence*
@@ -210,10 +216,15 @@
 - [Section 86B: Determinations affecting attachment orders](sections/0086b-determinations-affecting-attachment-orders.md)
 - [Section 86C: Bailiff may arrange extension of time to pay](sections/0086c-bailiff-may-arrange-extension-of-time-to-pay.md)
 - [Section 86D: Bailiff may vary, suspend, or cancel arrangement for extension of time to pay fine](sections/0086d-bailiff-may-vary-suspend-or-cancel-arrangement-for-extension-of-time-t.md)
+- [Section 86DA: Chief executive may approve automated electronic system to arrange extension of time to pay fine or to vary or suspend existing arrangement](sections/0086da-chief-executive-may-approve-automated-electronic-system-to-arrange-ext.md)
+- [Section 86DB: Chief executive may approve automated electronic system to add fine to existing arrangement, attachment order, or deduction notice without notice](sections/0086db-chief-executive-may-approve-automated-electronic-system-to-add-fine-to.md)
+- [Section 86DC: Approval of automated electronic systems](sections/0086dc-approval-of-automated-electronic-systems.md)
+- [Section 86DD: Registrar or chief executive may require bank to cancel automatic payment](sections/0086dd-registrar-or-chief-executive-may-require-bank-to-cancel-automatic-paym.md)
 - [Section 86E: Priority of payments received from defendant](sections/0086e-priority-of-payments-received-from-defendant.md)
 - [Section 86F: Manner in which amounts of reparation must be applied in cases involving same offence](sections/0086f-manner-in-which-amounts-of-reparation-must-be-applied-in-cases-involvi.md)
 - [Section 86G: Manner in which amounts of reparation must be applied in cases involving different offences](sections/0086g-manner-in-which-amounts-of-reparation-must-be-applied-in-cases-involvi.md)
 - [Section 86H: No Crown liability for error, etc, in applying payments of amounts of reparation](sections/0086h-no-crown-liability-for-error-etc-in-applying-payments-of-amounts-of-re.md)
+- [Section 86I: Financial assessment if fine is unpaid](sections/0086i-financial-assessment-if-fine-is-unpaid.md)
 - [Section 87: Action if fine or instalment not paid or if arrangement or attachment order cancelled](sections/0087-action-if-fine-or-instalment-not-paid-or-if-arrangement-or-attachment.md)
 - [Section 87AA: Power to obtain information in respect of beneficiaries](sections/0087aa-power-to-obtain-information-in-respect-of-beneficiaries.md)
 - [Section 87A: Publication of name of fine defaulter](sections/0087a-publication-of-name-of-fine-defaulter.md)
@@ -671,6 +682,7 @@
 ### Schedules
 
 - [Schedule 1: Indictable offences triable summarily by District Court Judges](schedules/0001-indictable-offences-triable-summarily-by-district-court-judges.md) *(repealed)*
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions.md)
 - [Schedule 2: Forms of information](schedules/0002-forms-of-information.md) *(repealed)*
 - [Schedule 2A: Modifications of Part 4 where appeal is from District Court presided over by Community Magistrate or Community Magistrates to District Court presided over by District Court Judge](schedules/0002a-modifications-of-part-4-where-appeal-is-from-district-court-presided-o.md) *(repealed)*
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md) *(repealed)*

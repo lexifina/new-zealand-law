@@ -18,7 +18,7 @@
 
   - **(c)** prevails over and has priority to any assignment or charge created by the defendant (whether before or after the making of the attachment order against the defendant), so that the attachment order has the same effect as if no such assignment or charge had been made or created.
 
-- **(3)** Every attachment order applies for a fixed period stated in the order, and must not apply for a period of more than 5 years after the date on which the order is made by the Registrar.
+- **(3)** Every attachment order applies for a fixed period stated in the order, and must not apply for a period of more than 5 years after the date on which the order is made by the Registrar or the chief executive.
 
 - **(4)** Despite subsections (1) and (2), no attachment order is to operate so that, when its effect is considered either alone or with the effect of any item specified in subsection (5), the net amount paid to a defendant for an earnings period is below the protected earnings rate for the earnings period; and, where necessary, the amount to be deducted from the defendant's salary or wages for the earnings period is treated as being reduced or cancelled accordingly.
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section 105: replaced, on 13 February 2012, by section 36 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 105(3): amended, on 14 November 2018, by section 86 of the Courts Matters Act 2018 (2018 No 50).

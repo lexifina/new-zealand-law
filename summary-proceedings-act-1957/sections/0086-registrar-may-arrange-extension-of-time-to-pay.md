@@ -12,7 +12,7 @@
 
 - **(4)** In any case where any information described in subsection (3) comes from a third party, the information must include details of the source of the information and the date to which the information relates.
 
-- **(5)** In this section and in sections 86A, 86C, and 86D, **representative** means—
+- **(5)** In this section and in sections 86A, 86C, 86D, and 86DA, **representative** means—
 
   - **(a)** a person who—
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 86: replaced, on 13 February 2012, by section 18 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 86(5): amended, on 14 November 2018, by section 59 of the Courts Matters Act 2018 (2018 No 50).

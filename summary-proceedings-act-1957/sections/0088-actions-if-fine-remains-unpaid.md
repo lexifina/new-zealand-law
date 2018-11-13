@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** the Registrar has taken enforcement action under section 87(2), but the fine remains unpaid; or
+  - **(a)** the Registrar has taken enforcement action under section 87(2), (2A), or (2B), but the fine remains unpaid; or
 
   - **(b)** the Registrar is satisfied that the defendant does not have the means to pay the fine; or
 
@@ -10,7 +10,7 @@
 
     - **(i)** reasonable steps have been taken to locate the defendant, but the defendant has not been located and therefore enforcement action would be unlikely to be effective; or
 
-    - **(ii)** for any other reason enforcement action would be unlikely to be effective.
+    - **(ii)** for any other reason (and even though enforcement action has not been taken), enforcement action would be unlikely to be effective.
 
 - **(2)** The Registrar may—
 
@@ -27,3 +27,5 @@
 ## History
 
 - Section 88: replaced, on 13 February 2012, by section 25 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88(1)﻿(a): amended, on 14 November 2018, by section 66(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 88(1)﻿(c)﻿(ii): amended, on 14 November 2018, by section 66(2) of the Courts Matters Act 2018 (2018 No 50).

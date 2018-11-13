@@ -8,7 +8,7 @@
 
   - **(b)** by an authorised process server delivering the document to an officer or employee of the body corporate or Crown organisation at its head office, principal place of business, or registered office, or bringing it to the officer's notice or the employee's notice if that person refuses to accept it.
 
-- **(3)** If a solicitor has signed a memorandum stating that the solicitor is authorised to accept service of a document on behalf of the recipient, the document may be served on the solicitor in any way authorised by section 79A.
+- **(3)** If a lawyer has signed a memorandum stating that the lawyer is authorised to accept service of a document on behalf of the recipient, the document may be served on the lawyer in any way authorised by section 79A.
 
 - **(4)** In addition to the ways of service authorised by section 79A, an authorised process server may, in the following cases, serve a document by delivering or sending it to, or by leaving it with,—
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 79B: inserted, on 13 February 2012, by section 10 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 79B(3): amended, on 14 November 2018, by section 57 of the Courts Matters Act 2018 (2018 No 50).
