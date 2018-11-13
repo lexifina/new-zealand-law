@@ -28,17 +28,13 @@
 
   - **(b)** allow the person to return to work, subject to any conditions imposed by the Director, during the suspension or specified further period of suspension.
 
-- **(2B)** If the Director proposes to suspend any person under subsection (1), the Director must give the person notice in accordance with section 51, which applies as if—
-
-  - **(a)** the proposed suspension were a proposed adverse decision under this Act; and
-
-  - **(b)** the reference to the person's right of appeal under section 424 were a reference to the person's right of appeal to the Maritime Appeal Authority continued by section 82.
+- **(2B)** If the Director proposes to suspend a person, the Director must give the person notice under section 51, which applies as if the proposed suspension were a proposed adverse decision under that section.
 
 - **(3)** The Director may suspend a person under this section for any period the Director thinks fit and may impose such conditions on that person's return to work as the Director thinks fit.
 
 - **(4)** The Director shall maintain a list of persons suspended under this section, and employers of seafarers or potential employers of seafarers may ask the Director to ascertain whether a particular person is a suspended person and the Director shall advise that employer or potential employer accordingly.
 
-- **(5)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the Maritime Appeal Authority continued by section 82.
+- **(5)** A person who is the subject of a decision under this section may appeal the decision to the District Court under section 424.
 
 ## History
 
@@ -46,5 +42,6 @@
 - Section 52(1): amended, on 23 October 2013, by section 16(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 52(2): replaced, on 23 October 2013, by section 16(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 52(2A): inserted, on 23 October 2013, by section 16(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 52(2B): inserted, on 23 October 2013, by section 16(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 52(2B): replaced, on 14 November 2018, by section 154(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 52(3): amended, on 23 October 2013, by section 16(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 52(5): replaced, on 14 November 2018, by section 154(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

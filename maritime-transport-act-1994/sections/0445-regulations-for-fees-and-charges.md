@@ -4,7 +4,7 @@
 
   - **(a)** to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under this Act:
 
-  - **(b)** to meet, or assist in meeting, the costs and expenses incurred by the Authority, the Director, the Maritime Appeal Authority, or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under this Act:
+  - **(b)** to meet, or assist in meeting, the costs and expenses incurred by the Authority, the Director, or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under this Act:
 
   - **(c)** to meet, or assist in meeting, the costs and expenses incurred by the Authority, the Director, or the Crown in providing goods, services, facilities, or works for maritime purposes or for the purposes of protecting the marine environment.
 
@@ -28,6 +28,7 @@
 
 ## History
 
+- Section 445(1)﻿(b): amended, on 14 November 2018, by section 161 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 445(3)﻿(d): amended, on 23 October 2013, by section 76(1)﻿(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 445(3)﻿(d): amended, on 23 October 2013, by section 76(1)﻿(b) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 445(3)﻿(e): amended, on 23 October 2013, by section 76(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).

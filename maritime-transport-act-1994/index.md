@@ -271,6 +271,8 @@
 
 > Heading: repealed, on 5 May 2003, pursuant to section 35(1)﻿(f) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
+> Heading: repealed, on 14 November 2018, by section 155 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
 
 *Offences against health and safety on ships*
 
@@ -321,7 +323,8 @@
 
 *Maritime Appeal Authority*
 
-- [Section 82: Continuation of Maritime Appeal Authority](sections/0082-continuation-of-maritime-appeal-authority.md)
+- [Section 82: Continuation of Maritime Appeal Authority](sections/0082-continuation-of-maritime-appeal-authority.md) *(repealed)*
+- [Section 82A: Maritime Appeal Authority disestablished](sections/0082a-maritime-appeal-authority-disestablished.md)
 
 ### Part 7: Limitation of liability for maritime claims
 
@@ -1136,7 +1139,7 @@
 
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Provisions relating to Maritime New Zealand](schedules/0001-provisions-relating-to-maritime-new-zealand/index.md)
-- [Schedule 2: Provisions applying in respect of Maritime Appeal Authority](schedules/0002-provisions-applying-in-respect-of-maritime-appeal-authority.md)
+- [Schedule 2: Provisions applying in respect of Maritime Appeal Authority](schedules/0002-provisions-applying-in-respect-of-maritime-appeal-authority.md) *(repealed)*
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)
 - [Schedule 5: The Amended Hague Rules](schedules/0005-the-amended-hague-rules.md)

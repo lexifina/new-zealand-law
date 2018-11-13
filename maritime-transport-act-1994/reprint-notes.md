@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
+Part 1 subpart 12
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Maritime Transport Amendment Act 2017
@@ -58,10 +61,6 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 Trans-Tasman Proceedings Act 2010 (2010 No 108): section 10(1)
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii), (vii), (d)
-
-Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 9
-
-Evidence Act 2006 (2006 No 69): section 216
 
 Maritime Transport Amendment Act (No 2) 2005
 
