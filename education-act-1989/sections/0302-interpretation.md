@@ -4,9 +4,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **allowance** includes award, bursary, grant, and scholarship
 
-**Authority** means the Student Allowance Appeal Authority established by section 304(1)
-
-**member** means the person who for the time being is the Authority
+**Authority** means a Student Allowance Appeal Authority appointed under section 304(1)
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
@@ -21,6 +19,8 @@ In this Part of this Act, unless the context otherwise requires,—
 ## History
 
 - Section 302: inserted, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
+- Section 302 *Authority*: amended, on 14 November 2018, by section 65(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 302 *member*: repealed, on 14 November 2018, by section 65(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 302 *Minister*: inserted, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 *Ministry*: inserted, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 *Secretary*: inserted, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).

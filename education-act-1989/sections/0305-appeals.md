@@ -32,7 +32,7 @@
 
   - **(c)** any decision relating to the person made by the Secretary (other than by an employee of the Ministry under delegation) to which subsection (1) applies—
 
-  the person may appeal against the decision; and in that case the Authority shall consider the appeal and, in the light of all the circumstances it considers relevant, shall either—
+  the person may appeal against the decision; and in that case an Authority shall consider the appeal and, in the light of all the circumstances it considers relevant, shall either—
 
   - **(d)** confirm the decision; or
 
@@ -40,14 +40,37 @@
 
   and the confirmation or decision shall have effect as if it were the decision of the Secretary.
 
-- **(4)** Every decision of the Authority shall be accompanied by written reasons for it.
+- **(3A)** An Authority may strike out, in whole or in part, an appeal if satisfied that it—
 
-- **(5)** When substituting for any decision of the Secretary any other decision that the Secretary might have made, the Authority may (if it thinks that in all the circumstances to do so would be appropriate) require the Secretary to pay a sum fixed by the Authority, being all or part of the costs incurred by the Authority in hearing the appeal; and in that case the Secretary shall cause that sum to be paid to the chief executive of the Ministry of Justice.
+  - **(a)** discloses no reasonable cause of action; or
+
+  - **(b)** is likely to cause prejudice or delay; or
+
+  - **(c)** is frivolous or vexatious; or
+
+  - **(d)** is otherwise an abuse of process.
+
+- **(4)** Every decision of an Authority shall be accompanied by written reasons for it.
+
+- **(5)** When substituting for any decision of the Secretary any other decision that the Secretary might have made, an Authority may (if it thinks that in all the circumstances to do so would be appropriate) require the Secretary to pay a sum fixed by the Authority, being all or part of the costs incurred by the Authority in hearing the appeal; and in that case the Secretary shall cause that sum to be paid to the chief executive of the Ministry of Justice.
+
+- **(6)** An Authority may order that any part of the evidence given or the name of any witness not be published.
+
+- **(7)** An order may be made subject to any conditions that the Tribunal considers appropriate.
+
+- **(8)** A person who breaches an order made under subsection (6) is liable on conviction to a fine not exceeding $3,000.
 
 ## History
 
 - Section 305: inserted, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
 - Section 305(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 305(2A): inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 305(3): amended, on 14 November 2018, by section 67(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 305(3)﻿(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 305(3A): inserted, on 14 November 2018, by section 67(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 305(4): amended, on 14 November 2018, by section 67(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 305(5): amended, on 14 November 2018, by section 67(4) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 305(5): amended, on 1 October 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 305(6): inserted, on 14 November 2018, by section 67(5) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 305(7): inserted, on 14 November 2018, by section 67(5) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 305(8): inserted, on 14 November 2018, by section 67(5) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

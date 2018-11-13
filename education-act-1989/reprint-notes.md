@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
+Part 1 subpart 5
+
 Education (National Education and Learning Priorities) Amendment Act 2018
 
 Education Amendment Act 2018
