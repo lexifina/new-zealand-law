@@ -1,6 +1,6 @@
 # Section 13: Process for Minister to make recommendation
 
-- **(1)** The Minister must not make a recommendation under section 12(2) unless the Minister—
+- **(1)** The Minister must not make a recommendation under section 12(2) unless the Minister—
 
   - **(a)** has received a report from the Registrar that assesses the proposed exemption or removal of the exemption; and
 

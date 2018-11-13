@@ -26,7 +26,7 @@ The following persons are exempt from the requirement to be licensed:
 
   - **(ii)** advice only in respect of applications made under the Immigration Act 2009 for a temporary entry class visa—temporary visa—student visa:
 
-- **(i)** persons exempted by regulations made under section 12.
+- **(i)** persons exempted by regulations made under section 12.
 
 ## History
 

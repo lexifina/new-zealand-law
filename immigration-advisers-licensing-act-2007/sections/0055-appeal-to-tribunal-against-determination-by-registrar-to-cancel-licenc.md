@@ -14,4 +14,4 @@
 
   - **(b)** uphold the appeal, and give the Registrar any appropriate directions in relation to the licence.
 
-- **(4)** A person may appeal to the District Court under section 81 against a decision of the Tribunal to reject an appeal under subsection (3)﻿(a).
+- **(4)** A person may appeal to the District Court under section 81 against a decision of the Tribunal to reject an appeal under subsection (3)﻿(a).

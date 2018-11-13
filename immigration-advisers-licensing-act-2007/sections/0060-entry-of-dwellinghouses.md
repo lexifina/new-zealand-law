@@ -4,7 +4,7 @@ No person may, under section 57, enter or be in any dwellinghouse unless he or s
 
 - **(a)** has the consent of an occupier of that dwellinghouse; or
 
-- **(b)** is authorised to do so by a warrant issued under section 61.
+- **(b)** is authorised to do so by a warrant issued under section 61.
 
 ## History
 

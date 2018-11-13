@@ -20,6 +20,10 @@
 
 - **(2)** A notice or document that is sent to a person at a fax number or an email address must be treated as received by that person not later than 2 days after the date on which it is sent.
 
-- **(3)** A notice or document that is posted to a person must be treated as received by that person not later than 7 days after the date on which it is posted.
+- **(3)** A notice or document that is posted to a person must be treated as received by that person not later than 9 days after the date on which it is posted.
 
 - **(4)** However, a notice or document must not be treated as received if the person to whom it is posted or sent proves that it was not received, otherwise than through fault on the person's part.
+
+## History
+
+- Section 93(3): amended, on 14 November 2018, by section 113 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

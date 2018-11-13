@@ -4,7 +4,7 @@ The following orders for disciplinary sanctions made by the Tribunal under secti
 
 - **(a)** the Crown, in the case of—
 
-  - **(i)** an order for payment of a penalty under section 51(1)﻿(f); or
+  - **(i)** an order for payment of a penalty under section 51(1)﻿(f); or
 
   - **(ii)** an order for payment of costs and expenses of the investigation, inquiry, or hearing, or any related prosecution under section 51(1)﻿(g):
 

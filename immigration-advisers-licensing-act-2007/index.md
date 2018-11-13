@@ -66,6 +66,7 @@
 
 - [Section 40: Immigration Advisers Complaints and Disciplinary Tribunal established](sections/0040-immigration-advisers-complaints-and-disciplinary-tribunal-established.md)
 - [Section 41: Functions of Tribunal](sections/0041-functions-of-tribunal.md)
+- [Section 41A: Orderly and efficient operation](sections/0041a-orderly-and-efficient-operation.md)
 - [Section 42: Services for Tribunal](sections/0042-services-for-tribunal.md)
 - [Section 43: Further provisions in relation to Tribunal and its proceedings](sections/0043-further-provisions-in-relation-to-tribunal-and-its-proceedings.md)
 
@@ -78,6 +79,7 @@
 - [Section 48: Filing complaint with Tribunal](sections/0048-filing-complaint-with-tribunal.md)
 - [Section 49: Proceedings before Tribunal](sections/0049-proceedings-before-tribunal.md)
 - [Section 50: Determination of complaint by Tribunal](sections/0050-determination-of-complaint-by-tribunal.md)
+- [Section 50A: Suppression orders](sections/0050a-suppression-orders.md)
 - [Section 51: Disciplinary sanctions](sections/0051-disciplinary-sanctions.md)
 - [Section 52: Enforcement of disciplinary sanctions](sections/0052-enforcement-of-disciplinary-sanctions.md)
 - [Section 53: Suspension of licence pending outcome of complaint](sections/0053-suspension-of-licence-pending-outcome-of-complaint.md)
@@ -105,6 +107,9 @@
 - [Section 68: Offence of employing or contracting unlicensed or non-exempt person as immigration adviser](sections/0068-offence-of-employing-or-contracting-unlicensed-or-non-exempt-person-as.md)
 - [Section 69: Offence to obstruct inspection](sections/0069-offence-to-obstruct-inspection.md)
 - [Section 70: Offence to fail to notify change in circumstances](sections/0070-offence-to-fail-to-notify-change-in-circumstances.md)
+- [Section 70A: Offence of breaching suppression order](sections/0070a-offence-of-breaching-suppression-order.md)
+- [Section 70B: Offence to fail to comply with summons](sections/0070b-offence-to-fail-to-comply-with-summons.md)
+- [Section 70C: Contempt of Tribunal](sections/0070c-contempt-of-tribunal.md)
 - [Section 71: Reparation](sections/0071-reparation.md)
 - [Section 72: Additional penalty for offence involving commercial gain](sections/0072-additional-penalty-for-offence-involving-commercial-gain.md)
 - [Section 73: Offences also apply outside New Zealand](sections/0073-offences-also-apply-outside-new-zealand.md)

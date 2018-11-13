@@ -1,6 +1,6 @@
 # Section 28: Process for cancellation
 
-- **(1)** The process for cancellation of a licence other than under section 27(1)﻿(e) or by determination of the Tribunal under section 51 is as follows:
+- **(1)** The process for cancellation of a licence other than under section 27(1)﻿(e) or by determination of the Tribunal under section 51 is as follows:
 
   - **(a)** the Registrar must give the licensee written notice of his or her intention to cancel the licence; and
 

@@ -4,7 +4,7 @@ The functions of the Tribunal are—
 
 - **(a)** to make decisions on matters about immigration advisers that are referred to the Tribunal by the Registrar under section 48:
 
-- **(b)** to make decisions as to whether an immigration adviser's licence should be suspended under section 53 pending a final decision in regard to a matter involving a licensee:
+- **(b)** to make decisions as to whether an immigration adviser's licence should be suspended under section 53 pending a final decision in regard to a matter involving a licensee:
 
 - **(c)** to hear appeals against—
 

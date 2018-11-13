@@ -18,7 +18,7 @@
 
   - **(h)** if applicable, the date on which any cancellation, surrender, or suspension of a person's registration took effect:
 
-  - **(i)** a list of the categories of persons who are exempt under section 11 or under regulations made under section 12 from the requirement to be licensed to give immigration advice:
+  - **(i)** a list of the categories of persons who are exempt under section 11 or under regulations made under section 12 from the requirement to be licensed to give immigration advice:
 
   - **(j)** any other particulars that may be prescribed.
 
