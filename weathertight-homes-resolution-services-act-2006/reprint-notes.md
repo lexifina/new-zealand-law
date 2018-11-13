@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
+Part 1 subpart 22 (except sections 324, 325, 328, 332, and 337(4))
+
 Interest on Money Claims Act 2016 (2016 No 51): section 29
 
 District Court Act 2016 (2016 No 49): section 261

@@ -16,11 +16,37 @@
 
 - **(1)** Except as otherwise provided in this schedule, a member—
 
-  - **(a)** holds office for a term not exceeding 3 years; and
+  - **(a)** holds office for a term of up to 5 years; and
 
   - **(b)** may be reappointed.
 
 - **(2)** A member's term of office referred to in subclause (1)﻿(a) must be stated in the notice of appointment.
+
+- **(3)** A member continues in office despite the expiry of his or her term of office until—
+
+  - **(a)** the member is reappointed; or
+
+  - **(b)** the member’s successor is appointed; or
+
+  - **(c)** the member is notified that a replacement member will not be appointed; or
+
+  - **(d)** the member vacates or is removed from office.
+
+- **(4)** A member who continues in office for any period under subclause (3), unless he or she was removed from office, may act as a member during that period for the purpose of—
+
+  - **(a)** completing any proceedings partly or wholly heard by the tribunal before the expiry of his or her term of office:
+
+  - **(b)** hearing any other proceedings.
+
+- **(5)** A member who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+> Schedule 3 clause 2(1)﻿(a): amended, on 14 November 2018, by section 337(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+> Schedule 3 clause 2(3): inserted, on 14 November 2018, by section 337(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+> Schedule 3 clause 2(4): inserted, on 14 November 2018, by section 337(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+> Schedule 3 clause 2(5): inserted, on 14 November 2018, by section 337(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 ## 3: Oath of office
 
@@ -62,11 +88,17 @@ Any party to an adjudication may give and call evidence.
 
 ## 9: Witness summons
 
-- **(1)** For the purposes of any adjudication, the tribunal may, on the application of any party to the adjudication, or of the tribunal's own volition, issue a summons to any person requiring that person to attend the adjudication and give evidence at the hearing of those proceedings.
+- **(1)** For the purposes of any matter before the tribunal, the tribunal may, on its own initiative or at the request of a party, issue a summons to any person requiring that person to attend before the tribunal and give evidence.
+
+- **(1A)** The power to issue a witness summons may be exercised by the tribunal or the chair, or by any officer of the tribunal purporting to act by the direction or with the authority of the tribunal or the chair.
 
 - **(2)** No summons under subclause (1) may be issued to a member.
 
 - **(3)** The summons must be in a form (if any) approved for the purpose by the chair, and may require the person to produce before the tribunal any books, papers, documents, records, or things in that person's possession or under that person's control in any way relating to the adjudication.
+
+> Schedule 3 clause 9(1): replaced, on 14 November 2018, by section 337(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+> Schedule 3 clause 9(1A): inserted, on 14 November 2018, by section 337(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 ## 10: Witnesses' expenses
 
@@ -80,13 +112,15 @@ Any party to an adjudication may give and call evidence.
 
 > Schedule 3 clause 10(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 
-## 11: Power to take evidence on oath
+## 11: Power to take evidence on oath or by other means
 
-- **(1)** The tribunal may take evidence on oath, and for that purpose any member, or any other person acting under the express or implied direction of the tribunal, may administer an oath.
+- **(1)** The tribunal may take evidence on oath or affirmation and, for that purpose, the tribunal or any other person acting under the express or implied direction of the tribunal may administer the oath.
 
-- **(2)** On any charge of perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
+- **(2)** The tribunal may require that any documents or information be verified by oath or affirmation, statutory declaration, affidavit, or another means.
 
-> Schedule 3 clause 11(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- **(3)** On any charge of perjury, it is sufficient to prove that the oath or affirmation was administered, or the documents or information were verified, in accordance with this clause.
+
+> Schedule 3 clause 11: replaced, on 14 November 2018, by section 337(5) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 ## 12: Party competent as witness
 

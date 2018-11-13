@@ -182,15 +182,19 @@
 - [Section 101: Weathertight Homes Tribunal established](sections/0101-weathertight-homes-tribunal-established.md)
 - [Section 102: Exercise of powers of tribunal](sections/0102-exercise-of-powers-of-tribunal.md)
 - [Section 103: Appointment of members of tribunal](sections/0103-appointment-of-members-of-tribunal.md)
+- [Section 103A: Appointment of temporary acting chair or member](sections/0103a-appointment-of-temporary-acting-chair-or-member.md)
 - [Section 104: Conflicts of interest](sections/0104-conflicts-of-interest.md)
 - [Section 105: Members not compellable witnesses](sections/0105-members-not-compellable-witnesses.md)
 - [Section 106: Manner of provision of adjudication services](sections/0106-manner-of-provision-of-adjudication-services.md)
+- [Section 106A: Orderly and efficient operation](sections/0106a-orderly-and-efficient-operation.md)
 - [Section 107: Chair may delegate duties](sections/0107-chair-may-delegate-duties.md)
 - [Section 108: Registrar and other staff of tribunal](sections/0108-registrar-and-other-staff-of-tribunal.md)
 
 *Tribunal's powers, etc, relating to adjudication proceedings*
 
+- [Section 109AA: Procedure](sections/0109aa-procedure.md)
 - [Section 109: Termination of proceedings by tribunal](sections/0109-termination-of-proceedings-by-tribunal.md)
+- [Section 109A: Tribunal may strike out, determine, or adjourn proceeding](sections/0109a-tribunal-may-strike-out-determine-or-adjourn-proceeding.md)
 - [Section 110: Consolidation of adjudication proceedings](sections/0110-consolidation-of-adjudication-proceedings.md)
 - [Section 111: Joinder of parties](sections/0111-joinder-of-parties.md)
 - [Section 112: Removal of party from proceedings](sections/0112-removal-of-party-from-proceedings.md)
@@ -200,6 +204,7 @@
 *Offences, and contempt of tribunal*
 
 - [Section 115: Offences](sections/0115-offences.md)
+- [Section 115A: Offence of breaching suppression order](sections/0115a-offence-of-breaching-suppression-order.md)
 - [Section 116: Person in contempt of tribunal may be excluded from proceedings](sections/0116-person-in-contempt-of-tribunal-may-be-excluded-from-proceedings.md)
 
 #### Subpart 9: Miscellaneous provisions
