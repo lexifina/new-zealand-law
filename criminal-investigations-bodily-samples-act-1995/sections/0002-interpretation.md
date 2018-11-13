@@ -100,7 +100,7 @@
 
   - **(b)** an offence against any of the provisions listed in Part 2 of the Schedule; or
 
-  - **(ba)** an offence against any of the provisions listed in Part 3 of the Schedule; or
+  - **(ba)** an offence against any of the provisions listed in Part 3 of the Schedule; or
 
   - **(c)** an attempt to commit an offence against any of the provisions listed in Part 1, 2, or 3 of the Schedule if the offence is not itself specified as an attempt; or
 

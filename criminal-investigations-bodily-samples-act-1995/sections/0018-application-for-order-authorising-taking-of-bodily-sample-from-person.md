@@ -68,7 +68,7 @@
 - Section 18(1): amended, on 5 December 2011, by section 40(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 18(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(1)﻿(a): amended, on 5 December 2011, by section 40(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
-- Section 18(1)﻿(b): substituted, on 1 October 2010, by section 55(3) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 18(1)﻿(b): substituted, on 1 October 2010, by section 55(3) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 18(1)﻿(b)﻿(iii)﻿(A): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(1)﻿(c): amended, on 15 April 2004, by section 15(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(1)﻿(c)﻿(ii): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

@@ -16,9 +16,9 @@ For the purpose of this Act, **independent adult**,—
 
 - **(b)** in relation to a young person from whom a bodily sample is being taken under Part 2B, means—
 
-  - **(i)** if a parent or other person having the care of the young person is present under section 50A(2)﻿(b), that parent or person; or
+  - **(i)** if a parent or other person having the care of the young person is present under section 50A(2)﻿(b), that parent or person; or
 
-  - **(ii)** if a person referred to in subparagraph (i) is not present but the young person, or, if section 50A(4) applies, the young person's parent or other person having care of the young person has chosen to have a lawyer or other person present under section 50A(2)﻿(a), that lawyer or other person; or
+  - **(ii)** if a person referred to in subparagraph (i) is not present but the young person, or, if section 50A(4) applies, the young person's parent or other person having care of the young person has chosen to have a lawyer or other person present under section 50A(2)﻿(a), that lawyer or other person; or
 
   - **(iii)** if none of the persons referred to in subparagraphs (i) and (ii) is present, any person of or over the age of 17 years, who must not be a Police employee within the meaning of section 4 of the Policing Act 2008,—
 

@@ -1,6 +1,6 @@
 # Section 16: Judge may authorise bodily sample to be taken
 
-- **(1)** On the hearing of an application for a suspect compulsion order, a District Court Judge may make an order requiring the respondent to give a bodily sample if the Judge is satisfied that—
+- **(1)** On the hearing of an application for a suspect compulsion order, a District Court Judge or a High Court Judge may make an order requiring the respondent to give a bodily sample if the Judge is satisfied that—
 
   - **(a)** there is good cause to suspect that the respondent (being a person who is of or over the age of 17 years) has committed the offence to which the application relates; and
 
@@ -45,6 +45,7 @@
 ## History
 
 - Section 16 heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 16(1): amended, on 14 November 2018, by section 117 of the Courts Matters Act 2018 (2018 No 50).
 - Section 16(1): amended, on 5 December 2011, by section 39(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 16(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 16(1)﻿(a): amended, on 5 December 2011, by section 39(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

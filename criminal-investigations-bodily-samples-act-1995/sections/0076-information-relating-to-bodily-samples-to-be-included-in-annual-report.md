@@ -44,7 +44,7 @@
 
   - **(ec)** the number of occasions on which a DNA profile was derived from a bodily sample taken under Part 2B:
 
-  - **(ed)** the number of occasions on which a DNA profile derived from a bodily sample taken under Part 2B matched with DNA information referred to in section 24R(1)﻿(a):
+  - **(ed)** the number of occasions on which a DNA profile derived from a bodily sample taken under Part 2B matched with DNA information referred to in section 24R(1)﻿(a):
 
   - **(ee)** the number of occasions on which a DNA profile derived from a bodily sample taken under Part 2B matched DNA information collected from the scene of the offence in respect of which the bodily sample was taken:
 
