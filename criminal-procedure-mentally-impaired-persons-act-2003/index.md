@@ -12,23 +12,27 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Application](sections/0005-application.md)
+- [Section 5A: Transitional, savings, and related provisions](sections/0005a-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 ### Part 2: Substantive provisions
 
 
-#### Subpart 1: Findings of unfitness to stand trial
+#### Subpart 1: Findings of unfitness to stand trial and involvement in offence
+
+> Heading: replaced, on 14 November 2018, by section 123 of the Courts Matters Act 2018 (2018 No 50).
 
 - [Section 7: When finding of unfitness to stand trial may be made](sections/0007-when-finding-of-unfitness-to-stand-trial-may-be-made.md)
 - [Section 8: Postponement of finding](sections/0008-postponement-of-finding.md)
-- [Section 9: Court must be satisfied of defendant's involvement in offence](sections/0009-court-must-be-satisfied-of-defendant-s-involvement-in-offence.md)
+- [Section 8A: Determining if defendant unfit to stand trial](sections/0008a-determining-if-defendant-unfit-to-stand-trial.md)
+- [Section 9: Court must be satisfied of defendant's involvement in offence](sections/0009-court-must-be-satisfied-of-defendant-s-involvement-in-offence.md) *(repealed)*
 - [Section 10: Inquiry before trial into defendant's involvement in the offence](sections/0010-inquiry-before-trial-into-defendant-s-involvement-in-the-offence.md)
-- [Section 11: Inquiry during Judge-alone trial into defendant's involvement](sections/0011-inquiry-during-judge-alone-trial-into-defendant-s-involvement.md)
-- [Section 12: Inquiry during jury trial into defendant's involvement](sections/0012-inquiry-during-jury-trial-into-defendant-s-involvement.md)
-- [Section 13: Outcome of consideration of defendant's involvement](sections/0013-outcome-of-consideration-of-defendant-s-involvement.md)
-- [Section 14: Determining if defendant unfit to stand trial](sections/0014-determining-if-defendant-unfit-to-stand-trial.md)
+- [Section 11: Inquiry during Judge-alone trial into defendant's involvement in offence](sections/0011-inquiry-during-judge-alone-trial-into-defendant-s-involvement-in-offen.md)
+- [Section 12: Inquiry during jury trial into defendant's involvement in offence](sections/0012-inquiry-during-jury-trial-into-defendant-s-involvement-in-offence.md)
+- [Section 13: Outcome of consideration of defendant's involvement in offence](sections/0013-outcome-of-consideration-of-defendant-s-involvement-in-offence.md)
+- [Section 14: Determining if defendant unfit to stand trial](sections/0014-determining-if-defendant-unfit-to-stand-trial.md) *(repealed)*
 - [Section 15: Jurisdiction may be exercised in absence of defendant](sections/0015-jurisdiction-may-be-exercised-in-absence-of-defendant.md)
-- [Section 16: Appeal by defendant against finding relating to fitness to stand trial](sections/0016-appeal-by-defendant-against-finding-relating-to-fitness-to-stand-trial.md)
+- [Section 16: Appeal by defendant against finding relating to fitness to stand trial or sufficiency of evidence](sections/0016-appeal-by-defendant-against-finding-relating-to-fitness-to-stand-trial.md)
 - [Section 17: Matters for appellate court on appeal under section 16](sections/0017-matters-for-appellate-court-on-appeal-under-section-16.md)
 - [Section 18: Release on bail or detention of appellant pending appeal](sections/0018-release-on-bail-or-detention-of-appellant-pending-appeal.md)
 - [Section 19: Appeals by prosecution](sections/0019-appeals-by-prosecution.md)
@@ -94,4 +98,5 @@
 
 ### Schedules
 
-- [Schedule: Consequential amendments to other enactments](schedules/schedule-consequential-amendments-to-other-enactments.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1: Consequential amendments to other enactments](schedules/0001-consequential-amendments-to-other-enactments.md)

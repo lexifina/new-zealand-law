@@ -16,9 +16,9 @@
 
 - **(2)** For the purposes of subsection (1), the court must be satisfied, on the evidence of 1 or more health assessors, that the offender's mental impairment requires the compulsory treatment or compulsory care of the offender either in the offender's interest, or for the safety of the public or for the safety of a person or class of person.
 
-- **(3)** Before the court makes an order under subsection (1)(a)(i) or (b)(i), the court must be satisfied on the evidence of 1 or more health assessors (at least 1 of whom must be a psychiatrist) that the defendant is mentally disordered.
+- **(3)** Before the court makes an order under subsection (1)﻿(a)﻿(i) or (b)﻿(i), the court must be satisfied on the evidence of 1 or more health assessors (at least 1 of whom must be a psychiatrist) that the defendant is mentally disordered.
 
-- **(4)** Before the court makes an order under subsection (1)(a)(ii) or (b)(ii), the court must be satisfied on the evidence of 1 or more health assessors that the defendant—
+- **(4)** Before the court makes an order under subsection (1)﻿(a)﻿(ii) or (b)﻿(ii), the court must be satisfied on the evidence of 1 or more health assessors that the defendant—
 
   - **(a)** has an intellectual disability; and
 

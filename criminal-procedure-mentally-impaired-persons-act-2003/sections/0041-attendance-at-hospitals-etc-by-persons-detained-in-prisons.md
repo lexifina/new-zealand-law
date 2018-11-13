@@ -1,6 +1,6 @@
 # Section 41: Attendance at hospitals, etc, by persons detained in prisons
 
-- **(1)** A person who is detained in a prison under an order made under section 38(2)(b) may, from time to time, be taken by, or under the direction of, the manager of the prison to a hospital, facility, or other appropriate place for the purposes of examination, and may also be taken back to the prison by, or under the direction of, that manager.
+- **(1)** A person who is detained in a prison under an order made under section 38(2)﻿(b) may, from time to time, be taken by, or under the direction of, the manager of the prison to a hospital, facility, or other appropriate place for the purposes of examination, and may also be taken back to the prison by, or under the direction of, that manager.
 
 - **(2)** A person who is taken to a hospital, facility, or place under subsection (1) may not stay in the hospital, facility, or place overnight.
 

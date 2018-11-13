@@ -6,7 +6,7 @@
 
   - **(b)** if paragraph (a) does not apply, a period from the date of the order under section 24 equal to half the maximum term of imprisonment to which the defendant would have been liable if he or she had been convicted of the offence charged.
 
-- **(2)** If the defendant was charged with more than 1 offence, the relevant offence for the purposes of subsection (1)(b) is the offence punishable by the longest term of imprisonment.
+- **(2)** If the defendant was charged with more than 1 offence, the relevant offence for the purposes of subsection (1)﻿(b) is the offence punishable by the longest term of imprisonment.
 
 - **(3)** An order under section 24 in respect of a defendant who has been found unfit to stand trial continues in force during the maximum period specified in subsection (1) until—
 

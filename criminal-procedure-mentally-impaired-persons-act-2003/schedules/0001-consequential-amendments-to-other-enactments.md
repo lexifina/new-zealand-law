@@ -1,6 +1,6 @@
-# Schedule: Consequential amendments to other enactments
+# Schedule 1: Consequential amendments to other enactments
 
-*Made under s 51*
+*Made under s 51*
 
 ### Armed Forces Discipline Act 1971 (1971 No 53)
 

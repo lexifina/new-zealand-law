@@ -1,8 +1,8 @@
 # Section 44: Detention pending hearing or trial
 
-- **(1)** If a defendant is brought before a court following an assessment of the defendant conducted under section 38(2)(b) or (c), the court may, on the application of a party or on the court's own initiative, order the detention of the defendant in a hospital or secure facility pending the hearing or trial.
+- **(1)** If a defendant is brought before a court following an assessment of the defendant conducted under section 38(2)﻿(b) or (c), the court may, on the application of a party or on the court's own initiative, order the detention of the defendant in a hospital or secure facility pending the hearing or trial.
 
-- **(2)** If an order is made under subsection (1), any subsisting order under section 38(2)(b) or (c) is cancelled.
+- **(2)** If an order is made under subsection (1), any subsisting order under section 38(2)﻿(b) or (c) is cancelled.
 
 - **(3)** The court may not make an order under subsection (1) without the consent of the following persons:
 

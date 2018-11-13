@@ -1,6 +1,6 @@
 # Section 25: Alternative decisions in respect of defendant unfit to stand trial or insane
 
-- **(1)** If, after considering the matters specified in section 24(1)(a) and (b) concerning a defendant found unfit to stand trial or acquitted on account of his or her insanity, the court is not satisfied that an order under section 24(2) is necessary, the court must deal with the defendant—
+- **(1)** If, after considering the matters specified in section 24(1)﻿(a) and (b) concerning a defendant found unfit to stand trial or acquitted on account of his or her insanity, the court is not satisfied that an order under section 24(2) is necessary, the court must deal with the defendant—
 
   - **(a)** by ordering that the defendant be treated as a patient under the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 
@@ -10,9 +10,9 @@
 
   - **(d)** by ordering the immediate release of the defendant.
 
-- **(2)** Before the court makes an order under subsection (1)(a), the court must be satisfied on the evidence of 1 or more health assessors (at least 1 of whom must be a psychiatrist) that the defendant is mentally disordered.
+- **(2)** Before the court makes an order under subsection (1)﻿(a), the court must be satisfied on the evidence of 1 or more health assessors (at least 1 of whom must be a psychiatrist) that the defendant is mentally disordered.
 
-- **(3)** Before the court makes an order under subsection (1)(b), the court must be satisfied on the evidence of 1 or more health assessors that the defendant—
+- **(3)** Before the court makes an order under subsection (1)﻿(b), the court must be satisfied on the evidence of 1 or more health assessors that the defendant—
 
   - **(a)** has an intellectual disability; and
 

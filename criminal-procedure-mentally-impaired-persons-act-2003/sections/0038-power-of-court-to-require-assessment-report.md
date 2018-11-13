@@ -22,13 +22,13 @@
 
     - **(ii)** a health assessor has expressed the opinion, in a certificate or in evidence, that it would be desirable if an assessment, or a further assessment, take place in a hospital or in a secure facility.
 
-- **(3)** No order may be made under subsection (2)(b) or (c) in respect of a person if—
+- **(3)** No order may be made under subsection (2)﻿(b) or (c) in respect of a person if—
 
   - **(a)** the person is bailable as of right; or
 
   - **(b)** the person would have been released on bail but for the need for an assessment report.
 
-- **(4)** If the court makes an order under subsection (2)(c) for a person's detention and assessment in a hospital or secure facility, it must record the reasons why it would have been inappropriate to order the detention of the person in a prison for that assessment.
+- **(4)** If the court makes an order under subsection (2)﻿(c) for a person's detention and assessment in a hospital or secure facility, it must record the reasons why it would have been inappropriate to order the detention of the person in a prison for that assessment.
 
 - **(5)** Subsection (1)—
 
@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 38(2)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 38(2)(c)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 38(2)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 38(2)﻿(c)﻿(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 38(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 38(5)(b): amended, on 1 July 2013, by section 4 of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 38(5)﻿(b): amended, on 1 July 2013, by section 4 of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).

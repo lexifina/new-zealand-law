@@ -14,4 +14,4 @@
 
   - **(b)** in a secure facility as a special care recipient under the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
 
-- **(3)** Before the court makes an order specified in subsection (2)(a), the court must have received evidence, under subsection (1)(b), about the defendant from at least 1 health assessor who is a psychiatrist.
+- **(3)** Before the court makes an order specified in subsection (2)﻿(a), the court must have received evidence, under subsection (1)﻿(b), about the defendant from at least 1 health assessor who is a psychiatrist.
