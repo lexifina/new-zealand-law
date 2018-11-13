@@ -13,3 +13,9 @@
   The court security officer may exercise the powers in section 20.
 
 - **(6)** Sections 24 to 29 set out limits on the powers in this section.
+
+- **(7)** This section is subject to section 15A.
+
+## History
+
+- Section 15(7): inserted, on 14 November 2018, by section 8 of the Courts Matters Act 2018 (2018 No 50).

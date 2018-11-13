@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Courts Matters Act 2018 (2018 No 50):
+Part 1
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 District Court Act 2016 (2016 No 49): section 261
@@ -32,8 +35,6 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(vii)
 Court Martial Appeals Amendment Act 2007 (2007 No 99): section 35
 
 Corrections Act 2004 (2004 No 50): section 206
-
-Judicature Amendment Act 2004 (2004 No 45): section 6(2)
 
 Supreme Court Act 2003 (2003 No 53): section 48(1)
 

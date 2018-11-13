@@ -34,41 +34,9 @@ In this Act, unless the context otherwise requires,—
 
 **Judge** means—
 
-- **(a)** the Chief Justice of New Zealand:
+- **(a)** a Judge, including an Associate Judge, or member of any court or tribunal specified in section 3:
 
-- **(aa)** any other Judge of the Supreme Court:
-
-- **(b)** the President of the Court of Appeal:
-
-- **(c)** any other Judge of the Court of Appeal:
-
-- **(d)** any other Judge of the High Court:
-
-- **(e)** the Chief District Court Judge:
-
-- **(f)** the Principal Family Court Judge:
-
-- **(g)** the Principal Youth Court Judge:
-
-- **(h)** the Principal Environment Judge:
-
-- **(i)** any other District Court Judge (including a Family Court Judge, a Youth Court Judge, an Environment Judge, and an alternate Environment Judge):
-
-- **(j)** the Chief Judge of the Maori Land Court:
-
-- **(k)** the Deputy Chief Judge of the Maori Land Court:
-
-- **(l)** any other Judge of the Maori Land Court:
-
-- **(m)** any Judge of the Court Martial Appeal Court:
-
-- **(n)** any Associate Judge of the High Court:
-
-- **(o)** any member of the Waitangi Tribunal:
-
-- **(p)** any Environment Commissioner:
-
-- **(q)** any officer, specified in regulations made under section 36, who presides over a body declared to be a body to which this Act applies by regulations made under section 36
+- **(b)** a person who presides over, or is a member of, a body for the time being declared by regulations to be a court or tribunal for the purposes of this Act
 
 **Minister** means the Minister of the Crown who is for the time being responsible for the administration of this Act, under the authority of any warrant or with the authority of the Prime Minister
 
@@ -88,27 +56,46 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** the Principal Disputes Referee, or a referee, holding office under the Disputes Tribunal Act 1988:
 
-- **(g)** the Principal Tenancy Adjudicator, or a tenancy adjudicator, holding office under the Residential Tenancies Act 1986
+- **(g)** the Principal Tenancy Adjudicator, or a tenancy adjudicator, holding office under the Residential Tenancies Act 1986:
+
+- **(h)** a member of a body described in section 3(5)﻿(l)
 
 **scanner search** means a search of a person or of property by means of equipment that does not require the touching of the person or the property
 
 **specified offence**—
 
-- **(a)** means an offence under any of—
+- **(a)** means—
 
-  - **(i)** sections 87, 121, 167 to 177, 188 to 194, 196 to 199, 202A, 202C, 305, or 306 of the Crimes Act 1961; or
+  - **(i)** an offence under any of—
 
-  - **(ii)** sections 9, 13, or 13A of the Summary Offences Act 1981; or
+    - **(A)** sections 87, 121, 167, 168, 171 to 177, 188 to 194, 196 to 199, 202A, 202C, and 306 of the Crimes Act 1961; and
 
-  - **(iii)** section 45 of the Arms Act 1983; and
+    - **(B)** sections 3, 9, 11, 11A, 11B, 13, and 13A of the Summary Offences Act 1981; and
 
-- **(b)** includes an attempt to commit an offence specified in paragraph (a).
+    - **(C)** sections 45 and 46 of the Arms Act 1983; and
+
+    - **(D)** sections 7 and 13 of the Misuse of Drugs Act 1975; and
+
+  - **(ii)** any other offence committed within a court that a court security officer believes on reasonable grounds—
+
+    - **(A)** threatens the safety or security of another person or that person’s property; or
+
+    - **(B)** may cause serious damage to the court; and
+
+- **(b)** includes an attempt to commit an offence specified in paragraph (a)
+
+**tribunal** means a body that—
+
+- **(a)** exercises judicial or quasi-judicial functions; and
+
+- **(b)** is, for the time being, designated by regulations as a tribunal for the purposes of this Act.
 
 ## History
 
 - Section 2 *department*: amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 2 *Judge* paragraph (aa): inserted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
-- Section 2 *Judge* paragraph (m): substituted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 2 *Judge* paragraph (n): amended, on 20 May 2004, by section 6(2) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 2 *Judge*: replaced, on 14 November 2018, by section 5(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 2 *Police officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 2 *presiding judicial officer* paragraph (f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 2 *presiding judicial officer* paragraph (h): inserted, on 14 November 2018, by section 5(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 2 *specified offence*: replaced, on 14 November 2018, by section 5(3) of the Courts Matters Act 2018 (2018 No 50).
+- Section 2 *tribunal*: inserted, on 14 November 2018, by section 5(4) of the Courts Matters Act 2018 (2018 No 50).

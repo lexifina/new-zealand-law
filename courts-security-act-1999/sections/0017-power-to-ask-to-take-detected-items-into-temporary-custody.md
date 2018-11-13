@@ -14,4 +14,14 @@
 
 - **(4)** A court security officer may deny entry to, or remove, a person who does not comply with a request under subsection (2).
 
+- **(4A)** If a person has left an item with a court security officer in compliance with a request under subsection (2),—
+
+  - **(a)** the person may claim the item when leaving the court or at any time within 10 working days of leaving the item; and
+
+  - **(b)** a court security officer may dispose of the item if it has not been claimed within 10 working days.
+
 - **(5)** Sections 24 to 29 set out limits on the powers in this section.
+
+## History
+
+- Section 17(4A): inserted, on 14 November 2018, by section 11 of the Courts Matters Act 2018 (2018 No 50).

@@ -25,6 +25,7 @@
 - [Section 13: Power to ask to search](sections/0013-power-to-ask-to-search.md)
 - [Section 14: Duty of court security officer relating to searches](sections/0014-duty-of-court-security-officer-relating-to-searches.md)
 - [Section 15: Power to ask to examine detected items](sections/0015-power-to-ask-to-examine-detected-items.md)
+- [Section 15A: Removal or disposal of alcohol](sections/0015a-removal-or-disposal-of-alcohol.md)
 - [Section 16: Power to seize detected items](sections/0016-power-to-seize-detected-items.md)
 - [Section 17: Power to ask to take detected items into temporary custody](sections/0017-power-to-ask-to-take-detected-items-into-temporary-custody.md)
 - [Section 18: Duty of court security officer relating to taking of items into temporary custody](sections/0018-duty-of-court-security-officer-relating-to-taking-of-items-into-tempor.md)
