@@ -185,7 +185,7 @@
 
 *Offences relating to driver licensing*
 
-- [Section 31: Contravention of sections 5(1)﻿(a), 5(1)﻿(b), 5(4), 30(2), 30(3), or 30(4A)](sections/0031-contravention-of-sections-5-1-a-5-1-b-5-4-30-2-30-3-or-30-4a.md)
+- [Section 31: Contravention of section 5(1)﻿(a) or (b) or (4) or 30(2), (3), (3A), (4A), or (4B)](sections/0031-contravention-of-section-5-1-a-or-b-or-4-or-30-2-3-3a-4a-or-4b.md)
 - [Section 32: Contravention of section 5(1)﻿(c)](sections/0032-contravention-of-section-5-1-c.md)
 - [Section 33: Contravention of section 5(2) or (3)](sections/0033-contravention-of-section-5-2-or-3.md)
 - [Section 33A: Offence to operate as driving instructor without authorisation](sections/0033a-offence-to-operate-as-driving-instructor-without-authorisation.md)
@@ -414,7 +414,7 @@
 *Driver licence stop orders*
 
 - [Section 91A: Interpretation](sections/0091a-interpretation.md)
-- [Section 91B: Ways in which warning notice or driver licence stop order must be served](sections/0091b-ways-in-which-warning-notice-or-driver-licence-stop-order-must-be-serv.md)
+- [Section 91B: Ways in which warning notice or driver licence stop order or details of related fines must be served](sections/0091b-ways-in-which-warning-notice-or-driver-licence-stop-order-or-details-o.md)
 - [Section 91C: Liability to driver licence stop order](sections/0091c-liability-to-driver-licence-stop-order.md)
 - [Section 91D: Warning notice to be served on defendant](sections/0091d-warning-notice-to-be-served-on-defendant.md)
 - [Section 91E: Imposition of driver licence stop order](sections/0091e-imposition-of-driver-licence-stop-order.md)
