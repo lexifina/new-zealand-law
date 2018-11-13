@@ -1,25 +1,29 @@
 # Clause 6: Power to summon witnesses
 
-- **(1)** A District Court Judge may, on the application of a party to proceedings before the Disciplinary Tribunal, give a certificate authorising the Disciplinary Tribunal to issue a summons under this section.
+- **(1)** For the purposes of its proceedings, the Disciplinary Tribunal may, on its own initiative or at the request of a party, issue in writing a summons requiring any person—
 
-- **(2)** A District Court Judge may not give a certificate under subclause (1) unless satisfied that—
+  - **(a)** to attend at the time and place specified in the summons and to give evidence; and
 
-  - **(a)** the evidence of the witness is or may be material to the hearing of the matter before the Disciplinary Tribunal; and
+  - **(b)** to produce any papers, documents, records, or things in that person's possession or under that person's control that are relevant to the proceedings.
 
-  - **(b)** it is necessary or desirable that the summons be issued to compel the attendance of the witness at the hearing.
+- **(2)** The Tribunal may require a person producing any of the things listed in subclause (1)﻿(b) to do so under oath or affirmation, by statutory declaration, or by other means.
 
-- **(3)** The Disciplinary Tribunal must, on production of a certificate referred to in subclause (1), issue a summons in writing, signed by a member of the Disciplinary Tribunal, requiring a person specified in the summons to attend a hearing of the Disciplinary Tribunal at the time and place specified in the summons and do all or any of the following at the hearing:
+- **(3)** The power to issue a witness summons may be exercised by the Tribunal, the chairperson, the deputy chairperson, the chairperson of a division, or any officer of the Tribunal purporting to act at the direction or with the authority of the Tribunal or any of those persons.
 
-  - **(a)** give evidence:
+- **(4)** The Tribunal may—
 
-  - **(b)** give evidence under oath:
+  - **(a)** require a copy of anything that is produced to be provided to any person appearing at the hearing; and
 
-  - **(c)** produce documents, things, or information or any specified documents, things, or information in the possession or control of that person that are relevant to the hearing.
+  - **(b)** impose any terms and conditions on the provision of copies and the use that can be made of them.
 
-- **(4)** The Disciplinary Tribunal may require that any documents or information produced under this section be verified by oath, statutory declaration, or otherwise.
+- **(5)** For the purposes of subclause (1), **writing** includes—
 
-- **(5)** The Disciplinary Tribunal may—
+  - **(a)** the recording of words in a permanent and legible form; and
 
-  - **(a)** require that copies of any documents or information produced under this clause must also be provided to any person appearing at the hearing; and
+  - **(b)** the recording of words by electronic means that can be retrieved and read; and
 
-  - **(b)** impose any terms and conditions in respect of the provision of copies of any documents or information to a person appearing at the hearing and the use that may be made of them.
+  - **(c)** the display of words by any form of electronic or other means of communication that is subsequently recorded by electronic means and that can, by any means, be retrieved and read.
+
+## History
+
+- Schedule 4 clause 6: replaced, on 14 November 2018, by section 135(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

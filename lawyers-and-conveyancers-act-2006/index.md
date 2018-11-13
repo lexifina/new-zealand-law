@@ -204,6 +204,8 @@
 
 ### Part 7: Complaints and discipline
 
+> Heading: inserted, on 14 November 2018, by section 124 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
 - [Section 120: Purposes](sections/0120-purposes.md)
 
 *Complaints service*
@@ -295,6 +297,7 @@
 - [Section 190: Legal Complaints Review Officer](sections/0190-legal-complaints-review-officer.md)
 - [Section 191: Criteria for appointment](sections/0191-criteria-for-appointment.md)
 - [Section 192: Functions of Legal Complaints Review Officer](sections/0192-functions-of-legal-complaints-review-officer.md)
+- [Section 192A: Orderly and efficient operation](sections/0192a-orderly-and-efficient-operation.md)
 - [Section 193: Right of review](sections/0193-right-of-review.md)
 - [Section 194: Applicants in relation to complaints](sections/0194-applicants-in-relation-to-complaints.md)
 - [Section 195: Applicants in relation to inquiries](sections/0195-applicants-in-relation-to-inquiries.md)
@@ -310,11 +313,12 @@
 - [Section 202: General powers](sections/0202-general-powers.md)
 - [Section 203: Scope of review of final determination](sections/0203-scope-of-review-of-final-determination.md)
 - [Section 204: Power to obtain information](sections/0204-power-to-obtain-information.md)
-- [Section 205: Power to decline to make further inquiry or investigation](sections/0205-power-to-decline-to-make-further-inquiry-or-investigation.md)
+- [Section 205: Legal Complaints Review Officer may strike out, determine, or adjourn application for review](sections/0205-legal-complaints-review-officer-may-strike-out-determine-or-adjourn-ap.md)
 
 *Procedure*
 
 - [Section 206: Proceedings of Legal Complaints Review Officer](sections/0206-proceedings-of-legal-complaints-review-officer.md)
+- [Section 206A: Suppression orders](sections/0206a-suppression-orders.md)
 - [Section 207: Evidence](sections/0207-evidence.md)
 - [Section 208: Disclosure of evidence and information to parties](sections/0208-disclosure-of-evidence-and-information-to-parties.md)
 - [Section 209: Power to direct reconsideration of complaints, matters, or decisions](sections/0209-power-to-direct-reconsideration-of-complaints-matters-or-decisions.md)
@@ -323,7 +327,11 @@
 - [Section 212: Laying of charge with Disciplinary Tribunal](sections/0212-laying-of-charge-with-disciplinary-tribunal.md)
 - [Section 213: Obligation to report outcomes and recommendations](sections/0213-obligation-to-report-outcomes-and-recommendations.md)
 - [Section 214: Adverse comment](sections/0214-adverse-comment.md)
-- [Section 215: Enforcement of orders for costs or expenses](sections/0215-enforcement-of-orders-for-costs-or-expenses.md)
+- [Section 215: Enforcement of orders for payment of money](sections/0215-enforcement-of-orders-for-payment-of-money.md)
+
+*Practice notes, procedural information, and publication of decisions*
+
+- [Section 215A: Practice notes](sections/0215a-practice-notes.md)
 
 *Cost recovery*
 
@@ -351,6 +359,7 @@
 - [Section 231: Responsibilities of chairperson](sections/0231-responsibilities-of-chairperson.md)
 - [Section 232: Deputy chairperson and acting deputy chairperson](sections/0232-deputy-chairperson-and-acting-deputy-chairperson.md)
 - [Section 233: Appointment of other members](sections/0233-appointment-of-other-members.md)
+- [Section 233A: Appointment of temporary acting member](sections/0233a-appointment-of-temporary-acting-member.md)
 - [Section 234: Constitution for proceedings](sections/0234-constitution-for-proceedings.md)
 - [Section 235: Quorum](sections/0235-quorum.md)
 
@@ -359,8 +368,10 @@
 - [Section 236: Rules of natural justice](sections/0236-rules-of-natural-justice.md)
 - [Section 237: Representation before Disciplinary Tribunal](sections/0237-representation-before-disciplinary-tribunal.md)
 - [Section 238: Hearings to be in public](sections/0238-hearings-to-be-in-public.md)
+- [Section 238A: Hearing on papers](sections/0238a-hearing-on-papers.md)
 - [Section 239: Evidence](sections/0239-evidence.md)
 - [Section 240: Restrictions on publication](sections/0240-restrictions-on-publication.md)
+- [Section 240A: Disciplinary Tribunal may strike out, determine, or adjourn proceeding](sections/0240a-disciplinary-tribunal-may-strike-out-determine-or-adjourn-proceeding.md)
 - [Section 241: Charges that may be brought before Disciplinary Tribunal](sections/0241-charges-that-may-be-brought-before-disciplinary-tribunal.md)
 - [Section 242: Orders that may be made where charge proved](sections/0242-orders-that-may-be-made-where-charge-proved.md)
 - [Section 243: Power to refer bill of costs to Standards Committee](sections/0243-power-to-refer-bill-of-costs-to-standards-committee.md)
@@ -370,6 +381,7 @@
 - [Section 247: Revocation of order in respect of employee](sections/0247-revocation-of-order-in-respect-of-employee.md)
 - [Section 248: Consent to employ](sections/0248-consent-to-employ.md)
 - [Section 249: Order for payment of costs](sections/0249-order-for-payment-of-costs.md)
+- [Section 249A: Practice notes](sections/0249a-practice-notes.md)
 - [Section 250: Rules of procedure](sections/0250-rules-of-procedure.md)
 - [Section 251: Contempt of Disciplinary Tribunal](sections/0251-contempt-of-disciplinary-tribunal.md)
 - [Section 252: Power of Disciplinary Tribunal to determine procedure](sections/0252-power-of-disciplinary-tribunal-to-determine-procedure.md)
@@ -392,6 +404,7 @@
 
 - [Section 261: Failure to comply with summons](sections/0261-failure-to-comply-with-summons.md)
 - [Section 262: Obstruction](sections/0262-obstruction.md)
+- [Section 262A: Offence of breaching suppression order](sections/0262a-offence-of-breaching-suppression-order.md)
 - [Section 263: Publication](sections/0263-publication.md)
 - [Section 264: Liability of principal for acts of agent, etc](sections/0264-liability-of-principal-for-acts-of-agent-etc.md)
 - [Section 265: Time for filing charging document](sections/0265-time-for-filing-charging-document.md)

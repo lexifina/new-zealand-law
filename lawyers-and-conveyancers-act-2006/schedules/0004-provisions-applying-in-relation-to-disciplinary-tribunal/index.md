@@ -15,3 +15,4 @@
 - [Clause 9: Protection and privileges of witnesses](0009-protection-and-privileges-of-witnesses.md)
 - [Clause 10: Privileges and immunities of counsel](0010-privileges-and-immunities-of-counsel.md)
 - [Clause 11: Disciplinary Tribunal and members, etc, not personally liable](0011-disciplinary-tribunal-and-members-etc-not-personally-liable.md)
+- [Clause 12: Decisions to be in writing and state reasons](0012-decisions-to-be-in-writing-and-state-reasons.md)

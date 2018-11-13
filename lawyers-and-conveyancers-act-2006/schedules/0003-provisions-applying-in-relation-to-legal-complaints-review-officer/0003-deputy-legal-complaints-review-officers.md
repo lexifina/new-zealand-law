@@ -1,6 +1,6 @@
 # Clause 3: Deputy Legal Complaints Review Officers
 
-- **(1)** There may, from time to time, be appointed 2 deputies to the person appointed as the Legal Complaints Review Officer.
+- **(1)** Deputies to the person appointed as the Legal Complaints Review Officer may be appointed from time to time.
 
 - **(2)** Subject to the control of the Legal Complaints Review Officer, a Deputy Legal Complaints Review Officer has and may exercise and perform all the powers, duties, and functions of the Legal Complaints Review Officer under this Act (including the power of delegation conferred by clause 6).
 
@@ -13,7 +13,7 @@
 ## History
 
 - Schedule 3 clause 3 heading: amended, on 12 December 2012, by section 6(1) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
-- Schedule 3 clause 3(1): amended, on 12 December 2012, by section 6(2) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+- Schedule 3 clause 3(1): replaced, on 14 November 2018, by section 134(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Schedule 3 clause 3(2): amended, on 12 December 2012, by section 6(3) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
 - Schedule 3 clause 3(3): replaced, on 12 December 2012, by section 6(4) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
 - Schedule 3 clause 3(4): amended, on 12 December 2012, by section 6(5) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).

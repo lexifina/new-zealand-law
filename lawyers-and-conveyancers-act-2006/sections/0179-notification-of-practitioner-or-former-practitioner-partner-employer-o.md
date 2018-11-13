@@ -4,7 +4,7 @@
 
   - **(a)** the practitioner or former practitioner or related person or entity concerned; and
 
-  - **(b)** if the practitioner or former practitioner concerned is a partner in a firm of practitioners, on each partner in the firm; and
+  - **(b)** if the practitioner or former practitioner concerned is a partner in a firm of practitioners, each partner in the firm; and
 
   - **(c)** if the practitioner or former practitioner concerned is or was an employee, his or her employer; and
 
@@ -16,8 +16,13 @@
 
   - **(b)** in relation to any records, documents, postal articles, and emails received, both particulars of each item and the date of receipt of each item.
 
-- **(3)** The notice—
+- **(3)** The notice may be served by—
 
-  - **(a)** may be served personally on the practitioner, former practitioner, related person or entity, partner, employer, or director; or
+  - **(a)** delivering it personally to the practitioner, former practitioner, related person or entity, partner, employer, or director or, if he or she refuses to accept it, bringing it to his or her attention; or
 
-  - **(b)** may be sent to the practitioner, former practitioner, related person or entity, partner, employer, or director by registered letter addressed to the practitioner's, former practitioner's, related person's or entity's, partner's, employer's, or director's last known place of business or residence.
+  - **(b)** delivering it to any of those persons at his or her usual place of residence or business by any form of prepaid delivery service that requires an acknowledgement of receipt of delivery from the person named in the notice.
+
+## History
+
+- Section 179(1)﻿(b): amended, on 14 November 2018, by section 116(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 179(3): replaced, on 14 November 2018, by section 116(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
