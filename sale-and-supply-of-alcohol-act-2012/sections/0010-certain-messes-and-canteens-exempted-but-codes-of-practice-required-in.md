@@ -2,7 +2,7 @@
 
 - **(1)** Nothing in this Act applies to the sale, supply, or keeping for sale or supply, of alcohol in—
 
-  - **(a)** a canteen or mess, or any other place in a naval ship or defence area (within the meaning of section 2(1) of the Defence Act 1990), where the consumption and possession of alcohol is authorised by or under the Defence Act 1990 or by the Chief of Defence Force:
+  - **(a)** a canteen or mess, or any other place in a naval ship or defence area (within the meaning of section 2(1) of the Defence Act 1990), where the consumption and possession of alcohol is authorised by or under the Defence Act 1990 or by the Chief of Defence Force:
 
   - **(b)** an amenity set up and conducted by the Armed Forces Canteen Council constituted by section 3(1) of the Armed Forces Canteens Act 1948:
 
@@ -14,7 +14,7 @@
 
 - **(3)** For the purposes of subsection (2), **the competent authority**,—
 
-  - **(a)** for a canteen or mess, or any other place in a naval ship or defence area (within the meaning of section 2(1) of the Defence Act 1990), where the consumption and possession of alcohol is authorised by or under the Defence Act 1990 or by the Chief of Defence Force, means the Chief of Defence Force:
+  - **(a)** for a canteen or mess, or any other place in a naval ship or defence area (within the meaning of section 2(1) of the Defence Act 1990), where the consumption and possession of alcohol is authorised by or under the Defence Act 1990 or by the Chief of Defence Force, means the Chief of Defence Force:
 
   - **(b)** for an amenity set up and conducted by the Armed Forces Canteen Council constituted by section 3(1) of the Armed Forces Canteens Act 1948, means the Chief of Defence Force:
 

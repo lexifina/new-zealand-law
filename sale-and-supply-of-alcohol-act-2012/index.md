@@ -299,6 +299,8 @@
 - [Section 177: Meetings of licensing authority](sections/0177-meetings-of-licensing-authority.md)
 - [Section 178: Annual report](sections/0178-annual-report.md)
 - [Section 179: Membership of licensing authority](sections/0179-membership-of-licensing-authority.md)
+- [Section 179A: Appointment of temporary acting chairperson, deputy chairperson, or member](sections/0179a-appointment-of-temporary-acting-chairperson-deputy-chairperson-or-memb.md)
+- [Section 179B: Orderly and efficient operation](sections/0179b-orderly-and-efficient-operation.md)
 - [Section 180: Chairperson and deputy chairperson](sections/0180-chairperson-and-deputy-chairperson.md)
 - [Section 181: Term of office of members](sections/0181-term-of-office-of-members.md)
 - [Section 182: Resignation or removal from office](sections/0182-resignation-or-removal-from-office.md)
@@ -337,6 +339,7 @@
 - [Section 209: Licensing committee may state case for opinion of licensing authority](sections/0209-licensing-committee-may-state-case-for-opinion-of-licensing-authority.md)
 - [Section 210: Licensing authority may state case for opinion of High Court](sections/0210-licensing-authority-may-state-case-for-opinion-of-high-court.md)
 - [Section 211: Decisions to be given in writing](sections/0211-decisions-to-be-given-in-writing.md)
+- [Section 211A: Contempt of licensing authority](sections/0211a-contempt-of-licensing-authority.md)
 
 #### Subpart 7: Management of licensed premises
 

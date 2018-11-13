@@ -19,3 +19,9 @@
   - **(b)** each objector; and
 
   - **(c)** the constable, the inspector, and the Medical Officer of Health, to whom a copy of the application has been sent in accordance with this Act.
+
+- **(5)** The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the licensing authority or the chairperson considers it appropriate and the necessary facilities are available.
+
+## History
+
+- Section 202(5): inserted, on 14 November 2018, by section 270 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

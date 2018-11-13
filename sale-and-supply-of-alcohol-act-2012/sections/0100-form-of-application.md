@@ -18,7 +18,7 @@ An application for a licence—
 
 - **(e)** must be accompanied by the prescribed fee; and
 
-- **(f)** except in the case of an application relating to a conveyance, must be accompanied by a certificate by the territorial authority that the proposed use of the premises meets requirements of the Resource Management Act 1991 and of the building code.
+- **(f)** except in the case of an application relating to a conveyance, must be accompanied by a certificate by the territorial authority that the proposed use of the premises meets requirements of the Resource Management Act 1991 and of the building code.
 
 ## History
 

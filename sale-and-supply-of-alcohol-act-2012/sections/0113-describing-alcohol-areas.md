@@ -1,6 +1,6 @@
 # Section 113: Describing alcohol areas
 
-- **(1)** The licensing authority or licensing committee concerned must have regard to section 112(1)—
+- **(1)** The licensing authority or licensing committee concerned must have regard to section 112(1)—
 
   - **(a)** when describing an alcohol area; and
 
