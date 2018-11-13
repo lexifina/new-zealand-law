@@ -383,11 +383,13 @@
 - [Section 217: Immigration and Protection Tribunal](sections/0217-immigration-and-protection-tribunal.md)
 - [Section 218: Nature of Tribunal](sections/0218-nature-of-tribunal.md)
 - [Section 219: Membership of Tribunal](sections/0219-membership-of-tribunal.md)
+- [Section 219A: Appointment of temporary acting chair or member of Tribunal](sections/0219a-appointment-of-temporary-acting-chair-or-member-of-tribunal.md)
 - [Section 220: Role of chair of Tribunal](sections/0220-role-of-chair-of-tribunal.md)
 - [Section 221: Exercise of jurisdiction](sections/0221-exercise-of-jurisdiction.md)
 - [Section 222: Procedure for determining appeals and matters generally](sections/0222-procedure-for-determining-appeals-and-matters-generally.md)
 - [Section 223: Chair to ensure appeals and matters heard expeditiously](sections/0223-chair-to-ensure-appeals-and-matters-heard-expeditiously.md)
 - [Section 224: Tribunal may dismiss frivolous or vexatious appeal](sections/0224-tribunal-may-dismiss-frivolous-or-vexatious-appeal.md)
+- [Section 224AA: Tribunal may strike out, determine, or adjourn appeal](sections/0224aa-tribunal-may-strike-out-determine-or-adjourn-appeal.md)
 - [Section 224A: Annual report on performance of Tribunal's functions](sections/0224a-annual-report-on-performance-of-tribunal-s-functions.md)
 
 *Procedure for appeals and matters*

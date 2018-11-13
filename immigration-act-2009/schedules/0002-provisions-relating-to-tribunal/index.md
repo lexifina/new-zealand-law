@@ -25,6 +25,7 @@
 - [Clause 16: Witnesses’ fees, allowances, and expenses](0016-witnesses-fees-allowances-and-expenses.md)
 - [Clause 17: Decisions of Tribunal](0017-decisions-of-tribunal.md)
 - [Clause 18: Public access to hearings](0018-public-access-to-hearings.md)
+- [Clause 18A: Use of electronic facilities to hear matters](0018a-use-of-electronic-facilities-to-hear-matters.md)
 - [Clause 19: Publication of decisions](0019-publication-of-decisions.md)
 - [Clause 20: Correction of errors](0020-correction-of-errors.md)
 - [Clause 21: Tribunal to have seal](0021-tribunal-to-have-seal.md)

@@ -12,7 +12,7 @@
 
 - **(2)** The chair of the Tribunal is appointed by the Governor-General on the advice of the Attorney-General, given after consultation with the Minister of Justice and the Minister.
 
-- **(3)** The members of the Tribunal are appointed by the Governor-General on the recommendation of the Minister of Justice made in consultation with the Minister.
+- **(3)** The other members of the Tribunal are appointed by the Governor-General on the recommendation of the Minister of Justice made in consultation with the Minister.
 
 - **(4)** None of the following persons may be appointed as a member of the Tribunal:
 
@@ -27,3 +27,7 @@
     - **(ii)** a refugee and protection officer; or
 
     - **(iii)** an immigration officer, a visa officer, or a refugee status officer under the former Act.
+
+## History
+
+- Section 219(3): amended, on 14 November 2018, by section 100 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
