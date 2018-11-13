@@ -116,6 +116,7 @@
 - [Section 55: Review of decision by Tribunal](sections/0055-review-of-decision-by-tribunal.md)
 - [Section 56: Determination of review](sections/0056-determination-of-review.md)
 - [Section 57: Tribunal may direct Commissioner to reconsider](sections/0057-tribunal-may-direct-commissioner-to-reconsider.md)
+- [Section 57A: Suppression orders](sections/0057a-suppression-orders.md)
 - [Section 58: Chairperson may direct publication of Tribunal decisions](sections/0058-chairperson-may-direct-publication-of-tribunal-decisions.md)
 
 *Appeals and references on question of law*
@@ -131,6 +132,7 @@
 - [Section 64: Appointment of members of Tribunal](sections/0064-appointment-of-members-of-tribunal.md)
 - [Section 65: Chairperson of Tribunal](sections/0065-chairperson-of-tribunal.md)
 - [Section 66: Delegation by chairperson of Tribunal](sections/0066-delegation-by-chairperson-of-tribunal.md)
+- [Section 66A: Appointment of temporary acting chairperson or member](sections/0066a-appointment-of-temporary-acting-chairperson-or-member.md)
 - [Section 67: Further provisions that apply to Tribunal in Schedule 3](sections/0067-further-provisions-that-apply-to-tribunal-in-schedule-3.md)
 
 ### Part 3: Administration of legal services system
@@ -153,6 +155,8 @@
 
 #### Subpart 2: Quality assurance system for providers
 
+> Heading: inserted, on 14 November 2018, by section 148 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
 
 *Providers of legal services*
 
@@ -171,10 +175,17 @@
 
 - [Section 84: Review Authority established](sections/0084-review-authority-established.md)
 - [Section 85: Function of Review Authority](sections/0085-function-of-review-authority.md)
+- [Section 85A: Review Authority may strike out review](sections/0085a-review-authority-may-strike-out-review.md)
 - [Section 86: Decisions of Review Authority](sections/0086-decisions-of-review-authority.md)
+- [Section 86A: Suppression orders](sections/0086a-suppression-orders.md)
 - [Section 87: Further provisions in Schedule 3](sections/0087-further-provisions-in-schedule-3.md)
 - [Section 87A: Deputy Review Authority](sections/0087a-deputy-review-authority.md)
 - [Section 87B: Scope of functions of Deputy Review Authority](sections/0087b-scope-of-functions-of-deputy-review-authority.md)
+- [Section 87C: Appointment of temporary acting Review Authority or Deputy Review Authority](sections/0087c-appointment-of-temporary-acting-review-authority-or-deputy-review-auth.md)
+
+*Practice notes, procedural information, and publication of decisions*
+
+- [Section 87D: Practice notes](sections/0087d-practice-notes.md)
 
 *Quality assurance checks*
 
@@ -233,6 +244,7 @@
 
 - [Section 111: Misrepresentation, etc](sections/0111-misrepresentation-etc.md)
 - [Section 112: Offence in relation to applications for approval](sections/0112-offence-in-relation-to-applications-for-approval.md)
+- [Section 112A: Offence of breaching suppression order](sections/0112a-offence-of-breaching-suppression-order.md)
 - [Section 113: Offences in relation to examination and audit](sections/0113-offences-in-relation-to-examination-and-audit.md)
 
 *Regulations*

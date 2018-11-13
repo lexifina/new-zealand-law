@@ -38,4 +38,4 @@
 - [Clause 23: Immunity of people who supply information to Review Authority](0023-immunity-of-people-who-supply-information-to-review-authority.md)
 - [Clause 24: Vacation of office](0024-vacation-of-office.md)
 - [Clause 25: Procedure](0025-procedure.md)
-- [Clause 26: Administrative support](0026-administrative-support.md)
+- [Clause 26: Orderly and efficient operation](0026-orderly-and-efficient-operation.md)
