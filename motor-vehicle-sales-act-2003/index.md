@@ -217,6 +217,7 @@
 - [Section 83: Appointment of adjudicators](sections/0083-appointment-of-adjudicators.md)
 - [Section 84: Term of office of adjudicators](sections/0084-term-of-office-of-adjudicators.md)
 - [Section 85: Vacation of office](sections/0085-vacation-of-office.md)
+- [Section 85A: Appointment of temporary acting adjudicator](sections/0085a-appointment-of-temporary-acting-adjudicator.md)
 - [Section 86: Remuneration and allowances of adjudicators](sections/0086-remuneration-and-allowances-of-adjudicators.md)
 - [Section 87: Adjudicator to submit annual report](sections/0087-adjudicator-to-submit-annual-report.md)
 
@@ -239,6 +240,8 @@
 #### Subpart 3: Offences
 
 > Heading: substituted, on 1 October 2010, by section 20 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
+> Heading: inserted, on 14 November 2018, by section 169 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 > Heading: repealed, on 1 July 2013, pursuant to section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -281,6 +284,11 @@
 - [Section 109: Offence to obstruct inspection](sections/0109-offence-to-obstruct-inspection.md)
 - [Section 110: Offence to obstruct search](sections/0110-offence-to-obstruct-search.md)
 
+*Offences relating to Disputes Tribunals*
+
+- [Section 110A: Offence in relation to suppression orders](sections/0110a-offence-in-relation-to-suppression-orders.md)
+- [Section 110B: Contempt of Tribunal](sections/0110b-contempt-of-tribunal.md)
+
 *Proceedings for offences generally*
 
 - [Section 111: Proceedings for offences generally](sections/0111-proceedings-for-offences-generally.md) *(repealed)*
@@ -295,6 +303,7 @@
 *Penalties*
 
 - [Section 116: Penalty for infringement offences](sections/0116-penalty-for-infringement-offences.md)
+- [Section 116A: Penalties for offences relating to Disputes Tribunals](sections/0116a-penalties-for-offences-relating-to-disputes-tribunals.md)
 - [Section 117: Penalties for offences under sections 98, 103, and 104](sections/0117-penalties-for-offences-under-sections-98-103-and-104.md)
 - [Section 118: Penalties for other offences](sections/0118-penalties-for-other-offences.md)
 - [Section 119: Power of District Court to impose additional penalty in certain cases](sections/0119-power-of-district-court-to-impose-additional-penalty-in-certain-cases.md)

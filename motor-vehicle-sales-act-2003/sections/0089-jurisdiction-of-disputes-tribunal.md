@@ -10,7 +10,7 @@
 
     - **(iii)** subpart 3 of Part 2 or Part 3 of the Contract and Commercial Law Act 2017; and
 
-  - **(b)** make any order that a court or a Disputes Tribunal constituted under the Disputes Tribunals Act 1988 may make under,—
+  - **(b)** make any order that a court or the Disputes Tribunal constituted under the Disputes Tribunals Act 1988 may make under,—
 
     - **(i)**
 
@@ -43,6 +43,7 @@
 - Section 89(1)﻿(a): replaced, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(1)﻿(a)﻿(iii): substituted, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 89(1)﻿(a)﻿(iv): added, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)﻿(b): amended, on 14 November 2018, by section 167 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 89(1)﻿(b)﻿(i): repealed, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(1)﻿(b)﻿(iii): substituted, on 1 October 2010, by section 16(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 89(1)﻿(b)﻿(iv): replaced, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
