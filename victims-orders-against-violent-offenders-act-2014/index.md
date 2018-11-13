@@ -16,6 +16,8 @@
 
 ### Part 2: Non-contact orders
 
+> Heading: inserted, on 14 November 2018, by section 167 of the Courts Matters Act 2018 (2018 No 50).
+
 
 *Applications*
 
@@ -58,6 +60,12 @@
 
 - [Section 23: Copies of orders to be sent to Police](sections/0023-copies-of-orders-to-be-sent-to-police.md)
 - [Section 24: Offence to breach non-contact order](sections/0024-offence-to-breach-non-contact-order.md)
+
+*Power to clear court and restrict publication of proceedings*
+
+- [Section 24A: Power to clear court and restrict publication of proceedings](sections/0024a-power-to-clear-court-and-restrict-publication-of-proceedings.md)
+- [Section 24B: Application for renewal or review of order made under section 24A](sections/0024b-application-for-renewal-or-review-of-order-made-under-section-24a.md)
+- [Section 24C: Contravention of orders made under section 24A](sections/0024c-contravention-of-orders-made-under-section-24a.md)
 
 *Miscellaneous matters*
 
