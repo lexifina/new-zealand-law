@@ -156,6 +156,10 @@
 
 ### Part 4: Discipline
 
+> Heading: amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+> Heading: amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
 
 *Complaints*
 
@@ -167,14 +171,17 @@
 *Disciplinary hearing*
 
 - [Section 77: Hearing](sections/0077-hearing.md)
+- [Section 77A: Procedure](sections/0077a-procedure.md)
+- [Section 77B: Suppression orders](sections/0077b-suppression-orders.md)
+- [Section 77C: Contempt of Licensing Authority](sections/0077c-contempt-of-licensing-authority.md)
 
-*Powers of Authority: Licensees*
+*Powers of Authorities: Licensees*
 
 - [Section 78: Disciplinary powers of Licensing Authority in respect of licensee](sections/0078-disciplinary-powers-of-licensing-authority-in-respect-of-licensee.md)
 - [Section 79: Mandatory grounds for cancellation of licence](sections/0079-mandatory-grounds-for-cancellation-of-licence.md)
 - [Section 80: Discretionary grounds for cancellation of licence](sections/0080-discretionary-grounds-for-cancellation-of-licence.md)
 
-*Powers of Authority: Certificate holders*
+*Powers of Authorities: Certificate holders*
 
 - [Section 81: Disciplinary powers of Licensing Authority in respect of holder of certificate of approval](sections/0081-disciplinary-powers-of-licensing-authority-in-respect-of-holder-of-cer.md)
 - [Section 82: Mandatory grounds for cancellation of certificate of approval](sections/0082-mandatory-grounds-for-cancellation-of-certificate-of-approval.md)
@@ -186,27 +193,33 @@
 - [Section 85: Cancelled and suspended licences and certificates of approval must be returned to Licensing Authority](sections/0085-cancelled-and-suspended-licences-and-certificates-of-approval-must-be.md)
 - [Section 86: Penalties for offences not affected](sections/0086-penalties-for-offences-not-affected.md)
 
-### Part 5: Licensing Authority and Complaints, Investigation, and Prosecution Unit
+### Part 5: Licensing Authorities and Complaints, Investigation, and Prosecution Unit
+
+> Part 5 heading: amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+> Heading: amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 
-*Licensing Authority*
+*Licensing Authorities*
 
 - [Section 87: Private Security Personnel Licensing Authority](sections/0087-private-security-personnel-licensing-authority.md)
-- [Section 88: Functions of Authority](sections/0088-functions-of-authority.md)
-- [Section 89: Qualifications of Licensing Authority](sections/0089-qualifications-of-licensing-authority.md)
-- [Section 90: Term of office of Licensing Authority](sections/0090-term-of-office-of-licensing-authority.md)
-- [Section 91: Deputy Private Security Personnel Licensing Authority](sections/0091-deputy-private-security-personnel-licensing-authority.md)
+- [Section 88: Functions of Authorities](sections/0088-functions-of-authorities.md)
+- [Section 88A: Orderly and efficient operation](sections/0088a-orderly-and-efficient-operation.md)
+- [Section 89: Qualifications of Licensing Authorities](sections/0089-qualifications-of-licensing-authorities.md)
+- [Section 90: Term of office of Licensing Authorities](sections/0090-term-of-office-of-licensing-authorities.md)
+- [Section 91: Deputy Private Security Personnel Licensing Authorities](sections/0091-deputy-private-security-personnel-licensing-authorities.md)
 - [Section 92: Remuneration, and status under certain Acts](sections/0092-remuneration-and-status-under-certain-acts.md)
 - [Section 93: Licensing Authority to be Commission of Inquiry for certain purposes](sections/0093-licensing-authority-to-be-commission-of-inquiry-for-certain-purposes.md)
-- [Section 94: Protection of Licensing Authority and Deputy Licensing Authorities](sections/0094-protection-of-licensing-authority-and-deputy-licensing-authorities.md)
+- [Section 94: Protection of Licensing Authorities and Deputy Licensing Authorities](sections/0094-protection-of-licensing-authorities-and-deputy-licensing-authorities.md)
 - [Section 95: Administrative and secretarial services](sections/0095-administrative-and-secretarial-services.md)
 - [Section 96: Delegations](sections/0096-delegations.md)
+- [Section 96A: Practice notes](sections/0096a-practice-notes.md)
 
 *Registers*
 
 - [Section 97: Registers](sections/0097-registers.md)
 - [Section 98: Inspection of registers](sections/0098-inspection-of-registers.md)
-- [Section 99: Statement by Licensing Authority as to contents of register](sections/0099-statement-by-licensing-authority-as-to-contents-of-register.md)
+- [Section 99: Statement by Licensing Authorities as to contents of register](sections/0099-statement-by-licensing-authorities-as-to-contents-of-register.md)
 
 *Complaints, Investigation, and Prosecution Unit*
 
@@ -234,6 +247,7 @@
 - [Section 112: Voluntary surrender of licence or certificate of approval](sections/0112-voluntary-surrender-of-licence-or-certificate-of-approval.md)
 - [Section 113: Change of place of business](sections/0113-change-of-place-of-business.md)
 - [Section 114: Regulations](sections/0114-regulations.md)
+- [Section 114A: Chief executive may approve forms](sections/0114a-chief-executive-may-approve-forms.md)
 - [Section 115: Codes of conduct](sections/0115-codes-of-conduct.md)
 - [Section 116: Service of documents](sections/0116-service-of-documents.md)
 - [Section 117: Photographs](sections/0117-photographs.md)

@@ -1,6 +1,6 @@
 # Section 81: Disciplinary powers of Licensing Authority in respect of holder of certificate of approval
 
-- **(1)** If, after a hearing in accordance with section 77, the Licensing Authority is satisfied that the grounds for disciplinary action in the complaint or under section 77(1)﻿(b), as the case may be, have been proved, the Licensing Authority—
+- **(1)** If, after a hearing in accordance with section 77, a Licensing Authority is satisfied that the grounds for disciplinary action in the complaint or under section 77(1)﻿(b), as the case may be, have been proved, the Licensing Authority—
 
   - **(a)** must cancel the certificate of approval if section 82 applies:
 
@@ -22,7 +22,7 @@
 
     - **(vii)** reprimand the certificate holder.
 
-- **(2)** If, after a hearing, the Licensing Authority is not satisfied that the grounds for disciplinary action have been proved, the Authority must dismiss the matter.
+- **(2)** If, after a hearing, a Licensing Authority is not satisfied that the grounds for disciplinary action have been proved, the Authority must dismiss the matter.
 
 - **(3)** A cancellation must be in writing, with reasons, and state the date on which the cancellation takes effect.
 
@@ -32,9 +32,9 @@
 
   - **(b)** no new licence in respect of the business or (if more than 1) any 1 or more of the businesses to which the certificate relates or new certificate of approval of the same type may be issued to the holder.
 
-- **(5)** A fine imposed by the Licensing Authority on a certificate holder under this section is a debt due by the holder to the Crown, and is recoverable in any court of competent jurisdiction.
+- **(5)** A fine imposed by a Licensing Authority on a certificate holder under this section is a debt due by the holder to the Crown, and is recoverable in any court of competent jurisdiction.
 
-- **(6)** The Licensing Authority must as soon as practicable give notice in writing of the decision made by the Authority under this section, and of any penalty imposed by the Authority to—
+- **(6)** A Licensing Authority must as soon as practicable give notice in writing of the decision made by the Authority under this section, and of any penalty imposed by the Authority to—
 
   - **(a)** the certificate holder; and
 
@@ -45,3 +45,10 @@
   - **(d)** the complainant (if any) if the complainant is not a constable; and
 
   - **(e)** the chief investigator of the Complaints, Investigation, and Prosecution Unit.
+
+## History
+
+- Section 81(1): amended, on 14 November 2018, by section 207(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 81(2): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 81(5): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 81(6): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

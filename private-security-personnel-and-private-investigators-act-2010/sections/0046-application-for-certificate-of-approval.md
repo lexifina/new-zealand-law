@@ -1,12 +1,12 @@
 # Section 46: Application for certificate of approval
 
-- **(1)** An application for a certificate of approval must be made to the Licensing Authority in the manner prescribed by regulations made under this Act and must—
+- **(1)** An application for a certificate of approval must be made to a Licensing Authority in the manner prescribed by regulations made under this Act and must—
 
   - **(a)** be in the prescribed form; and
 
   - **(b)** be accompanied by a photograph of the applicant, authenticated in accordance with any prescribed requirements; and
 
-  - **(c)** be accompanied by the prescribed fee.
+  - **(c)** be accompanied by the prescribed fee (if any).
 
 - **(2)** The application must specify—
 
@@ -25,3 +25,8 @@
     - **(ii)** had an order imposed in relation to him or her by any court or tribunal outside New Zealand, instead of passing sentence, that he or she be treated or cared for in relation to his or her mental impairment; and
 
   - **(f)** any other prescribed information.
+
+## History
+
+- Section 46(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 46(1)﻿(c): amended, on 14 November 2018, by section 191(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

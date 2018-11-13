@@ -1,12 +1,12 @@
 # Section 25: Application for licence: company applicant
 
-- **(1)** An application by a company for a licence must be made to the Licensing Authority in the manner prescribed by regulations made under this Act and must—
+- **(1)** An application by a company for a licence must be made to a Licensing Authority in the manner prescribed by regulations made under this Act and must—
 
   - **(a)** be in the prescribed form; and
 
   - **(b)** specify the names of the officers of the company and be accompanied by a statement by each of those officers as to whether any ground of disqualification applies to him or her and, if so, which ground; and
 
-  - **(c)** be accompanied by the prescribed fee.
+  - **(c)** be accompanied by the prescribed fee (if any).
 
 - **(2)** The application must specify—
 
@@ -27,3 +27,8 @@
   - **(h)** whether any officer of the company has ever had an order imposed in relation to him or her by any court or tribunal outside New Zealand, instead of passing sentence, that he or she be treated or cared for in relation to his or her mental impairment; and
 
   - **(i)** any other prescribed information.
+
+## History
+
+- Section 25(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 25(1)﻿(c): amended, on 14 November 2018, by section 182(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

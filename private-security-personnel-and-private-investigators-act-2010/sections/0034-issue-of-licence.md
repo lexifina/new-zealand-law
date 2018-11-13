@@ -1,6 +1,6 @@
 # Section 34: Issue of licence
 
-- **(1)** If the Licensing Authority grants an application in whole or in part under section 33, the Licensing Authority must issue a licence in the prescribed form specifying—
+- **(1)** If a Licensing Authority grants an application in whole or in part under section 33, the Licensing Authority must issue a licence in the prescribed form specifying—
 
   - **(a)** the class or, if more than 1, each class of business in respect of which the Authority has granted the application; and
 
@@ -11,3 +11,7 @@
   - **(d)** any other prescribed matter.
 
 - **(2)** A licence issued to an individual must contain a photograph of the licensee.
+
+## History
+
+- Section 34(1): amended, on 14 November 2018, by section 187(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

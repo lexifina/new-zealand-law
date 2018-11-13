@@ -1,12 +1,12 @@
 # Section 24: Application for licence: individual applicant
 
-- **(1)** An application by an individual for a licence must be made to the Licensing Authority in the manner prescribed by regulations made under this Act and must—
+- **(1)** An application by an individual for a licence must be made to a Licensing Authority in the manner prescribed by regulations made under this Act and must—
 
   - **(a)** be in the prescribed form; and
 
   - **(b)** be accompanied by a photograph of the applicant, authenticated in accordance with any prescribed requirements; and
 
-  - **(c)** be accompanied by the prescribed fee.
+  - **(c)** be accompanied by the prescribed fee (if any).
 
 - **(2)** The application must specify—
 
@@ -29,3 +29,8 @@
   - **(g)** any other prescribed information.
 
 - **(3)** An application may also state an address, other than the residential address of the applicant, at which documents relating to the application may be served on the applicant.
+
+## History
+
+- Section 24(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24(1)﻿(c): amended, on 14 November 2018, by section 181(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

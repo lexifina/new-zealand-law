@@ -2,7 +2,7 @@
 
 - **(1)** A licensee must produce his or her licence on demand to—
 
-  - **(a)** the Licensing Authority; or
+  - **(a)** a Licensing Authority; or
 
   - **(b)** any constable; or
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 65(1)﻿(a): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 65(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

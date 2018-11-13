@@ -1,10 +1,10 @@
 # Section 102: Appeals to District Court
 
-- **(1)** The following persons have a right of appeal to the District Court against a decision of the Licensing Authority under this Act:
+- **(1)** The following persons have a right of appeal to the District Court against a decision of a Licensing Authority under this Act:
 
   - **(a)** if an application is refused (whether in whole or in part), the applicant; and
 
-  - **(b)** if an applicant is dissatisfied with a condition imposed by the Authority under section 33(7) or 53(7), the applicant; and
+  - **(b)** if an applicant is dissatisfied with a condition imposed by an Authority under section 33(7) or 53(7), the applicant; and
 
   - **(c)** if an application is granted (in whole or in part), a person who objected to the granting of the application; and
 
@@ -18,7 +18,7 @@
 
   - **(h)** if there was a complaint made by a constable under Part 4 but the licence or certificate of approval in relation to which the complaint was made was not suspended or cancelled, the Commissioner of Police.
 
-- **(2)** An appeal under this section must be brought within 28 days after the date on which the appellant was notified in writing by the Licensing Authority of the decision appealed against, or within any further period that the court may allow.
+- **(2)** An appeal under this section must be brought within 20 working days after the date on which the appellant was notified in writing by a Licensing Authority of the decision appealed against, or within any further period that the court may allow.
 
 - **(3)** The appeal—
 
@@ -34,9 +34,14 @@
 
   - **(c)** refer the matter back to the Licensing Authority with directions to him or her to reconsider the whole or any specified part of the matter.
 
-- **(5)** Subject to any order of the court, every decision of the Licensing Authority against which an appeal is made continues in force and has effect according to its tenor pending the determination of the appeal.
+- **(5)** Subject to any order of the court, every decision of a Licensing Authority against which an appeal is made continues in force and has effect according to its tenor pending the determination of the appeal.
 
 ## History
 
+- Section 102(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 102(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 102(1)﻿(b): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 102(2): amended, on 14 November 2018, by section 222 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 102(2): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 102(3)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 102(5): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

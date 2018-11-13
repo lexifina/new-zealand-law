@@ -1,6 +1,6 @@
 # Section 73: Complaint against licensee
 
-- **(1)** A constable may at any time file a written complaint with the Licensing Authority against a licensee.
+- **(1)** A constable may at any time file a written complaint with a Licensing Authority against a licensee.
 
 - **(2)** A person other than a constable may at any time, with the leave of the Authority, file a written complaint with the Authority against a licensee.
 
@@ -20,4 +20,9 @@
 
 - **(5)** The complaint must specify the grounds on which it is made.
 
-- **(6)** The complainant must, within 7 days after filing the complaint with the Licensing Authority, serve a copy of the complaint on the licensee.
+- **(6)** The complainant must, within 7 days after filing the complaint with a Licensing Authority, serve a copy of the complaint on the licensee.
+
+## History
+
+- Section 73(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 73(6): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

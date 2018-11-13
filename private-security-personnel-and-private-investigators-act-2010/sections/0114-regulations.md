@@ -2,13 +2,13 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-  - **(a)** prescribing forms to be used for the purposes of this Act:
+  - **(a)**
 
   - **(b)** prescribing the matters for which fees are payable under this Act and the amount of those fees:
 
   - **(c)** providing for the exemption from fees, in whole or in part:
 
-  - **(d)** prescribing the circumstances in which the Licensing Authority may waive or refund a prescribed fee in a particular case:
+  - **(d)** prescribing the circumstances in which a Licensing Authority may waive or refund a prescribed fee in a particular case:
 
   - **(e)** prescribing the manner in which applications under sections 24, 25, and 46 are to be made:
 
@@ -22,7 +22,7 @@
 
     - **(ii)** requiring a person to have met a specified standard or other measure of competency, knowledge, and skills:
 
-  - **(i)** prescribe the organisation or organisations that may provide the courses of study or training referred to in paragraph (h)﻿(i) and provide for the monitoring of those organisations by the Licensing Authority:
+  - **(i)** prescribe the organisation or organisations that may provide the courses of study or training referred to in paragraph (h)﻿(i) and provide for the monitoring of those organisations by a Licensing Authority:
 
   - **(j)** prescribing requirements and other matters relating to the making of emergency appointments under section 61:
 
@@ -46,4 +46,7 @@
 
 ## History
 
+- Section 114(1)﻿(a): repealed, on 14 November 2018, by section 225 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 114(1)﻿(d): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 114(1)﻿(i): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 114(1)﻿(k): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

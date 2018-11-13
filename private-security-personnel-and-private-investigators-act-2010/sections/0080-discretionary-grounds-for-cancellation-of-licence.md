@@ -1,6 +1,6 @@
 # Section 80: Discretionary grounds for cancellation of licence
 
-- **(1)** This section applies (and, under section 78, the Authority may cancel the licence) if—
+- **(1)** This section applies (and, under section 78, an Authority may cancel the licence) if—
 
   - **(a)** a person specified in subsection (2) has breached a condition of the licence imposed under section 33(7):
 
@@ -31,3 +31,7 @@
   - **(a)** the licensee; and
 
   - **(b)** in the case of a licensee that is a company, any officer of the company.
+
+## History
+
+- Section 80(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

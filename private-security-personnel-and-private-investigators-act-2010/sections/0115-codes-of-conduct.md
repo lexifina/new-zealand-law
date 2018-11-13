@@ -8,4 +8,4 @@
 
   - **(b)** prescribe a code of conduct for 1 or more classes of private security business or different classes of responsible employees and not for others.
 
-- **(3)** Without limiting subsection (1), the Minister must recommend that the Governor-General make regulations under that subsection, to be in force at all times on and after 1 April 2011, prescribing a code of conduct containing matters that the Minister is satisfied are necessary or desirable in relation to the surveillance of individuals by private investigators and private investigator employees.
+- **(3)** Without limiting subsection (1), the Minister must recommend that the Governor-General make regulations under that subsection, to be in force at all times on and after 1 April 2011, prescribing a code of conduct containing matters that the Minister is satisfied are necessary or desirable in relation to the surveillance of individuals by private investigators and private investigator employees.

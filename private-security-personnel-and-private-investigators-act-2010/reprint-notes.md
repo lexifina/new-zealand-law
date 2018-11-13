@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
+Part 1 subpart 15
+
 District Court Act 2016 (2016 No 49): section 261
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): section 82

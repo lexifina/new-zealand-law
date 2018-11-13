@@ -1,6 +1,6 @@
 # Section 97: Registers
 
-- **(1)** The Licensing Authority must establish and maintain the following registers:
+- **(1)** All Licensing Authorities acting together must establish and maintain the following registers:
 
   - **(a)** a register of licensees:
 
@@ -36,4 +36,9 @@
 
   - **(f)** any other prescribed information.
 
-- **(4)** The Licensing Authority must determine the form of the registers, and may amend the form from time to time as he or she considers necessary, providing that the content of the registers is as required by subsections (2) and (3).
+- **(4)** All Licensing Authorities acting together must determine the form of the registers, and may amend the form from time to time as he or she considers necessary, providing that the content of the registers is as required by subsections (2) and (3).
+
+## History
+
+- Section 97(1): amended, on 14 November 2018, by section 220(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 97(4): amended, on 14 November 2018, by section 220(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

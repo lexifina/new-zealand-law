@@ -26,17 +26,19 @@ In this Act, unless the context otherwise requires,—
 
 **licence** means a licence issued under section 34
 
-**Licensing Authority** or **Authority** means the Private Security Personnel Licensing Authority appointed under section 87; and includes a Deputy Private Security Personnel Licensing Authority appointed under section 91
+**Licensing Authority** or **Authority** means a Private Security Personnel Licensing Authority appointed under section 87 and includes a Deputy Private Security Personnel Licensing Authority appointed under section 91, and the terms **Licensing Authorities**, **Authorities**, and **Deputy Licensing Authorities** have corresponding meanings
 
 **Minister** means the Minister of the Crown who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
-**misconduct**, for the purposes of sections 73, 74, 80, and 83, means conduct by a licensee or certificate holder that a reasonable person would consider to be disgraceful or conduct that contravenes this Act or any regulations made under this Act
+**misconduct**, for the purposes of sections 73, 74, 80, and 83, means conduct by a licensee or certificate holder that a reasonable person would consider to be disgraceful, wilful, or reckless or conduct that contravenes this Act or any regulations made under this Act
 
 **offence of dishonesty** means—
 
 - **(a)** a crime described in any of sections 104, 105B, 108 to 117, and 217 to 266 of the Crimes Act 1961; and
 
-- **(b)** any offence described in sections 15 to 20 of the Summary Offences Act 1981
+- **(b)** any offence described in sections 15 to 20 of the Summary Offences Act 1981; and
+
+- **(c)** any offence described in section 127 of the Social Security Act 1964
 
 **offence of violence** means an offence under—
 
@@ -84,7 +86,7 @@ In this Act, unless the context otherwise requires,—
 
 **responsible employee** means any or all of the classes of employee defined in sections 13 to 19
 
-**responsible Minister** means the Minister of the Crown who is responsible for the department that is authorised by the Prime Minister to provide administrative support to the Licensing Authority
+**responsible Minister** means the Minister of the Crown who is responsible for the department that is authorised by the Prime Minister to provide administrative support to the Licensing Authorities
 
 **security consultant** has the meaning given to in section 7
 
@@ -94,9 +96,23 @@ In this Act, unless the context otherwise requires,—
 
 **security technician employee** has the meaning given to it in section 14.
 
+**unsatisfactory conduct**, in relation to a licensee or certificate holder and for the purposes of sections 73 and 74, means—
+
+- **(a)** conduct that falls short of the standard that a reasonable member of the public is entitled to expect from a reasonably competent licensee or certificate holder; or
+
+- **(b)** conduct that is incompetent or negligent; or
+
+- **(c)** conduct that would reasonably be regarded by private security personnel or private investigators of good standing as being unacceptable.
+
 ## History
 
 - Section 4 *consumer goods*: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4 *creditor*: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 4 *Licensing Authority* or *Authority*: replaced, on 14 November 2018, by section 180(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 4 *misconduct*: amended, on 14 November 2018, by section 180(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 4 *offence of dishonesty* paragraph (b): amended, on 14 November 2018, by section 180(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 4 *offence of dishonesty* paragraph (c): inserted, on 14 November 2018, by section 180(4) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 4 *repossession agent*: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 4 *repossession employee*: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 4 *responsible Minister*: amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 4 *unsatisfactory conduct*: inserted, on 14 November 2018, by section 180(5) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

@@ -1,6 +1,6 @@
 # Section 83: Discretionary grounds for cancellation of certificate
 
-This section applies (and, under section 81, the Authority may cancel the licence) if—
+This section applies (and, under section 81, an Authority may cancel the certificate of approval) if—
 
 - **(a)** the certificate holder has breached a condition of the certificate of approval imposed under section 53(7):
 
@@ -21,3 +21,8 @@ This section applies (and, under section 81, the Authority may cancel the licenc
 - **(g)** the certificate holder is adjudged bankrupt, or makes any assignment for the benefit of his or her creditors, or makes any composition with his or her creditors:
 
 - **(h)** the Licensing Authority determines that a false statement was made in the application for the certificate.
+
+## History
+
+- Section 83: amended, on 14 November 2018, by section 209(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 83: amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
