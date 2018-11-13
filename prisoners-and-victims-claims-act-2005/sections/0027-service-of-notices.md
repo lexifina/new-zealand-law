@@ -14,6 +14,10 @@
 
 - **(3)** If the person is deceased, the notice or other document may be served on or given to the person’s personal representatives.
 
-- **(4)** A notice or other document sent to a person by post must, unless the contrary is shown, be treated as having been delivered to the person on the seventh day after the day on which it was posted; and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
+- **(4)** A notice or other document sent to a person by post must, unless the contrary is shown, be treated as having been served 5 working days after it was posted; and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
 
 - **(5)** Despite anything in subsections (1) to (4), a Tribunal may in any circumstances make an order directing the manner in which a notice or other document is to be served or given, or dispensing with the service or giving of the notice or document.
+
+## History
+
+- Section 27(4): amended, on 14 November 2018, by section 173 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

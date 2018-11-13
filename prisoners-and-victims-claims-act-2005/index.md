@@ -86,8 +86,10 @@
 *Victims’ Special Claims Tribunals*
 
 - [Section 58: Tribunals](sections/0058-tribunals.md)
+- [Section 58A: Orderly and efficient operation](sections/0058a-orderly-and-efficient-operation.md)
 - [Section 59: Evidence](sections/0059-evidence.md)
 - [Section 60: Decisions to be given in writing](sections/0060-decisions-to-be-given-in-writing.md)
+- [Section 60A: Practice notes](sections/0060a-practice-notes.md)
 - [Section 61: Proceedings of Tribunal not invalid for want of form](sections/0061-proceedings-of-tribunal-not-invalid-for-want-of-form.md)
 - [Section 62: Services for Tribunal](sections/0062-services-for-tribunal.md)
 
