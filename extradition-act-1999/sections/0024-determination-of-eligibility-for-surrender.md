@@ -28,7 +28,7 @@
 
   - **(b)** except in relation to a matter referred to in section 30(2)﻿(ab), that the person's surrender would not be in accordance with the provisions of the treaty (if any) between New Zealand and the extradition country.
 
-- **(4)** The court may determine that the person is not eligible for surrender if the person satisfies the court that a discretionary restriction on the surrender of the person applies under section 8.
+- **(4)** The court may determine that the person is not eligible for surrender if the person satisfies the court that a discretionary restriction on the surrender of the person applies under section 8.
 
 - **(5)** Subsections (3) and (4) are subject to section 105.
 

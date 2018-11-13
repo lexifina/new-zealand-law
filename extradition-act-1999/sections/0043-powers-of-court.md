@@ -16,9 +16,10 @@
 
 - **(3)** Despite section 168 of the Criminal Procedure Act 2011, and section 27(2) of the Bail Act 2000, a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
 
-- **(4)** Sections 167 to 169 of the Criminal Procedure Act 2011 and sections 28, 30 to 33, 35, 37 to 39, 44, 45, and 52 of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under any of sections 46, 53, or 54.
+- **(4)** Sections 167 to 169 of the Criminal Procedure Act 2011 and sections 28, 30 to 33, 35, 37 to 39, 41 to 43 and 52 of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under any of sections 46, 53, or 54.
 
 ## History
 
 - Section 43: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 43(4): amended, on 14 November 2018, by section 100 of the Courts Matters Act 2018 (2018 No 50)

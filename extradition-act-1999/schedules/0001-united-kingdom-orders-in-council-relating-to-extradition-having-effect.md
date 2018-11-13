@@ -1,6 +1,6 @@
 # Schedule 1: United Kingdom Orders in Council relating to extradition having effect in New Zealand at commencement of this Act
 
-*Made under s 104(2)*
+*Made under s 104(2)*
 
 ### Albania
 

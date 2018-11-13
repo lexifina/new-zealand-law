@@ -38,7 +38,7 @@
 
   - **(b)** the Order in Council ceases to have effect when the treaty ceases to be in force.
 
-- **(7)** An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

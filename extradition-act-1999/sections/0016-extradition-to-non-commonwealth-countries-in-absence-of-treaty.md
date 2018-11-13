@@ -12,7 +12,7 @@
 
 - **(2)** The Minister must not recommend the making of an Order in Council under subsection (1) unless the Minister is satisfied that the country is able to return to New Zealand persons accused or convicted of a similar range of extradition offences to those to which the proposed order would relate.
 
-- **(3)** An Order in Council made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** An Order in Council made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

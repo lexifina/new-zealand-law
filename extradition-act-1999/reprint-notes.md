@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Courts Matters Act 2018 (2018 No 50): section 100
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
@@ -59,7 +61,7 @@ Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): section 
 
 Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
 
-Extradition Amendment Act (No 2) 2002
+Extradition Amendment Act (No 2) 2002
 
 Terrorism Suppression Act 2002 (2002 No 34): section 76
 
