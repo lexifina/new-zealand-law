@@ -6,4 +6,5 @@
 
 ## History
 
+- Section 3(2) flowchart: amended, on 14 November 2018, by section 110 of the Courts Matters Act 2018 (2018 No 50).
 - Section 3(2) flowchart: amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
