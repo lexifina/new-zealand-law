@@ -84,11 +84,11 @@
 
 - **(7)** On any application to which subsection (3) applies, the court shall not make any order that would extend the original order beyond the date on which it would otherwise expire unless the court is satisfied, having regard to the relevant provisions of Part 3, that the order continues to be necessary in the interests of the person in respect of whom it was made.
 
-- **(8)** If the court does make an order that extends the effect of the original order beyond the date on which it would otherwise have expired, the court shall specify a date, being not later than 3 years after the date of the new order, by which the manager is to apply to the court for a further review of the original order.
+- **(8)** If the court does make an order that extends the effect of the original order beyond the date on which it would otherwise have expired, the court shall specify a date, being 5 years or, if the court considers it appropriate, a lesser period after the date of the new order, by which the manager is to apply to the court for a further review of the original order.
 
-- **(9)** Notwithstanding anything in subsection (8), the court may specify a date, for a further review of the original order, later than 3 years but not later than 5 years after the date of the new order if it is satisfied, in the exceptional circumstances of the case, that an earlier review is not necessary in the interests of the person to whom the order relates.
+- **(9)**
 
-- **(10)** No order to which subsection (8) or subsection (9) applies shall automatically expire by reason only of the fact that the date specified for the first review or any further review has been reached.
+- **(10)** No order to which subsection (8) applies shall automatically expire by reason only of the fact that the date specified for the first review or any further review has been reached.
 
 ## History
 
@@ -105,4 +105,7 @@
 - Section 87(1H): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 87(2): amended, on 1 July 1994, by section 9(2) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 87(3): amended, on 1 July 1994, by section 9(3) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(8): amended, on 14 November 2018, by section 159(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 87(9): repealed, on 14 November 2018, by section 159(2) of the Courts Matters Act 2018 (2018 No 50).
 - Section 87(10): added, on 1 July 1994, by section 9(4) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(10): amended, on 14 November 2018, by section 159(3) of the Courts Matters Act 2018 (2018 No 50).

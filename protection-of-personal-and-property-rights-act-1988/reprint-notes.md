@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Courts Matters Act 2018 (2018 No 50):
+Part 4 subpart 10
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 25
 

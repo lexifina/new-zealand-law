@@ -26,7 +26,9 @@
 
   - **(d)** the proposed appointee consents to the appointment.
 
-- **(6)** The court shall not appoint more than 1 welfare guardian for any person unless, in the exceptional circumstances of the case, the court is satisfied that it would be in the interests of that person to do so.
+- **(6)** The court must not appoint more than 1 welfare guardian for any person unless the court is satisfied that it would be in the best interests of the person to do so.
+
+- **(6A)** If the court appoints more than 1 welfare guardian for the same person, those welfare guardians must regularly consult each other.
 
 - **(7)** So far as is practicable in the circumstances, a court shall ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian under this section.
 
@@ -35,3 +37,5 @@
 ## History
 
 - Section 12(3): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 12(6): replaced, on 14 November 2018, by section 153 of the Courts Matters Act 2018 (2018 No 50).
+- Section 12(6A): inserted, on 14 November 2018, by section 153 of the Courts Matters Act 2018 (2018 No 50).

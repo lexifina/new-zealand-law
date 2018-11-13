@@ -1,6 +1,6 @@
 # Section 46: Statement to be examined by or on behalf of Public Trust
 
-- **(1)** Where any statement is filed in a court under section 45 by any manager who is not a trustee corporation, the Registrar of the court shall forthwith transmit 1 copy of the statement to Public Trust, and send the other copy to the person for whom the manager is acting.
+- **(1)** Where any statement is filed in a court under section 45 by any manager who is not a trustee corporation, the Registrar of the court shall forthwith transmit 1 copy of the statement to Public Trust, and (except where the court has previously dispensed with service under section 63(2)) send 1 copy to the person for whom the manager is acting.
 
 - **(2)** Public Trust, or a qualified auditor appointed by Public Trust for the purposes of this section, shall examine a statement transmitted to Public Trust under subsection (1), and shall prepare a report as to whether the statement is correct and, if not, in what respects it is deficient.
 
@@ -21,6 +21,7 @@
 ## History
 
 - Section 46 heading: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 46(1): amended, on 14 November 2018, by section 155 of the Courts Matters Act 2018 (2018 No 50).
 - Section 46(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 46(2): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 46(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

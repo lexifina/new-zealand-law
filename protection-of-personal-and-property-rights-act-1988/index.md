@@ -8,6 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
 - [Section 4: Legal capacity of persons subject to orders under this Act](sections/0004-legal-capacity-of-persons-subject-to-orders-under-this-act.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 
 ### Part 1: Personal rights
 
@@ -196,6 +197,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions.md)
 - [Schedule 1: Powers of managers](schedules/0001-powers-of-managers.md)
 - [Schedule 2: Further powers of Public Trust as manager](schedules/0002-further-powers-of-public-trust-as-manager.md)
 - [Schedule 3: Form of enduring power of attorney in relation to property](schedules/0003-form-of-enduring-power-of-attorney-in-relation-to-property.md) *(repealed)*

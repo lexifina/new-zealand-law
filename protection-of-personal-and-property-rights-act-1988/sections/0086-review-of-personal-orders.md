@@ -28,14 +28,23 @@
 
   - **(d)** make any order, whether in addition to or instead of the order under review, that it could have made on the original application.
 
+- **(5A)** The power to vary an order under subsection (5)﻿(a) or to make an order under subsection (5)﻿(d) includes the power to substitute a new welfare guardian in place of the welfare guardian named in the original or any subsequent order.
+
 - **(6)** On any application to which subsection (2) applies, the court shall not make any order that would extend the effect of the original order beyond the date on which it would otherwise expire unless the court is satisfied, having regard to the relevant provisions of Part 1, that the order continues to be necessary in the interests of the person in respect of whom it was made.
 
 - **(7)** If the court does make an order that extends the effect of the original order beyond the date on which it would otherwise have expired, the following provisions shall apply:
 
-  - **(a)** in the case of an order made under section 11, the court shall specify a date, being not later than 3 years after the date of the new order, by which the person appointed to administer the property is to apply to the court for a further review of the original order:
+  - **(a)** in the case of an order made under section 11, the court shall specify a date, being 5 years, or if the court considers it appropriate, a lesser period after the date of the new order, by which the person appointed to administer the property is to apply to the court for a further review of the original order:
 
-  - **(b)** in the case of an order made under section 12, the court shall specify a date, being not later than 3 years after the date of the new order, by which the welfare guardian is to apply to the court for a further review of the original order:
+  - **(b)** in the case of an order made under section 12, the court shall specify a date, being 5 years, or if the court considers it appropriate, a lesser period after the date of the new order, by which the welfare guardian is to apply to the court for a further review of the original order:
 
   - **(c)** in any other case, the court may specify a date by which the original order is to be further reviewed by the court and, if it does so, the court shall also specify the person or persons who is or are to be responsible for applying to the court for a further review of the original order before the specified date.
 
-- **(8)** Notwithstanding anything in paragraph (a) or paragraph (b) of subsection (7), the court may specify a date, for a further review of the original order, later than 3 years but not later than 5 years after the date of the new order if it is satisfied, in the exceptional circumstances of the case, that an earlier review is not necessary in the interests of the person to whom the order relates.
+- **(8)**
+
+## History
+
+- Section 86(5A): inserted, on 14 November 2018, by section 158(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86(7)﻿(a): amended, on 14 November 2018, by section 158(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86(7)﻿(b): amended, on 14 November 2018, by section 158(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86(8): repealed, on 14 November 2018, by section 158(3) of the Courts Matters Act 2018 (2018 No 50).
