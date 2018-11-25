@@ -1,6 +1,6 @@
 # Section 18: Disability allowance
 
-- **(1)** This subsection amended s 69C(1)(c) of the principal Act.
+- **(1)** This subsection amended s 69C(1)﻿(c) of the principal Act.
 
 - **(2)** This subsection substituted s 69C(2) of the principal Act, and inserted s 69C(2A) and (2B).
 

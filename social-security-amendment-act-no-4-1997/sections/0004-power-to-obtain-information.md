@@ -2,7 +2,7 @@
 
 - **(1)** This subsection amended section 11(1) of the principal Act.
 
-- **(2)** This subsection inserted s 11(2)(da) of the principal Act.
+- **(2)** This subsection inserted s 11(2)﻿(da) of the principal Act.
 
 - **(3)** This subsection amended s 11(3) of the principal Act.
 
