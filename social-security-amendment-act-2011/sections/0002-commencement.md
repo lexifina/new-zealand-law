@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 2(2)(a): section 4(2) brought into force, on 13 February 2012, by the Social Security Amendment Act 2011 Commencement Order 2011 (SR 2011/393).
+- Section 2(2)﻿(a): section 4(2) brought into force, on 13 February 2012, by the Social Security Amendment Act 2011 Commencement Order 2011 (SR 2011/393).
