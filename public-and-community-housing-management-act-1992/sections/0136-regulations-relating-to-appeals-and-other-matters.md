@@ -6,7 +6,7 @@
 
     - **(i)** establishing a body to dispose of appeals under that section, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
 
-    - **(ii)** providing that such appeals are to be made to the Social Security Appeal Authority established by the Social Security Act 1964 as if they were appeals against decisions or determinations under that Act, and providing that sections 12J to 12N, section 12OA, and sections 12P to 12S of that Act apply, with or without modification, to the hearing and disposal of appeals; or
+    - **(ii)** providing that such appeals are to be made to the social security appeal authority established by or under section 401 and Schedule 8 of the Social Security Act 2018 as if they were appeals against decisions or determinations under that Act, and providing that sections 395 to 410, regulations made under section 451, and Schedule 8 of that Act apply, with or without modification, to the hearing and disposal of appeals; or
 
     - **(iii)** providing, if the agency is not the Ministry, that such appeals are to be made to the District Court, and providing that the District Court Act 2016 and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals; or
 
@@ -27,4 +27,5 @@
 ## History
 
 - Section 136: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 136(1)﻿(a)﻿(ii): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 136(1)﻿(a)﻿(iii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

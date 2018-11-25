@@ -24,7 +24,7 @@
 
     - **(v)** the number of people living or intended to live in the housing concerned:
 
-  - **(c)** prescribe a threshold (or a means for calculating a threshold) for the purposes of any provision by reference to the rate of a benefit within the meaning of section 3(1) of the Social Security Act 1964, or the rates of 2 or more such benefits.
+  - **(c)** prescribe a threshold (or a means for calculating a threshold) for the purposes of any provision by reference to the rate of a benefit as defined in Schedule 2 of the Social Security Act 2018, or the rates of 2 or more such benefits.
 
 - **(3)** A means for calculating may comprise any number of mechanisms and parameters.
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 114: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 114(2)﻿(c): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

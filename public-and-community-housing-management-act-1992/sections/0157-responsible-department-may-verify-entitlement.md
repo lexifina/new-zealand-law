@@ -2,7 +2,7 @@
 
 For the purposes of section 156 and Schedule 3,—
 
-- **(a)** the agency may, with the consent of the applicable persons concerned, give the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964 details of—
+- **(a)** the agency may, with the consent of the applicable persons concerned, give the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 2018 details of—
 
   - **(i)** those persons' assessable incomes and the components of those incomes, and their cash assets, as supplied—
 
@@ -25,3 +25,4 @@ For the purposes of section 156 and Schedule 3,—
 ## History
 
 - Section 157: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 157(a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

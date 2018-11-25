@@ -4,6 +4,8 @@ For the purposes of section 110(1)﻿(a), a person's weekly income includes—
 
 - **(a)** the appropriate weekly proportion of every amount or payment received as—
 
+  - **(ia)** a specified benefit (as defined in section 198(3) of the Social Security Act 2018) other than an orphan’s benefit or an unsupported child’s benefit; or
+
   - **(i)** an income-tested benefit (within the meaning of section 3(1) of the Social Security Act 1964) other than an orphan's benefit or an unsupported child's benefit; or
 
   - **(ii)** New Zealand superannuation under the New Zealand Superannuation and Retirement Income Act 2001 or a veteran's pension under Part 6 of the Veterans' Support Act 2014; or
@@ -17,6 +19,7 @@ For the purposes of section 110(1)﻿(a), a person's weekly income includes—
 ## History
 
 - Schedule 2 clause 9: amended, on 14 April 2014, by section 23(9) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 9(a)﻿(ia): inserted, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Schedule 2 clause 9(a)﻿(ii): substituted, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Schedule 2 clause 9(a)﻿(ii): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Schedule 2 clause 9(a)﻿(ii): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).

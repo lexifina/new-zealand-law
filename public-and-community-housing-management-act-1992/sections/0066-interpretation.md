@@ -2,13 +2,13 @@
 
 In this Part, unless the context otherwise requires,—
 
-**benefit** means—
+**benefit** means any of the following:
 
-- **(a)** a benefit as defined in section 3(1) of the Social Security Act 1964; or
+- **(a)** a benefit as defined in Schedule 2 of the Social Security Act 2018:
 
-- **(b)** a lump sum payable under any of sections 61DB, 61DC, and 61DD of that Act; or
+- **(b)** a funeral grant lump sum payable under section 90 of that Act:
 
-- **(c)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)﻿(d) of that Act; or
+- **(c)** any special assistance payable under a programme approved under section 100 or 101 of that Act:
 
 - **(d)** an allowance established by regulations made under section 303 of the Education Act 1989
 
@@ -16,7 +16,7 @@ In this Part, unless the context otherwise requires,—
 
 **Corporation housing** means premises (whether owned by the Crown, the Corporation, or any other person) let or to be let by or on behalf of the Corporation for occupation by any person as a place of residence
 
-**department** means the department for the time being responsible for the administration of the Social Security Act 1964
+**department** means the department for the time being responsible for the administration of the Social Security Act 2018
 
 **partner**, in the phrase spouse or partner and in related contexts, means, in relation to any person (*A*), a person—
 
@@ -27,3 +27,5 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 66: added, on 1 July 2006, by section 6 of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 66 *benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 66 *department*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

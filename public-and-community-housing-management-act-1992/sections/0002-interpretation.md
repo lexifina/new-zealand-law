@@ -6,7 +6,7 @@
 
   - **(a)** is aged 16 years or over; and
 
-  - **(b)** is financially independent (within the meaning of section 3(1) of the Social Security Act 1964); and
+  - **(b)** is financially independent (as defined in Schedule 2 of the Social Security Act 2018); and
 
   - **(c)** resides or is to reside in the housing; but
 
@@ -96,7 +96,7 @@
 
   **HNZ housing** means premises (whether owned by the Crown, HNZ, or any other person) let or to be let by or on behalf of HNZ for occupation by any person as a place of residence
 
-  **income-related purpose** has the same meaning as in section 3(1) of the Social Security Act 1964
+  **income-related purpose** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
   **income-related rent**,—
 
@@ -203,6 +203,7 @@
 ## History
 
 - Section 2(1) ***additional resident***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *additional resident* paragraph (b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) ***agency***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***applicable person***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***appointed day***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -222,6 +223,7 @@
 - Section 2(1) *HNZ*: inserted, on 28 November 2013, by section 4(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *HNZ housing*: inserted, on 28 November 2013, by section 4(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***income-related purpose***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *income-related purpose*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) ***income-related rent***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***joint Ministers***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
