@@ -20,7 +20,7 @@
 
     - **(iii)** the administrator of the code (within the meaning of Part 18A):
 
-    - **(iv)** the department for the time being responsible for the administration of the Social Security Act 1964 and for the administration of Part 25 of this Act:
+    - **(iv)** the department for the time being responsible for the administration of the Social Security Act 2018 and for the administration of Part 25 of this Act:
 
     - **(v)** Public Trust, if it is approved as an independent trustee for the private training establishment.
 
@@ -30,3 +30,4 @@
 
 - Section 236A: replaced, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
 - Section 236A(1)﻿(a): replaced, on 13 February 2015, by section 23 of the Education Amendment Act 2015 (2015 No 1).
+- Section 236A(1)﻿(d)﻿(iv): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

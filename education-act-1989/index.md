@@ -1566,7 +1566,7 @@
 - [Section 307AA: Offences concerning allowances and student loans](sections/0307aa-offences-concerning-allowances-and-student-loans.md)
 - [Section 307AB: Allowances identified by *Gazette* notice](sections/0307ab-allowances-identified-by-gazette-notice.md)
 - [Section 307AC: Bonded scholarships](sections/0307ac-bonded-scholarships.md)
-- [Section 307A: Use of student allowance information for purposes of Social Security Act 1964](sections/0307a-use-of-student-allowance-information-for-purposes-of-social-security-a.md)
+- [Section 307A: Use of student allowance information for purposes of Social Security Act 2018](sections/0307a-use-of-student-allowance-information-for-purposes-of-social-security-a.md)
 - [Section 307B: Recovery of debts](sections/0307b-recovery-of-debts.md)
 - [Section 307C: Ministry may carry out information matching of student loan information](sections/0307c-ministry-may-carry-out-information-matching-of-student-loan-informatio.md) *(repealed)*
 - [Section 307D: Details of academic performance](sections/0307d-details-of-academic-performance.md)

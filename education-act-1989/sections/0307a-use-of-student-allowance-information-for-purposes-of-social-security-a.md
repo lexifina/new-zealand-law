@@ -1,4 +1,4 @@
-# Section 307A: Use of student allowance information for purposes of Social Security Act 1964
+# Section 307A: Use of student allowance information for purposes of Social Security Act 2018
 
 - **(1)** In this section, unless the context otherwise requires,—
 
@@ -10,13 +10,15 @@
 
   **beneficiary information** means information held by the department about a beneficiary
 
-  **benefit** has the same meaning as in section 3(1) of the Social Security Act 1964; and includes—
+  **benefit** means any of the following:
 
-  - **(a)** a lump sum payable under section 61DB or section 61DC or section 61DD of that Act:
+  - **(a)** a benefit as defined in Schedule 2 of the Social Security Act 2018:
 
-  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)﻿(d) or (da)of that Act
+  - **(b)** a funeral grant lump sum payable under section 90 of that Act:
 
-  **department** means the department for the time being responsible for the administration of the Social Security Act 1964
+  - **(c)** any special assistance payable under a programme approved under section 100 or 101 of that Act
+
+  **department** means the department for the time being responsible for the administration of the Social Security Act 2018
 
   **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
@@ -57,8 +59,10 @@
 ## History
 
 - Section 307A: replaced, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 307A heading: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 307A(1) *allowance*: amended, on 17 May 2006, by section 51 of the Education Amendment Act 2006 (2006 No 19).
-- Section 307A(1) *benefit* paragraph (b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 307A(1) *benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 307A(1) *department*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 307A(1) *tax file number*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 307A(2)﻿(a): amended, on 1 November 1999, by section 8(1)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307A(2)﻿(b): amended, on 1 November 1999, by section 8(1)﻿(b) of the Education Amendment Act 1999 (1999 No 107).

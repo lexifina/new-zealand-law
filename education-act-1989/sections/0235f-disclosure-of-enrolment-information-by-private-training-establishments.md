@@ -4,11 +4,11 @@
 
   **allowance** means an allowance established by regulations made under section 303, or identified by *Gazette* notice under section 307AB
 
-  **benefit** means jobseeker support under the Social Security Act 1964
+  **benefit** means jobseeker support under the Social Security Act 2018
 
   **chief executive** means the chief executive of the department
 
-  **department** means the department for the time being responsible for the administration of the Social Security Act 1964 and for the administration of Part 25 of this Act
+  **department** means the department for the time being responsible for the administration of the Social Security Act 2018 and for the administration of Part 25 of this Act
 
   **specified period** means any period specified in a notice under subsection (3)
 
@@ -64,13 +64,16 @@
 
 - **(8)** Information supplied by a private training establishment under subsection (7) must be in a form previously agreed between the private training establishment and the chief executive under the Privacy Act 1993 (or, where they are unable to agree, in a form settled by the Privacy Commissioner appointed under the Privacy Act 1993), and may include coded information.
 
-- **(9)** Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in section 226A of this Act, the Commissioner, before seeking a report on any of the matters in section 104(2)﻿(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 1964.
+- **(9)** Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in section 226A of this Act, the Commissioner, before seeking a report on any of the matters in section 104(2)﻿(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 2018.
 
 ## History
 
 - Section 235F: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 235F(1) *benefit*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 235F(1) *benefit*: amended, on 15 July 2013, by section 114 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 235F(1) *benefit*: amended, on 15 July 2013, by section 129 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 235F(1) *benefit*: amended, on 20 August 2012, by section 28(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 235F(1) *department*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 235F(1) *student loan*: replaced, on 1 April 2012, pursuant to section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 235F(1) *student loan scheme*: replaced, on 1 April 2012, pursuant to section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 235F(9): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
