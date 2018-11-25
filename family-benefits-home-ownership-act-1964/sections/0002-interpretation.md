@@ -16,7 +16,7 @@
 
   **child** includes a stepchild in any case where the beneficiary is a step-parent of the child in respect of whom the family benefit was payable; and **parent** has a corresponding meaning
 
-  **department** means the department for the time being responsible for the administration of the Social Security Act 1964
+  **department** means the department for the time being responsible for the administration of the Social Security Act 2018
 
   **dwelling** includes all necessary outbuildings and appurtenances in connection with a dwelling
 
@@ -38,6 +38,7 @@
 - Section 2(1) *child*: amended, on 1 April 1991, by section 2(1) of the Family Benefits (Home Ownership) Amendment Act 1991 (1991 No 3).
 - Section 2(1) *Commission*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) *department*: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 2(1) *department*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *family benefit*: substituted, on 1 April 1991, by section 2(2) of the Family Benefits (Home Ownership) Amendment Act 1991 (1991 No 3).
 - Section 2(1) *Minister*: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) *pay period*: amended, on 1 April 1991, by section 2(1) of the Family Benefits (Home Ownership) Amendment Act 1991 (1991 No 3).
