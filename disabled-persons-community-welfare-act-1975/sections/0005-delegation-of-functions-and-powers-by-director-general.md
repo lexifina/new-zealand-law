@@ -23,5 +23,5 @@
 ## History
 
 - Section 5(2): substituted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 5(2)(b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 5(2)(b): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 5(2)﻿(b): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 5(2)﻿(b): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).

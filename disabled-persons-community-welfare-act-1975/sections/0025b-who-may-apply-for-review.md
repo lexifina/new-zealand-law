@@ -15,4 +15,4 @@ An application for a review may be made by—
 ## History
 
 - Section 25B: inserted, on 16 December 1997, by section 6(1) of the Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
-- Section 25B(b)(iii): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 25B(b)﻿(iii): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

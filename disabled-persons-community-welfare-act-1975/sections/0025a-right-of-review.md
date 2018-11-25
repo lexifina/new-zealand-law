@@ -6,7 +6,7 @@
 
   - **(b)** because of that disability, enters residential care of a kind that is funded under a Crown funding agreement or a service agreement or an arrangement of the kind described in section 88 of the New Zealand Public Health and Disability Act 2000; and
 
-  - **(c)** is not a resident assessed as requiring care, as that term is defined in section 136 of the Social Security Act 1964.
+  - **(c)** is not a resident assessed as requiring care, as that term is defined in section 5 of the Residential Care and Disability Support Services Act 2018.
 
 - **(2)** A person to whom this Part applies has a right to a review of—
 
@@ -21,4 +21,5 @@
 ## History
 
 - Section 25A: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 25A(1)(c): substituted, on 1 July 2005, by section 13(2) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 25A(1)﻿(c): substituted, on 1 July 2005, by section 13(2) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 25A(1)﻿(c): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

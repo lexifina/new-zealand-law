@@ -21,4 +21,4 @@
 ## History
 
 - Section 25E: inserted, on 16 December 1997, by section 6(1) of the Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
-- Section 25E(1)(c): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 25E(1)﻿(c): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

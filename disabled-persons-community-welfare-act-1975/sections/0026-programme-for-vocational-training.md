@@ -42,13 +42,14 @@
 
   - **(i)**
 
-- **(4)** In determining the extent of any financial assistance for disabled persons under subsection (3), the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 may have regard to any assistance provided under the Accident Compensation Act 2001 or from any other source.
+- **(4)** In determining the extent of any financial assistance for disabled persons under subsection (3), the chief executive of the department for the time being responsible for the administration of the Social Security Act 2018 may have regard to any assistance provided under the Accident Compensation Act 2001 or from any other source.
 
 ## History
 
-- Section 26(3)(h): amended, on 16 October 1989, pursuant to section 2(8) of the Labour Department Act Repeal Act 1989 (1989 No 82).
-- Section 26(3)(h)(iii): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 26(3)(i): repealed, on 13 September 1979, by section 2(2) of the Disabled Persons Community Welfare Amendment Act 1979.
+- Section 26(3)﻿(h): amended, on 16 October 1989, pursuant to section 2(8) of the Labour Department Act Repeal Act 1989 (1989 No 82).
+- Section 26(3)﻿(h)﻿(iii): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 26(3)﻿(i): repealed, on 13 September 1979, by section 2(2) of the Disabled Persons Community Welfare Amendment Act 1979.
 - Section 26(4): substituted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 26(4): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 26(4): amended, on 3 March 2010, pursuant to section 5(2) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 26(4): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).

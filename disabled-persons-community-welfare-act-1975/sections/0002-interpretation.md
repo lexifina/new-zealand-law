@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** in, or in relation to, Parts 2 and 2A, means the Director-General of Health:
 
-- **(b)** in, or in relation to, Parts 3 and 4, means the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964:
+- **(b)** in, or in relation to, Parts 3 and 4, means the chief executive of the department for the time being responsible for the administration of the Social Security Act 2018:
 
 - **(c)** otherwise, as appropriate, means that Director-General, or that chief executive, or both
 
@@ -36,15 +36,15 @@ In this Act, unless the context otherwise requires,—
 
 **lease** includes a licence; and **lessee** has a corresponding meaning
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister**, in relation to any provisions of this Act, means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions
 
 **occupational centre** means a place where a disabled person who has a seriously limited or no capacity for work, can take part in appropriate activities under supervision
 
-**partner** has the same meaning as in the Social Security Act 1964
+**partner** has the same meaning as in the Social Security Act 2018
 
-**residential care services** has the same meaning as in section 3(1) of the Social Security Act 1964
+**residential care services** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
 **review officer** means a person appointed under section 25D(1)
 
@@ -54,7 +54,7 @@ In this Act, unless the context otherwise requires,—
 
 **sheltered workshop** means a place where sheltered employment is available, being a place owned or controlled by an organisation approved by the Minister of Labour under section 2 of the Disabled Persons Employment Promotion Act 1960 in which disabled persons are engaged in sheltered employment
 
-**spouse** has the same meaning as in the Social Security Act 1964
+**spouse** has the same meaning as in the Social Security Act 2018
 
 **training**, in relation to a disabled person, means the training of the person to enable him to undertake suitable work, whether full-time or part-time
 
@@ -68,6 +68,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Crown funding agreement*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 *department*: repealed, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *Director-General*: substituted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *Director-General* paragraph (b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2 *disability services*: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 *funder*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -79,10 +80,13 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *medical practitioner*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 *Minister*: substituted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2 *partner*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2 *purchase agreement*: repealed, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *purchaser*: repealed, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *regional health authority*: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 2 *residential care services*: inserted, on 16 December 1997, by section 2(1) of the Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
+- Section 2 *residential care services*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2 *review officer*: inserted, on 16 December 1997, by section 2(1) of the Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
 - Section 2 *service agreement*: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 *spouse*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2 *spouse*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

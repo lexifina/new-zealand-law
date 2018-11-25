@@ -12,7 +12,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(e)**
 
-- **(f)** prescribing the conditions under which the staff of voluntary or charitable organisations may be regarded as authorised for the purposes of section 27(1)(a):
+- **(f)** prescribing the conditions under which the staff of voluntary or charitable organisations may be regarded as authorised for the purposes of section 27(1)﻿(a):
 
 - **(g)** providing for the release of medical or other information necessary for the Director-General to carry out his functions under this Act:
 

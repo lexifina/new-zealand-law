@@ -22,4 +22,4 @@ Without limiting in any way the functions and powers conferred on the Minister o
 
 - Section 4(e): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 4(f): substituted, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
-- Section 4(f): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 4(f): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).

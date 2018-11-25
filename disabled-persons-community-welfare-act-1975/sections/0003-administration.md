@@ -4,7 +4,7 @@
 
   - **(a)** Parts 2 and 2A are administered in the Ministry of Health:
 
-  - **(b)** the rest of this Act is administered in the department for the time being responsible for the administration of the Social Security Act 1964.
+  - **(b)** the rest of this Act is administered in the department for the time being responsible for the administration of the Social Security Act 2018.
 
 - **(2)** The Director-General, under the general direction and control of the Minister—
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 3: substituted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 3(1)﻿(b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
