@@ -20,7 +20,7 @@
 
   - **(b)** any other pharmacist, in any pharmacy, selling a medicine imported by the Crown under subsection (1), or supplying it by way of gift or loan or sample or in any other way.
 
-- **(6)** Nothing in subsection (5) affects a duty or obligation imposed on a pharmacist in relation to the sale, supply, or dispensing of a medicine under the Social Security Act 1964.
+- **(6)**
 
 - **(7)** The powers conferred by this section to do anything in respect of a medicine include the power to do likewise in respect of any advertising material, container, label, labelling material, or package (as those terms are defined in section 2), or a data sheet or other written or printed material, relating to that medicine.
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 32A: substituted, on 1 August 1990, by section 2(1) of the Medicines Amendment Act 1990 (1990 No 69).
+- Section 32A(6): repealed, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
