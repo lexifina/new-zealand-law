@@ -4,4 +4,4 @@
 
 - **(2)** No residence may be managed by a person other than the Crown except under a residence management contract.
 
-- **(3)** For the purposes of the Ombudsmen Act 1975 and the Official Information Act 1982, every contract residence is to be treated as part of the department.
+- **(3)** For the purposes of the Ombudsmen Act 1975 and the Official Information Act 1982, every contract residence is to be treated as part of the department.
