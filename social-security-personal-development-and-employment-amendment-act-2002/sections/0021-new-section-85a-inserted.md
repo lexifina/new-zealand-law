@@ -12,7 +12,7 @@ The following payments or other sums are debts due to the Crown:
 
 - **(c)** any advance payment of a benefit made to a person under section 82(6):
 
-- **(d)** any money paid to or for the credit of a person as a grant of special assistance under a welfare programme approved under section 124(1)(d) that is—
+- **(d)** any money paid to or for the credit of a person as a grant of special assistance under a welfare programme approved under section 124(1)﻿(d) that is—
 
   - **(i)** paid as a recoverable grant of assistance; or
 

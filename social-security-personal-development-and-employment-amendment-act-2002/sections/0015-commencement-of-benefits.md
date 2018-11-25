@@ -1,6 +1,6 @@
 # Section 15: Commencement of benefits
 
-- **(1)** Section 80(2)(b) of the principal Act is amended by omitting the words a domestic purposes benefit under section 27G of this Act, and substituting the words a widow's benefit, a domestic purposes benefit.
+- **(1)** Section 80(2)﻿(b) of the principal Act is amended by omitting the words a domestic purposes benefit under section 27G of this Act, and substituting the words a widow's benefit, a domestic purposes benefit.
 
 - **(2)** Section 80 of the principal Act is amended by repealing subsection (4), and substituting the following subsection:
 
@@ -10,7 +10,7 @@
 
       - **(i)** the applicant is subject to the non-entitlement period because of the application of section 60H; and
 
-      - **(ii)** that section applies to the applicant because he or she is a person described in section 60H(2)(a):
+      - **(ii)** that section applies to the applicant because he or she is a person described in section 60H(2)﻿(a):
 
     - **(b)** any other work-tested benefit commences on the later of—
 

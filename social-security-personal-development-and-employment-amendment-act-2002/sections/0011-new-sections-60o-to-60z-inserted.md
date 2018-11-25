@@ -30,7 +30,7 @@ In sections 60P to 60Z, unless the context otherwise requires,—
 
   - **(iii)** obtain employment:
 
-- **(d)** includes, if agreed to by the chief executive, a statement of the assistance that the department will provide to assist the beneficiary to do 1 or more of the things described in paragraph (c)(i) to (iii).
+- **(d)** includes, if agreed to by the chief executive, a statement of the assistance that the department will provide to assist the beneficiary to do 1 or more of the things described in paragraph (c)﻿(i) to (iii).
 
 ## 60P: Purpose of sections 60Q to 60Z
 
@@ -70,7 +70,7 @@ The purpose of sections 60Q to 60Z is—
 
   - **(b)** a document developed by any person as his or her personal development and employment plan is not a plan unless he or she signs it:
 
-  - **(c)** a personal development and employment plan developed in accordance with section 60W(3) or section 60Y(4)(b) is, unless the context otherwise requires, to be treated as a plan developed under subsection (1)(d).
+  - **(c)** a personal development and employment plan developed in accordance with section 60W(3) or section 60Y(4)﻿(b) is, unless the context otherwise requires, to be treated as a plan developed under subsection (1)﻿(d).
 
 - **(4)** A personal development and employment plan does not create any rights or obligations that are enforceable in a court or tribunal.
 
@@ -190,9 +190,9 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
   - **(b)** in the case of a beneficiary who has failed to demonstrate commitment to the goals in the beneficiary's personal development and employment plan, require the beneficiary to undertake to the satisfaction of the chief executive, within a further period of 20 working days, a specified activity that the chief executive considers suitable.
 
-- **(2)** If the beneficiary does not comply with a requirement under subsection (1)(a) within the required period, the chief executive may consider that the beneficiary has failed without a good and sufficient reason to comply with a requirement under section 60Q(1).
+- **(2)** If the beneficiary does not comply with a requirement under subsection (1)﻿(a) within the required period, the chief executive may consider that the beneficiary has failed without a good and sufficient reason to comply with a requirement under section 60Q(1).
 
-- **(3)** If the beneficiary does not comply with a requirement under subsection (1)(b) within the required period, the chief executive may consider the beneficiary has failed to demonstrate commitment to the goals in the beneficiary's plan unless, within the period, the beneficiary develops a new personal development and employment plan.
+- **(3)** If the beneficiary does not comply with a requirement under subsection (1)﻿(b) within the required period, the chief executive may consider the beneficiary has failed to demonstrate commitment to the goals in the beneficiary's plan unless, within the period, the beneficiary develops a new personal development and employment plan.
 
 - **(4)** In this section, **specified activity** —
 
@@ -236,7 +236,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 - **(2)** A reduction under subsection (1) applies to the rate of benefit payable to the beneficiary after any abatement on account of income.
 
-- **(3)** The reduction of the benefit must not take effect before the close of the 10 working days specified in the notice under section 60X(2)(e).
+- **(3)** The reduction of the benefit must not take effect before the close of the 10 working days specified in the notice under section 60X(2)﻿(e).
 
 - **(4)** For the purposes of this section and section 60Z, a person **complies** if the person—
 
@@ -250,7 +250,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 - **(1)** If a person complies, the reduction applied to the person's benefit ceases and the person is entitled to be paid the benefit at the rate otherwise payable on and after the date that the person's benefit was first reduced under section 60Y.
 
-- **(2)** Subject to subsection (4), if a person (other than a person to whom sanctions are being applied under subsection (4)(a)) agrees to comply within a period set by the chief executive, the reduction applied to the person's benefit ceases and the person is entitled to be paid the benefit at the rate otherwise payable on and after the date that the person's benefit was first reduced under section 60Y.
+- **(2)** Subject to subsection (4), if a person (other than a person to whom sanctions are being applied under subsection (4)﻿(a)) agrees to comply within a period set by the chief executive, the reduction applied to the person's benefit ceases and the person is entitled to be paid the benefit at the rate otherwise payable on and after the date that the person's benefit was first reduced under section 60Y.
 
 - **(3)** The chief executive must give to every person to whom subsection (2) applies a notice that—
 
@@ -262,8 +262,8 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
   - **(a)** the chief executive must apply the sanctions set out in section 60Y(1), which applies with the following modifications:
 
-    - **(i)** if the person's benefit was subject to a reduction of 20% under section 60Y(1)(a) immediately before the reduction ceased under subsection (2), that benefit must again be reduced by 20% under section 60Y(1)(a) and, if the person has not complied after 4 weeks from the date on which that subsequent reduction takes effect, the amount of that reduction must be increased under section 60Y(1)(b):
+    - **(i)** if the person's benefit was subject to a reduction of 20% under section 60Y(1)﻿(a) immediately before the reduction ceased under subsection (2), that benefit must again be reduced by 20% under section 60Y(1)﻿(a) and, if the person has not complied after 4 weeks from the date on which that subsequent reduction takes effect, the amount of that reduction must be increased under section 60Y(1)﻿(b):
 
-    - **(ii)** if the person's benefit was subject to a reduction of 50% under section 60Y(1)(b) immediately before the reduction ceased under subsection (2), that benefit must again be reduced by 50% under section 60Y(1)(b):
+    - **(ii)** if the person's benefit was subject to a reduction of 50% under section 60Y(1)﻿(b) immediately before the reduction ceased under subsection (2), that benefit must again be reduced by 50% under section 60Y(1)﻿(b):
 
   - **(b)** the chief executive is not required to comply with sections 60V to 60X before applying those sanctions, and section 60Y(3) does not apply.

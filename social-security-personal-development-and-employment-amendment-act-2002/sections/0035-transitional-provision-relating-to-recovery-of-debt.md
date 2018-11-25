@@ -4,4 +4,4 @@ If, immediately before the commencement of this section, any amount is recoverab
 
 - **(a)** that amount continues to be recoverable under section 86(1) of the principal Act (as substituted by section 22(1)); and
 
-- **(b)** any proceedings taken in respect of its recovery before the commencement of this section continue as if brought under section 86(1)(a) of the principal Act (as so substituted).
+- **(b)** any proceedings taken in respect of its recovery before the commencement of this section continue as if brought under section 86(1)﻿(a) of the principal Act (as so substituted).

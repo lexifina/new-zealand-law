@@ -8,7 +8,7 @@
 
     - **(b)** deduct all or part of that debt from any amount payable to that person by the department as a benefit or a student allowance; or
 
-    - **(c)** in the case of a debt referred to in section 85A(d), deduct all or part of that debt from any payment of a grant of special assistance under a welfare programme approved under section 124(1)(d).
+    - **(c)** in the case of a debt referred to in section 85A(d), deduct all or part of that debt from any payment of a grant of special assistance under a welfare programme approved under section 124(1)﻿(d).
 
   - **(1A)** Subsection (1) is subject to subsections (9A) and (9B), and to any regulations made under section 132G.
 

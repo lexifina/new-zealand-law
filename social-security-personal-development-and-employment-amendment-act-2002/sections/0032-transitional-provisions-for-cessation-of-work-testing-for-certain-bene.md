@@ -12,7 +12,7 @@
 
   - **(b)** a benefit granted to a person to whom this subsection applies,—
 
-    - **(i)** if granted to the person under section 60H(6)(b) of the principal Act, ceases to be subject to the condition referred to in that paragraph; and
+    - **(i)** if granted to the person under section 60H(6)﻿(b) of the principal Act, ceases to be subject to the condition referred to in that paragraph; and
 
     - **(ii)** if granted to the person under section 123B of the principal Act, ceases to be subject to the condition referred to in subsection (4) of that section.
 
