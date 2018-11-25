@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Interest on Money Claims Act 2016 (2016 No 51): section 29
