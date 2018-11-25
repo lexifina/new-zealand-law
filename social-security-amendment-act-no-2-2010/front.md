@@ -1,3 +1,3 @@
-# Social Security Amendment Act (No 2) 2010: long title
+# Social Security Amendment Act (No 2) 2010: long title
 
 The Parliament of New Zealand enacts as follows:

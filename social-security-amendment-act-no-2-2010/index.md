@@ -1,4 +1,4 @@
-# Social Security Amendment Act (No 2) 2010
+# Social Security Amendment Act (No 2) 2010
 
 - Act 2010 No 85
 
