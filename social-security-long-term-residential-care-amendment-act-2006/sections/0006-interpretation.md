@@ -16,8 +16,6 @@
 
   - **(b)** is specified in the service agreement or section 88 notice that applies to the contracted care provider as the price payable for those services, whether or not the services provided to the resident are wholly or partly funded under that agreement or notice
 
-  .
-
 - **(2)** Section 136 is amended by inserting the following definitions in their appropriate alphabetical order:
 
   **contracted care provider** means a provider that—

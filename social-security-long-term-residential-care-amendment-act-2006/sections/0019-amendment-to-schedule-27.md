@@ -10,6 +10,4 @@
 
   - **(c)** $2,415 if the person's spouse or partner is not a resident assessed as requiring care
 
-  .
-
 - **(2)** Regulation 5 of the Social Security (Long-term Residential Care) Amendment Regulations 2006 is revoked.

@@ -22,13 +22,9 @@ Paragraph (c) of the definition of *income*: repeal and substitute:
 
   - **(iii)** is not an overseas pension:
 
-.
-
 Paragraph (d) of the definition of *income*: repeal and substitute:
 
 - **(d)** 50% of any amount received by the person or by his or her spouse or partner under an annuity paid in respect of a policy of life insurance (whether or not issued in New Zealand):
-
-.
 
 Paragraph (e) of the definition of *income*: repeal.
 

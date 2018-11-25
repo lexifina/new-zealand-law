@@ -18,9 +18,9 @@
 
   - **(a)** was made after 14 June 2006; and
 
-  - **(b)** was made in respect of expenses referred to in section 69C(2B)(a) of the principal Act (as inserted by this section).
+  - **(b)** was made in respect of expenses referred to in section 69C(2B)﻿(a) of the principal Act (as inserted by this section).
 
-- **(3)** If, on an application made between 18 May 2006 and 18 May 2007, a disability allowance is granted to or on account of a person referred to in section 69C(2B)(b) of the principal Act (as inserted by this section) for expenses that are not costs of residential care services supplied to that person, then, despite section 80(1) of the principal Act, the disability allowance commences on the later of—
+- **(3)** If, on an application made between 18 May 2006 and 18 May 2007, a disability allowance is granted to or on account of a person referred to in section 69C(2B)﻿(b) of the principal Act (as inserted by this section) for expenses that are not costs of residential care services supplied to that person, then, despite section 80(1) of the principal Act, the disability allowance commences on the later of—
 
   - **(a)** the date the person became entitled to receive it; or
 

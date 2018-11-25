@@ -16,7 +16,7 @@
 
   - **(4A)** A review must review the person's means assessment as to income only (and not the person's means assessment as to assets) if the review is conducted under—
 
-    - **(a)** subsection (1)(a) and the person has been means assessed and found to have assets equal to or less than the applicable asset threshold; or
+    - **(a)** subsection (1)﻿(a) and the person has been means assessed and found to have assets equal to or less than the applicable asset threshold; or
 
     - **(b)** subsection (2A).
 
