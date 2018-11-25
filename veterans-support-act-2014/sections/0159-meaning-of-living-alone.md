@@ -10,7 +10,7 @@
 
   - **(a)** who—
 
-    - **(i)** is 18 years old (despite the definition of child in section 3(1) of the Social Security Act 1964); and
+    - **(i)** is 18 years old (despite the definition of child in Schedule 2 of the Social Security Act 2018); and
 
     - **(ii)** is not financially independent; and
 
@@ -37,3 +37,7 @@
   **boarding house** has the same meaning as in section 66B of the Residential Tenancies Act 1986
 
   **territorial sea of New Zealand** and **internal waters** have the same meanings as in the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
+
+## History
+
+- Section 159(4)﻿(a)﻿(i): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

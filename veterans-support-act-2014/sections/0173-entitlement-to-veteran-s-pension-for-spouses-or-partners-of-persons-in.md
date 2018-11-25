@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to any person—
 
-  - **(a)** who is not in long-term residential care but whose spouse or partner is in long-term residential care in a hospital or rest home, whether or not the spouse or partner is a resident assessed as requiring care (within the meaning of section 136 of the Social Security Act 1964); and
+  - **(a)** who is not in long-term residential care but whose spouse or partner is in long-term residential care in a hospital or rest home, whether or not the spouse or partner is a resident assessed as requiring care (within the meaning of section 5 of the Residential Care and Disability Support Services Act 2018); and
 
   - **(b)** who is receiving a veteran’s pension, or whose spouse or partner is receiving a veteran’s pension.
 
@@ -12,4 +12,9 @@
 
   - **(b)** the single sharing accommodation rate, if the person is not living alone.
 
-- **(3)** Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse or partner under Part 4 of the Social Security Act 1964.
+- **(3)** Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse or partner under the Residential Care and Disability Support Services Act 2018.
+
+## History
+
+- Section 173(1)﻿(a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 173(3): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

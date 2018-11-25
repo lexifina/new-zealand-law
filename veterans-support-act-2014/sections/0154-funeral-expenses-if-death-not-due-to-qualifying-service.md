@@ -14,7 +14,7 @@
 
     - **(iv)** New Zealand Superannuation:
 
-    - **(v)** a supported living payment under the Social Security Act 1964; and
+    - **(v)** a supported living payment under the Social Security Act 2018; and
 
   - **(b)** the veteran leaves a surviving spouse or partner, or a child or children, or dependants, who will, in the opinion of VANZ be entitled to—
 
@@ -23,3 +23,7 @@
     - **(ii)** a survivor's grant under clause 53 of Schedule 2 or weekly compensation under clause 54 or 58 of Schedule 2.
 
 - **(3)** The maximum amount payable under subsection (1) must be specified in regulations made under section 265.
+
+## History
+
+- Section 154(2)﻿(a)﻿(v): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

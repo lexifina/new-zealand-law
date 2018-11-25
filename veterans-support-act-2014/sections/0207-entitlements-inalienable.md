@@ -12,7 +12,7 @@
 
   - **(d)** sections 87(2)﻿(b), 88AE(1)﻿(a), 103, 104, and 105 to 106B of the Summary Proceedings Act 1957; or
 
-  - **(e)** section 27Y of the Social Security Act 1964 (as saved by section 256(1) of the Child Support Act 1991) or sections 71 and 86A of the Social Security Act 1964; or
+  - **(e)** section 27Y of the Social Security Act 1964 (as saved by section 256(1) of the Child Support Act 1991) or regulations made under section 444 of the Social Security Act 2018; or
 
   - **(f)** sections 105, 110, 118, and 121 of the Family Proceedings Act 1980 (as saved by section 259(1) of the Child Support Act 1991); or
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 207(2)﻿(c): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 207(2)﻿(e): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

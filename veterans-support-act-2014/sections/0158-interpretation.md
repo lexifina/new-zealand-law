@@ -18,17 +18,17 @@
 
   - **(b)** includes,—
 
-    - **(i)** subject to paragraph (c), any expenditure on account of an employee (within the meaning of section YA 1 of the Income Tax Act 2007); and
+    - **(i)** subject to paragraph (c), any expenditure on account of an employee (within the meaning of section YA 1 of the Income Tax Act 2007); and
 
-    - **(ii)** any benefit of a kind referred to in section CE 1(1)﻿(d) of the Income Tax Act 2007; and
+    - **(ii)** any benefit of a kind referred to in section CE 1(1)﻿(d) of the Income Tax Act 2007; and
 
     - **(iii)** in the case of a person who, in the relevant period, has been provided, in respect of any office or position held by the person, with board or lodging (or the use of a house or quarters) or has been paid an allowance instead of being provided with board or lodging (or with the use of a house or quarters), the value of those benefits (and the value of the benefits is to be determined, in the case of a dispute, by VANZ); but
 
   - **(c)** does not include any employer’s superannuation contribution (within the meaning of section YA 1 of the Income Tax Act 2007)
 
-  **full-time employment** has the same meaning as in section 3(1) of the Social Security Act 1964
+  **full-time employment** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
-  **income** has the same meaning as in section 3(1) of the Social Security Act 1964
+  **income** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
   **Income Test 3** means that the applicable rate of veterans’ pension must be reduced by 70 cents for every $1 of the combined income of the person receiving a veteran’s pension and his or her spouse or partner that is in excess of $100 per week
 
@@ -66,8 +66,11 @@
 
   - **(a)** any word or expression used in this Part but not defined in this Part has the same meaning as it has in section 7 of this Act; and
 
-  - **(b)** any word or expression used in this Part but not defined in this Part or in section 7 of this Act has the meaning given to it in section 3(1) of the Social Security Act 1964.
+  - **(b)** any word or expression used in this Part but not defined in this Part or in section 7 of this Act has the meaning given to it in Schedule 2 of the Social Security Act 2018.
 
 ## History
 
 - Section 158(1) *dependent child* paragraph (d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 158(1) *full-time employment*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 158(1) *income*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 158(2)﻿(b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

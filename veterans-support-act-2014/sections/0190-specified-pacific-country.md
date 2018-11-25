@@ -4,7 +4,7 @@
 
   - **(a)** that is listed in Schedule 3; and
 
-  - **(b)** that is not a country with which New Zealand has a reciprocal agreement in force under section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 relating to the portability of the veteran’s pension.
+  - **(b)** that is not a country with which New Zealand has a reciprocity agreement in force under section 380 of the Social Security Act 2018 relating to the portability of the veteran’s pension.
 
 - **(2)** The Governor-General may, by Order in Council, amend Schedule 3 by—
 
@@ -16,8 +16,9 @@
 
 - **(4)** The Order in Council applies to payments of the veteran’s pension under section 191 payable on or after the date on which the order takes effect.
 
-- **(5)** Section 61H(5) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)﻿(a) as if it had been made under that section.
+- **(5)**
 
 ## History
 
-- Section 190(5): amended, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 190(1)﻿(b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 190(5): repealed, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

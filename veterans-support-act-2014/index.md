@@ -367,7 +367,7 @@
 - [Section 192: Rates of payment of veteran's pension payable to people resident in specified Pacific countries](sections/0192-rates-of-payment-of-veteran-s-pension-payable-to-people-resident-in-sp.md)
 - [Section 193: Commencement and termination of payments](sections/0193-commencement-and-termination-of-payments.md)
 - [Section 194: Effect on other benefits](sections/0194-effect-on-other-benefits.md)
-- [Section 195: Application of this Act and Social Security Act 1964](sections/0195-application-of-this-act-and-social-security-act-1964.md)
+- [Section 195: Application of this Act and Social Security Act 2018](sections/0195-application-of-this-act-and-social-security-act-2018.md)
 - [Section 196: Certain former economic pensioners may be paid up to the full rate of veteran's pension overseas](sections/0196-certain-former-economic-pensioners-may-be-paid-up-to-the-full-rate-of.md)
 
 ### Part 7: Administration

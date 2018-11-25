@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 District Court Act 2016 (2016 No 49): section 261
@@ -30,5 +32,3 @@ Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): subpart 2
-
-Social Security Amendment Act 2015 (2015 No 41): section 12

@@ -12,8 +12,12 @@
 
     - **(ii)** through no fault of the veteran, unable to participate in a rehabilitation plan in relation to the veteran's service-related injury or illness; and
 
-  - **(d)** not receiving any benefit under the Social Security Act 1964.
+  - **(d)** not receiving any benefit under the Social Security Act 2018.
 
 - **(2)** If a veteran is resident overseas, the veteran is responsible for paying the costs of assessing whether the veteran is unable to work full-time.
 
 - **(3)** In this subpart, **unable to work** means unable to work as a consequence of injury or illness from whatever cause.
+
+## History
+
+- Section 59(1)﻿(d): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
