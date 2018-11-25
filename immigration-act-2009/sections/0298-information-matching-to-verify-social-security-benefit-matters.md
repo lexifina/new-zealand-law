@@ -1,6 +1,6 @@
 # Section 298: Information matching to verify social security benefit matters
 
-- **(1)** The purpose of this section is to facilitate the disclosure of information between the Department and the department of State for the time being responsible for the administration of the Social Security Act 1964 (the **responsible department**) for the purposes of verifying—
+- **(1)** The purpose of this section is to facilitate the disclosure of information between the Department and the department of State for the time being responsible for the administration of the Social Security Act 2018 (the **responsible department**) for the purposes of verifying—
 
   - **(a)** the entitlement or eligibility of any person to or for any benefit; or
 
@@ -76,11 +76,13 @@
 
   **authorised officer** means an officer, employee, or agent of the responsible department who is authorised by the chief executive of that department to receive information from the chief executive of the Department in accordance with this section
 
-  **benefit** has the same meaning as in section 3(1) of the Social Security Act 1964 but includes—
+  **benefit** means any of the following:
 
-  - **(a)** a lump sum payable under any of sections 61DB, 61DC, and 61DD of that Act; and
+  - **(a)** a benefit as defined in Schedule 2 of the Social Security Act 2018:
 
-  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)﻿(d) of that Act
+  - **(b)** a funeral grant lump sum payable under section 90 of that Act:
+
+  - **(c)** any special assistance payable under a programme approved under section 100 or 101 of that Act
 
   **identifying information**, in relation to a person, includes—
 
@@ -94,4 +96,6 @@
 
 ## History
 
+- Section 298(1): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 298(4)﻿(g): amended, on 7 May 2015, by section 76 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 298(7) *benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

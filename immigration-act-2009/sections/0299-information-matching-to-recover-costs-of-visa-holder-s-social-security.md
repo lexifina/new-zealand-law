@@ -1,6 +1,6 @@
 # Section 299: Information matching to recover costs of visa holder's social security benefit from sponsor
 
-- **(1)** The purpose of this section is to facilitate the disclosure of information between the department of State for the time being responsible for the administration of the Social Security Act 1964 (the **responsible department**) and the Department for the purpose of enabling the Department to recover from a sponsor (as defined in section 48 of this Act) the costs of any benefit paid to a person that are recoverable under an undertaking given by the sponsor under that section in accordance with section 55.
+- **(1)** The purpose of this section is to facilitate the disclosure of information between the department of State for the time being responsible for the administration of the Social Security Act 2018 (the **responsible department**) and the Department for the purpose of enabling the Department to recover from a sponsor (as defined in section 48 of this Act) the costs of any benefit paid to a person that are recoverable under an undertaking given by the sponsor under that section in accordance with section 55.
 
 - **(2)** The chief executive of the Department and the chief executive of the responsible department may, for the purposes of this section, make arrangements between them in writing for the disclosure of information under this section and, in accordance with those arrangements, the chief executive of the Department may supply to the chief executive of the responsible department identifying information about any person in respect of whom an undertaking relating to the payment of a benefit has been given under section 48 of this Act.
 
@@ -40,11 +40,13 @@
 
   **authorised officer** means an officer, employee, or agent of the Department who is authorised by the chief executive of the Department to receive information from the chief executive of the responsible department in accordance with this section
 
-  **benefit** has the same meaning as in section 3(1) of the Social Security Act 1964 but includes—
+  **benefit** means any of the following:
 
-  - **(a)** a lump sum payable under any of sections 61DB, 61DC, and 61DD of that Act; and
+  - **(a)** a benefit as defined in Schedule 2 of the Social Security Act 2018:
 
-  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)﻿(d) of that Act
+  - **(b)** a funeral grant lump sum payable under section 90 of that Act:
+
+  - **(c)** any special assistance payable under a programme approved under section 100 or 101 of that Act
 
   **identifying information**, in relation to a person, includes—
 
@@ -55,3 +57,8 @@
   - **(c)** the person's date of birth:
 
   - **(d)** the person's address.
+
+## History
+
+- Section 299(1): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 299(6) *benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

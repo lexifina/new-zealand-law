@@ -24,6 +24,8 @@ Part 1 subpart 8 (except section 106(2) and (6))
 
 Education Amendment Act 2018 (2018 No 40): section 24
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): section 30
