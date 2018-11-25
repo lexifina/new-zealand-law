@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16):
 Part 2
 
