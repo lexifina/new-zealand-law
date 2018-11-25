@@ -4,7 +4,7 @@
 
 - **(1)** The following are exempt income:
 
-  - **(a)** a monetary benefit under the Social Security Act 1964, except an income-tested benefit:
+  - **(a)** a monetary benefit under the Social Security Act 2018, except an income-tested benefit:
 
   - **(b)** a payment under Part 5 or 13 of the Accident Insurance Act 1998, or under Part 11 of the Accident Compensation Act 2001, of any of the following kinds:
 
@@ -20,7 +20,7 @@
 
   - **(ba)** a payment under section 363 of the Oranga Tamariki Act 1989:
 
-  - **(c)** a participation allowance under regulations made under the Social Security Act 1964:
+  - **(c)** a participation allowance under regulations made under section 429 of the Social Security Act 2018:
 
   - **(d)** a disabled workshop payment:
 
@@ -36,5 +36,7 @@
 
 ## History
 
+- Section CW 33(1)﻿(a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section CW 33(1)﻿(b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CW 33(1)﻿(ba): inserted, on 14 July 2017, by section 146 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section CW 33(1)﻿(c): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

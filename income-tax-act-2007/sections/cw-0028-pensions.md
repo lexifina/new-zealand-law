@@ -28,13 +28,13 @@
 
 - **(2)** In this section, **overseas pension** means—
 
-  - **(a)** an overseas pension, to the extent of sums subtracted under section 70 of the Social Security Act 1964, by the department currently responsible for administering that Act, from—
+  - **(a)** an overseas pension, to the extent of amounts deducted under section 189 of the Social Security Act 2018, by the department currently responsible for administering that Act, from—
 
-    - **(i)** a monetary benefit paid under that Act; or
+    - **(i)** a monetary benefit paid under that Act (other than section 380, which relates to reciprocity agreements with other countries); or
 
-    - **(ii)** a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990:
+    - **(ii)** a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under section 380 of that Act:
 
-  - **(b)** an overseas pension to the extent to which it is subject to an arrangement under section 70(3) of the Social Security Act 1964.
+  - **(b)** an overseas pension to the extent to which it is subject to an arrangement under section 190 of the Social Security Act 2018.
 
 *Defined in this Act: amount, exempt income, New Zealand superannuation, overseas pension, pay, portable New Zealand superannuation, portable veteran’s pension, veteran’s pension*
 
@@ -44,7 +44,5 @@
 - Section CW 28(1)﻿(a)﻿(iii): inserted, on 31 March 2015, by section 12(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CW 28(1)﻿(a)﻿(iv): inserted, on 31 March 2015, by section 12(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CW 28(1)﻿(a)﻿(v): inserted, on 31 March 2015, by section 12(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section CW 28(2)﻿(a)﻿(i): amended, on 17 July 2013, by section 15(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section CW 28(2)﻿(a)﻿(ii): amended, on 5 December 2013, by section 12(2)﻿(a) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section CW 28(2)﻿(b): amended, on 17 July 2013, by section 15(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 28(2): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section CW 28 list of defined terms *income-tested benefit*: repealed, on 17 July 2013, by section 15(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education Amendment Act 2018 (2018 No 40): section 24
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16):
 Part 1
 
@@ -95,8 +97,6 @@ Taxation (Parental Tax Credit) Act 2014
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4):
 Part 2
 
-Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 12
-
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): sections 92–97, 126
@@ -116,8 +116,6 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 
-Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 86, 97, 114, 129, 138
-
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): section 16
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): clause 5
@@ -126,8 +124,6 @@ Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No�
 Part 2
 
 Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80): section 3
-
-Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): section 26(2)–(4)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
 

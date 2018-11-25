@@ -8,7 +8,7 @@ In subparts MB to MG and MZ,—
 
 **Best Start tax credit** means a tax credit under section MG 1 (Best Start tax credit entitlement)
 
-**chief executive** means the chief executive of the department currently responsible for administering the Social Security Act 1964
+**chief executive** means the chief executive of the department currently responsible for administering the Social Security Act 2018
 
 **child tax credit** means the component of the WFF tax credit that is calculated using the formula in section MZ 2 (Calculation of child tax credit)
 
@@ -76,6 +76,7 @@ In subparts MB to MG and MZ,—
 - Section MA 8 *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(1)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 *Best Start credit abatement*: inserted, on 1 July 2018, by section 10(2) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 8 *Best Start tax credit*: inserted, on 1 July 2018, by section 10(2) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MA 8 *chief executive*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section MA 8 *child tax credit*: amended, on 1 April 2008, by section 455(1)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 *family assistance credit*: repealed, on 1 April 2008, by section 455(1)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 *family credit abatement*: amended, on 1 April 2008, by section 455(1)﻿(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

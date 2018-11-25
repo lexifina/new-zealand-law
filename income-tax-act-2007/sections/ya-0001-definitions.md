@@ -736,7 +736,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 **chief executive of the administering department**—
 
-- **(a)** means the chief executive, appointed under the State Sector Act 1988, of the department responsible for administering the Social Security Act 1964; and
+- **(a)** means the chief executive, appointed under the State Sector Act 1988, of the department responsible for administering the Social Security Act 2018; and
 
 - **(b)** includes any person authorised to perform any of the functions of the chief executive
 
@@ -1401,7 +1401,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(i)** a payment is made under section 363 of the Oranga Tamariki Act 1989:
 
-  - **(ii)** a benefit is being paid under section 28 or 29 of the Social Security Act 1964:
+  - **(ii)** an orphan’s benefit or unsupported child’s benefit is being paid under section 43 or 46 of the Social Security Act 2018:
 
 - **(c)** despite paragraph (b)﻿(i), for the purposes of the child tax credit and WFF tax credits other than the Best Start tax credit, includes a child or a young person, as defined in section 2(1) of the Oranga Tamariki Act 1989,—
 
@@ -2365,9 +2365,9 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** in receipt of a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998 (SR 1998/277) or any regulations in substitution for those regulations; or
 
-- **(c)** in receipt of payments under a Government-assisted scheme that the chief executive of the administering department considers analogous to a benefit payable under any of Parts 1A to 1P of the Social Security Act 1964; or
+- **(c)** receiving payments under a Government-assisted scheme that the chief executive of the administering department considers analogous to a benefit payable under the Social Security Act 2018 (as the term benefit is defined in Schedule 2 of that Act); or
 
-- **(d)** in receipt of a benefit, as defined in section 3 of the Social Security Act 1964
+- **(d)** receiving a benefit as defined in Schedule 2 of the Social Security Act 2018
 
 **first business day**, in relation to provisional tax, means—
 
@@ -3106,25 +3106,19 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(b)** for any other person, the tax year
 
-**income-tested benefit** means any of the following benefits paid or payable under the Social Security Act 1964:
+**income-tested benefit** means any of the following benefits paid or payable under the Social Security Act 2018:
 
-- **(a)** sole parent support:
+- **(a)** jobseeker support:
 
-- **(b)** emergency benefit:
+- **(b)** sole parent support:
 
-- **(c)**
+- **(c)** supported living payment:
 
-- **(d)** supported living payment:
+- **(d)** youth payment:
 
-- **(e)**
+- **(e)** young parent payment:
 
-- **(f)** jobseeker support:
-
-- **(g)**
-
-- **(h)** young parent payment:
-
-- **(i)** youth payment
+- **(f)** emergency benefit
 
 **increase in savings**
 
@@ -4378,7 +4372,7 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(i)** portable New Zealand superannuation; or
 
-  - **(ii)** a supplement or benefit paid or payable under any of sections 61DB, 61DC, 61DD, 61DE, 61EA, 61G, and 69C of the Social Security Act 1964
+  - **(ii)** a supplement or benefit paid or payable under any of sections 65 (accommodation supplement), 85 (disability allowance), 90 (funeral grants, *see also* regulations made under section 427), and 96 (temporary additional support) of the Social Security Act 2018
 
 **New Zealand superannuitant**, for a tax year,—
 
@@ -5112,7 +5106,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(b)** section 31 of the New Zealand Superannuation and Retirement Income Act 2001; or
 
-- **(c)** section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
+- **(c)** section 380 (orders adopting reciprocity agreements) of the Social Security Act 2018
 
 **portable veteran’s pension** means a veteran's pension paid or payable overseas under—
 
@@ -5120,7 +5114,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(b)** section 191 of the Veterans' Support Act 2014; or
 
-- **(c)** section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
+- **(c)** section 380 (orders adopting reciprocity agreements) of the Social Security Act 2018
 
 **portfolio allocation period**
 
@@ -7366,6 +7360,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *charitable purpose* paragraph (b)﻿(i): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *charitable purpose* paragraph (b)﻿(ii): amended, on 29 March 2018 (with effect on 1 April 2008), by section 243(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *chief executive*: amended, on 1 July 2018, by section 23(5) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 *chief executive of the administering department* paragraph (a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 *child*: amended, on 1 July 2018, by section 23(6) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *child*: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *child* paragraph (c): amended, on 1 April 2008, by section 550(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7465,6 +7460,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *dependent child*: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by section 7(1) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section YA 1 *dependent child* paragraph (b): amended, on 1 July 2018, by section 23(9)﻿(a) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *dependent child* paragraph (b)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section YA 1 *dependent child* paragraph (b)﻿(ii): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 *dependent child* paragraph (c): amended, on 1 July 2018, by section 23(9)﻿(b) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *dependent child* paragraph (c)﻿(iii): amended, on 1 July 2018, by section 23(9)﻿(c) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *dependent child* paragraph (d): inserted, on 1 July 2018, by section 23(9)﻿(c) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -7632,8 +7628,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *financial liability*: inserted, on 30 June 2014, by section 144(14) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *financial risk*: inserted, on 1 July 2010, by section 557(72) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section YA 1 *financially independent* paragraph (c): amended, on 15 July 2013, by section 138 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 *financially independent* paragraph (d): amended, on 20 August 2012, by section 26(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section YA 1 *financially independent* paragraph (c): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 *financially independent* paragraph (d): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 *first tracking date*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(74) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 117(7) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *fixed establishment* paragraph (c)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -7751,14 +7747,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *income from personal exertion*: repealed, on 1 April 2018, by section 243(39) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *income interest* paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by section 557(96) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *income tax liability* paragraph (a)﻿(ii): substituted, on 1 April 2010, by section 557(97) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *income-tested benefit* paragraph (a): replaced, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 *income-tested benefit* paragraph (c): repealed, on 20 August 2012, by section 26(3)﻿(a) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section YA 1 *income-tested benefit* paragraph (d): replaced, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 *income-tested benefit* paragraph (e): repealed, on 15 July 2013, by section 114 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 *income-tested benefit* paragraph (f): replaced, on 15 July 2013, by section 129 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 *income-tested benefit* paragraph (g): repealed, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 *income-tested benefit* paragraph (h): inserted, on 20 August 2012, by section 26(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section YA 1 *income-tested benefit* paragraph (i): inserted, on 20 August 2012, by section 26(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section YA 1 *income-tested benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 *increase in savings*: repealed, on 2 June 2016, by section 71(7) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *independent living*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(21) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *indirect attributing interest*: inserted (with effect on 1 April 2014), on 24 February 2016, by section 235(23) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -7960,6 +7949,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *New Zealand superannuation* paragraph (b)﻿(i): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section YA 1 *New Zealand superannuation* paragraph (b)﻿(ii): repealed, on 17 July 2013, by section 98(27) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *New Zealand superannuation* paragraph (b)﻿(iii): repealed, on 17 July 2013, by section 98(27) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 *New Zealand superannuation* paragraph (c)﻿(ii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 *New Zealand superannuitant* paragraph (b)﻿(ii): repealed, on 17 July 2013, by section 98(28) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(127) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *Niue International Trust Fund*: inserted, on 1 April 2008, by section 550(32) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -8109,11 +8099,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *policyholder net loss*: repealed, on 1 July 2010, by section 557(153) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *policyholder unvested liabilities*: inserted, on 1 July 2010, by section 118(19) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *portable New Zealand superannuation*: substituted, on 5 January 2010, by section 118(20) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section YA 1 *portable New Zealand superannuation* paragraph (c): amended, on 5 December 2013, by section 12(2)﻿(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section YA 1 *portable New Zealand superannuation* paragraph (c): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 *portable veteran's pension*: substituted, on 5 January 2010, by section 118(20) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *portable veteran’s pension* paragraph (a): replaced, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section YA 1 *portable veteran’s pension* paragraph (b): replaced, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
-- Section YA 1 *portable veteran's pension* paragraph (c): amended, on 5 December 2013, by section 12(2)﻿(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section YA 1 *portable veteran’s pension* paragraph (c): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 *portfolio allocation period*: repealed, on 1 April 2010, by section 557(154) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *portfolio calculation period*: repealed, on 1 April 2010, by section 557(154) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *portfolio class fraction*: repealed, on 1 April 2010, by section 557(154) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -74,7 +74,7 @@
 
 ### Review of in-work tax credit and parental tax credit
 
-- **(4)** The Minister responsible for the Inland Revenue Department, in consultation with the Minister responsible for the department currently responsible for administering the Social Security Act 1964, must cause a review to be undertaken of the amounts of the in-work tax credit and the parental tax credit allowable under subparts MB to MF and MZ.
+- **(4)** The Minister responsible for the Inland Revenue Department, in consultation with the Minister responsible for the department currently responsible for administering the Social Security Act 2018, must cause a review to be undertaken of the amounts of the in-work tax credit and the parental tax credit allowable under subparts MB to MF and MZ.
 
 ### Timing of review
 
@@ -109,6 +109,7 @@
 - Section MF 7(2C) heading: inserted, on 24 May 2011, by section 6(3) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(2C): inserted, on 24 May 2011, by section 6(3) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(4) heading: amended, on 1 April 2008, by section 489(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(4): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section MF 7(4): amended, on 1 April 2008, by section 489(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *family support*: repealed, on 1 April 2008, by section 489(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 489(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

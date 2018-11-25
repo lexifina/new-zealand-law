@@ -21,5 +21,5 @@
 
 ## History
 
-- Section EE 52(4) header: inserted (with effect on 25 June 2013), on 27 February 2014, by section 49 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EE 52(4) heading: inserted (with effect on 25 June 2013), on 27 February 2014, by section 49 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EE 52(4): inserted (with effect on 25 June 2013), on 27 February 2014, by section 49 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

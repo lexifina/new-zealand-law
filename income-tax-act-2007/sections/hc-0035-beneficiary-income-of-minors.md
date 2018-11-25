@@ -33,7 +33,7 @@
 
     - **(iv)** directly from a group investment fund:
 
-    - **(v)** by a person for whom a child disability allowance is paid under the Social Security Act 1964.
+    - **(v)** by a person for whom a child disability allowance is paid under the Social Security Act 2018.
 
 ### Relationship with other provisions
 
@@ -44,3 +44,4 @@
 ## History
 
 - Section HC 35(4)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 266(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 35(4)﻿(b)﻿(v): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
