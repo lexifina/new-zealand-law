@@ -18,6 +18,6 @@ Section 74A of the principal Act is amended by repealing subsection (2), and sub
 
     - **(ii)** lawfully resident or present in New Zealand, but only by virtue of one of the permits listed in paragraph (b) of subsection (1).
 
-- **(4)** Despite subsection (3)(b)(ii), subsection (2) does not apply to a person described in any of paragraphs (c), (d), or (e) of subsection (1).
+- **(4)** Despite subsection (3)﻿(b)﻿(ii), subsection (2) does not apply to a person described in any of paragraphs (c), (d), or (e) of subsection (1).
 
 - **(5)** Subsection (2) applies despite anything in this Act or the Social Welfare (Transitional Provisions) Act 1990.
