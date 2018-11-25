@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 23 June 1987, pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106) by substituting the words Director-General for the word Commission.
-- Subsection (2) was further amended, as from 23 June 1987, pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106) by substituting the words in the Director-General's discretion for the words in its discretion.
+- Subsection (2) was amended, as from 23 June 1987, pursuant to section 2(3)﻿(b) Social Security Amendment Act 1987 (1987 No 106) by substituting the words Director-General for the word Commission.
+- Subsection (2) was further amended, as from 23 June 1987, pursuant to section 2(3)﻿(d) Social Security Amendment Act 1987 (1987 No 106) by substituting the words in the Director-General's discretion for the words in its discretion.
