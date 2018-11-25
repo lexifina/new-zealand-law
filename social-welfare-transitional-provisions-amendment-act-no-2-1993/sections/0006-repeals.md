@@ -6,9 +6,9 @@ The following enactments are hereby consequentially repealed:
 
 - **(b)** Section 2 of the Social Security Amendment Act 1984:
 
-- **(c)** Section 2(3)(a) of the Social Security Amendment Act 1987:
+- **(c)** Section 2(3)﻿(a) of the Social Security Amendment Act 1987:
 
-- **(d)** Subsections (7) and (10)(a) of section 14 of the Social Welfare (Transitional Provisions) Act 1990:
+- **(d)** Subsections (7) and (10)﻿(a) of section 14 of the Social Welfare (Transitional Provisions) Act 1990:
 
 - **(e)** Section 24(2) of the Social Security Amendment Act 1991:
 
