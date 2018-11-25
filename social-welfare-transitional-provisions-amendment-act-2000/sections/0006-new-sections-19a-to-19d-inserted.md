@@ -38,9 +38,9 @@ The principal Act is amended by inserting, after section 19, the following secti
 
   - **(c)** both provisions described in paragraphs (a) and (b).
 
-- **(3)** No provision of the kind referred to in subsection (2)(a) may be included in an agreement unless it contains the terms and conditions set out in section 19B or terms and conditions to the like effect.
+- **(3)** No provision of the kind referred to in subsection (2)﻿(a) may be included in an agreement unless it contains the terms and conditions set out in section 19B or terms and conditions to the like effect.
 
-- **(4)** No provision of the kind referred to in subsection (2)(b) may be included in an agreement unless it contains the terms and conditions set out in section 19C or terms and conditions to the like effect.
+- **(4)** No provision of the kind referred to in subsection (2)﻿(b) may be included in an agreement unless it contains the terms and conditions set out in section 19C or terms and conditions to the like effect.
 
 - **(5)** Nothing in section 19(2A) or this section prevents an agreement containing other provisions for mutual assistance if those provisions are not of the kind referred to in subsection (2).
 
@@ -78,7 +78,7 @@ The principal Act is amended by inserting, after section 19, the following secti
 
   - **(g)** the party requesting assistance to recover a social security debt must pay the costs of the other party of recovering the debt, including court costs or other fees payable under the laws of that party.
 
-- **(2)** Where any institution, court, or tribunal defers the recovery of a social security debt, or orders or arranges for a social security debt to be paid by instalments, the 5-year period referred to in subsection (1)(a)(iv) is extended by the period of deferral or, as the case requires, the period over which the debt is to be paid by instalments.
+- **(2)** Where any institution, court, or tribunal defers the recovery of a social security debt, or orders or arranges for a social security debt to be paid by instalments, the 5-year period referred to in subsection (1)﻿(a)﻿(iv) is extended by the period of deferral or, as the case requires, the period over which the debt is to be paid by instalments.
 
 ## 19C: Terms and conditions for exchange of information for social security purposes
 
@@ -116,23 +116,23 @@ The principal Act is amended by inserting, after section 19, the following secti
 
   - **(g)** a party must supply the competent institution of the other party with any information required by that institution to answer any questions or to make any report or return required by a person or body authorised to monitor compliance with that party's privacy laws.
 
-- **(2)** In relation to New Zealand, section 99(4) of the Privacy Act 1993 applies, with any necessary modifications, to an agreement between the competent institutions of the parties under subsection (1)(d).
+- **(2)** In relation to New Zealand, section 99(4) of the Privacy Act 1993 applies, with any necessary modifications, to an agreement between the competent institutions of the parties under subsection (1)﻿(d).
 
 ## 19D: Actions by chief executive under mutual assistance provisions
 
-- **(1)** Where an Order in Council is made under section 19 in respect of an agreement which contains a provision of the kind referred to in section 19A(2)(a),—
+- **(1)** Where an Order in Council is made under section 19 in respect of an agreement which contains a provision of the kind referred to in section 19A(2)﻿(a),—
 
   - **(a)** any social security debt of the other country may, in accordance with and subject to the provision and to the extent that it has not been recovered in the other country, be recovered by the chief executive under section 86(1D) of the Social Security Act 1964 as if it were a debt due to the Crown; and
 
   - **(b)** any amount so recovered may, after the deduction of the costs of collection, be paid to the other country without any further appropriation than this paragraph.
 
-- **(2)** For the purposes of subsection (1)(a), a certificate signed by an authorised officer of the competent institution of the other country that the debt is of a kind described in subparagraphs (i) to (iv) of section 19B(1)(a) is, in the absence of proof to the contrary, sufficient evidence of the existence of the debt.
+- **(2)** For the purposes of subsection (1)﻿(a), a certificate signed by an authorised officer of the competent institution of the other country that the debt is of a kind described in subparagraphs (i) to (iv) of section 19B(1)﻿(a) is, in the absence of proof to the contrary, sufficient evidence of the existence of the debt.
 
-- **(3)** Where an Order in Council is made under section 19 in respect of an agreement which contains a provision of the kind referred to in section 19A(2)(b),—
+- **(3)** Where an Order in Council is made under section 19 in respect of an agreement which contains a provision of the kind referred to in section 19A(2)﻿(b),—
 
   - **(a)** the chief executive may supply any information in the department's possession about any person to, or receive information about any person from, the competent institution of the other country in accordance with, and subject to, the provision:
 
-  - **(b)** the chief executive may from time to time, in accordance with arrangements made in an agreement with the Commissioner of Inland Revenue, supply any information received from the competent institution of the other country to the Commissioner for either or both of the purposes referred to in section 19C(1)(c):
+  - **(b)** the chief executive may from time to time, in accordance with arrangements made in an agreement with the Commissioner of Inland Revenue, supply any information received from the competent institution of the other country to the Commissioner for either or both of the purposes referred to in section 19C(1)﻿(c):
 
   - **(c)** if any information received from the competent institution of the other country under the provision has produced a discrepancy and the chief executive proposes to take action against an individual as a result, the chief executive must give that individual written notice—
 
@@ -140,14 +140,14 @@ The principal Act is amended by inserting, after section 19, the following secti
 
     - **(ii)** stating that the individual has 5 working days from the receipt of the notice in which to show cause why that action should not be taken:
 
-  - **(d)** the chief executive may not take any adverse action against an individual to whom a notice has been sent until the expiry of the 5 working days referred to in paragraph (c)(ii):
+  - **(d)** the chief executive may not take any adverse action against an individual to whom a notice has been sent until the expiry of the 5 working days referred to in paragraph (c)﻿(ii):
 
   - **(e)** sections 100 to 102 and 104 to 106 of the Privacy Act 1993 apply in respect of the provision as if the provision were an authorised information matching programme and the department were the only specified agency involved in that programme.
 
-- **(4)** Nothing in paragraph (c) or paragraph (d) of subsection (3) prevents the chief executive from taking adverse action against an individual if compliance with the requirements of subsection (3)(c) would prejudice any investigation into the commission of an offence or the possible commission of an offence.
+- **(4)** Nothing in paragraph (c) or paragraph (d) of subsection (3) prevents the chief executive from taking adverse action against an individual if compliance with the requirements of subsection (3)﻿(c) would prejudice any investigation into the commission of an offence or the possible commission of an offence.
 
-- **(5)** Subsections (3) and (4) of section 103 of the Privacy Act 1993 apply to any notice to be given to any individual under subsection (3)(c).
+- **(5)** Subsections (3) and (4) of section 103 of the Privacy Act 1993 apply to any notice to be given to any individual under subsection (3)﻿(c).
 
-- **(6)** Where the chief executive fails to comply, in relation to any individual, with the provisions of subsection (3)(c), the failure is considered, for the purposes of Part VIII of the Privacy Act 1993, to constitute a failure to comply with the provisions of Part X of that Act.
+- **(6)** Where the chief executive fails to comply, in relation to any individual, with the provisions of subsection (3)﻿(c), the failure is considered, for the purposes of Part VIII of the Privacy Act 1993, to constitute a failure to comply with the provisions of Part X of that Act.
 
 - **(7)** In this section, expressions defined in section 97 of the Privacy Act 1993 have the meanings so defined, with any necessary modifications.

@@ -6,6 +6,6 @@ Section 19 of the principal Act is amended by inserting, after subsection (2), t
 
   - **(a)** whether the provision complies with the privacy principles set out in the Privacy Act 1993, having regard to the matters set out in paragraphs (a) to (f) of section 98 of that Act:
 
-  - **(b)** if the provision is of the kind referred to in section 19A(2)(b), the adequacy of the privacy protection given in the other country to information about any individual that may be supplied by New Zealand under the provision.
+  - **(b)** if the provision is of the kind referred to in section 19A(2)﻿(b), the adequacy of the privacy protection given in the other country to information about any individual that may be supplied by New Zealand under the provision.
 
 - **(2B)** Subsection (2A) does not apply to a provision that relates solely to the recovery of moneys paid under the agreement or Convention in excess of that to which the recipient was entitled under that agreement or Convention.

@@ -12,7 +12,7 @@ The Tax Administration Act 1994 is amended by inserting, after section 85A, the 
 
 - **(4)** For the purpose of this section, where the Commissioner has information relating to the person, the Commissioner may supply to an authorised officer—
 
-  - **(a)** any of the following information held by the Commissioner if that information is of a type specified in the agreement made under section 19C(1)(d) of the Social Welfare (Transitional Provisions) Act 1990:
+  - **(a)** any of the following information held by the Commissioner if that information is of a type specified in the agreement made under section 19C(1)﻿(d) of the Social Welfare (Transitional Provisions) Act 1990:
 
     - **(i)** the street address of the person; and
 
@@ -22,7 +22,7 @@ The Tax Administration Act 1994 is amended by inserting, after section 85A, the 
 
     - **(iv)** where the Commissioner knows the names and dates of birth of any dependent children of the person, those names and dates; and
 
-  - **(b)** any other information held by the Commissioner that is of a type specified in the agreement made under section 19C(1)(d) of the Social Welfare (Transitional Provisions) Act 1990.
+  - **(b)** any other information held by the Commissioner that is of a type specified in the agreement made under section 19C(1)﻿(d) of the Social Welfare (Transitional Provisions) Act 1990.
 
 - **(5)** Where the Commissioner has supplied information under subsection (4) to an authorised officer of the department for the time being responsible for the administration of the Social Security Act 1964, the department may supply that information to the competent institution of the government of the other country in accordance with the mutual assistance provision of the social security agreement.
 
@@ -38,7 +38,7 @@ The Tax Administration Act 1994 is amended by inserting, after section 85A, the 
 
   - **(a)** in respect of which an Order in Council has been made under section 19 of the Social Welfare (Transitional Provisions) Act 1990; and
 
-  - **(b)** that contains a mutual assistance provision of a kind referred to in section 19A(2)(b) of that Act.
+  - **(b)** that contains a mutual assistance provision of a kind referred to in section 19A(2)﻿(b) of that Act.
 
 ## 85C: Use and supply of information supplied for purposes of section 85B
 

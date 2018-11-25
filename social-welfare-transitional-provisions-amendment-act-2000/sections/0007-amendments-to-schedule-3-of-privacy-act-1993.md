@@ -6,5 +6,5 @@ Schedule 3 of the Privacy Act 1993 is amended—
 
 - **(b)** by adding the following item:
 
-| Social Welfare (Transitional Provisions) Act 1990 | section 19D(3)(b). |
+| Social Welfare (Transitional Provisions) Act 1990 | section 19D(3)﻿(b). |
 | --- | --- |

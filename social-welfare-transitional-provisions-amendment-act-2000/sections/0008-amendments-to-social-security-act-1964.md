@@ -6,7 +6,7 @@
 
     - **(a)** an applicant or beneficiary affected by a decision made by any person in the exercise of any power, function, or discretion conferred on the person by delegation under this Act, against which the applicant or beneficiary has a right of appeal under section 12J; or
 
-    - **(b)** an applicant, beneficiary, or other person in respect of whom a person makes any decision in the exercise of a power under section 19D(1)(a) of the Social Welfare (Transitional Provisions) Act 1990 conferred on the decision-making person by delegation under that Act, against which the applicant or beneficiary or other person has a right of appeal under section 12J.
+    - **(b)** an applicant, beneficiary, or other person in respect of whom a person makes any decision in the exercise of a power under section 19D(1)﻿(a) of the Social Welfare (Transitional Provisions) Act 1990 conferred on the decision-making person by delegation under that Act, against which the applicant or beneficiary or other person has a right of appeal under section 12J.
 
   - **(1A)** A person to whom this section applies may apply in writing for a review of the decision to the appropriate district review committee established under this section.
 
@@ -20,7 +20,7 @@
 
   - **(1A)** An applicant or beneficiary or other person may appeal to the Appeal Authority against a decision—
 
-    - **(a)** that was made in relation to that person by the chief executive under the power conferred by section 19D(1)(a) of the Social Welfare (Transitional Provisions) Act 1990; and
+    - **(a)** that was made in relation to that person by the chief executive under the power conferred by section 19D(1)﻿(a) of the Social Welfare (Transitional Provisions) Act 1990; and
 
     - **(b)** that has been confirmed or varied by a benefits review committee under section 10A or that was made by the chief executive other than pursuant to a delegation.
 
