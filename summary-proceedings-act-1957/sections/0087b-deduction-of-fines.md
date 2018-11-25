@@ -40,7 +40,7 @@
 
   - **(a)** 1 or more attachment orders or deduction notices made or given or issued under any of the following Acts:
 
-    - **(i)** the Social Security Act 1964:
+    - **(i)** the Social Security Act 2018:
 
     - **(ii)** the Family Proceedings Act 1980:
 
@@ -48,7 +48,7 @@
 
     - **(iv)** the Tax Administration Act 1994:
 
-  - **(b)** the recovery of payments under section 86 of the Social Security Act 1964.
+  - **(b)** the recovery of payments under regulations made under section 444 of the Social Security Act 2018.
 
 - **(6)** Every deduction notice is subject to section 87I.
 
@@ -63,3 +63,5 @@
 - Section 87B(2A): inserted, on 9 October 2006, by section 15(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 87B(3): replaced, on 13 February 2012, by section 11 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87B(4): amended, on 13 February 2012, by section 11 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87B(5)﻿(a)﻿(i): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 87B(5)﻿(b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

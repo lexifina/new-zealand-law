@@ -14,7 +14,7 @@
 
   - **(c)** the Registrar wishes to verify information supplied by the defendant in respect of that benefit, or obtain information relating to the defendant in respect of that benefit, or obtain and verify that information,—
 
-  the Registrar may require the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 (**the chief executive**) to provide the Registrar with the information specified in subsection (2) that is known to the chief executive.
+  the Registrar may require the chief executive of the department for the time being responsible for the administration of the Social Security Act 2018 (**the chief executive**) to provide the Registrar with the information specified in subsection (2) that is known to the chief executive.
 
 - **(2)** The information referred to in subsection (1) is—
 
@@ -22,7 +22,7 @@
 
   - **(b)** the amount of any attachment order or deduction notice that applies to the defendant and is made or given or issued under any of the following Acts:
 
-    - **(i)** the Social Security Act 1964:
+    - **(i)** the Social Security Act 2018:
 
     - **(ii)** the Family Proceedings Act 1980:
 
@@ -30,7 +30,7 @@
 
     - **(iv)** the Tax Administration Act 1994:
 
-  - **(c)** any amount that is being recovered from the defendant under section 86 of the Social Security Act 1964:
+  - **(c)** any amount that is being recovered from the defendant under regulations made under section 444 of the Social Security Act 2018:
 
   - **(d)** the composition of the defendant's family, including the number of family members who are dependent on the defendant:
 
@@ -57,11 +57,14 @@
 ## History
 
 - Section 87AA: inserted, on 1 November 1998, by section 21 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87AA(1): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 87AA(1): amended, on 13 February 2012, by section 20(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 87AA(1)﻿(a)﻿(i): amended, on 13 February 2012, by section 20(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(1)﻿(a)﻿(ia): replaced, on 13 February 2012, by section 20(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(1)﻿(a)﻿(ii): amended, on 13 February 2012, by section 20(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(2)﻿(b)﻿(i): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 87AA(2)﻿(c): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 87AA(2)﻿(e): inserted, on 9 October 2006, by section 13(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 87AA(2)﻿(e): amended, on 13 February 2012, by section 20(5) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(2)﻿(f): inserted, on 9 October 2006, by section 13(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).

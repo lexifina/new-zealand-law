@@ -24,9 +24,9 @@
 
 - **(5)** The items referred to in subsection (4) are—
 
-  - **(a)** a deduction notice or an attachment order under the Child Support Act 1991, the Family Proceedings Act 1980, the Social Security Act 1964, or the Tax Administration Act 1994:
+  - **(a)** a deduction notice or an attachment order under the Child Support Act 1991, the Family Proceedings Act 1980, the Social Security Act 2018, or the Tax Administration Act 1994:
 
-  - **(b)** a deduction for the recovery of payments under section 86 of the Social Security Act 1964.
+  - **(b)** a deduction for the recovery of payments under regulations made under section 444 of the Social Security Act 2018.
 
 - **(6)** If any question arises in any case as to the priority to be accorded to an attachment order made under this Act, each of the items specified in subsection (5) has priority over that attachment order.
 
@@ -44,3 +44,5 @@
 
 - Section 105: replaced, on 13 February 2012, by section 36 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 105(3): amended, on 14 November 2018, by section 86 of the Courts Matters Act 2018 (2018 No 50).
+- Section 105(5)﻿(a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 105(5)﻿(b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
