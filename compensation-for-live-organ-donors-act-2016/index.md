@@ -33,9 +33,11 @@
 - [Section 12: Qualifying donors may receive discretionary earnings compensation in limited circumstances](sections/0012-qualifying-donors-may-receive-discretionary-earnings-compensation-in-l.md)
 - [Section 13: Rate and payment of discretionary earnings compensation](sections/0013-rate-and-payment-of-discretionary-earnings-compensation.md)
 
-#### Subpart 2: Exemptions under Social Security Act 1964 for donors who are beneficiaries
+#### Subpart 2: Exemptions under Social Security Act 2018 for donors who are beneficiaries
 
-- [Section 14: Donors of qualifying organs exempt from certain obligations under Social Security Act 1964 while recuperating](sections/0014-donors-of-qualifying-organs-exempt-from-certain-obligations-under-soci.md)
+> Subpart 2 heading: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+
+- [Section 14: Donors of qualifying organs exempt from certain obligations under Social Security Act 2018 while recuperating](sections/0014-donors-of-qualifying-organs-exempt-from-certain-obligations-under-soci.md)
 - [Section 15: Appeal to medical board](sections/0015-appeal-to-medical-board.md)
 
 ### Part 3: Administration and other matters
