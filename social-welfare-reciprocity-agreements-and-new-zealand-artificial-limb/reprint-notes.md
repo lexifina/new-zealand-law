@@ -19,13 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Artificial Limb Service Act 2018 (2018 No 34): section 15
+
+Social Security Act 2018 (2018 No 32): section 456(1)
+
 Veterans’ Support Act 2014 (2014 No 56): section 278
 
-Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21): section 35
-
 Social Welfare (Transitional Provisions) Amendment Act 2013
-
-Social Welfare (Transitional Provisions) Amendment Act 2007
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
 
@@ -55,15 +55,13 @@ Social Security Amendment Act 1994 (1994 No 86): section 3(4)﻿(c)
 
 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993
 
-Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58)
-
 Social Security Amendment Act (No 3) 1993 (1993 No 57): section 10(2)﻿(d)
 
 Social Security Amendment Act (No 2) 1991 (1991 No 78): section 16(2)﻿(e)
 
 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1991 (1991 No 77)
 
-Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4)
+Social Welfare (Transitional Provisions) Amendment Act 1991
 
 Social Security Amendment Act 1991 (1991 No 1): sections 7(2)﻿(k), 24(3)﻿(b), 32(2)﻿(a)
 

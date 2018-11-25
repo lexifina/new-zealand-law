@@ -8,7 +8,7 @@
 
   **social security debt**,—
 
-  - **(a)** in relation to New Zealand, means an amount that is subject to recovery from any person under section 86(1) (chief executive's duty to recover debt referred to in section 85A) of the Social Security Act 1964; and
+  - **(a)** in relation to New Zealand, means an amount that is subject to recovery from any person under section 86(1) (chief executive's duty to recover debt referred to in section 85A) of the Social Security Act 1964; and
 
   - **(b)** in relation to any other country, means an amount that may be recovered from any person—
 

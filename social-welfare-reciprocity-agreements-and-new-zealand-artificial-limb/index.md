@@ -120,18 +120,18 @@
 
 ### Part 3: New Zealand Artificial Limb Service
 
-> Part 3 heading: amended, on 5 December 2013, by section 18 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+> Part 3: repealed, on 26 November 2018, by section 15 of the Artificial Limb Service Act 2018 (2018 No 34).
 
-- [Section 42: Interpretation](sections/0042-interpretation.md)
-- [Section 43: New Zealand Artificial Limb Service](sections/0043-new-zealand-artificial-limb-service.md)
-- [Section 44: Functions](sections/0044-functions.md)
+- [Section 42: Interpretation](sections/0042-interpretation.md) *(repealed)*
+- [Section 43: New Zealand Artificial Limb Service](sections/0043-new-zealand-artificial-limb-service.md) *(repealed)*
+- [Section 44: Functions](sections/0044-functions.md) *(repealed)*
 - [Section 45: Powers of Board](sections/0045-powers-of-board.md) *(repealed)*
-- [Section 46: Membership of Service](sections/0046-membership-of-service.md)
+- [Section 46: Membership of Service](sections/0046-membership-of-service.md) *(repealed)*
 - [Section 47: Board to comply with Government policy](sections/0047-board-to-comply-with-government-policy.md) *(repealed)*
-- [Section 48: Review of operation of Service](sections/0048-review-of-operation-of-service.md)
-- [Section 49: Further provisions applying to Service](sections/0049-further-provisions-applying-to-service.md)
+- [Section 48: Review of operation of Service](sections/0048-review-of-operation-of-service.md) *(repealed)*
+- [Section 49: Further provisions applying to Service](sections/0049-further-provisions-applying-to-service.md) *(repealed)*
 - [Section 50: Contracts of Board](sections/0050-contracts-of-board.md) *(repealed)*
-- [Section 51: Transitional provisions applying to Board](sections/0051-transitional-provisions-applying-to-board.md)
+- [Section 51: Transitional provisions applying to Board](sections/0051-transitional-provisions-applying-to-board.md) *(repealed)*
 
 ### Schedules
 
