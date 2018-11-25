@@ -12,7 +12,7 @@
 
   - **(d)** subject the Crown to any greater liabilities in respect of the acts or omissions of any independent contractor employed by the Crown than those to which the Crown would be subject in respect of the acts or omissions if the Crown were a private person; or
 
-  - **(e)** subject the Crown to any liability in respect of the acts or omissions of any medical practitioner, pharmaceutical chemist, midwife, obstetric nurse, dentist, or any other person while any such person is rendering any professional or other service or supplying any medicine, drug, appliance, or material in respect of any benefit provided in accordance with Part 2 of the Social Security Act 1964, unless the medical practitioner, pharmaceutical chemist, midwife, obstetric nurse, dentist, or other person is acting as a servant of the Crown at the time of the act or omission; or
+  - **(e)** subject the Crown to any liability in respect of the acts or omissions of any medical practitioner, pharmaceutical chemist, midwife, obstetric nurse, dentist, or any other person while any such person is rendering any professional or other service or supplying any medicine, drug, appliance, or material in respect of any benefit provided under the Social Security Act 2018, unless the medical practitioner, pharmaceutical chemist, midwife, obstetric nurse, dentist, or other person is acting as a servant of the Crown at the time of the act or omission; or
 
   - **(f)** subject the Crown, in its capacity as a highway authority, to any greater liability than that to which a local authority is subject in that capacity; or
 
@@ -45,8 +45,8 @@
 ## History
 
 - Section 35(2)﻿(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 35(2)﻿(e): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 35(2)﻿(e): amended, on 1 January 1978, pursuant to section 61(1)﻿(b) of the Nurses Act 1977 (1977 No 53).
-- Section 35(2)﻿(e): amended, on 1 April 1965, pursuant to section 135(1) of the Social Security Act 1964 (1964 No 136).
 - Section 35(2)﻿(i): repealed, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 35(2)﻿(j): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 35(2)﻿(j): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 9
 
@@ -87,8 +89,6 @@ Housing Corporation Act 1974 (1974 No 19): section 50(2), (3)﻿(a)
 Judicature Amendment Act 1972 (1972 No 130): sections 14(1), 18(3)
 
 Crown Proceedings Amendment Act 1969 (1969 No 74)
-
-Social Security Act 1964 (1964 No 136): section 135(1)
 
 Crown Proceedings Amendment Act 1962 (1962 No 120)
 
