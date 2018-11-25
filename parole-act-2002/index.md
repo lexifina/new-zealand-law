@@ -94,7 +94,7 @@
 - [Section 35: Residential restrictions only to be imposed if residence suitable and occupants consent](sections/0035-residential-restrictions-only-to-be-imposed-if-residence-suitable-and.md)
 - [Section 36: Chief executive may approve alternative residence pending determination of application for variation of residential restrictions](sections/0036-chief-executive-may-approve-alternative-residence-pending-determinatio.md)
 - [Section 37: Expiry and revocation of direction for home detention](sections/0037-expiry-and-revocation-of-direction-for-home-detention.md) *(repealed)*
-- [Section 38: Residential restrictions do not affect entitlements under Social Security Act 1964](sections/0038-residential-restrictions-do-not-affect-entitlements-under-social-secur.md)
+- [Section 38: Residential restrictions do not affect entitlements under Social Security Act 2018](sections/0038-residential-restrictions-do-not-affect-entitlements-under-social-secur.md)
 - [Section 39: When detention conditions suspended or cancelled](sections/0039-when-detention-conditions-suspended-or-cancelled.md) *(repealed)*
 - [Section 40: When home detention ends](sections/0040-when-home-detention-ends.md) *(repealed)*
 - [Section 40A: Applications for home detention during epidemic](sections/0040a-applications-for-home-detention-during-epidemic.md) *(repealed)*
