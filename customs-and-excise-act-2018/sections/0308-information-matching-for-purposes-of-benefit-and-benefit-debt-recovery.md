@@ -24,15 +24,17 @@
 
 - **(6)** In this section,—
 
-  **benefit** has the meaning given to that term in section 3(1) of the Social Security Act 1964, and includes—
+  **benefit** means any of the following:
 
-  - **(a)** a lump sum payable under section 61DB, 61DC, or 61DD of that Act:
+  - **(a)** a benefit as defined in Schedule 2 of the Social Security Act 2018:
 
-  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)﻿(d) of that Act:
+  - **(b)** a funeral grant lump sum payable under section 90 of that Act:
 
-  - **(c)** an allowance established by regulations made under section 303 of the Education Act 1989
+  - **(c)** any special assistance payable under a programme approved under section 100 or 101 of that Act:
 
-  **department** means the department for the time being responsible for the administration of the Social Security Act 1964
+  - **(d)** an allowance established by regulations made under section 303 of the Education Act 1989
+
+  **department** means the department for the time being responsible for the administration of the Social Security Act 2018
 
   **specified person**—
 
@@ -51,3 +53,8 @@
     - **(i)** apply for a visa or entry permission in the prescribed manner under section 103(1)﻿(b), (c), and (d) of that Act; or
 
     - **(ii)** complete documentation on departure from New Zealand under section 119(1)﻿(c) of that Act.
+
+## History
+
+- Section 308(6) *benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 308(6) *department*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

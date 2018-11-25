@@ -26,6 +26,8 @@ Maritime Powers Extension Act 2018 (2018 No 38):
 Part 1 subpart 1;
 Part 2 subpart 1
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Customs and Excise Act 2018 Commencement Order 2018
 
 Statutes Amendment Act 2018 (2018 No 27): section 42
