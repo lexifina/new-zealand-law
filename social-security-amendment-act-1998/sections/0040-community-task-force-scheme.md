@@ -4,7 +4,7 @@
 
 - **(2)** The following enactments are consequentially repealed:
 
-  - **(a)** Section 60J(3)(d) of the principal Act:
+  - **(a)** Section 60J(3)﻿(d) of the principal Act:
 
   - **(b)** Section 60J(5) of the principal Act:
 
