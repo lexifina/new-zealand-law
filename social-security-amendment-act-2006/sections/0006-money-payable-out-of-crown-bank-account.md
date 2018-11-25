@@ -4,7 +4,7 @@ Section 124(2) is repealed and the following subsections are substituted:
 
 - **(1C)** There must from time to time be paid out of the Crown Bank Account, without further appropriation than this subsection, all money necessary for granting special assistance under section 61CF.
 
-- **(2)** This subsection applies to a payment made to a person out of the Crown Bank Account by way of special assistance pursuant to subsection (1)(d) or subsection (1C) if—
+- **(2)** This subsection applies to a payment made to a person out of the Crown Bank Account by way of special assistance pursuant to subsection (1)﻿(d) or subsection (1C) if—
 
   - **(a)** either—
 
