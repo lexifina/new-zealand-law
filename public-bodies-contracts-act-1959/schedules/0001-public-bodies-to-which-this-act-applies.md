@@ -110,7 +110,7 @@
 | National Council of Adult Education |  | Adult Education Act 1963 (1963 No 16) |
 | National Water and Soil Conservation Authority |  | Water and Soil Conservation Act 1967 (1967 No 135) |
 | Natural Gas Corporation of New Zealand |  | Natural Gas Corporation Act 1967 (1967 No 41) |
-| New Zealand Artificial Limb Service |  | Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26) |
+| New Zealand Artificial Limb Service |  | Artificial Limb Service Act 2018 (2018 No 34) |
 | New Zealand Broadcasting Authority |  | Broadcasting Authority Act 1968 (1968 No 33) |
 | New Zealand Council for Educational Research |  | New Zealand Council for Educational Research Act 1972 (1972 No 35) |
 | New Zealand Film Commission |  | New Zealand Film Commission Act 1978 (1978 No 61) |
@@ -216,7 +216,7 @@
 
 > Schedule 1 Part 2 New Zealand Artificial Limb Board: inserted, on 1 April 1990, by section 50 of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
-> Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by section 14 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+> Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 26 November 2018, by section 16(2) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 > Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by section 28 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 

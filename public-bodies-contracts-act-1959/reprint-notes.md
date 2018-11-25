@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Artificial Limb Service Act 2018 (2018 No 34): section 16
+
 Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6): section 38
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45
