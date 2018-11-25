@@ -16,18 +16,18 @@
 | Housing Restructuring and Tenancy Matters Act 1992 |  | Section 68 |
 | Immigration Act 2009 |  | Sections 294, 295, 298, 299, and 300 |
 | Motor Vehicle Sales Act 2003 |  | Sections 120 to 123 |
-| Social Security Act 1964 |  | Sections 126A, 126AB, and 126AC |
+| Social Security Act 2018 |  | Clauses 13 to 15 of Schedule 6 |
 | Social Welfare (Transitional Provisions) Act 1990 |  | Section 19D(3)﻿(b) |
 | Student Loan Scheme Act 2011 |  | Section 208 |
 | Tax Administration Act 1994 |  | Sections 46A, 82, 85A, 85B, 85E, and 85H |
+
+> Schedule 3: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 
 > Schedule 3: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 
 > Schedule 3: amended, on 31 August 2017, by section 397(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 > Schedule 3: amended, on 31 August 2017, by section 397(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-
-> Schedule 3: amended, on 15 July 2013, by section 136 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 > Schedule 3: amended, on 2 April 2013, by section 76 of the Electronic Identity Verification Act 2012 (2012 No 123).
 

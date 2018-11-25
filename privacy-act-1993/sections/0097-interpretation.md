@@ -32,7 +32,7 @@ In this Part, unless the context otherwise requires,—
 
 **monetary payment** includes—
 
-- **(a)** a benefit within the meaning of section 3(1) of the Social Security Act 1964:
+- **(a)** a benefit as defined in Schedule 2 of the Social Security Act 2018:
 
 - **(b)** a lump sum payable under section 61DB or section 61DC or section 61DD of that Act:
 
@@ -62,7 +62,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(e)** the Ministry of Business, Innovation, and Employment:
 
-- **(f)** the department for the time being responsible for the administration of the Social Security Act 1964:
+- **(f)** the department for the time being responsible for the administration of the Social Security Act 2018:
 
 - **(fa)** the Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by section 3(1) of the Housing Corporation Act 1974:
 
@@ -84,7 +84,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(ia)** WorkSafe New Zealand:
 
-- **(j)** any tertiary institution, secondary school, or private training establishment (as those terms are defined in the Education Act 1989) to which section 226A or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the Social Security Act 1964:
+- **(j)** any tertiary institution, secondary school, or private training establishment (as those terms are defined in the Education Act 1989) to which section 226A or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the Social Security Act 2018:
 
 - **(k)** the Ministry of Education:
 
@@ -95,6 +95,7 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 97 *adverse action* paragraph (g): replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 97 *monetary payment* paragraph (a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 97 *monetary payment* paragraph (c): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 97 *monetary payment* paragraph (d): replaced, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97 *monetary payment* paragraph (d): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -108,6 +109,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (bd): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (c): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 97 *specified agency* paragraph (e): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97 *specified agency* paragraph (f): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 97 *specified agency* paragraph (fa): inserted, on 1 July 2006, by section 8(2) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 *specified agency* paragraph (ga): inserted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 97 *specified agency* paragraph (gb): replaced, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -116,6 +118,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (gd): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (ha): inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 97 *specified agency* paragraph (ia): inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97 *specified agency* paragraph (j): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 97 *specified agency* paragraph (k): inserted, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 97 *specified agency* paragraph (l): inserted, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 97 *specified agency* paragraph (l): amended, on 29 September 2018, by section 12(1) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

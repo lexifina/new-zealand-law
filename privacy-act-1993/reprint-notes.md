@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12(1)
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
