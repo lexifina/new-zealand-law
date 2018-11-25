@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 2(1): sections 5(2), 11, 12, 14(2), 17(3), 26(1), 27, 28, 29(1)–(4), 31, 34, 36(3), 37(1) and (2), 39, 43(1), and 44 brought into force, on 25 October 2016, by the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 Commencement Order 2016 (LI 2016/194).
+- Section 2(1): sections 5(2), 11, 12, 14(2), 17(3), 26(1), 27, 28, 29(1)–(4), 31, 34, 36(3), 37(1) and (2), 39, 43(1), and 44 brought into force, on 25 October 2016, by clause 2 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 Commencement Order 2016 (LI 2016/194).
