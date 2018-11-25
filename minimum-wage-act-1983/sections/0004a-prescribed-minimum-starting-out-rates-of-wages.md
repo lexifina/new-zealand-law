@@ -38,9 +38,9 @@
 
 - **(5)** For the purposes of subsection (1)﻿(c)﻿(i), a worker is to be treated as having been continuously paid a specified social security benefit—
 
-  - **(a)** whether or not the benefit has been reduced due to any sanction imposed under the Social Security Act 1964 or for any other reason:
+  - **(a)** whether or not the benefit has been reduced due to any sanction imposed under the Social Security Act 2018 or for any other reason:
 
-  - **(b)** during any period when the benefit was suspended under the Social Security Act 1964 for any reason.
+  - **(b)** during any period when the benefit was suspended under the Social Security Act 2018 for any reason.
 
 - **(6)** In this section,—
 
@@ -56,7 +56,7 @@
 
   **continuously paid 1 or more specified social security benefits**, in relation to a worker to whom an Order in Council made under subsection (1)﻿(c)﻿(i) applies, includes any time spent by the worker on 1 or more specified social security benefits before the worker reached the age defined in the order
 
-  **specified social security benefit** means any of the following benefits paid or payable under the Social Security Act 1964:
+  **specified social security benefit** means any of the following benefits paid or payable under the Social Security Act 1964 or the Social Security Act 2018:
 
   - **(a)** domestic purposes benefit:
 
@@ -85,6 +85,9 @@
 ## History
 
 - Section 4A: inserted, on 1 May 2013, by section 4 of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
+- Section 4A(5)﻿(a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 4A(5)﻿(b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 4A(6) *specified social security benefit*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 4A(6) *specified social security benefit* paragraph (da): inserted, on 15 July 2013, by section 129 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 4A(6) *specified social security benefit* paragraph (ea): inserted, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 4A(6) *specified social security benefit* paragraph (eb): inserted, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
