@@ -93,7 +93,7 @@
 - [Section 30O: Use of information obtained from electronic monitoring](sections/0030o-use-of-information-obtained-from-electronic-monitoring.md)
 - [Section 30P: Court may remand defendant in custody pending installation of electronic monitoring equipment, etc](sections/0030p-court-may-remand-defendant-in-custody-pending-installation-of-electron.md)
 - [Section 30Q: Defendant on bail with EM condition not in custody](sections/0030q-defendant-on-bail-with-em-condition-not-in-custody.md)
-- [Section 30R: Bail with EM condition does not affect entitlements under Social Security Act 1964](sections/0030r-bail-with-em-condition-does-not-affect-entitlements-under-social-secur.md)
+- [Section 30R: Bail with EM condition does not affect entitlements under Social Security Act 2018](sections/0030r-bail-with-em-condition-does-not-affect-entitlements-under-social-secur.md)
 - [Section 30S: Subsequent application for bail with EM condition](sections/0030s-subsequent-application-for-bail-with-em-condition.md)
 
 *Testing and monitoring of defendants on bail with drug or alcohol conditions*
