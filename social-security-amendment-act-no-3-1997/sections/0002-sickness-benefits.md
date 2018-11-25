@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 1 October 1998, by section 24(2)(c) Social Security Amendment Act 1998 (1998 No 19).
+- Subsection (1) was repealed, as from 1 October 1998, by section 24(2)﻿(c) Social Security Amendment Act 1998 (1998 No 19).
