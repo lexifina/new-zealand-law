@@ -6,4 +6,8 @@
 
 - **(3)** Every person who contravenes subclause (1) commits an offence.
 
-- **(4)** Every person who commits an offence against subclause (3) is liable on conviction to a fine not exceeding $100.
+- **(4)** Every person who commits an offence against subclause (3) is liable on conviction to a fine not exceeding $3,000.
+
+## History
+
+- Schedule 8 clause 11(4): amended, on 26 November 2018, by section 309(11) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

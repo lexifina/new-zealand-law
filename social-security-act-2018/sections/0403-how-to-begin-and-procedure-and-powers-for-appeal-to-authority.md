@@ -4,4 +4,8 @@ The authority’s procedure, and the authority’s powers to deal with (for exam
 
 - **(a)** as provided by this Act (and especially by sections 395 to 404 and Schedule 8) and regulations made under section 451; and
 
-- **(b)** for matters not provided for by this Act or those regulations, as the authority may determine.
+- **(b)** for matters not provided for by this Act or those regulations, or practice notes issued under clause 10D of Schedule 8, as the authority may determine.
+
+## History
+
+- Section 403(b): amended, on 26 November 2018, by section 307(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

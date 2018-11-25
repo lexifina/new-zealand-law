@@ -20,4 +20,4 @@
 
     - **(ii)** a qualifying person or a special case person (within the meaning of section 5 of the Residential Care and Disability Support Services Act 2018), and in respect of whom a funder is paying some or all of the cost of contracted care services under section 54, 55, 56, 57, or 58 of that Act.
 
-- **(2)** MSD must grant a special disability allowance at the rate specified in clause 3 in Part 9 of Schedule 4 to a person to whom this section applies for the purpose of assisting with expenses arising from the hospitalisation of the person’s spouse or partner.
+- **(2)** MSD must grant a special disability allowance at the rate specified in clause 3 in Part 9 of Schedule 4 to a person to whom this section applies for the purpose of assisting with expenses arising from the hospitalisation of the person’s spouse or partner.

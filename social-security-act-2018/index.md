@@ -787,7 +787,7 @@
 - [Section 397: Decision under specified social assistance enactments](sections/0397-decision-under-specified-social-assistance-enactments.md)
 - [Section 398: Decision under reciprocity agreements](sections/0398-decision-under-reciprocity-agreements.md)
 - [Section 399: Decision to recover excess amount](sections/0399-decision-to-recover-excess-amount.md)
-- [Section 400: Appeal must be begun within 3 months of notification or further allowed period](sections/0400-appeal-must-be-begun-within-3-months-of-notification-or-further-allowe.md)
+- [Section 400: Appeal must be begun within 60 working days of notification or further allowed period](sections/0400-appeal-must-be-begun-within-60-working-days-of-notification-or-further.md)
 
 *Appeal authority*
 

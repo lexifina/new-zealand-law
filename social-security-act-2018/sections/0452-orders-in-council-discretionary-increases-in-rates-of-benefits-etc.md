@@ -38,7 +38,7 @@
 
   - **(o)** Part 12 of Schedule 4 (rates of benefits payable to long-term hospital patients):
 
-  - **(p)** Parts 1 and 2 of Schedule 5 (asset and income limits that may be applied to certain assistance):
+  - **(p)** Schedule 5 (asset and income limits that may be applied to certain assistance):
 
   - **(q)** Schedule 2 (means assessment for long-term residential care) of the Residential Care and Disability Support Services Act 2018:
 

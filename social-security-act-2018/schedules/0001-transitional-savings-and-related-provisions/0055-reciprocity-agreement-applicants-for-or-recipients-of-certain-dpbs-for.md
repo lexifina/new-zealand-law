@@ -36,4 +36,4 @@
 
 ### Alteration, and annual CPI adjustment, of rates of saved former benefits
 
-- **(6)** Sections 452 and 453 authorise amendments and require adjustments to Parts 11 and 12 of Schedule 4.
+- **(6)** Sections 452 and 453 authorise amendments and require adjustments to Parts 10 and 11 of Schedule 4.

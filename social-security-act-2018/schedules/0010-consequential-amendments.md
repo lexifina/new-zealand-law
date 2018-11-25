@@ -70,7 +70,7 @@ In section 78B(1) and (2)﻿(a), replace Social Security Act 1964 with Social Se
 
 ### Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24)
 
-In section 5, definition of **care and support services**, paragraph (a)﻿(ii), after section 137 of the Social Security Act 1964, insert or section 28 of the Residential Care and Disability Support Services Act 2018.
+In section 5, definition of **care and support services**, paragraph (a)﻿(ii), after section 137 of the Social Security Act 1964, insert or sections 27 to 29 of the Residential Care and Disability Support Services Act 2018.
 
 ### Child Support Act 1991 (1991 No 142)
 

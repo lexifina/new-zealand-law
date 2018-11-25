@@ -195,7 +195,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | 80 |  | 311, 313, 314, 315 |
 | 80AA |  | 317, 318 |
 | 80A |  | 113 |
-| 80B |  | 6, Schedule 2 |
+| 80B |  | 315, 316, 440 |
 | 80BA |  | 6, 316, Schedule 2 |
 | 80BB |  | 440 |
 | 80BC |  | 440 |
@@ -428,7 +428,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | 3 |  | 1A |
 | 4 |  | 1B |
 | 5 |  | New |
-| 6, Schedule 2 |  | 3(1), (5), 10B(5), 11(8), 11G(1), 11H(1), 20A, 39A(1), 60H(1), 60RAB(1) and (4), 61D(1), 61E, 68A(8), 80B, 88A, 126A(1), 157 |
+| 6, Schedule 2 |  | 3(1), (5), 10B(5), 11(8), 11G(1), 11H(1), 20A, 39A(1), 60H(1), 60RAB(1) and (4), 61D(1), 61E, 68A(8), 88A, 126A(1), 157 |
 | 7 |  | 5 |
 | 8 |  | 63 |
 | 9 |  | New |
@@ -727,7 +727,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | 294 |  | 129 |
 | 295 |  | 128 |
 |  |  |  |
-| *Part 7 (administration)* |  |  |
+| *Part 6 (administration)* |  |  |
 | 296 |  | New |
 | 297 |  | 11D |
 | 298 |  | 12(1), (1A) |
@@ -747,8 +747,8 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | 312 |  | 80D |
 | 313 |  | 80(2), (3) |
 | 314 |  | 80(4) |
-| 315 |  | 80(5), (8), (10), (13), (14) |
-| 316 |  | 80BA(1), (2), (3), (4), (5) |
+| 315 |  | 80(5), (8), (10), (13), (14), 80B |
+| 316 |  | 80B, 80BA(1), (2), (3), (4), (5) |
 | 317 |  | 80AA(1), (4), (5), (6), 125G(1) |
 | 318 |  | 80AA(2), (3), 125G(1) |
 | 319 |  | 61FI |
@@ -823,7 +823,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | 388 |  | 84A |
 | 389 |  | 61C |
 |  |  |  |
-| *Part 8 (reviews and appeals)* |  |  |
+| *Part 7 (reviews and appeals)* |  |  |
 | 390 |  | New |
 | 391 |  | 10A(1), (1A) |
 | 392 |  | 10A(1B), 12K(11) |
@@ -851,7 +851,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | 414 |  | 10B(2) |
 | 415 |  | 10B(3) |
 |  |  |  |
-| *Part 9 (other provisions)* |  |  |
+| *Part 8 (other provisions)* |  |  |
 | 416 |  | New |
 | 417 |  | 84(1) |
 | 418 |  | 132 |
@@ -876,7 +876,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | 437 |  | 132A |
 | 438 |  | 11D, SR 2007/229 r 4 |
 | 439 |  | 68A(6), (7), (8) |
-| 440 |  | 80(5), (8), (10), (13), (14), 80BB, Schedule 28 |
+| 440 |  | 80(5), (8), (10), (13), (14), 80B, 80BB, Schedule 28 |
 | 441 |  | 132M |
 | 442 |  | 61CC(2), 82(3), (5), (6A), (6AA), (6AB), (6AC), (6F), (6G), 83, 132, SR 2007/229 r 5 |
 | 443 |  | 3(1), 61CB |

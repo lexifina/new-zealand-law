@@ -20,22 +20,26 @@
 
   - **(h)** a personal benefit excluding a benefit on behalf of a spouse or partner:
 
-  - **(i)** a family protection claim:
+  - **(i)** a maintenance claim:
 
-  - **(j)** refugee or protected person status:
+  - **(j)** a family protection claim:
 
-  - **(k)** hospitalisation:
+  - **(k)** not being ordinarily resident in New Zealand:
 
-  - **(l)** alcohol and drug treatment:
+  - **(l)** refugee or protected person status:
 
-  - **(m)** the issue of a warrant for a beneficiary’s arrest:
+  - **(m)** hospitalisation:
 
-  - **(n)** custody in prison or on remand:
+  - **(n)** alcohol and drug treatment:
 
-  - **(o)** absence from New Zealand:
+  - **(o)** the issue of a warrant for a beneficiary’s arrest:
 
-  - **(p)** an additional dependent child:
+  - **(p)** custody in prison or on remand:
 
-  - **(q)** voluntary unemployment or loss of employment through misconduct, etc:
+  - **(q)** absence from New Zealand:
 
-  - **(r)** a non-entitlement period, stand down, or 100% suspension of benefit.
+  - **(r)** an additional dependent child:
+
+  - **(s)** voluntary unemployment or loss of employment through misconduct, etc:
+
+  - **(t)** a non-entitlement period, stand down, or 100% suspension of benefit.
