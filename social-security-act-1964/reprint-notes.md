@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78): clause 3
+Residential Care and Disability Support Services Act 2018 (2018 No 33): section 77(1)
+
+Social Security Act 2018 (2018 No 32): section 455(1)
 
 Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19): clauses 4, 5, 7(1)
 
@@ -90,8 +92,6 @@ Social Security Amendment Act (No 2) 2012
 Social Security (Indexation—Budget Measures) Amendment Act 2012
 
 Social Security (Youth Support and Work Focus) Amendment Act 2012
-
-Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012
 
 Social Security Amendment Act 2012
 

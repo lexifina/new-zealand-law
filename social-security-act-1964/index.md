@@ -463,7 +463,7 @@
 - [Section 69D: Transition to work allowance](sections/0069d-transition-to-work-allowance.md) *(repealed)*
 - [Section 69E: Interpretation](sections/0069e-interpretation.md) *(repealed)*
 - [Section 69F: Financial means assessments](sections/0069f-financial-means-assessments.md) *(repealed)*
-- [Section 69FA: Financial means assessments for home-based disability support services](sections/0069fa-financial-means-assessments-for-home-based-disability-support-services.md)
+- [Section 69FA: Financial means assessments for home-based disability support services](sections/0069fa-financial-means-assessments-for-home-based-disability-support-services.md) *(repealed)*
 
 ### Part 1P: Administration: overseas pensions, other conditions of benefits, reviews, and payments, debts, and deductions
 
@@ -777,7 +777,7 @@
 - [Section 132AD: Regulations on use of disability allowance to fund specified expenses](sections/0132ad-regulations-on-use-of-disability-allowance-to-fund-specified-expenses.md)
 - [Section 132B: Regulations providing for assessment of financial means of people requiring disability services](sections/0132b-regulations-providing-for-assessment-of-financial-means-of-people-requ.md) *(repealed)*
 - [Section 132C: Regulations relating to overseas pensions](sections/0132c-regulations-relating-to-overseas-pensions.md)
-- [Section 132D: Regulations exempting income and assets from assessment of financial means of people requiring certain disability services](sections/0132d-regulations-exempting-income-and-assets-from-assessment-of-financial-m.md)
+- [Section 132D: Regulations exempting income and assets from assessment of financial means of people requiring certain disability services](sections/0132d-regulations-exempting-income-and-assets-from-assessment-of-financial-m.md) *(repealed)*
 - [Section 132E: Regulations relating to work capacity assessment](sections/0132e-regulations-relating-to-work-capacity-assessment.md) *(repealed)*
 - [Section 132F: Regulations providing for participation allowance](sections/0132f-regulations-providing-for-participation-allowance.md)
 - [Section 132G: Regulations providing for remittance or suspension of debt](sections/0132g-regulations-providing-for-remittance-or-suspension-of-debt.md)
@@ -793,51 +793,51 @@
 
 ### Part 4: Long-term residential care in hospital or rest home
 
-> Part 4: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+> Part 4: repealed, on 26 November 2018, by section 77(1) of the Residential Care and Disability Support Services Act 2018 (2018 No 33).
 
-> Heading: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+> Heading: repealed, on 26 November 2018, by section 77(1) of the Residential Care and Disability Support Services Act 2018 (2018 No 33).
 
-> Heading: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+> Heading: repealed, on 26 November 2018, by section 77(1) of the Residential Care and Disability Support Services Act 2018 (2018 No 33).
 
-> Heading: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+> Heading: repealed, on 26 November 2018, by section 77(1) of the Residential Care and Disability Support Services Act 2018 (2018 No 33).
 
-> Heading: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+> Heading: repealed, on 26 November 2018, by section 77(1) of the Residential Care and Disability Support Services Act 2018 (2018 No 33).
 
-- [Section 136AA: Purpose of this Part](sections/0136aa-purpose-of-this-part.md)
-- [Section 136AB: Overview of this Part](sections/0136ab-overview-of-this-part.md)
-- [Section 136: Interpretation](sections/0136-interpretation.md)
+- [Section 136AA: Purpose of this Part](sections/0136aa-purpose-of-this-part.md) *(repealed)*
+- [Section 136AB: Overview of this Part](sections/0136ab-overview-of-this-part.md) *(repealed)*
+- [Section 136: Interpretation](sections/0136-interpretation.md) *(repealed)*
 
 *Needs assessment*
 
-- [Section 137: Needs assessment](sections/0137-needs-assessment.md)
-- [Section 138: Effect of being assessed as requiring long-term residential care in hospital or rest home indefinitely](sections/0138-effect-of-being-assessed-as-requiring-long-term-residential-care-in-ho.md)
+- [Section 137: Needs assessment](sections/0137-needs-assessment.md) *(repealed)*
+- [Section 138: Effect of being assessed as requiring long-term residential care in hospital or rest home indefinitely](sections/0138-effect-of-being-assessed-as-requiring-long-term-residential-care-in-ho.md) *(repealed)*
 
 *Liability to pay*
 
-- [Section 139: Personal obligation to pay for care](sections/0139-personal-obligation-to-pay-for-care.md)
-- [Section 140: Funder's liability in respect of persons whose assets are above applicable asset threshold or who have not been means assessed](sections/0140-funder-s-liability-in-respect-of-persons-whose-assets-are-above-applic.md)
-- [Section 141: Funder's liability in respect of persons whose assets are equal to or below applicable asset threshold](sections/0141-funder-s-liability-in-respect-of-persons-whose-assets-are-equal-to-or.md)
-- [Section 142: Funder's liability in respect of exempt persons and elderly victims of crime](sections/0142-funder-s-liability-in-respect-of-exempt-persons-and-elderly-victims-of.md)
-- [Section 143: Residents assessed as requiring care aged 50 to 64 not required to pay out of assets](sections/0143-residents-assessed-as-requiring-care-aged-50-to-64-not-required-to-pay.md)
+- [Section 139: Personal obligation to pay for care](sections/0139-personal-obligation-to-pay-for-care.md) *(repealed)*
+- [Section 140: Funder's liability in respect of persons whose assets are above applicable asset threshold or who have not been means assessed](sections/0140-funder-s-liability-in-respect-of-persons-whose-assets-are-above-applic.md) *(repealed)*
+- [Section 141: Funder's liability in respect of persons whose assets are equal to or below applicable asset threshold](sections/0141-funder-s-liability-in-respect-of-persons-whose-assets-are-equal-to-or.md) *(repealed)*
+- [Section 142: Funder's liability in respect of exempt persons and elderly victims of crime](sections/0142-funder-s-liability-in-respect-of-exempt-persons-and-elderly-victims-of.md) *(repealed)*
+- [Section 143: Residents assessed as requiring care aged 50 to 64 not required to pay out of assets](sections/0143-residents-assessed-as-requiring-care-aged-50-to-64-not-required-to-pay.md) *(repealed)*
 
 *Means assessment*
 
-- [Section 144: Application for means assessment](sections/0144-application-for-means-assessment.md)
-- [Section 145: Date of means assessment](sections/0145-date-of-means-assessment.md)
-- [Section 146: Means assessment as to assets](sections/0146-means-assessment-as-to-assets.md)
-- [Section 147: Means assessment as to income](sections/0147-means-assessment-as-to-income.md)
-- [Section 147A: Deprivation of assets and income](sections/0147a-deprivation-of-assets-and-income.md)
-- [Section 148: Notice of means assessment (including reviews)](sections/0148-notice-of-means-assessment-including-reviews.md)
-- [Section 149: Obligation to advise change of circumstances and right to apply for review](sections/0149-obligation-to-advise-change-of-circumstances-and-right-to-apply-for-re.md)
-- [Section 150: Review of means assessment](sections/0150-review-of-means-assessment.md)
-- [Section 151: Conjugal status for purpose of means assessment](sections/0151-conjugal-status-for-purpose-of-means-assessment.md)
+- [Section 144: Application for means assessment](sections/0144-application-for-means-assessment.md) *(repealed)*
+- [Section 145: Date of means assessment](sections/0145-date-of-means-assessment.md) *(repealed)*
+- [Section 146: Means assessment as to assets](sections/0146-means-assessment-as-to-assets.md) *(repealed)*
+- [Section 147: Means assessment as to income](sections/0147-means-assessment-as-to-income.md) *(repealed)*
+- [Section 147A: Deprivation of assets and income](sections/0147a-deprivation-of-assets-and-income.md) *(repealed)*
+- [Section 148: Notice of means assessment (including reviews)](sections/0148-notice-of-means-assessment-including-reviews.md) *(repealed)*
+- [Section 149: Obligation to advise change of circumstances and right to apply for review](sections/0149-obligation-to-advise-change-of-circumstances-and-right-to-apply-for-re.md) *(repealed)*
+- [Section 150: Review of means assessment](sections/0150-review-of-means-assessment.md) *(repealed)*
+- [Section 151: Conjugal status for purpose of means assessment](sections/0151-conjugal-status-for-purpose-of-means-assessment.md) *(repealed)*
 
 *Miscellaneous*
 
-- [Section 152: Maximum contributions set by *Gazette* notice](sections/0152-maximum-contributions-set-by-gazette-notice.md)
-- [Section 153: Residential care loan scheme](sections/0153-residential-care-loan-scheme.md)
-- [Section 154: Clothing allowance](sections/0154-clothing-allowance.md)
-- [Section 155: Regulations relating to this Part](sections/0155-regulations-relating-to-this-part.md)
+- [Section 152: Maximum contributions set by *Gazette* notice](sections/0152-maximum-contributions-set-by-gazette-notice.md) *(repealed)*
+- [Section 153: Residential care loan scheme](sections/0153-residential-care-loan-scheme.md) *(repealed)*
+- [Section 154: Clothing allowance](sections/0154-clothing-allowance.md) *(repealed)*
+- [Section 155: Regulations relating to this Part](sections/0155-regulations-relating-to-this-part.md) *(repealed)*
 
 ### Part 5: Financial support for young people
 
@@ -927,9 +927,9 @@
 - [Schedule 24: Rates of national superannuation](schedules/0024-rates-of-national-superannuation.md) *(repealed)*
 - [Schedule 25: Rate of telephone-service-rental allowance](schedules/0025-rate-of-telephone-service-rental-allowance.md) *(repealed)*
 - [Schedule 26: Rates and component of youth payment and young parent payment, and criteria for incentive payments](schedules/0026-rates-and-component-of-youth-payment-and-young-parent-payment-and-crit.md)
-- [Schedule 27: Means assessment under Part 4](schedules/0027-means-assessment-under-part-4/index.md)
+- [Schedule 27: Means assessment under Part 4](schedules/0027-means-assessment-under-part-4.md) *(repealed)*
 - [Schedule 28: Period of benefit stand down](schedules/0028-period-of-benefit-stand-down.md)
 - [Schedule 29: Powers, functions, and discretions of the Director-General that may be delegated to the chief executive of the Department of Labour](schedules/0029-powers-functions-and-discretions-of-the-director-general-that-may-be-d.md) *(repealed)*
-- [Schedule 30: Method of calculating ability to make payments towards costs of home-based disability support services under section 69FA](schedules/0030-method-of-calculating-ability-to-make-payments-towards-costs-of-home-b/index.md)
+- [Schedule 30: Method of calculating ability to make payments towards costs of home-based disability support services under section 69FA](schedules/0030-method-of-calculating-ability-to-make-payments-towards-costs-of-home-b.md) *(repealed)*
 - [Schedule 31: Asset and income limits that may be applied to certain assistance](schedules/0031-asset-and-income-limits-that-may-be-applied-to-certain-assistance.md)
 - [Schedule 32: Validation, transitional, and savings provisions related to amendments to this Act](schedules/0032-validation-transitional-and-savings-provisions-related-to-amendments-t/index.md)

@@ -1,11 +1,7 @@
 # Section 132D: Regulations exempting income and assets from assessment of financial means of people requiring certain disability services
 
-Without limiting the general power to make regulations conferred by section 132, the Governor-General may from time to time, by Order in Council, make regulations—
-
-- **(a)** defining terms to be excluded as cash assets for the purpose of section 69FA; and
-
-- **(b)** specifying that certain amounts of cash assets or income are not to be included within the financial means assessment of a person under that section.
+*[repealed]*
 
 ## History
 
-- Section 132D: inserted, on 17 September 1997, by section 27 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 132D: repealed, on 26 November 2018, by section 77(1) of the Residential Care and Disability Support Services Act 2018 (2018 No 33).
