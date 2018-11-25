@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 17 September 1997, by section 6(4)(e) Social Security Amendment Act (No 4) 1997 (1997 No 65).
+- Subsection (1) was repealed, as from 17 September 1997, by section 6(4)﻿(e) Social Security Amendment Act (No 4) 1997 (1997 No 65).

@@ -4,7 +4,7 @@
 
 - **(2)** Any agreement the Director-General entered into with a person that—
 
-  - **(a)** Required that person to repay, as a loan, any amount of rest home subsidy that was paid in respect of that person under the rest home subsidy welfare programme approved by the Minister under section 124(1)(d) of the principal Act; and
+  - **(a)** Required that person to repay, as a loan, any amount of rest home subsidy that was paid in respect of that person under the rest home subsidy welfare programme approved by the Minister under section 124(1)﻿(d) of the principal Act; and
 
   - **(b)** Was in force immediately before the 1st day of July 1993—
 
