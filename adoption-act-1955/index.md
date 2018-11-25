@@ -54,6 +54,7 @@
 - [Section 28A: Rules](sections/0028a-rules.md)
 - [Section 29: Consequential amendments](sections/0029-consequential-amendments.md)
 - [Section 30: Repeals and savings](sections/0030-repeals-and-savings.md)
+- [Section 31: References to Child Welfare Officer to be read as references to social workers, etc](sections/0031-references-to-child-welfare-officer-to-be-read-as-references-to-social.md)
 
 ### Schedules
 

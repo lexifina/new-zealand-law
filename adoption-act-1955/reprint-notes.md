@@ -19,13 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
 
-Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
 Child Support Amendment Act 2013 (2013 No 12): section 35
 
