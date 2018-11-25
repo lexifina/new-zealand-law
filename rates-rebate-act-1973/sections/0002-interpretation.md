@@ -16,7 +16,7 @@
 
     - **(iv)** who is not a person in respect of whom payments were being made under section 363 of the Oranga Tamariki Act 1989; or
 
-  - **(b)** a relative of the ratepayer (other than a child to whom paragraph (a) applies or the spouse or partner of the ratepayer) by blood, marriage, by or through a civil union or de facto relationship, or by adoption who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable and who, at the commencement of that year, receives a social security benefit under the Social Security Act 1964
+  - **(b)** a relative of the ratepayer (other than a child to whom paragraph (a) applies or the spouse or partner of the ratepayer) by blood, marriage, by or through a civil union or de facto relationship, or by adoption who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable and who, at the commencement of that year, receives a social security benefit under the Social Security Act 2018
 
   **income**, in relation to any ratepayer and to any preceding tax year,—
 
@@ -32,7 +32,7 @@
 
     - **(ii)** any war widows' pensions or war disablement pension:
 
-    - **(iii)** any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) that the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 determines is analogous to a payment described in subparagraph (ii):
+    - **(iii)** any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) that the chief executive of the department for the time being responsible for the administration of the Social Security Act 2018 determines is analogous to a payment described in subparagraph (ii):
 
     - **(iv)** any money received as a grant to meet funeral expenses:
 
@@ -40,7 +40,7 @@
 
     - **(vi)** any family tax credit payable under the Income Tax Act 2007:
 
-    - **(vii)** any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the Social Security Act 1964 or a veteran's pension under Part 6 of the Veterans' Support Act 2014 or a veteran's pension under the Social Welfare (Transitional Provisions) Act 1990, being salary or wages earned in respect of a period before the date of commencement of that benefit or pension
+    - **(vii)** any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the Social Security Act 2018 or a veteran's pension under Part 6 of the Veterans' Support Act 2014 or a veteran's pension under the Social Welfare (Transitional Provisions) Act 1990, being salary or wages earned in respect of a period before the date of commencement of that benefit or pension
 
   **local authority** means a local authority within the meaning of the Local Government Act 2002
 
@@ -99,6 +99,7 @@
 - Section 2(1) *dependant* paragraph (a)﻿(i): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *dependant* paragraph (a)﻿(iii): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *dependant* paragraph (a)﻿(iv): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) *dependant* paragraph (b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *dependant* paragraph (b): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *dependant* paragraph (b): amended, on 1 July 2006, by section 5(3) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *dependant* paragraph (b): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
@@ -108,9 +109,11 @@
 - Section 2(1) *income* paragraph (c): replaced, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 2(1) *income* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *income* paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *income* paragraph (d)﻿(iii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *income* paragraph (d)﻿(iii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) *income* paragraph (d)﻿(vi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *income* paragraph (d)﻿(vi): amended (with effect from 1 April 2007), on 19 December 2007, by section 299 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 2(1) *income* paragraph (d)﻿(vii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *income* paragraph (d)﻿(vii): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section 2(1) *income* paragraph (d)﻿(vii): amended, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) *income* paragraph (d)﻿(vii): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
