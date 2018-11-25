@@ -2,7 +2,7 @@
 
 Nothing in this Act affects the appointment of any person as—
 
-- **(a)** a community representative on a Benefits Review Committee under section 10A(3)(a) of the Social Security Act 1964; or
+- **(a)** a community representative on a Benefits Review Committee under section 10A(3)﻿(a) of the Social Security Act 1964; or
 
 - **(b)** a member of a medical appeal board under section 53A of the Social Security Act 1964; or
 

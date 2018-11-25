@@ -26,7 +26,7 @@
 
   - **(b)** if a Benefits Review Committee had not been constituted for the review before the commencement of this Act, the Committee is to consist of—
 
-    - **(i)** 1 person referred to in section 10A(3)(a) of the Social Security Act 1964; and
+    - **(i)** 1 person referred to in section 10A(3)﻿(a) of the Social Security Act 1964; and
 
     - **(ii)** 2 officers of the responsible department who are appointed by the chief executive.
 
