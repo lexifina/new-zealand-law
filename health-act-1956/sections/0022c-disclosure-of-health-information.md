@@ -22,7 +22,7 @@
 
   - **(c)** a Social Worker or a Care and Protection Co-ordinator within the meaning of the Oranga Tamariki Act 1989, for the purposes of exercising or performing any of that person's powers, duties, or functions under that Act:
 
-  - **(d)** any employee of the department for the time being responsible for the administration of the Social Security Act 1964, for the purposes of administering section 75 of the Social Security Act 1964:
+  - **(d)** any employee of the department for the time being responsible for the administration of the Social Security Act 2018, for the purposes of administering sections 206 and 207 (factors affecting benefit: hospitalisation) of that Act:
 
   - **(e)** any member of the New Zealand Defence Force, for the purposes of administering the Armed Forces Discipline Act 1971 or the Defence Act 1990:
 
@@ -56,6 +56,7 @@
 - Section 22C(2)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 22C(2)﻿(b): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 22C(2)﻿(c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 22C(2)﻿(d): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 22C(2)﻿(d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 22C(2)﻿(f): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 22C(2)﻿(h): replaced, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
