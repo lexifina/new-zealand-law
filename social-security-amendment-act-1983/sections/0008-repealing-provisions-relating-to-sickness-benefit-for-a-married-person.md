@@ -21,4 +21,4 @@
 ## History
 
 - Subsection (2) was repealed, as from 1 October 1986, by section 18(2) Social Security Amendment Act 1986 (1986 No 39).
-- In subsections (4) and (5) the references to the Director General were substituted, as from 23 June 1987, for references to the Commission by section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- In subsections (4) and (5) the references to the Director General were substituted, as from 23 June 1987, for references to the Commission by section 2(3)﻿(b) Social Security Amendment Act 1987 (1987 No 106).
