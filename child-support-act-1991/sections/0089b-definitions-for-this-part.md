@@ -42,7 +42,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** for an exemption from any other child support payable under this Act or from domestic maintenance, $520
 
-**social security benefit** means any benefit within the meaning of the Social Security Act 1964.
+**social security benefit** means any benefit as defined in Schedule 2 of the Social Security Act 2018.
 
 ## History
 
@@ -50,3 +50,4 @@ In this Part, unless the context otherwise requires,—
 - Section 89B *hospital patient* paragraph (b): replaced, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 89B *income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 89B *income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 89B *social security benefit*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

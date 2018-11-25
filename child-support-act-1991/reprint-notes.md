@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 5
 
@@ -47,19 +49,13 @@ Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (201
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): sections 147–149
 
-Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 9
-
 Child Support Amendment Act (No 3) 2013
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
-Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 65(2)–(4), 86, 97, 114, 129
-
 Child Support Amendment Act 2013
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): section 239
-
-Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): section 27
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 

@@ -72,9 +72,9 @@
 
   - **(b)** in receipt of a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998; or
 
-  - **(c)** in receipt of payments under a government-assisted scheme which the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 considers to be analogous to a benefit payable under the Social Security Act 1964; or
+  - **(c)** in receipt of payments under a government-assisted scheme which the chief executive of the department for the time being responsible for the administration of the Social Security Act 2018 considers to be analogous to a benefit payable under the Social Security Act 2018; or
 
-  - **(d)** in receipt of a benefit (as defined in section 3 of the Social Security Act 1964) payable under that Act
+  - **(d)** in receipt of a main benefit under this Act (as that expression is defined in Schedule 2 of the Social Security Act 2018) and that is payable under the Social Security Act 2018
 
   **formula assessment** means an assessment made by the Commissioner in accordance with Parts 1 and 2
 
@@ -158,25 +158,19 @@
 
   **social security benefit** means—
 
-  - **(a)** sole parent support granted under section 20D of the Social Security Act 1964:
+  - **(a)** sole parent support under section 29 of the Social Security Act 2018:
 
-  - **(b)** an unsupported child's benefit granted under section 29 of the Social Security Act 1964:
+  - **(b)** an unsupported child’s benefit under section 46 of that Act:
 
-  - **(c)** where the person is a sole parent within the meaning of the Social Security Act 1964 and the application for the benefit was made after 24 July 1990,—
+  - **(c)** any of the following benefits under that Act, but only if granted to a sole parent (within the meaning of that Act):
 
-    - **(i)**
+    - **(i)** a supported living payment under section 34 on the ground of restricted work capacity or total blindness:
 
-    - **(ii)** a supported living payment granted under section 40B on the ground of sickness, injury, disability, or total blindness of that Act:
+    - **(ii)** jobseeker support (other than jobseeker support under section 25(3) or (4) of that Act):
 
-    - **(iii)** subject to subsection (1A), jobseeker support:
+    - **(iii)** young parent payment:
 
-    - **(iv)**
-
-    - **(v)** young parent payment:
-
-  - **(d)** where the person is a sole parent within the meaning of the Social Security Act 1964 and the application for the benefit was made on or after 1 August 1991, an emergency benefit granted under section 61 of that Act,—
-
-  and **social security beneficiary** means a person who is in receipt of one of those benefits
+  - **(d)** an emergency benefit under section 63 of that Act, but only if granted to a sole parent (within the meaning of that Act)
 
   **source deduction payment** means a PAYE income payment (as defined in section RD 3 of the Income Tax Act 2007)
 
@@ -200,7 +194,7 @@
 
   - **(b)** interest or a dividend that has a New Zealand source that is subject to the RWT rules (as defined in section YA 1 of the Income Tax Act 2007).
 
-- **(1A)** The reference to jobseeker support in paragraph (c)﻿(iii) of the definition of social security benefit in subsection (1) does not include jobseeker support granted under section 88C(2) or (3) of the Social Security Act 1964.
+- **(1A)**
 
 - **(2)** Unless otherwise specified, the application of any provision of this Act to a person, assessment, payment, or other matter shall be determined in respect of each day in a child support year, and any assessment or other calculation shall be made on the basis of the circumstances existing in relation to that day.
 
@@ -242,9 +236,10 @@
 - Section 2(1) *financial support* paragraph (b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *financial support* paragraph (c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *financially independent* paragraph (b): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
+- Section 2(1) *financially independent* paragraph (c): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 2(1) *financially independent* paragraph (d): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 2(1) *financially independent* paragraph (d): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *formula assessment*: amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *income amount order*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *income from employment*: inserted (with effect on 1 April 2001), on 7 November 2001, by section 3(1)﻿(b) of the Child Support Amendment Act 2001 (2001 No 90).
@@ -274,12 +269,7 @@
 - Section 2(1) *receiving carer*: replaced, on 25 February 2016, by section 4(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *relevant average weekly earnings amount*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *shared custody child*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 2(1) *social security benefit* paragraph (a): amended, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *social security benefit* paragraph (c)﻿(i): repealed, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *social security benefit* paragraph (c)﻿(ii): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *social security benefit* paragraph (c)﻿(iii): replaced, on 1 March 2016, by section 4(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 2(1) *social security benefit* paragraph (c)﻿(iv): repealed, on 15 July 2013, by section 114 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *social security benefit* paragraph (c)﻿(v): replaced, on 20 August 2012, by section 27(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 2(1) *social security benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *spousal maintenance*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *step-parent*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
@@ -289,7 +279,7 @@
 - Section 2(1) *withholding income*: added (with effect on 1 April 2001), on 7 November 2001, by section 3(1)﻿(b) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) *withholding income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *withholding income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1A): inserted, on 1 March 2016, by section 4(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 2(1A): repealed, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(3): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 2(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(3)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

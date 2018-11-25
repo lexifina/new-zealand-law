@@ -30,7 +30,7 @@
 
 - **(5)** If the person is in receipt of an unsupported child's benefit in respect of 1 or more children, but is not in receipt of any other social security benefit, subsection (2) applies only in relation to the child or children in respect of whom the unsupported child's benefit is paid.
 
-- **(5B)** A social security beneficiary is not required to apply for a formula assessment in relation to a parent of the child if the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 is satisfied that—
+- **(5B)** A social security beneficiary is not required to apply for a formula assessment in relation to a parent of the child if the chief executive of the department for the time being responsible for the administration of the Social Security Act 2018 is satisfied that—
 
   - **(a)** there is insufficient evidence available to establish who in law that parent is:
 
@@ -48,15 +48,15 @@
 
   - **(e)** the beneficiary cannot make an application for a formula assessment of child support in relation to that parent because of a compelling circumstance, other than a circumstance mentioned elsewhere in this subsection.
 
-- **(6)** Unless subsection (6B) applies, a social security beneficiary who does not comply with their obligations under this section, and who is described in section 70A(1)﻿(a) and (b) of the Social Security Act 1964, is liable to have their rate of benefit reduced under that section.
+- **(6)** Unless subsection (6B) applies, a social security beneficiary who does not comply with their obligations under this section, and who is described in section 192(1)﻿(a) and (b) of the Social Security Act 2018, is liable to have their rate of benefit reduced under that section.
 
-- **(6B)** A social security beneficiary who does not apply for a formula assessment of child support in relation to a parent of a qualifying child when required by this section, and who is described in section 70A(1)﻿(a) and (b) of the Social Security Act 1964, is not liable to have their rate of benefit reduced under that section if the chief executive of the department for the time being responsible for the administration of that Act is satisfied that the beneficiary is taking active steps to identify who in law that parent is.
+- **(6B)** A social security beneficiary who does not apply for a formula assessment of child support in relation to a parent of a qualifying child when required by this section, and who is described in section 192(1)﻿(a) and (b) of the Social Security Act 2018, is not liable to have their rate of benefit reduced under that section if the chief executive of the department for the time being responsible for the administration of that Act is satisfied that the beneficiary is taking active steps to identify who in law that parent is.
 
-- **(7)** In order to ensure the enforcement of section 70A of the Social Security Act 1964, the Commissioner may notify the chief executive of the department responsible for the administration of that Act if any social security beneficiary who is described in section 70A(1)﻿(a) and (b) of that Act fails to comply with his or her obligations under this section, or if his or her application for a formula assessment is not properly completed.
+- **(7)** In order to ensure the enforcement of section 192 of the Social Security Act 2018, the Commissioner may notify the chief executive of the department responsible for the administration of that Act if any social security beneficiary who is described in section 192(1)﻿(a) and (b) of that Act fails to comply with his or her obligations under this section, or if his or her application for a formula assessment is not properly completed.
 
 - **(8)** In this section,—
 
-  **sole parent** has the same meaning as in section 3 of the Social Security Act 1964
+  **sole parent** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
   **violence** has the same meaning as in section 3 of the Domestic Violence Act 1995.
 
@@ -67,7 +67,12 @@
 - Section 9(2): amended, on 2 June 2016, by section 220(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(3): replaced, on 2 June 2016, by section 220(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(5B): inserted, on 2 June 2016, by section 220(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(5B): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 9(6): replaced, on 2 June 2016, by section 220(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(6): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 9(6B): inserted, on 2 June 2016, by section 220(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(6B): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 9(7): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 9(7): amended, on 2 June 2016, by section 220(5) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(8): inserted, on 2 June 2016, by section 220(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(8) *sole parent*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

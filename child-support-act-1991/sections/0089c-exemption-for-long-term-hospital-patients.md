@@ -6,7 +6,7 @@
 
     - **(i)** income from investments; or
 
-    - **(ii)** a social security benefit payable to the person at the rate specified in Schedule 22 of the Social Security Act 1964; and
+    - **(ii)** a social security benefit payable to the person at the rate specified in Part 12 of Schedule 4 of the Social Security Act 2018 as payable to long-term hospital patients; and
 
   - **(b)** the person's income from investments (if any) during that whole period, or that part, did not or will not—
 
@@ -23,4 +23,5 @@
 ## History
 
 - Section 89C: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89C(1)﻿(a)﻿(ii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 89C(1A): inserted, on 1 April 2014, by section 18 of the Child Support Amendment Act 2013 (2013 No 12).

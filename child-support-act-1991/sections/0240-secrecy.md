@@ -26,7 +26,7 @@
 
   - **(c)**
 
-  - **(d)** the communication, to the General Manager of Veterans’ Affairs New Zealand or any member of the Defence Force authorised in that behalf, of information relating to the amount of financial support paid by the Commissioner pursuant to Part 9 of this Act to any person whose income is required to be determined for the purposes of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 or Part 6 of the Veterans’ Support Act 2014:
+  - **(d)** the communication, to the General Manager of Veterans’ Affairs New Zealand or any member of the Defence Force authorised in that behalf, of information relating to the amount of financial support paid by the Commissioner pursuant to Part 9 of this Act to any person whose income is required to be determined for the purposes of the Social Security Act 2018 or Part 6 of the Veterans’ Support Act 2014:
 
   - **(db)** the communication, to the Chief Executive of the Ministry of Justice or any officer of the Ministry of Justice authorised in that behalf, of information for the purpose of carrying into effect subpart 4 of Part 5A:
 
@@ -93,6 +93,7 @@
 - Section 240(2)﻿(ba): inserted, on 1 February 1999, by section 80 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 240(2)﻿(c): repealed, on 31 August 2017, by section 383(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 240(2)﻿(d): replaced, on 31 August 2017, by section 383(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 240(2)﻿(d): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 240(2)﻿(db): inserted, on 26 September 2006, by section 45(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(2)﻿(dc): inserted, on 26 September 2006, by section 45(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(2)﻿(dc): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
