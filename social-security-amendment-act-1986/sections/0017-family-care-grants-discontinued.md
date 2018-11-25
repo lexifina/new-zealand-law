@@ -10,7 +10,7 @@
 
   - **(d)** Section 21 of the Social Security Amendment Act (No 2) 1985:
 
-  - **(e)** This paragraph repealed s 124(1)(aa) of the principal Act.
+  - **(e)** This paragraph repealed s 124(1)﻿(aa) of the principal Act.
 
   - **(f)** Sections 10 and 12 of, and the Schedule to, the Social Security Amendment Act 1984.
 

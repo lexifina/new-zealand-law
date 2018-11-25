@@ -8,4 +8,4 @@
 
 ## History
 
-- Schedule 1 was repealed, as from 1 April 1989, by section 36(2)(a) Finance Act 1989 (1989 No 13).
+- Schedule 1 was repealed, as from 1 April 1989, by section 36(2)﻿(a) Finance Act 1989 (1989 No 13).
