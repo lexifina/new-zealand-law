@@ -4,17 +4,13 @@
 
 ### Section 3(1)
 
-Repeal paragraph (f)(xiv)(A) of the definition of *income* and substitute:
+Repeal paragraph (f)﻿(xiv)﻿(A) of the definition of *income* and substitute:
 
 - **(A)** under a contract of insurance on the life of the person's deceased spouse or partner; or
-
-.
 
 Repeal the definition of *married rate* and substitute:
 
 **married rate**, in relation to New Zealand superannuation, means the aggregate rate payable to a couple who are married, in a civil union, or in a de facto relationship, both of whom are entitled to receive New Zealand superannuation
-
-.
 
 Add to the definition of *partner* the words or de facto partner.
 
@@ -22,13 +18,9 @@ Repeal the definition of *single* and substitute:
 
 **single** means not married or in a civil union or a de facto relationship
 
-.
-
 Repeal paragraph (b) of the definition of *sole parent* and substitute:
 
 - **(b)** is not in a de facto relationship
-
-.
 
 Insert in the definition of *work-test married rate*, after the word union in both places where it appears, the words or in a de facto relationship.
 
@@ -56,19 +48,17 @@ Repeal subsections (7) and (8) and substitute:
 
 Repeal the definition of *husband* in subsection (1).
 
-Omit from subsection (3)(b) the words husband or wife or civil union partner and substitute the words spouse or partner.
+Omit from subsection (3)﻿(b) the words husband or wife or civil union partner and substitute the words spouse or partner.
 
 ### Section 27B
 
-Omit from subsection (1)(a) the words husband or civil union partner and substitute the words spouse or partner.
+Omit from subsection (1)﻿(a) the words husband or civil union partner and substitute the words spouse or partner.
 
-Repeal subsection (1)(b) and substitute:
+Repeal subsection (1)﻿(b) and substitute:
 
 - **(b)** a single woman who is the mother of 1 or more dependent children:
 
-.
-
-Repeal subsection (1)(e) and substitute:
+Repeal subsection (1)﻿(e) and substitute:
 
 - **(e)** a woman who is the mother of 1 or more dependent children and who has lost the regular support of her spouse or partner because he or she is subject to a sentence of imprisonment and is—
 
@@ -76,9 +66,7 @@ Repeal subsection (1)(e) and substitute:
 
   - **(ii)** subject to release conditions or detention conditions (as those terms are defined in section 4(1) of the Parole Act 2002) that prevent him or her undertaking employment:
 
-.
-
-Repeal subsection (2)(c) and substitute:
+Repeal subsection (2)﻿(c) and substitute:
 
 - **(c)** the applicant is not living together with his or her spouse or partner or with the other parent of the child, as the case may be.
 
@@ -94,21 +82,19 @@ Repeal the definition of *woman alone* in subsection (1) and substitute:
 
 **woman alone** means a woman who has never been married, in a civil union, or in a de facto relationship, or who has lost the support of her spouse or partner
 
-.
+Insert in subsection (3)﻿(b), after the word union, the words or in a de facto relationship.
 
-Insert in subsection (3)(b), after the word union, the words or in a de facto relationship.
+Insert in subsection (3)﻿(c), after the word union, the words or in a de facto relationship.
 
-Insert in subsection (3)(c), after the word union, the words or in a de facto relationship.
-
-Omit from subsection (3)(c) the words husband or civil union partner and substitute the words spouse or partner.
+Omit from subsection (3)﻿(c) the words husband or civil union partner and substitute the words spouse or partner.
 
 ### Section 27D
 
-Omit from subsection (1)(a) the words husband or civil union partner and substitute the words spouse or partner.
+Omit from subsection (1)﻿(a) the words husband or civil union partner and substitute the words spouse or partner.
 
-Omit from subsection (1)(b) the words husband or civil union partner and substitute the words spouse or partner.
+Omit from subsection (1)﻿(b) the words husband or civil union partner and substitute the words spouse or partner.
 
-Omit from subsection (2)(a) the words husband or civil union partner and substitute the words spouse or partner.
+Omit from subsection (2)﻿(a) the words husband or civil union partner and substitute the words spouse or partner.
 
 ### Section 27G(2)
 
@@ -122,7 +108,7 @@ Omit the words husband or wife or civil union partner and substitute the words s
 
 Insert, after the word union, the words or in a de facto relationship.
 
-### Section 54(2)(b)
+### Section 54(2)﻿(b)
 
 Insert, after the word union, the words or in a de facto relationship.
 
@@ -166,9 +152,9 @@ Repeal and substitute:
 
 ### Section 61EC
 
-Insert in subsections (2)(a), (3)(a), and (5), after the word union, the words or in a de facto relationship.
+Insert in subsections (2)﻿(a), (3)﻿(a), and (5), after the word union, the words or in a de facto relationship.
 
-### Section 69C(5)(a)
+### Section 69C(5)﻿(a)
 
 Insert, after the word union, the words or in a de facto relationship.
 
@@ -178,11 +164,11 @@ Insert, after the word union, in both places where it appears, the words or in a
 
 ### Section 74A
 
-Insert in subsection (2)(a), after the word union, the words or in a de facto relationship.
+Insert in subsection (2)﻿(a), after the word union, the words or in a de facto relationship.
 
-Insert in subsection (3)(a), after the word union, the words or a de facto relationship.
+Insert in subsection (3)﻿(a), after the word union, the words or a de facto relationship.
 
-Insert in subsection (3)(b), after the word union wherever it appears, the words or in a de facto relationship.
+Insert in subsection (3)﻿(b), after the word union wherever it appears, the words or in a de facto relationship.
 
 ### Section 75
 
@@ -192,23 +178,21 @@ Insert in subsection (5), after the word union in both places where it appears, 
 
 Insert in subsection (7), after the word union, the words or in a de facto relationship.
 
-### Section 80(5)(b)
+### Section 80(5)﻿(b)
 
 Repeal and substitute:
 
 - **(b)** the benefit is a domestic purposes benefit applied for by a person who has entered a refuge following the breakdown of the person's marriage, civil union, or de facto relationship; or
 
-.
-
 ### Section 83(1)
 
 Insert, after the word union, the words or in a de facto relationship.
 
-### Section 89(2)(b)
+### Section 89(2)﻿(b)
 
 Insert, after the word union, the words or in a de facto relationship.
 
-### Section 90(3)(b)
+### Section 90(3)﻿(b)
 
 Add the words or in a de facto relationship.
 

@@ -1,14 +1,14 @@
 # Schedule 1: Amendments to principal Act to come into force on 26 April 2005
 
-*Made under s 3*
+*Made under s3*
 
 ### Section 3(1)
 
 Omit from the definition of *child* the words an unmarried and substitute the words a single.
 
-Insert in paragraph (a)(i) and (ii) of the definition of *Government occupational pension*, after the word spouse, the words or partner.
+Insert in paragraph (a)﻿(i) and (ii) of the definition of *Government occupational pension*, after the word spouse, the words or partner.
 
-Insert in paragraph (f)(iii) and (xiv)(A) of the definition of *income*, after the word spouse, the words or partner.
+Insert in paragraph (f)﻿(iii) and (xiv)﻿(A) of the definition of *income*, after the word spouse, the words or partner.
 
 Insert in paragraph (a) of the definition of *Income Test 1*, after the word spouse, the words or partner.
 
@@ -28,13 +28,9 @@ Insert, in its appropriate alphabetical order, the following definition:
 
 **partner**, in the phrase spouse or partner and in related contexts, means a civil union partner
 
-.
-
 Insert, in its appropriate alphabetical order, the following definition:
 
 **single** means not married or in a civil union
-
-.
 
 Repeal the definition of *sole parent* and substitute:
 
@@ -48,11 +44,9 @@ Repeal the definition of *sole parent* and substitute:
 
 - **(b)** is not in a relationship in the nature of marriage
 
-.
-
 Omit from the definition of *work-test married rate* the words married person, in both places where they occur, and substitute in each case the words person who is married or in a civil union.
 
-Insert in paragraphs (a), (b)(i) and (ii), and (c)(i) and (ii) of the definition of *work-test married rate*, after the word spouse, the words or partner.
+Insert in paragraphs (a), (b)﻿(i) and (ii), and (c)﻿(i) and (ii) of the definition of *work-test married rate*, after the word spouse, the words or partner.
 
 Insert in paragraph (b) of the definition of *work-tested beneficiary*, after the word spouse, the words or partner.
 
@@ -70,8 +64,6 @@ Repeal the definition of *work-tested spouse*, and substitute:
 
 - **(d)** is the spouse or partner of a person who is receiving residential care disability services, is aged under 60 years, and is in receipt of an invalid's benefit under section 42(2) or an emergency benefit under regulations made under section 132B
 
-.
-
 ### New section 3(2A)
 
 Insert, after subsection (2):
@@ -80,7 +72,7 @@ Insert, after subsection (2):
 
 ### Section 3(3)
 
-Insert in paragraphs (b) and (d)(ii), after the word spouse in each place where it appears, the words or partner.
+Insert in paragraphs (b) and (d)﻿(ii), after the word spouse in each place where it appears, the words or partner.
 
 ### Section 3(5)
 
@@ -88,17 +80,17 @@ Insert, after the word spouse, in both places where it appears, the words or par
 
 ### Section 11A
 
-Insert in subsection (1)(c), after the word spouse, the words or partner.
+Insert in subsection (1)﻿(c), after the word spouse, the words or partner.
 
-Repeal subsection (2)(c) and substitute:
+Repeal subsection (2)﻿(c) and substitute:
 
 - **(c)** have had their financial circumstances, or the financial circumstances of their spouse or partner, assessed under this Act.
 
 ### Section 11C
 
-Insert in subsection (1)(c), after the word marital, the words or relationship.
+Insert in subsection (1)﻿(c), after the word marital, the words or relationship.
 
-Insert in subsection (2)(b), after the word spouse, the words or partner.
+Insert in subsection (2)﻿(b), after the word spouse, the words or partner.
 
 ### Section 21
 
@@ -114,23 +106,21 @@ Add:
 
   - **(c)** a reference in this section to a date of a marriage must be read as a reference to the date of a marriage or of entering into a civil union.
 
-### Section 27A(3)(b)
+### Section 27A(3)﻿(b)
 
 Insert, after the word wife, the words or civil union partner.
 
 ### Section 27B
 
-Add to subsection (1)(a) the words or civil union partner.
+Add to subsection (1)﻿(a) the words or civil union partner.
 
-Omit from subsection (1)(b) the words An unmarried woman and substitute the words a woman who is not married or in a civil union and
+Omit from subsection (1)﻿(b) the words An unmarried woman and substitute the words a woman who is not married or in a civil union and
 
-Repeal subsection (1)(c) and substitute:
+Repeal subsection (1)﻿(c) and substitute:
 
 - **(c)** a woman whose marriage or civil union has been dissolved, and who is the mother of 1 or more dependent children:
 
-.
-
-Repeal subsection (1)(e) and substitute:
+Repeal subsection (1)﻿(e) and substitute:
 
 - **(e)** a woman who is the mother of 1 or more dependent children and who has lost the regular support of her husband or civil union partner because he or she is subject to a sentence of imprisonment and is—
 
@@ -138,15 +128,11 @@ Repeal subsection (1)(e) and substitute:
 
   - **(ii)** subject to release conditions or detention conditions (as those terms are defined in section 4(1) of the Parole Act 2002) that prevent him or her undertaking employment:
 
-.
-
-Repeal subsection (2)(a)(i) and substitute:
+Repeal subsection (2)﻿(a)﻿(i) and substitute:
 
 - **(i)** is or has been legally married or in a civil union; or
 
-.
-
-Insert in subsection (2)(c), after the word wife, the words or his or her civil union partner.
+Insert in subsection (2)﻿(c), after the word wife, the words or his or her civil union partner.
 
 ### Section 27BA(5)
 
@@ -178,31 +164,27 @@ Omit the definition of relative in subsection (1) and substitute:
 
 - **(h)** a child of an uncle or aunt of person A, or of a person with whom an uncle or aunt of the person is in a marriage or civil union
 
-.
-
 Insert in the definition of *woman alone*, after the word married, the words or in a civil union.
 
 Add to the definition of *woman alone* in subsection (1) the words or civil union partner.
 
-Omit from subsection (3)(b) the words of the duration of her marriage or marriages and substitute the words during which she was married or in a civil union.
+Omit from subsection (3)﻿(b) the words of the duration of her marriage or marriages and substitute the words during which she was married or in a civil union.
 
-Omit from subsection (3)(c) the word married and substitute the words married or in a civil union.
+Omit from subsection (3)﻿(c) the word married and substitute the words married or in a civil union.
 
-Insert in subsection (3)(c), after the word husband, the words or civil union partner.
+Insert in subsection (3)﻿(c), after the word husband, the words or civil union partner.
 
 ### Section 27D
 
-Insert in subsection (1)(a), after the word husband, the words or civil union partner.
+Insert in subsection (1)﻿(a), after the word husband, the words or civil union partner.
 
-Insert in subsection (1)(b), after the word husband, the words or civil union partner.
+Insert in subsection (1)﻿(b), after the word husband, the words or civil union partner.
 
-Insert in subsection (2)(a), after the word husband, the words or civil union partner.
+Insert in subsection (2)﻿(a), after the word husband, the words or civil union partner.
 
-Repeal subsection (2)(d) and substitute:
+Repeal subsection (2)﻿(d) and substitute:
 
 - **(d)** in the case of a single mother, the applicant gave birth to her child—
-
-.
 
 ### Section 27G(2)
 
@@ -222,19 +204,19 @@ Insert in paragraph (b), after the word spouse in each place where it appears, t
 
 ### Section 42A
 
-Insert in subsections (1) and (2)(b), after the word spouse, the words or partner.
+Insert in subsections (1) and (2)﻿(b), after the word spouse, the words or partner.
 
 Insert in the heading, after the word spouse, the words or partner.
 
-### Section 54(2)(b)
+### Section 54(2)﻿(b)
 
 Insert, after the word married, the words or in a civil union.
 
 ### Section 54A
 
-Insert in subsection (1)(c), after the word spouse, the words or partner.
+Insert in subsection (1)﻿(c), after the word spouse, the words or partner.
 
-Omit from subsection (2)(a) the word unmarried and substitute the word single.
+Omit from subsection (2)﻿(a) the word unmarried and substitute the word single.
 
 ### Section 54D
 
@@ -268,13 +250,13 @@ Omit the words married person and substitute the words person who is married or 
 
 ### Section 60H
 
-Insert in subsection (2)(b), after the word spouse in both places where it appears, the words or partner.
+Insert in subsection (2)﻿(b), after the word spouse in both places where it appears, the words or partner.
 
 ### Section 61A
 
 Insert in the heading, after the word spouse, the words or partner.
 
-Insert in subsections (1)(a) and (2)(b), after the word spouse, the words or partner.
+Insert in subsections (1)﻿(a) and (2)﻿(b), after the word spouse, the words or partner.
 
 ### Section 61D
 
@@ -284,7 +266,7 @@ Insert in the definition of *non-assessable assets*, after the word spouse, the 
 
 Insert in the heading, after the word spouse, the words or partner.
 
-Insert in paragraphs (a), (d)(ii), and (e), after the word spouse, the words or partner.
+Insert in paragraphs (a), (d)﻿(ii), and (e), after the word spouse, the words or partner.
 
 ### Section 61DC
 
@@ -292,7 +274,7 @@ Insert in the heading, after the word spouse, the words or partner.
 
 ### Section 61DE
 
-Insert in subsection (1)(a), after the word spouse, the words or partner.
+Insert in subsection (1)﻿(a), after the word spouse, the words or partner.
 
 ### Section 61E
 
@@ -302,7 +284,7 @@ Omit from subsection (3) the words married joint tenants and substitute the word
 
 ### Section 61EA
 
-Insert in subsections (3) and (4)(d), after the word spouse, the words or partner.
+Insert in subsections (3) and (4)﻿(d), after the word spouse, the words or partner.
 
 ### Section 61EB
 
@@ -328,7 +310,7 @@ Repeal and substitute:
 
 ### Section 61EC
 
-Repeal subsection (2)(a) and substitute:
+Repeal subsection (2)﻿(a) and substitute:
 
 - **(a)** every $100 of cash assets over $5,400 held by—
 
@@ -336,17 +318,13 @@ Repeal subsection (2)(a) and substitute:
 
   - **(ii)** a single person who has a dependent child or children; and
 
-.
-
-Repeal subsection (3)(a) and substitute:
+Repeal subsection (3)﻿(a) and substitute:
 
 - **(a)** $16,200 in the case of—
 
   - **(i)** a person who is married or in a civil union; or
 
   - **(ii)** a single person who has a dependent child or children:
-
-.
 
 Insert in subsections (4), (4A), and (5), after the word spouse, the words or partner.
 
@@ -357,8 +335,6 @@ Omit from subsection (5) the words married person and substitute the words perso
 Repeal paragraph (a) and substitute:
 
 - **(a)** regard as single any applicant or beneficiary who is married or in a civil union but is living apart from his or her spouse or partner:
-
-.
 
 Insert in paragraph (b), after the word married, the words or in a civil union.
 
@@ -376,15 +352,15 @@ Omit the words wife or husband and substitute the words spouse or partner.
 
 ### Section 69C
 
-Insert in subsection (1)(c) and (d), after the word spouse wherever it appears, the words or partner.
+Insert in subsection (1)﻿(c) and (d), after the word spouse wherever it appears, the words or partner.
 
 Omit from subsection (3) the word wife and substitute the words spouse or partner.
 
-Omit from subsection (5)(a) the words married person and substitute the words person who is married or in a civil union (the recipient).
+Omit from subsection (5)﻿(a) the words married person and substitute the words person who is married or in a civil union (the recipient).
 
 Omit from subsection (5) the words that married person, in both places where they occur, and substitute in each case the words the recipient.
 
-Insert in subsection (5)(b) and (c), after the word spouse, the words or partner.
+Insert in subsection (5)﻿(b) and (c), after the word spouse, the words or partner.
 
 Omit from subsection (5) the words spouse's hospitalisation and substitute the words hospitalisation of the spouse or partner.
 
@@ -396,9 +372,9 @@ Insert in paragraphs (d), (e), (g), and (i) of the definition of *income*, after
 
 ### Section 69F
 
-Omit from subsection (1)(b)(ii) the word unmarried and substitute the word single.
+Omit from subsection (1)﻿(b)﻿(ii) the word unmarried and substitute the word single.
 
-Insert in subsections (2), (3), (5)(b) and (c), (6), and (8), after the word spouse in each place where it appears, the words or partner.
+Insert in subsections (2), (3), (5)﻿(b) and (c), (6), and (8), after the word spouse in each place where it appears, the words or partner.
 
 ### Section 69FA
 
@@ -416,47 +392,45 @@ Repeal subsection (4) and substitute:
 
   - **(b)** the income of a person who is married or in a civil union includes the income of his or her spouse or partner.
 
-Insert in subsections (5), (7)(b) and (c), (8), and (9), after the word spouse, the words or partner.
+Insert in subsections (5), (7)﻿(b) and (c), (8), and (9), after the word spouse, the words or partner.
 
 ### Section 69G
 
-Insert in subsections (1)(a), (2)(c) and (d), and (4)(b)(i), after the word spouse, the words or partner.
+Insert in subsections (1)﻿(a), (2)﻿(c) and (d), and (4)﻿(b)﻿(i), after the word spouse, the words or partner.
 
 ### Section 69H
 
-Insert in subsections (1)(b), (3)(b), and (4)(a), after the word spouse, the words or partner.
+Insert in subsections (1)﻿(b), (3)﻿(b), and (4)﻿(a), after the word spouse, the words or partner.
 
 ### Section 70
 
-Insert in subsection (1)(a), after the word spouse in both places where it appears, the words or partner.
+Insert in subsection (1)﻿(a), after the word spouse in both places where it appears, the words or partner.
 
 ### Section 71A
 
-Insert in subsection (1)(a) and (b), after the word spouse, the words or partner.
+Insert in subsection (1)﻿(a) and (b), after the word spouse, the words or partner.
 
 ### Section 72
 
 Insert in paragraph (c), after the word spouse in both places where it appears, the words or partner.
 
-### Section 74(1)(a)
+### Section 74(1)﻿(a)
 
 Omit the words wife or husband and substitute the words spouse or partner.
 
 ### Section 74A
 
-Repeal subsection (2)(a) and substitute:
+Repeal subsection (2)﻿(a) and substitute:
 
 - **(a)** the rate of benefit payable to the person is the appropriate rate for a single person (and not the rate for a person who is married or in a civil union); and
 
-.
+Insert in subsection (2)﻿(b), after the word spouse, the words or partner.
 
-Insert in subsection (2)(b), after the word spouse, the words or partner.
+Insert in subsection (3)﻿(a), after the words married to, the words , or in a civil union with,.
 
-Insert in subsection (3)(a), after the words married to, the words , or in a civil union with,.
+Omit from subsection (3)﻿(b) the words married person and substitute the words person who is married or in a civil union.
 
-Omit from subsection (3)(b) the words married person and substitute the words person who is married or in a civil union.
-
-Omit from subsection (3)(b) the words Married to a person and substitute the words married to, or in a civil union with, a person.
+Omit from subsection (3)﻿(b) the words Married to a person and substitute the words married to, or in a civil union with, a person.
 
 ### Section 75
 
@@ -480,19 +454,17 @@ Insert, after the word spouse in both places where it appears, the words or part
 
 ### Section 77
 
-Insert in subsections (3A) and (4)(a), after the word spouse, the words or partner.
+Insert in subsections (3A) and (4)﻿(a), after the word spouse, the words or partner.
 
 ### Section 79
 
 Insert in subsection (1), after the word spouse wherever it appears, the words or partner.
 
-### Section 80(5)(b)
+### Section 80(5)﻿(b)
 
 Repeal and substitute:
 
 - **(b)** the benefit is a domestic purposes benefit applied for by a person who has entered a refuge following the breakdown of the person's marriage or civil union, or relationship in the nature of marriage, or similar relationship; or
-
-.
 
 ### Section 80BD(4)
 
@@ -508,7 +480,7 @@ Insert in subsection (2), after the word spouse in both places where it appears,
 
 Insert, after the word spouse in both places where it appears, the words or partner.
 
-### Section 82(3)(b)(ii)
+### Section 82(3)﻿(b)﻿(ii)
 
 Omit the words wife or husband and substitute the words spouse or partner.
 
@@ -544,15 +516,15 @@ Omit from subsection (6) the words husband or wife and substitute the words spou
 
 Omit from subsection (7) the words husband or wife and substitute the words spouse or partner.
 
-### Section 89(2)(b)
+### Section 89(2)﻿(b)
 
 Insert, after the word married, the words or in a civil union.
 
 ### Section 90
 
-Insert in subsection (1)(c), after the word spouse, the words or partner.
+Insert in subsection (1)﻿(c), after the word spouse, the words or partner.
 
-Add to subsection (3)(b) the words or in a civil union.
+Add to subsection (3)﻿(b) the words or in a civil union.
 
 ### Section 97(2)
 
@@ -562,7 +534,7 @@ Insert, after the word spouse in both places where it appears, the words or part
 
 Insert in subsections (3) and (4), after the word spouse wherever it appears, the words or partner.
 
-### Section 105A(1)(b)
+### Section 105A(1)﻿(b)
 
 Insert, after the word spouse in both places where it appears, the words or partner.
 
@@ -572,23 +544,23 @@ Omit from the heading the words married rate of benefit and substitute the words
 
 Omit from subsection (1) the words married rate, in the first place where they occur, and substitute the words rate for a person who is married or in a civil union.
 
-Omit from subsection (1)(a) and (1)(b) the word married.
+Omit from subsection (1)﻿(a) and (1)﻿(b) the word married.
 
-Insert in subsection (1)(b), after the word spouse, the words or partner.
+Insert in subsection (1)﻿(b), after the word spouse, the words or partner.
 
-### Section 124(2)(b)
+### Section 124(2)﻿(b)
 
 Omit the words husband or wife and substitute the words spouse or partner.
 
-### Section 132A(1)(c)
+### Section 132A(1)﻿(c)
 
 Insert in subparagraphs (ii) and (iii), after the word spouse, the words or partner.
 
 ### Section 132AC
 
-Add to subsection (1)(a)(i) the words or partner.
+Add to subsection (1)﻿(a)﻿(i) the words or partner.
 
-Insert in subsection (1)(c), after. the word spouse, the words or partner.
+Insert in subsection (1)﻿(c), after. the word spouse, the words or partner.
 
 Insert in subsection (2), after the word spouse, the words or partner.
 
@@ -596,7 +568,7 @@ Insert in subsection (2), after the word spouse, the words or partner.
 
 Insert in subsection (1), after the word spouse, the words or partner.
 
-Insert in subsection (2)(c), after the word spouses, the words or partners.
+Insert in subsection (2)﻿(c), after the word spouses, the words or partners.
 
 ### Schedule 6
 
