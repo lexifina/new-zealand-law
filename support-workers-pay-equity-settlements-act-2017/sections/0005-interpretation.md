@@ -16,7 +16,7 @@ In this Act, unless the context otherwise requires,—
 
     - **(C)** supporting the person’s rehabilitation from an injury covered by the Accident Compensation Act 2001 and to achieve and sustain the person’s maximum level of participation in everyday life; and
 
-  - **(ii)** long-term residential care in a hospital or a rest home that is assessed as required under section 137 of the Social Security Act 1964; but
+  - **(ii)** long-term residential care in a hospital or a rest home that is assessed as required under section 137 of the Social Security Act 1964 or sections 27 to 29 of the Residential Care and Disability Support Services Act 2018; but
 
 - **(b)** does not include mental health services
 
@@ -117,3 +117,7 @@ In this Act, unless the context otherwise requires,—
 - **(a)** means the worker’s wage for an hour’s work in the worker’s substantive position; and
 
 - **(b)** does not include any other amounts paid, including an amount paid for working overtime, for working at night or on a weekend, or for acting in a position for which there is a higher hourly wage.
+
+## History
+
+- Section 5 *care and support services* paragraph (a)﻿(ii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
