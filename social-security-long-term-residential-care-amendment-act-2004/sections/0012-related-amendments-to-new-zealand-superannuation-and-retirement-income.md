@@ -12,11 +12,9 @@
 
   - **(5)** Subsection (3) does not apply to a resident assessed as requiring care (as defined in section 136 of the Social Security Act 1964) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142 of that Act.
 
-- **(4)** Section 20(1)(b) of the New Zealand Superannuation and Retirement Income Act 2001 is amended by repealing subparagraph (ii), and substituting the following subparagraph:
+- **(4)** Section 20(1)﻿(b) of the New Zealand Superannuation and Retirement Income Act 2001 is amended by repealing subparagraph (ii), and substituting the following subparagraph:
 
   - **(ii)** a resident assessed as requiring care (as defined in section 136 of the Social Security Act 1964) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142 of that Act; and
-
-  .
 
 ## History
 

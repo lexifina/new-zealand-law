@@ -182,11 +182,11 @@ In this Part, **date of means assessment** means,—
 
 - **(a)** in the case of a first means assessment conducted under this Part, the date on which the application for the means assessment is received:
 
-- **(b)** in the case of a review of a means assessment for which the person has applied under section 150(1)(a), the date on which the application for the review is received:
+- **(b)** in the case of a review of a means assessment for which the person has applied under section 150(1)﻿(a), the date on which the application for the review is received:
 
-- **(c)** in the case of a review under section 150(1)(b), the date of means assessment that applied to the earlier, apparently mistaken, means assessment:
+- **(c)** in the case of a review under section 150(1)﻿(b), the date of means assessment that applied to the earlier, apparently mistaken, means assessment:
 
-- **(d)** in the case of a review under section 150(1)(c), the date, determined by the chief executive, on which the person's circumstances changed:
+- **(d)** in the case of a review under section 150(1)﻿(c), the date, determined by the chief executive, on which the person's circumstances changed:
 
 - **(e)** in the case of a review under section 150(2), the date on which the chief executive initiated the review.
 
@@ -240,7 +240,7 @@ In this Part, **date of means assessment** means,—
 
 - **(3)** Every funder is obliged to take all practicable steps to ensure that every resident assessed as requiring care—
 
-  - **(a)** is advised of the right, under section 150(1)(a), to apply for a review of the person's means assessment; and
+  - **(a)** is advised of the right, under section 150(1)﻿(a), to apply for a review of the person's means assessment; and
 
   - **(b)** is notified whenever a change is made to the tests used in means assessments (such as an increase to applicable asset thresholds, or a change to the personal allowance) that might mean that, if the person's means assessment were reviewed, the result would be different from the result of the person's latest means assessment.
 
@@ -262,7 +262,7 @@ In this Part, **date of means assessment** means,—
 
 - **(2)** In the case only of a person who has been means assessed and been found to have assets above the applicable threshold, the chief executive may review the person's means assessment at any time if the chief executive considers that the person's assets have fallen, or are about to fall, to a level where they are equal to or less than the applicable asset threshold.
 
-- **(3)** Nothing in subsection (2) obliges the chief executive to conduct a review of a means assessment following a change in the tests used in means assessments (such as an increase to applicable asset thresholds or a change to the personal allowance) unless the person to whom the means assessment relates applies for a review under subsection (1)(a).
+- **(3)** Nothing in subsection (2) obliges the chief executive to conduct a review of a means assessment following a change in the tests used in means assessments (such as an increase to applicable asset thresholds or a change to the personal allowance) unless the person to whom the means assessment relates applies for a review under subsection (1)﻿(a).
 
 - **(4)** A review must assess the assets and, if necessary, the income of the person as at the date of means assessment.
 
@@ -348,11 +348,11 @@ A person who has been means assessed as to assets may apply for a loan under the
 
 ## History
 
-- eligible person: paragraph (a)(ii) in the new section 136 was amended, as from 1 July 2005, by section 7Social Security Amendment Act 2005 (2005 No 21) by substituting the word single for the word unmarried.
+- eligible person: paragraph (a)﻿(ii) in the new section 136 was amended, as from 1 July 2005, by section 7Social Security Amendment Act 2005 (2005 No 21) by substituting the word single for the word unmarried.
 - Subsection (1) of the new section 143 was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by substituting the word single for the word unmarried.
-- Subsections (1), and (2)(b) and (c) of the new section 149 were amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Subsection (1)(c) of the new section 150 was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsections (1), and (2)﻿(b) and (c) of the new section 149 were amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsection (1)﻿(c) of the new section 150 was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
 - Subsections (1) and (2) of the new section 151 were amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by substituting the word single for the word unmarried.
 - Subsection (2) of the new section 151 was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Subsection (2)(b) of the new section 151 was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or civil union.
-- Subsection (1)(a) of the new section 155 was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsection (2)﻿(b) of the new section 151 was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or civil union.
+- Subsection (1)﻿(a) of the new section 155 was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.

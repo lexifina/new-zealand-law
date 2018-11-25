@@ -10,13 +10,11 @@ Insert, in the appropriate alphabetical order:
 
 **rest home** means a rest home as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001.
 
-.
-
 Repeal the definition of *residential care disability services*.
 
-Omit the words residential care disability services from paragraph (b)(ii) of the definition of *work-test married rate* and substitute the words long-term residential care in a hospital or rest home.
+Omit the words residential care disability services from paragraph (b)﻿(ii) of the definition of *work-test married rate* and substitute the words long-term residential care in a hospital or rest home.
 
-Repeal paragraph (c)(ii) of the definition of *work-test married rate* and substitute:
+Repeal paragraph (c)﻿(ii) of the definition of *work-test married rate* and substitute:
 
 - **(ii)** includes an emergency benefit paid to the spouse or partner of a resident assessed as requiring care (as defined in section 136) under regulations made under section 155.
 
@@ -24,7 +22,7 @@ Omit the words residential care disability services from paragraph (d) of the de
 
 Omit the expression section 132B from paragraph (d) of the definition of *work-tested spouse or partner* and substitute the expression section 155.
 
-> work-test married rate: paragraph (c)(ii) was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+> work-test married rate: paragraph (c)﻿(ii) was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
 
 > work-tested spouse: both items relating to this definition were amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
 
@@ -44,9 +42,7 @@ Repeal paragraph (d) and substitute:
 
 - **(d)** conducting or reviewing a means assessment under Part 4 (relating to payment for contracted care services as defined in section 136), or determining whether any such means assessment is correct; or
 
-.
-
-### Section 11A(1)(c)
+### Section 11A(1)﻿(c)
 
 Omit the words a financial means assessment has been made and substitute the words a means assessment under Part 4 has been conducted.
 
@@ -68,7 +64,7 @@ Omit from paragraph (b) the words (being a spouse or partner who is not receivin
 
 > The second item relating to section 42(2) was amended, as from 1 July 2005, by section 7 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places it appears.
 
-### Section 61A(1)(b)
+### Section 61A(1)﻿(b)
 
 Omit the expression section 132B and substitute the expression section 155.
 
@@ -97,8 +93,6 @@ Repeal paragraph (e) and substitute:
 - **(e)** a more favourable means assessment under section 69FA than he or she would otherwise have been entitled to; or
 
 - **(f)** a more favourable means assessment under Part 4 than he or she would otherwise have been entitled to—
-
-.
 
 ### Section 132B
 

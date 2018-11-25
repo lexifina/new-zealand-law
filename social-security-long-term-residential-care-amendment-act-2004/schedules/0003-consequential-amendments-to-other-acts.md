@@ -4,7 +4,7 @@
 
 ### Disabled Persons Community Welfare Act 1975 (1975 No 122)
 
-Omit section 25A(1)(c) and substitute:
+Omit section 25A(1)﻿(c) and substitute:
 
 - **(c)** is not a resident assessed as requiring care, as that term is defined in section 136 of the Social Security Act 1964.
 
