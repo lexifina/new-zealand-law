@@ -22,6 +22,6 @@
 
   - **(b)** omitting the words community wage, and substituting the words unemployment benefit.
 
-- **(5)** Section 99(4)(b) of the principal Act is amended by omitting the words employees organisation (as defined in section 91(2)), and substituting the word union.
+- **(5)** Section 99(4)﻿(b) of the principal Act is amended by omitting the words employees organisation (as defined in section 91(2)), and substituting the word union.
 
 - **(6)** The heading to section 99 of the principal Act is amended by omitting the words *Community wage*, and substituting the words *Unemployment benefit*.

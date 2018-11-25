@@ -4,11 +4,11 @@
 
 - **(2)** Section 80 of the principal Act is amended by—
 
-  - **(a)** omitting from subsection (5)(a) the words a community wage, and substituting the words an unemployment benefit:
+  - **(a)** omitting from subsection (5)﻿(a) the words a community wage, and substituting the words an unemployment benefit:
 
   - **(b)** repealing subsections (6) and (7):
 
-  - **(c)** inserting in subsection (8)(b), after the words was cancelled, the words or suspended.
+  - **(c)** inserting in subsection (8)﻿(b), after the words was cancelled, the words or suspended.
 
 - **(3)** Section 80C(1) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
 

@@ -40,7 +40,7 @@ The sanctions in section 117 may be imposed on a person who is required to compl
 
   - **(c)** for a third failure (being a failure that occurs after the person has recomplied following a second failure), cancellation of the benefit.
 
-- **(2)** A person whose benefit is cancelled under subsection (1)(c)—
+- **(2)** A person whose benefit is cancelled under subsection (1)﻿(c)—
 
   - **(a)** is not entitled to receive any benefit for 13 weeks from the date of cancellation; and
 

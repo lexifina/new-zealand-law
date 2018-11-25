@@ -8,7 +8,7 @@
 
   - **(3)** Despite section 91, the chief executive may, during the period between the end of 1 academic year and the start of the next, grant an unemployment benefit under section 89 to a full-time student who is aged 16 or 17 if the chief executive is satisfied that—
 
-    - **(a)** section 60FA(1)(b) applies to the student; or
+    - **(a)** section 60FA(1)﻿(b) applies to the student; or
 
     - **(b)** the student is married.
 

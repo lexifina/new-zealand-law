@@ -22,7 +22,7 @@ The principal Act is amended by repealing sections 123B and 123C, and substituti
 
   - **(b)** if the person wishes to again become entitled to a benefit, the person must apply for the benefit and establish his or her eligibility for it.
 
-- **(3)** Despite subsection (2)(b), if the person applies for a benefit, the chief executive must grant the person a benefit during the person's satisfactory participation in the approved activity or activities.
+- **(3)** Despite subsection (2)﻿(b), if the person applies for a benefit, the chief executive must grant the person a benefit during the person's satisfactory participation in the approved activity or activities.
 
 - **(4)** ) Payment of a benefit granted under subsection (3) is subject to the condition that the person is liable to repay the whole of any amount paid during the non-entitlement period if he or she fails to complete a continuous period of 6 weeks of satisfactory participation in an approved activity or activities, or fails to continue satisfactory participation until the end of the non-entitlement period (whichever is earlier).
 

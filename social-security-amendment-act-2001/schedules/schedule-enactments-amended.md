@@ -4,13 +4,11 @@
 
 ### Child Support Act 1991 (1991 No 142)
 
-Omit paragraph (c)(iii) of the definition of *social security benefit* in section 2(1) and substitute:
+Omit paragraph (c)﻿(iii) of the definition of *social security benefit* in section 2(1) and substitute:
 
 - **(iii)** an unemployment benefit:
 
 - **(iv)** a sickness benefit:
-
-.
 
 Omit from section 30(3) the words community wage, and substitute the words unemployment benefit.
 
@@ -18,9 +16,7 @@ Repeal the definition of *gross married rate of community wage* in section 30(5)
 
 Insert in section 30(5), in its appropriate alphabetical order:
 
-**gross married rate of unemployment benefit**, in relation to any child support year, means the rate specified in clause (1)(h) of the Ninth Schedule of the Social Security Act 1964 and before any diminution based on income, in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with section NC 6(1D) of the Income Tax Act 1994)
-
-.
+**gross married rate of unemployment benefit**, in relation to any child support year, means the rate specified in clause (1)﻿(h) of the Ninth Schedule of the Social Security Act 1964 and before any diminution based on income, in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with section NC 6(1D) of the Income Tax Act 1994)
 
 ### Education Act 1989 (1989 No 80)
 
@@ -43,8 +39,6 @@ Insert in regulation 4(2), after paragraph (c):
 
 - **(cb)** the person is engaged in full-time study of a kind approved by the chief executive; or
 
-.
-
-Omit from regulation 6(2)(a) the words organised activity and substitute the words job seeker development activity.
+Omit from regulation 6(2)﻿(a) the words organised activity and substitute the words job seeker development activity.
 
 Revoke regulation 7.

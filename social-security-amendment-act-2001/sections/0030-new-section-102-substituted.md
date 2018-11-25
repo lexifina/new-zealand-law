@@ -28,9 +28,9 @@ The principal Act is amended by repealing section 102, and substituting the foll
 
     - **(iii)** to undertake and complete any other activities set out in the agreement.
 
-- **(3)** The failure by a beneficiary to undertake or complete a recognised community activity, as set out in his or her job seeker agreement, is not a failure to comply with a work test obligation for the purpose of section 115(1)(a).
+- **(3)** The failure by a beneficiary to undertake or complete a recognised community activity, as set out in his or her job seeker agreement, is not a failure to comply with a work test obligation for the purpose of section 115(1)﻿(a).
 
-- **(4)** The employment referred to in subsection (2)(a) is,—
+- **(4)** The employment referred to in subsection (2)﻿(a) is,—
 
   - **(a)** for a part-time work-tested beneficiary, part-time work:
 

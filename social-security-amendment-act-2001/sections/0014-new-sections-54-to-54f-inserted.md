@@ -26,7 +26,7 @@ The principal Act is amended by inserting, after the heading Sickness Benefits (
 
 - **(5)** Nothing in subsection (4) affects the entitlement of a person to receive a sickness benefit if, during a temporary period, the person has income sufficient to fully abate the benefit but otherwise fulfils the conditions of entitlement to the benefit.
 
-- **(6)** For the purposes of subsection (1)(b), any payment made by a person to any other person who acts as his or her substitute during a period of sickness or injury may be treated as a loss of earnings by the first-mentioned person.
+- **(6)** For the purposes of subsection (1)﻿(b), any payment made by a person to any other person who acts as his or her substitute during a period of sickness or injury may be treated as a loss of earnings by the first-mentioned person.
 
 ## 54A: Sickness benefit: grounds of hardship
 
