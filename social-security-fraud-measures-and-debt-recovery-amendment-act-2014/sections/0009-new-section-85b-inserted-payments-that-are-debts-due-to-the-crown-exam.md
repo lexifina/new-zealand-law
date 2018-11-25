@@ -8,9 +8,9 @@ After section 85A, insert:
 
 - **(2)** Debts referred to in section 85A(b) (conditional or provisional benefit that person is liable to repay) include the following:
 
-  - **(a)** an amount directed to be repayable under section 60H(6)(b) (voluntary unemployment or loss of employment through misconduct, etc):
+  - **(a)** an amount directed to be repayable under section 60H(6)﻿(b) (voluntary unemployment or loss of employment through misconduct, etc):
 
-  - **(b)** an amount the person granted a benefit is liable to repay under section 61CC(2)(a) (granting of emergency benefits during epidemic in New Zealand), and to which section 85A(b) applies in accordance with section 61CC(2)(b):
+  - **(b)** an amount the person granted a benefit is liable to repay under section 61CC(2)﻿(a) (granting of emergency benefits during epidemic in New Zealand), and to which section 85A(b) applies in accordance with section 61CC(2)﻿(b):
 
   - **(c)** an amount recoverable under section 80BB(5) (delayed redundancy and retirement payments):
 
@@ -22,7 +22,7 @@ After section 85A, insert:
 
   - **(a)** an amount recoverable under section 68A(5) (special provisions applying to insurance payments):
 
-  - **(b)** an amount recoverable under section 71(1)(b) (special provisions where compensation or damages recoverable by applicant).
+  - **(b)** an amount recoverable under section 71(1)﻿(b) (special provisions where compensation or damages recoverable by applicant).
 
 - **(4)** Debts referred to in section 85A(e) (debt due to the Crown) include the following:
 
@@ -42,6 +42,6 @@ After section 85A, insert:
 
   - **(c)** an amount recoverable under section 86I(3) (penalty for late deductions):
 
-  - **(d)** an amount that regulations made under section 132AC(1)(i) provide is a debt due to the Crown under section 85A(f).
+  - **(d)** an amount that regulations made under section 132AC(1)﻿(i) provide is a debt due to the Crown under section 85A(f).
 
 - **(6)** This section does not limit the generality of section 85A.

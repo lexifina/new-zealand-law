@@ -1,10 +1,10 @@
-# Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014: reprint notes
+# Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014: reprint notes
 
 ### Reprints notes
 
 ### 1: General
 
-This is a reprint of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -18,5 +18,7 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): section 455(1)
 
 Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 Commencement Order 2014

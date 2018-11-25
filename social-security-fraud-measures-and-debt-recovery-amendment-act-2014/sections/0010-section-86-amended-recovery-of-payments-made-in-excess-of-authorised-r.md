@@ -30,13 +30,13 @@
 
     - **(b)** deduct all or part of that debt from any amount payable to that person by the department as a benefit or a student allowance:
 
-    - **(c)** for a debt referred to in section 85A(d) (recoverable special assistance money under an approved welfare programme), deduct all or part of that debt from any payment of a grant of special assistance under a welfare programme approved under section 124(1)(d).
+    - **(c)** for a debt referred to in section 85A(d) (recoverable special assistance money under an approved welfare programme), deduct all or part of that debt from any payment of a grant of special assistance under a welfare programme approved under section 124(1)﻿(d).
 
-  - **(1BC)** The Minister must give to the chief executive, and ensure that there are in force (as from time to time amended or replaced) at all times on and after the commencement of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014, directions for the purposes of subsection (1BA)(a) and (b), which, without limitation, may—
+  - **(1BC)** The Minister must give to the chief executive, and ensure that there are in force (as from time to time amended or replaced) at all times on and after the commencement of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014, directions for the purposes of subsection (1BA)﻿(a) and (b), which, without limitation, may—
 
-    - **(a)** identify for subsection (1BA)(a) considerations that differ, or that contemplate different rates of recovery, or methods of recovery, or both, for determinations in respect of different kinds of debts referred to in section 85A:
+    - **(a)** identify for subsection (1BA)﻿(a) considerations that differ, or that contemplate different rates of recovery, or methods of recovery, or both, for determinations in respect of different kinds of debts referred to in section 85A:
 
-    - **(b)** identify for subsection (1BA)(b) different kinds of circumstances for different kinds of debts referred to in section 85A.
+    - **(b)** identify for subsection (1BA)﻿(b) different kinds of circumstances for different kinds of debts referred to in section 85A.
 
   - **(1BD)** Directions under subsection (1BC)—
 
@@ -102,4 +102,4 @@
 
     - **(a)** as if it were made by way of benefit under Parts 1A to 1P; and
 
-    - **(b)** as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under section 124(2A)(b).
+    - **(b)** as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under section 124(2A)﻿(b).

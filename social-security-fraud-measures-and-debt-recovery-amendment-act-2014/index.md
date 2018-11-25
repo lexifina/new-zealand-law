@@ -1,4 +1,4 @@
-# Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014
+# Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014
 
 - Act 2014 No 21
 

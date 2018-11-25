@@ -32,13 +32,13 @@ After section 83, insert:
 
   - **(d)** B either knew, or ought to have known (even if B did not know), of the fraud by A.
 
-- **(2)** In the situation to which this section applies, B is jointly and severally liable for A's debt referred to in subsection (1)(b), and that amount is a debt referred to in section 85A due to the Crown, and subject to recovery under section 86(1), from B.
+- **(2)** In the situation to which this section applies, B is jointly and severally liable for A's debt referred to in subsection (1)﻿(b), and that amount is a debt referred to in section 85A due to the Crown, and subject to recovery under section 86(1), from B.
 
 - **(3)** This section does not limit or affect any civil or criminal liability under any other law—
 
-  - **(a)** of A for, or in respect of, the debt referred to in subsection (1)(b); or
+  - **(a)** of A for, or in respect of, the debt referred to in subsection (1)﻿(b); or
 
-  - **(b)** of B for, or in respect of, the debt referred to in subsection (1)(c).
+  - **(b)** of B for, or in respect of, the debt referred to in subsection (1)﻿(c).
 
 - **(4)** An amount is obtained by fraud by a person (whether A or B) for the purposes of this section if the person—
 

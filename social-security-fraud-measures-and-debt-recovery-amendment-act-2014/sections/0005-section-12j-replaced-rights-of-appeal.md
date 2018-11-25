@@ -10,7 +10,7 @@ Replace section 12J with:
 
   - **(a)** any of the provisions of Parts 1A to 1P, Part 2, Part 4, or Part 5; or
 
-  - **(b)** a welfare programme approved by the Minister under section 124(1)(d); or
+  - **(b)** a welfare programme approved by the Minister under section 124(1)﻿(d); or
 
   - **(c)** Part 6 of the War Pensions Act 1954; or
 
@@ -20,9 +20,9 @@ Replace section 12J with:
 
   - **(f)** any regulations in force under section 132A or 155 of this Act.
 
-- **(2)** No appeal lies under subsection (1)(a) against a decision under section 88I(2) or (7) against which an appeal lies under section 10B(1)(h) or (i) to the medical board.
+- **(2)** No appeal lies under subsection (1)﻿(a) against a decision under section 88I(2) or (7) against which an appeal lies under section 10B(1)﻿(h) or (i) to the medical board.
 
-- **(3)** No appeal lies under subsection (1)(a) against a decision under section 116C(2)(a) against which an appeal lies under section 10B(1)(k) to the medical board.
+- **(3)** No appeal lies under subsection (1)﻿(a) against a decision under section 116C(2)﻿(a) against which an appeal lies under section 10B(1)﻿(k) to the medical board.
 
 - **(4)** Subsection (1) applies to a person in respect of whom a decision or determination is made under Part 4 or under regulations made under section 155 as if the person were a beneficiary.
 
@@ -36,7 +36,7 @@ Replace section 12J with:
 
 ### Decisions under mutual assistance provisions in reciprocity agreements
 
-- **(7)** An applicant or beneficiary or other person may appeal to the Appeal Authority against a decision that was made in relation to that person by the chief executive under the power conferred by section 19D(1)(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
+- **(7)** An applicant or beneficiary or other person may appeal to the Appeal Authority against a decision that was made in relation to that person by the chief executive under the power conferred by section 19D(1)﻿(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
 ### Decisions under section 86(3) to recover excess amount from spouse or partner
 
