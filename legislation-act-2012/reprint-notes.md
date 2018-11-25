@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): section 9
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)

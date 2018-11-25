@@ -12,14 +12,17 @@
 
   - **(b)** section 30(2) of the New Zealand Superannuation and Retirement Income Act 2001:
 
-  - **(c)** section 61H(1) (apart from, or with, clause 3(6) of Schedule 32) of the Social Security Act 1964:
+  - **(c)** section 423(1)﻿(c) of the Social Security Act 2018:
 
-  - **(d)** section 61HA(2) (apart from, or with, clause 3(6) of Schedule 32) of the Social Security Act 1964:
+  - **(d)** section 452(1) (apart from, or with, clause 55(6) of Schedule 1) of the Social Security Act 2018:
 
-  - **(e)** section 61I(1) of the Social Security Act 1964:
+  - **(e)**
 
   - **(f)** section 190(2) of the Veterans’ Support Act 2014.
 
 ## History
 
 - Section 47B: inserted, on 1 January 2016, by section 11 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 47B(2)﻿(c): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 47B(2)﻿(d): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 47B(2)﻿(e): repealed, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

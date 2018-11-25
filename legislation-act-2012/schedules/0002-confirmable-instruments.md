@@ -50,15 +50,16 @@
 | Primary Products Marketing Act 1953 |  | 3(1) |
 | Reserve Bank of New Zealand Act 1989 |  | 152 and 173—restriction: only if the regulations confer on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of Part 5 |
 | Road User Charges Act 2012 |  | 85(1) |
-| Social Security Act 1964 |  | 61H(1) (apart from, or with, cl 3(6) of Schedule 32) |
-| Social Security Act 1964 |  | 61HA(2) (apart from, or with, cl 3(6) of Schedule 32) |
-| Social Security Act 1964 |  | 61I(1) |
+| Social Security Act 2018 |  | 423(1)﻿(c) |
+| Social Security Act 2018 |  | 452(1) (apart from, or with, cl 55(6) of Schedule 1) |
 | Tariff Act 1988 |  | 9 |
 | Tax Administration Act 1994 |  | 225B(1)﻿(a) |
 | Tax Administration Act 1994 |  | 225B(1)﻿(b) |
 | Veterans' Support Act 2014 |  | 190(2) |
 | Waste Minimisation Act 2008 |  | 41(1)﻿(e) |
 | Wine Act 2003 |  | 89 |
+
+> Schedule 2: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 
 > Schedule 2: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 
