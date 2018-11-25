@@ -6,11 +6,6 @@
 
 - **(3)** The Court so named shall, where the amount recoverable under the order—
 
-  - **(a)** exceeds 100 pounds, be the High Court; and
+  - **(a)** exceeds £100, be the Supreme Court; and
 
-  - **(b)** does not exceed 100 pounds, be the District Court.
-
-## History
-
-- Section 12(3)﻿(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 12(3)﻿(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+  - **(b)** does not exceed £100, be the Magistrate’s Court.

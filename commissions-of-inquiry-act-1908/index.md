@@ -19,7 +19,7 @@
 - [Section 7: Witnesses' allowances](sections/0007-witnesses-allowances.md)
 - [Section 8: Payment of witnesses' allowances](sections/0008-payment-of-witnesses-allowances.md)
 - [Section 9: Offences](sections/0009-offences.md)
-- [Section 10: Reference of point of law to High Court](sections/0010-reference-of-point-of-law-to-high-court.md)
+- [Section 10: Reference of point of law to Supreme Court](sections/0010-reference-of-point-of-law-to-supreme-court.md)
 - [Section 11: Power to award costs](sections/0011-power-to-award-costs.md)
 - [Section 12: Enforcing orders for costs](sections/0012-enforcing-orders-for-costs.md)
 - [Section 13: Powers of Judges and former Judges when Commissioners](sections/0013-powers-of-judges-and-former-judges-when-commissioners.md)

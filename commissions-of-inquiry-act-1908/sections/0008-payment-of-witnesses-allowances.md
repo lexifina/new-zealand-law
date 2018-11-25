@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 9: replaced, on 4 July 1980, by section 4 of the Commissions of Inquiry Amendment Act 1980 (1980 No 2).
+- Section 8: replaced, on 4 July 1980, by section 4 of the Commissions of Inquiry Amendment Act 1980 (1980 No 2).

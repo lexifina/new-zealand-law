@@ -1,6 +1,6 @@
 # Section 4: Commissioners' powers
 
-- **(1)** For the purposes of the inquiry, every such Commission shall have the powers of the District Court, in the exercise of its civil jurisdiction, in respect of citing parties and conducting and maintaining order at the inquiry.
+- **(1)** For the purposes of the inquiry, every such Commission shall have the powers of the District Court, in the exercise of its civil jurisdiction, in respect of citing parties, and conducting and maintaining order at the inquiry.
 
 - **(2)**
 
