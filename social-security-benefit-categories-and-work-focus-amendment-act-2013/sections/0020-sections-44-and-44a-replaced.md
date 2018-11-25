@@ -12,6 +12,6 @@ Replace sections 44 and 44A with:
 
   - **(b)** is with the chief executive's agreement undertaking open employment for a period agreed with the chief executive in order to establish whether the person can sustain open employment.
 
-- **(3)** The period of open employment agreed with the chief executive under subsection (2)(b) must not exceed 26 weeks (even if that employment is, or is expected to be, for a period that is longer than the agreed period).
+- **(3)** The period of open employment agreed with the chief executive under subsection (2)﻿(b) must not exceed 26 weeks (even if that employment is, or is expected to be, for a period that is longer than the agreed period).
 
 - **(4)** A person to whom subsection (2) applies does not lose his or her entitlement to a supported living payment by reason only of working 15 or more hours a week in open employment during the agreed period.

@@ -1,6 +1,6 @@
 # Section 23: New section 60GAG inserted (Obligations to work with contracted service providers)
 
-After section 60GAF (as inserted on 15 October 2012 by section 39 of the Social Security (Youth Support and Work Focus) Amendment Act 2012), insert:
+After section 60GAF (as inserted on 15 October 2012 by section 39 of the Social Security (Youth Support and Work Focus) Amendment Act 2012), insert:
 
 ## 60GAG: Obligations to work with contracted service providers
 

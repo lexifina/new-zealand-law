@@ -22,7 +22,7 @@
 
     - **(b)** the chief executive must, despite subsections (1) to (7), pay all, or the specified part, of the disability allowance that is granted in respect of the supply of the goods or services to that supplier in consideration of the supply of the goods or services to the person or the person's family member.
 
-  - **(7BA)** A nomination under subsection (7B)(a)—
+  - **(7BA)** A nomination under subsection (7B)﻿(a)—
 
     - **(a)** may be given orally or in writing (but, if given orally, must as soon as practicable be confirmed in writing); and
 
@@ -30,7 +30,7 @@
 
   - **(7BB)** However, if the person’s net total benefit payments due to be paid on a pay day (after deducting any redirection under section 82(3) or reduction or deduction required to be made from the person’s benefit payments for another purpose (for example, under an attachment order or a deduction notice)) are less than the amount required to pay the preferred supplier on that pay day, the chief executive—
 
-    - **(a)** is not required by subsection (7B)(b) to pay to the preferred supplier on that pay day all, or the specified part, of the person’s disability allowance due on that pay day; but
+    - **(a)** is not required by subsection (7B)﻿(b) to pay to the preferred supplier on that pay day all, or the specified part, of the person’s disability allowance due on that pay day; but
 
     - **(b)** may pay the amount due to the preferred supplier on 1 or more later pay days from amounts of disability allowance or other benefit payments due to the person on those 1 or more later pay days.
 

@@ -10,7 +10,7 @@ After section 102A, insert:
 
   - **(b)** requested, and undertaken, lawfully (in particular, for a lawful health or safety purpose, or other lawful purpose), even though the employer or provider is not authorised or required by or under this Act to compel the candidate to undertake it.
 
-- **(2)** A drug test is of a kind described in this subsection for the purposes of subsection (1)(a) if the drug test is—
+- **(2)** A drug test is of a kind described in this subsection for the purposes of subsection (1)﻿(a) if the drug test is—
 
   - **(a)** a screening drug test of the candidate undertaken without any associated later evidential drug test of the candidate; or
 
@@ -18,7 +18,7 @@ After section 102A, insert:
 
   - **(c)** an evidential drug test of the candidate undertaken without any associated prior screening drug test of the candidate.
 
-- **(3)** A drug test undertaken by a candidate for employment or training on a request by the potential employer or training provider is for the purposes of subsection (1)(b) presumed to be requested, and undertaken, lawfully, unless the contrary is proved.
+- **(3)** A drug test undertaken by a candidate for employment or training on a request by the potential employer or training provider is for the purposes of subsection (1)﻿(b) presumed to be requested, and undertaken, lawfully, unless the contrary is proved.
 
 - **(4)** A candidate for employment or training is taken for the purposes of this Act to have failed an evidential drug test requested by a potential employer or a training provider if the candidate—
 
@@ -32,7 +32,7 @@ After section 102A, insert:
 
 - **(1)** This section applies to a work-tested beneficiary who has a work test obligation,—
 
-  - **(a)** under section 102A(1)(c), to attend and participate in an interview for any opportunity of suitable employment to which the beneficiary is referred by the chief executive; and
+  - **(a)** under section 102A(1)﻿(c), to attend and participate in an interview for any opportunity of suitable employment to which the beneficiary is referred by the chief executive; and
 
   - **(b)** that, under section 102A(1A), includes the drug testing obligations under section 102B(1).
 
@@ -76,7 +76,7 @@ After section 102A, insert:
 
   - **(a)** after the beneficiary is given under section 113 a written notice relating to the sanction to be imposed; and
 
-  - **(b)** after the beneficiary disputes the reduction, suspension, or cancellation (within the period for that purpose, of 5 working days from the giving of that written notice, that section 113(2)(e) requires to be stated in that written notice); and
+  - **(b)** after the beneficiary disputes the reduction, suspension, or cancellation (within the period for that purpose, of 5 working days from the giving of that written notice, that section 113(2)﻿(e) requires to be stated in that written notice); and
 
   - **(c)** within a period that starts when the beneficiary disputes the reduction, suspension, or cancellation, and is a reasonable period specified by the department for the purpose.
 
@@ -86,7 +86,7 @@ After section 102A, insert:
 
   - **(a)** a request under subsection (2) does not include the consent and authorisation required by subsection (4); and
 
-  - **(b)** that consent and authorisation is not provided in the period specified under subsection (3)(c).
+  - **(b)** that consent and authorisation is not provided in the period specified under subsection (3)﻿(c).
 
 - **(6)** If a request under subsection (2) is made to the department and includes the consent and authorisation required by subsection (4), then until the department is advised of the results of an evidential drug test of the beneficiary arranged by the department in accordance with the request,—
 
@@ -98,7 +98,7 @@ After section 102A, insert:
 
 - **(7)** The actual and reasonable costs incurred by a drug testing provider in doing an evidential drug test arranged by the department in accordance with a request under subsection (2) are payable by the department.
 
-- **(8)** If the beneficiary fails an evidential drug test arranged by the department in accordance with a request under subsection (2), that failure is for the purposes of section 116B(1)(e) treated as a new failure of the beneficiary’s work test and drug test obligations.
+- **(8)** If the beneficiary fails an evidential drug test arranged by the department in accordance with a request under subsection (2), that failure is for the purposes of section 116B(1)﻿(e) treated as a new failure of the beneficiary’s work test and drug test obligations.
 
 - **(9)** If the beneficiary fails an evidential drug test arranged by the department in accordance with a request under subsection (2), the following are a debt due to the Crown from the beneficiary for the purpose of section 85A(e):
 

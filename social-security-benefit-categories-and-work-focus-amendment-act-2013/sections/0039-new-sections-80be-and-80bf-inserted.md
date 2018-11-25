@@ -23,7 +23,7 @@ After section 80BD, insert:
 
   - **(c)** is suspended under any provision of this Act other than section 117.
 
-- **(4)** However, if at any time before the expiry date for that benefit any of the circumstances described in subsection (3) no longer exist, then the chief executive must, as soon as practicable, take reasonable steps to advise the beneficiary of the matters set out in subsection (2)(a) to (c).
+- **(4)** However, if at any time before the expiry date for that benefit any of the circumstances described in subsection (3) no longer exist, then the chief executive must, as soon as practicable, take reasonable steps to advise the beneficiary of the matters set out in subsection (2)﻿(a) to (c).
 
 - **(5)** In this section and section 80BF,—
 
@@ -33,9 +33,9 @@ After section 80BD, insert:
 
   - **(a)** jobseeker support; or
 
-  - **(b)** sole parent support, supported living payment, or emergency benefit, unless that benefit is for the time being declared not to be a specified benefit for the purposes of this section and section 80BF by regulations under section 132M(1)(a).
+  - **(b)** sole parent support, supported living payment, or emergency benefit, unless that benefit is for the time being declared not to be a specified benefit for the purposes of this section and section 80BF by regulations under section 132M(1)﻿(a).
 
-- **(6)** Regulations under section 132M(1)(a) that declare a benefit referred to in subsection (5)(b) of this section not to be a specified benefit for the purposes of this section and section 80BF may, without limitation, declare not to be a specified benefit for those purposes either or both of the following:
+- **(6)** Regulations under section 132M(1)﻿(a) that declare a benefit referred to in subsection (5)﻿(b) of this section not to be a specified benefit for the purposes of this section and section 80BF may, without limitation, declare not to be a specified benefit for those purposes either or both of the following:
 
   - **(a)** that benefit as granted on only 1 or more specified available eligibility grounds:
 
@@ -57,7 +57,7 @@ After section 80BD, insert:
 
   - **(b)** the beneficiary and the beneficiary's work-tested spouse or partner (if any) have participated, to the satisfaction of the chief executive, in a comprehensive work assessment of a kind specified by the chief executive.
 
-- **(2)** Subsection (1)(b) is subject to subsection (8).
+- **(2)** Subsection (1)﻿(b) is subject to subsection (8).
 
 - **(3)** If, in relation to a person, the requirements of subsection (1) are completed on or before the expiry date (as defined in section 80BE(5)) for the person's specified benefit,—
 
@@ -89,7 +89,7 @@ After section 80BD, insert:
 
   - **(b)** were completed within that time but after that expiry date, and the chief executive is satisfied that there were no exceptional circumstances that prevented those requirements from being completed on or before that expiry date.
 
-- **(8)** For the purposes of this section, a failure of a beneficiary's work-tested spouse or partner to participate in a comprehensive work assessment in accordance with subsection (1)(b)—
+- **(8)** For the purposes of this section, a failure of a beneficiary's work-tested spouse or partner to participate in a comprehensive work assessment in accordance with subsection (1)﻿(b)—
 
   - **(a)** must not be treated as a failure to complete the requirements of subsection (1); but
 

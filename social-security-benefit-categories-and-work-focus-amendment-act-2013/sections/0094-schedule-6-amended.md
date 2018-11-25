@@ -11,7 +11,7 @@
 | (h) | To a beneficiary (with or without dependent children) receiving a supported living payment under section 40D on the ground of caring for a patient requiring care, if the beneficiary is married or in a civil union, or in a de facto relationship, and the beneficiary's spouse or partner is not granted a benefit in his or her own right |  | $214.79 a week, subject to Income Test 1 |
 | --- | --- | --- | --- |
 
-- **(5)** In Schedule 6, clause 2, replace invalid with beneficiary.
+- **(5)** In Schedule 6, clause 2, replace invalid with beneficiary.
 
 - **(6)** In Schedule 6, after clause 2, insert:
 

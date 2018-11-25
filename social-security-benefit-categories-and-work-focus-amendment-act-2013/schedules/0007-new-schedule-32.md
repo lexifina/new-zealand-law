@@ -60,9 +60,9 @@
 
 - **(3)** If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit,—
 
-  - **(a)** he or she must be treated as a person to whom subclause (6)(a) applies if, at the close of 14 July 2013, he or she was a person with a dependent child aged under 14 years; and
+  - **(a)** he or she must be treated as a person to whom subclause (6)﻿(a) applies if, at the close of 14 July 2013, he or she was a person with a dependent child aged under 14 years; and
 
-  - **(b)** he or she must be treated as a person to whom subclause (9)(a) applies if, at the close of 14 July 2013, he or she was a person without a dependent child aged under 14 years; but
+  - **(b)** he or she must be treated as a person to whom subclause (9)﻿(a) applies if, at the close of 14 July 2013, he or she was a person without a dependent child aged under 14 years; but
 
   - **(c)** he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
 
@@ -82,13 +82,13 @@
 
   - **(b)** had been granted a domestic purposes benefit under section 27B, or a widow's benefit under section 21, that was subject to a stand down period under sections 80 to 80BA.
 
-- **(7)** Subclause (6) applies to a person even if the benefit in subclause (6)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no sole parent support to which the person is transferred by subclause (8) commences until the suspension or reduction would have ended, or the benefit in subclause (6)(a) or (b) would otherwise have become payable again.
+- **(7)** Subclause (6) applies to a person even if the benefit in subclause (6)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no sole parent support to which the person is transferred by subclause (8) commences until the suspension or reduction would have ended, or the benefit in subclause (6)﻿(a) or (b) would otherwise have become payable again.
 
 - **(8)** A person to whom subclause (6) applies is, subject to subclauses (7) and (13) to (18) and to a review under section 81, entitled to sole parent support at the appropriate rate in Schedule 3A (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
 
-  - **(a)** on 15 July 2013, if subclause (6)(a) applies to the person; or
+  - **(a)** on 15 July 2013, if subclause (6)﻿(a) applies to the person; or
 
-  - **(b)** at the end of the stand down period referred to in subclause (6)(b).
+  - **(b)** at the end of the stand down period referred to in subclause (6)﻿(b).
 
 ### Transfer to jobseeker support of beneficiaries without dependent child aged under 14 years
 
@@ -98,33 +98,33 @@
 
   - **(b)** had been granted a domestic purposes benefit under section 27B, or a widow's benefit under section 21, that was subject to a stand down period under sections 80 to 80BA.
 
-- **(10)** Subclause (9) applies to a person even if the benefit in subclause (9)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (11) commences until the suspension or reduction would have ended, or the benefit in subclause (9)(a) or (b) would otherwise have become payable again.
+- **(10)** Subclause (9) applies to a person even if the benefit in subclause (9)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (11) commences until the suspension or reduction would have ended, or the benefit in subclause (9)﻿(a) or (b) would otherwise have become payable again.
 
 - **(11)** A person to whom subclause (9) applies is, subject to subclauses (10) and (12) to (18) and to a review under section 81, entitled to jobseeker support at the appropriate rate in Schedule 9 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
 
-  - **(a)** on 15 July 2013, if subclause (9)(a) applies to the person; or
+  - **(a)** on 15 July 2013, if subclause (9)﻿(a) applies to the person; or
 
-  - **(b)** at the end of the stand down period referred to in subclause (9)(b).
+  - **(b)** at the end of the stand down period referred to in subclause (9)﻿(b).
 
 ### Savings relating to transfer to sole parent or jobseeker support
 
-- **(12)** If a person to whom subclause (9) applies is, immediately before 15 July 2013 and under section 80BD(6), continuing to receive a domestic purposes benefit under section 27B or a widow's benefit under section 21(1)(a) for 8 weeks after the person stops caring for the child because of a sudden change of circumstances beyond the person's control,—
+- **(12)** If a person to whom subclause (9) applies is, immediately before 15 July 2013 and under section 80BD(6), continuing to receive a domestic purposes benefit under section 27B or a widow's benefit under section 21(1)﻿(a) for 8 weeks after the person stops caring for the child because of a sudden change of circumstances beyond the person's control,—
 
-  - **(a)** the person is after transferring to jobseeker support not entitled to the rate of jobseeker support in clause 1(ab) of Schedule 9 unless immediately before 15 July 2013 he or she would have been entitled to a domestic purposes benefit for women alone under section 27C, or to a widow's benefit on a ground specified in section 21(1)(b), (c), or (d); and
+  - **(a)** the person is after transferring to jobseeker support not entitled to the rate of jobseeker support in clause 1(ab) of Schedule 9 unless immediately before 15 July 2013 he or she would have been entitled to a domestic purposes benefit for women alone under section 27C, or to a widow's benefit on a ground specified in section 21(1)﻿(b), (c), or (d); and
 
   - **(b)** the person’s jobseeker support commences at the end of that 8-week period.
 
 - **(13)** Despite section 80BE(5), the **expiry date** of jobseeker support to which a person to whom subclause (9) applies is entitled under subclause (11) is the 12-month anniversary of the date on which the person's domestic purposes benefit under section 27B, or widow's benefit under section 21, commenced or, as the case may be, last commenced.
 
-- **(14)** Obligations under sections 60Q(2), 102, and 102A, and exemptions from the work test under section 105 (other than any exemption that, under regulations made under section 123D(a), is not available to a person receiving jobseeker support), that immediately before 15 July 2013 apply to a person to whom subclause (6)(a) or (9)(a) applies continue after 14 July 2013 in respect of sole parent support or jobseeker support to which the person is entitled under subclause (8) or (11).
+- **(14)** Obligations under sections 60Q(2), 102, and 102A, and exemptions from the work test under section 105 (other than any exemption that, under regulations made under section 123D(a), is not available to a person receiving jobseeker support), that immediately before 15 July 2013 apply to a person to whom subclause (6)﻿(a) or (9)﻿(a) applies continue after 14 July 2013 in respect of sole parent support or jobseeker support to which the person is entitled under subclause (8) or (11).
 
-- **(15)** A person to whom subclause (6) applies who at the close of 14 July 2013 is subject to an exemption under section 105 from some or all of his or her work test obligations on the ground in regulation 6(2)(d) or (e) of the Social Security (Exemptions under Section 105) Regulations 1998 is deemed to have all of his or her work test obligations deferred under section 88I for a period that is the same as the period for which the exemption was granted under section 105.
+- **(15)** A person to whom subclause (6) applies who at the close of 14 July 2013 is subject to an exemption under section 105 from some or all of his or her work test obligations on the ground in regulation 6(2)﻿(d) or (e) of the Social Security (Exemptions under Section 105) Regulations 1998 is deemed to have all of his or her work test obligations deferred under section 88I for a period that is the same as the period for which the exemption was granted under section 105.
 
-- **(16)** Failures under section 115 or 116A by a person to whom subclause (6)(a) or (9)(a) applies, and sanctions for those failures under section 117(1)(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of sole parent support or jobseeker support to which the person is entitled under subclause (8) or (11).
+- **(16)** Failures under section 115 or 116A by a person to whom subclause (6)﻿(a) or (9)﻿(a) applies, and sanctions for those failures under section 117(1)﻿(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of sole parent support or jobseeker support to which the person is entitled under subclause (8) or (11).
 
-- **(17)** A person whose domestic purposes benefit under section 27B, or widow's benefit under section 21, was cancelled before 15 July 2013 under section 117(1)(c) is not entitled to receive sole parent support or jobseeker support for 13 weeks from the date of cancellation.
+- **(17)** A person whose domestic purposes benefit under section 27B, or widow's benefit under section 21, was cancelled before 15 July 2013 under section 117(1)﻿(c) is not entitled to receive sole parent support or jobseeker support for 13 weeks from the date of cancellation.
 
-- **(18)** Subclause (17) does not limit section 117(2)(a).
+- **(18)** Subclause (17) does not limit section 117(2)﻿(a).
 
 ### Clause does not apply to reciprocity agreement applicants or recipients
 
@@ -138,9 +138,9 @@
 
   - **(a)** a widow's benefit under section 21; or
 
-  - **(b)** a domestic purposes benefit under section 27B for an applicant as defined in section 27B(1)(f).
+  - **(b)** a domestic purposes benefit under section 27B for an applicant as defined in section 27B(1)﻿(f).
 
-- **(2)** A widow or widower to whom subclause (1) applies may be granted the benefit in subclause (1)(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and if granted to the widow or widower that benefit commences as it would have done had those provisions not been repealed, and continues so long as—
+- **(2)** A widow or widower to whom subclause (1) applies may be granted the benefit in subclause (1)﻿(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and if granted to the widow or widower that benefit commences as it would have done had those provisions not been repealed, and continues so long as—
 
   - **(a)** the widow or widower continues to meet the conditions of entitlement to that benefit in those provisions; and
 
@@ -154,11 +154,11 @@
 
   - **(a)** a widow's benefit under section 21; or
 
-  - **(b)** a domestic purposes benefit under section 27B for an applicant as defined in section 27B(1)(f).
+  - **(b)** a domestic purposes benefit under section 27B for an applicant as defined in section 27B(1)﻿(f).
 
-- **(4)** Subclause (3) applies to a person even if the benefit in subclause (3)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no benefit of the person that is continued by subclause (5) commences until the suspension or reduction would have ended, or the benefit in subclause (3)(a) or (b) would otherwise have become payable again.
+- **(4)** Subclause (3) applies to a person even if the benefit in subclause (3)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no benefit of the person that is continued by subclause (5) commences until the suspension or reduction would have ended, or the benefit in subclause (3)﻿(a) or (b) would otherwise have become payable again.
 
-- **(5)** A person to whom subclause (3) applies is, subject to subclause (4) and to a review under section 81, entitled to the benefit in subclause (3)(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and that benefit continues so long as—
+- **(5)** A person to whom subclause (3) applies is, subject to subclause (4) and to a review under section 81, entitled to the benefit in subclause (3)﻿(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and that benefit continues so long as—
 
   - **(a)** the person continues to meet the conditions of entitlement to that benefit in those provisions; and
 
@@ -188,13 +188,13 @@
 
   - **(b)** an application for an invalid's benefit, and that is made after 14 July 2013 but before 15 August 2013.
 
-- **(3)** If it is determined under subclause (2) that the applicant had an entitlement to the invalids' benefit before it was renamed, he or she must be treated as a person to whom subclause (8)(a) applies, but he or she must be granted the invalids' benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the invalids' benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the invalids' benefit would have.
+- **(3)** If it is determined under subclause (2) that the applicant had an entitlement to the invalids' benefit before it was renamed, he or she must be treated as a person to whom subclause (8)﻿(a) applies, but he or she must be granted the invalids' benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the invalids' benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the invalids' benefit would have.
 
 - **(4)** If it is determined under subclause (2) that the applicant had no entitlement to the invalids' benefit before it was renamed, the applicant's application may (without limiting section 11D(4)) be treated as an application for a supported living payment under section 40B on the ground of sickness, injury, disability, or total blindness.
 
 - **(5)** An application for a domestic purposes benefit under section 27G made, but not decided or determined by the chief executive, before 15 July 2013, must after 14 July 2013 be determined under this subclause in accordance with the applicant's entitlement immediately before 15 July 2013 to the abolished benefit.
 
-- **(6)** If it is determined under subclause (5) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (15)(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
+- **(6)** If it is determined under subclause (5) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (15)﻿(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
 
 - **(7)** If it is determined under subclause (5) that the applicant had no entitlement to the abolished benefit, the applicant's application may (without limiting section 11D(4)) be treated as an application for a supported living payment under section 40D on the ground of caring for a patient requiring care.
 
@@ -206,23 +206,23 @@
 
   - **(b)** had been granted an invalid's benefit that was subject to a stand down period under sections 80 to 80BA.
 
-- **(9)** Subclause (8) applies to a person even if the benefit in subclause (8)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no supported living payment to which the person is transferred by subclause (10) commences until the suspension or reduction would have ended, or the benefit in subclause (8)(a) or (b) would otherwise have become payable again.
+- **(9)** Subclause (8) applies to a person even if the benefit in subclause (8)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no supported living payment to which the person is transferred by subclause (10) commences until the suspension or reduction would have ended, or the benefit in subclause (8)﻿(a) or (b) would otherwise have become payable again.
 
 - **(10)** A person to whom subclause (8) applies is, subject to subclauses (9) and (11) to (14) and to a review under section 81, entitled to a supported living payment under section 40B at the appropriate rate in Schedule 6 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
 
-  - **(a)** on 15 July 2013, if subclause (8)(a) applies to the person; or
+  - **(a)** on 15 July 2013, if subclause (8)﻿(a) applies to the person; or
 
-  - **(b)** at the end of the stand down period referred to in subclause (8)(b).
+  - **(b)** at the end of the stand down period referred to in subclause (8)﻿(b).
 
 ### Transitional and savings provisions related to transfer to supported living payment under section 40B
 
-- **(11)** Obligations under section 60Q(2), and exemptions from the work test under section 105, that immediately before 15 July 2013 apply to the spouse or partner (if any) of a person to whom subclause (8)(a) applies continue after 14 July 2013 in respect of a supported living payment under section 40B to which the person is entitled under subclause (10).
+- **(11)** Obligations under section 60Q(2), and exemptions from the work test under section 105, that immediately before 15 July 2013 apply to the spouse or partner (if any) of a person to whom subclause (8)﻿(a) applies continue after 14 July 2013 in respect of a supported living payment under section 40B to which the person is entitled under subclause (10).
 
-- **(12)** Failures under section 116A by the spouse or partner (if any) of a person to whom subclause (8)(a) applies, and sanctions for those failures under section 117(1)(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of a supported living payment under section 40B to which the person is entitled under subclause (10).
+- **(12)** Failures under section 116A by the spouse or partner (if any) of a person to whom subclause (8)﻿(a) applies, and sanctions for those failures under section 117(1)﻿(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of a supported living payment under section 40B to which the person is entitled under subclause (10).
 
-- **(13)** A person whose invalid's benefit was cancelled before 15 July 2013 under section 117(1)(c) is not entitled to receive a supported living payment under section 40B for 13 weeks from the date of cancellation.
+- **(13)** A person whose invalid's benefit was cancelled before 15 July 2013 under section 117(1)﻿(c) is not entitled to receive a supported living payment under section 40B for 13 weeks from the date of cancellation.
 
-- **(14)** Subclause (13) does not limit section 117(2)(a).
+- **(14)** Subclause (13) does not limit section 117(2)﻿(a).
 
 ### Transfer from DPB for care of sick or infirm to supported living payment under section 40D
 
@@ -232,15 +232,15 @@
 
   - **(b)** had been granted a domestic purposes benefit under section 27G that was subject to a stand down period under sections 80 to 80BA.
 
-- **(16)** Subclause (15)(a) applies, without limitation, to a domestic purposes benefit under section 27G that the person is entitled to continue to receive under the savings provision that is section 30(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012.
+- **(16)** Subclause (15)﻿(a) applies, without limitation, to a domestic purposes benefit under section 27G that the person is entitled to continue to receive under the savings provision that is section 30(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012.
 
-- **(17)** Subclause (15) applies to a person even if the benefit in subclause (15)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no supported living payment to which the person is transferred by subclause (18) commences until the suspension or reduction would have ended, or the benefit in subclause (15)(a) or (b) would otherwise have become payable again.
+- **(17)** Subclause (15) applies to a person even if the benefit in subclause (15)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no supported living payment to which the person is transferred by subclause (18) commences until the suspension or reduction would have ended, or the benefit in subclause (15)﻿(a) or (b) would otherwise have become payable again.
 
 - **(18)** A person to whom subclause (15) applies is, subject to subclauses (17) and (19) and to a review under section 81, entitled to a supported living payment under section 40D at the appropriate rate in Schedule 6 as if the person had applied for it, and commencing—
 
-  - **(a)** on 15 July 2013, if subclause (15)(a) applies to the person; or
+  - **(a)** on 15 July 2013, if subclause (15)﻿(a) applies to the person; or
 
-  - **(b)** at the end of the stand down period referred to in subclause (15)(b).
+  - **(b)** at the end of the stand down period referred to in subclause (15)﻿(b).
 
 ### Transitional and savings provisions related to transfer to supported living payment under section 40D
 
@@ -258,7 +258,7 @@
 
 The Social Security (Supported Living Payments Benefit) Regulations 1998, as renamed and amended on 15 July 2013 by the Social Security (Benefit Categories and Work Focus) Amendment Act 2013, after 14 July 2014—
 
-- **(a)** must be treated as if they set out a period for the purposes of section 40B(2)(a); and
+- **(a)** must be treated as if they set out a period for the purposes of section 40B(2)﻿(a); and
 
 - **(b)** may be further amended, revoked, or revoked and replaced, accordingly.
 
@@ -280,7 +280,7 @@ The repeal of subsections (1B) to (1D) of section 61 (effected on 15 July 201
 
   - **(b)** an application for the unemployment benefit, and that is made after 14 July 2013 but before 15 August 2013.
 
-- **(3)** If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (6)(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
+- **(3)** If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (6)﻿(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
 
 - **(4)** If it is determined under subclause (2) that the applicant had no entitlement to the abolished benefit, the applicant's application may (without limiting section 11D(4)) be treated as an application for jobseeker support.
 
@@ -294,13 +294,13 @@ The repeal of subsections (1B) to (1D) of section 61 (effected on 15 July 201
 
   - **(b)** had been granted an unemployment benefit that was subject to a stand down period under sections 80 to 80BA.
 
-- **(7)** Subclause (6) applies to a person even if the benefit in subclause (6)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (8) commences until the suspension or reduction would have ended, or the benefit in subclause (6)(a) or (b) would otherwise have become payable again.
+- **(7)** Subclause (6) applies to a person even if the benefit in subclause (6)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (8) commences until the suspension or reduction would have ended, or the benefit in subclause (6)﻿(a) or (b) would otherwise have become payable again.
 
 - **(8)** A person to whom subclause (6) applies is, subject to subclauses (7) and (9) to (14) and to a review under section 81, entitled to jobseeker support at the appropriate rate in Schedule 9 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
 
-  - **(a)** on 15 July 2013, if subclause (6)(a) applies to the person; or
+  - **(a)** on 15 July 2013, if subclause (6)﻿(a) applies to the person; or
 
-  - **(b)** at the end of the stand down period referred to in subclause (6)(b).
+  - **(b)** at the end of the stand down period referred to in subclause (6)﻿(b).
 
 ### Savings relating to transfer to jobseeker support
 
@@ -308,13 +308,13 @@ The repeal of subsections (1B) to (1D) of section 61 (effected on 15 July 201
 
 - **(10)** Despite section 80BE(5), the **expiry date** of jobseeker support to which a person to whom subclause (6) of this clause applies is entitled under subclause (8) of this clause is the 12-month anniversary of the date on which the person's unemployment benefit commenced or, as the case may be, last commenced.
 
-- **(11)** Obligations under sections 60Q(2), 97(1) and (2)(b), 102, and 102A, and exemptions from the work test under section 105, that immediately before 15 July 2013 apply to a person to whom subclause (6)(a) applies or to his or her spouse or partner (if any) continue after 14 July 2013 in respect of jobseeker support to which the person is entitled under subclause (8).
+- **(11)** Obligations under sections 60Q(2), 97(1) and (2)﻿(b), 102, and 102A, and exemptions from the work test under section 105, that immediately before 15 July 2013 apply to a person to whom subclause (6)﻿(a) applies or to his or her spouse or partner (if any) continue after 14 July 2013 in respect of jobseeker support to which the person is entitled under subclause (8).
 
-- **(12)** Failures under section 115 or 116A by a person to whom subclause (6)(a) applies or by his or her spouse or partner (if any), and sanctions for those failures under section 117(1)(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of jobseeker support to which the person is entitled under subclause (8).
+- **(12)** Failures under section 115 or 116A by a person to whom subclause (6)﻿(a) applies or by his or her spouse or partner (if any), and sanctions for those failures under section 117(1)﻿(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of jobseeker support to which the person is entitled under subclause (8).
 
-- **(13)** A person whose unemployment benefit was cancelled before 15 July 2013 under section 117(1)(c) is not entitled to receive jobseeker support for 13 weeks from the date of cancellation.
+- **(13)** A person whose unemployment benefit was cancelled before 15 July 2013 under section 117(1)﻿(c) is not entitled to receive jobseeker support for 13 weeks from the date of cancellation.
 
-- **(14)** Subclause (13) does not limit section 117(2)(a).
+- **(14)** Subclause (13) does not limit section 117(2)﻿(a).
 
 ## 8: Transfer from sickness benefit to jobseeker support on 15 July 2013
 
@@ -330,7 +330,7 @@ The repeal of subsections (1B) to (1D) of section 61 (effected on 15 July 201
 
   - **(b)** an application for a sickness benefit, and that is made after 14 July 2013 but before 15 August 2013.
 
-- **(3)** If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (5)(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
+- **(3)** If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (5)﻿(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
 
 - **(4)** If it is determined under subclause (2) that the applicant had no entitlement to the abolished benefit, the applicant's application may (without limiting section 11D(4)) be treated as an application for jobseeker support on the ground of sickness, injury, or disability.
 
@@ -342,35 +342,35 @@ The repeal of subsections (1B) to (1D) of section 61 (effected on 15 July 201
 
   - **(b)** had been granted a sickness benefit that was subject to a stand down period under sections 80 to 80BA.
 
-- **(6)** Subclause (5) applies to a person even if the benefit in subclause (5)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (7) commences until the suspension or reduction would have ended, or the benefit in subclause (5)(a) or (b) would otherwise have become payable again.
+- **(6)** Subclause (5) applies to a person even if the benefit in subclause (5)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (7) commences until the suspension or reduction would have ended, or the benefit in subclause (5)﻿(a) or (b) would otherwise have become payable again.
 
 - **(7)** A person to whom subclause (5) applies is, subject to subclauses (6) and (8) to (14) and to a review under section 81, entitled to jobseeker support on the ground of sickness, injury, or disability at the appropriate rate in Schedule 9 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
 
-  - **(a)** on 15 July 2013, if subclause (5)(a) applies to the person; or
+  - **(a)** on 15 July 2013, if subclause (5)﻿(a) applies to the person; or
 
-  - **(b)** at the end of the stand down period referred to in subclause (5)(b).
+  - **(b)** at the end of the stand down period referred to in subclause (5)﻿(b).
 
 ### Savings relating to transfer to jobseeker support
 
 - **(8)** Despite section 80BE(5), the **expiry date** of jobseeker support to which a person to whom subclause (5) applies is entitled under subclause (5) is the 12-month anniversary of the date on which the person's sickness benefit commenced or, as the case may be, last commenced.
 
-- **(9)** Obligations under sections 54(7), 54E, 60Q(2), 102, and 102A, and exemptions from the work test under section 105 (other than any exemption that, under regulations made under section 123D(a), is not available to a person receiving jobseeker support), that immediately before 15 July 2013 apply to a person to whom subclause (5)(a) applies or to his or her spouse or partner (if any) continue after 14 July 2013 in respect of jobseeker support to which the person is entitled under subclause (7).
+- **(9)** Obligations under sections 54(7), 54E, 60Q(2), 102, and 102A, and exemptions from the work test under section 105 (other than any exemption that, under regulations made under section 123D(a), is not available to a person receiving jobseeker support), that immediately before 15 July 2013 apply to a person to whom subclause (5)﻿(a) applies or to his or her spouse or partner (if any) continue after 14 July 2013 in respect of jobseeker support to which the person is entitled under subclause (7).
 
 - **(10)** A determination, and a requirement to comply with the work test, that are made under section 54DA(1) in respect of a person to whom subclause (5) applies are, after 14 July 2013, deemed to be a determination under section 88F(2) and notice under section 88F(4) in respect of that person.
 
 - **(11)** A person to whom subclause (5) applies, and in respect of whom no determination and requirement under section 54DA(1) have been made before 15 July 2013, is deemed to have been granted on 15 July 2013 a deferral under section 88I(2) of all his or her work test obligations for the rest of the period (which the chief executive must identify by reference to the medical evidence supplied to the chief executive before 15 July 2013) of the beneficiary’s limited capacity to engage in full-time employment because of sickness, injury, or disability.
 
-- **(12)** Failures under section 115 or 116A by a person to whom subclause (5)(a) applies, and sanctions for those failures under section 117(1)(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of jobseeker support to which the person is entitled under subclause (7).
+- **(12)** Failures under section 115 or 116A by a person to whom subclause (5)﻿(a) applies, and sanctions for those failures under section 117(1)﻿(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of jobseeker support to which the person is entitled under subclause (7).
 
-- **(13)** A person whose sickness benefit was cancelled before 15 July 2013 under section 117(1)(c) is not entitled to receive jobseeker support for 13 weeks from the date of cancellation.
+- **(13)** A person whose sickness benefit was cancelled before 15 July 2013 under section 117(1)﻿(c) is not entitled to receive jobseeker support for 13 weeks from the date of cancellation.
 
-- **(14)** Subclause (13) does not limit section 117(2)(a).
+- **(14)** Subclause (13) does not limit section 117(2)﻿(a).
 
 ## 9: Social Security (Jobseeker Support—Medical Examinations) Regulations 2010
 
 The Social Security (Jobseeker Support—Medical Examinations) Regulations 2010, as renamed and amended on 15 July 2013 by the Social Security (Benefit Categories and Work Focus) Amendment Act 2013, after 14 July 2013—
 
-- **(a)** must be treated as if they specify a kind of health practitioner for the purposes of section 88E(2)(d); and
+- **(a)** must be treated as if they specify a kind of health practitioner for the purposes of section 88E(2)﻿(d); and
 
 - **(b)** may be further amended, revoked, or revoked and replaced, accordingly.
 
@@ -388,7 +388,7 @@ The Social Security (Jobseeker Support—Medical Examinations) Regulations 2010,
 
   - **(b)** an application for a domestic purposes benefit under section 27C, and that is made after 14 July 2013 but before 15 August 2013.
 
-- **(3)** If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (6)(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
+- **(3)** If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (6)﻿(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
 
 - **(4)** If it is determined under subclause (2) that the applicant had no entitlement to the abolished benefit, the applicant's application may (without limiting section 11D(4)) be treated as an application for jobseeker support.
 
@@ -402,27 +402,27 @@ The Social Security (Jobseeker Support—Medical Examinations) Regulations 2010,
 
   - **(b)** had been granted a domestic purposes benefit under section 27C that was subject to a stand down period under sections 80 to 80BA.
 
-- **(7)** Subclause (6) applies to a person even if the benefit in subclause (6)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (8) commences until the reduction or suspension would have ended, or the benefit in subclause (6)(a) or (b) would otherwise have become payable again.
+- **(7)** Subclause (6) applies to a person even if the benefit in subclause (6)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (8) commences until the reduction or suspension would have ended, or the benefit in subclause (6)﻿(a) or (b) would otherwise have become payable again.
 
 - **(8)** A person to whom subclause (6) applies is, subject to subclauses (7) and (9) to (14) and to a review under section 81, entitled to jobseeker support at the appropriate rate in Schedule 9 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
 
-  - **(a)** on 15 July 2013, if subclause (6)(a) applies to the person; or
+  - **(a)** on 15 July 2013, if subclause (6)﻿(a) applies to the person; or
 
-  - **(b)** at the end of the stand down period referred to in subclause (6)(b).
+  - **(b)** at the end of the stand down period referred to in subclause (6)﻿(b).
 
 ### Savings relating to transfer to jobseeker support
 
 - **(9)** Despite section 80BE(5), the **expiry date** of jobseeker support to which a person to whom subclause (6) applies is entitled under subclause (8) is the 12-month anniversary of the date on which the person's domestic purposes benefit under section 27C commenced or, as the case may be, last commenced.
 
-- **(10)** Obligations under sections 102 and 102A, and exemptions from the work test under section 105, that immediately before 15 July 2013 apply to a person to whom subclause (6)(a) applies continue after 14 July 2013 in respect of jobseeker support to which the person is entitled under subclause (8).
+- **(10)** Obligations under sections 102 and 102A, and exemptions from the work test under section 105, that immediately before 15 July 2013 apply to a person to whom subclause (6)﻿(a) applies continue after 14 July 2013 in respect of jobseeker support to which the person is entitled under subclause (8).
 
-- **(11)** A person to whom subclause (6) applies who at the close of 14 July 2013 is subject to an exemption under section 105 from some or all of his or her work test obligations on the ground in regulation 6(2)(d) or (e) of the Social Security (Exemptions under Section 105) Regulations 1998 is deemed to have all of his or her work test obligations deferred under section 88I for a period that is the same as the period for which the exemption was granted under section 105.
+- **(11)** A person to whom subclause (6) applies who at the close of 14 July 2013 is subject to an exemption under section 105 from some or all of his or her work test obligations on the ground in regulation 6(2)﻿(d) or (e) of the Social Security (Exemptions under Section 105) Regulations 1998 is deemed to have all of his or her work test obligations deferred under section 88I for a period that is the same as the period for which the exemption was granted under section 105.
 
-- **(12)** Failures under section 115 by a person to whom subclause (6)(a) applies, and sanctions for those failures under section 117(1)(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of jobseeker support to which the person is entitled under subclause (8).
+- **(12)** Failures under section 115 by a person to whom subclause (6)﻿(a) applies, and sanctions for those failures under section 117(1)﻿(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of jobseeker support to which the person is entitled under subclause (8).
 
-- **(13)** A person whose domestic purposes benefit under section 27C was cancelled before 15 July 2013 under section 117(1)(c) is not entitled to receive jobseeker support for 13 weeks from the date of cancellation.
+- **(13)** A person whose domestic purposes benefit under section 27C was cancelled before 15 July 2013 under section 117(1)﻿(c) is not entitled to receive jobseeker support for 13 weeks from the date of cancellation.
 
-- **(14)** Subclause (13) does not limit section 117(2)(a).
+- **(14)** Subclause (13) does not limit section 117(2)﻿(a).
 
 ## 11: Appeals, and appeal boards, under section 53A
 
@@ -492,15 +492,15 @@ The Social Security (Jobseeker Support—Medical Examinations) Regulations 2010,
 
     - **(iv)** the time when the person's exception and exemption under this clause end under subclause (7).
 
-- **(6)** Despite subclause (5)(b), the chief executive may, in his or her discretion, decide that the period referred to in subclause (4) does not end at the time specified in subclause (5)(b)(ii) or (iii).
+- **(6)** Despite subclause (5)﻿(b), the chief executive may, in his or her discretion, decide that the period referred to in subclause (4) does not end at the time specified in subclause (5)﻿(b)﻿(ii) or (iii).
 
-- **(7)** The exception and exemption under subclause (4)(a) and (b) of a person to whom subclause (1) or (2) applies end under this subclause if the chief executive is satisfied at a time before 15 July 2015 that the amount of work (if any) passed by the person in any period (for example, a semester) in a course in which the person was enrolled was equivalent to half of, or less than half of, a full-time course.
+- **(7)** The exception and exemption under subclause (4)﻿(a) and (b) of a person to whom subclause (1) or (2) applies end under this subclause if the chief executive is satisfied at a time before 15 July 2015 that the amount of work (if any) passed by the person in any period (for example, a semester) in a course in which the person was enrolled was equivalent to half of, or less than half of, a full-time course.
 
 - **(8)** **Full-time course**, in subclause (7), has the same meaning as in regulation 2(1) of the Student Allowances Regulations 1998.
 
-## 13: Residential requirements: overseas residents' entitlements under reciprocity agreements unaffected by section 74AA(1)(c)
+## 13: Residential requirements: overseas residents' entitlements under reciprocity agreements unaffected by section 74AA(1)﻿(c)
 
-Nothing in section 74AA(1)(c) (as replaced on 15 July 2013) applies on or after 15 July 2013 to a benefit granted to a person pursuant to an agreement or convention with the government of another country and at a time before 15 July 2013 when—
+Nothing in section 74AA(1)﻿(c) (as replaced on 15 July 2013) applies on or after 15 July 2013 to a benefit granted to a person pursuant to an agreement or convention with the government of another country and at a time before 15 July 2013 when—
 
 - **(a)** there is in force under section 19(1) of the Social Welfare (Transitional Provisions) Act 1990 an order declaring that the provisions contained in the agreement or convention set out in a schedule of the order had force and effect so far as they relate to New Zealand; and
 
@@ -520,17 +520,17 @@ Nothing in section 74AA(1)(c) (as replaced on 15 July 2013) applies on or afte
 
 - **(1)** This clause applies to a person's failure before 15 July 2013 if it is—
 
-  - **(a)** a failure under section 115(1)(a) (to comply with work test obligations in sections 102 and 102A); or
+  - **(a)** a failure under section 115(1)﻿(a) (to comply with work test obligations in sections 102 and 102A); or
 
-  - **(b)** a failure under section 115(1)(b) (for a beneficiary granted an exemption from the work test, to attend an interview as required under section 105(5)); or
+  - **(b)** a failure under section 115(1)﻿(b) (for a beneficiary granted an exemption from the work test, to attend an interview as required under section 105(5)); or
 
   - **(c)** a failure before 20 August 2012 under section 115A (to comply with independent youth benefits obligations under section 60GAB); or
 
   - **(d)** a failure under section 116A (to comply with work preparation obligations under section 60Q(2) (as replaced on 15 October 2012)); or
 
-  - **(e)** a failure that, under section 171(3)(a), is a failure to comply with the work test for the purposes of section 117 because it is a failure by a young person (as defined in section 157) who is the spouse or partner of a specified beneficiary (as so defined) to comply with obligations placed on that young person under section 171; or
+  - **(e)** a failure that, under section 171(3)﻿(a), is a failure to comply with the work test for the purposes of section 117 because it is a failure by a young person (as defined in section 157) who is the spouse or partner of a specified beneficiary (as so defined) to comply with obligations placed on that young person under section 171; or
 
-  - **(f)** a failure that, under section 171(3)(b), is a failure to comply with section 60Q(2) (as replaced on 15 October 2012) for the purposes of section 116A because it is a failure by a young person (as defined in section 157) who is the spouse or partner of a specified beneficiary (as so defined) to comply with obligations placed on that young person under section 171.
+  - **(f)** a failure that, under section 171(3)﻿(b), is a failure to comply with section 60Q(2) (as replaced on 15 October 2012) for the purposes of section 116A because it is a failure by a young person (as defined in section 157) who is the spouse or partner of a specified beneficiary (as so defined) to comply with obligations placed on that young person under section 171.
 
 - **(2)** The failure and any related sanction under section 117 before 15 July 2013 both continue to count for determining the number of failures of the person, and every appropriate related sanction under section 117, after 14 July 2013.
 
@@ -573,7 +573,7 @@ Nothing in section 74AA(1)(c) (as replaced on 15 July 2013) applies on or afte
 
 - **(2)** The Minister must not recommend the making of regulations under subclause (1) unless satisfied that those regulations—
 
-  - **(a)** are reasonably necessary for either or both of the purposes in subclause (1)(a) and (b); and
+  - **(a)** are reasonably necessary for either or both of the purposes in subclause (1)﻿(a) and (b); and
 
   - **(b)** are consistent with the purposes of this Act.
 
@@ -583,6 +583,6 @@ Nothing in section 74AA(1)(c) (as replaced on 15 July 2013) applies on or afte
 
   - **(b)** provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions repealed, amended, or revoked by those amendments to this Act are to continue to apply, or apply with modifications or additions, as if they had not been repealed, amended, or revoked:
 
-  - **(c)** provide for any other matter necessary for either or both of the purposes in subclause (1)(a) and (b).
+  - **(c)** provide for any other matter necessary for either or both of the purposes in subclause (1)﻿(a) and (b).
 
 - **(4)** No regulations made under this clause may be made, or continue in force, after the close of 14 July 2016.

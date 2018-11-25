@@ -14,7 +14,7 @@ Above section 1A, insert:
 
 ### Part 1 heading
 
-Repeal the Part 1 heading.
+Repeal the Part 1 heading.
 
 ### Cross-heading above section 5
 
@@ -48,9 +48,9 @@ After section 10A, insert:
 
   - **(b)** a decision that a claim for a supported living payment on the ground of sickness, injury, disability, or total blindness is declined, or that any such benefit is cancelled, in either case on medical grounds; or
 
-  - **(c)** a decision under section 60Q(1)(bb) that a person in receipt of a supported living payment on the ground of sickness, injury, disability, or total blindness has the capacity to comply with obligations under section 60Q(3); or
+  - **(c)** a decision under section 60Q(1)﻿(bb) that a person in receipt of a supported living payment on the ground of sickness, injury, disability, or total blindness has the capacity to comply with obligations under section 60Q(3); or
 
-  - **(d)** a decision under section 60Q(1)(bc) that a person in receipt of a supported living payment on the ground of caring for a patient requiring care has the capacity to comply with obligations under section 60Q(3); or
+  - **(d)** a decision under section 60Q(1)﻿(bc) that a person in receipt of a supported living payment on the ground of caring for a patient requiring care has the capacity to comply with obligations under section 60Q(3); or
 
   - **(e)** a decision that a claim for jobseeker support on the ground of sickness, injury, or disability is declined on medical grounds or on grounds relating to a person's capacity for work, or that a person's jobseeker support on the ground of sickness, injury, or disability is cancelled on medical grounds or on grounds relating to the person's capacity for work; or
 
@@ -76,7 +76,7 @@ After section 10A, insert:
 
     - **(iv)** a determination whether the person assessed, being a person who is subject to work test obligations or work preparation obligations under section 60Q, has the capacity to meet those obligations; or
 
-  - **(k)** a decision under section 116C(2)(a) to the effect that a beneficiary does not have a good and sufficient reason, on the ground that the beneficiary is addicted to, or dependent on, controlled drugs, for either or both:
+  - **(k)** a decision under section 116C(2)﻿(a) to the effect that a beneficiary does not have a good and sufficient reason, on the ground that the beneficiary is addicted to, or dependent on, controlled drugs, for either or both:
 
     - **(i)** not complying with a drug testing obligation under section 102B(1):
 
@@ -172,7 +172,7 @@ Repeal section 53A and the cross-heading above section 53A (which reads *Appeals
 
 ### Cross-heading above section 60GAD
 
-Replace the cross-heading (which reads *Further conditions of benefits*, and was inserted on 1 April 1997 by section 16 of the Social Security Amendment Act 1996) above section 60GAD (as inserted on 15 October 2012 by section 39 of the Social Security (Youth Support and Work Focus) Amendment Act 2012) with:
+Replace the cross-heading (which reads *Further conditions of benefits*, and was inserted on 1 April 1997 by section 16 of the Social Security Amendment Act 1996) above section 60GAD (as inserted on 15 October 2012 by section 39 of the Social Security (Youth Support and Work Focus) Amendment Act 2012) with:
 
 ### 1F: Administration: further conditions of benefits, and obligations on beneficiaries
 
@@ -362,13 +362,13 @@ In paragraph (a), replace Part 1 with Parts 1A to 1P.
 
 After section 12J(1), insert:
 
-- **(1AA)** No appeal lies under subsection (1)(a) against a decision under section 88I(2) or (7) against which an appeal lies under section 10B(1)(h) or (i) to the medical board.
+- **(1AA)** No appeal lies under subsection (1)﻿(a) against a decision under section 88I(2) or (7) against which an appeal lies under section 10B(1)﻿(h) or (i) to the medical board.
 
 ### Section 124
 
-In subsection (2)(a)(ii), replace Part 1 with this Act.
+In subsection (2)﻿(a)﻿(ii), replace Part 1 with this Act.
 
-In subsection (2A)(a), replace Part 1 with Parts 1A to 1P.
+In subsection (2A)﻿(a), replace Part 1 with Parts 1A to 1P.
 
 ### Part 3: Consequential amendments to other Acts
 
@@ -378,4 +378,4 @@ In section YA 1, definition of **financially independent**, paragraph (c), repla
 
 ### Legal Services Act 2011 (2011 No 4)
 
-In Schedule 1, clause 2(1)(c), replace Part 1 with any of Parts 1A to 1P.
+In Schedule 1, clause 2(1)﻿(c), replace Part 1 with any of Parts 1A to 1P.

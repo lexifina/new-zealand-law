@@ -6,7 +6,7 @@
 
 ### Child Support Act 1991 (1991 No 142)
 
-In section 2(1), definition of **social security benefit**, paragraph (c)(iii), replace an unemployment benefit with jobseeker support.
+In section 2(1), definition of **social security benefit**, paragraph (c)﻿(iii), replace an unemployment benefit with jobseeker support.
 
 In section 30(3), replace unemployment benefit with jobseeker support.
 
@@ -40,7 +40,7 @@ In regulation 3, definition of **working-age benefit**, paragraph (a), replace a
 
 In regulation 4, definition of **specified benefits**, paragraph (a), replace an unemployment benefit with jobseeker support.
 
-In regulation 10(3)(b), replace an unemployment benefit with jobseeker support.
+In regulation 10(3)﻿(b), replace an unemployment benefit with jobseeker support.
 
 In regulation 13, headings to examples 1, 2, and 3, replace *unemployment beneficiary* with *jobseeker support beneficiary*.
 
@@ -62,6 +62,6 @@ In clause 2, insert in its appropriate numerical order:
 
 ### Student Allowances Regulations 1998 (SR 1998/277)
 
-In regulation 2(1), definition of **supported child**, paragraph (c)(ii), replace an unemployment benefit with jobseeker support.
+In regulation 2(1), definition of **supported child**, paragraph (c)﻿(ii), replace an unemployment benefit with jobseeker support.
 
-In regulation 13(1)(ab), replace an unemployment benefit with jobseeker support.
+In regulation 13(1)﻿(ab), replace an unemployment benefit with jobseeker support.

@@ -2,9 +2,9 @@
 
 - **(1)** In section 3(1), definition of **income-tested benefit**, repeal paragraph (j).
 
-- **(2)** In section 3(1), definition of **part-time work-tested beneficiary**, repeal paragraph (a)(iii).
+- **(2)** In section 3(1), definition of **part-time work-tested beneficiary**, repeal paragraph (a)﻿(iii).
 
-- **(3)** In section 3(1), definition of **work-tested beneficiary** (as replaced on 15 October 2012 by section 33(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012), repeal paragraph (b)(iii).
+- **(3)** In section 3(1), definition of **work-tested beneficiary** (as replaced on 15 October 2012 by section 33(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012), repeal paragraph (b)﻿(iii).
 
 - **(4)** In section 3(1), definition of **work-tested benefit** (as so replaced), paragraph (a),—
 
@@ -28,4 +28,4 @@
 
   .
 
-- **(9)** In section 3(1), repeal the definition of **work-tested widow's beneficiary** (as inserted on 15 October 2012 by section 33(5) of the Social Security (Youth Support and Work Focus) Amendment Act 2012).
+- **(9)** In section 3(1), repeal the definition of **work-tested widow's beneficiary** (as inserted on 15 October 2012 by section 33(5) of the Social Security (Youth Support and Work Focus) Amendment Act 2012).

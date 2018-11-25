@@ -6,7 +6,7 @@
 
 ### Child Support Act 1991 (1991 No 142)
 
-In section 2(1), definition of **social security benefit**, repeal paragraph (c)(iv).
+In section 2(1), definition of **social security benefit**, repeal paragraph (c)﻿(iv).
 
 ### Education Act 1989 (1989 No 80)
 
@@ -26,13 +26,13 @@ In regulation 3, definition of **working-age benefit**, revoke paragraph (b).
 
 ### Social Security (Exemptions under Section 105) Regulations 1998 (SR 1998/270)
 
-Replace regulation 5(2)(g) with:
+Replace regulation 5(2)﻿(g) with:
 
-- **(g)** the person meets the criteria for jobseeker support on the sickness, injury, or disability ground in section 88B(1)(c) or (d) of the Act.
+- **(g)** the person meets the criteria for jobseeker support on the sickness, injury, or disability ground in section 88B(1)﻿(c) or (d) of the Act.
 
-Replace regulation 6(2)(e) with:
+Replace regulation 6(2)﻿(e) with:
 
-- **(e)** the person meets the criteria for jobseeker support on the sickness, injury, or disability ground in section 88B(1)(c) or (d) of the Act.
+- **(e)** the person meets the criteria for jobseeker support on the sickness, injury, or disability ground in section 88B(1)﻿(c) or (d) of the Act.
 
 ### Social Security (Sickness Benefit—Medical Examinations) Regulations 2010 (SR 2010/259)
 
@@ -46,9 +46,9 @@ After regulation 1, insert:
 
 - **(2)** After 14 July 2013 a reference in an enactment or in a document to the Social Security (Sickness Benefit—Medical Examinations) Regulations 2010 must, unless the context otherwise requires, be read as a reference to the Social Security (Jobseeker Support—Medical Examinations) Regulations 2010.
 
-In the heading to regulation 4, replace *54B(1)(d)* with *88E(2)(d)*.
+In the heading to regulation 4, replace *54B(1)﻿(d)* with *88E(2)﻿(d)*.
 
-In regulation 4, replace 54B(1)(d) with 88E(2)(d).
+In regulation 4, replace 54B(1)﻿(d) with 88E(2)﻿(d).
 
 ### Social Security (Temporary Additional Support) Regulations 2005 (SR 2005/334)
 
@@ -76,6 +76,6 @@ In clause 2, insert in its appropriate numerical order:
 
 ### Student Allowances Regulations 1998 (SR 1998/277)
 
-In regulation 2(1), definition of **supported child**, paragraph (c)(ii), delete a sickness benefit,.
+In regulation 2(1), definition of **supported child**, paragraph (c)﻿(ii), delete a sickness benefit,.
 
-Revoke regulation 13(1)(a).
+Revoke regulation 13(1)﻿(a).

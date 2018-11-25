@@ -16,7 +16,7 @@ After section 124, insert:
 
   - **(c)** for supply of goods or services to a beneficiary by way of a redirection of some of the beneficiary's benefit payments, under section 82(6G):
 
-  - **(d)** to meet particular needs of a person by way of special assistance under a welfare programme under section 124(1)(d), under section 124(1BB).
+  - **(d)** to meet particular needs of a person by way of special assistance under a welfare programme under section 124(1)﻿(d), under section 124(1BB).
 
 - **(3)** The chief executive may from time to time, on behalf of the Crown, enter into a contract with any person, body, or organisation (a **preferred supplier**) for the supply of specified goods or services (as defined in subsection (1))—
 

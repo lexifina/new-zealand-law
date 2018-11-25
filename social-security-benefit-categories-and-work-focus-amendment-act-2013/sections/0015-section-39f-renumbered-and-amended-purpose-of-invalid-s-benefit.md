@@ -10,11 +10,11 @@
 
   - **(b)** replace people who— with people because they are people who fall within any 1 of the following 3 categories:.
 
-- **(4)** In section 39F(1)(a), before have,, insert people who, and replace ; or with :.
+- **(4)** In section 39F(1)﻿(a), before have,, insert people who, and replace ; or with :.
 
-- **(5)** In section 39F(1)(b), before are, insert people who, and replace . with :.
+- **(5)** In section 39F(1)﻿(b), before are, insert people who, and replace . with :.
 
-- **(6)** After section 39F(1)(b), insert:
+- **(6)** After section 39F(1)﻿(b), insert:
 
   - **(c)** people who are required to give full-time care and attention at home to some other person (other than their spouse or partner) who is a patient requiring care.
 

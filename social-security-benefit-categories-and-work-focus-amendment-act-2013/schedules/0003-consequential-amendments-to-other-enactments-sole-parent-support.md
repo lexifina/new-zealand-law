@@ -8,7 +8,7 @@
 
 In section 2(1), definition of **social security benefit**, paragraph (a), replace a domestic purposes benefit granted under section 27B with sole parent support granted under section 20D.
 
-In section 2(1), definition of **social security benefit**, repeal paragraph (c)(i).
+In section 2(1), definition of **social security benefit**, repeal paragraph (c)﻿(i).
 
 ### Income Tax Act 2007 (2007 No 97)
 
@@ -18,7 +18,7 @@ In section YA 1, definition of **income-tested benefit**, repeal paragraph (g).
 
 ### Minimum Wage Act 1983 (1983 No 115)
 
-In section 4A(6) (as replaced on 1 May 2013 by section 4 of the Minimum Wage (Starting-out Wage) Amendment Act 2013), definition of **specified social security benefit**, insert in its appropriate alphabetical order:
+In section 4A(6) (as replaced on 1 May 2013 by section 4 of the Minimum Wage (Starting-out Wage) Amendment Act 2013), definition of **specified social security benefit**, insert in its appropriate alphabetical order:
 
 - **(ea)** sole parent support:
 
@@ -26,21 +26,21 @@ In section 4A(6) (as replaced on 1 May 2013 by section 4 of the Minimum Wage
 
 ### Rates Rebate Act 1973 (1973 No 5)
 
-In section 2(1), definition of **income**, paragraph (d)(vii), delete a widow's,.
+In section 2(1), definition of **income**, paragraph (d)﻿(vii), delete a widow's,.
 
-In section 2(1), definition of **income**, paragraph (d)(vii), replace domestic purposes, with sole parent support,.
+In section 2(1), definition of **income**, paragraph (d)﻿(vii), replace domestic purposes, with sole parent support,.
 
 ### Part 2: Regulations amended
 
 ### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 
-Replace regulation 8(1)(a)(i) and (ii) with:
+Replace regulation 8(1)﻿(a)﻿(i) and (ii) with:
 
 - **(i)** sole parent support:
 
 .
 
-In regulation 8(1)(a)(vi), after instead of, insert sole parent support or.
+In regulation 8(1)﻿(a)﻿(vi), after instead of, insert sole parent support or.
 
 ### Social Security (Debt Recovery Suspension) Regulations 2007 (SR 2007/86)
 
@@ -144,10 +144,10 @@ After clause 2(2), insert:
 
 ### Student Allowances Regulations 1998 (SR 1998/277)
 
-In regulation 2(1), definition of **supported child**, paragraph (c)(ii), replace a domestic purposes benefit with sole parent support.
+In regulation 2(1), definition of **supported child**, paragraph (c)﻿(ii), replace a domestic purposes benefit with sole parent support.
 
-In regulation 2(1), definition of **supported child**, paragraph (c)(ii), delete or a widow's benefit.
+In regulation 2(1), definition of **supported child**, paragraph (c)﻿(ii), delete or a widow's benefit.
 
-In regulation 13(1)(b), replace a domestic purposes benefit with sole parent support.
+In regulation 13(1)﻿(b), replace a domestic purposes benefit with sole parent support.
 
 In regulation 13(1), revoke paragraph (f).

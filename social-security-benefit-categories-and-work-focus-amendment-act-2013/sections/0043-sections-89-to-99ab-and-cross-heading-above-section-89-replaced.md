@@ -1,6 +1,6 @@
 # Section 43: Sections 89 to 99AB and cross-heading above section 89 replaced
 
-Replace sections 89 to 99AB and the cross-heading above section 89 with:
+Replace sections 89 to 99AB and the cross-heading above section 89 with:
 
 ### Jobseeker support
 
@@ -40,9 +40,9 @@ Replace sections 89 to 99AB and the cross-heading above section 89 with:
 
 - **(5)** Nothing in subsection (4) affects the entitlement of a person to receive jobseeker support if, during a temporary period, the person has income sufficient to fully abate that benefit but the person otherwise fulfils the conditions of entitlement to that benefit.
 
-- **(6)** Nothing in subsection (1)(a) or (4) affects the entitlement of a person receiving jobseeker support at the rate in clause 1(ab) or (ba) of Schedule 9 to receive jobseeker support if, during a temporary period, the person engages in full-time employment, and the income from that employment and the person's other income when calculated over a 52-week period under section 64(2A) is less than the amount that would fully abate the benefit.
+- **(6)** Nothing in subsection (1)﻿(a) or (4) affects the entitlement of a person receiving jobseeker support at the rate in clause 1(ab) or (ba) of Schedule 9 to receive jobseeker support if, during a temporary period, the person engages in full-time employment, and the income from that employment and the person's other income when calculated over a 52-week period under section 64(2A) is less than the amount that would fully abate the benefit.
 
-- **(7)** A sick or injured person (**A**) may treat as a loss of A's earnings for the purposes of subsection (1)(d) a payment A makes to any other person (**B**) who acts as A's substitute during A's sickness or injury.
+- **(7)** A sick or injured person (**A**) may treat as a loss of A's earnings for the purposes of subsection (1)﻿(d) a payment A makes to any other person (**B**) who acts as A's substitute during A's sickness or injury.
 
 ## 88C: Jobseeker support: grounds of hardship
 

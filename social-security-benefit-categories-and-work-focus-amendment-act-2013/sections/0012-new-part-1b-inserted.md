@@ -1,6 +1,6 @@
 # Section 12: New Part 1B inserted
 
-Replace sections 21, 21A (as inserted on 15 October 2012 by section 35 of the Social Security (Youth Support and Work Focus) Amendment Act 2012), and 24 and the cross-heading above section 21 with:
+Replace sections 21, 21A (as inserted on 15 October 2012 by section 35 of the Social Security (Youth Support and Work Focus) Amendment Act 2012), and 24 and the cross-heading above section 21 with:
 
 ### 1B: Sole parent support
 

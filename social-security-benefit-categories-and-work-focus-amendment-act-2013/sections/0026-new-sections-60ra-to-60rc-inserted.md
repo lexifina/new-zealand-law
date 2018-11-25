@@ -1,6 +1,6 @@
 # Section 26: New sections 60RA to 60RC inserted
 
-After section 60R (as replaced on 15 October 2012 by section 40 of the Social Security (Youth Support and Work Focus) Amendment Act 2012), insert:
+After section 60R (as replaced on 15 October 2012 by section 40 of the Social Security (Youth Support and Work Focus) Amendment Act 2012), insert:
 
 ## 60RA: Social obligations of certain beneficiaries with dependent children
 
@@ -12,7 +12,7 @@ After section 60R (as replaced on 15 October 2012 by section 40 of the Social
 
   - **(c)** is not a young person on whom obligations are placed under section 171(1) or (2).
 
-- **(2)** A dependent child (as defined in section 3(1)) of a person granted a benefit described in subsection (1)(b) is (despite section 3) for the purposes of this section and of all related provisions in this Act (for example, for the purposes of section 60RC) also a dependent child of that person’s spouse or partner (if any).
+- **(2)** A dependent child (as defined in section 3(1)) of a person granted a benefit described in subsection (1)﻿(b) is (despite section 3) for the purposes of this section and of all related provisions in this Act (for example, for the purposes of section 60RC) also a dependent child of that person’s spouse or partner (if any).
 
 - **(3)** A person to whom this section applies has the following social obligations:
 
@@ -56,19 +56,19 @@ After section 60R (as replaced on 15 October 2012 by section 40 of the Social
 
   - **(c)** a programme of early childhood education provided by a school that is currently designated under section 152(1) of the Education Act 1989 as a correspondence school.
 
-- **(2)** The active teaching out of school grounds mentioned in section 60RA(3)(b) on which a person to whom section 60RA applies would qualify for an exemption from some or all of the person's work test obligations in respect of a dependent child (aged 5 years or more but less than 6 years) of the person, are the grounds specified in—
+- **(2)** The active teaching out of school grounds mentioned in section 60RA(3)﻿(b) on which a person to whom section 60RA applies would qualify for an exemption from some or all of the person's work test obligations in respect of a dependent child (aged 5 years or more but less than 6 years) of the person, are the grounds specified in—
 
-  - **(a)** regulation 6(2)(c) of the Social Security (Exemptions under Section 105) Regulations 1998; or
+  - **(a)** regulation 6(2)﻿(c) of the Social Security (Exemptions under Section 105) Regulations 1998; or
 
   - **(b)** an enactment that, with or without modification, replaces, or that corresponds to, that enactment.
 
-- **(3)** Regulations made under section 132 that prescribe, for the purposes of section 60RA(3)(a)(ii) and (b)(i), the minimum extent of, or other required manner of, attending a recognised early childhood education programme may, without limitation,—
+- **(3)** Regulations made under section 132 that prescribe, for the purposes of section 60RA(3)﻿(a)﻿(ii) and (b)﻿(i), the minimum extent of, or other required manner of, attending a recognised early childhood education programme may, without limitation,—
 
   - **(a)** prescribe, for all or any recognised early childhood programmes, target numbers of hours of attendance:
 
   - **(b)** prescribe different minimum numbers of hours of attendance for all or any different recognised early childhood programmes.
 
-- **(4)** **Core check**, for a child and a programme to which section 60RA(3)(e) applies, means a check—
+- **(4)** **Core check**, for a child and a programme to which section 60RA(3)﻿(e) applies, means a check—
 
   - **(a)** of the child's health and well-being; and
 
@@ -88,7 +88,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 - **(1)** A beneficiary who fails without good and sufficient reason to comply with a social obligation is, except as provided in subsections (2) and (3), subject to the sanctions in section 117.
 
-- **(2)** A beneficiary's failure to comply with the social obligation in section 60RA(3)(c) (which relates to specified dependent children being enrolled at and regularly attending a registered school) cannot be the subject of sanctions under section 117 if that failure is the subject of a prosecution commenced against the beneficiary, and not withdrawn before it is finally determined, for an offence against—
+- **(2)** A beneficiary's failure to comply with the social obligation in section 60RA(3)﻿(c) (which relates to specified dependent children being enrolled at and regularly attending a registered school) cannot be the subject of sanctions under section 117 if that failure is the subject of a prosecution commenced against the beneficiary, and not withdrawn before it is finally determined, for an offence against—
 
   - **(a)** section 24(1) of the Education Act 1989 (failure to enrol); or (as the case requires)
 

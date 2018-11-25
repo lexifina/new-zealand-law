@@ -1,6 +1,6 @@
 # Section 29: Section 61A amended (Obligations of spouse or partner of person granted emergency benefit)
 
-- **(1)** In section 61A(1A)(a), replace aged 6 with aged 5.
+- **(1)** In section 61A(1A)﻿(a), replace aged 6 with aged 5.
 
 - **(2)** After section 61A(2), insert:
 

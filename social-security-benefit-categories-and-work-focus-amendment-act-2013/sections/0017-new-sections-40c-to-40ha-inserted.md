@@ -43,17 +43,17 @@ After section 40 (as renumbered by section 16(1)), insert:
 
   - **(a)** that the patient requires the applicant's full-time care and attention; and
 
-  - **(b)** that, but for that care and attention, the patient would have to receive care that is, or that is equivalent to, care of a kind specified in section 40D(1)(a) or (b).
+  - **(b)** that, but for that care and attention, the patient would have to receive care that is, or that is equivalent to, care of a kind specified in section 40D(1)﻿(a) or (b).
 
 - **(2)** The chief executive may, in the chief executive's discretion, require that the patient be examined by a medical practitioner to be nominated for the purpose by the chief executive.
 
-- **(3)** A medical practitioner nominated under subsection (2) must determine whether the patient would, but for the applicant's full-time care and attention, have to receive care that is, or is equivalent to, care of a kind specified in section 40D(1)(a) or (b).
+- **(3)** A medical practitioner nominated under subsection (2) must determine whether the patient would, but for the applicant's full-time care and attention, have to receive care that is, or is equivalent to, care of a kind specified in section 40D(1)﻿(a) or (b).
 
 ## 40F: Supported living payment: on ground of sickness, injury, disability, or total blindness: beneficiary's obligations
 
 A person who is granted a supported living payment on the ground of sickness, injury, disability, or total blindness, must,—
 
-- **(a)** if section 60Q(1)(bb) applies to the person, comply with any requirements under section 60Q(3); and
+- **(a)** if section 60Q(1)﻿(bb) applies to the person, comply with any requirements under section 60Q(3); and
 
 - **(b)** if he or she is a person to whom section 60RA applies, comply with the person's social obligations under section 60RA(3).
 
@@ -73,7 +73,7 @@ A person who is granted a supported living payment on the ground of sickness, in
 
 A person who is granted a supported living payment on the ground of care at home for a patient requiring care, must,—
 
-- **(a)** if section 60Q(1)(bc) applies to the person, comply with any requirements under section 60Q(3); and
+- **(a)** if section 60Q(1)﻿(bc) applies to the person, comply with any requirements under section 60Q(3); and
 
 - **(b)** if he or she is a person to whom section 60RA applies, comply with the person's social obligations under section 60RA(3).
 

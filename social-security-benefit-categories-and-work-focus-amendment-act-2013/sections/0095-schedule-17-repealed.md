@@ -2,6 +2,6 @@
 
 - **(1)** Repeal Schedule 17.
 
-- **(2)** In section 61H(1)(d), replace 17 to with 18,.
+- **(2)** In section 61H(1)﻿(d), replace 17 to with 18,.
 
 - **(3)** In section 61HA(2), delete 17,.

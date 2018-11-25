@@ -6,17 +6,17 @@
 
 ### Accident Compensation Act 2001 (2001 No 49)
 
-In Schedule 1, clause 42(3)(a)(ii), replace of invalid's benefit with and without dependent children of supported living payment.
+In Schedule 1, clause 42(3)﻿(a)﻿(ii), replace of invalid's benefit with and without dependent children of supported living payment.
 
-In Schedule 1, clause 42(3)(b)(ii), replace of invalid's benefit with and without dependent children of supported living payment.
+In Schedule 1, clause 42(3)﻿(b)﻿(ii), replace of invalid's benefit with and without dependent children of supported living payment.
 
 ### Child Support Act 1991 (1991 No 142)
 
-In section 2(1), definition of **social security benefit**, paragraph (c)(ii), replace an invalid's benefit granted under section 40 with a supported living payment granted under section 40B on the ground of sickness, injury, disability, or total blindness.
+In section 2(1), definition of **social security benefit**, paragraph (c)﻿(ii), replace an invalid's benefit granted under section 40 with a supported living payment granted under section 40B on the ground of sickness, injury, disability, or total blindness.
 
 In section 30(2), replace invalid's benefit with supported living payment.
 
-In section 30(4)(a), replace invalid's benefit with supported living payment.
+In section 30(4)﻿(a), replace invalid's benefit with supported living payment.
 
 In section 30(5), definition of **gross married rate of invalid's benefit**, replace *invalid's benefit* with *supported living payment*.
 
@@ -36,7 +36,7 @@ In section YA 1, definition of **income-tested benefit**, paragraph (d), replace
 
 ### Minimum Wage Act 1983 (1983 No 115)
 
-In section 4A(6) (as replaced on 1 May 2013 by section 4 of the Minimum Wage (Starting-out Wage) Amendment Act 2013), definition of **specified social security benefit**, insert in its appropriate alphabetical order:
+In section 4A(6) (as replaced on 1 May 2013 by section 4 of the Minimum Wage (Starting-out Wage) Amendment Act 2013), definition of **specified social security benefit**, insert in its appropriate alphabetical order:
 
 - **(eb)** supported living payment:
 
@@ -44,17 +44,17 @@ In section 4A(6) (as replaced on 1 May 2013 by section 4 of the Minimum Wage
 
 ### New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84)
 
-In section 17(2)(c), replace an invalid's benefit with a supported living payment.
+In section 17(2)﻿(c), replace an invalid's benefit with a supported living payment.
 
 ### Rates Rebate Act 1973 (1973 No 5)
 
-In section 2(1), definition of **income**, paragraph (d)(vii), replace invalid's, with any supported living payment,.
+In section 2(1), definition of **income**, paragraph (d)﻿(vii), replace invalid's, with any supported living payment,.
 
 ### Part 2: Regulations amended
 
 ### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 
-Replace regulation 8(1)(a)(iii) with:
+Replace regulation 8(1)﻿(a)﻿(iii) with:
 
 - **(iii)** supported living payment:
 
@@ -66,9 +66,9 @@ In regulation 3, definition of **working-age benefit**, paragraph (f), replace a
 
 ### Social Security (Exemptions under Section 105) Regulations 1998 (SR 1998/270)
 
-In regulation 5(2)(a)(ii), replace an invalid's benefit under with a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of.
+In regulation 5(2)﻿(a)﻿(ii), replace an invalid's benefit under with a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of.
 
-In regulation 6(2)(a)(ii), replace an invalid's benefit under with a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of.
+In regulation 6(2)﻿(a)﻿(ii), replace an invalid's benefit under with a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of.
 
 ### Social Security (Invalid's Benefit) Regulations 1998 (SR 1998/241)
 
@@ -82,7 +82,7 @@ After regulation 1, insert:
 
 - **(2)** After 14 July 2013 a reference in an enactment or in a document to the Social Security (Invalid’s Benefit) Regulations 1998 must, unless the context otherwise requires, be read as a reference to the Social Security (Supported Living Payments Benefit) Regulations 1998.
 
-In regulation 2, replace 40(2)(a) with 40B(2)(a).
+In regulation 2, replace 40(2)﻿(a) with 40B(2)﻿(a).
 
 ### Social Security (Period of Income Assessment) Regulations 1996 (SR 1996/128)
 
@@ -174,12 +174,12 @@ In clause 2, insert in its appropriate numerical order:
 
 ### Student Allowances Regulations 1998 (SR 1998/277)
 
-In regulation 2(1), definition of **supported child**, paragraph (c)(ii), replace an invalid's benefit, with or a supported living payment.
+In regulation 2(1), definition of **supported child**, paragraph (c)﻿(ii), replace an invalid's benefit, with or a supported living payment.
 
-In regulation 13(1)(e), replace an invalid's benefit with a supported living payment.
+In regulation 13(1)﻿(e), replace an invalid's benefit with a supported living payment.
 
 ### Taxation (Abated Interim Payments of subparts MA to MF and MZ Credit) Regulations 2002 (SR 2002/52)
 
-In regulation 3(1)(a), replace an invalids' benefit with a supported living payment on the ground of sickness, injury, disability, or total blindness.
+In regulation 3(1)﻿(a), replace an invalids' benefit with a supported living payment on the ground of sickness, injury, disability, or total blindness.
 
-In regulation 3(1)(b), replace an invalid's benefit with a supported living payment on the ground of sickness, injury, disability, or total blindness.
+In regulation 3(1)﻿(b), replace an invalid's benefit with a supported living payment on the ground of sickness, injury, disability, or total blindness.

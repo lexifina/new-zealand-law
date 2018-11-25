@@ -12,6 +12,6 @@
 
   - **(1A)** Subsection (1) is subject to subsections (1B) and (1C).
 
-  - **(1B)** Cancellation under subsection (1)(c) of the person's benefit (unless it is not a main benefit under this Act) is the sanction that the chief executive must apply if any failure referred to in subsection (1) is a failure under section 116B(1)(e) to comply with the obligation in section 102A(1)(b) (the work test obligation to accept any offer of suitable employment).
+  - **(1B)** Cancellation under subsection (1)﻿(c) of the person's benefit (unless it is not a main benefit under this Act) is the sanction that the chief executive must apply if any failure referred to in subsection (1) is a failure under section 116B(1)﻿(e) to comply with the obligation in section 102A(1)﻿(b) (the work test obligation to accept any offer of suitable employment).
 
-  - **(1C)** Subsection (1B) applies whether the failure under section 116B(1)(e) and that is mentioned in subsection (1B) is for the purposes of subsection (1) a first, a second, or a third failure.
+  - **(1C)** Subsection (1B) applies whether the failure under section 116B(1)﻿(e) and that is mentioned in subsection (1B) is for the purposes of subsection (1) a first, a second, or a third failure.

@@ -1,6 +1,6 @@
 # Section 48: Sections 115 and 116A replaced
 
-Replace sections 115 and 116A (section 116A having been inserted on 15 October 2012 by section 43 of the Social Security (Youth Support and Work Focus) Amendment Act 2012) with:
+Replace sections 115 and 116A (section 116A having been inserted on 15 October 2012 by section 43 of the Social Security (Youth Support and Work Focus) Amendment Act 2012) with:
 
 ## 116B: Failures to comply with obligations
 
@@ -8,7 +8,7 @@ Replace sections 115 and 116A (section 116A having been inserted on 15 October�
 
 ### Obligations related to contracted service providers
 
-  - **(a)** the chief executive considers that the person has, without a good and sufficient reason, failed to comply with an obligation under section 60GAG(1) to comply with a requirement under section 60GAG(1)(a) to (d); or
+  - **(a)** the chief executive considers that the person has, without a good and sufficient reason, failed to comply with an obligation under section 60GAG(1) to comply with a requirement under section 60GAG(1)﻿(a) to (d); or
 
 ### Social obligations of certain beneficiaries with dependent children
 
@@ -22,7 +22,7 @@ Replace sections 115 and 116A (section 116A having been inserted on 15 October�
 
 ### Work test obligations (including drug testing obligations) and work-tested beneficiaries
 
-  - **(e)** the person is a work-tested beneficiary, and the chief executive considers that the person has, without a good and sufficient reason, failed to comply with any of the work test obligations as set out in section 102A (including, without limitation, any drug testing obligations under section 102B(1) that, under section 102A(1A), are included in, and form part of, a work test obligation under section 102A(1)(a), (c), or (f)(ii) or (iv)); or
+  - **(e)** the person is a work-tested beneficiary, and the chief executive considers that the person has, without a good and sufficient reason, failed to comply with any of the work test obligations as set out in section 102A (including, without limitation, any drug testing obligations under section 102B(1) that, under section 102A(1A), are included in, and form part of, a work test obligation under section 102A(1)﻿(a), (c), or (f)﻿(ii) or (iv)); or
 
   - **(f)** the person is required by this paragraph to be treated as a person to whom paragraph (e) applies because the person fails, without good and sufficient reason, to apply for suitable employment that requires candidates to undertake drug tests; or
 
@@ -34,11 +34,11 @@ Replace sections 115 and 116A (section 116A having been inserted on 15 October�
 
   - **(i)** the person is a beneficiary granted an exemption from the work test, and the chief executive considers that the person has, without a good and sufficient reason, failed to attend an interview as required under section 105(5).
 
-- **(2)** Section 60H(6) and (7) (which relate to dealing with voluntary unemployment or loss of employment through misconduct, etc) apply with all necessary modifications to a person to whom subsection (1)(g) or (h) of this section applies.
+- **(2)** Section 60H(6) and (7) (which relate to dealing with voluntary unemployment or loss of employment through misconduct, etc) apply with all necessary modifications to a person to whom subsection (1)﻿(g) or (h) of this section applies.
 
-- **(3)** A work-tested beneficiary who indicates that he or she would fail a drug test that an employer would require for an opportunity of suitable employment is for the purposes of subsection (1)(f) taken to be a person who fails, without good and sufficient reason, to apply for suitable employment that requires candidates to undertake drug tests (and therefore to be a person required by subsection (1)(f) to be treated as a person to whom subsection (1)(e) applies).
+- **(3)** A work-tested beneficiary who indicates that he or she would fail a drug test that an employer would require for an opportunity of suitable employment is for the purposes of subsection (1)﻿(f) taken to be a person who fails, without good and sufficient reason, to apply for suitable employment that requires candidates to undertake drug tests (and therefore to be a person required by subsection (1)﻿(f) to be treated as a person to whom subsection (1)﻿(e) applies).
 
-- **(4)** Subsection (3) does not limit the generality of subsections (1)(e) and (f).
+- **(4)** Subsection (3) does not limit the generality of subsections (1)﻿(e) and (f).
 
 ## 116C: Good and sufficient reasons for specified failures to comply
 
@@ -66,6 +66,6 @@ Replace sections 115 and 116A (section 116A having been inserted on 15 October�
 
   - **(e)** that the person falls within, or the person's circumstances fall within, another ground or other grounds specified for the purposes of this paragraph by regulations made under section 132.
 
-- **(3)** A beneficiary who has 1 or more dependent children has for the purposes of section 116B a good and sufficient reason for not participating in or completing any activity required under section 102A(1)(f) if the activity involves participation during hours when it would be unreasonable to expect any dependent child of the person to be without that person's supervision.
+- **(3)** A beneficiary who has 1 or more dependent children has for the purposes of section 116B a good and sufficient reason for not participating in or completing any activity required under section 102A(1)﻿(f) if the activity involves participation during hours when it would be unreasonable to expect any dependent child of the person to be without that person's supervision.
 
 - **(4)** This section does not limit the generality of section 116B.

@@ -1,6 +1,6 @@
 # Section 7: New section 3B inserted (Status of examples)
 
-After section 3 (but before the section 3C inserted by section 139 of this Act), insert:
+After section 3 (but before the section 3C inserted by section 139 of this Act), insert:
 
 ## 3B: Status of examples
 

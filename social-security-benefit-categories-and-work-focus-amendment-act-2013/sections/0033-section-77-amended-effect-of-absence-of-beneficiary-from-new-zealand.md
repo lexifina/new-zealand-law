@@ -1,6 +1,6 @@
 # Section 33: Section 77 amended (Effect of absence of beneficiary from New Zealand)
 
-- **(1)** In the heading to section 77, after *New Zealand*, insert *: provisions*.
+- **(1)** In the heading to section 77, after *New Zealand*, insert *: provisions*.
 
 - **(2)** Replace section 77(1), (2), (3), and (3A) with:
 
@@ -22,7 +22,7 @@
 
     - **(c)** the chief executive is satisfied that the 1 or more absences do not affect the beneficiary's eligibility for the benefit.
 
-  - **(2A)** The kinds of benefits referred to in subsections (2)(a) and (3)(a) are—
+  - **(2A)** The kinds of benefits referred to in subsections (2)﻿(a) and (3)﻿(a) are—
 
     - **(a)** sole parent support for a work-tested beneficiary:
 
