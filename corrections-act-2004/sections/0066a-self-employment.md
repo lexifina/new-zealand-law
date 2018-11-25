@@ -1,6 +1,6 @@
 # Section 66A: Self-employment
 
-- **(1)** Every prisoner (other than a prisoner who is only awaiting trial or on remand or who is detained under the Immigration Act 2009) may, subject to the prison manager's approval, be self-employed while in custody and be employed in that work within the prison or outside the prison in which he or she is detained.
+- **(1)** Every prisoner (other than a prisoner who is only awaiting trial or on remand or who is detained under the Immigration Act 2009) may, subject to the prison manager's approval, be self-employed while in custody and be employed in that work within the prison or outside the prison in which he or she is detained.
 
 - **(2)** The prison manager must not approve a prisoner to be self-employed under this section unless the work—
 

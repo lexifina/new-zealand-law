@@ -16,7 +16,7 @@
 
   **allowance** means an allowance established (whether established for the first time or continued) by regulations made under section 303 of the Education Act 1989
 
-  **benefit** has the same meaning as in section 3(1) of the Social Security Act 1964
+  **benefit** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
   **discrepancy** has the same meaning as in section 97 of the Privacy Act 1993
 
@@ -33,4 +33,5 @@
 ## History
 
 - Section 180C: inserted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180C(2) *benefit*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 180C(2) *student loan*: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
