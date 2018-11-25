@@ -2,19 +2,15 @@
 
 In this section and in sections 41B to 41J, unless the context otherwise requires,—
 
-**benefit**—
+**benefit** means a benefit as defined in Schedule 2 of the Social Security Act 2018 other than—
 
-- **(a)** means a benefit within the meaning of the Social Security Act 1964; but
+- **(a)** an orphan’s benefit payable under section 43 of that Act:
 
-- **(b)** does not include—
+- **(b)** an unsupported child’s benefit payable under section 46 of that Act:
 
-  - **(i)** an orphan's benefit payable under section 28 of the Social Security Act 1964; or
+- **(c)** a child disability allowance payable under section 78 of that Act:
 
-  - **(ii)** an unsupported child's benefit payable under section 29 of that Act; or
-
-  - **(iii)** a child disability allowance payable under section 39A of that Act; or
-
-  - **(iv)** a disability allowance payable under section 69C of that Act
+- **(d)** a disability allowance payable under section 85 of that Act
 
 **deduction notice** means a notice issued under section 41B
 
@@ -47,3 +43,4 @@ In this section and in sections 41B to 41J, unless the context otherwise require
 ## History
 
 - Section 41A: inserted, on 2 September 2013, by section 14 of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 41A *benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

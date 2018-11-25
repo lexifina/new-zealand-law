@@ -22,7 +22,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 11
 
-Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): section 68
+Social Security Act 2018 (2018 No 32): section 459
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
@@ -39,8 +39,6 @@ Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 
 Legal Services Amendment Act (No 2) 2013
 
 Legal Services Amendment Act 2013
-
-Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): section 138
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
