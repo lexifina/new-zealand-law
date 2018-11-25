@@ -10,6 +10,6 @@
 
 - **(2)** Section 80(3) is amended by omitting unless subsection (11) applies.
 
-- **(3)** Section 80(5)(b) is amended by inserting , an independent youth benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit after purposes benefit.
+- **(3)** Section 80(5)﻿(b) is amended by inserting , an independent youth benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit after purposes benefit.
 
 - **(4)** Subsections (9), (11), and (12) of section 80 are repealed.

@@ -10,7 +10,7 @@ Add to definition of non-entitlement period:
 
 .
 
-### Section 99(4)(ab)
+### Section 99(4)﻿(ab)
 
 Insert or other obligations after work test.
 
@@ -20,11 +20,11 @@ Omit 60HA and substitute 60GAB(5).
 
 ### Section 123
 
-Insert or obligations under section 60GAB after section 60HA in subsection (1)(b)(ia).
+Insert or obligations under section 60GAB after section 60HA in subsection (1)﻿(b)﻿(ia).
 
 Insert *or obligations under section 60GAB* after *section 60HA* in the heading.
 
-### Section 123B(5)(a)
+### Section 123B(5)﻿(a)
 
 Insert or obligations under section 60GAB after section 60HA.
 

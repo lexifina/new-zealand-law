@@ -68,7 +68,7 @@ The following sections are inserted after section 132G:
 
   - **(i)** the treatment of loss attributing qualifying companies (within the meaning of the Income Tax Act 2004).
 
-- **(3)** Subsection (2)(d) applies to businesses and trades however they are carried on.
+- **(3)** Subsection (2)﻿(d) applies to businesses and trades however they are carried on.
 
 - **(4)** Subsection (3) does not limit or affect the generality of subsection (1).
 
@@ -76,7 +76,7 @@ The following sections are inserted after section 132G:
 
 ## 132I: Rules relating to determination by chief executive of deprivation of property or income
 
-- **(1)** The Governor-General may, by Order in Council, for the purposes of section 74(1)(d) make rules—
+- **(1)** The Governor-General may, by Order in Council, for the purposes of section 74(1)﻿(d) make rules—
 
   - **(a)** relating to the deprivation of property, income, or both; and
 

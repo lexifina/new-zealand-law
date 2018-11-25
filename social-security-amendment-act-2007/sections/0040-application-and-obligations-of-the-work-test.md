@@ -26,13 +26,13 @@
 
     - **(b)** cannot be required under subsection (1) to undertake activity in the community (whether or not it is included in his or her job seeker agreement).
 
-  - **(2B)** Subsection (2)(h) applies whether or not a beneficiary is subject to a sanction for failing to comply with the work test.
+  - **(2B)** Subsection (2)﻿(h) applies whether or not a beneficiary is subject to a sanction for failing to comply with the work test.
 
   - **(2C)** This subsection applies to a work-tested beneficiary who—
 
-    - **(a)** has not been required to co-operate in developing a job-seeker agreement in accordance with subsection (2)(e); or
+    - **(a)** has not been required to co-operate in developing a job-seeker agreement in accordance with subsection (2)﻿(e); or
 
-    - **(b)** has not signed, or has failed or refused to co-operate in developing or signing, a job-seeker agreement in accordance with subsection (2)(e).
+    - **(b)** has not signed, or has failed or refused to co-operate in developing or signing, a job-seeker agreement in accordance with subsection (2)﻿(e).
 
 - **(3)** Section 102(3) is amended by inserting or activity in the community after activity.
 

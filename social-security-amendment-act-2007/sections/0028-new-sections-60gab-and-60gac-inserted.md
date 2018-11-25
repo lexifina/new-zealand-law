@@ -50,6 +50,6 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 - **(b)** the consequences of failure to comply with the obligations and, in particular, the sanctions that may be imposed under section 115A.
 
-- **(2)** Section 60F(3)(c) is consequentially repealed.
+- **(2)** Section 60F(3)﻿(c) is consequentially repealed.
 
 - **(3)** Sections 77(2) and (3) are consequentially amended by omitting an independent youth benefit, or invalid's benefit, for a work-tested beneficiary and substituting or an invalid's benefit, for a work-tested beneficiary, or an independent youth benefit.

@@ -1,6 +1,6 @@
 # Section 36: Commencement of benefits
 
-Section 80(2)(a) is amended by—
+Section 80(2)﻿(a) is amended by—
 
 - **(a)** inserting or an independent youth benefit after work-tested benefit; and
 

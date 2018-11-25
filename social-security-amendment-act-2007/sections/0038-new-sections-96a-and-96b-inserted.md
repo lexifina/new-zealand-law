@@ -6,7 +6,7 @@ The following sections are inserted before section 97:
 
 - **(1)** This section applies to a person who contacts the department requesting financial assistance on or after the commencement of this section.
 
-- **(2)** If the chief executive considers that the appropriate financial assistance for the person would be an unemployment benefit, the chief executive may (for the purpose stated in section 1A(a)(ii)) require him or her to do any or all of the following:
+- **(2)** If the chief executive considers that the appropriate financial assistance for the person would be an unemployment benefit, the chief executive may (for the purpose stated in section 1A(a)﻿(ii)) require him or her to do any or all of the following:
 
   - **(a)** undertake one or more stated pre-benefit activities:
 
@@ -16,7 +16,7 @@ The following sections are inserted before section 97:
 
 - **(3)** A requirement under subsection (2) may be oral or written.
 
-- **(4)** A pre-benefit activity stated under subsection (2)(a) must be available for the person to undertake not later than 10 working days after the date of first contact.
+- **(4)** A pre-benefit activity stated under subsection (2)﻿(a) must be available for the person to undertake not later than 10 working days after the date of first contact.
 
 - **(5)** The chief executive is not required to investigate the person's claim for an unemployment benefit under section 12 unless satisfied that the person has undertaken any required pre-benefit activities.
 
@@ -38,9 +38,9 @@ The following sections are inserted before section 97:
 
   - **(a)** his or her application for an unemployment benefit has lapsed under subsection (7); or
 
-  - **(b)** he or she has been refused an unemployment benefit under subsection (10)(a); or
+  - **(b)** he or she has been refused an unemployment benefit under subsection (10)﻿(a); or
 
-  - **(c)** his or her grant of unemployment benefit has been terminated under subsection (10)(b).
+  - **(c)** his or her grant of unemployment benefit has been terminated under subsection (10)﻿(b).
 
 - **(12)** A person to whom subsection (11) applies cannot become entitled to an unemployment benefit without applying for it again and establishing his or her eligibility to receive it.
 

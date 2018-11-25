@@ -12,9 +12,9 @@ The following section is inserted after section 11C:
 
   - **(b)** any supporting evidence (for example, a medical certificate) reasonably required by the chief executive.
 
-- **(3)** The form referred to in subsection (2)(a) does not have to refer to a benefit of any particular kind.
+- **(3)** The form referred to in subsection (2)﻿(a) does not have to refer to a benefit of any particular kind.
 
-- **(4)** The receipt by the department of a completed application form relating to a benefit of one kind is sufficient compliance with subsection (2)(a) to enable the granting of a benefit of another kind.
+- **(4)** The receipt by the department of a completed application form relating to a benefit of one kind is sufficient compliance with subsection (2)﻿(a) to enable the granting of a benefit of another kind.
 
 - **(5)** The chief executive—
 

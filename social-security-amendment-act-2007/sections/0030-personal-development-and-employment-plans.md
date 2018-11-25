@@ -30,7 +30,7 @@
 
     - **(b)** cannot be required under subsection (1) to undertake activity in the community (whether or not it is included in his or her personal development and employment plan).
 
-  - **(3B)** Subsection (3A)(a) does not prevent the inclusion in a person's personal development and employment plan of provisions relating to his or her undertaking activity in the community.
+  - **(3B)** Subsection (3A)﻿(a) does not prevent the inclusion in a person's personal development and employment plan of provisions relating to his or her undertaking activity in the community.
 
 - **(3)** Section 60Q(6) is repealed and the following subsections are substituted:
 
