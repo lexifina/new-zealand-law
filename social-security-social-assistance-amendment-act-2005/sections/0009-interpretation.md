@@ -14,8 +14,6 @@
 
   - **(b)** in any other case, the period of 26 weeks immediately before the later of the dates referred to in subparagraphs (i) and (ii) of paragraph (a)
 
-  .
-
 - **(2)** The definition of *income* in section 80B of the principal Act is amended by repealing subparagraph (x) of paragraph (a).
 
 - **(3)** Section 80B of the principal Act is amended by adding the following definition:
