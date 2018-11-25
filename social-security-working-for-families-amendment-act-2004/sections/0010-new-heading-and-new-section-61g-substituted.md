@@ -58,6 +58,6 @@ The principal Act is amended by repealing section 61G and the heading immediatel
 
   **essential costs** means the sum of a person's allowable costs and standard costs
 
-  **standard costs** has the same meaning as in section 132AB(1)(b)
+  **standard costs** has the same meaning as in section 132AB(1)﻿(b)
 
   **tax credit** means a credit of tax or amount received under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994.

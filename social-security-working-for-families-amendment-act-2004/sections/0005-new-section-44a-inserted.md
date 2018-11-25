@@ -12,7 +12,7 @@
 
   - **(b)** with the agreement of the chief executive, is undertaking open employment for a period agreed with the chief executive to establish whether he or she can sustain such employment.
 
-- **(3)** The period of open employment agreed with the chief executive under subsection (2)(b) must not exceed 26 weeks but the anticipated duration of that employment may be for a longer period than the agreed period.
+- **(3)** The period of open employment agreed with the chief executive under subsection (2)﻿(b) must not exceed 26 weeks but the anticipated duration of that employment may be for a longer period than the agreed period.
 
 - **(4)** A person to whom subsection (2) applies does not lose his or her entitlement to an invalid's benefit by reason only of working 15 or more hours a week in open employment during the agreed period.
 

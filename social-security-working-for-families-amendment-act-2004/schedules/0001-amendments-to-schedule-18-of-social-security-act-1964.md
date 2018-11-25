@@ -24,8 +24,6 @@ Repeal paragraphs (e) to (g) of the definition of *base rate*, and substitute:
 
   - **(iii)** the maximum weekly rate of unemployment benefit that would have been payable in respect of his or her, spouse
 
-.
-
 ### Part 1 clause 2
 
 Repeal paragraph (a).

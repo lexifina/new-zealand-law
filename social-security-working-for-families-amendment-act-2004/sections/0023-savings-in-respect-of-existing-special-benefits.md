@@ -16,7 +16,7 @@
 
   - **(b)** any direction given under section 5 relating to the former section 61G (being a direction in force immediately before the commencement of this section).
 
-- **(3)** To avoid doubt, the Minister may from time to time, under section 5, amend or revoke any direction referred to in subsection (2)(b).
+- **(3)** To avoid doubt, the Minister may from time to time, under section 5, amend or revoke any direction referred to in subsection (2)﻿(b).
 
 - **(4)** While the former section 61G continues to apply to a person, the person and his or her spouse may not apply for or be granted, temporary additional support under section 61G of the principal Act.
 

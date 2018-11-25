@@ -16,8 +16,6 @@
 
   - **(b)** for the prescribed period.
 
-- **(2)** The definition of *benefit* in section 3(1) of the principal Act is consequentially amended by inserting, after paragraph (b)(iv), the following subparagraph:
+- **(2)** The definition of *benefit* in section 3(1) of the principal Act is consequentially amended by inserting, after paragraph (b)﻿(iv), the following subparagraph:
 
   - **(iva)** childcare assistance payable under section 61GA:
-
-  .
