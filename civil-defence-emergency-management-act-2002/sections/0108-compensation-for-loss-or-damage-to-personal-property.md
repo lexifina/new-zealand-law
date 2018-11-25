@@ -30,7 +30,7 @@
 
 - **(7)** A payment of compensation by the Crown under this section must be made out of public money appropriated by Parliament for the purpose.
 
-- **(8)** Despite anything to the contrary in the Social Security Act 1964, nothing in this section may be construed as to in any way limit or affect the entitlement of any person to any benefit under that Act.
+- **(8)** Despite anything to the contrary in the Social Security Act 2018, nothing in this section may be construed as to in any way limit or affect the entitlement of any person to any benefit under that Act.
 
 ## History
 
@@ -39,3 +39,4 @@
 - Section 108(5)﻿(a): amended, at 9.59 pm on 29 November 2016, by section 35(2) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 108(5)﻿(b)﻿(iii): amended, at 9.59 pm on 29 November 2016, by section 35(3) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 108(5)﻿(b)﻿(iv): amended, at 9.59 pm on 29 November 2016, by section 35(4) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 108(8): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

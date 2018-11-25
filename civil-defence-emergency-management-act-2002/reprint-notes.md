@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Civil Defence Emergency Management Amendment Act 2017
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
