@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): sections 391–395
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)

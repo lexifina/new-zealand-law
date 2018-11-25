@@ -22,10 +22,11 @@
 
   - **(a)** the amount of an income-tested benefit; and
 
-  - **(b)** any amount that was paid to the Commissioner in accordance with section 83A of the Social Security Act 1964 for income tax payable on that income-tested benefit
+  - **(b)** any amount that was paid to the Commissioner in accordance with sections 349, 350, 351, and 352 of the Social Security Act 2018 for income tax payable on that income-tested benefit
 
   **income-tested benefit** means an income-tested benefit as defined in section YA 1 of the Income Tax Act 2007.
 
 ## History
 
 - Section 40(2A): inserted (with effect on 1 April 2012), on 12 April 2012, by section 15 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 40(4) *equivalent gross amount* paragraph (b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

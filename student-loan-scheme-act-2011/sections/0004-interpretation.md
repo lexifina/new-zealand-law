@@ -36,7 +36,7 @@
 
   - **(b)** includes that entity’s international, national, and regional branches, offices, sections, organisations, affiliates, members, associations, and programmes at that relevant time
 
-  **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964
+  **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 2018
 
   **Commissioner** means the Commissioner of Inland Revenue as defined in section 3(1) of the Tax Administration Act 1994
 
@@ -74,7 +74,7 @@
 
   **late payment interest** means interest that a borrower is liable to pay under section 139(1)
 
-  **lender** means the Crown acting by and through the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964
+  **lender** means the Crown acting by and through the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 2018
 
   **list** means, in relation to an entity, to include the entity as a charity in the list kept under section 27A
 
@@ -272,6 +272,7 @@
 - Section 4(1) *annual total deduction*: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 71 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *borrower deduction*: replaced (with effect on 1 April 2012), on 8 March 2014, by section 4 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 - Section 4(1) *charity*: replaced, on 14 May 2016, by section 4(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) *chief executive*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 4(1) *consolidated loan balance* paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *consolidated loan balance* paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *declaration of adjusted net income*: repealed, on 14 May 2016, by section 4(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -280,6 +281,7 @@
 - Section 4(1) *interim payment*: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(4) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *late filing penalty*: repealed, on 14 May 2016, by section 4(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *late notification penalty*: inserted, on 14 May 2016, by section 4(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) *lender*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 4(1) *list*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *loan balance* paragraph (a)﻿(iva): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *main income equalisation account*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

@@ -22,7 +22,7 @@
 
   - **(e)** the loan manager, or an employee of the loan manager who is authorised by the chief executive to disclose and receive information under this section
 
-  **specified department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964.
+  **specified department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 2018.
 
 ## History
 
@@ -30,3 +30,4 @@
 - Section 207(2): repealed, on 31 August 2017, by section 379(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2007 No 14).
 - Section 207(3): repealed, on 31 August 2017, by section 379(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2007 No 14).
 - Section 207(4): amended, on 31 August 2017, by section 379(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2007 No 14).
+- Section 207(5) *specified department*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
