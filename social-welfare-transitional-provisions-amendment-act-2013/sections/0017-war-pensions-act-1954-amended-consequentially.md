@@ -6,10 +6,10 @@
 
   - **(a)** section 68(3):
 
-  - **(b)** section 69(1)(b):
+  - **(b)** section 69(1)﻿(b):
 
   - **(c)** section 74E:
 
-  - **(d)** section 74J(1)(a):
+  - **(d)** section 74J(1)﻿(a):
 
-  - **(e)** section 74N(1)(b).
+  - **(e)** section 74N(1)﻿(b).

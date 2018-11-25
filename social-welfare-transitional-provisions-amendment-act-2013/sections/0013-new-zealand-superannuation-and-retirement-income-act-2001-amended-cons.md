@@ -10,6 +10,6 @@
 
   - **(c)** section 21:
 
-  - **(d)** section 26(1)(a):
+  - **(d)** section 26(1)﻿(a):
 
-  - **(e)** section 30(1)(b).
+  - **(e)** section 30(1)﻿(b).

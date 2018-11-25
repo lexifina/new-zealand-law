@@ -4,6 +4,6 @@
 
 - **(2)** In the following provisions, replace (Transitional Provisions) with (Reciprocity Agreements, and New Zealand Artificial Limb Service):
 
-  - **(a)** section 85B(4)(a) and (b):
+  - **(a)** section 85B(4)﻿(a) and (b):
 
   - **(b)** section 85B(7), definition of **social security agreement**, paragraph (a).

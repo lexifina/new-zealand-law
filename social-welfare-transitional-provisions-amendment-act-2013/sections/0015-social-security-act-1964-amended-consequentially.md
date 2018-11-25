@@ -4,37 +4,37 @@
 
 - **(2)** In section 3(1), definition of *benefit*, paragraph (a), before ; and, insert (including, without limitation, any such benefit payable under this Act by virtue of an agreement or convention given effect in relation to New Zealand by an order under section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990).
 
-- **(3)** In section 3(1), definition of *benefit*, paragraph (b)(i), after 1954, insert (including, without limitation, any New Zealand superannuation, or veteran's pension, payable under that Act by virtue of an agreement or convention given effect in relation to New Zealand by an order under section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990).
+- **(3)** In section 3(1), definition of *benefit*, paragraph (b)﻿(i), after 1954, insert (including, without limitation, any New Zealand superannuation, or veteran's pension, payable under that Act by virtue of an agreement or convention given effect in relation to New Zealand by an order under section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990).
 
 - **(4)** In the following provisions, replace (Transitional Provisions) with (Reciprocity Agreements, and New Zealand Artificial Limb Service) in each place:
 
   - **(a)** section 5(1):
 
-  - **(b)** section 10A(1)(b):
+  - **(b)** section 10A(1)﻿(b):
 
-  - **(c)** section 11(2)(f):
+  - **(c)** section 11(2)﻿(f):
 
   - **(d)** section 11D(9):
 
-  - **(e)** section 12J(1A)(a):
+  - **(e)** section 12J(1A)﻿(a):
 
-  - **(f)** section 60GAE(1A)(a):
+  - **(f)** section 60GAE(1A)﻿(a):
 
-  - **(g)** section 74AA(1A)(a):
+  - **(g)** section 74AA(1A)﻿(a):
 
-  - **(h)** section 77(1)(b):
+  - **(h)** section 77(1)﻿(b):
 
   - **(i)** Schedule 32, clause 13(a).
 
 - **(5)** In the following provisions, delete or the Social Welfare (Transitional Provisions) Act 1990:
 
-  - **(a)** section 3(1), definition of **income**, paragraph (f)(i):
+  - **(a)** section 3(1), definition of **income**, paragraph (f)﻿(i):
 
   - **(b)** section 3(3):
 
-  - **(c)** section 69FA(1), definition of **income**, paragraph (a)(i):
+  - **(c)** section 69FA(1), definition of **income**, paragraph (a)﻿(i):
 
-  - **(d)** section 70(3)(a) and (b) and (4):
+  - **(d)** section 70(3)﻿(a) and (b) and (4):
 
   - **(e)** section 71(1):
 
@@ -50,15 +50,15 @@
 
 - **(6)** In the following provisions, delete the Social Welfare (Transitional Provisions) Act 1990 or:
 
-  - **(a)** section 11(2)(a):
+  - **(a)** section 11(2)﻿(a):
 
   - **(b)** section 64(1) and (2A):
 
   - **(c)** section 86(2).
 
-- **(7)** In section 12J(1)(c), delete Part 1 of the Social Welfare (Transitional Provisions) Act 1990 or.
+- **(7)** In section 12J(1)﻿(c), delete Part 1 of the Social Welfare (Transitional Provisions) Act 1990 or.
 
-- **(8)** Repeal section 61H(1)(c).
+- **(8)** Repeal section 61H(1)﻿(c).
 
 - **(9)** In the following provisions, delete or under the Social Welfare (Transitional Provisions) Act 1990 in each place:
 

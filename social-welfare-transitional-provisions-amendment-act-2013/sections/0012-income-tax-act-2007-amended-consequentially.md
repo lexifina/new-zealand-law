@@ -4,7 +4,7 @@
 
 - **(2)** In the following provisions, replace (Transitional Provisions) with (Reciprocity Agreements, and New Zealand Artificial Limb Service):
 
-  - **(a)** section CW 28(2)(a)(ii):
+  - **(a)** section CW 28(2)﻿(a)﻿(ii):
 
   - **(b)** section YA 1, definition of **portable New Zealand superannuation**, paragraph (c):
 

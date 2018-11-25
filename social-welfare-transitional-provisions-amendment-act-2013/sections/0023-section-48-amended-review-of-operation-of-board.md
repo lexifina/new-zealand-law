@@ -8,6 +8,6 @@
 
   - **(b)** replace Board shall with Service must.
 
-- **(3)** In section 48(a) and (b)(i), replace Board with Service.
+- **(3)** In section 48(a) and (b)﻿(i), replace Board with Service.
 
-- **(4)** In section 48(a)(i), replace the date of the commencement of this Act with 1 April 1990.
+- **(4)** In section 48(a)﻿(i), replace the date of the commencement of this Act with 1 April 1990.

@@ -4,6 +4,4 @@
 
 - **(2)** In section 42, insert in its appropriate alphabetical order:
 
-  **Service** means the Board as renamed by section 43(1A)(a)
-
-  .
+  **Service** means the Board as renamed by section 43(1A)﻿(a)
