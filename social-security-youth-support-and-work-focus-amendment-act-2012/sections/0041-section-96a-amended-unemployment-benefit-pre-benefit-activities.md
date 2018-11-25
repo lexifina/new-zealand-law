@@ -8,7 +8,7 @@
 
     - **(b)** the chief executive considers that the appropriate financial assistance for him or her would be an unemployment benefit.
 
-- **(2)** In section 96A(2), replace If the chief executive considers that the appropriate financial assistance for the person would be an unemployment benefit, the chief executive may (for the purpose stated in section 1A(a)(ii)) require him or her with The chief executive may (for the purpose stated in section 1A(a)(ii)) require a person to whom this section applies.
+- **(2)** In section 96A(2), replace If the chief executive considers that the appropriate financial assistance for the person would be an unemployment benefit, the chief executive may (for the purpose stated in section 1A(a)﻿(ii)) require him or her with The chief executive may (for the purpose stated in section 1A(a)﻿(ii)) require a person to whom this section applies.
 
 - **(3)** Insert after section 96A(2):
 

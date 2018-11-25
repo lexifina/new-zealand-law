@@ -82,13 +82,13 @@ In this Part and in Schedule 26,—
 
       - **(C)** a higher qualification; or
 
-    - **(ii)** would be so available but for circumstances that would qualify the young person for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)(a); and
+    - **(ii)** would be so available but for circumstances that would qualify the young person for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)﻿(a); and
 
   - **(d)** meets the residential requirements set out in section 74AA; and
 
   - **(e)** has no income or an income of less than the amount that would fully abate the youth payment.
 
-- **(3)** Nothing in subsection (2)(e) affects the entitlement of a young person to receive a youth payment if, during a temporary period, the person has income sufficient to abate the payment fully but the person otherwise fulfils the conditions of entitlement to the payment.
+- **(3)** Nothing in subsection (2)﻿(e) affects the entitlement of a young person to receive a youth payment if, during a temporary period, the person has income sufficient to abate the payment fully but the person otherwise fulfils the conditions of entitlement to the payment.
 
 ## 159: Youth payment: single young persons
 
@@ -156,7 +156,7 @@ The chief executive may grant a youth payment under section 159 or 160 to a youn
 
       - **(B)** the close of the day the course ends.
 
-- **(2)** While a youth payment continues by virtue of subsection (1)(a), the young person concerned is not eligible to be granted any of the following benefits:
+- **(2)** While a youth payment continues by virtue of subsection (1)﻿(a), the young person concerned is not eligible to be granted any of the following benefits:
 
   - **(a)** a widow’s benefit:
 
@@ -202,7 +202,7 @@ The chief executive may grant a youth payment under section 159 or 160 to a youn
 
     - **(ii)** would be so available but for circumstances—
 
-      - **(A)** under which the obligation to undertake education or training or work-based learning in section 170(1)(a) would not, under section 170(3), apply to the young person; or
+      - **(A)** under which the obligation to undertake education or training or work-based learning in section 170(1)﻿(a) would not, under section 170(3), apply to the young person; or
 
       - **(B)** that would qualify the young person for an exemption under section 105 from that obligation; and
 
@@ -210,9 +210,9 @@ The chief executive may grant a youth payment under section 159 or 160 to a youn
 
   - **(e)** has no income or an income of less than the amount that would fully abate the young parent payment.
 
-- **(3)** Nothing in subsection (2)(e) affects the entitlement of a young person to receive a young parent payment if, during a temporary period, the person has income sufficient to fully abate the payment but the person otherwise fulfils the conditions of entitlement to the payment.
+- **(3)** Nothing in subsection (2)﻿(e) affects the entitlement of a young person to receive a young parent payment if, during a temporary period, the person has income sufficient to fully abate the payment but the person otherwise fulfils the conditions of entitlement to the payment.
 
-- **(4)** For the purposes of subsection (2)(b), a dependent child of a young person who is married, in a civil union, or in a de facto relationship must also be treated as a dependent child of the young person’s spouse or partner.
+- **(4)** For the purposes of subsection (2)﻿(b), a dependent child of a young person who is married, in a civil union, or in a de facto relationship must also be treated as a dependent child of the young person’s spouse or partner.
 
 ## 165: Young parent payment: single young persons
 
@@ -240,7 +240,7 @@ The chief executive may grant a youth payment under section 159 or 160 to a youn
 
 - **(4)** This subsection applies to a single young person who is aged 18 years.
 
-- **(5)** For the purposes of the calculation required by subsection (3)(c), if the parent or guardian with whom the young person concerned is living or by whom he or she is being supported has no family tax credit entitlement because that parent or guardian has no dependent children (within the meaning of section YA 1 of the Income Tax Act 2007), that parent or guardian's family tax credit entitlement must be calculated as if the young person and his or her dependent child or children were dependent children (within the meaning of that section) of that parent or guardian.
+- **(5)** For the purposes of the calculation required by subsection (3)﻿(c), if the parent or guardian with whom the young person concerned is living or by whom he or she is being supported has no family tax credit entitlement because that parent or guardian has no dependent children (within the meaning of section YA 1 of the Income Tax Act 2007), that parent or guardian's family tax credit entitlement must be calculated as if the young person and his or her dependent child or children were dependent children (within the meaning of that section) of that parent or guardian.
 
 - **(6)** Nothing in this section entitles a parent or guardian to whom subsection (5) applies to a family tax credit.
 
@@ -278,7 +278,7 @@ The chief executive may grant a young parent payment under section 165 or 166 to
 
       - **(B)** the close of the day the course ends.
 
-- **(2)** While a young parent payment continues by virtue of subsection (1)(a), the young person concerned is not eligible to be granted the following benefits:
+- **(2)** While a young parent payment continues by virtue of subsection (1)﻿(a), the young person concerned is not eligible to be granted the following benefits:
 
   - **(a)** a widow’s benefit:
 
@@ -346,7 +346,7 @@ The chief executive may grant a young parent payment under section 165 or 166 to
 
 - **(3)** Except as provided in subsection (4), the obligations in subsections (1) and (2) apply to a young person receiving a youth support payment from the time that it is first paid to the young person.
 
-- **(4)** Where a young person receiving a young parent payment is the principal caregiver of his or her youngest dependent child and the child is aged under 12 months, the obligation in subsection (1)(a) begins to apply (in relation to the young person) only on the earlier of the following days:
+- **(4)** Where a young person receiving a young parent payment is the principal caregiver of his or her youngest dependent child and the child is aged under 12 months, the obligation in subsection (1)﻿(a) begins to apply (in relation to the young person) only on the earlier of the following days:
 
   - **(a)** the first day on which—
 
@@ -364,21 +364,21 @@ The chief executive may grant a young parent payment under section 165 or 166 to
 
 - **(1)** A young person who is aged 16 or 17 years and is without dependent children and is the spouse, or civil union or de facto partner, of a specified beneficiary—
 
-  - **(a)** is subject to the obligations set out in section 170(1)(a) and (b), (d) to (f), and (g)(i) as if he or she were receiving a youth payment; and
+  - **(a)** is subject to the obligations set out in section 170(1)﻿(a) and (b), (d) to (f), and (g)﻿(i) as if he or she were receiving a youth payment; and
 
   - **(b)** is not subject to the work test or to employment plan obligations under section 60Q.
 
 - **(2)** A young person who is aged 16 to 18 years, has a dependent child or children, and is the spouse, or civil union or de facto partner, of a specified beneficiary—
 
-  - **(a)** is subject to the obligations set out in section 170(1)(a) to (f) and (g)(i), and 170(2) as if he or she were receiving a young parent payment; and
+  - **(a)** is subject to the obligations set out in section 170(1)﻿(a) to (f) and (g)﻿(i), and 170(2) as if he or she were receiving a young parent payment; and
 
   - **(b)** is not subject to the work test or to employment plan obligations under section 60Q.
 
 - **(3)** A failure without good and sufficient reason to comply with any of the obligations placed on a young person under this section,—
 
-  - **(a)** for a young person who would, but for subsection (1)(b) or (2)(b), be subject to the work test, is a failure to comply with the work test for the purposes of section 117; and
+  - **(a)** for a young person who would, but for subsection (1)﻿(b) or (2)﻿(b), be subject to the work test, is a failure to comply with the work test for the purposes of section 117; and
 
-  - **(b)** for a person who would, but for subsection (1)(b) or (2)(b), be subject to employment plan obligations under section 60Q, is a failure to comply with section 60Q(1) for the purposes of section 60U.
+  - **(b)** for a person who would, but for subsection (1)﻿(b) or (2)﻿(b), be subject to employment plan obligations under section 60Q, is a failure to comply with section 60Q(1) for the purposes of section 60U.
 
 ## 172: Department to explain obligations to young person
 
@@ -402,7 +402,7 @@ The chief executive must take reasonable and appropriate steps to make every you
 
   - **(b)** for a third failure, cancel the youth payment and any incentive payments.
 
-- **(2)** A person whose benefit is cancelled under subsection (1)(b)—
+- **(2)** A person whose benefit is cancelled under subsection (1)﻿(b)—
 
   - **(a)** is not entitled to be granted any benefit for 13 weeks from the date of the cancellation; and
 
@@ -410,7 +410,7 @@ The chief executive must take reasonable and appropriate steps to make every you
 
 - **(3)** Subsection (2) is subject to sections 123 to 123B.
 
-- **(4)** For the purposes of subsection (3), a 6-week approved activity is completed in accordance with section 123B if it is completed in such a way that its completion would be in accordance with section 123B if subsection (1)(b) of that section referred to the following activities (rather than those to which it in fact refers):
+- **(4)** For the purposes of subsection (3), a 6-week approved activity is completed in accordance with section 123B if it is completed in such a way that its completion would be in accordance with section 123B if subsection (1)﻿(b) of that section referred to the following activities (rather than those to which it in fact refers):
 
   - **(a)** if the young person concerned is not already in part-time work, participation in part-time work or work experience:
 
@@ -432,7 +432,7 @@ The chief executive must take reasonable and appropriate steps to make every you
 
     - **(ii)** cancel any incentive payments.
 
-- **(2)** A person whose benefit is cancelled under subsection (1)(b)—
+- **(2)** A person whose benefit is cancelled under subsection (1)﻿(b)—
 
   - **(a)** is not entitled to be granted any benefit for 13 weeks from the date of the cancellation; and
 
@@ -440,7 +440,7 @@ The chief executive must take reasonable and appropriate steps to make every you
 
 - **(3)** Subsection (2) is subject to sections 123 to 123B and section 177.
 
-- **(4)** For the purposes of subsection (3), a 6-week approved activity is completed in accordance with section 123B if it is completed in such a way that its completion would be in accordance with section 123B if subsection (1)(b) of that section referred to the following activities (rather than those to which it in fact refers):
+- **(4)** For the purposes of subsection (3), a 6-week approved activity is completed in accordance with section 123B if it is completed in such a way that its completion would be in accordance with section 123B if subsection (1)﻿(b) of that section referred to the following activities (rather than those to which it in fact refers):
 
   - **(a)** if the young person concerned is not already in part-time work, participation in part-time work or work experience:
 
@@ -500,21 +500,21 @@ The chief executive must take reasonable and appropriate steps to make every you
 
   **third failure** means a failure that occurs after the young person concerned has satisfied the obligation to which a second failure related.
 
-- **(4)** If a young person whose youth support payment has been cancelled under section 173(1)(b) or 174(1)(b) is again granted a youth support payment,—
+- **(4)** If a young person whose youth support payment has been cancelled under section 173(1)﻿(b) or 174(1)﻿(b) is again granted a youth support payment,—
 
   - **(a)** except as provided in paragraph (b), any incentive payments that were payable to the young person before the cancellation must be paid with the youth payment or young parent payment; but
 
-  - **(b)** if the failure that led to the cancellation was a failure to comply with section 170(1)(a), an education incentive payment is payable only if the young person again meets the conditions of entitlement to that payment set out in regulations under this Act.
+  - **(b)** if the failure that led to the cancellation was a failure to comply with section 170(1)﻿(a), an education incentive payment is payable only if the young person again meets the conditions of entitlement to that payment set out in regulations under this Act.
 
 ## 177: Effect of sanction on young parent payment
 
-- **(1)** If under section 174(1)(b)(i) a young person's entitlement to a young parent payment is cancelled,—
+- **(1)** If under section 174(1)﻿(b)﻿(i) a young person's entitlement to a young parent payment is cancelled,—
 
   - **(a)** the person is entitled during the period of cancellation to receive half of that base rate of young parent payment and only half the abatement rate in clause 10 or 11 of Schedule 26 (as the case requires) applies to that rate; but
 
   - **(b)** during the period of cancellation, no incentive payments are payable.
 
-- **(2)** While subsection (1)(b) applies to a young person, the amounts payable must be paid to him or her or on his or her account personally.
+- **(2)** While subsection (1)﻿(b) applies to a young person, the amounts payable must be paid to him or her or on his or her account personally.
 
 ## 178: Incentive payment may be cancelled if young person's actions inconsistent with purpose
 
@@ -544,13 +544,13 @@ The chief executive must take reasonable and appropriate steps to make every you
 
     - **(iv)** any other benefit or payment under this Act to which a young person is entitled specified for the purposes of this paragraph by the regulations; but
 
-  - **(b)** if no manner is for the time being stated for a benefit or payment of a kind referred to in paragraph (a)(i) to (iv), it must be paid to or on account of the young person entitled to it in accordance with section 82(3).
+  - **(b)** if no manner is for the time being stated for a benefit or payment of a kind referred to in paragraph (a)﻿(i) to (iv), it must be paid to or on account of the young person entitled to it in accordance with section 82(3).
 
 - **(5)** A manner stated under subsection (4) may include crediting an amount to a payment card, voucher, or device, that enables a young person to obtain goods or services from a particular supplier and enables the supplier to obtain payment from the department for the goods or services.
 
 - **(6)** Subsection (5) does not limit the generality of subsection (4).
 
-- **(7)** If the chief executive considers that the young person has met the criteria stated for the purposes of this section in regulations under this Act for managing his or her own payments, the chief executive may pay the whole or any part of the payments referred to in subsection (4)(a) to or on account of the young person personally until a sanction is imposed on the young person under section 173 or 174.
+- **(7)** If the chief executive considers that the young person has met the criteria stated for the purposes of this section in regulations under this Act for managing his or her own payments, the chief executive may pay the whole or any part of the payments referred to in subsection (4)﻿(a) to or on account of the young person personally until a sanction is imposed on the young person under section 173 or 174.
 
 - **(8)** No appeal under this Act lies against a determination by the chief executive under regulations made under this Act for the purposes of this section.
 

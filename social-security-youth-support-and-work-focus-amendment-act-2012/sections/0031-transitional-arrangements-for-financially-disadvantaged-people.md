@@ -4,7 +4,7 @@
 
 - **(2)** The regulations must state the day on and after which they have effect (which may be earlier than the day on which they were made).
 
-- **(3)** The chief executive may provide financial assistance of the kind prescribed by the regulations to a person disadvantaged as a result of the net effects of the amendments made by Part 1 or 2—
+- **(3)** The chief executive may provide financial assistance of the kind prescribed by the regulations to a person disadvantaged as a result of the net effects of the amendments made by Part 1 or 2—
 
   - **(a)** in the amount, for the period, and in accordance with the criteria, prescribed by the regulations; and
 

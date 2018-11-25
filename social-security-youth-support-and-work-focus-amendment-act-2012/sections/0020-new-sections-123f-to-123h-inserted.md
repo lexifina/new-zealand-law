@@ -32,7 +32,7 @@ After section 123E (as inserted by section 19 of this Act), insert:
 
   - **(a)** must consider the privacy implications of the proposed agreement; and
 
-  - **(b)** may make any submissions under subsection (1)(a)(i) that he or she thinks fit.
+  - **(b)** may make any submissions under subsection (1)﻿(a)﻿(i) that he or she thinks fit.
 
 ## 123H: Agreements to be reviewed after 3 years
 
@@ -54,7 +54,7 @@ After section 123E (as inserted by section 19 of this Act), insert:
 
     - **(ii)** otherwise than was expected by the parties when they entered into it; or
 
-    - **(iii)** otherwise than was expected by the Privacy Commissioner when he or she was consulted on it under section 123G(1)(a)(i); and
+    - **(iii)** otherwise than was expected by the Privacy Commissioner when he or she was consulted on it under section 123G(1)﻿(a)﻿(i); and
 
   - **(b)** the extent to which the agreement is facilitating the provision of services of a kind described in section 123E(a); and
 

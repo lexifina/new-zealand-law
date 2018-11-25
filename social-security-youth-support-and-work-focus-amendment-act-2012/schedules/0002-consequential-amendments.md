@@ -38,13 +38,13 @@ In section 61H(1), after subsidy rate,, insert maximum amount of any component,.
 
 In section 61HA(2), after and 26, insert (other than any rate of incentive payment).
 
-### Section 69C(1)(a)
+### Section 69C(1)﻿(a)
 
-In section 69C(1)(a), replace or an independent youth benefit with a youth payment, or a young parent payment.
+In section 69C(1)﻿(a), replace or an independent youth benefit with a youth payment, or a young parent payment.
 
-### Section 70A(1)(b)
+### Section 70A(1)﻿(b)
 
-In section 70A(1)(b), after subparagraph (v), insert:
+In section 70A(1)﻿(b), after subparagraph (v), insert:
 
 - **(va)** a young parent payment; or
 
@@ -52,7 +52,7 @@ In section 70A(1)(b), after subparagraph (v), insert:
 
 ### Section 72(b)
 
-In section 72(b), second proviso, replace an independent youth benefit on the ground specified in section 60F(6), with a youth payment or young parent payment granted pursuant to section 158(2)(c)(ii) or 164(2)(c)(ii) to a person who qualifies for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)(a) on the ground of his or her sickness, injury, or disability.
+In section 72(b), second proviso, replace an independent youth benefit on the ground specified in section 60F(6), with a youth payment or young parent payment granted pursuant to section 158(2)﻿(c)﻿(ii) or 164(2)﻿(c)﻿(ii) to a person who qualifies for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)﻿(a) on the ground of his or her sickness, injury, or disability.
 
 ### Section 74AA(2)
 
@@ -66,25 +66,25 @@ In section 77(2), replace an independent youth benefit with a youth payment or y
 
 In section 77(3), replace an independent youth benefit with a youth payment or young parent payment.
 
-### Section 80(2)(a)
+### Section 80(2)﻿(a)
 
 Replace an independent youth benefit with a youth payment or a young parent payment.
 
-### Section 80(5)(a)
+### Section 80(5)﻿(a)
 
-In section 80(5)(a), after unemployment benefit, insert , a youth payment, or a young parent payment.
+In section 80(5)﻿(a), after unemployment benefit, insert , a youth payment, or a young parent payment.
 
-### Section 80(5)(b)
+### Section 80(5)﻿(b)
 
-In section 80(5)(b), replace an independent youth benefit with a youth payment, a young parent payment.
+In section 80(5)﻿(b), replace an independent youth benefit with a youth payment, a young parent payment.
 
-### Section 80(14)(a)
+### Section 80(14)﻿(a)
 
-In section 80(14)(a), after purposes benefit, insert , a young parent payment.
+In section 80(14)﻿(a), after purposes benefit, insert , a young parent payment.
 
 ### Section 80B
 
-In section 80B, definition of **income**, repeal paragraph (a)(viii).
+In section 80B, definition of **income**, repeal paragraph (a)﻿(viii).
 
 In section 80B, definition of **income**, after paragraph (a), insert:
 
@@ -92,19 +92,19 @@ In section 80B, definition of **income**, after paragraph (a), insert:
 
 .
 
-In section 80BA(4)(b)(ii), after “invalid’s benefit”, insert “, youth payment or young parent payment”.
+In section 80BA(4)﻿(b)﻿(ii), after “invalid’s benefit”, insert “, youth payment or young parent payment”.
 
-### Section 80BA(4)(b)(i)
+### Section 80BA(4)﻿(b)﻿(i)
 
-In section 80BA(4)(b)(i), after invalid’s benefit, insert a youth payment, a young parent payment.
+In section 80BA(4)﻿(b)﻿(i), after invalid’s benefit, insert a youth payment, a young parent payment.
 
 ### Section 80BD(3)
 
 In section 80BD(3), replace independent youth benefit with youth payment, or young parent payment.
 
-### Section 80C(1)(c)
+### Section 80C(1)﻿(c)
 
-In section 80C(1)(c), after section 117, insert , 173, or 174.
+In section 80C(1)﻿(c), after section 117, insert , 173, or 174.
 
 ### Section 82(2A)
 
@@ -148,25 +148,25 @@ In the heading to section 123, after *work test* insert *or section 170 or 171*.
 
 ### Section 123(1)
 
-In section 123(1)(a), after 117, insert or section 173 or 174.
+In section 123(1)﻿(a), after 117, insert or section 173 or 174.
 
-In section 123(1)(b)(ia), replace section 60GAB with section 170 or 171.
+In section 123(1)﻿(b)﻿(ia), replace section 60GAB with section 170 or 171.
 
-In section 123(1)(b)(ii), after section 60HA, insert or section 170 or 171.
+In section 123(1)﻿(b)﻿(ii), after section 60HA, insert or section 170 or 171.
 
-### Section 123B(1)(a)
+### Section 123B(1)﻿(a)
 
-In section 123B(1)(a), after section 117, insert or section 173 or 174.
+In section 123B(1)﻿(a), after section 117, insert or section 173 or 174.
 
 ### Section 123B(5)
 
-In section 123B(5)(a), replace section 60GAB with section 170 or 171.
+In section 123B(5)﻿(a), replace section 60GAB with section 170 or 171.
 
-In section 123B(5)(b), after section 60HA, insert or section 170 or 171.
+In section 123B(5)﻿(b), after section 60HA, insert or section 170 or 171.
 
-### Section 123C(1)(b)
+### Section 123C(1)﻿(b)
 
-In section 123C(1)(b), delete or a requirement under section 60GAB.
+In section 123C(1)﻿(b), delete or a requirement under section 60GAB.
 
 ### Schedule 18
 
@@ -180,15 +180,15 @@ In section 226A(1), definition of **benefit**, delete , or an independent youth 
 
 In section 235F(1), definition of **benefit**, delete , or an independent youth benefit under section 60F of that Act.
 
-In section 307B(2)(ab), replace benefit debt with debt described in section 85A of the Social Security Act 1964.
+In section 307B(2)﻿(ab), replace benefit debt with debt described in section 85A of the Social Security Act 1964.
 
 ### Part 3: Amendments to regulations
 
 ### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 
-Revoke regulation 8(1)(a)(v).
+Revoke regulation 8(1)﻿(a)﻿(v).
 
-After regulation 8(1)(a)(vii), insert:
+After regulation 8(1)﻿(a)﻿(vii), insert:
 
 - **(viii)** a youth payment:
 
@@ -216,9 +216,9 @@ In regulation 4, replace paragraph (f) with:
 
 ### Student Allowances Regulations 1998 (SR 1998/277)
 
-Revoke regulation 13(1)(d).
+Revoke regulation 13(1)﻿(d).
 
-After regulation 13(1)(f), insert:
+After regulation 13(1)﻿(f), insert:
 
 - **(g)** a youth payment:
 

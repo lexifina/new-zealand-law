@@ -14,7 +14,7 @@
 
     - **(ii)** is married, or in a civil union or de facto relationship, and does not have a combined income that exceeds the limit in clause 11 of Schedule 26; and
 
-  - **(c)** who is not the spouse or civil union or de facto partner of a specified beneficiary within the meaning of any of paragraphs (b) to (d) of the definition of that term in section 157 of the principal Act (as inserted by section 24 of this Act).
+  - **(c)** who is not the spouse or civil union or de facto partner of a specified beneficiary within the meaning of any of paragraphs (b) to (d) of the definition of that term in section 157 of the principal Act (as inserted by section 24 of this Act).
 
 - **(2)** A person to whom subsection (1) applies is entitled, on the commencement of this Part of this Act to receive a youth payment as if it had been granted on that commencement under section 159 or 160 of the principal Act.
 

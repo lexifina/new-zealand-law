@@ -1,6 +1,6 @@
 # Section 5: Section 3 amended (Interpretation)
 
-- **(1)** In section 3(1), definition of **benefit**, after paragraph (b)(ii), insert:
+- **(1)** In section 3(1), definition of **benefit**, after paragraph (b)﻿(ii), insert:
 
   - **(iia)** an incentive payment, a youth payment, and a young parent payment:
 
