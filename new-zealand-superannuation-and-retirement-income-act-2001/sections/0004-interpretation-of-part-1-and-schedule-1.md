@@ -14,10 +14,11 @@
 
   **single sharing accommodation rate** means the rate of New Zealand superannuation specified in clause 1(b) of Schedule 1 that is payable to a single person who is not living alone.
 
-- **(2)** In this Act, unless the context otherwise requires, any expression used in Part 1 or Schedule 1 but not defined in this Act has the same meaning as it has in the Social Security Act 1964.
+- **(2)** In this Act, unless the context otherwise requires, any expression used in Part 1 or Schedule 1 but not defined in this Act has the same meaning as it has in the Social Security Act 2018 or the Residential Care and Disability Support Services Act 2018.
 
 ## History
 
 - Section 4(1) *living alone*: inserted, on 2 September 2013, by section 4 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 4(1) *single living alone rate*: inserted, on 2 September 2013, by section 4 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 4(1) *single sharing accommodation rate*: inserted, on 2 September 2013, by section 4 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 4(2): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

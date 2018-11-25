@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19): clauses 6, 7(2)
 
 New Zealand Superannuation (Political Commitment) Order 2018
@@ -41,8 +43,6 @@ Part 2 subpart 1
 Social Security Amendment Act 2015 (2015 No 41): section 12
 
 Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): clause 6(3)
-
-Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 13
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
@@ -95,7 +95,7 @@ Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
 New Zealand Superannuation (Political Commitment) Order 2004
 
-Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101): section 12(2)–(4)
+Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101): section 12(2)
 
 Employment Relations Amendment Act (No 2) 2004 (2004 No 86): section 72
 

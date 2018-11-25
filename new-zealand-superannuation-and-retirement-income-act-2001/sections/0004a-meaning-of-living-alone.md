@@ -10,7 +10,7 @@
 
   - **(a)** who—
 
-    - **(i)** is 18 years old (despite the definition of child in section 3(1) of the Social Security Act 1964); and
+    - **(i)** is 18 years old (despite the definition of child in Schedule 2 of the Social Security Act 2018); and
 
     - **(ii)** is not financially independent; and
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 4A: inserted, on 2 September 2013, by section 5 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 4A(4)﻿(a)﻿(i): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

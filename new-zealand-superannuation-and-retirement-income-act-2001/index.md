@@ -64,7 +64,7 @@
 - [Section 32: Rates of payment of New Zealand superannuation payable to people resident in specified Pacific countries](sections/0032-rates-of-payment-of-new-zealand-superannuation-payable-to-people-resid.md)
 - [Section 33: Commencement and termination of payments](sections/0033-commencement-and-termination-of-payments.md)
 - [Section 34: Effect on other benefits](sections/0034-effect-on-other-benefits.md)
-- [Section 35: Application of this Act and Social Security Act 1964](sections/0035-application-of-this-act-and-social-security-act-1964.md)
+- [Section 35: Application of this Act and Social Security Act 2018](sections/0035-application-of-this-act-and-social-security-act-2018.md)
 
 ### Part 2: New Zealand Superannuation Fund
 

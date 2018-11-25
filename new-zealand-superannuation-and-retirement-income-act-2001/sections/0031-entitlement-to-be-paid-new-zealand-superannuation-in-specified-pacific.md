@@ -36,7 +36,7 @@
 
   - **(d)** who is resident in a specified Pacific country when each payment of New Zealand superannuation is due to be paid to him or her.
 
-- **(5)** If subsection (4) applies, an application to be paid New Zealand superannuation in a specified Pacific country must be made in addition to an application to be paid New Zealand superannuation under section 11D of the Social Security Act 1964.
+- **(5)** If subsection (4) applies, an application to be paid New Zealand superannuation in a specified Pacific country must be made in addition to an application to be paid New Zealand superannuation under section 297 (and regulations made under section 438) of the Social Security Act 2018.
 
 - **(6)** The applications referred to in subsection (5) may be made together or separately, and may be made—
 
@@ -49,4 +49,5 @@
 - Section 31(1): amended, on 1 July 2015, by section 6(1) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 31(4): inserted, on 1 July 2015, by section 6(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 31(5): inserted, on 1 July 2015, by section 6(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 31(5): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 31(6): inserted, on 1 July 2015, by section 6(2) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).

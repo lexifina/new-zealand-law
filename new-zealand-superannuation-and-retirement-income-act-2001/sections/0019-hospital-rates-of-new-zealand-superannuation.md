@@ -8,7 +8,7 @@
 
 - **(4)** The rate of New Zealand superannuation payable to a person who is a patient in a hospital for more than 13 weeks is, on and after the commencement of the 14th week of hospitalisation, the rate stated in clause 3 of Schedule 1.
 
-- **(5)** Subsection (4) does not apply to a resident assessed as requiring care (as defined in section 136 of the Social Security Act 1964) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142 of that Act.
+- **(5)** Subsection (4) does not apply to a resident assessed as requiring care (as defined in section 5 of the Residential Care and Disability Support Services Act 2018) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in section 11 of that Act) under section 18, 22(2), 26, 54, or 55 of that Act.
 
 - **(6)** However, the chief executive may, at the chief executive’s discretion,—
 
@@ -26,14 +26,13 @@
 
 - **(9)** This section does not entitle a single person or a couple who are married or in a civil union or in a de facto relationship to receive a greater amount of New Zealand superannuation, as a result of hospitalisation, than would otherwise have been payable.
 
-- **(10)** This section applies despite anything to the contrary in the Social Security Act 1964 or in the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
+- **(10)** This section applies despite anything to the contrary in the Social Security Act 2018 or in the Residential Care and Disability Support Services Act 2018.
 
 ## History
 
 - Section 19(2): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(2): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 19(5): substituted, on 1 July 2005, by section 12(3) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 19(5): amended, on 20 September 2007, by section 4(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
+- Section 19(5): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 19(6)﻿(a): amended, on 10 September 2008, by section 13(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 19(6)﻿(a): amended, on 20 September 2007, by section 4(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
 - Section 19(6)﻿(b): repealed, on 10 September 2008, by section 13(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
@@ -43,4 +42,4 @@
 - Section 19(7)﻿(b): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(9): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(9): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 19(10): amended, on 5 December 2013, by section 13(2)﻿(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 19(10): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
