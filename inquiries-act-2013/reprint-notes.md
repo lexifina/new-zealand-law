@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): section 459
+
 State Sector and Crown Entities Reform Act 2018 (2018 No 31): section 19
 
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)

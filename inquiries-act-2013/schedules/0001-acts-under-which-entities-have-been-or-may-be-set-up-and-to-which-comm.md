@@ -45,7 +45,7 @@
 | Sale of Liquor Act 1989 |  | s 110 |
 | Secondhand Dealers and Pawnbrokers Act 2004 |  | s 27 |
 | Shipping Act 1987 |  | s 5 |
-| Social Security Act 1964 |  | s 12M |
+| Social Security Act 2018 |  | Schedule 8, clause 12 |
 | Soil Conservation and Rivers Control Act 1941 |  | s 33A |
 | Soil Conservation and Rivers Control Amendment Act 1946 |  | s 9 |
 | Taupiri Drainage and River District Act 1929 |  | ss 3, 11 |
@@ -55,6 +55,8 @@
 | Treaty of Waitangi Act 1975 |  | cl 8 of Schedule 2 |
 | Veterinarians Act 2005 |  | s 48 |
 | War Pensions Act 1954 |  | s 13 |
+
+> Schedule 1: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 
 > Schedule 1: amended, on 31 October 2018, by section 19 of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 
