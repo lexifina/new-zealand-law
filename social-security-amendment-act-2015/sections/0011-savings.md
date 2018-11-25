@@ -20,7 +20,7 @@
 
     - **(ii)** any decision or judgment given on appeal from that decision or judgment.
 
-- **(3)** Subsection (1)(a) or (2)(a) applies in respect of each of the following:
+- **(3)** Subsection (1)﻿(a) or (2)﻿(a) applies in respect of each of the following:
 
   - **(a)** an application for review under section 10A of the principal Act:
 
