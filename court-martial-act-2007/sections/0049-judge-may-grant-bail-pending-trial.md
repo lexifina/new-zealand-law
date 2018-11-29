@@ -24,8 +24,14 @@
 
     - **(iii)** the effect on service discipline of releasing the person on bail; and
 
+  - **(aa)** must take into account any views of a victim to which Part 10A of the Armed Forces Discipline Act 1971 applies that are conveyed in accordance with section 198D of that Act; and
+
   - **(b)** may take into account the considerations set out in section 8(2) of the Bail Act 2000; and
 
   - **(c)** must not grant bail unless satisfied on the balance of probabilities that it would be in the interests of justice in the particular case to do so.
 
 - **(5)** The onus is on the accused to show cause why bail should be granted.
+
+## History
+
+- Section 49(4)﻿(aa): inserted, on 30 November 2018, by section 30 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).

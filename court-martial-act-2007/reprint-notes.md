@@ -19,10 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Military Justice Legislation Amendment Act 2018 (2018 No 36):
+Part 2
+
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
 
 Criminal Procedure Act 2011 (2011 No 81): section 393
 
-Court Martial Amendment Act 2010
+Court Martial Amendment Act 2010
 
 Court Martial Act Commencement Order 2008

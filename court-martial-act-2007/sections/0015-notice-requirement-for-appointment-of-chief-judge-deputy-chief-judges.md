@@ -1,3 +1,7 @@
 # Section 15: Notice requirement for appointment of Chief Judge, Deputy Chief Judges, or other Judges
 
-The Chief of Defence Force must arrange for notice of an appointment under any of sections 12 to 14 to be published in the *Gazette* as soon as practicable after the appointment.
+*[repealed]*
+
+## History
+
+- Section 15: repealed, on 30 November 2018, by section 26 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).

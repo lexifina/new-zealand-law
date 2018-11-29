@@ -14,6 +14,6 @@
 
   - **(b)** the accused may be remanded for trial in the Court Martial (as established by this Act); and
 
-  - **(c)** the charge must then be dealt with in accordance with the 1971 Act (as amended by the Armed Forces Discipline Amendment Act (No 2) 2007) and this Act; and
+  - **(c)** the charge must then be dealt with in accordance with the 1971 Act (as amended by the Armed Forces Discipline Amendment Act (No 2) 2007) and this Act; and
 
-  - **(d)** sections 117ZF to 117ZI of the 1971 Act (as substituted by the Armed Forces Discipline Amendment Act (No 2) 2007) apply with all necessary modifications for the purpose of giving effect to paragraphs (a) to (c).
+  - **(d)** sections 117ZF to 117ZI of the 1971 Act (as substituted by the Armed Forces Discipline Amendment Act (No 2) 2007) apply with all necessary modifications for the purpose of giving effect to paragraphs (a) to (c).

@@ -16,6 +16,7 @@
 - [Section 4: Overview of this Act](sections/0004-overview-of-this-act.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: This Act to be read with 1971 Act](sections/0006-this-act-to-be-read-with-1971-act.md)
+- [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
 - [Section 7: This Act binds the Crown](sections/0007-this-act-binds-the-crown.md)
 
 #### Subpart 2: Establishment of Court Martial
@@ -33,7 +34,7 @@
 - [Section 12: Appointment of Chief Judge](sections/0012-appointment-of-chief-judge.md)
 - [Section 13: Appointment of Deputy Chief Judges](sections/0013-appointment-of-deputy-chief-judges.md)
 - [Section 14: Appointment of other Judges](sections/0014-appointment-of-other-judges.md)
-- [Section 15: Notice requirement for appointment of Chief Judge, Deputy Chief Judges, or other Judges](sections/0015-notice-requirement-for-appointment-of-chief-judge-deputy-chief-judges.md)
+- [Section 15: Notice requirement for appointment of Chief Judge, Deputy Chief Judges, or other Judges](sections/0015-notice-requirement-for-appointment-of-chief-judge-deputy-chief-judges.md) *(repealed)*
 - [Section 16: Protection of Judges against removal from office](sections/0016-protection-of-judges-against-removal-from-office.md)
 - [Section 17: Judges must not hold other offices](sections/0017-judges-must-not-hold-other-offices.md)
 - [Section 18: Judges to have immunities of High Court Judges](sections/0018-judges-to-have-immunities-of-high-court-judges.md)
@@ -54,7 +55,7 @@
 - [Section 24: Registrar must consider other factors in assigning military members](sections/0024-registrar-must-consider-other-factors-in-assigning-military-members.md)
 - [Section 25: Officers of other forces may be assigned as military members in certain circumstances](sections/0025-officers-of-other-forces-may-be-assigned-as-military-members-in-certai.md)
 - [Section 26: Procedure for assigning military members](sections/0026-procedure-for-assigning-military-members.md)
-- [Section 27: Accused may object against assignment of person as military member](sections/0027-accused-may-object-against-assignment-of-person-as-military-member.md)
+- [Section 27: Objections against assignment of person as military member](sections/0027-objections-against-assignment-of-person-as-military-member.md)
 - [Section 28: Substitute military members](sections/0028-substitute-military-members.md)
 
 #### Subpart 4: Duties of members of Court Martial
@@ -208,5 +209,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Alternative offences under 1971 Act of which accused may be convicted by Court Martial](schedules/0001-alternative-offences-under-1971-act-of-which-accused-may-be-convicted.md)
 - [Schedule 2: Consequential amendments to other enactments](schedules/0002-consequential-amendments-to-other-enactments.md)
