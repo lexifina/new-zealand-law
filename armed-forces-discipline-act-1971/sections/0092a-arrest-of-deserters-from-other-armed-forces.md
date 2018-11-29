@@ -17,4 +17,4 @@
 ## History
 
 - Section 92A: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
-- Section 92A(4): amended, on 7 July 2010, by section 5 of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 92A(4): amended, on 7 July 2010, by section 5 of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).

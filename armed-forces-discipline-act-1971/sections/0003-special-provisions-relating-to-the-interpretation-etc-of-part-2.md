@@ -8,8 +8,9 @@
 
   - **(b)** sections 102 to 104 (which relate to the sentencing of offenders convicted of murder).
 
-- **(2)** Where an accused charged with an offence against this Act relies for his defence on any excuse, exception, exemption, or qualification contained in the provision creating the offence, whether or not the excuse, exception, exemption, or qualification accompanies the description of the offence charged, the accused shall, in order to establish the defence, prove the excuse, exception, exemption, or qualification on a balance of probabilities; and this subsection shall apply notwithstanding that the charge contains an allegation negativing the excuse, exception, exemption, or qualification.
+- **(2)**
 
 ## History
 
 - Section 3(1A): substituted, on 1 July 2009, by section 5(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 3(2): repealed, on 30 November 2018, by section 4 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).

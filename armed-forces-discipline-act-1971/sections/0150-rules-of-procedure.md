@@ -45,6 +45,6 @@ The Governor-General may, by Order in Council, make rules of procedure for all o
 ## History
 
 - Section 150: substituted, on 1 July 2009, by section 43 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 150(k): substituted, on 7 July 2010, by section 9(1) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 150(k): substituted, on 7 July 2010, by section 9(1) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 - Section 150(r): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
-- Section 150(s): repealed, on 7 July 2010, by section 9(2) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 150(s): repealed, on 7 July 2010, by section 9(2) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).

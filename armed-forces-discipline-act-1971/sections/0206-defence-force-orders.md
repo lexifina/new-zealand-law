@@ -18,9 +18,9 @@
 
   - **(ah)** providing for the terms and conditions subject to which certificates of competency are issued:
 
-  - **(b)** providing for the attendance at trials by the Court Martial of officers attending the proceedings of the Court for the purpose of being instructed in the Court’s procedure:
+  - **(b)** providing for the attendance at trials by the Court Martial of officers and warrant officers attending the proceedings of the Court for the purpose of being instructed in the Court’s procedure:
 
-  - **(c)** providing for the appointment of, and duties and functions that may be performed by, officers of the Court Martial:
+  - **(c)**
 
   - **(d)** providing for the assembling and constitution of courts of inquiry:
 
@@ -64,10 +64,11 @@
 - Section 206(1)﻿(af): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)﻿(ag): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)﻿(ah): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(b): amended, on 30 November 2018, by section 22(1) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 206(1)﻿(b): amended, on 1 July 2009, by section 75(3)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)﻿(b): amended, on 1 July 2009, by section 75(3)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)﻿(b): amended, on 1 July 2009, by section 75(3)﻿(c) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)﻿(c): amended, on 1 July 2009, by section 75(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(c): repealed, on 30 November 2018, by section 22(2) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 206(1)﻿(e): substituted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)﻿(ea): inserted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)﻿(eb): inserted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

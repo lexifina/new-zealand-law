@@ -8,7 +8,7 @@
 
   the Court shall make an order that he be detained in a hospital as a special patient.
 
-- **(2)** In any case to which subsection (1) applies, the Court, having regard to all the circumstances of the case, and being satisfied, after hearing medical evidence, that it would be safe in the interests of the public, or of any person or class of person who may be affected by the Court’s decision, to make an order under this subsection, may, instead of making an order under subsection (1),—
+- **(2)** In any case to which subsection (1) applies, the Court, having regard to all the circumstances of the case, and being satisfied, after hearing the evidence of 1 or more health assessors, that it would be safe in the interests of the public, or of any person or class of person who may be affected by the Court’s decision, to make an order under this subsection, may, instead of making an order under subsection (1),—
 
   - **(a)** make an order that the person be detained in a hospital as a patient; or
 
@@ -38,6 +38,7 @@
 - Section 191(1): amended, on 1 July 2009, by section 63(1)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(1): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 191(1)﻿(a): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 191(2): amended, on 30 November 2018, by section 18 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 191(2): amended, on 1 July 2009, by section 63(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(2): amended, on 1 July 2009, by section 63(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(2): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

@@ -10,7 +10,7 @@
 
   - **(a)** must proceed under sections 117 to 117F in respect of each charge to which the accused pleads guilty; but
 
-  - **(b)** must not proceed to punish the accused under subpart 4 in respect of those charges until a finding under this Part is recorded for the other charges against the accused contained in the same charge report.
+  - **(b)** must not proceed to punish the accused under subpart 4 in respect of those charges until a finding under this Part is recorded for the other charges against the accused contained in the same charge report.
 
 - **(3)** However, if the disciplinary officer is to refer a charge to the Director of Military Prosecutions under section 117ZF, the disciplinary officer must not record a finding of guilty on the charge under sections 117 to 117F.
 

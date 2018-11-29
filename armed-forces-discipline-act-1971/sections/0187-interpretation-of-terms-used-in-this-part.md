@@ -4,15 +4,17 @@
 
   **compulsory treatment order** means a compulsory treatment order made under Part 2 of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
+  **health assessor** means a person who is—
+
+  - **(a)** a practising psychiatrist who is a medical practitioner; or
+
+  - **(b)** a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology; or
+
+  - **(c)** in the case of a trial in the Court Martial held overseas, a person approved by the Judge
+
   **mentally disordered** has the same meaning as it has in the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
   **patient** means a person who is, or is deemed to be, subject to a compulsory treatment order
-
-  **qualified medical practitioner**—
-
-  - **(a)** means a medical practitioner; and
-
-  - **(b)** in the case of a trial in the Court Martial held overseas, includes a person approved by the Judge.
 
 - **(1A)** For the purposes of this Part, **unfit to stand trial**—
 
@@ -31,11 +33,11 @@
 ## History
 
 - Section 187(1) *compulsory treatment order*: inserted, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 187(1) *health assessor*: inserted, on 30 November 2018, by section 12(1) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 187(1) *mentally disordered*: substituted, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 187(1) *patient*: inserted, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 187(1) *psychiatric hospital*: repealed, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
-- Section 187(1) *qualified medical practitioner*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 187(1) *qualified medical practitioner* paragraph (b): substituted, on 1 July 2009, by section 58 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 187(1) *qualified medical practitioner*: repealed, on 30 November 2018, by section 12(2) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 187(1) *under disability*: repealed, on 1 December 1983, by section 16(1) of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
 - Section 187(1A): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 187(2): substituted, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).

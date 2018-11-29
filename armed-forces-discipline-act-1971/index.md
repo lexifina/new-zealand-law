@@ -9,6 +9,8 @@
 - [Section 3: Special provisions relating to the interpretation, etc, of Part 2](sections/0003-special-provisions-relating-to-the-interpretation-etc-of-part-2.md)
 - [Section 4: Extraterritorial operation of this Act](sections/0004-extraterritorial-operation-of-this-act.md)
 - [Section 5: Active service](sections/0005-active-service.md)
+- [Section 5A: Transitional, savings, and related provisions](sections/0005a-transitional-savings-and-related-provisions.md)
+- [Section 5B: Act binds the Crown](sections/0005b-act-binds-the-crown.md)
 
 ### Part 1: Jurisdiction
 
@@ -195,6 +197,7 @@
 > Heading: inserted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
 - [Section 102: Investigation of charges](sections/0102-investigation-of-charges.md)
+- [Section 102A: Commanding officer must determine whether offence is specified offence](sections/0102a-commanding-officer-must-determine-whether-offence-is-specified-offence.md)
 - [Section 103: Disposal of charges by commanding officers](sections/0103-disposal-of-charges-by-commanding-officers.md)
 - [Section 104: Disposal of charges by superior commanders](sections/0104-disposal-of-charges-by-superior-commanders.md)
 - [Section 105: Disposal of charges by detachment commanders](sections/0105-disposal-of-charges-by-detachment-commanders.md)
@@ -346,6 +349,7 @@
 - [Section 117ZG: Documents and information to be provided to accused and Director of Military Prosecutions](sections/0117zg-documents-and-information-to-be-provided-to-accused-and-director-of-mi.md)
 - [Section 117ZH: Reference back of charge by Director of Military Prosecutions](sections/0117zh-reference-back-of-charge-by-director-of-military-prosecutions.md)
 - [Section 117ZI: Director of Military Prosecutions may lay charge before Court Martial](sections/0117zi-director-of-military-prosecutions-may-lay-charge-before-court-martial.md)
+- [Section 117ZIA: Director to determine whether offence is specified offence](sections/0117zia-director-to-determine-whether-offence-is-specified-offence.md)
 
 *Procedures for certain persons*
 
@@ -500,6 +504,7 @@
 - [Section 153: Petition for reconsideration](sections/0153-petition-for-reconsideration.md)
 - [Section 154: Authority must consider petition for reconsideration](sections/0154-authority-must-consider-petition-for-reconsideration.md)
 - [Section 155: Procedure for reconsideration](sections/0155-procedure-for-reconsideration.md)
+- [Section 155A: Information for victims](sections/0155a-information-for-victims.md)
 - [Section 156: Authority may call for written reports and hear evidence](sections/0156-authority-may-call-for-written-reports-and-hear-evidence.md)
 - [Section 157: Authority may regulate its procedure](sections/0157-authority-may-regulate-its-procedure.md)
 - [Section 158: Power of Authority to remit whole or part of sentence](sections/0158-power-of-authority-to-remit-whole-or-part-of-sentence.md)
@@ -583,9 +588,13 @@
 > Part 10 heading: amended, on 1 January 1986, by section 35 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 
 - [Section 187: Interpretation of terms used in this Part](sections/0187-interpretation-of-terms-used-in-this-part.md)
+- [Section 187A: Court Martial to act through Judge alone](sections/0187a-court-martial-to-act-through-judge-alone.md)
 - [Section 188: When Court may find accused unfit to stand trial](sections/0188-when-court-may-find-accused-unfit-to-stand-trial.md)
 - [Section 188A: Determining if accused unfit to stand trial](sections/0188a-determining-if-accused-unfit-to-stand-trial.md)
 - [Section 188B: Court Martial may postpone finding as to unfitness to stand trial](sections/0188b-court-martial-may-postpone-finding-as-to-unfitness-to-stand-trial.md)
+- [Section 188C: Inquiry before trial into accused’s involvement in offence](sections/0188c-inquiry-before-trial-into-accuseds-involvement-in-offence.md)
+- [Section 188D: Inquiry during trial into accused’s involvement in offence](sections/0188d-inquiry-during-trial-into-accuseds-involvement-in-offence.md)
+- [Section 188E: Outcome of consideration of accused’s involvement](sections/0188e-outcome-of-consideration-of-accuseds-involvement.md)
 - [Section 189: When plea of not guilty may be substituted for plea of guilty](sections/0189-when-plea-of-not-guilty-may-be-substituted-for-plea-of-guilty.md) *(repealed)*
 - [Section 190: Finding of insanity](sections/0190-finding-of-insanity.md)
 - [Section 191: Order to be made if person unfit to stand trial or insane](sections/0191-order-to-be-made-if-person-unfit-to-stand-trial-or-insane.md)
@@ -596,6 +605,56 @@
 - [Section 196: Insanity of certain persons while serving sentences of imprisonment under this Act](sections/0196-insanity-of-certain-persons-while-serving-sentences-of-imprisonment-un.md)
 - [Section 197: Substitution of finding and quashing of sentence where accused was insane](sections/0197-substitution-of-finding-and-quashing-of-sentence-where-accused-was-ins.md) *(repealed)*
 - [Section 198: Powers of reviewing authority if person found unfit to stand trial](sections/0198-powers-of-reviewing-authority-if-person-found-unfit-to-stand-trial.md) *(repealed)*
+
+### Part 10A: Victims’ rights
+
+> Part 10A: inserted, on 30 November 2018, by section 21 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+> Heading: inserted, on 30 November 2018, by section 21 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+> Heading: inserted, on 30 November 2018, by section 21 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+> Heading: inserted, on 30 November 2018, by section 21 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+> Heading: inserted, on 30 November 2018, by section 21 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+> Heading: inserted, on 30 November 2018, by section 21 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+> Heading: inserted, on 30 November 2018, by section 21 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+- [Section 198A: Application of this Part](sections/0198a-application-of-this-part.md)
+- [Section 198B: Interpretation of terms used in this Part](sections/0198b-interpretation-of-terms-used-in-this-part.md)
+- [Section 198C: Rights to be accorded to victim of specified offence](sections/0198c-rights-to-be-accorded-to-victim-of-specified-offence.md)
+
+*Victim’s views about release on bail of accused or offender*
+
+- [Section 198D: Victim’s views about release on bail of accused or offender](sections/0198d-victims-views-about-release-on-bail-of-accused-or-offender.md)
+
+*Right to receive notice of certain matters and to appoint representative*
+
+- [Section 198E: Right to receive notice of certain matters and to appoint representative](sections/0198e-right-to-receive-notice-of-certain-matters-and-to-appoint-representati.md)
+
+*Provisions relating to giving and receiving of notices and appointment of representatives*
+
+- [Section 198F: Change of address of victim or representative](sections/0198f-change-of-address-of-victim-or-representative.md)
+- [Section 198G: Victim may opt out of receiving notices](sections/0198g-victim-may-opt-out-of-receiving-notices.md)
+- [Section 198H: Sections 40 to 46 of Victims’ Rights Act 2002 apply](sections/0198h-sections-40-to-46-of-victims-rights-act-2002-apply.md)
+
+*Sections 198J to 198N apply only to certain victims who request notice and give address*
+
+- [Section 198I: Application of sections 198J to 198N](sections/0198i-application-of-sections-198j-to-198n.md)
+
+*Notice of certain matters to be given to victim*
+
+- [Section 198J: Notice of release on bail of accused or offender](sections/0198j-notice-of-release-on-bail-of-accused-or-offender.md)
+- [Section 198K: Notice of release or escape from custody, or of death, of accused or offender](sections/0198k-notice-of-release-or-escape-from-custody-or-of-death-of-accused-or-off.md)
+- [Section 198L: Notice of breach of release or detention conditions](sections/0198l-notice-of-breach-of-release-or-detention-conditions.md)
+- [Section 198M: Notice of discharge, leave of absence, or escape or death of accused or offender who is compulsorily detained in hospital or facility](sections/0198m-notice-of-discharge-leave-of-absence-or-escape-or-death-of-accused-or.md)
+- [Section 198N: Notice of proposal to cancel or suspend liability for deportation](sections/0198n-notice-of-proposal-to-cancel-or-suspend-liability-for-deportation.md)
+
+*Submissions on deportation of offender*
+
+- [Section 198O: Victim may make submission on consideration of cancellation or suspension of liability for deportation, or offender’s appeal against deportation](sections/0198o-victim-may-make-submission-on-consideration-of-cancellation-or-suspens.md)
 
 ### Part 11: Miscellaneous provisions
 
@@ -656,6 +715,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Civilians subject to this Act](schedules/0001-civilians-subject-to-this-act/index.md)
 - [Schedule 2: Scale of punishments which may be imposed by Court Martial](schedules/0002-scale-of-punishments-which-may-be-imposed-by-court-martial/index.md)
 - [Schedule 3: Scale of authorised summary punishments](schedules/0003-scale-of-authorised-summary-punishments/index.md)

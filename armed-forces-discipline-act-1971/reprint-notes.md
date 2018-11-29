@@ -19,13 +19,16 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Military Justice Legislation Amendment Act 2018 (2018 No 36):
+Part 1
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 District Court Act 2016 (2016 No 49): section 261
 
-Armed Forces Discipline Amendment Act
+Armed Forces Discipline Amendment Act 2013
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
 
@@ -37,7 +40,7 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(ii), (iv)
 
 Court Martial Act 2007 (2007 No 101): section 86
 
-Armed Forces Discipline Amendment Act (No 2) 2007
+Armed Forces Discipline Amendment Act (No 2) 2007
 
 Coroners Act 2006 (2006 No 38): section 146
 

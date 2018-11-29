@@ -1,6 +1,6 @@
 # Section 188A: Determining if accused unfit to stand trial
 
-- **(1)** If the Court Martial records a finding of the kind specified in section 188(6), the Court must receive the evidence of at least 1 qualified medical practitioner as to whether the accused is mentally impaired.
+- **(1)** In order to determine whether an accused is unfit to stand trial, the Court Martial must receive the evidence of at least 2 health assessors as to whether the accused is mentally impaired.
 
 - **(2)** If the Court is satisfied on the evidence given under subsection (1) that the accused is mentally impaired, the Court must record a finding to that effect and—
 
@@ -9,6 +9,8 @@
   - **(b)** find whether the accused is unfit to stand trial; and
 
   - **(c)** record the finding made under paragraph (b).
+
+- **(3)** If the Court records a finding under subsection (2) that the accused is fit to stand trial, the Court must continue the proceedings.
 
 - **(3)**
 
@@ -19,9 +21,10 @@
 ## History
 
 - Section 188A: inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 188A(1): amended, on 1 July 2009, by section 60(1)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 188A(1): amended, on 1 July 2009, by section 60(1)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188A(1): amended, on 30 November 2018, by section 15(1) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 188A(1): amended, on 30 November 2018, by section 15(2) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 188A(2): amended, on 1 July 2009, by section 60(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188A(3): inserted, on 30 November 2018, by section 15(3) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 188A(3): repealed, on 1 July 2009, by section 60(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188A(5): amended, on 1 July 2009, by section 60(4)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188A(5): amended, on 1 July 2009, by section 60(4)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
