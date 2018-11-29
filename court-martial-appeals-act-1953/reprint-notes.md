@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Military Justice Legislation Amendment Act 2018 (2018 No 36) :
+Part 3
+
 Senior Courts Act 2016 (2016 No 48): section 183(b)
 
 Criminal Procedure Act 2011 (2011 No 81): section 393

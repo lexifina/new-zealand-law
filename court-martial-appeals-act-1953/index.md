@@ -6,6 +6,8 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
+- [Section 2B: Act binds the Crown](sections/0002b-act-binds-the-crown.md)
 
 *The Court Martial Appeal Court*
 
@@ -27,6 +29,7 @@
 - [Section 9D: Term of sentence passed under sections 9AB, 9AC, and 9B](sections/0009d-term-of-sentence-passed-under-sections-9ab-9ac-and-9b.md)
 - [Section 9E: Appeal against acquittal on account of insanity](sections/0009e-appeal-against-acquittal-on-account-of-insanity.md)
 - [Section 9EA: Appeal by accused against finding relating to fitness to stand trial](sections/0009ea-appeal-by-accused-against-finding-relating-to-fitness-to-stand-trial.md)
+- [Section 9EB: Appeal against order for detention, release, etc](sections/0009eb-appeal-against-order-for-detention-release-etc.md)
 - [Section 9F: Powers of court to acquit on account of insanity on appeal against conviction](sections/0009f-powers-of-court-to-acquit-on-account-of-insanity-on-appeal-against-con.md)
 - [Section 10: Appeals to Court of Appeal or Supreme Court](sections/0010-appeals-to-court-of-appeal-or-supreme-court.md)
 - [Section 10A: Appeals to Supreme Court from Court of Appeal](sections/0010a-appeals-to-supreme-court-from-court-of-appeal.md)
@@ -64,3 +67,7 @@
 - [Section 26: Rules of court](sections/0026-rules-of-court.md)
 - [Section 26A: Regulations](sections/0026a-regulations.md)
 - [Section 27: Saving for prerogative of mercy](sections/0027-saving-for-prerogative-of-mercy.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
