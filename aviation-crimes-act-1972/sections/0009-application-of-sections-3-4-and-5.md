@@ -28,7 +28,7 @@
 
     - **(ii)** in any other case, who is a New Zealand citizen or a person ordinarily resident in New Zealand.
 
-- **(3)** Nothing in section 3 or section 4 or paragraph (a), paragraph (b), paragraph (c), paragraph (d), or paragraph (f) of section 5 shall apply to aircraft used in military, Customs, or Police service (not being aircraft used for the purposes of any of the Armed Forces of New Zealand or of the New Zealand Customs or of the New Zealand Police), unless—
+- **(3)** Nothing in section 3 or section 4 or paragraph (a), paragraph (b), paragraph (c), paragraph (d), or paragraph (f) of section 5 shall apply to aircraft used in military, Customs, or Police service (not being aircraft used for the purposes of any of the Armed Forces of New Zealand or of the New Zealand Customs or of the New Zealand Police), unless—
 
   - **(a)** the alleged offender is a New Zealand citizen or a person ordinarily resident in New Zealand; or
 
