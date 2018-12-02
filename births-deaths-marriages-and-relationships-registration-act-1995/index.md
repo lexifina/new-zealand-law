@@ -91,7 +91,7 @@
 - [Section 57: Registrar-General may register certain marriages](sections/0057-registrar-general-may-register-certain-marriages.md)
 - [Section 58: Overseas ceremony where New Zealand representative attends](sections/0058-overseas-ceremony-where-new-zealand-representative-attends.md)
 - [Section 59: Dissolutions to be recorded](sections/0059-dissolutions-to-be-recorded.md)
-- [Section 60: Convictions for bigamy to be recorded](sections/0060-convictions-for-bigamy-to-be-recorded.md)
+- [Section 60: Convictions for bigamy, and for coerced marriage, to be recorded](sections/0060-convictions-for-bigamy-and-for-coerced-marriage-to-be-recorded.md)
 - [Section 61: Celebrants and Registrars to be notified](sections/0061-celebrants-and-registrars-to-be-notified.md) *(repealed)*
 - [Section 62: Recording new names in relation to marriages](sections/0062-recording-new-names-in-relation-to-marriages.md)
 
@@ -104,7 +104,7 @@
 - [Section 62C: Registrars to register civil unions](sections/0062c-registrars-to-register-civil-unions.md)
 - [Section 62D: Change to form of relationship to be recorded](sections/0062d-change-to-form-of-relationship-to-be-recorded.md)
 - [Section 62E: Dissolutions to be recorded](sections/0062e-dissolutions-to-be-recorded.md)
-- [Section 62F: Convictions for bigamy to be recorded](sections/0062f-convictions-for-bigamy-to-be-recorded.md)
+- [Section 62F: Convictions for bigamy, and for coerced civil union, to be recorded](sections/0062f-convictions-for-bigamy-and-for-coerced-civil-union-to-be-recorded.md)
 - [Section 62G: Recording new names in relation to civil unions](sections/0062g-recording-new-names-in-relation-to-civil-unions.md)
 
 ### Part 8: Certificates

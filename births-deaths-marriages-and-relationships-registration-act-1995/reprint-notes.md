@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Family Violence (Amendments) Act 2018 (2018 No 47): sections 33, 34
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Electronic Interactions Reform Act 2017 (2017 No 50):
