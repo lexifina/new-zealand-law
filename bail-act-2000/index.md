@@ -7,6 +7,7 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
+- [Section 3AA: References to Family Violence Act 2018](sections/0003aa-references-to-family-violence-act-2018.md)
 - [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Act binds the Crown](sections/0004-act-binds-the-crown.md)
 - [Section 5: Purpose](sections/0005-purpose.md)
@@ -47,7 +48,7 @@
 - [Section 21: Police employee may grant bail](sections/0021-police-employee-may-grant-bail.md)
 - [Section 21A: Notice of Police bail](sections/0021a-notice-of-police-bail.md)
 - [Section 21B: Conditions of Police bail](sections/0021b-conditions-of-police-bail.md)
-- [Section 22: Conditions of Police bail granted to defendant charged with domestic violence offence](sections/0022-conditions-of-police-bail-granted-to-defendant-charged-with-domestic-v.md)
+- [Section 22: Conditions of Police bail granted to defendant charged with family violence offence](sections/0022-conditions-of-police-bail-granted-to-defendant-charged-with-family-vio.md)
 - [Section 23: Bail and breach of protection order](sections/0023-bail-and-breach-of-protection-order.md)
 - [Section 24: Failure to answer Police bail](sections/0024-failure-to-answer-police-bail.md)
 - [Section 25: Effect on bond of attendance or non-attendance of person bailed by constable](sections/0025-effect-on-bond-of-attendance-or-non-attendance-of-person-bailed-by-con.md) *(repealed)*
@@ -73,6 +74,7 @@
 - [Section 29: Defendant, if bailable as of right, to be brought before court on request](sections/0029-defendant-if-bailable-as-of-right-to-be-brought-before-court-on-reques.md)
 - [Section 30: Conditions of bail](sections/0030-conditions-of-bail.md)
 - [Section 30AA: Imposition, and effect, of drug or alcohol condition](sections/0030aa-imposition-and-effect-of-drug-or-alcohol-condition.md)
+- [Section 30AAA: Conditions of bail granted to defendant charged with family violence offence](sections/0030aaa-conditions-of-bail-granted-to-defendant-charged-with-family-violence-o.md)
 
 *Electronic monitoring condition*
 

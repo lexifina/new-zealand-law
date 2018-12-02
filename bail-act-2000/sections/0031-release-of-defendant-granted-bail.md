@@ -1,6 +1,6 @@
 # Section 31: Release of defendant granted bail
 
-- **(1)** If a defendant is granted bail, the Registrar must prepare a notice of bail or a bail bond (whichever is applicable) setting out the conditions of bail imposed by or under section 30.
+- **(1)** If a defendant is granted bail, the Registrar must prepare a notice of bail or a bail bond (whichever is applicable) setting out the conditions of bail imposed by or under section 30 or 30AAA.
 
 - **(1A)** If electronic monitoring is a condition of bail, the notice of bail must—
 
@@ -29,6 +29,7 @@
 ## History
 
 - Section 31: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 31(1): amended, on 3 December 2018, by section 12 of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 31(1A): inserted, on 4 September 2013, by section 20(1) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 31(2)﻿(c): amended, on 4 September 2013, by section 20(2) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 31(3)﻿(a): amended, on 4 September 2013, by section 20(3) of the Bail Amendment Act 2013 (2013 No 66).

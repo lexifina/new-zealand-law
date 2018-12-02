@@ -22,6 +22,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Courts Matters Act 2018 (2018 No 50):
 Part 4 subpart 1
 
+Family Violence (Amendments) Act 2018 (2018 No 47):
+Part 1
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Statutes Amendment Act 2018 (2018 No 27): section 39

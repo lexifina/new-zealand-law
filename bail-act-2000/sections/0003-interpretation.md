@@ -52,6 +52,14 @@ In this Act, unless the context otherwise requires,—
 
 **electronic monitoring condition** or **EM condition** means a condition of bail imposed under section 30B
 
+**family relationship** has the same meaning as in section 12 of the Family Violence Act 2018
+
+**family violence offence** means an offence—
+
+- **(a)** against any enactment (including the Family Violence Act 2018); and
+
+- **(b)** involving family violence (as defined in section 9 of that Act)
+
 **judicial officer** has the same meaning as in section 5 of the Criminal Procedure Act 2011
 
 **medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
@@ -71,6 +79,8 @@ In this Act, unless the context otherwise requires,—
 **Police bail** means bail granted by a Police employee under section 21(1)
 
 **Police employee** has the same meaning as in section 4 of the Policing Act 2008
+
+**protected person**, in relation to a protection order, has the same meaning as in section 8 of the Family Violence Act 2018
 
 **psychoactive substance** has the same meaning as in section 9 of the Psychoactive Substances Act 2013
 
@@ -105,6 +115,8 @@ In this Act, unless the context otherwise requires,—
 - Section 3 *electronic monitoring address* or *EM address*: inserted, on 4 September 2013, by section 4(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 *electronic monitoring assessor* or *EM assessor*: inserted, on 4 September 2013, by section 4(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 *electronic monitoring condition* or *EM condition*: inserted, on 4 September 2013, by section 4(3) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 *family relationship*: inserted, on 3 December 2018, by section 4 of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 3 *family violence offence*: inserted, on 3 December 2018, by section 4 of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 3 *judicial officer*: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 3 *medical laboratory technologist*: inserted, on 15 May 2017, by section 4 of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 *medical officer*: inserted, on 15 May 2017, by section 4 of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
@@ -113,6 +125,7 @@ In this Act, unless the context otherwise requires,—
 - Section 3 *offence*: repealed, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 3 *Police bail*: inserted, on 4 September 2013, by section 4(1) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 *Police employee*: inserted, on 4 September 2013, by section 4(1) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 *protected person*: inserted, on 3 December 2018, by section 4 of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 3 *psychoactive substance*: inserted, on 15 May 2017, by section 4 of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 3 *relevant occupant*: inserted, on 4 September 2013, by section 4(3) of the Bail Amendment Act 2013 (2013 No 66).

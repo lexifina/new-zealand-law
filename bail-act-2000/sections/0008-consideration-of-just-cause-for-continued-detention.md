@@ -32,19 +32,32 @@
 
 - **(3)**
 
+- **(3A)** In deciding, in relation to a defendant charged with a family violence offence, whether or not to grant bail to the defendant or to allow the defendant to go at large, the court’s primary consideration is the need to protect—
+
+  - **(a)** the victim of the alleged offence; and
+
+  - **(b)** any particular person or people in a family relationship with the victim.
+
+- **(3B)** Subsection (3A) is subject to subsection (3C).
+
+- **(3C)** In deciding, in relation to a defendant charged with an offence against section 112 of the Family Violence Act 2018, whether or not to grant bail to the defendant or allow the defendant to go at large, the court’s paramount consideration is the need to protect every person who, in relation to the protection order, is a protected person.
+
 - **(4)** When considering an application for bail, the court must take into account any views of a victim of an offence of a kind referred to in section 29 of the Victims' Rights Act 2002, or of a parent or legal guardian of a victim of that kind, conveyed in accordance with section 30 of that Act.
 
 - **(4A)** When considering an application for bail, the court must not take into account the fact that the defendant has provided, or may provide, information relating to the investigation or prosecution of any offence, including any offence committed or alleged to have been committed by the defendant.
 
 - **(4B)** However, despite subsection (4A), the court may take into account the cooperation by the defendant with authorities in the investigation or prosecution of any offence if that cooperation is relevant to the court's assessment of the risk that the defendant will fail to appear in court, interfere with witnesses or evidence, or offend while on bail.
 
-- **(5)** In deciding, in relation to a defendant charged with an offence against section 49 of the Domestic Violence Act 1995, whether or not to grant bail to the defendant or allow the defendant to go at large, the court's paramount consideration is the need to protect the victim of the alleged offence.
+- **(5)**
 
 ## History
 
 - Section 8: substituted, on 1 October 2007, by section 4 of the Bail Amendment Act 2007 (2007 No 26).
 - Section 8(1)﻿(a): amended, on 17 December 2008, by section 4(1) of the Bail Amendment Act 2008 (2008 No 107).
 - Section 8(3): repealed, on 17 December 2008, by section 4(2) of the Bail Amendment Act 2008 (2008 No 107).
+- Section 8(3A): inserted, on 3 December 2018, by section 7(1) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 8(3B): inserted, on 3 December 2018, by section 7(1) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 8(3C): inserted, on 3 December 2018, by section 7(1) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 8(4A): inserted, on 4 September 2013, by section 6 of the Bail Amendment Act 2013 (2013 No 66).
 - Section 8(4B): inserted, on 4 September 2013, by section 6 of the Bail Amendment Act 2013 (2013 No 66).
-- Section 8(5): amended, on 28 October 2009, by section 5 of the Bail Amendment Act 2009 (2009 No 45).
+- Section 8(5): repealed, on 3 December 2018, by section 7(2) of the Family Violence (Amendments) Act 2018 (2018 No 47).
