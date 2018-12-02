@@ -26,9 +26,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** does not include a conviction entered by the Court Martial of New Zealand or a disciplinary officer under the Armed Forces Discipline Act 1971 or resulting from an appeal from a decision under that Act
 
-**criminal record** means,—
+**criminal record**,—
 
-- **(a)** in relation to a question asked of an individual, any—
+- **(a)** in relation to a question asked of an individual, means any—
 
   - **(i)** charges laid against him or her that have resulted in conviction; and
 
@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in relation to a request for disclosure or an obligation to conceal,—
 
-  - **(i)** any public record (including, without limitation, an electronic public record) that is kept by, or on behalf of, the Crown of—
+  - **(i)** means any public record (including, without limitation, an electronic public record) that is kept by, or on behalf of, the Crown of—
 
     - **(A)** charges that result in conviction; and
 
@@ -50,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
     - **(D)** orders imposed on an offender as a result of a conviction; but
 
-  - **(ii)** does not include details in a marriage certificate or civil union certificate of a conviction for bigamy recorded under section 60 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (or any corresponding provision of an earlier enactment) or section 62F of that Act and included in the certificate under regulations made under section 88(1)﻿(b) of that Act
+  - **(ii)** does not include details in a marriage certificate or civil union certificate of a conviction for bigamy or coerced marriage or civil union recorded under section 60 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (or any corresponding provision of an earlier enactment) or section 62F of that Act and included in the certificate under regulations made under section 88(1)﻿(b) of that Act
 
 **custodial sentence** means a sentence of imprisonment imposed under the Sentencing Act 2002 or under any earlier corresponding enactment; and includes—
 
@@ -222,7 +222,11 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *controlling public office*: inserted, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 4 *conviction* paragraph (b): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 4 *criminal record*: amended, on 3 December 2018, by section 39(1) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 4 *criminal record* paragraph (a): amended, on 3 December 2018, by section 39(2) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 4 *criminal record* paragraph (b)﻿(i): amended, on 3 December 2018, by section 39(3) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4 *criminal record* paragraph (b)﻿(i): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 4 *criminal record* paragraph (b)﻿(ii): amended, on 3 December 2018, by section 39(4) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4 *criminal record* paragraph (b)﻿(ii): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 4 *criminal record* paragraph (b)﻿(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *non-custodial sentence*: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
