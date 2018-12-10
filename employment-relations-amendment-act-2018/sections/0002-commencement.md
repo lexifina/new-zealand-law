@@ -12,7 +12,7 @@ This Act comes into force as follows:
 
   - **(iv)** sections 11 and 20 to 24 (which relate to employers’ obligations in relation to new and prospective employees who are not union members):
 
-  - **(v)** section 36 (which relates to when employment agreements may provide for trial periods of 90 days or less):
+  - **(v)** sections 36 and 37 (which relate to when employment agreements may provide for trial periods of 90 days or less, and the effect of trial provisions):
 
   - **(vi)** sections 38 to 42 (which relate to continuity of employment if an employee’s work is affected by restructuring):
 

@@ -42,7 +42,7 @@ Sections 44B(3), 44C, and 53(2A) (as they were immediately before they were repe
 
 - **(2)** Section 63B of this Act (as inserted by section 24 of the 2018 Act) applies to an employer who is bargaining with an individual on or after the commencement of section 24 of the 2018 Act for terms and conditions of employment for the first 30 days of the individual’s employment under section 62 (as inserted by section 22 of the 2018 Act) whether the bargaining was initiated before, on, or after the commencement of section 22 of the 2018 Act.
 
-## 11: Union may provide information about role and functions of union for employer to pass on to new employees before commencement of section 22 of 2018 Act
+## 11: Union may provide information about role and functions of union for employer to pass on to new employees before commencement of section 24 of 2018 Act
 
 - **(1)** If the union requests, on or after the commencement of section 11 of the 2018 Act but before the commencement of section 24 of the 2018 Act, that an employer provide certain specified information to new employees, the reference to section 63B(3)﻿(b) in section 30A (as inserted by section 11 of the 2018 Act) must be read as if section 63B(3)﻿(b) had already commenced.
 
