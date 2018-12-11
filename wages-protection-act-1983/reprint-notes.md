@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Employment Relations Amendment Act 2018 (2018 No 53): section 50
+
 Wages Protection Amendment Act 2016
 
 Employment Relations Amendment Act 2014 (2014 No 61): section 78
