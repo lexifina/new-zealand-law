@@ -10,6 +10,7 @@
 | ChlordaneCAS No: 57-74-9 |  |  |  |  |  |  |
 | ChlordeconeCAS No: 143-50-0 |  |  |  |  |  |  |
 | DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)CAS No: 50-29-3 |  |  |  |  |  |  |
+| Decabromodiphenyl ether (BDE-209) present in commercial decabromodiphenyl ether CAS No: 1163-19-5 |  | aparts for use in vehicles, including vehicles containing those parts:baircraft for which type approval has been applied for before December 2018 and has been received before December 2022 and spare parts for those aircraft:carticles where DecaBDE has been used as an additive in plastics (such as in electrical and electronic equipment, wires, cables, and pipes), in textiles (such as in carpets, upholstery, window blinds and curtains, and mattresses), and in adhesives, sealants, and coatings—present in New Zealand before 18 December 2018 |  |  |  | aend of the service life of vehicles or in 2036, whichever comes earlier:bend of the service life of those aircraft:c(no expiry date) |
 | DieldrinCAS No: 60-57-1 |  |  |  |  |  |  |
 | EndrinCAS No: 72-20-8 |  |  |  |  |  |  |
 | HeptachlorCAS No: 76-44-8 |  |  |  |  |  |  |
@@ -22,13 +23,18 @@
 | MirexCAS No: 2385-85-5 |  |  |  |  |  |  |
 | PentachlorobenzeneCAS No: 608-93-5 |  |  |  |  |  |  |
 | Pentachlorophenol and its salts and esters |  |  |  |  |  |  |
-| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts and perfluorooctane sulfonyl fluoride (CAS No: 307-35-7) |  |  |  |  |  |  |
+| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts, and any derivatives of the formula C8F17SO2X, where X = halide, amide, esters, and other derivatives including polymers |  |  |  |  |  |  |
 | Polychlorinated Biphenyls (PCB) |  | in accordance with an exemption—agranted under regulation 49I or regulation 49J of the Toxic Substances Regulations 1983; andbthat is in force immediately before the commencement of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 |  |  |  | at the expiry of—athe exemption; orban extension of the expiry of the exemption (being not later than the close of 2016) granted by the Authority |
 | Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF) |  |  |  |  |  |  |
 | Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene |  |  |  |  |  |  |
+| Short-chain chlorinated paraffins (Alkanes, C10-13, chloro): straight-chain chlorinated hydrocarbons with chain lengths ranging from C10 to C13 and a content of chlorine greater than 48 per cent by weight. The listing includes quantities of this chemical that occurs in mixtures at concentrations greater than or equal to 1 per cent by weight, as specified under note (vii) of Part 1 of Annex A of the Stockholm Convention |  | Articles where SCCPs have been used as additives in rubber and plastic goods, in adhesives and sealants, and as water-proofing and flame-retardant agents for textiles—present in New Zealand before 18 December 2018 |  |  |  | (no expiry date) |
 | Technical endosulfan (CAS No: 115-29-7) and its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) |  |  |  |  |  |  |
 | Tetrabromodiphenyl ether and pentabromodiphenyl ether |  |  |  |  |  |  |
 | ToxapheneCAS No: 8001-35-2 |  |  |  |  |  |  |
+
+> Schedule 2A: amended, on 18 December 2018, by clause 5(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+
+> Schedule 2A: amended, on 18 December 2018, by clause 5(2) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 
 > Schedule 2A: amended, on 15 December 2016, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 

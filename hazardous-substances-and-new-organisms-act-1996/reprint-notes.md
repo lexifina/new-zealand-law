@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
