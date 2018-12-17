@@ -14,7 +14,7 @@
 
 **Amphetamine** (2-amino-1-phenylpropane)
 
-**Cannabis** preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly known as hashish) and cannabis oil (commonly know as hash oil), produced by subjecting cannabis plant material to any kind of processing
+**Cannabis** preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly known as hashish) and cannabis oil (commonly know as hash oil), produced by subjecting cannabis plant material to any kind of processing (but does not include a CBD product)
 
 **MDMA** (2-methylamino-1-(3,4-methylenedioxyphenyl) propane)
 
@@ -24,7 +24,7 @@
 
 **Opium**
 
-**Tetrahydrocannabinols**, except when contained in a Class C controlled drug.
+**Tetrahydrocannabinols**, except when contained in a Class C controlled drug or a CBD product.
 
 > Schedule 2 Part 1 clause 1 *25B-NBOMe*: inserted, on 22 December 2016, by clause 3 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
 
@@ -36,6 +36,8 @@
 
 > Schedule 2 Part 1 clause 1 *Cannabis*: replaced, on 13 January 1983, by section 7 of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
 
+> Schedule 2 Part 1 clause 1 *Cannabis*: amended, on 18 December 2018, by section 11(1)﻿(a) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+
 > Schedule 2 Part 1 clause 1 *Cocaine*: repealed, on 13 January 1988, by section 9(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
 > Schedule 2 Part 1 clause 1 *MDMA*: inserted, on 9 September 2005, by clause 4(1) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
@@ -44,21 +46,29 @@
 
 > Schedule 2 Part 1 clause 1 *Tetrahydrocannabinols*: inserted, on 2 September 1996, by section 7(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
+> Schedule 2 Part 1 clause 1 *Tetrahydrocannabinols*: amended, on 18 December 2018, by section 11(1)﻿(b) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+
 ## *2*
 
-The isomers of the substances mentioned in clause 1 whenever the existence of such isomers is possible within the specific chemical designation.
+The isomers of the substances mentioned in clause 1 whenever the existence of such isomers is possible within the specific chemical designation, except for isomers of tetrahydrocannabinols if the isomers naturally occur in cannabis and are not capable of inducing more than a minor psychoactive effect, by any means, in a person.
+
+> Schedule 2 Part 1 clause 2: amended, on 18 December 2018, by section 11(2) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
 > Schedule 2 Part 1 clause 2: amended, on 31 May 2002, by clause 3(2)﻿(a) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
 ## *3*
 
-The esters and ethers of the substances mentioned in clause 1 and the esters and ethers of the isomers mentioned in clause 2 whenever the existence of such esters or ethers is possible.
+The esters and ethers of the substances mentioned in clause 1 and the esters and ethers of the isomers mentioned in clause 2 whenever the existence of such esters or ethers is possible, except for esters and ethers of tetrahydrocannabinols or of isomers of tetrahydrocannabinols if the esters and ethers naturally occur in cannabis and are not capable of inducing more than a minor psychoactive effect, by any means, in a person.
+
+> Schedule 2 Part 1 clause 3: amended, on 18 December 2018, by section 11(3) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
 > Schedule 2 Part 1 clause 3: amended, on 31 May 2002, by clause 3(2)﻿(b) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
 ## *4*
 
-The salts of the substances mentioned in clause 1 and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3.
+The salts of the substances mentioned in clause 1 and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3, except for the salts of tetrahydrocannabinols or the salts of the substances excluded from clauses 2 and 3 if the salts naturally occur in cannabis and are not capable of inducing more than a minor psychoactive effect, by any means, in a person.
+
+> Schedule 2 Part 1 clause 4: amended, on 18 December 2018, by section 11(4) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
 > Schedule 2 Part 1 clause 4: amended, on 31 May 2002, by clause 3(2)﻿(c) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 

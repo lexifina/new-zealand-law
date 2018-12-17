@@ -16,6 +16,8 @@
 
   - **(b)** except as may be provided by regulations made under this Act, has in his possession the seed or fruit (not in either case being a controlled drug) of any prohibited plant which he is not authorised under this Act to cultivate.
 
+- **(1A)** However, in any proceedings for an offence against subsection (1)﻿(a) of possessing a pipe or other utensil (not being a needle or syringe) for the purpose of possessing or using any plant or plant material of the genus *Cannabis* or any cannabis preparation, the defendant has a defence if, at the time of possessing the pipe or other utensil, the defendant had been diagnosed by a medical practitioner or nurse practitioner as requiring palliation.
+
 - **(2)** Subsection (4) of section 9 shall apply in relation to a charge under paragraph (b) of subsection (1) of this section as if, in the said subsection (4), a reference to the seed or fruit of a prohibited plant were substituted for the reference to the prohibited plant.
 
 - **(2A)** No pharmacist, pharmacy employee, approved medical practitioner, or authorised representative commits an offence by selling or supplying any needle or syringe in accordance with any regulations made under section 37 that regulate the sale, exchange, or supply of needles or syringes.
@@ -36,6 +38,7 @@
 
 - Section 13(1)﻿(a): replaced, on 13 January 1988, by section 3 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 13(1)﻿(aa): replaced, on 22 June 2005, by section 13(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13(1A): inserted, on 18 December 2018, by section 8 of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 13(2A): inserted, on 22 June 2005, by section 13(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(4): inserted, on 22 June 2005, by section 13(3) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

@@ -20,9 +20,13 @@
 
   - **(b)** that, knowing or suspecting it to be a controlled drug, he took possession of it for the purpose of delivering it into the possession of a person lawfully entitled to have possession of it and that as soon as possible after taking possession of it he took all reasonable steps to deliver it into the possession of such a person.
 
-- **(4)** Nothing in subsection (3) shall prejudice any defence which it is open to a person charged with an offence against this section to raise apart from that subsection.
+- **(3A)** In any proceedings for an offence against subsection (1)﻿(a) in respect of possessing or using any plant or plant material of the genus *Cannabis* or any cannabis preparation, the defendant has a defence if, at the time of the possession or use, the defendant had been diagnosed by a medical practitioner or nurse practitioner as requiring palliation.
+
+- **(4)** Nothing in subsection (3) or (3A) shall prejudice any defence which it is open to a person charged with an offence against this section to raise apart from that subsection.
 
 ## History
 
 - Section 7(2) proviso: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 7(2) proviso: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 7(3A): inserted, on 18 December 2018, by section 6(1) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Section 7(4): amended, on 18 December 2018, by section 6(2) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).

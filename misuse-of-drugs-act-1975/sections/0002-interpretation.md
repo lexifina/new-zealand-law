@@ -6,6 +6,8 @@
 
   **carrier** includes every person engaged in carrying goods (including mail) for hire or reward by any means, and whether by land, water, or air
 
+  **CBD product** has the meaning given in section 2A
+
   **Class A controlled drug** means the controlled drugs specified or described in Schedule 1
 
   **Class B controlled drug** means the controlled drugs specified or described in Schedule 2
@@ -22,6 +24,8 @@
 
   - **(c)** an approved product within the meaning of the Psychoactive Substances Act 2013
 
+  - **(d)** a non-psychoactive THC analogue
+
   **cultivate** includes sow or plant; and **cultivation** has a corresponding meaning
 
   **dentist** means a health practitioner who is, or is deemed to be, registered with the Dental Council established by section 114(2) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry
@@ -37,6 +41,22 @@
   **midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by section 114(3) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
 
   **Minister** means the Minister of Health
+
+  **non-psychoactive THC analogue** means a substance that—
+
+  - **(a)** occurs naturally in cannabis; and
+
+  - **(b)** is not capable of inducing more than a minor psychoactive effect, by any means, in a person; and
+
+  - **(c)** has a structure substantially similar to that of—
+
+    - **(i)** a tetrahydrocannabinol; or
+
+    - **(ii)** an isomer, ester, or ether of a tetrahydrocannabinol; or
+
+    - **(iii)** an ester or ether of an isomer of a tetrahydrocannabinol; or
+
+    - **(iv)** a salt of any substance described in subparagraphs (i) to (iii)
 
   **nurse practitioner** means a health practitioner who—
 
@@ -92,6 +112,8 @@
 
 - **(1A)** Any reference in this Act to an **amount, level, or quantity at and over which a controlled drug is presumed to be for supply** is a reference to the amount, level, or quantity specified in Schedule 5.
 
+- **(1B)** In this Act, a person **requires palliation** if, in the opinion of a medical practitioner or nurse practitioner, the person has an advanced progressive life-limiting condition and is nearing the end of their life.
+
 - **(2)** For the purposes of this Act, the things which a person has in his possession include any thing subject to his control which is in the custody of another.
 
 - **(3)** In calculating for the purposes of this Act the percentage of any substance present in a preparation, the percentage in the case of a liquid preparation shall, unless otherwise prescribed, be calculated on the basis that a preparation containing 1 part percent of any substance means a preparation in which 1 gram of the substance, if a solid, or 1 millilitre of the substance, if a liquid, is contained in every 100 millilitres of the preparation and so in proportion for any greater or less percentage.
@@ -104,6 +126,7 @@
 
 - Section 2(1) *approved laboratory*: inserted, on 1 July 1992, by section 2 of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Section 2(1) *carrier*: amended, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
+- Section 2(1) *CBD product*: inserted, on 18 December 2018, by section 4(1) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) *Class A controlled drug*: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) *Class B controlled drug*: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) *Class C controlled drug*: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -111,10 +134,12 @@
 - Section 2(1) *controlled drug analogue*: inserted, on 13 January 1988, by section 2(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 2(1) *controlled drug analogue* paragraph (b): amended, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) *controlled drug analogue* paragraph (c): inserted, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 2(1) *controlled drug analogue* paragraph (d): inserted, on 18 December 2018, by section 4(2) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) *dentist*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *medical practitioner*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *non-psychoactive THC analogue*: inserted, on 18 December 2018, by section 4(1) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) *nurse practitioner*: replaced, on 31 January 2018, by section 4(2) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 2(1) ***Nursing Council***: inserted, on 1 July 2014, by section 41 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) ***optometrist***: inserted, on 1 July 2014, by section 41 of the Medicines Amendment Act 2013 (2013 No 141).
@@ -133,4 +158,5 @@
 - Section 2(1) *veterinary surgeon*: repealed, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) *Vienna Convention*: inserted, on 12 May 1998, by section 2 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 2(1A): inserted, on 22 June 2005, by section 3(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 2(1B): inserted, on 18 December 2018, by section 4(3) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(5): inserted, on 13 January 1988, by section 2(3) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).

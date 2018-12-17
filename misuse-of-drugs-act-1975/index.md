@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Meaning of CBD product](sections/0002a-meaning-of-cbd-product.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 3A: Classification of drugs](sections/0003a-classification-of-drugs.md)
 - [Section 4: Amendment of schedules that identify controlled drugs and precursor substances, and set amount, level, or quantity at and over which controlled drugs are presumed to be for supply](sections/0004-amendment-of-schedules-that-identify-controlled-drugs-and-precursor-su.md)
@@ -68,8 +69,13 @@
 - [Section 35B: Surrender of offenders](sections/0035b-surrender-of-offenders.md) *(repealed)*
 - [Section 35C: Restrictions on surrender of offenders](sections/0035c-restrictions-on-surrender-of-offenders.md)
 - [Section 35D: Evidence](sections/0035d-evidence.md)
+
+*Review of certain provisions*
+
+- [Section 35E: Review and report on operation of sections 7(3A), 8(6A), and 13(1A)](sections/0035e-review-and-report-on-operation-of-sections-7-3a-8-6a-and-13-1a.md)
 - [Section 36: Application of Customs and Excise Act 2018](sections/0036-application-of-customs-and-excise-act-2018.md)
 - [Section 37: Regulations](sections/0037-regulations.md)
+- [Section 37A: Regulations setting minimum quality standards](sections/0037a-regulations-setting-minimum-quality-standards.md)
 - [Section 38: Effect on Poisons Act 1960](sections/0038-effect-on-poisons-act-1960.md) *(repealed)*
 - [Section 39: Repeals](sections/0039-repeals.md)
 - [Section 40: Revocations](sections/0040-revocations.md)

@@ -62,6 +62,8 @@
 
   - **(c)** any other enactment.
 
+- **(6A)** Despite section 7(1)﻿(a), a person who has a certificate from a medical practitioner or nurse practitioner certifying that the person requires palliation may procure, possess, consume, smoke, or otherwise use any plant or plant material of the genus *Cannabis* or any cannabis preparation.
+
 - **(7)** In this section,—
 
   - **(a)** a reference to a person of any of the following descriptions is a reference to that person acting in the course of his or her practice or employment:
@@ -89,3 +91,4 @@
 ## History
 
 - Section 8: replaced, on 31 January 2018, by section 6 of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
+- Section 8(6A): inserted, on 18 December 2018, by section 7 of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
