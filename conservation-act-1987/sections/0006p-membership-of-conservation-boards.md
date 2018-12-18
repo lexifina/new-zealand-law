@@ -38,9 +38,13 @@
 
 - **(5)** The Board whose area of jurisdiction includes the Tongariro National Park shall consist of—
 
-  - **(a)** not more than 11 persons appointed under subsection (2); and
+  - **(a)** not more than 10 persons appointed under subsection (2); and
 
-  - **(b)** the paramount chief for the time being of the Ngati Tuwharetoa Tribe of the Maori race, if that chief is a lineal descendant of Te Heuheu Tukino, the donor on behalf of his associated Chiefs of the Tribe of certain Maori land included in the area of the park, or, if the paramount chief for the time being of that tribe is not a lineal descendant of Te Heuheu Tukino, a lineal descendant of Te Heuheu Tukino appointed by the Minister.
+  - **(b)** the paramount chief for the time being of the Ngati Tuwharetoa Tribe of the Maori race, if that chief is a lineal descendant of Te Heuheu Tukino, the donor on behalf of his associated Chiefs of the Tribe of certain Maori land included in the area of the park, or, if the paramount chief for the time being of that tribe is not a lineal descendant of Te Heuheu Tukino, a lineal descendant of Te Heuheu Tukino appointed by the Minister; and
+
+  - **(c)** 1 person nominated by the trustees of Te Kotahitanga o Ngāti Tūwharetoa.
+
+- **(5A)** The Minister must, before making an appointment under subsection (2) to the Board whose area of jurisdiction includes Tongariro National Park, also have regard to any endorsement by the trustees of Te Kotahitanga o Ngāti Tūwharetoa of a person to be a member of the Board.
 
 - **(6)** The Board whose area of jurisdiction includes the Egmont National Park shall consist of—
 
@@ -86,6 +90,10 @@
 - Section 6P(4)﻿(d): substituted, on 7 May 1999, by section 4 of the Conservation Amendment Act 1999 (1999 No 30).
 - Section 6P(4A): inserted, on 1 August 2014, by section 163(3) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Section 6P(4B): inserted, on 1 August 2014, by section 163(3) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 6P(5)﻿(a): replaced, on 19 December 2018, by section 196(2) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Section 6P(5)﻿(b): amended, on 19 December 2018, by section 196(3) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Section 6P(5)﻿(c): inserted, on 19 December 2018, by section 196(4) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Section 6P(5A): inserted, on 19 December 2018, by section 196(5) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
 - Section 6P(7)﻿(b): amended, on 21 March 2017, by section 122(2) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Section 6P(7A): inserted, on 1 September 1996, by section 25(2) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 6P(7B): inserted, on 22 October 1998, by section 273(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).

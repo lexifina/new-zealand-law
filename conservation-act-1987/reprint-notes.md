@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55):
+Part 4 subpart 7
+
 Electronic Interactions Reform Act 2017 (2017 No 50):
 Part 4 subpart 1
 
