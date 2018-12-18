@@ -92,6 +92,8 @@
 
   **Te Kōpere o te iwi o Hineuru Trust** means the trust of that name established by a trust deed dated 17 March 2015
 
+  **Te Kotahitanga o Ngāti Tūwharetoa** means the trustees of the trust of that name established by a trust deed dated 11 April 2017
+
   **Te Tira Whakaemi o Te Wairoa** means the unincorporated body of persons established by deed of mandate recognised by the Crown on 4 February 2011 to represent Wairoa iwi and hapū
 
   **terms of reference**—
@@ -106,8 +108,6 @@
 
   **trustees of the Ngāti Pāhauwera Development Trust** means the trustees, in their capacity as trustees, of that trust
 
-  **trustees of the Ngati Tuwharetoa Hapu Forum Trust** means the trustees, in their capacity as trustees, of that trust
-
   **trustees of the Te Kōpere o te iwi o Hineuru Trust** means the trustees, in their capacity as trustees, of that trust
 
   **trustees of Tūhoe Te Uru Taumatua** means the trustees, in their capacity as trustees, of that trust
@@ -119,3 +119,8 @@
   - **(a)** **change**, **proposed policy statement**, **regional plan**, **regional policy statement**, and **variation** have the same meanings as in section 43AA of the Resource Management Act 1991; and
 
   - **(b)** **proposed plan** has the same meaning as in section 43AAC of the Resource Management Act 1991.
+
+## History
+
+- Section 4(1) *Te Kotahitanga o Ngāti Tūwharetoa*: inserted, on 19 December 2018, by section 188(3) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Section 4(1) *trustees of the Ngati Tuwharetoa Hapu Forum Trust*: repealed, on 19 December 2018, by section 188(2) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).

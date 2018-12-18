@@ -10,7 +10,7 @@
 
   - **(c)** 1 member appointed by the trustees of Tūhoe Te Uru Taumatua:
 
-  - **(d)** 1 member appointed by the trustees of the Ngati Tuwharetoa Hapu Forum Trust:
+  - **(d)** 1 member appointed by the trustees of the Te Kotahitanga o Ngāti Tūwharetoa:
 
   - **(e)** 1 member appointed by Mana Ahuriri Incorporated:
 
@@ -45,3 +45,7 @@
   - **(b)** the number of Council members on the RPC is reduced proportionately until a replacement member is appointed by the relevant tāngata whenua appointer.
 
 - **(5)** To avoid doubt, a tāngata whenua member is not, by virtue of the person's membership of the RPC, a member of the Council.
+
+## History
+
+- Section 11(1)﻿(d): amended, on 19 December 2018, by section 188(4) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
