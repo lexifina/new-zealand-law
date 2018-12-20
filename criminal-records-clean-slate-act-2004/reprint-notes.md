@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Children's Amendment Act 2018 (2018 No 58): section 10(1)
+
 Family Violence (Amendments) Act 2018 (2018 No 47): section 39
 
 Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7): section 24
