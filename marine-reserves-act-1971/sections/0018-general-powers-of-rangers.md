@@ -4,7 +4,7 @@
 
   - **(a)** require any person whom he or she reasonably believes to have committed or to be committing or about to commit an offence against this Act or any regulations made under this Act to refrain or desist from that act:
 
-  - **(b)** require any person whom he or she reasonably believes to have committed or to be committing or about to commit an offence against this Act or any regulations made under this Act to give his or her full name and residential address and to produce evidence of those particulars:
+  - **(b)** require any person whom he or she reasonably believes to have committed or to be committing or about to commit an offence against this Act or any regulations made under this Act to give the person’s full name, residential address, and date of birth and to produce evidence of those particulars:
 
   - **(c)** pursue and apprehend, without warrant, any person whom he or she reasonably believes to have committed or to be committing an offence against this Act or any regulations made under this Act:
 
@@ -17,4 +17,5 @@
 ## History
 
 - Section 18: replaced, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 18(1)﻿(b): amended, on 21 December 2018, by section 22 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 18(3): inserted, on 1 October 2012, by section 276(2) of the Search and Surveillance Act 2012 (2012 No 24).

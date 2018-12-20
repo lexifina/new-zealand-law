@@ -8,11 +8,11 @@
 
   - **(b)** property—
 
-  forfeit to the Crown under section 18G
+  forfeit to the Crown under section 18G or 18GA
 
   **interest** means a legal or equitable interest in that forfeit property that existed at the time of the forfeiture; but does not include any interest (including ownership) in any foreign vessel or foreign-owned New Zealand fishing vessel or a foreign-operated fish carrier.
 
-- **(2)** The Director-General shall, within 10 working days after the date of any forfeiture under section 255, publicly notify the details of the forfeit property and the rights of persons to apply under this section.
+- **(2)** The Director-General shall, within 10 working days after the date of any forfeiture under section 18G or 18GA, publicly notify the details of the forfeit property and the rights of persons to apply under this section.
 
 - **(3)** Any person claiming an interest in any forfeit property may, within 35 working days after the date of the forfeiture, apply to the District Court for relief from the effect of forfeiture on that interest.
 
@@ -42,7 +42,7 @@
 
   - **(b)** determine the nature, extent, and, if possible, the value of any applicant's interest in the property:
 
-  - **(c)** determine the cost to the Department of the prosecution of the offence which resulted in the forfeiture, and the seizure, holding, and anticipated cost of disposal of the forfeit property, including the court proceedings in respect of that seizure, holding, and disposal.
+  - **(c)** determine the cost to the Department of the prosecution of the offence or pursuance of the infringement offence which resulted in the forfeiture, and the seizure, holding, and anticipated cost of disposal of the forfeit property, including any court proceedings in respect of that seizure, holding, and disposal.
 
 - **(7)** Having determined the matters specified in subsection (6), the court may, after having regard to—
 
@@ -72,9 +72,9 @@
 
 - **(8)** No order shall be made under subsection (7), unless it is necessary to avoid manifest injustice.
 
-- **(9)** If the owner of the forfeit property was the person convicted of the offence in respect of which the property was forfeit, no order made under subsection (7) in respect of that forfeit property shall have effect to the extent that it, together with any other order made under that subsection in respect of the same forfeit property, has the effect of allowing less than 40% of the value of the forfeit property to remain forfeit to the Crown.
+- **(9)** If the owner of the forfeit property was the person who committed the offence in respect of which the property was forfeit, no order made under subsection (7) in respect of that forfeit property shall have effect to the extent that it, together with any other order made under that subsection in respect of the same forfeit property, has the effect of allowing less than 40% of the value of the forfeit property to remain forfeit to the Crown.
 
-- **(10)** Subsection (9) does not prevent the return of up to 100% of the value of any forfeit property to any owner of property other than the person convicted of the offence in respect of which the property was forfeit.
+- **(10)** Subsection (9) does not prevent the return of up to 100% of the value of any forfeit property to any owner of property other than the person who committed the offence in respect of which the property was forfeit.
 
 - **(11)** Without limiting subsection (7), any order under that subsection may order 1 or more of the following:
 
@@ -92,9 +92,16 @@
 
 - **(13)** For the purpose of assisting the court in determining any application for relief, the Director-General and any employee or agent of the Ministry is entitled to appear before the court and be heard.
 
-- **(14)** Any forfeiture under section 18G, or any payment of a sum of money or delivery of property under subsection (7), to persons claiming an interest, shall be in addition to, and not in substitution for, any other penalty that may be imposed by the court or by this Act.
+- **(14)** Any forfeiture under section 18G or 18GA, or any payment of a sum of money or delivery of property under subsection (7), to persons claiming an interest, shall be in addition to, and not in substitution for, any other penalty that may be imposed by the court or by this Act.
 
 ## History
 
 - Section 18H: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 18H(1) *forfeit property*: amended, on 21 December 2018, by section 25(1) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 18H(2): amended, on 21 December 2018, by section 25(2) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 18H(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 18H(6)﻿(c): amended, on 21 December 2018, by section 25(3)﻿(a) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 18H(6)﻿(c): amended, on 21 December 2018, by section 25(3)﻿(b) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 18H(9): amended, on 21 December 2018, by section 25(4) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 18H(10): amended, on 21 December 2018, by section 25(5) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 18H(14): amended, on 21 December 2018, by section 25(6) of the Conservation (Infringement System) Act 2018 (2018 No 61).

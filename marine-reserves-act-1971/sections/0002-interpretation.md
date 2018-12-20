@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 and includes any water at any material time upon or vertically above it
 
-**Board** means a Conservation Board established under section 6L of the Conservation Act 1987
+**Board** means a Conservation Board established under section 6L of the Conservation Act 1987
 
 **Conservation Authority** means the New Zealand Conservation Authority established under section 6A of the Conservation Act 1987
 
@@ -26,7 +26,15 @@ and includes any water at any material time upon or vertically above it
 
 **Director-General** means the Director-General of Conservation
 
-**firearm** means anything from which any shot, bullet, missile, or other projectile can be discharged (whether or not by force of explosive); and includes any firearm as defined in section 2 of the Arms Act 1983; and **to shoot** has a corresponding meaning
+**firearm** means anything from which any shot, bullet, missile, or other projectile can be discharged (whether or not by force of explosive); and includes any firearm as defined in section 2 of the Arms Act 1983; and **to shoot** has a corresponding meaning
+
+**infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+**infringement offence** means—
+
+- **(a)** an offence against section 21; or
+
+- **(b)** an offence against regulations made under this Act that is declared by regulations to be an infringement offence
 
 **marine life** means any species of the plant or animal kingdoms which at any time of the life of the species inhabits the sea or foreshore; and includes any specimen of the species whether alive or dead, and any part of any specimen, and the seed, spores, eggs, spawn, young, fry, and offspring of the species; but does not include wildlife within the meaning of the Wildlife Act 1953
 
@@ -94,7 +102,11 @@ and **sale** and **sold** have corresponding meanings
 
 > Section 2 *hunt or kill*: repealed, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 
-> Section 2*mining interest* paragraph (a): amended, on 1 April 1980, pursuant to section 268(2) of the Coal Mines Act 1979 (1979 No 21).
+> Section 2 *infringement fee*: inserted, on 21 December 2018, by section 21 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+> Section 2 *infringement offence*: inserted, on 21 December 2018, by section 21 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+> Section 2 *mining interest* paragraph (a): amended, on 1 April 1980, pursuant to section 268(2) of the Coal Mines Act 1979 (1979 No 21).
 
 > Section 2 *Minister*: replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 

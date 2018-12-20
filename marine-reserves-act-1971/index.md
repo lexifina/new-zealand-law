@@ -29,12 +29,22 @@
 - [Section 18E: Seized property forfeited to Crown if ownership not established](sections/0018e-seized-property-forfeited-to-crown-if-ownership-not-established.md) *(repealed)*
 - [Section 18F: Protection of Crown](sections/0018f-protection-of-crown.md) *(repealed)*
 - [Section 18G: Forfeiture of property on conviction](sections/0018g-forfeiture-of-property-on-conviction.md)
+- [Section 18GA: Forfeiture of property for infringement offence](sections/0018ga-forfeiture-of-property-for-infringement-offence.md)
+- [Section 18GB: Disposal of seized property](sections/0018gb-disposal-of-seized-property.md)
 - [Section 18H: Provisions relating to forfeit property](sections/0018h-provisions-relating-to-forfeit-property.md)
 - [Section 18I: Offences](sections/0018i-offences.md)
 - [Section 18J: Additional penalty for removing substance from or damaging reserve](sections/0018j-additional-penalty-for-removing-substance-from-or-damaging-reserve.md)
 - [Section 19: Offences within a reserve](sections/0019-offences-within-a-reserve.md) *(repealed)*
 - [Section 20: Time for filing charging document](sections/0020-time-for-filing-charging-document.md)
 - [Section 21: Penalties](sections/0021-penalties.md) *(repealed)*
+- [Section 21: Infringement offences](sections/0021-infringement-offences.md)
+- [Section 21A: Relationship between infringement offences and other offences](sections/0021a-relationship-between-infringement-offences-and-other-offences.md)
+- [Section 21B: Proceedings for infringement offences](sections/0021b-proceedings-for-infringement-offences.md)
+- [Section 21C: Who may issue infringement notices](sections/0021c-who-may-issue-infringement-notices.md)
+- [Section 21D: Infringement notices](sections/0021d-infringement-notices.md)
+- [Section 21E: Reminder notices](sections/0021e-reminder-notices.md)
+- [Section 21F: Payment of infringement fees](sections/0021f-payment-of-infringement-fees.md)
+- [Section 21G: Penalties for infringement offences](sections/0021g-penalties-for-infringement-offences.md)
 - [Section 22: Boundaries of marine reserves to be marked](sections/0022-boundaries-of-marine-reserves-to-be-marked.md)
 - [Section 23: Rights of access and navigation](sections/0023-rights-of-access-and-navigation.md)
 - [Section 24: Regulations](sections/0024-regulations.md)

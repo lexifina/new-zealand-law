@@ -14,10 +14,23 @@
 
   - **(e)** prescribe the conditions on which persons may remain within any reserve:
 
-  - **(f)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amount of the fines that may be imposed on conviction in respect of any such offences, which fines shall be an amount not exceeding $2,500.
+  - **(f)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amount of the fines that may be imposed on conviction in respect of any such offences, which fines shall be an amount not exceeding $2,500:
+
+  - **(g)** prescribe infringement offences for the contravention of regulations made under this Act:
+
+  - **(h)** prescribe penalties for infringement offences, which,—
+
+    - **(i)** in the case of infringement fees, must not be more than $1,000; and
+
+    - **(ii)** in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence:
+
+  - **(i)** prescribe information to be included in infringement notices and reminder notices.
 
 ## History
 
 - Section 24(2): inserted, on 10 April 1990, by section 60 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 24(2)﻿(f): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 24(2)﻿(f): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 24(2)﻿(g): inserted, on 21 December 2018, by section 27 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 24(2)﻿(h): inserted, on 21 December 2018, by section 27 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 24(2)﻿(i): inserted, on 21 December 2018, by section 27 of the Conservation (Infringement System) Act 2018 (2018 No 61).

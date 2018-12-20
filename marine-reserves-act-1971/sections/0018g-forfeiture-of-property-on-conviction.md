@@ -24,7 +24,7 @@
 
 - **(4)** If any property is forfeit to the Crown under this section, the property shall thereupon vest in the Crown absolutely and free of all encumbrances.
 
-- **(5)** Before disposing of any seized property under this Act, the Director-General shall give the owner notice of the Crown's intention to dispose of the property and if, as at the expiration of 90 days commencing on the date of that notice, the owner has not lodged an appeal against the intended disposal, the Director-General may then dispose of the property; but, if the seized property is perishable, the Director-General may dispose of the property at any time during that 90-day period and hold the proceeds until the expiration of that period.
+- **(5)**
 
 ## History
 
@@ -32,3 +32,4 @@
 - Section 18G(1): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 18G(2): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 18G(3): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 18G(5): repealed, on 21 December 2018, by section 23 of the Conservation (Infringement System) Act 2018 (2018 No 61).
