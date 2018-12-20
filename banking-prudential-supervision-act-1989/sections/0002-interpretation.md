@@ -6,6 +6,10 @@
 
   **banking group** has the meaning given to it in the Orders in Council made under section 81
 
+  **charter** means a charter issued under this Act (*see* section 63F and clauses 5 to 7 of Schedule 1)
+
+  **code of conduct** means a code of conduct for members of the MPC that is approved under this Act (*see* section 63J and clause 8 of Schedule 1)
+
   **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
   **Deputy Chief Executive** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors of the Bank, the Deputy Governor designated by the Board as the Deputy Chief Executive
@@ -80,6 +84,8 @@
 
   **Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
 
+  **MPC** or **monetary policy committee** means the committee of the Bank that is established under section 63A
+
   **net income**, in relation to a financial year, means the total revenue of the Bank reported in its statement of financial performance for that year calculated after deducting all expenses incurred by the Bank in that year
 
   **New Zealand chief executive officer**, in relation to an overseas incorporated registered bank, means—
@@ -145,6 +151,10 @@
   - **(e)** the powers referred to in paragraphs (b) to (d) under, or by virtue of, any trust, agreement, arrangement, or understanding relating to the specified security
 
   **registered bank** means a person whose name is entered in the register maintained under section 69 or who continues to be a registered bank by virtue of the provisions of section 76
+
+  **remit** means a remit issued under this Act (*see* sections 10 and 13, clauses 2 to 4 of Schedule 1, and clause 6 of Schedule 2)
+
+  **remit advice** means the advice given by the Bank under clause 2 of Schedule 2
 
   **Reserve Bank** or **the Bank** means the Reserve Bank of New Zealand constituted under this Act
 
@@ -223,7 +233,9 @@
 ## History
 
 - Section 2(1) *banking group*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *charter*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) *clearing house*: repealed, on 24 November 2009, by section 4(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) *code of conduct*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) *debt security*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *designated payment system*: repealed, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *designated settlement system*: inserted, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
@@ -241,6 +253,7 @@
 - Section 2(1) *licensed insurer*: inserted, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *managed investment scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *Minister*: replaced, on 25 June 1997, by section 2 of the Treasurer (Statutory References) Act 1997 (1997 No 20).
+- Section 2(1) *MPC* or *monetary policy committee*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) *net income*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) *New Zealand chief executive officer*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *non-voting security*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -254,6 +267,8 @@
 - Section 2(1) *participant*: replaced, on 24 November 2009, by section 4(4) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *payment system*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *qualifying interest*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *remit*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 2(1) *remit advice*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) *restricted word*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *security*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *settlement system*: inserted, on 24 November 2009, by section 4(5) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).

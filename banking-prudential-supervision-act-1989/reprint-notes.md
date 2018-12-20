@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59): sections 5(1), 6, 36
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
@@ -76,8 +78,6 @@ Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 Reserve Bank of New Zealand Amendment Act 2003
 
 Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): section 25(1)﻿(c)
 
 Public Audit Act 2001 (2001 No 10): section 53
 

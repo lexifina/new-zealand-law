@@ -8,6 +8,7 @@
 - [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Interpretation of provisions relating to false or misleading information](sections/0003-interpretation-of-provisions-relating-to-false-or-misleading-informati.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Act to bind the Crown](sections/0004-act-to-bind-the-crown.md)
 
 ### Part 1: Constitution of Reserve Bank of New Zealand
@@ -696,7 +697,7 @@
 
 ### Schedules
 
-- [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
 - [Schedule 3: General provisions relating to material incorporated by reference](schedules/0003-general-provisions-relating-to-material-incorporated-by-reference.md) *(repealed)*
 - [Schedule 4: General provisions relating to search warrants issued under Part 5D](schedules/0004-general-provisions-relating-to-search-warrants-issued-under-part-5d.md) *(repealed)*
