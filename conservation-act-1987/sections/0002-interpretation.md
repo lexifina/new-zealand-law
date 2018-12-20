@@ -142,6 +142,14 @@
 
   **indigenous fish** means any freshwater fish that is indigenous to New Zealand
 
+  **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+  **infringement offence** means—
+
+  - **(a)** an offence in subpart 1 of Part 6A; or
+
+  - **(b)** an offence against regulations made under this Act that is declared by regulations to be an infringement offence
+
   **interest**, in relation to any land, includes an estate in, and a right over or in respect of, the land; but does not include any right under or in respect of any covenant registered against land
 
   **lake** means a body of fresh water whose bed has an area of 8 hectares or more and which is entirely or nearly surrounded by land
@@ -392,6 +400,8 @@
 - Section 2(1) *guide dog*: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Section 2(1) *historic resource*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2(1) *indigenous fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *infringement fee*: inserted, on 21 December 2018, by section 4 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement offence*: inserted, on 21 December 2018, by section 4 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *lake*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *lease*: substituted, on 1 July 1996, by section 2(2) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *licence*: substituted, on 1 July 1996, by section 2(2) of the Conservation Amendment Act 1996 (1996 No 1).

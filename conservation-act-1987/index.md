@@ -198,6 +198,7 @@
 - [Section 26FC: Provisions relating to Director and fish and game rangers](sections/0026fc-provisions-relating-to-director-and-fish-and-game-rangers.md)
 - [Section 26G: Employment principles](sections/0026g-employment-principles.md)
 - [Section 26H: Crown entity](sections/0026h-crown-entity.md)
+- [Section 26HA: National fish and game compliance and law enforcement policy](sections/0026ha-national-fish-and-game-compliance-and-law-enforcement-policy.md)
 - [Section 26I: Annual report](sections/0026i-annual-report.md)
 - [Section 26J: Chairperson of New Zealand Fish and Game Council](sections/0026j-chairperson-of-new-zealand-fish-and-game-council.md)
 - [Section 26K: Meetings of New Zealand Fish and Game Council](sections/0026k-meetings-of-new-zealand-fish-and-game-council.md)
@@ -312,6 +313,7 @@
 - [Section 38: Hunting, etc](sections/0038-hunting-etc.md)
 - [Section 39: Other offences in respect of conservation areas](sections/0039-other-offences-in-respect-of-conservation-areas.md)
 - [Section 40: Powers of warranted officers](sections/0040-powers-of-warranted-officers.md)
+- [Section 40A: Power to require information](sections/0040a-power-to-require-information.md)
 - [Section 41: Offences in respect of warranted officers and fish and game rangers](sections/0041-offences-in-respect-of-warranted-officers-and-fish-and-game-rangers.md)
 - [Section 42: Protection of warranted officers and others](sections/0042-protection-of-warranted-officers-and-others.md)
 - [Section 43: Proceedings for offences](sections/0043-proceedings-for-offences.md)
@@ -323,15 +325,79 @@
 - [Section 44A: Sentence of community work](sections/0044a-sentence-of-community-work.md)
 - [Section 45: Offenders liable for loss or damage](sections/0045-offenders-liable-for-loss-or-damage.md)
 - [Section 46: Forfeiture of property](sections/0046-forfeiture-of-property.md)
+- [Section 46A: Forfeiture of property for infringement offence](sections/0046a-forfeiture-of-property-for-infringement-offence.md)
 - [Section 47: Information leading to conviction](sections/0047-information-leading-to-conviction.md)
 - [Section 48: Regulations](sections/0048-regulations.md)
 - [Section 48AA: Regulations prescribing time limits for applications for concessions](sections/0048aa-regulations-prescribing-time-limits-for-applications-for-concessions.md)
 - [Section 48A: Special regulations relating to freshwater fisheries](sections/0048a-special-regulations-relating-to-freshwater-fisheries.md)
 - [Section 48B: Special regulations relating to South Island freshwater fisheries](sections/0048b-special-regulations-relating-to-south-island-freshwater-fisheries.md)
+- [Section 48C: Regulations relating to infringement offences](sections/0048c-regulations-relating-to-infringement-offences.md)
 - [Section 49: Public notice and rights of objection](sections/0049-public-notice-and-rights-of-objection.md)
 - [Section 50: Changes of status of land to be noted](sections/0050-changes-of-status-of-land-to-be-noted.md)
 - [Section 50A: Errors of description in notices may be corrected](sections/0050a-errors-of-description-in-notices-may-be-corrected.md)
 - [Section 51: Consent or approval may be conditional](sections/0051-consent-or-approval-may-be-conditional.md)
+
+### Part 6A: Infringement offences
+
+> Part 6A: inserted, on 21 December 2018, by section 13 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+- [Section 51A: Relationship with other offences](sections/0051a-relationship-with-other-offences.md)
+
+#### Subpart 1: Infringement offences
+
+> Subpart 1: inserted, on 21 December 2018, by section 13 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+> Heading: inserted, on 21 December 2018, by section 13 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+> Heading: inserted, on 21 December 2018, by section 13 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+> Heading: inserted, on 21 December 2018, by section 13 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+> Heading: inserted, on 21 December 2018, by section 13 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+
+*Fisheries*
+
+- [Section 51B: Taking sports fish in contravention of Anglers Notice](sections/0051b-taking-sports-fish-in-contravention-of-anglers-notice.md)
+- [Section 51C: Taking sports fish without licence](sections/0051c-taking-sports-fish-without-licence.md)
+- [Section 51D: Possessing sports fish taken unlawfully](sections/0051d-possessing-sports-fish-taken-unlawfully.md)
+- [Section 51E: Establishing, managing, or operating fish hatchery in breach of regulations](sections/0051e-establishing-managing-or-operating-fish-hatchery-in-breach-of-regulati.md)
+- [Section 51F: Offences relating to spawning fish](sections/0051f-offences-relating-to-spawning-fish.md)
+- [Section 51G: Failure to comply with restrictions on fishing](sections/0051g-failure-to-comply-with-restrictions-on-fishing.md)
+- [Section 51H: Transfer or release of live aquatic life](sections/0051h-transfer-or-release-of-live-aquatic-life.md)
+- [Section 51I: Fishing in closed season](sections/0051i-fishing-in-closed-season.md)
+- [Section 51J: Buying or selling fish for purpose of sale contrary to Act](sections/0051j-buying-or-selling-fish-for-purpose-of-sale-contrary-to-act.md)
+- [Section 51K: Possessing certain kinds of fish without approval](sections/0051k-possessing-certain-kinds-of-fish-without-approval.md)
+- [Section 51L: Using hazardous substances, etc, to take or destroy fish](sections/0051l-using-hazardous-substances-etc-to-take-or-destroy-fish.md)
+
+*Control of dogs*
+
+- [Section 51M: Offences relating to controlled dog areas and open dog areas](sections/0051m-offences-relating-to-controlled-dog-areas-and-open-dog-areas.md)
+- [Section 51N: Dogs causing serious injury to protected wildlife](sections/0051n-dogs-causing-serious-injury-to-protected-wildlife.md)
+
+*Conservation areas*
+
+- [Section 51O: Hunting and other activities without, or not in compliance with, permit](sections/0051o-hunting-and-other-activities-without-or-not-in-compliance-with-permit.md)
+- [Section 51P: Disposing of animal product](sections/0051p-disposing-of-animal-product.md)
+- [Section 51Q: Taking plants](sections/0051q-taking-plants.md)
+- [Section 51R: Littering](sections/0051r-littering.md)
+- [Section 51S: Other offences in respect of conservation areas](sections/0051s-other-offences-in-respect-of-conservation-areas.md)
+
+*Miscellaneous infringement offences*
+
+- [Section 51T: Management of marginal strips](sections/0051t-management-of-marginal-strips.md)
+- [Section 51U: Failure to produce permits, etc, on demand](sections/0051u-failure-to-produce-permits-etc-on-demand.md)
+
+#### Subpart 2: Procedural matters
+
+> Subpart 2: inserted, on 21 December 2018, by section 13 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+- [Section 51V: Proceedings for infringement offences](sections/0051v-proceedings-for-infringement-offences.md)
+- [Section 51W: Who may issue infringement notices](sections/0051w-who-may-issue-infringement-notices.md)
+- [Section 51X: Infringement notices](sections/0051x-infringement-notices.md)
+- [Section 51Y: Reminder notices](sections/0051y-reminder-notices.md)
+- [Section 51Z: Payment of infringement fees](sections/0051z-payment-of-infringement-fees.md)
+- [Section 51ZA: Penalties for infringement offences](sections/0051za-penalties-for-infringement-offences.md)
 
 ### Part 7: Administration
 

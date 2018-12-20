@@ -4,6 +4,8 @@
 
 - **(2)** Except as provided in section 26Q(1), Fish and Game Councils shall not, within their areas of jurisdiction, engage in any activity that has as its predominant purpose the making of a commercial gain from that activity.
 
+- **(2A)** Fish and Game Councils must comply with any policy approved by the Minister under section 26HA(2).
+
 - **(3)** The following provisions apply to Anglers Notices:
 
   - **(a)** Fish and Game Councils shall prepare such notices:
@@ -36,6 +38,7 @@
 
 - Section 26R: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26R(2): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26R(2A): inserted, on 21 December 2018, by section 7 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 26R(3): substituted, on 13 March 1996, by section 18(1) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26R(4): amended, on 13 March 1996, by section 18(2)﻿(a) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26R(5): amended, on 13 March 1996, by section 18(2)﻿(a) of the Conservation Amendment Act 1996 (1996 No 1).
