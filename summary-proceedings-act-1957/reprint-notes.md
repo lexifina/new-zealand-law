@@ -19,7 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Courts Matters Act 2018 (2018 No 50):
+Conservation (Infringement System) Act 2018 (2018 No 61):
+Part 9
+
+Courts Matters Act 2018 (2018 No 50):
 Part 3
 
 Social Security Act 2018 (2018 No 32): section 459

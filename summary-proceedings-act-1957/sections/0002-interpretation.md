@@ -92,6 +92,22 @@
 
   - **(i)** section 162 of the Animal Welfare Act 1999; or
 
+  - **(ia)** section 51X of the Conservation Act 1987; or
+
+  - **(ib)** section 27E of the Marine Mammals Protection Act 1978; or
+
+  - **(ic)** section 21D of the Marine Reserves Act 1971; or
+
+  - **(id)** section 71K of the National Parks Act 1980; or
+
+  - **(ie)** section 105L of the Reserves Act 1977; or
+
+  - **(if)** section 50E of the Trade in Endangered Species Act 1989; or
+
+  - **(ig)** section 31I of the Wild Animal Control Act 1977; or
+
+  - **(ih)** section 70W of the Wildlife Act 1953; or
+
   - **(j)** section 357 of the Gambling Act 2003; or
 
   - **(jaa)** section 235A of the Employment Relations Act 2000; or
@@ -149,6 +165,14 @@
 - Section 2(1) *infringement notice* paragraph (ha): inserted, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 2(1) *infringement notice* paragraph (hb): inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *infringement notice* paragraph (i): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) *infringement notice* paragraph (ia): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement notice* paragraph (ib): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement notice* paragraph (ic): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement notice* paragraph (id): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement notice* paragraph (ie): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement notice* paragraph (if): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement notice* paragraph (ig): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement notice* paragraph (ih): inserted, on 21 December 2018, by section 72 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *infringement notice* paragraph (j): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (jaa): inserted (as paragraph (ja)), on 1 April 2016, by section 39 of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 2(1) *infringement notice* paragraph (ja): inserted, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
