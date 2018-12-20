@@ -102,6 +102,14 @@
 
   **hunt or kill**, in relation to any wildlife, includes the hunting, killing, taking, trapping, or capturing of any wildlife by any means; and also includes pursuing, disturbing, or molesting any wildlife, taking or using a firearm, dog, or like method to hunt or kill wildlife, whether this results in killing or capturing or not; and also includes every attempt to hunt or kill wildlife and every act of assistance of any other person to hunt or kill wildlife
 
+  **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+  **infringement offence** means—
+
+  - **(a)** an offence in sections 70B to 70T; or
+
+  - **(b)** an offence against regulations made under this Act that is declared by regulations to be an infringement offence
+
   **lease**—
 
   - **(a)** means—
@@ -219,6 +227,8 @@
 - Section 2(1) *game hunting guide*: inserted, on 13 March 1996, by section 2(3) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *game licence*: inserted, on 16 December 2017, by section 86(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 2(1) *human-induced mortality*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) *infringement fee*: inserted, on 21 December 2018, by section 65 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement offence*: inserted, on 21 December 2018, by section 65 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *lease*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *licence* first definition: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *licence* second definition: repealed, on 16 December 2017, by section 86(4) of the Electronic Interactions Reform Act 2017 (2017 No 50).

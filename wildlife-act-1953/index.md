@@ -152,6 +152,8 @@
 
 ### Part 5: General provisions
 
+> Heading: inserted, on 21 December 2018, by section 69 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
 - [Section 53: Director-General may authorise taking or killing of wildlife for certain purposes](sections/0053-director-general-may-authorise-taking-or-killing-of-wildlife-for-certa.md)
 - [Section 54: Director-General may authorise hunting or killing of wildlife causing damage](sections/0054-director-general-may-authorise-hunting-or-killing-of-wildlife-causing.md)
 - [Section 55: Keeping of specimens in museums](sections/0055-keeping-of-specimens-in-museums.md)
@@ -190,6 +192,35 @@
 - [Section 68B: Defences to offences in respect of marine wildlife](sections/0068b-defences-to-offences-in-respect-of-marine-wildlife.md)
 - [Section 69: Evidence of boundaries, etc](sections/0069-evidence-of-boundaries-etc.md)
 - [Section 70: Forfeitures](sections/0070-forfeitures.md)
+
+*Infringement offences*
+
+- [Section 70A: Relationship between infringement offences and other offences](sections/0070a-relationship-between-infringement-offences-and-other-offences.md)
+- [Section 70B: Hunting during close season](sections/0070b-hunting-during-close-season.md)
+- [Section 70C: Hunting without licence during open season](sections/0070c-hunting-without-licence-during-open-season.md)
+- [Section 70D: Contravening terms of open season notification](sections/0070d-contravening-terms-of-open-season-notification.md)
+- [Section 70E: Hunting wildlife in contravention of conditions prescribed by Minister](sections/0070e-hunting-wildlife-in-contravention-of-conditions-prescribed-by-minister.md)
+- [Section 70F: Failure to produce licence on demand](sections/0070f-failure-to-produce-licence-on-demand.md)
+- [Section 70G: Taking protected wildlife or game](sections/0070g-taking-protected-wildlife-or-game.md)
+- [Section 70H: Taking game in contravention of Act or notification](sections/0070h-taking-game-in-contravention-of-act-or-notification.md)
+- [Section 70I: Failure to comply with condition of authority to take or kill wildlife](sections/0070i-failure-to-comply-with-condition-of-authority-to-take-or-kill-wildlife.md)
+- [Section 70J: Liberating wildlife or exporting animals or animal products](sections/0070j-liberating-wildlife-or-exporting-animals-or-animal-products.md)
+- [Section 70K: Transporting wildlife without proper information on container](sections/0070k-transporting-wildlife-without-proper-information-on-container.md)
+- [Section 70L: Farming or breeding certain unprotected animals](sections/0070l-farming-or-breeding-certain-unprotected-animals.md)
+- [Section 70M: Failure to report accidental or incidental death or injury](sections/0070m-failure-to-report-accidental-or-incidental-death-or-injury.md)
+- [Section 70N: Interfering with items on land under section 59](sections/0070n-interfering-with-items-on-land-under-section-59.md)
+- [Section 70O: Littering](sections/0070o-littering.md)
+- [Section 70P: Acting without required licence, permit, etc](sections/0070p-acting-without-required-licence-permit-etc.md)
+- [Section 70Q: Contravening instruments made under this Act](sections/0070q-contravening-instruments-made-under-this-act.md)
+- [Section 70R: Infringement offences relating to wildlife refuges](sections/0070r-infringement-offences-relating-to-wildlife-refuges.md)
+- [Section 70S: Infringement offences relating to waterfowl](sections/0070s-infringement-offences-relating-to-waterfowl.md)
+- [Section 70T: Infringement offences relating to homing pigeons](sections/0070t-infringement-offences-relating-to-homing-pigeons.md)
+- [Section 70U: Proceedings for infringement offences](sections/0070u-proceedings-for-infringement-offences.md)
+- [Section 70V: Who may issue infringement notices](sections/0070v-who-may-issue-infringement-notices.md)
+- [Section 70W: Infringement notices](sections/0070w-infringement-notices.md)
+- [Section 70X: Reminder notices](sections/0070x-reminder-notices.md)
+- [Section 70Y: Payment of infringement fees](sections/0070y-payment-of-infringement-fees.md)
+- [Section 70Z: Penalties for infringement offences](sections/0070z-penalties-for-infringement-offences.md)
 
 *Miscellaneous*
 

@@ -60,7 +60,19 @@
 
   - **(we)** prescribing a fee or a scale of fees payable in respect of game bird habitat stamps and the basis on which such fees are payable; and prescribing the persons or bodies to whom such fees are payable:
 
-  - **(x)** prescribing fines not exceeding $5,000 for a breach of any such regulation.
+  - **(x)** prescribing fines not exceeding $5,000 for a breach of any such regulation:
+
+  - **(y)** prescribing infringement offences for the contravention of regulations made under this Act:
+
+  - **(z)** prescribing penalties for infringement offences, which,—
+
+    - **(i)** in the case of infringement fees, must not be more than $1,000; and
+
+    - **(ii)** in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence; and
+
+    - **(iii)** may be prescribed at different levels for the same offence based on whether the offence relates to absolutely protected, partially protected, or unprotected wildlife:
+
+  - **(za)** prescribing information to be included in infringement notices and reminder notices.
 
 - **(2A)** Without limiting the power to make regulations under subsections (1) and (2), the Governor-General may from time to time, by Order in Council, make regulations for the following purposes:
 
@@ -118,6 +130,9 @@
 - Section 72(2)﻿(wd): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)﻿(we): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)﻿(x): amended, on 25 October 2013, by section 34(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 72(2)﻿(y): inserted, on 21 December 2018, by section 70 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 72(2)﻿(z): inserted, on 21 December 2018, by section 70 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 72(2)﻿(za): inserted, on 21 December 2018, by section 70 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 72(2A): inserted, on 20 October 1972, by section 3(1) of the Wildlife Amendment Act 1972 (1972 No 116).
 - Section 72(2A)﻿(b)﻿(i): amended, on 25 October 2013, by section 34(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2A)﻿(b)﻿(ii): amended, on 25 October 2013, by section 34(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).

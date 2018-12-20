@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Conservation (Infringement System) Act 2018 (2018 No 61):
+Part 8
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Electronic Interactions Reform Act 2017 (2017 No 50):
