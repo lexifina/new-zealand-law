@@ -18,8 +18,14 @@
 
   - **(e)** all risks of visitors to that mortuary or morgue being contaminated, infected, or otherwise harmed by exposure to or contact with the body:
 
+  - **(ea)** the ethnic origins, social attitudes or customs, or spiritual beliefs of the person who is, or of a person who is suspected to be, the dead person, or of an immediate family member of that person, that customarily require viewing, touching, or remaining with or near the body (for example, the customary requirement that immediate family members be able to view, touch, or remain with or near the body according to tikanga Māori):
+
   - **(f)** whether suitable rooms and facilities for family or whānau are available at that mortuary or morgue:
 
   - **(g)** the need to ensure compliance with all applicable legal requirements relating to health and safety:
 
   - **(h)** any other matters the coroner considers relevant.
+
+## History
+
+- Section 26(2)﻿(ea): inserted, on 21 December 2018, by section 4 of the Coroners (Access to Body of Dead Person) Amendment Act 2018 (2018 No 60).
