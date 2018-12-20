@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Conservation (Infringement System) Act 2018 (2018 No 61):
+Part 4
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 123

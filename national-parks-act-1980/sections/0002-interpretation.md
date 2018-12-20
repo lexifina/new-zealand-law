@@ -66,6 +66,14 @@ under section 49
 
 **indigenous animal** means a native animal
 
+**infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+**infringement offence** means—
+
+- **(a)** an offence in subpart 1 of Part 7A; or
+
+- **(b)** an offence against bylaws made under this Act that is declared by regulations to be an infringement offence
+
 **land district** means a land district constituted under section 22 of the Land Act 1948
 
 **lease**—
@@ -200,6 +208,8 @@ and **permit holder** has a corresponding meaning
 - Section 2 *guide dog*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 *guide dog*: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Section 2 *indigenous animal*: inserted, on 25 November 1994, by section 2(1) of the National Parks Amendment Act 1994 (1994 No 112).
+- Section 2 *infringement fee*: inserted, on 21 December 2018, by section 29 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2 *infringement offence*: inserted, on 21 December 2018, by section 29 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2 *lease*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 2 *licence*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 2 *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

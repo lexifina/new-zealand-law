@@ -138,7 +138,8 @@
 - [Section 61: Seizure and forfeiture of property](sections/0061-seizure-and-forfeiture-of-property.md)
 - [Section 62: Trespassing animals](sections/0062-trespassing-animals.md)
 - [Section 63: Offences in respect of rangers](sections/0063-offences-in-respect-of-rangers.md)
-- [Section 64: Powers of rangers](sections/0064-powers-of-rangers.md)
+- [Section 64: Power to interfere to prevent offending](sections/0064-power-to-interfere-to-prevent-offending.md)
+- [Section 64A: Power to require information](sections/0064a-power-to-require-information.md)
 - [Section 65: Ranger may stop and search boats, vehicles, premises, and possessions in park](sections/0065-ranger-may-stop-and-search-boats-vehicles-premises-and-possessions-in.md)
 - [Section 66: Stopping and searching boats outside parks](sections/0066-stopping-and-searching-boats-outside-parks.md)
 - [Section 67: Proceedings in respect of offences](sections/0067-proceedings-in-respect-of-offences.md)
@@ -149,6 +150,41 @@
 - [Section 70: Penalties](sections/0070-penalties.md)
 - [Section 70A: Sentence of community work](sections/0070a-sentence-of-community-work.md)
 - [Section 71: Removal and disposal of abandoned boats and vehicles, and vehicles parked in prohibited places](sections/0071-removal-and-disposal-of-abandoned-boats-and-vehicles-and-vehicles-park.md)
+
+### Part 7A: Infringement offences
+
+> Part 7A: inserted, on 21 December 2018, by section 35 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+- [Section 71A: Relationship with other offences](sections/0071a-relationship-with-other-offences.md)
+
+#### Subpart 1: Infringement offences
+
+> Subpart 1: inserted, on 21 December 2018, by section 35 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+- [Section 71B: Specially protected areas](sections/0071b-specially-protected-areas.md)
+- [Section 71C: Control of dogs](sections/0071c-control-of-dogs.md)
+- [Section 71D: Unauthorised actions in parks](sections/0071d-unauthorised-actions-in-parks.md)
+- [Section 71E: Using or receiving items removed unlawfully from park](sections/0071e-using-or-receiving-items-removed-unlawfully-from-park.md)
+- [Section 71F: Altering boundary marks or items issued by Minister or Department](sections/0071f-altering-boundary-marks-or-items-issued-by-minister-or-department.md)
+- [Section 71G: Failure to remove animal, vehicle, aircraft, or boat](sections/0071g-failure-to-remove-animal-vehicle-aircraft-or-boat.md)
+- [Section 71H: Littering](sections/0071h-littering.md)
+
+#### Subpart 2: Procedural matters
+
+> Subpart 2: inserted, on 21 December 2018, by section 35 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+- [Section 71I: Proceedings for infringement offences](sections/0071i-proceedings-for-infringement-offences.md)
+- [Section 71J: Who may issue infringement notices](sections/0071j-who-may-issue-infringement-notices.md)
+- [Section 71K: Infringement notices](sections/0071k-infringement-notices.md)
+- [Section 71L: Reminder notices](sections/0071l-reminder-notices.md)
+- [Section 71M: Payment of infringement fees](sections/0071m-payment-of-infringement-fees.md)
+- [Section 71N: Penalties for infringement offences](sections/0071n-penalties-for-infringement-offences.md)
+
+#### Subpart 3: Regulations
+
+> Subpart 3: inserted, on 21 December 2018, by section 35 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+- [Section 71O: Regulations relating to infringement offences](sections/0071o-regulations-relating-to-infringement-offences.md)
 
 ### Part 8: Miscellaneous provisions
 
