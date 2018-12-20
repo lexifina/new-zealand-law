@@ -67,6 +67,7 @@
 - [Section 36A: Power of arrest](sections/0036a-power-of-arrest.md)
 - [Section 37: Rights of entry](sections/0037-rights-of-entry.md)
 - [Section 38: Powers of search](sections/0038-powers-of-search.md)
+- [Section 38AA: Power to require information](sections/0038aa-power-to-require-information.md)
 - [Section 38A: Application of Customs and Excise Act 2018](sections/0038a-application-of-customs-and-excise-act-2018.md)
 - [Section 39: Seizure of endangered species traded in contravention of Act](sections/0039-seizure-of-endangered-species-traded-in-contravention-of-act.md)
 - [Section 39A: Power to seize vehicles and containers](sections/0039a-power-to-seize-vehicles-and-containers.md)
@@ -80,17 +81,48 @@
 - [Section 42: Disposal of seized specimens](sections/0042-disposal-of-seized-specimens.md)
 - [Section 43: Duty of officers and employees of postal operators](sections/0043-duty-of-officers-and-employees-of-postal-operators.md)
 
-### Part 4: Miscellaneous provisions
+### Part 4: Offences and infringement offences
+
+> Part 4 heading: replaced, on 21 December 2018, by section 46 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+> Heading: inserted, on 21 December 2018, by section 47 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+> Heading: inserted, on 21 December 2018, by section 49 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+> Heading: inserted, on 21 December 2018, by section 50 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 - [Section 43A: Taking and analysis of samples of specimens](sections/0043a-taking-and-analysis-of-samples-of-specimens.md)
+
+*Offences*
+
 - [Section 44: Trading in endangered, threatened, or exploited species without permit or certificate](sections/0044-trading-in-endangered-threatened-or-exploited-species-without-permit-o.md)
 - [Section 45: Possession of specimens of endangered, threatened, or exploited species](sections/0045-possession-of-specimens-of-endangered-threatened-or-exploited-species.md)
 - [Section 46: Failure to comply with conditions of permit or certificate](sections/0046-failure-to-comply-with-conditions-of-permit-or-certificate.md)
 - [Section 47: Making false statements](sections/0047-making-false-statements.md)
-- [Section 48: Obstructing or hindering officer](sections/0048-obstructing-or-hindering-officer.md)
+- [Section 48: Obstructing or hindering officer and refusing to give information](sections/0048-obstructing-or-hindering-officer-and-refusing-to-give-information.md)
 - [Section 49: General offence](sections/0049-general-offence.md)
 - [Section 50: Onus of proof in respect of certain offences](sections/0050-onus-of-proof-in-respect-of-certain-offences.md)
-- [Section 51: Forfeiture of property on conviction](sections/0051-forfeiture-of-property-on-conviction.md)
+
+*Infringement offences*
+
+- [Section 50A: Infringement offences](sections/0050a-infringement-offences.md)
+- [Section 50B: Relationship between infringement offences and other offences](sections/0050b-relationship-between-infringement-offences-and-other-offences.md)
+- [Section 50C: Proceedings for infringement offences](sections/0050c-proceedings-for-infringement-offences.md)
+- [Section 50D: Who may issue infringement notices](sections/0050d-who-may-issue-infringement-notices.md)
+- [Section 50E: Infringement notices](sections/0050e-infringement-notices.md)
+- [Section 50F: Reminder notices](sections/0050f-reminder-notices.md)
+- [Section 50G: Accelerated procedure for border infringement offences](sections/0050g-accelerated-procedure-for-border-infringement-offences.md)
+- [Section 50H: Payment of infringement fees](sections/0050h-payment-of-infringement-fees.md)
+- [Section 50I: Penalties for infringement offences](sections/0050i-penalties-for-infringement-offences.md)
+
+*Forfeiture*
+
+- [Section 51: Forfeiture of property](sections/0051-forfeiture-of-property.md)
+
+### Part 5: Miscellaneous provisions
+
+> Part 5 heading: inserted, on 21 December 2018, by section 52 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
 - [Section 52: Protection of officers and others](sections/0052-protection-of-officers-and-others.md)
 - [Section 53: Schedules](sections/0053-schedules.md)
 - [Section 54: Regulations](sections/0054-regulations.md)

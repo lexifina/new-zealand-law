@@ -8,6 +8,8 @@
 
   **animal** means any member of the animal kingdom, including without limitation any mammal, fish, bird, amphibian, reptile, mollusc, arthropod, or other invertebrate, but does not include human beings
 
+  **border infringement offence** means an infringement offence specified as a border infringement offence by regulations made under this Act
+
   **Convention** means the Convention on International Trade in Endangered Species of Wild Fauna and Flora signed at Washington, DC, on 3 March 1973
 
   **cruel treatment**, in relation to any animal, means the infliction upon the animal of pain or suffering that in its kind or degree, or in its object, or in the circumstances in which it is inflicted, is unreasonable or unnecessary
@@ -25,6 +27,14 @@
   **export** means the shipment of any specimen in any vehicle to a country outside New Zealand; but does not include the re-export of any specimen or the shipment in transit of any specimen outside New Zealand
 
   **import** means the shipment of any specimen in any vehicle into the territorial limits of New Zealand; but does not include the introduction from the sea of any specimen or the shipment in transit of any specimen into the territorial limits of New Zealand
+
+  **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+  **infringement offence** means—
+
+  - **(a)** an offence in section 50A; or
+
+  - **(b)** an offence against regulations made under this Act that is declared by regulations to be an infringement offence
 
   **introduce from the sea** means introduce into New Zealand a specimen from any marine environment not under the jurisdiction of any country
 
@@ -84,4 +94,7 @@
 
 ## History
 
+- Section 3(1) *border infringement offence*: inserted, on 21 December 2018, by section 44 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 3(1) *infringement fee*: inserted, on 21 December 2018, by section 44 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 3(1) *infringement offence*: inserted, on 21 December 2018, by section 44 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 3(5): added, on 14 May 1998, by section 2 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
