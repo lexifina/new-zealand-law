@@ -2,7 +2,7 @@
 
 The purpose of this Part is to require child protection policies (that must contain provisions on the identification and reporting of child abuse and neglect) to be—
 
-- **(a)** adopted and reported on by prescribed State services and DHBs boards; and
+- **(a)** adopted and reported on by prescribed State services and DHBs boards; and
 
 - **(b)** adopted by school boards; and
 

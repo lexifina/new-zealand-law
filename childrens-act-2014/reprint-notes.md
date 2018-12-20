@@ -1,4 +1,4 @@
-# Vulnerable Children Act 2014: reprint notes
+# Children’s Act 2014: reprint notes
 
 ### Reprints notes
 
@@ -18,6 +18,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Children's Amendment Act 2018
 
 Education Amendment Act 2018 (2018 No 40): section 24
 

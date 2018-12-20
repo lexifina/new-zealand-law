@@ -2,6 +2,10 @@
 
 The purpose of this Part is to—
 
-- **(a)** support the Government's setting of priorities for improving the well-being of vulnerable children; and
+- **(a)** require the Government to adopt, publish, and review a strategy for improving the well-being of children; and
 
-- **(b)** ensure that children’s agencies work together to improve the well-being of vulnerable children.
+- **(b)** ensure that children’s agencies work together to improve the well-being of particular groups of children.
+
+## History
+
+- Section 4: replaced, on 21 December 2018, by section 8 of the Children's Amendment Act 2018 (2018 No 58).

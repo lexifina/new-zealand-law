@@ -2,40 +2,82 @@
 
 - **(1)** In this Part, unless the context otherwise requires,—
 
-  **child** means a person who—
+  **child** means any of the following:
 
-  - **(a)** is under the age of 18 years; and
+  - **(a)** a person who is under the age of 18 years:
 
-  - **(b)** is not married or in a civil union
+  - **(b)** a person who is under the age of 21 years and has been in care (as defined in this subsection):
 
-  **children’s agencies** mean those departments of State or instruments of the Crown that are, with the authority of the Prime Minister, for the time being responsible (alone, or with 1 or more other departments or instruments) for the administration of all or any provisions of 1 or more of the following Acts:
+  - **(c)** a person who is under the age of 25 years and is receiving transition support from the department under Part 7 of the Oranga Tamariki Act 1989
 
-  - **(a)** Oranga Tamariki Act 1989:
+  **children’s agencies** means those departments of State or instruments of the Crown that are, with the authority of the Prime Minister, for the time being responsible (alone, or with 1 or more other departments or instruments) for the administration of all or any provisions of 1 or more of the following Acts:
+
+  - **(a)** Domestic Violence Act 1995:
 
   - **(b)** Education Act 1989:
 
   - **(c)** New Zealand Public Health and Disability Act 2000:
 
-  - **(d)** Policing Act 2008:
+  - **(d)** Oranga Tamariki Act 1989:
 
-  - **(e)** Sentencing Act 2002:
+  - **(e)** Policing Act 2008:
 
-  - **(f)** any other Act or Acts for the time being prescribed under subsection (2)
+  - **(f)** Social Security Act 2018:
+
+  - **(g)** any other Act or Acts for the time being prescribed under subsection (2)
+
+  **Children’s Commissioner** means the Children’s Commissioner continued under section 6 of the Children’s Commissioner Act 2003
 
   **children’s Ministers** means the Ministers of the Crown who for the time being—
 
   - **(a)** have relevant portfolio responsibilities for 1 or more of the children’s agencies (but excluding all related Associate Ministers of the Crown, if any); or
 
-  - **(b)** are designated by the Prime Minister as children's Ministers for the purpose of this Part
+  - **(b)** are designated by the Prime Minister as children’s Ministers for the purpose of this Part
 
-  **responsible Minister** means the Minister of the Crown for the time being designated by the Prime Minister as the responsible Minister for the purpose of this Part
+  **core populations of interest to the department** means the following groups of children:
 
-  **vulnerable children** means children of the kind or kinds (that may be or, as the case requires, have been and are currently) identified as vulnerable in the setting of Government priorities under section 7
+  - **(a)** children who have early risk factors for future involvement in the statutory care, protection, and youth justice systems under the Oranga Tamariki Act 1989:
 
-  **vulnerable children’s plan** means the plan prepared, approved, published, and from time to time amended or replaced, under this Part.
+  - **(b)** children who are all or any of the following:
 
-- **(2)** The Governor-General may, by Order in Council, prescribe any other Act or Acts for the purposes of paragraph (f) of the definition of children's agencies in subsection (1).
+    - **(i)** children receiving assistance from the department (whether or not they are children in need of care or protection) under Part 2 of that Act (which relates to care and protection):
+
+    - **(ii)** children who are subject to a custody order, an order appointing a person specified in section 110(1)﻿(a) to (e) of that Act as their sole guardian, or an agreement for care, under Part 2 of that Act:
+
+    - **(iii)** children who are subject to proceedings or orders under Part 4 of that Act (which relates to youth justice), or who are remanded in the custody of the chief executive of the department under section 173 or 174 of the Criminal Procedure Act 2011:
+
+    - **(iv)** children receiving transition support from the department under Part 7 of the Oranga Tamariki Act 1989:
+
+  - **(c)** children who are any persons who are under the age of 21 years and who have been in care (as defined in this subsection)
+
+  **department** means the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Oranga Tamariki Act 1989
+
+  **financial year** means a period of 12 months commencing on 1 July and ending with 30 June
+
+  **household**, for a child, has the same meaning as the term **child’s household** in section 5 of the Child Poverty Reduction Act 2018
+
+  **in care**, for a child, means that the child is—
+
+  - **(a)** placed or detained in the custody or care of the chief executive of the department, a person, a body, or an organisation under the Oranga Tamariki Act 1989; or
+
+  - **(b)** remanded in the custody of the chief executive of the department under section 173 or 174 of the Criminal Procedure Act 2011; or
+
+  - **(c)** detained in a residence under section 34A of the Corrections Act 2004
+
+  **oranga tamariki action plan** means the plan prepared, approved, published, and from time to time amended or replaced, under this Part
+
+  **plan Minister** means the Minister of the Crown for the time being designated by the Prime Minister as the responsible Minister for all purposes related to the oranga tamariki action plan (for example, approving it, or approving any amendment to it or replacement of it, or receiving any report in respect of it)
+
+  **responsible Minister** means the Minister of the Crown for the time being designated by the Prime Minister as the responsible Minister for the purposes of this Part (except all purposes related to the oranga tamariki action plan)
+
+  **strategy** means the strategy adopted, and from time to time changed, under this Part
+
+  **UNCROC** means the United Nations Convention on the Rights of the Child (a copy of the English text of which is set out in Schedule 2 of the Children’s Commissioner Act 2003)
+
+  **UNCRPD** means the United Nations Convention on the Rights of Persons with Disabilities.
+
+- **(2)** The Governor-General may, by Order in Council, prescribe any other Act or Acts for the purposes of paragraph (g) of the definition of children’s agencies in subsection (1).
 
 ## History
 
-- Section 5 *children’s agencies* paragraph (a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 5: replaced, on 21 December 2018, by section 8 of the Children's Amendment Act 2018 (2018 No 58).
