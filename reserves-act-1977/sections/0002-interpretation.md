@@ -74,6 +74,14 @@
 
   **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
+  **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+  **infringement offence** means—
+
+  - **(a)** an offence in sections 105B to 105I; or
+
+  - **(b)** an offence against regulations or bylaws made under this Act that is declared by regulations to be an infringement offence
+
   **Land Settlement Board** means the Land Settlement Board established by the Land Act 1948
 
   **lease**, in relation to a reserve vested in the Crown,—
@@ -225,6 +233,8 @@
 - Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 2(1) *infringement fee*: inserted, on 21 December 2018, by section 37 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement offence*: inserted, on 21 December 2018, by section 37 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *lease*: inserted, on 1 July 1996, by section 2(4) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) *licence*: inserted, on 1 July 1996, by section 2(4) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

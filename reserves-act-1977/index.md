@@ -161,6 +161,8 @@
 
 ### Part 5: Miscellaneous provisions
 
+> Heading: inserted, on 21 December 2018, by section 41 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
 
 *Offences*
 
@@ -181,6 +183,24 @@
 - [Section 104: Penalty for breach of bylaws](sections/0104-penalty-for-breach-of-bylaws.md)
 - [Section 104A: Sentence of community work](sections/0104a-sentence-of-community-work.md)
 - [Section 105: Application of fines](sections/0105-application-of-fines.md)
+
+*Infringement offences*
+
+- [Section 105A: Relationship between infringement offences and other offences](sections/0105a-relationship-between-infringement-offences-and-other-offences.md)
+- [Section 105B: Unauthorised actions in reserves](sections/0105b-unauthorised-actions-in-reserves.md)
+- [Section 105C: Littering](sections/0105c-littering.md)
+- [Section 105D: Using or receiving items removed unlawfully from reserve](sections/0105d-using-or-receiving-items-removed-unlawfully-from-reserve.md)
+- [Section 105E: Altering boundary marks or items issued by Minister, Department, or administering body](sections/0105e-altering-boundary-marks-or-items-issued-by-minister-department-or-admi.md)
+- [Section 105F: Failure to remove animal, vehicle, aircraft, or boat](sections/0105f-failure-to-remove-animal-vehicle-aircraft-or-boat.md)
+- [Section 105G: Unauthorised entry](sections/0105g-unauthorised-entry.md)
+- [Section 105H: Anchoring or mooring of boat in breach of notice or permit](sections/0105h-anchoring-or-mooring-of-boat-in-breach-of-notice-or-permit.md)
+- [Section 105I: Damage by fire](sections/0105i-damage-by-fire.md)
+- [Section 105J: Proceedings for infringement offences](sections/0105j-proceedings-for-infringement-offences.md)
+- [Section 105K: Who may issue infringement notices](sections/0105k-who-may-issue-infringement-notices.md)
+- [Section 105L: Infringement notices](sections/0105l-infringement-notices.md)
+- [Section 105M: Reminder notices](sections/0105m-reminder-notices.md)
+- [Section 105N: Payment of infringement fees](sections/0105n-payment-of-infringement-fees.md)
+- [Section 105O: Penalties for infringement offences](sections/0105o-penalties-for-infringement-offences.md)
 
 *Bylaws*
 
@@ -209,6 +229,7 @@
 - [Section 122: Special provisions as to reserves administered under Tourist and Health Resorts Control Act 1908](sections/0122-special-provisions-as-to-reserves-administered-under-tourist-and-healt.md)
 - [Section 122A: Control of dogs](sections/0122a-control-of-dogs.md)
 - [Section 123: Regulations](sections/0123-regulations.md)
+- [Section 123A: Regulations relating to infringement offences](sections/0123a-regulations-relating-to-infringement-offences.md)
 - [Section 124: Amendments](sections/0124-amendments.md)
 - [Section 125: Repeals](sections/0125-repeals.md)
 
