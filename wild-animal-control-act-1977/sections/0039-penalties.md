@@ -26,7 +26,7 @@
 
 - **(2A)**
 
-- **(3)** Every person who commits an offence against any regulations made under this Act for which no penalty is provided elsewhere than in this subsection is liable,—
+- **(3)** Every person who commits an offence against any regulations made under this Act for which no penalty is provided elsewhere than in this subsection is liable on conviction,—
 
   - **(a)** in the case of an individual,—
 
@@ -56,6 +56,7 @@
 - Section 39(2): replaced, on 25 October 2013, by section 36 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(2A): repealed, on 25 October 2013, by section 36 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(3): replaced, on 25 October 2013, by section 36 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39(3): amended, on 21 December 2018, by section 60 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 39(3A): inserted, on 25 October 2013, by section 36 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(4): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 39(4): amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).

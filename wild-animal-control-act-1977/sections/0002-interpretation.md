@@ -56,6 +56,14 @@
 
   - **(e)** engaging in a wild animal recovery operation
 
+  **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+  **infringement offence** means—
+
+  - **(a)** an offence in subpart 1 of Part 4A; or
+
+  - **(b)** an offence against regulations made under this Act that is declared by regulations to be an infringement offence
+
   **keep in captivity**, in relation to any wild animal, means to enclose, restrain, or otherwise detain or harbour the animal by any means whatsoever; and includes the transport of the animal in a secure conveyance to a duly authorised place of captivity or to a ship or an aircraft for export from New Zealand; but does not include temporary immobilisation for the purpose of marking; and **kept in captivity** has a corresponding meaning
 
   **land** means land of any tenure
@@ -154,6 +162,8 @@
 - Section 2(1) *Forest Officer*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *Forest Service*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *hunt or kill* paragraph (e): added, on 1 October 1999, by section 2(4) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 2(1) *infringement fee*: inserted, on 21 December 2018, by section 55 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement offence*: inserted, on 21 December 2018, by section 55 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *licence* or *permit*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *Minister*: substituted, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).

@@ -55,11 +55,40 @@
 - [Section 30: Local authority may apply funds for destruction of wild animals](sections/0030-local-authority-may-apply-funds-for-destruction-of-wild-animals.md)
 - [Section 31: Local authorities to submit plans for destruction for approval of Minister](sections/0031-local-authorities-to-submit-plans-for-destruction-for-approval-of-mini.md)
 
+### Part 4A: Infringement offences
+
+> Part 4A: inserted, on 21 December 2018, by section 57 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+- [Section 31A: Relationship with other offences](sections/0031a-relationship-with-other-offences.md)
+
+#### Subpart 1: Infringement offences
+
+> Subpart 1: inserted, on 21 December 2018, by section 57 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+- [Section 31B: Hunting without authority of land owner](sections/0031b-hunting-without-authority-of-land-owner.md)
+- [Section 31C: Selling, delivering, or receiving carcass without ears attached](sections/0031c-selling-delivering-or-receiving-carcass-without-ears-attached.md)
+- [Section 31D: Inadequate fencing](sections/0031d-inadequate-fencing.md)
+- [Section 31E: Interfering with items on land under section 16](sections/0031e-interfering-with-items-on-land-under-section-16.md)
+- [Section 31F: Failure to provide Crown with proceeds from sale of animal or carcass](sections/0031f-failure-to-provide-crown-with-proceeds-from-sale-of-animal-or-carcass.md)
+
+#### Subpart 2: Procedural matters
+
+> Subpart 2: inserted, on 21 December 2018, by section 57 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+- [Section 31G: Proceedings for infringement offences](sections/0031g-proceedings-for-infringement-offences.md)
+- [Section 31H: Who may issue infringement notices](sections/0031h-who-may-issue-infringement-notices.md)
+- [Section 31I: Infringement notices](sections/0031i-infringement-notices.md)
+- [Section 31J: Reminder notices](sections/0031j-reminder-notices.md)
+- [Section 31K: Payment of infringement fees](sections/0031k-payment-of-infringement-fees.md)
+- [Section 31L: Penalties for infringement offences](sections/0031l-penalties-for-infringement-offences.md)
+
 ### Part 5: General provisions
 
 - [Section 32: Protection of officers and others](sections/0032-protection-of-officers-and-others.md)
 - [Section 33: Notices](sections/0033-notices.md)
-- [Section 34: Offenders to give name and address to officers, etc](sections/0034-offenders-to-give-name-and-address-to-officers-etc.md)
+- [Section 34: Power to require person to stop offending](sections/0034-power-to-require-person-to-stop-offending.md)
+- [Section 34AA: Power to require information](sections/0034aa-power-to-require-information.md)
+- [Section 34AB: Constable may arrest person who fails to comply with section 34 or 34AA](sections/0034ab-constable-may-arrest-person-who-fails-to-comply-with-section-34-or-34a.md)
 - [Section 34A: Owner or hirer of aircraft to give information as to identity of pilot, etc](sections/0034a-owner-or-hirer-of-aircraft-to-give-information-as-to-identity-of-pilot.md)
 - [Section 35: Offenders liable for payment of expenses](sections/0035-offenders-liable-for-payment-of-expenses.md)
 - [Section 36: Offences](sections/0036-offences.md)
@@ -68,6 +97,9 @@
 - [Section 39: Penalties](sections/0039-penalties.md)
 - [Section 39A: Sentence of community work](sections/0039a-sentence-of-community-work.md)
 - [Section 39B: Penalties for offences committed for commercial gain or reward](sections/0039b-penalties-for-offences-committed-for-commercial-gain-or-reward.md)
+- [Section 39C: Return and forfeiture of seized items](sections/0039c-return-and-forfeiture-of-seized-items.md)
+- [Section 39D: Forfeiture of other items](sections/0039d-forfeiture-of-other-items.md)
+- [Section 39E: Disposal of forfeited items](sections/0039e-disposal-of-forfeited-items.md)
 - [Section 40: Regulations](sections/0040-regulations.md)
 - [Section 41: Remuneration and travelling allowances for members of committees](sections/0041-remuneration-and-travelling-allowances-for-members-of-committees.md)
 - [Section 42: Financial provisions](sections/0042-financial-provisions.md)

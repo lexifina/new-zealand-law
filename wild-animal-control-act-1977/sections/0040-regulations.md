@@ -20,6 +20,16 @@
 
   - **(i)** prescribing procedures and fees in connection with appeals under this Act:
 
+  - **(ia)** prescribing infringement offences for the contravention of regulations made under this Act:
+
+  - **(ib)** prescribing penalties for infringement offences, which,—
+
+    - **(i)** in the case of infringement fees, must not be more than $1,000; and
+
+    - **(ii)** in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence:
+
+  - **(ic)** prescribing information to be included in infringement notices and reminder notices:
+
   - **(j)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
 
 - **(2)** Regulations made under this Act may be so made as to apply generally throughout New Zealand or within any specified part or parts thereof.
@@ -30,3 +40,6 @@
 - Section 40(1)﻿(b): repealed, on 1 October 1999, by section 14 of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 40(1)﻿(e): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 40(1)﻿(e): amended, on 25 November 1994, by section 8 of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 40(1)﻿(ia): inserted, on 21 December 2018, by section 63 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 40(1)﻿(ib): inserted, on 21 December 2018, by section 63 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 40(1)﻿(ic): inserted, on 21 December 2018, by section 63 of the Conservation (Infringement System) Act 2018 (2018 No 61).

@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Conservation (Infringement System) Act 2018 (2018 No 61):
+Part 7
+
 Resource Legislation Amendment Act 2017 (2017 No 15): section 207
 
 Game Animal Council Act 2013 (2013 No 98): section 41(2)
@@ -42,7 +45,7 @@ Local Government Act 2002 (2002 No 84): section 262
 
 Animal Welfare Act 1999 (1999 No 142): section 194
 
-Wild Animal Control Amendment Act 1999
+Wild Animal Control Amendment Act 1999
 
 District Courts Amendment Act 1998 (1998 No 76): section 7
 

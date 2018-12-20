@@ -32,9 +32,7 @@
 
     provided that, where any domestic animals may be affected by any requirement under this paragraph, notice in writing in respect thereof shall be given, at least 10 days before the requirement is to take effect, to the owner and manager of any animal to which the requirement relates and (if applicable) every owner or occupier of the land where the animals are normally held or are present, as the case may be.
 
-- **(2)** Where any article or animal used in the commission of an offence is seized by a warranted officer it shall be retained by the Director-General pending the trial of the person from whom it was seized for the offence in respect of which it was seized.
-  If proceedings are not taken within 12 months against the person from whom the article or animal was seized, it shall, at the expiry of that period, be returned to him.
-  Where proceedings are so taken against the aforesaid person, the article or animal shall, when the proceedings are completed, be returned to that person unless the court, where it enters a conviction, directs that the article or animal or any other article, animal, or aircraft used in the commission of the offence but not seized by a warranted officer be forfeited to the Crown, in which case the article or animal shall be forfeited to the Crown accordingly, and shall be disposed of as the Minister directs.
+- **(2)**
 
 - **(3)** Where a wild animal is seized or removed from any place, it may be held in any convenient place as the property of the Crown pending the prosecution of any person in respect of an offence against this Act; and any expenses incurred in holding the animal may be awarded by the court in fixing the penalty for the offence and may be recovered as a fine.
 
@@ -67,10 +65,7 @@
 - Section 13(1)﻿(c): amended, on 12 October 1982, by section 5(1)﻿(a) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(1)﻿(g): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 13(1)﻿(g): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 13(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 13(2): amended, on 12 October 1982, by section 5(1)﻿(b) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
-- Section 13(2): amended, on 14 December 1979, by section 7(1)﻿(a) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- 
+- Section 13(2): repealed, on 21 December 2018, by section 56 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 13(3A): inserted, on 19 October 1978, by section 3(1) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
 - Section 13(3A): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(3A): amended, on 12 October 1982, by section 5(1)﻿(c) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
