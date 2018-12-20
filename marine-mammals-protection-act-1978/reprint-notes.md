@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Conservation (Infringement System) Act 2018 (2018 No 61):
+Part 2
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Marine Mammals Protection Amendment Act 2015

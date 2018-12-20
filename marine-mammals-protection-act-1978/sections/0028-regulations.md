@@ -20,6 +20,16 @@
 
   - **(i)** regulating, prohibiting, or restricting the keeping of any marine mammal, marine mammal product, or any product containing anything derived from a marine mammal:
 
+  - **(ia)** prescribing infringement offences for the contravention of regulations made under this Act:
+
+  - **(ib)** prescribing penalties for infringement offences, which,—
+
+    - **(i)** in the case of infringement fees, must not be more than $1,000; and
+
+    - **(ii)** in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence:
+
+  - **(ic)** prescribing information to be included in infringement notices and reminder notices:
+
   - **(j)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 - **(2)** The Governor-General may, from time to time by Order in Council, make such regulations as the Governor-General in Council thinks necessary or expedient for the protection, conservation, or management of any marine mammal.
@@ -27,3 +37,9 @@
 - **(3)** Any regulations under this section may apply generally throughout New Zealand or New Zealand fisheries waters or may be made to apply only within such area or areas as may be specified in the regulations.
 
 - **(4)** Any regulations under this section may confer on the Minister or on the Director-General power to issue, in such manner as may be prescribed, instructions, orders, requirements, permits, authorities, or notices for the purpose of ensuring the protection, management, or conservation of any marine mammal and, where the regulations so provide, any such instruction, order, requirement, permit, authority, or notice shall have effect according to its tenor and shall be complied with by all persons affected by it.
+
+## History
+
+- Section 28(1)﻿(ia): inserted, on 21 December 2018, by section 19 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 28(1)﻿(ib): inserted, on 21 December 2018, by section 19 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 28(1)﻿(ic): inserted, on 21 December 2018, by section 19 of the Conservation (Infringement System) Act 2018 (2018 No 61).

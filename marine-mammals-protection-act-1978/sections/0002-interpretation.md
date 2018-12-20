@@ -36,6 +36,14 @@
 
   **human-induced mortality** means the death of any marine mammal that can be attributed directly or indirectly to any human activity
 
+  **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+  **infringement offence** means—
+
+  - **(a)** an offence against section 27A; or
+
+  - **(b)** an offence against regulations made under this Act that is declared by regulations to be an infringement offence
+
   **international agreement** means any bilateral or multilateral treaty, convention, or agreement, to which New Zealand is a party, and any understanding concluded by the Government of New Zealand and the Government of any other country
 
   **marine mammal** includes—
@@ -95,6 +103,8 @@
 - Section 2(1) *fishing-related mortality*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *hovercraft*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) *human-induced mortality*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) *infringement fee*: inserted, on 21 December 2018, by section 15 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) *infringement offence*: inserted, on 21 December 2018, by section 15 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *Inspector of Sea Fishing*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *Minister*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *New Zealand fisheries waters*: amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
