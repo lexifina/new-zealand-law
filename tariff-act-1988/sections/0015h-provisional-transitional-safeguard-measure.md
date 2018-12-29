@@ -48,6 +48,8 @@
 
   - **(b)** in any other case, to the extent (if any) that the Minister requires the duty to be refunded.
 
+- **(8)** No provisional transitional safeguard measure may be applied under the CPTPP or the TPP.
+
 ## History
 
 - Section 15H: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
@@ -57,3 +59,4 @@
 - Section 15H(1)﻿(b)﻿(ii): amended, on 1 August 2010, by section 5 of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15H(4)﻿(b): amended, on 1 October 2008, by section 11(3) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15H(4)﻿(c): amended, on 1 October 2008, by section 11(4) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(8): inserted, on 30 December 2018, by section 88 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).

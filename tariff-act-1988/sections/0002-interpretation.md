@@ -10,6 +10,8 @@
 
   **chief executive**, in any provision, means the chief executive of the department responsible for the administration of that provision
 
+  **CPTPP** means the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018
+
   **Customs** or **the Customs** has the meaning given to Customs by section 5(1) of the Customs and Excise Act 2018
 
   **Customs value** or **value** has the meaning given to Customs value by section 5(1) of the Customs and Excise Act 2018
@@ -50,7 +52,11 @@
 
   **specified AANZFTA party** means a country that is for the time being declared by Order in Council under section 7A(1)﻿(a) to be a specified AANZFTA party for the purposes of this Act
 
+  **specified CPTPP party** means a country that is for the time being declared by Order in Council under section 7A(1)﻿(baa) to be a specified CPTPP party for the purposes of this Act
+
   **specified TPA party** means a country that is for the time being declared by Order in Council under section 7A(1)﻿(b) to be a specified TPA party for the purposes of this Act
+
+  **specified TPP party** means a country that is for the time being declared by Order in Council under section 7A(1)﻿(ba) to be a specified TPP party for the purposes of this Act
 
   **Standard Tariff** means Standard Tariff comprised in Part 1 of the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
@@ -70,6 +76,8 @@
 
   **TPA** means the Trans-Pacific Strategic Economic Partnership Agreement that was opened for signature by Brunei Darussalam, Chile, New Zealand, and Singapore on 15 June 2005
 
+  **TPP** means the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016
+
   **Working Tariff Document** means the document maintained under that name by the person holding office under the State Sector Act 1988 as the Chief Executive of the New Zealand Customs Service.
 
 - **(2)**
@@ -82,6 +90,7 @@
 - Section 2(1) *chief executive*: replaced, on 26 March 2015, by section 4(1) of the Tariff Amendment Act 2015 (2015 No 36).
 - Section 2(1) *Collector*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *Comptroller*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *CPTPP*: inserted, on 30 December 2018, by section 79 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) *Customs* or *the Customs*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *Customs* or *the Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *Customs value* or *value*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
@@ -100,10 +109,13 @@
 - Section 2(1) *Secretary*: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) *South Pacific Regional Trade and Economic Co-operation Agreement*: inserted, on 23 February 1995, by section 2 of the Tariff Amendment Act 1994 (1994 No 163).
 - Section 2(1) *specified AANZFTA party*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *specified CPTPP party*: inserted, on 30 December 2018, by section 79 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) *specified TPA party*: inserted, on 1 May 2006, by section 5 of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) *specified TPA party*: amended, on 1 January 2010, by section 5(3) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) *specified TPP party*: inserted, on 30 December 2018, by section 79 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) *Standard Tariff*: amended, on 1 June 2000, by section 3(2)﻿(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) *Tariff*: substituted, on 1 January 2010, by section 6(1) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(1) *TPA*: added, on 1 May 2006, by section 5 of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
+- Section 2(1) *TPP*: inserted, on 30 December 2018, by section 79 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) *Working Tariff Document*: added, on 8 December 2009, by section 6(2) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(2): repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

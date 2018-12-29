@@ -21,6 +21,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90):
+Part 8 (as amended by Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41))
+
 District Court Act 2016 (2016 No 49): section 261
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14

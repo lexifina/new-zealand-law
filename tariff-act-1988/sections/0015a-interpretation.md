@@ -6,6 +6,10 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 **directly competitive goods**, in relation to any goods, means goods that, as a matter of fact and commercial common sense, are substitutable for imported goods
 
+**emergency action investigation** means an emergency action investigation started under section 15B(1A)
+
+**emergency action measure** means an emergency action measure applied under section 15F
+
 **free trade agreement** means—
 
 - **(a)** the Thai FTA; or
@@ -16,7 +20,11 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 - **(d)** the Malaysia FTA; or
 
-- **(e)** the Republic of Korea FTA
+- **(e)** the Republic of Korea FTA; or
+
+- **(f)** the CPTPP; or
+
+- **(g)** the TPP
 
 **industry**, in relation to any goods, means—
 
@@ -40,18 +48,25 @@ In this section and sections 15B to 15H, unless the context otherwise requires,�
 
 **Thai FTA** means the New Zealand–Thailand Closer Economic Partnership Agreement done at Bangkok on 19 April 2005
 
+**transitional safeguard investigation** means a transitional safeguard investigation started under section 15B(1)
+
 **transitional safeguard measure** means a transitional safeguard measure applied under section 15F.
 
 ## History
 
 - Section 15A: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15A *China FTA*: inserted, on 1 October 2008, by section 7(2) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15A *emergency action investigation*: inserted, on 30 December 2018, by section 82(2) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15A *emergency action measure*: inserted, on 30 December 2018, by section 82(2) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A *free trade agreement*: substituted, on 1 October 2008, by section 7(1) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A *free trade agreement* paragraph (b): amended, on 1 January 2010, by section 8 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15A *free trade agreement* paragraph (c): added, on 1 January 2010, by section 8 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15A *free trade agreement* paragraph (c): amended, on 1 August 2010, by section 4(1) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15A *free trade agreement* paragraph (d): replaced, on 20 December 2015, by section 4(1) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
-- Section 15A *free trade agreement* paragraph (e): inserted, on 20 December 2015, by section 4(1) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
+- Section 15A *free trade agreement* paragraph (e): replaced, on 30 December 2018, by section 82(1) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15A *free trade agreement* paragraph (f): inserted, on 30 December 2018, by section 82(1) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15A *free trade agreement* paragraph (g): inserted, on 30 December 2018, by section 82(1) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A *Malaysia FTA*: inserted, on 1 August 2010, by section 4(2) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15A *Republic of Korea FTA*: inserted, on 20 December 2015, by section 4(2) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
 - Section 15A *Thai FTA*: inserted, on 1 October 2008, by section 7(2) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15A *transitional safeguard investigation*: inserted, on 30 December 2018, by section 82(2) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
