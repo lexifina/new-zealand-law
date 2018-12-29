@@ -38,7 +38,7 @@
 
 - [Section 11: Numbering of legislative instruments](sections/0011-numbering-of-legislative-instruments.md)
 - [Section 12: Notice of making of legislative instruments](sections/0012-notice-of-making-of-legislative-instruments.md)
-- [Section 13: Complying with requirement to publish or notify in *Gazette* by publishing and notifying under this Act](sections/0013-complying-with-requirement-to-publish-or-notify-in-gazette-by-publishi.md)
+- [Section 13: Complying with requirement to publish or notify in *Gazette* by publishing and notifying under this Part](sections/0013-complying-with-requirement-to-publish-or-notify-in-gazette-by-publishi.md)
 
 *Other instruments*
 
@@ -101,6 +101,38 @@
 *Review of this subpart*
 
 - [Section 36: Review after 6 years](sections/0036-review-after-6-years.md)
+
+### Part 2A: Publishing, for international transparency, of copies of and links to certain subordinate legislation
+
+> Part 2A: inserted, on 30 December 2018, by section 63 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+> Heading: inserted, on 30 December 2018, by section 63 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+> Heading: inserted, on 30 December 2018, by section 63 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+> Heading: inserted, on 30 December 2018, by section 63 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+> Heading: inserted, on 30 December 2018, by section 63 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+
+*Purpose, overview, and definitions*
+
+- [Section 36A: Purpose of this Part](sections/0036a-purpose-of-this-part.md)
+- [Section 36B: Overview of this Part](sections/0036b-overview-of-this-part.md)
+- [Section 36C: Instrument, and other terms, defined](sections/0036c-instrument-and-other-terms-defined.md)
+
+*Duty to publish and make available copies on maker’s website*
+
+- [Section 36D: Maker must ensure instrument is published and made available](sections/0036d-maker-must-ensure-instrument-is-published-and-made-available.md)
+
+*Duty to ensure details are in or with copies as on maker’s website*
+
+- [Section 36E: Maker must ensure details are in or with instrument](sections/0036e-maker-must-ensure-details-are-in-or-with-instrument.md)
+
+*Links to be forwarded and made available on central website*
+
+- [Section 36F: Links to be forwarded as directed](sections/0036f-links-to-be-forwarded-as-directed.md)
+- [Section 36G: Links forwarded and other instruments must be published and made available](sections/0036g-links-forwarded-and-other-instruments-must-be-published-and-made-avail.md)
 
 ### Part 3: Subordinate legislation: Disallowable instruments, confirmable instruments, and incorporation of material by reference
 

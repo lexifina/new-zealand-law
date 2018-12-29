@@ -14,6 +14,8 @@
 
   - **(f)** to revise Acts in accordance with the current revision programme (as provided in Part 2):
 
+  - **(fa)** to arrange for the publication, to help meet international transparency obligations, of copies of and links to certain subordinate legislation (as provided in Part 2A):
+
   - **(g)** to advise departments and agencies on the drafting of disallowable instruments that are not drafted by the PCO:
 
   - **(h)** to examine all local Bills and private Bills, and to examine the Members' Bills that the Attorney-General directs be examined, and to report to the Attorney-General on the effect of Bills examined, in particular on whether they affect the rights of the Crown or the public, and on their relationship to other legislation:
@@ -32,6 +34,11 @@
 
   - **(b)** instruments made by a Minister that amend an Act or define the meaning of a term used in an Act:
 
-  - **(c)** instruments that are required by an Act to be published under this Act (other than resolutions of the House of Representatives referred to in paragraph (d) of the definition of legislative instrument in section 4):
+  - **(c)** instruments that are required by an Act to be published under Part 2 (other than resolutions of the House of Representatives referred to in paragraph (d) of the definition of legislative instrument in section 4):
 
   - **(d)** other instruments that the Attorney-General or the Chief Parliamentary Counsel directs in writing be drafted by the PCO.
+
+## History
+
+- Section 59(1)﻿(fa): inserted, on 30 December 2018, by section 64(1) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 59(2)﻿(c): amended, on 30 December 2018, by section 64(2) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).

@@ -27,6 +27,9 @@ Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90):
+Part 5 (as amended by Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018)
+
 Senior Courts Act 2016 (2016 No 48): section 183(b)
 
 Legislation (Confirmable Instruments) Amendment Act 2015

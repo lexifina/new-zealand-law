@@ -19,6 +19,7 @@
 | Climate Change Response Act 2002 |  | 202(1) |
 | Commodity Levies Act 1990 |  | 4 (apart from, or with, section 305 of the Fisheries Act 1996, or section 111 of the Wine Act 2003) |
 | Contract and Commercial Law Act 2017 |  | 239(2)—restriction: only if the order makes an addition to Schedule 5 |
+| Copyright Act 1994 |  | 234(1)﻿(qa) and (qb) |
 | Criminal Procedure Act 2011 |  | 387(1)﻿(i) |
 | Criminal Procedure Act 2011 |  | 387(1)﻿(j) |
 | Customs and Excise Act 2018 |  | 96(1) |
@@ -58,6 +59,8 @@
 | Veterans' Support Act 2014 |  | 190(2) |
 | Waste Minimisation Act 2008 |  | 41(1)﻿(e) |
 | Wine Act 2003 |  | 89 |
+
+> Schedule 2: amended, on 30 December 2018, by section 65 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 > Schedule 2: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 

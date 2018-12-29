@@ -20,6 +20,8 @@ The purposes of this Act are—
 
   - **(iv)** expression, style, and format are modernised and made consistent:
 
+- **(ea)** to provide for the publishing, to help meet international transparency obligations, of copies of and links to certain subordinate legislation:
+
 - **(f)** to enable certain kinds of subordinate legislation to incorporate material by reference in reliance on this Act, subject to compliance with consultation and other requirements:
 
 - **(g)** to replace the Statutes Drafting and Compilation Act 1920 with modern legislation that continues the Parliamentary Counsel Office as a separate statutory office and facilitates the drafting and publishing of high-quality legislation.
@@ -27,3 +29,4 @@ The purposes of this Act are—
 ## History
 
 - Section 3(a): amended, on 1 January 2016, by section 4 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 3(ea): inserted, on 30 December 2018, by section 60 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).

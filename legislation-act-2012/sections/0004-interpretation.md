@@ -26,7 +26,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** an instrument made by a Minister of the Crown that amends an Act or defines the meaning of a term used in an Act:
 
-- **(c)** an instrument that an Act requires to be published under this Act:
+- **(c)** an instrument that an Act requires to be published under Part 2:
 
 - **(d)** resolutions of the House of Representatives that—
 
@@ -44,9 +44,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** states, as at the date at which it is stated to be reprinted, the law enacted or made by the legislation reprinted and by the amendments (if any) to that legislation; and
 
-- **(b)** is published under this Act.
+- **(b)** is published under Part 2.
 
 ## History
 
 - Section 4 *confirmable instrument*: inserted, on 1 January 2016, by section 5 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 4 *deadline*: inserted, on 1 January 2016, by section 5 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 4 *legislative instrument* paragraph (c): amended, on 30 December 2018, by section 61(1) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 4 *reprint* paragraph (b): amended, on 30 December 2018, by section 61(2) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
