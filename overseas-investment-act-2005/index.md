@@ -158,6 +158,7 @@
 #### Subpart 6: Miscellaneous provisions
 
 - [Section 61: Regulations](sections/0061-regulations.md)
+- [Section 61A: Regulations regarding alternative monetary thresholds for overseas investments in significant business assets](sections/0061a-regulations-regarding-alternative-monetary-thresholds-for-overseas-inv.md)
 - [Section 61B: Purpose of exemptions](sections/0061b-purpose-of-exemptions.md)
 - [Section 61C: Regulations may contain class or individual exemptions](sections/0061c-regulations-may-contain-class-or-individual-exemptions.md)
 - [Section 61D: Minister may grant individual exemptions](sections/0061d-minister-may-grant-individual-exemptions.md)

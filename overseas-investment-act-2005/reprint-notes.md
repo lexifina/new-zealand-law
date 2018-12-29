@@ -23,6 +23,9 @@ Overseas Investment Amendment Act 2018
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90):
+Part 6 (as amended by Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41) and Overseas Investment Amendment Act 2018 (2018 No 25))
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8

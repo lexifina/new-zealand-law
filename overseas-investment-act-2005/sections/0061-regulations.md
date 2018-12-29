@@ -46,7 +46,7 @@
 
   - **(h)** exempting or providing for exemptions from, or waivers, refunds, or discounting of, fees, charges, amounts, or administrative penalties:
 
-  - **(i)** implementing obligations that have entered into force for New Zealand before the commencement of section 46 of the Overseas Investment Amendment Act 2018 under any international agreements to which New Zealand is a party and that relate to either or both of overseas investments in sensitive land and overseas investments in significant business assets:
+  - **(i)** implementing obligations that have entered into force for New Zealand before the commencement of section 46 of the Overseas Investment Amendment Act 2018 under any international agreements to which New Zealand is a party and that relate to overseas investments in sensitive land:
 
   - **(j)** specifying types of overseas persons for the purposes of clauses 4(2)﻿(d) and 7 of Schedule 2 where necessary to implement obligations that have entered into force for New Zealand before the commencement of section 46 of the Overseas Investment Amendment Act 2018 under any international agreements to which New Zealand is a party and that relate to overseas investments in sensitive land:
 
@@ -79,6 +79,7 @@
 - Section 61(1)﻿(c): replaced, on 22 October 2018, by section 46(3) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(ca): inserted, on 22 October 2018, by section 46(3) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(i): replaced, on 22 October 2018, by section 46(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 61(1)﻿(i): amended, on 30 December 2018, by section 68A of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 61(1)﻿(j): replaced, on 22 October 2018, by section 46(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(ja): inserted, on 22 October 2018, by section 46(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(jb): inserted, on 22 October 2018, by section 46(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).

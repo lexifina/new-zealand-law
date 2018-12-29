@@ -18,6 +18,14 @@
 - [Clause 9: Provisions relating to exemptions in clauses 6 and 8 of Schedule 3](0009-provisions-relating-to-exemptions-in-clauses-6-and-8-of-schedule-3.md)
 - [Clause 10: Review of amendments relating to forestry](0010-review-of-amendments-relating-to-forestry.md)
 
+### Part 2: Provisions relating to Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
+
+> Schedule 1AA Part 2: inserted, on 30 December 2018, by section 70 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+- [Clause 11: Application](0011-application.md)
+- [Clause 12: No refunds](0012-no-refunds.md)
+- [Clause 13: Validation of exemptions for Australian investors](0013-validation-of-exemptions-for-australian-investors.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 22 October 2018, by section 49 of the Overseas Investment Amendment Act 2018 (2018 No 25).
