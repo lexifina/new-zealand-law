@@ -13,3 +13,4 @@
 ## History
 
 - Section 2: replaced, on 26 October 2018, by section 6 of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 2(1): sections 3, 9–27, 29–37, 37A–37G, 40(1), (2), (5), (6), 44(1)–(4), (9), 71, 72, 77, 89, 90(2), 91(2), and Parts 4–6, 8, 10, 11 brought into force, on 30 December 2018, by clause 2 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 Commencement Order 2018 (LI 2018/227).

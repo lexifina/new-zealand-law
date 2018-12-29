@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 Commencement Order 2018
+
 Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018
 
 Overseas Investment Amendment Act 2018 (2018 No 25): section 51
