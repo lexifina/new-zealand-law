@@ -29,6 +29,9 @@ Resource Legislation Amendment Act 2017 (2017 No 15): section 123
 
 Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016
 
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90):
+Part 4 (as amended by Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41))
+
 Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): section 11
 
 Senior Courts Act 2016 (2016 No 48): section 183(c)
