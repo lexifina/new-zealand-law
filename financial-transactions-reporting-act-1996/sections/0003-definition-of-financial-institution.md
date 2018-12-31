@@ -14,7 +14,7 @@
 
   - **(f)**
 
-  - **(g)** a real estate agent, but only to the extent that the real estate agent receives funds in the course of that person's business for the purpose of settling real estate transactions:
+  - **(g)**
 
   - **(h)**
 
@@ -42,6 +42,7 @@
 - Section 3(1)﻿(d): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 3(1)﻿(e): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 3(1)﻿(f): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 3(1)﻿(g): repealed, on 1 January 2019, by section 72(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 3(1)﻿(h): repealed, on 9 August 2017, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70) (as amended by section 98(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12)).
 - Section 3(1)﻿(ha): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(1)﻿(i): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
