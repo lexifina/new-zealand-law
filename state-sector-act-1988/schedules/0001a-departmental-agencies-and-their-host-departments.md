@@ -4,7 +4,10 @@
 
 | *Departmental agency* |  | *Host department* |
 | --- | --- | --- |
+| Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |
 | Social Investment Agency |  | State Services Commission |
+
+> Schedule 1A: amended, on 1 January 2019, by clause 3 of the State Sector (Office for Māori Crown Relations—Te Arawhiti) Order 2018 (LI 2018/246).
 
 > Schedule 1A: amended: on 1 July 2017, by clause 3 of the State Sector (Social Investment Agency) Order 2017 (LI 2017/67).
 
