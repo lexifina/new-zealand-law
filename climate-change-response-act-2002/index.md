@@ -168,9 +168,9 @@
 - [Section 61: Requirement to have holding account](sections/0061-requirement-to-have-holding-account.md)
 - [Section 62: Monitoring of emissions and removals](sections/0062-monitoring-of-emissions-and-removals.md)
 - [Section 63: Liability to surrender units to cover emissions](sections/0063-liability-to-surrender-units-to-cover-emissions.md)
-- [Section 63A: Modification of liability to surrender units to cover certain emissions](sections/0063a-modification-of-liability-to-surrender-units-to-cover-certain-emission.md)
+- [Section 63A: Modification of liability to surrender units to cover certain emissions](sections/0063a-modification-of-liability-to-surrender-units-to-cover-certain-emission.md) *(repealed)*
 - [Section 64: Entitlement to receive New Zealand units for removal activities](sections/0064-entitlement-to-receive-new-zealand-units-for-removal-activities.md)
-- [Section 64A: Modification of entitlement to receive New Zealand units for removal activities](sections/0064a-modification-of-entitlement-to-receive-new-zealand-units-for-removal-a.md)
+- [Section 64A: Modification of entitlement to receive New Zealand units for removal activities](sections/0064a-modification-of-entitlement-to-receive-new-zealand-units-for-removal-a.md) *(repealed)*
 - [Section 65: Annual emissions returns](sections/0065-annual-emissions-returns.md)
 - [Section 66: Quarterly returns for other removal activities](sections/0066-quarterly-returns-for-other-removal-activities.md)
 - [Section 67: Retention of emissions records](sections/0067-retention-of-emissions-records.md)
@@ -206,7 +206,7 @@
 - [Section 82: Entitlement to allocation for eligible industrial activities where provisional allocation not received](sections/0082-entitlement-to-allocation-for-eligible-industrial-activities-where-pro.md)
 - [Section 83: Annual allocation adjustment](sections/0083-annual-allocation-adjustment.md)
 - [Section 84: Closing allocation adjustment](sections/0084-closing-allocation-adjustment.md)
-- [Section 84A: Temporary suspension of allocation entitlement for eligible industrial activities](sections/0084a-temporary-suspension-of-allocation-entitlement-for-eligible-industrial.md)
+- [Section 84A: Temporary suspension of allocation entitlement for eligible industrial activities](sections/0084a-temporary-suspension-of-allocation-entitlement-for-eligible-industrial.md) *(repealed)*
 - [Section 85: Allocation of New Zealand units in relation to agriculture](sections/0085-allocation-of-new-zealand-units-in-relation-to-agriculture.md)
 - [Section 85A: Temporary suspension of phase-out rates for assistance under sections 81, 83(2), and 85(2)](sections/0085a-temporary-suspension-of-phase-out-rates-for-assistance-under-sections.md)
 - [Section 85B: Temporary suspension of allocation entitlement for eligible agricultural activities](sections/0085b-temporary-suspension-of-allocation-entitlement-for-eligible-agricultur.md) *(repealed)*
@@ -542,10 +542,10 @@
 
 - [Section 233: Rate of synthetic greenhouse gas levy](sections/0233-rate-of-synthetic-greenhouse-gas-levy.md)
 - [Section 234: Transitional provision for synthetic greenhouse gas levy](sections/0234-transitional-provision-for-synthetic-greenhouse-gas-levy.md)
-- [Section 235: Temporary suspension of levy set by section 233](sections/0235-temporary-suspension-of-levy-set-by-section-233.md)
+- [Section 235: Temporary suspension of levy set by section 233](sections/0235-temporary-suspension-of-levy-set-by-section-233.md) *(repealed)*
 - [Section 236: Maximum price of carbon for purpose of levy calculation](sections/0236-maximum-price-of-carbon-for-purpose-of-levy-calculation.md)
 - [Section 237: Levy rate exclusive of GST](sections/0237-levy-rate-exclusive-of-gst.md)
-- [Section 238: Levy rate for period from 1 July 2013 to 31 December 2013](sections/0238-levy-rate-for-period-from-1-july-2013-to-31-december-2013.md)
+- [Section 238: Levy rate for period from 1 July 2013 to 31 December 2013](sections/0238-levy-rate-for-period-from-1-july-2013-to-31-december-2013.md) *(repealed)*
 - [Section 239: Levy rate to apply for single calendar year on and after 1 January 2014](sections/0239-levy-rate-to-apply-for-single-calendar-year-on-and-after-1-january-201.md)
 
 *Levies to be paid into Crown Bank Account*

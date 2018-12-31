@@ -1,6 +1,6 @@
 # Section 236: Maximum price of carbon for purpose of levy calculation
 
-- **(1)** This section applies to the calculation of item B of the formula set out in section 233(1) or 235(4) (as applicable) for the period—
+- **(1)** This section applies to the calculation of item B of the formula set out in section 233(1) for the period—
 
   - **(a)** beginning on the date on which this section comes into force; and
 
@@ -10,8 +10,10 @@
 
 - **(3)** Before the Minister may make a recommendation under subsection (1)﻿(b), the Minister must be satisfied that a person does not meet his or her obligation to surrender, repay, or reimburse units by paying $25 for each unit in accordance with section 178A.
 
-- **(4)** This section overrides sections 233 and 235.
+- **(4)** This section overrides section 233.
 
 ## History
 
 - Section 236: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 236(1): amended, on 1 January 2019, by section 9 of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 236(4): amended, on 1 January 2019, by section 9 of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).

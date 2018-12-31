@@ -68,3 +68,5 @@ Climate Change Response Amendment Act 2006
 Climate Change Response Act Commencement Order 2003
 
 Local Government Act 2002 (2002 No 84): section 262
+
+Climate Change Response Act 2002 (2002 No 40): section 63A, 64A, 84A, 235
