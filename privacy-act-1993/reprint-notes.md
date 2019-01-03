@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy (Information Sharing Agreement between New Zealand Gang Intelligence Centre Agencies) Order 2018 (LI 2018/247): clause 17
+
 Children’s Amendment Act 2018 (2018 No 58): section 10(1)
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12(1)
