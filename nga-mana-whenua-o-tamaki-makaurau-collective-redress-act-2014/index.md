@@ -57,12 +57,14 @@
 
 #### Subpart 2: Vesting of Maungauika
 
-- [Section 33: Maungauika](sections/0033-maungauika.md)
-- [Section 34: Ownership of improvements](sections/0034-ownership-of-improvements.md)
-- [Section 35: Improvements: exercise of rights, use, access, etc](sections/0035-improvements-exercise-of-rights-use-access-etc.md)
-- [Section 36: Trustee right of first refusal over certain Crown improvements](sections/0036-trustee-right-of-first-refusal-over-certain-crown-improvements.md)
-- [Section 37: Crown must allow access to improvements to which section 36 applies if purchased by trustee](sections/0037-crown-must-allow-access-to-improvements-to-which-section-36-applies-if.md)
-- [Section 38: Order in Council triggering different arrangements for administration of Maungauika](sections/0038-order-in-council-triggering-different-arrangements-for-administration.md)
+> Subpart 2: repealed, on 17 January 2019, by section 38(1) (and see clause 16 of Schedule 6 for application).
+
+- [Section 33: Maungauika](sections/0033-maungauika.md) *(repealed)*
+- [Section 34: Ownership of improvements](sections/0034-ownership-of-improvements.md) *(repealed)*
+- [Section 35: Improvements: exercise of rights, use, access, etc](sections/0035-improvements-exercise-of-rights-use-access-etc.md) *(repealed)*
+- [Section 36: Trustee right of first refusal over certain Crown improvements](sections/0036-trustee-right-of-first-refusal-over-certain-crown-improvements.md) *(repealed)*
+- [Section 37: Crown must allow access to improvements to which section 36 applies if purchased by trustee](sections/0037-crown-must-allow-access-to-improvements-to-which-section-36-applies-if.md) *(repealed)*
+- [Section 38: Order in Council triggering different arrangements for administration of Maungauika](sections/0038-order-in-council-triggering-different-arrangements-for-administration.md) *(repealed)*
 
 #### Subpart 3: Vesting of Rarotonga / Mount Smart
 

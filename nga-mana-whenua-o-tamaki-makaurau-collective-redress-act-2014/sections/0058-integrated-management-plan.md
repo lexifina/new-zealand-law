@@ -6,7 +6,7 @@
 
     - **(i)** the maunga; and
 
-    - **(ii)** Maungauika; and
+    - **(ii)**
 
     - **(iii)** the administered lands; and
 
@@ -16,7 +16,7 @@
 
 - **(2)** Despite subsection (1),—
 
-  - **(a)** the part of the plan relating to Maungauika must also be approved by the Minister of Conservation; and
+  - **(a)**
 
   - **(b)** the Maunga Authority must make the entire plan available for inspection by the Minister of Conservation whenever the Minister requires.
 
@@ -31,3 +31,8 @@
   - **(a)** review the plan under section 41(4) of the Reserves Act 1977; or
 
   - **(b)** consult another administering body under section 41(14) of that Act.
+
+## History
+
+- Section 58(1)﻿(a)﻿(ii): repealed, on 17 January 2019, by section 38(1) (and see clause 16 of Schedule 6 for application).
+- Section 58(2)﻿(a): repealed, on 17 January 2019, by section 38(1) (and see clause 16 of Schedule 6 for application).

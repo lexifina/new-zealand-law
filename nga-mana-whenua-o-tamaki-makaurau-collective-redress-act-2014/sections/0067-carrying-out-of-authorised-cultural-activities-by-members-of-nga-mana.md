@@ -34,4 +34,8 @@
 
 - **(8)** If the trustee, a representative entity, or a rōpū entity grants approval to carry out an authorised cultural activity under this section, any permission or other authorisation required under the Reserves Act 1977 from the Maunga Authority in respect of the carrying out of the activity is deemed to have been granted.
 
-- **(9)** In this section, **maunga** does not include Maungauika or Rarotonga / Mount Smart.
+- **(9)** In this section, **maunga** does not include Rarotonga / Mount Smart.
+
+## History
+
+- Section 67(9): amended, on 17 January 2019, by section 38(1) (and see clause 16 of Schedule 6 for application).
