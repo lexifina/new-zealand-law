@@ -11,6 +11,7 @@
 - [Section 4A: Meaning of living alone](sections/0004a-meaning-of-living-alone.md)
 - [Section 5: Interpretation of Parts 2 and 3 and Schedule 3](sections/0005-interpretation-of-parts-2-and-3-and-schedule-3.md)
 - [Section 5A: Interpretation of Part 4 and Schedule 6](sections/0005a-interpretation-of-part-4-and-schedule-6.md)
+- [Section 5B: Transitional, savings, and related provisions](sections/0005b-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 ### Part 1: Entitlements to New Zealand superannuation
@@ -203,6 +204,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: New Zealand superannuation entitlements](schedules/0001-new-zealand-superannuation-entitlements.md)
 - [Schedule 2: Specified Pacific countries](schedules/0002-specified-pacific-countries.md)
 - [Schedule 3: Further provisions relating to board of Guardians of New Zealand Superannuation](schedules/0003-further-provisions-relating-to-board-of-guardians-of-new-zealand-super/index.md)

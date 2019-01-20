@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45):
+Part 1
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19): clauses 6, 7(2)
