@@ -80,8 +80,12 @@
 
   - **(39)** section 254 (procedure of advisory panel):
 
-  - **(40)** Schedule 1 (application, savings, and transitional provisions):
+  - **(40)** Schedule 1 (transitional, savings, and related provisions):
 
   - **(41)** Schedule 2 (entitlements).
 
 - **(2)** The Governor-General may, by Order in Council, make regulations for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+## History
+
+- Section 265(1)﻿(40): amended, on 21 January 2019, by section 12 of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).

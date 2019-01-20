@@ -1,3 +1,7 @@
 # Section 6: Application of provisions of this Act
 
-Schedule 1 contains application, transitional, and savings provisions that affect this Act's other provisions as from time to time amended, repealed, or repealed and replaced (*see* section 277).
+*[repealed]*
+
+## History
+
+- Section 6: repealed, on 21 January 2019, by section 10 of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).

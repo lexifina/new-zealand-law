@@ -14,8 +14,9 @@
 
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Overview](sections/0004-overview.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
-- [Section 6: Application of provisions of this Act](sections/0006-application-of-provisions-of-this-act.md)
+- [Section 6: Application of provisions of this Act](sections/0006-application-of-provisions-of-this-act.md) *(repealed)*
 
 #### Subpart 2: Interpretation and related matters
 
@@ -500,7 +501,7 @@
 #### Subpart 4: Repeals, transitional provisions, and consequential amendments
 
 - [Section 276: Repeals](sections/0276-repeals.md)
-- [Section 277: Application, savings, and transitional provisions](sections/0277-application-savings-and-transitional-provisions.md)
+- [Section 277: Application, savings, and transitional provisions](sections/0277-application-savings-and-transitional-provisions.md) *(repealed)*
 - [Section 278: Consequential amendments](sections/0278-consequential-amendments.md)
 
 #### Subpart 5: Other matters
@@ -512,7 +513,7 @@
 
 ### Schedules
 
-- [Schedule 1: Application, savings, and transitional provisions](schedules/0001-application-savings-and-transitional-provisions/index.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Entitlements](schedules/0002-entitlements/index.md)
 - [Schedule 3: Specified Pacific countries](schedules/0003-specified-pacific-countries.md)
 - [Schedule 4: Consequential amendments](schedules/0004-consequential-amendments.md)
