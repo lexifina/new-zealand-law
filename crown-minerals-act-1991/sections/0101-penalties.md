@@ -4,6 +4,14 @@
 
 - **(2)** Every person who commits an offence against section 100(2) is liable on conviction to a fine not exceeding $20,000, and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence continues.
 
+- **(2A)** Every person who commits an offence against section 100(2A) is liable on conviction to the following:
+
+  - **(a)** in the case of section 100(2A)﻿(a), a fine not exceeding $800,000:
+
+  - **(b)** in the case of section 100(2A)﻿(b), a fine not exceeding $200,000:
+
+  - **(c)** in the case of section 100(2A)﻿(c), a fine not exceeding $50,000.
+
 - **(3)** Every person who commits an offence against section 100(3) is liable on conviction to a fine not exceeding $3,000.
 
 - **(3A)** Every person who commits an offence against section 100(3A) is liable on conviction to a fine not exceeding $800,000.
@@ -22,6 +30,7 @@
 - Section 101(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 101(2): amended, on 24 May 2013, by section 54(2)﻿(a) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(2): amended, on 24 May 2013, by section 54(2)﻿(b) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101(2A): inserted, on 19 February 2019, by section 19 of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 101(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 101(3): amended, on 24 May 2013, by section 54(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(3A): inserted, on 24 May 2013, by section 54(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).

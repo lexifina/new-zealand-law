@@ -4,7 +4,7 @@
 
   - **(a)** is the holder of a permit granted under this Act which authorises the holder to do so, or is authorised to do so by the holder of such a permit in accordance with the permit, or is otherwise authorised to do so under this Act; and
 
-  - **(b)** complies with sections 49, 50, 51, 53, and 54.
+  - **(b)** complies with sections 49, 50, 51, 53, 54, and 54A.
 
 - **(2)** Subsection (1)﻿(a) does not apply to the taking by any person of—
 
@@ -34,6 +34,7 @@
 
 ## History
 
+- Section 8(1)﻿(b): amended, on 19 February 2019, by section 4 of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 8(2A): inserted, on 24 May 2013, by section 15(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 8(3): amended, on 24 May 2013, by section 15(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 8(4): added, on 25 March 2005, by section 87 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).

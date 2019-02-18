@@ -1,8 +1,18 @@
 # Section 28A: Declaration that permits not to be issued or extended for specified land for specified period
 
-- **(1)** The Minister may, by notice in the *Gazette*, declare that specified kinds of permits will not be granted, or extended, in respect of specified land during a specified period if he or she believes the declaration is necessary to better meet the purpose of the Act.
+- **(1)** The Minister may declare that, during a specified period, specified kinds of permits—
 
-- **(2)** A notice under subsection (1)—
+  - **(a)** will not be granted in respect of specified land; and
+
+  - **(b)** will not have the area of land that those permits apply to extended to include any of that specified land.
+
+- **(1A)** For the purposes of subsection (1),—
+
+  - **(a)** the declaration may be made only if the Minister believes that the declaration is necessary to better meet the purpose of this Act:
+
+  - **(b)** the declaration must be made by notice in the *Gazette*.
+
+- **(2)** A notice under subsection (1A)﻿(b)—
 
   - **(a)** must specify the kind or kinds of permits to which it applies:
 
@@ -16,16 +26,24 @@
 
     - **(ii)** 3 years from the date on which the notice is published in the *Gazette*.
 
-- **(3)** The Minister must not accept a permit application that is contrary to a notice under subsection (1) while the notice has effect, unless the application relates to a subsequent permit referred to in subsection (4)﻿(c).
+- **(3)** The Minister must not accept a permit application that is contrary to a notice under subsection (1A)﻿(b) while the notice has effect, unless the application relates to a subsequent permit referred to in subsection (4)﻿(c).
 
-- **(4)** A notice under subsection (1) does not affect any—
+- **(4)** A notice under subsection (1A)﻿(b) does not affect any—
 
   - **(a)** application received by the Minister before the notice is published in the *Gazette*; or
 
   - **(b)** permit granted before the notice is published in the *Gazette*; or
+
+  - **(ba)** power to extend the duration of a permit; or
 
   - **(c)** right under section 32 of the holder of a permit described in paragraph (b) to be granted a subsequent permit.
 
 ## History
 
 - Section 28A: inserted, on 24 May 2013, by section 23 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 28A(1): replaced, on 19 February 2019, by section 6(1) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(1A): inserted, on 19 February 2019, by section 6(1) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(2): amended, on 19 February 2019, by section 6(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(3): amended, on 19 February 2019, by section 6(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(4): amended, on 19 February 2019, by section 6(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(4)﻿(ba): inserted, on 19 February 2019, by section 6(3) of the Crown Minerals Amendment Act 2019 (2019 No 2).

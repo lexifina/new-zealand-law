@@ -60,6 +60,13 @@
 
 - [Clause 29: Changes to minerals programme](0029-changes-to-minerals-programme.md)
 
+### Part 3: Provisions relating to Crown Minerals Amendment Act 2019
+
+> Schedule 1 Part 3: inserted, on 19 February 2019, by section 20(3) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+
+- [Clause 30: Consequential amendments to minerals programme](0030-consequential-amendments-to-minerals-programme.md)
+- [Clause 31: Existing transactions not affected](0031-existing-transactions-not-affected.md)
+
 ## History
 
 - Schedule 1: replaced, on 24 May 2013, by section 60 of the Crown Minerals Amendment Act 2013 (2013 No 14).

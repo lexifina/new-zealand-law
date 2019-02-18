@@ -6,7 +6,7 @@
 
   - **(b)** any activity is a minimum impact activity; or
 
-  - **(c)** prospecting, exploration, or mining carried out below the surface of any land constitutes prospecting, exploration, or mining on or in land for the purposes of section 53 or section 54—
+  - **(c)** prospecting, exploration, or mining carried out below the surface of any land constitutes prospecting, exploration, or mining on or in land for the purposes of any of sections 53 to 54A—
 
   a party to the dispute may apply to the District Court for that court to determine the matter.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 58(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 58(1)﻿(c): amended, on 19 February 2019, by section 16 of the Crown Minerals Amendment Act 2019 (2019 No 2).

@@ -1,6 +1,6 @@
 # Section 41D: General provisions relating to transfers, dealings, and changes of permit operator
 
-- **(1)** The Minister may grant consent under section 41, 41B, or 41C, subject to any conditions that the Minister thinks fit.
+- **(1)** The Minister may grant consent under section 41, 41AE, 41B, or 41C, subject to any conditions that the Minister thinks fit.
 
 - **(2)** All conditions of the Minister’s consent are, for the purposes of this Act, deemed to be conditions of the permit concerned.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 41D: inserted, on 24 May 2013, by section 33 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 41D(1): amended, on 19 February 2019, by section 10 of the Crown Minerals Amendment Act 2019 (2019 No 2).

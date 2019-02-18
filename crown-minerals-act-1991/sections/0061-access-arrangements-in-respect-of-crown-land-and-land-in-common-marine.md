@@ -1,6 +1,6 @@
 # Section 61: Access arrangements in respect of Crown land and land in common marine and coastal area
 
-- **(1)** The appropriate Minister may, by agreement with the permit holder concerned, enter into the following arrangements in respect of Crown land or, subject to sections 53(3) and 54(3), the common marine and coastal area:
+- **(1)** The appropriate Minister may, by agreement with the permit holder concerned, enter into the following arrangements in respect of Crown land or, subject to section 54A, the common marine and coastal area:
 
   - **(a)** an initial access arrangement in relation to a Tier 2 permit:
 
@@ -8,7 +8,7 @@
 
   - **(c)** a variation to an existing access arrangement in relation to a Tier 1 permit, except if the variation is to allow access for the purpose of significant exploration or mining activities.
 
-- **(1AA)** The Minister and the appropriate Minister may, by agreement with the permit holder concerned, enter into the following arrangements in respect of Crown land or, subject to sections 53(3) and 54(3), the common marine and coastal area:
+- **(1AA)** The Minister and the appropriate Minister may, by agreement with the permit holder concerned, enter into the following arrangements in respect of Crown land or, subject to section 54A, the common marine and coastal area:
 
   - **(a)** an initial access arrangement in relation to a Tier 1 permit:
 
@@ -24,7 +24,7 @@
 
   - **(d)** any other matters that the appropriate Minister considers relevant to achieving the purpose of this Act.
 
-- **(1A)** The Minister of Conservation or the Minister and the Minister of Conservation, as the case may be, must not accept any application for an access arrangement, or variation to an access arrangement, or enter into any access arrangement, or variation to an access arrangement, relating to any Crown owned mineral in any Crown owned land or internal waters or land of the common marine and coastal area described in Schedule 4, except in relation to any activities as follows:
+- **(1A)** The appropriate Minister (in the case of subsection (1)) or the Minister and the appropriate Minister (in the case of subsection (1AA)) must not accept any application for an access arrangement, or variation to an access arrangement, or enter into any access arrangement, or variation to an access arrangement, relating to any Crown owned mineral in any Crown owned land or internal waters or land of the common marine and coastal area described in Schedule 4, except in relation to any activities as follows:
 
   - **(a)** that are necessary for the construction, use, maintenance, or rehabilitation, of an emergency exit or service shaft for an underground mining operation, where these cannot safely be located elsewhere, provided that it does not result in—
 
@@ -44,7 +44,7 @@
 
   - **(e)** any special purpose mining activity carried out in accordance with a mining permit.
 
-- **(2)** In considering whether to agree to an access arrangement, or variation to an access arrangement, in respect of Crown land, the appropriate Minister, or the Minister and the appropriate Minister, as the case may be, shall have regard to—
+- **(2)** In considering whether to agree to an access arrangement, or variation to an access arrangement, in respect of Crown land, the appropriate Minister (in the case of subsection (1)) or the Minister and the appropriate Minister (in the case of subsection (1AA)) shall have regard to—
 
   - **(a)** the objectives of any Act under which the land is administered; and
 
@@ -58,7 +58,7 @@
 
   - **(db)** if section 61C(3) applies, the recommendation of the Director-General of Conservation and summary referred to in that subsection; and
 
-  - **(e)** such other matters as the appropriate Minister considers, or the Minister and the appropriate Minister, as the case may be, consider relevant.
+  - **(e)** any other matters that that Minister or those Ministers consider relevant.
 
 - **(3)** Where a permit holder has secured the right, under the Resource Management Act 1991, to exclusive occupation of Crown land in the coastal marine area (as defined in section 2(1) of that Act), it shall not be necessary for the permit holder to enter into an access arrangement in respect of that land.
 
@@ -90,7 +90,7 @@
 
 - **(10)** To avoid doubt, subsection (9) does not limit or affect—
 
-  - **(a)** any provision of any other enactment that has the effect of excluding land from clauses 1 to 8 of Schedule 4; or
+  - **(a)** any provision of any other enactment that has the effect of excluding land from clauses 1 to 8 of Schedule 4 ; or
 
   - **(b)** any action taken under a provision of any other enactment that has the effect of excluding land from clauses 1 to 8 of Schedule 4.
 
@@ -98,20 +98,22 @@
 
 - Section 61 heading: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(1): replaced, on 24 May 2013, by section 41(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 61(1): amended, on 19 February 2019, by section 17(1) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(1AA): inserted, on 24 May 2013, by section 41(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 61(1AA): amended, on 19 February 2019, by section 17(1) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(1AAB): inserted, on 24 May 2013, by section 41(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(1A): inserted, on 26 November 1997, by section 2(1) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
-- Section 61(1A): amended, on 24 May 2013, by section 41(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 61(1A): amended, on 19 February 2019, by section 17(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(1A): amended, on 24 May 2013, by section 41(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(1A): amended, on 24 May 2013, by section 41(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(1A): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(1A)﻿(d): amended, on 24 May 2013, by section 41(5) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(1A)﻿(e): replaced, on 24 May 2013, by section 41(6) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 61(2): amended, on 19 February 2019, by section 17(3) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(2): amended, on 24 May 2013, by section 41(7) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 61(2): amended, on 24 May 2013, by section 41(8) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(2)﻿(da): inserted, on 24 May 2013, by section 41(9) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(2)﻿(db): inserted, on 24 May 2013, by section 41(9) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 61(2)﻿(e): amended, on 24 May 2013, by section 41(10) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 61(2)﻿(e): replaced, on 19 February 2019, by section 17(4) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(3): added, on 28 September 1993, by section 12 of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 61(4): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(4): amended, on 24 May 2013, by section 41(11) of the Crown Minerals Amendment Act 2013 (2013 No 14).

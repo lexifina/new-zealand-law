@@ -16,6 +16,8 @@
 
 - **(2)** Despite subclause (1), sections 63 and 64 of the Petroleum Act 1937 do not apply in respect of any pipeline to which an authorisation granted under Part 2 of that Act relates.
 
+- **(2A)** Despite subclause (1), the prohibition in section 240A of the Mining Act 1971 on a Minister delegating a power conferred by section 145 of that Act no longer applies to an existing privilege.
+
 - **(3)** Despite subclause (1), if, after the commencement of the Amendment Act, a holder of an existing privilege makes an application to which section 77 of the Mining Act 1971 or section 48 of the Coal Mines Act 1979 would apply, then—
 
   - **(a)** the Act does not apply in respect of the application; and
@@ -25,3 +27,7 @@
 - **(4)** Despite subclause (1), no extension of the duration of a mining privilege may be granted on an application for a variation of conditions under section 103D of the Mining Act 1971 made after 5 pm on 19 September 2002.
 
 - **(5)** Despite subclause (1), a section of the principal Act (whether a new or an old section) applies to each existing privilege, in the manner provided in the section, if the section in whole or in part expressly relates to or provides for an existing privilege.
+
+## History
+
+- Schedule 1 clause 12(2A): inserted, on 19 February 2019, by section 20(2) of the Crown Minerals Amendment Act 2019 (2019 No 2).

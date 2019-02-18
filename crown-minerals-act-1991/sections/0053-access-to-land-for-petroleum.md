@@ -12,12 +12,9 @@
 
   - **(a)** land in the continental shelf; or
 
-  - **(b)** land in the common marine and coastal area, but if the permit relates to land described in Schedule 4, the permit holder may exercise the permit only—
-
-    - **(i)** in respect of land that is not subject to a customary marine title order or agreement; and
-
-    - **(ii)** in accordance with an access arrangement agreed in writing between the permit holder, the Minister, and the appropriate Minister in relation to an activity set out in section 61(1A)﻿(a) to (e).
+  - **(b)** land in the common marine and coastal area.
 
 ## History
 
 - Section 53(3): replaced, on 24 May 2013, by section 38 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 53(3)﻿(b): replaced, on 19 February 2019, by section 12 of the Crown Minerals Amendment Act 2019 (2019 No 2).

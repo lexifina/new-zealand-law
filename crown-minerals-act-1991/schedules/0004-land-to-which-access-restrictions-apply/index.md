@@ -1,6 +1,6 @@
 # Schedule 4: Land to which access restrictions apply
 
-*Made under ss 53(3), 54(3), 61, Schedule 1 cl 9*
+*Made under ss 54A, 61, Schedule 1 cl 9*
 
 ## Contents
 
@@ -22,3 +22,4 @@
 ## History
 
 - Schedule 4: replaced, on 24 May 2013, by section 61 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Schedule 4 heading: amended, on 19 February 2019, by section 21 of the Crown Minerals Amendment Act 2019 (2019 No 2).

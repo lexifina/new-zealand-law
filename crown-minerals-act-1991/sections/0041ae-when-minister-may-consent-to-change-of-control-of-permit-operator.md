@@ -1,0 +1,19 @@
+# Section 41AE: When Minister may consent to change of control of permit operator
+
+- **(1)** The Minister may consent to the change of control of a permit operator for the purposes of section 41AB only if the Minister is satisfied that—
+
+  - **(a)** the permit holder, given the proposed change in control,—
+
+    - **(i)** has the financial capability to meet its obligations under the permit; and
+
+    - **(ii)** is likely to comply with, and give proper effect to, the work programme for the permit; and
+
+    - **(iii)** is likely to comply with the relevant obligations under this Act or the regulations in respect of reporting and the payment of fees and royalties; and
+
+  - **(b)** in the case of a Tier 1 permit for exploration or mining, the permit operator, after undergoing the change of control, has, or is likely to have by the time the relevant work in the permit is undertaken, the capability and systems that are likely to be required to meet the health and safety requirements of the Health and Safety at Work Act 2015 for the types of activities to be carried out under the permit.
+
+- **(2)** Section 29A(3) and (4) applies for the purposes of subsection (1)﻿(b), with all necessary modifications.
+
+## History
+
+- Section 41AE: inserted, on 19 February 2019, by section 8 of the Crown Minerals Amendment Act 2019 (2019 No 2).

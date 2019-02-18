@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Crown Minerals Amendment Act 2019
+
 Crown Minerals (Petroleum) Amendment Act 2018
 
 Land Transfer Act 2017 (2017 No 30): section 250
