@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Earthquake Commission Amendment Act 2019
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Criminal Procedure Act 2011 (2011 No 81): section 413

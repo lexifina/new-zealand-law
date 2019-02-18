@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 
 ### Part 1: Earthquake Commission
 
@@ -55,6 +56,7 @@
 
 ### Part 3: Miscellaneous provisions
 
+- [Section 31A: Collection and disclosure of information](sections/0031a-collection-and-disclosure-of-information.md)
 - [Section 32: Power to inspect property, obtain information, and enter land](sections/0032-power-to-inspect-property-obtain-information-and-enter-land.md)
 - [Section 33: Provisions applying in respect of entry](sections/0033-provisions-applying-in-respect-of-entry.md)
 - [Section 34: Power to issue warrant authorising entry](sections/0034-power-to-issue-warrant-authorising-entry.md)
@@ -71,6 +73,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Provisions relating to board](schedules/0001-provisions-relating-to-board.md)
 - [Schedule 2: Property not insured by this Act](schedules/0002-property-not-insured-by-this-act.md)
 - [Schedule 3: Conditions applying to insurance under this Act](schedules/0003-conditions-applying-to-insurance-under-this-act.md)

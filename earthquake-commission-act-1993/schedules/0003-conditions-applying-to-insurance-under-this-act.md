@@ -116,7 +116,7 @@ Subject to clauses 4 and 5, on the payment by the Commission of any amount for a
 
 - **(1)** On the occurrence of any natural disaster damage to any property insured under this Act, the insured person shall at his or her own expense—
 
-  - **(a)** within 30 days (or such longer time as may be prescribed by regulations made under this Act) give notice thereof, either orally or in writing, to the Commission; and
+  - **(a)** within the time allowed by subclause (2) give notice thereof, either orally or in writing, to the Commission; and
 
   - **(b)** as soon as practicable deliver to the Commission—
 
@@ -124,7 +124,27 @@ Subject to clauses 4 and 5, on the payment by the Commission of any amount for a
 
     - **(ii)** particulars in writing of all other insurances covering that property (if any).
 
-- **(2)** Notwithstanding subclause (1), if natural disaster damage is not immediately apparent, or if the insured person is unable by his or her absence or incapacity, or by other disability suffered by him or her and proved to the satisfaction of the Commission, to give notice, or deliver a claim to the Commission, at or within the required time, it shall be sufficient compliance with this clause for notice to be given to the Commission as soon as the natural disaster damage is apparent or the insured person is able to do so, so long as the notice is given within 3 months (or such longer time as may be prescribed by regulations made under this Act) after the natural disaster damage has taken place, and the Commission is not prejudiced by the lapse of time.
+- **(2)** The notice under subclause (1)﻿(a) must be given to the Commission—
+
+  - **(a)** not more than 3 months after the damage occurred (or any longer period prescribed by regulations made under this Act); or
+
+  - **(b)** subject to subclause (2B), after the period set out in paragraph (a) has expired but not more than 2 years after the damage occurred (or any longer period prescribed by regulations made under this Act).
+
+- **(2A)** However, the regulations may permit the Commission to accept notice given after the time limit applying under subclause (2)﻿(b) if—
+
+  - **(a)** either or both of the following apply:
+
+    - **(i)** the natural disaster damage could not reasonably have been discovered in time to enable the insured person (acting reasonably promptly) to give notice within the time limit applying under subclause (2)﻿(b):
+
+    - **(ii)** the insured person is unable to give notice within the time limit applying under subclause (2)﻿(b) because of absence, incapacity, or other disability; and
+
+  - **(b)** the notice is given—
+
+    - **(i)** as soon as is reasonably practicable after the natural disaster damage is discovered or as soon as the insured person is reasonably able to give notice; and
+
+    - **(ii)** in any event, within the time specified in the regulations.
+
+- **(2B)** If notice is given after the time limit applying under subclause (2)﻿(a), the Commission may decline the claim if the lapse of time before the notice was given materially prejudices the Commission’s ability to assess the claim.
 
 - **(3)** The insured person shall, at his or her own expense, give to the Commission—
 
@@ -138,6 +158,14 @@ Subject to clauses 4 and 5, on the payment by the Commission of any amount for a
 
 - **(5)** The Commission may appoint any person as its agent to receive any notices under this clause and to inquire into claims, but no settlement may be effected without the authority of the Commission.
   All expenses incurred by any such agent, with the approval of the Commission, shall be payable by the Commission.
+
+> Schedule 3 clause 7(1)﻿(a): amended, on 19 February 2019, by section 7(1) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+> Schedule 3 clause 7(2): replaced, on 19 February 2019, by section 7(2) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+> Schedule 3 clause 7(2A): inserted, on 19 February 2019, by section 7(2) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+> Schedule 3 clause 7(2B): inserted, on 19 February 2019, by section 7(2) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
 
 ## 8: Rights of Commission as to salvage
 
