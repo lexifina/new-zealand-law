@@ -2,4 +2,4 @@
 
 - **(1)** In the heading to section 140, delete *restrictions or*.
 
-- **(2)** In section 140, delete restrictions or.
+- **(2)** In section 140, delete restriction or.
