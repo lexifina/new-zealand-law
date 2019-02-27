@@ -1,6 +1,6 @@
 # Section 84: Orders as to restoration of registration
 
-- **(1)** When making an order that the registration of a registered social worker be cancelled, the Tribunal may do either or both of the following things:
+- **(1)** When making an order that the registration of a social worker be cancelled, the Tribunal may do either or both of the following things:
 
   - **(a)** fix a date before which he or she may not apply for registration again:
 
@@ -25,3 +25,7 @@
 - **(4)** If the Tribunal fixes a date before which the person may not apply for registration again, no application for registration from him or her may be received or considered before that date.
 
 - **(5)** Subsection (2) does not limit subsection (1)﻿(b).
+
+## History
+
+- Section 84(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

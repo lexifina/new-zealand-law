@@ -22,6 +22,10 @@
 
   - **(c)** a summary of the proceedings in which the order was made.
 
-- **(4)** There must not be published under subsection (2) or subsection (3) anything in respect of which an order has been made under section 79(2) or section 80(6).
+- **(4)** There must not be published under subsection (2) or (3) anything that is the subject of an order under section 79(2) or the particulars or evidence described in section 80(6).
 
 - **(5)** Subsections (2) and (3) are subject to any order of a court.
+
+## History
+
+- Section 146(4): amended, on 28 February 2019, by section 138 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

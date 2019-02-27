@@ -16,4 +16,8 @@
 
   - **(c)** any complainant.
 
-- **(3)** The order takes effect from the day on which a copy is given to the social worker, or any later date specified in it.
+- **(3)** The order takes effect from the day on which a copy is given to the social worker (*see* section 145), or any later date specified in it.
+
+## History
+
+- Section 85(3): amended, on 28 February 2019, by section 111 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

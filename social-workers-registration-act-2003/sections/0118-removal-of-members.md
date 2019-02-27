@@ -1,14 +1,14 @@
 # Section 118: Removal of members
 
-- **(1)** The Board must remove a person from the Tribunal if—
+- **(1)** The Minister must remove a person from the Tribunal if—
 
   - **(a)** he or she is adjudged bankrupt under the Insolvency Act 2006; or
 
   - **(b)** 5 years has elapsed since the date on which he or she was appointed to the Tribunal; or
 
-  - **(c)** he or she gives the Board written notice asking to be removed from the Tribunal.
+  - **(c)** he or she gives the Minister written notice asking to be removed from the Tribunal.
 
-- **(2)** The Board may remove a person from the Tribunal if the chairperson recommends his or her removal—
+- **(2)** The Minister may remove a person from the Tribunal if the chairperson recommends the person’s removal—
 
   - **(a)** because the person is unable to perform his or her duties adequately; or
 
@@ -20,4 +20,8 @@
 
 ## History
 
+- Section 118(1): amended, on 28 February 2019, by section 121(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 118(1)﻿(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 118(1)﻿(c): amended, on 28 February 2019, by section 121(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 118(2): amended, on 28 February 2019, by section 121(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 118(2): amended, on 28 February 2019, by section 121(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

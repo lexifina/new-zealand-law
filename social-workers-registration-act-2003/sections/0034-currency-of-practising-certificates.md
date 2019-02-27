@@ -8,4 +8,8 @@
 
   - **(b)** no longer than 1 year from the day the certificate is issued, in any other case.
 
-- **(3)** If the holder of a practising certificate ceases to be a registered social worker, the certificate is cancelled.
+- **(3)** If a social worker’s registration is cancelled, their practising certificate is also cancelled and if a social worker’s registration is suspended, their practising certificate is also suspended.
+
+## History
+
+- Section 34(3): replaced, on 28 February 2019, by section 49 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

@@ -12,6 +12,8 @@
 
   - **(d)** an order prohibiting the publication of the name, or any particulars of the affairs, of any person.
 
+- **(2A)** An application need not be made for, and, except as provided in section 80(6A), an order must not be made to vary, the automatic suppression of certain evidence under section 80(6).
+
 - **(3)** An application to the Tribunal for an order under subsection (2) must be heard in private; but the other parties to the proceedings and any complainant are entitled to be present and to make submissions on it.
 
 - **(4)** If the Tribunal of its own motion proposes to make an order under subsection (2), it must consider the matter in private; but the parties to the proceedings and any complainant are entitled to be present and to make submissions.
@@ -31,3 +33,7 @@
   - **(a)** any communication made by or on behalf of the Health and Disability Commissioner under the Health and Disability Commissioner Act 1994 that does not contain information identifying, or capable of identifying, an individual; or
 
   - **(b)** the publication of the effect of any order.
+
+## History
+
+- Section 79(2A): inserted, on 28 February 2019, by section 105 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

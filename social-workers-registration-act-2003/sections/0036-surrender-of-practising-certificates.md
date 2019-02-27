@@ -4,12 +4,23 @@
 
   - **(a)** it is cancelled or suspended; or
 
-  - **(b)** it is required for endorsement under Part 3; or
+  - **(b)** it is required for endorsement or noting of changes to conditions under section 35(3); or
 
   - **(c)** its holder's registration is—
 
     - **(i)** cancelled under any of sections 24, 83(1)﻿(a)﻿(i), 127, 128, 129, 131, 132, and 133(6)﻿(b)﻿(ii); or
 
-    - **(ii)** suspended under any of sections 45(1)﻿(b)﻿(ii), 49(2)﻿(b), 54, 57(2)﻿(b)﻿(ii), 77(1)﻿(a), 83(1)﻿(a)﻿(i), and 133(6)﻿(b)﻿(i).
+    - **(ii)** suspended under any of sections 45(1)﻿(b)﻿(ii), 49(2)﻿(b), 57(2)﻿(b)﻿(ii), 57A, 77(1)﻿(a), 83(1)﻿(a)﻿(i), and 133(6)﻿(b)﻿(i).
 
-- **(2)** If subsection (1) applies to the holder of a practising certificate, he or she (or, in the case of a holder who has died, his or her personal representative) must deliver it to the Registrar within 14 days of receiving from the Registrar notice of the cancellation, suspension, or requirement for endorsement.
+- **(2)** If subsection (1) applies to the holder of a practising certificate that was issued in hard copy, he or she (or, in the case of a holder who has died, his or her personal representative) must deliver it to the Registrar within 14 days of receiving from the Registrar notice of the cancellation, suspension, or requirement for endorsement or noting of changes to conditions (unless any of the things referred to in that subsection have been lifted or revoked).
+
+- **(3)** If subsection (1) applies to the holder of a practising certificate that was issued electronically, they (or, in the case of a holder who has died, their personal representative) must, within 7 days of receiving notice of the cancellation, suspension, or requirement for endorsement or noting of changes to conditions, acknowledge receipt of that notice to the Registrar.
+
+## History
+
+- Section 36(1)﻿(b): amended, on 28 February 2019, by section 53(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 36(1)﻿(c)﻿(ii): amended, on 28 February 2019, by section 53(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 36(1)﻿(c)﻿(ii): amended, on 28 February 2019, by section 53(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 36(2): amended, on 28 February 2019, by section 53(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 36(2): amended, on 28 February 2019, by section 53(5) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 36(3): inserted, on 28 February 2019, by section 53(6) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

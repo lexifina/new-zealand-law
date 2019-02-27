@@ -12,10 +12,14 @@
 
   - **(b)** whether or not a medical practitioner chosen by him or her attends, is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
-- **(3)** The medical practitioner who examines the social worker must, as soon as reasonably practicable after the examination, give the Registrar a written report on the social worker's mental and physical condition (so far as it affects his or her ability to practise social work satisfactorily).
+- **(3)** The medical practitioner who examines the social worker must, as soon as reasonably practicable after the examination, give the Registrar a written report on the social worker's mental and physical condition (so far as it affects his or her ability to practise satisfactorily as a social worker).
 
 - **(4)** Promptly after receiving the report, the Registrar must—
 
   - **(a)** put it before the Board; and
 
   - **(b)** send a copy to the social worker.
+
+## History
+
+- Section 56(3): amended, on 28 February 2019, by section 79 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

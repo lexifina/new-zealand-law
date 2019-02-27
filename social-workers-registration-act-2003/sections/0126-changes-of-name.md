@@ -1,3 +1,7 @@
 # Section 126: Changes of name
 
-If satisfied that a registered social worker has changed his or her name, or that it is wrongly entered in the Register, the Board must direct the Registrar to correct the entry in the Register relating to the social worker.
+*[repealed]*
+
+## History
+
+- Section 126: repealed, on 28 February 2019, by section 126 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

@@ -1,6 +1,6 @@
 # Section 55: Power to order medical examination
 
-- **(1)** If (whether or not as a result of a notice under section 51) the Board considers that a registered social worker may be unable to perform adequately the functions required to practise social work satisfactorily, it may give him or her written notice requiring him or her to submit himself or herself for examination by a medical practitioner chosen by the Board.
+- **(1)** If (whether or not as a result of a report under section 51) the Board considers that a social worker may be unable to satisfactorily perform the functions required to practise as a social worker, it may give him or her written notice requiring him or her to submit himself or herself for examination by a medical practitioner chosen by the Board.
 
 - **(2)** The Board must first consult the social worker as to who should undertake the examination, unless—
 
@@ -19,3 +19,9 @@
   - **(b)** be signed by the chairperson of the Board or the Registrar.
 
 - **(4)** The Board must pay for the examination.
+
+## History
+
+- Section 55(1): amended, on 28 February 2019, by section 78(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 55(1): amended, on 28 February 2019, by section 78(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 55(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

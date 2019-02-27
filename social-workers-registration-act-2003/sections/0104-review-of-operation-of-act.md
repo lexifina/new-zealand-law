@@ -8,12 +8,12 @@
 
     - **(ii)** the date of the last review carried out under this paragraph (in the case of every later review); and
 
-  - **(b)** consider—
-
-    - **(i)** the extent to which this Act, and the system of voluntary registration it provides for, are achieving the purposes stated in paragraphs (a) and (d) of section 3; and
-
-    - **(ii)** whether any amendments to this Act are necessary or desirable; and
+  - **(b)** consider whether any amendments to this Act are necessary or desirable; and
 
   - **(c)** report its findings to the Minister.
 
 - **(2)** Within 12 sitting days after receiving the report, the Minister must present a copy to the House of Representatives.
+
+## History
+
+- Section 104(1)﻿(b): replaced, on 28 February 2019, by section 115 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

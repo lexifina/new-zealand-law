@@ -1,10 +1,14 @@
 # Section 80: Special protection for certain witnesses
 
-- **(1)** This section applies to evidence to be given by a witness at a hearing by the Tribunal that—
+- **(1)** This section applies to evidence to be given at a hearing of the Tribunal by—
 
-  - **(a)** relates to or involves a sexual matter; or
+  - **(a)** a witness (including a complainant) aged under 18 years; or
 
-  - **(b)** in the Tribunal's opinion, relates to or involves some other matter that may require the witness to give intimate or distressing evidence.
+  - **(b)** any other witness (including a complainant) if the evidence—
+
+    - **(i)** relates to or involves a sexual matter; or
+
+    - **(ii)** in the Tribunal’s opinion, relates to or involves some other matter that may require the witness to give intimate or distressing evidence.
 
 - **(2)** Before a witness at a hearing by the Tribunal begins to give oral evidence to which this section applies, the presiding officer must—
 
@@ -12,7 +16,7 @@
 
   - **(b)** ask if the witness wishes to give the evidence in private.
 
-- **(3)** If the witness wishes to give the evidence in private, the presiding officer must—
+- **(3)** If the witness is aged under 18 years, or is a witness described in subsection (1)﻿(b) and wishes to give the evidence in private, the presiding officer must—
 
   - **(a)** ensure that only people referred to in subsection (4) are present in the room in which the hearing is being held; and
 
@@ -20,7 +24,7 @@
 
   - **(c)** tell the social worker that he or she has a right to request the presence of any person of his or her choice who agrees to be present.
 
-- **(4)** If the witness wishes to give the evidence in private, only the following people may be present in the room while the witness is giving the evidence:
+- **(4)** If the witness is aged under 18 years, or is a witness described in subsection (1)﻿(b) and wishes to give the evidence in private, only the following people may be present in the room while the witness is giving the evidence:
 
   - **(a)** a member or officer of the Tribunal:
 
@@ -44,10 +48,29 @@
 
 - **(5)** The witness may object to the presence of a person of the social worker's choice (or a particular person of the social worker's choice); and in that case a person of the social worker's choice (or the particular person) may not be present in the room while the witness is giving the evidence.
 
-- **(6)** If it thinks that the interests of the witness require it to do so, the Tribunal may make an order under section 79(2)﻿(b) forbidding publication of any report or account of any part of the evidence relating to acts—
+- **(6)** No person may publish—
 
-  - **(a)** that are alleged to have been performed on or in respect of the witness; or
+  - **(a)** any particulars likely to lead to the identification of a witness described in subsection (1); or
 
-  - **(b)** that the witness is alleged to have been compelled or induced to perform.
+  - **(b)** an account or a report of the evidence of the witness, including the whole or any part of any book, paper, document, or other thing produced at the hearing relating to that evidence.
 
-- **(7)** This section does not limit or affect section 79.
+- **(6A)** However, the Tribunal may make an order allowing publication of the matters described in subsection (6) if—
+
+  - **(a)** a complainant—
+
+    - **(i)** is aged 18 years or over (whether or not they were under 18 years when the matters that are the subject of their evidence occurred or when they gave evidence); and
+
+    - **(ii)** applies to the Tribunal for the order; and
+
+  - **(b)** the Tribunal is satisfied that the complainant understands the nature and effect of the application.
+
+- **(7)**
+
+## History
+
+- Section 80(1): replaced, on 28 February 2019, by section 106(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 80(3): amended, on 28 February 2019, by section 106(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 80(4): amended, on 28 February 2019, by section 106(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 80(6): replaced, on 28 February 2019, by section 106(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 80(6A): inserted, on 28 February 2019, by section 106(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 80(7): repealed, on 28 February 2019, by section 106(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

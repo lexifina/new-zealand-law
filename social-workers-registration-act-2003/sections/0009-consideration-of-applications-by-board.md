@@ -8,4 +8,9 @@ Promptly after receiving a valid application for registration from the Registrar
 
   - **(i)** whether he or she should be registered fully, provisionally, or temporarily; and
 
-  - **(ii)** whether he or she should be registered without restrictions or conditions, or subject to restrictions or conditions (or both).
+  - **(ii)** whether he or she should be registered without conditions, or subject to conditions.
+
+## History
+
+- Section 9(b)﻿(ii): amended, on 28 February 2019, by section 16(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 9(b)﻿(ii): amended, on 28 February 2019, by section 16(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

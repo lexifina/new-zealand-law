@@ -10,12 +10,17 @@
 
 - **(3)** This subsection applies to an applicant for a practising certificate if—
 
-  - **(a)** he or she is a registered social worker whose registration is suspended; or
+  - **(a)** he or she is a social worker whose registration is suspended; or
 
-  - **(b)** he or she has not completed a competence assessment within the previous 5 years; or
+  - **(b)**
 
   - **(c)** the Registrar—
 
     - **(i)** has previously notified the applicant that he or she refuses to issue a practising certificate to the applicant; and
 
     - **(ii)** has not later issued a practising certificate to the applicant.
+
+## History
+
+- Section 27(3)﻿(a): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 27(3)﻿(b): repealed, on 28 February 2019, by section 38 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

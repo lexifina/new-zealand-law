@@ -10,6 +10,8 @@
 
     - **(i)** the social work profession (including social workers employed by Government and non-Government organisations); and
 
+    - **(ia)** employers of social workers; and
+
     - **(ii)** advocates for consumers of services provided by social workers; and
 
     - **(iii)** social work educators; and
@@ -26,5 +28,6 @@
 
 - Schedule 1 clause 2(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 clause 2(2)﻿(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 2(2)﻿(b)﻿(ia): inserted, on 28 February 2019, by section 146(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Schedule 1 clause 2(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 clause 2(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

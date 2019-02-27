@@ -24,23 +24,27 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**particular condition**, in relation to a registered social worker, means a condition that is not a condition adopted under section 29 in respect of all practising certificates, or the practising certificates of all registered social workers of a description that includes the social worker
-
 **practising certificate**—
 
 - **(a)** means a practising certificate issued under section 28(1) or section 33(3)﻿(b); and
 
 - **(b)** includes an interim practising certificate issued under section 33(3)﻿(a) or section 37
 
+**prescribed qualification** means a qualification prescribed by the Board under section 5B
+
 **recognised New Zealand qualification** means a New Zealand educational qualification for the time being recognised by the Board as appropriate for social workers working in New Zealand
 
 **Register** means the register of social workers kept under section 121
 
-**registered social worker** means a person in respect of whom the information stated in section 123(1) is entered in the Register
-
 **Registrar** means the Registrar of the Register of Social Workers for the time being holding office under section 137(1)
 
 **registration** means the entry in the Register of the information stated in section 123(1) in respect of a person; and **re-registration** has a corresponding meaning
+
+**scope of practice**, in relation to the social work profession, means 1 or more social work services performed by the social work profession that are described as a scope of practice by the Board under section 5A
+
+**social work service** means a service provided for the purpose of assessing, supporting, improving, or protecting the well-being of individuals, families, groups, or communities
+
+**social worker** means a person who is registered under this Act as a social worker
 
 **transition day** means the day 6 months after the commencement of Parts 2 to 4
 
@@ -55,5 +59,17 @@ In this Act, unless the context otherwise requires,—
 - **(c)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
 > Section 4 *medical practitioner*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+
+> Section 4 *particular condition*: repealed, on 28 February 2019, by section 5(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Section 4 *prescribed qualification*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Section 4 *registered social worker*: repealed, on 28 February 2019, by section 5(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Section 4 *scope of practice*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Section 4 *social work service*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Section 4 *social worker*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 > Section 4 *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

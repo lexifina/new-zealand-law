@@ -16,12 +16,20 @@
 
     - **(i)** has at any time failed to maintain a reasonable standard of professional competence; or
 
-    - **(ii)** has not been practising social work as a profession at any time within the 3 years immediately before the date of the application; or
+    - **(ii)** has not been practising social work at any time within the 3 years immediately before the date of the application; or
 
     - **(iii)** is not a fit and proper person to practise social work.
 
 - **(2)** The Registrar may refer an application for a practising certificate to the Board if the applicant was first registered within the 3 years immediately before the date of the application.
 
+- **(2A)** The Registrar may refer any application for a practising certificate to the Board for it to decide whether the person is a fit and proper person to practise as a social worker, if the Registrar has reason to suspect that the applicant is not a fit and proper person to practise as a social worker.
+
 - **(3)** The Registrar may refuse to issue a practising certificate if satisfied that any information included in the application for it is false or misleading.
 
-- **(4)** The Registrar must refuse to issue a practising certificate if the applicant has not completed a competence assessment within the previous 5 years.
+- **(4)**
+
+## History
+
+- Section 30(1)﻿(b)﻿(ii): amended, on 28 February 2019, by section 42(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 30(2A): inserted, on 28 February 2019, by section 42(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 30(4): repealed, on 28 February 2019, by section 42(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

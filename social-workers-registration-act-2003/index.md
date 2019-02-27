@@ -11,9 +11,20 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
 
+### Part 1A: Scopes of practice for social work profession and prescribed qualifications
+
+> Part 1A: inserted, on 28 February 2019, by section 8 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+- [Section 5A: Board to determine scopes of practice for social work profession](sections/0005a-board-to-determine-scopes-of-practice-for-social-work-profession.md)
+- [Section 5B: Prescribed qualifications](sections/0005b-prescribed-qualifications.md)
+- [Section 5C: Provisions relating to sections 5A and 5B](sections/0005c-provisions-relating-to-sections-5a-and-5b.md)
+
 ### Part 2: Registration and practising certificates
+
+> Heading: inserted, on 28 February 2019, by section 32 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 
 *Entitlement to registration*
@@ -41,6 +52,9 @@
 
 - [Section 18: Registrar to register successful applicants](sections/0018-registrar-to-register-successful-applicants.md)
 - [Section 19: Registrar to notify unsuccessful applicants](sections/0019-registrar-to-notify-unsuccessful-applicants.md)
+
+*Certificates of registration*
+
 - [Section 20: Certificates of registration](sections/0020-certificates-of-registration.md)
 - [Section 21: Surrender of certificate of registration](sections/0021-surrender-of-certificate-of-registration.md)
 
@@ -68,10 +82,18 @@
 
 ### Part 3: Competence and fitness
 
+> Heading: replaced, on 28 February 2019, by section 68 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Heading: inserted, on 28 February 2019, by section 82 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Heading: inserted, on 28 February 2019, by section 87 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
 
 *Competence*
 
 - [Section 38: Competence to practise social work](sections/0038-competence-to-practise-social-work.md)
+- [Section 38A: Professional development for practising social workers](sections/0038a-professional-development-for-practising-social-workers.md)
+- [Section 38B: Mandatory requirement for employers to report to Board if social worker believed not to be competent](sections/0038b-mandatory-requirement-for-employers-to-report-to-board-if-social-worke.md)
 - [Section 39: Reviews of competence to practise social work](sections/0039-reviews-of-competence-to-practise-social-work.md)
 - [Section 40: Form of review](sections/0040-form-of-review.md)
 - [Section 41: Actions after review of competence](sections/0041-actions-after-review-of-competence.md)
@@ -80,58 +102,74 @@
 
 - [Section 42: Competence assessments](sections/0042-competence-assessments.md)
 - [Section 43: Copies of competence assessments to be available](sections/0043-copies-of-competence-assessments-to-be-available.md)
-- [Section 44: Registered social workers to complete assessments every 5 years](sections/0044-registered-social-workers-to-complete-assessments-every-5-years.md)
-- [Section 45: Actions if registered social worker fails assessment](sections/0045-actions-if-registered-social-worker-fails-assessment.md)
+- [Section 44: Registered social workers to complete assessments every 5 years](sections/0044-registered-social-workers-to-complete-assessments-every-5-years.md) *(repealed)*
+- [Section 45: Actions if social worker fails assessment](sections/0045-actions-if-social-worker-fails-assessment.md)
 - [Section 46: Confidentiality of information](sections/0046-confidentiality-of-information.md)
 
-*Fitness*
+*Fitness to practise and serious misconduct*
 
 - [Section 47: Fitness to practise social work](sections/0047-fitness-to-practise-social-work.md)
+- [Section 47A: Mandatory requirement for employers to report serious misconduct allegations to Board](sections/0047a-mandatory-requirement-for-employers-to-report-serious-misconduct-alleg.md)
 - [Section 48: Consideration of fitness to practise social work](sections/0048-consideration-of-fitness-to-practise-social-work.md)
-- [Section 49: Action if Board considers registered social worker not fit and proper](sections/0049-action-if-board-considers-registered-social-worker-not-fit-and-proper.md)
-- [Section 50: Board to ask Police for information, and consider convictions](sections/0050-board-to-ask-police-for-information-and-consider-convictions.md)
+- [Section 49: Action if Board considers social worker not fit and proper](sections/0049-action-if-board-considers-social-worker-not-fit-and-proper.md)
+- [Section 50: Board to ask for Police vet, and consider convictions and other information](sections/0050-board-to-ask-for-police-vet-and-consider-convictions-and-other-informa.md)
 
 *Conditions affecting ability to practise social work*
 
-- [Section 51: Notification of conditions affecting ability to practise social work](sections/0051-notification-of-conditions-affecting-ability-to-practise-social-work.md)
+- [Section 51: Reporting of conditions affecting ability to practise social work](sections/0051-reporting-of-conditions-affecting-ability-to-practise-social-work.md)
 - [Section 52: Power to seek medical advice](sections/0052-power-to-seek-medical-advice.md)
-- [Section 53: Notice to be put before chairperson](sections/0053-notice-to-be-put-before-chairperson.md)
-- [Section 54: Interim suspensions](sections/0054-interim-suspensions.md)
+- [Section 53: Report to be put before chairperson](sections/0053-report-to-be-put-before-chairperson.md)
+- [Section 54: Interim suspensions](sections/0054-interim-suspensions.md) *(repealed)*
 - [Section 55: Power to order medical examination](sections/0055-power-to-order-medical-examination.md)
 - [Section 56: Conduct and consequences of examination](sections/0056-conduct-and-consequences-of-examination.md)
-- [Section 57: Restrictions may be imposed because of condition](sections/0057-restrictions-may-be-imposed-because-of-condition.md)
-- [Section 58: Revocation of restrictions](sections/0058-revocation-of-restrictions.md)
+- [Section 57: Conditions may be imposed because of condition](sections/0057-conditions-may-be-imposed-because-of-condition.md)
+
+*Interim suspension of registration or practising certificate or both or imposition of conditions on registration or practising certificate or both while Board considers competence, fitness, or serious misconduct issue*
+
+- [Section 57A: Interim suspension of registration or practising certificate or both or imposition of conditions on registration or practising certificate or both](sections/0057a-interim-suspension-of-registration-or-practising-certificate-or-both-o.md)
+- [Section 57B: Notice of direction under section 57A to be given to social worker](sections/0057b-notice-of-direction-under-section-57a-to-be-given-to-social-worker.md)
+- [Section 58: Revocation of suspension or conditions](sections/0058-revocation-of-suspension-or-conditions.md)
+
+*Setting conditions on revocation of suspension of registration or practising certificate*
+
+- [Section 58A: Conditions on revocation of suspension of registration or practising certificate](sections/0058a-conditions-on-revocation-of-suspension-of-registration-or-practising-c.md)
 
 ### Part 4: Discipline
+
+> Heading: replaced, on 28 February 2019, by section 93 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 
 *Complaints*
 
-- [Section 59: Complaints against registered social workers](sections/0059-complaints-against-registered-social-workers.md)
-- [Section 60: Registrar to notify Tribunal of complaints](sections/0060-registrar-to-notify-tribunal-of-complaints.md)
+- [Section 59: Complaints against social workers](sections/0059-complaints-against-social-workers.md)
+- [Section 60: Registrar to notify Board of complaints](sections/0060-registrar-to-notify-board-of-complaints.md)
 - [Section 61: Registrar to notify Health and Disability Commissioner of certain complaints](sections/0061-registrar-to-notify-health-and-disability-commissioner-of-certain-comp.md)
-- [Section 62: Health and Disability Commissioner may notify Tribunal of complaints](sections/0062-health-and-disability-commissioner-may-notify-tribunal-of-complaints.md)
+- [Section 62: Health and Disability Commissioner may notify Board of complaints](sections/0062-health-and-disability-commissioner-may-notify-board-of-complaints.md)
 - [Section 63: Notification of convictions](sections/0063-notification-of-convictions.md)
 - [Section 64: Suspension of action while Health and Disability Commissioner investigates](sections/0064-suspension-of-action-while-health-and-disability-commissioner-investig.md)
-- [Section 65: Referral of complaints and notices of conviction to complaints assessment committee](sections/0065-referral-of-complaints-and-notices-of-conviction-to-complaints-assessm.md)
+- [Section 65: Referral of complaints to professional conduct committees](sections/0065-referral-of-complaints-to-professional-conduct-committees.md)
+- [Section 65A: Action to be taken by Board on receipt of notice of conviction](sections/0065a-action-to-be-taken-by-board-on-receipt-of-notice-of-conviction.md)
 
-*Complaints assessment committees*
+*Professional conduct committees*
 
-- [Section 66: Complaints assessment committees](sections/0066-complaints-assessment-committees.md)
+- [Section 66: Professional conduct committees](sections/0066-professional-conduct-committees.md)
 - [Section 67: Committees may regulate own procedure](sections/0067-committees-may-regulate-own-procedure.md)
 - [Section 68: Committees may appoint legal advisers](sections/0068-committees-may-appoint-legal-advisers.md)
+- [Section 68A: Power to call for information or things](sections/0068a-power-to-call-for-information-or-things.md)
+- [Section 68B: Compliance with production notice](sections/0068b-compliance-with-production-notice.md)
 - [Section 69: Information to be given to social worker and complainant](sections/0069-information-to-be-given-to-social-worker-and-complainant.md)
-- [Section 70: Social workers and complainants may request changes in membership of complaints assessment committee](sections/0070-social-workers-and-complainants-may-request-changes-in-membership-of-c.md)
-- [Section 71: Determination of complaint by complaints assessment committee](sections/0071-determination-of-complaint-by-complaints-assessment-committee.md)
-- [Section 72: Procedure after committee makes determination](sections/0072-procedure-after-committee-makes-determination.md)
-- [Section 73: Conciliation](sections/0073-conciliation.md)
-- [Section 74: Committee may recommend suspension of registration or imposition of conditions](sections/0074-committee-may-recommend-suspension-of-registration-or-imposition-of-co.md)
+- [Section 70: Social workers and complainants may request changes in membership of professional conduct committee](sections/0070-social-workers-and-complainants-may-request-changes-in-membership-of-p.md)
+- [Section 71: Determination of complaint or notice of conviction by professional conduct committee](sections/0071-determination-of-complaint-or-notice-of-conviction-by-professional-con.md)
+- [Section 72: Procedure after committee makes determination (other than to take no further action)](sections/0072-procedure-after-committee-makes-determination-other-than-to-take-no-fu.md)
+- [Section 72A: Board’s consideration of committee recommendation for resolving complaint](sections/0072a-boards-consideration-of-committee-recommendation-for-resolving-complai.md)
+- [Section 73: Conciliation and mediation](sections/0073-conciliation-and-mediation.md)
+- [Section 74: Committee may recommend suspension of registration or practising certificate or imposition of conditions](sections/0074-committee-may-recommend-suspension-of-registration-or-practising-certi.md)
 
 *Procedure and decisions of Tribunal*
 
 - [Section 75: Laying of charge before Tribunal](sections/0075-laying-of-charge-before-tribunal.md)
 - [Section 76: Notice of disciplinary proceedings to be given to social worker](sections/0076-notice-of-disciplinary-proceedings-to-be-given-to-social-worker.md)
-- [Section 77: Interim suspension of registration or imposition of restrictions on practice](sections/0077-interim-suspension-of-registration-or-imposition-of-restrictions-on-pr.md)
+- [Section 77: Interim suspension of registration or practising certificate or imposition of conditions on practice](sections/0077-interim-suspension-of-registration-or-practising-certificate-or-imposi.md)
 - [Section 78: Social worker may apply for revocation of direction](sections/0078-social-worker-may-apply-for-revocation-of-direction.md)
 - [Section 79: Hearings of Tribunal to be public](sections/0079-hearings-of-tribunal-to-be-public.md)
 - [Section 80: Special protection for certain witnesses](sections/0080-special-protection-for-certain-witnesses.md)
@@ -197,13 +235,13 @@
 - [Section 122: Register to be maintained in parts](sections/0122-register-to-be-maintained-in-parts.md)
 - [Section 123: Information to be registered](sections/0123-information-to-be-registered.md)
 - [Section 124: Certificates of registered information](sections/0124-certificates-of-registered-information.md)
-- [Section 125: Social workers to notify changes of address](sections/0125-social-workers-to-notify-changes-of-address.md)
-- [Section 126: Changes of name](sections/0126-changes-of-name.md)
+- [Section 125: Social workers to notify changes to personal information on Register](sections/0125-social-workers-to-notify-changes-to-personal-information-on-register.md)
+- [Section 126: Changes of name](sections/0126-changes-of-name.md) *(repealed)*
 - [Section 127: Social worker may ask for registration to be cancelled](sections/0127-social-worker-may-ask-for-registration-to-be-cancelled.md)
 - [Section 128: Entry to be cancelled on death of social worker](sections/0128-entry-to-be-cancelled-on-death-of-social-worker.md)
 - [Section 129: Revision of Register](sections/0129-revision-of-register.md)
 - [Section 130: Restoration of entries](sections/0130-restoration-of-entries.md)
-- [Section 131: Cancellation of registration of overseas qualified person for non-residence in New Zealand](sections/0131-cancellation-of-registration-of-overseas-qualified-person-for-non-resi.md)
+- [Section 131: Review of registration of overseas qualified person](sections/0131-review-of-registration-of-overseas-qualified-person.md)
 - [Section 132: Cancellation of registration on Board's direction](sections/0132-cancellation-of-registration-on-board-s-direction.md)
 - [Section 133: Removal of qualifications, or cancellation of registration, overseas](sections/0133-removal-of-qualifications-or-cancellation-of-registration-overseas.md)
 - [Section 134: Cancellation or suspension not to affect existing liabilities](sections/0134-cancellation-or-suspension-not-to-affect-existing-liabilities.md)
@@ -213,9 +251,9 @@
 *Registrar*
 
 - [Section 137: Board to appoint Registrar](sections/0137-board-to-appoint-registrar.md)
-- [Section 138: Registrar to carry out Board's decisions and comply with directions of Board and Tribunal](sections/0138-registrar-to-carry-out-board-s-decisions-and-comply-with-directions-of.md)
+- [Section 138: Registrar to comply with directions of Board](sections/0138-registrar-to-comply-with-directions-of-board.md)
 - [Section 139: Registrar may refuse to act if fine or costs outstanding, or fee not paid](sections/0139-registrar-may-refuse-to-act-if-fine-or-costs-outstanding-or-fee-not-pa.md)
-- [Section 140: Notice of restrictions or conditions imposed on registration or practising certificate](sections/0140-notice-of-restrictions-or-conditions-imposed-on-registration-or-practi.md)
+- [Section 140: Notice of conditions imposed on registration or practising certificate](sections/0140-notice-of-conditions-imposed-on-registration-or-practising-certificate.md)
 
 ### Part 8: Miscellaneous, transitional, and consequential provisions
 
@@ -224,12 +262,13 @@
 
 - [Section 141: Certificate of Registrar to be evidence](sections/0141-certificate-of-registrar-to-be-evidence.md)
 - [Section 142: Board may withhold information in certain circumstances](sections/0142-board-may-withhold-information-in-certain-circumstances.md)
-- [Section 143: Immunity of members and legal advisers of complaints assessment committees and other from civil liability to third parties](sections/0143-immunity-of-members-and-legal-advisers-of-complaints-assessment-commit.md)
+- [Section 143: Immunity of members and legal advisers of professional conduct committees and other from civil liability to third parties](sections/0143-immunity-of-members-and-legal-advisers-of-professional-conduct-committ.md)
 - [Section 144: Proceedings not invalid because of defect in appointment](sections/0144-proceedings-not-invalid-because-of-defect-in-appointment.md)
 - [Section 145: Notice and service of documents](sections/0145-notice-and-service-of-documents.md)
 - [Section 146: Publication of orders](sections/0146-publication-of-orders.md)
 - [Section 147: Regulations](sections/0147-regulations.md)
 - [Section 148: Offences](sections/0148-offences.md)
+- [Section 148A: Failure by employer to report to Board not offence](sections/0148a-failure-by-employer-to-report-to-board-not-offence.md)
 
 *Consequential amendments*
 
@@ -237,6 +276,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Provisions applying to Social Workers Registration Board](schedules/0001-provisions-applying-to-social-workers-registration-board/index.md)
 - [Schedule 2: Provisions applying to Social Workers Complaints and Disciplinary Tribunal](schedules/0002-provisions-applying-to-social-workers-complaints-and-disciplinary-trib/index.md)
 - [Schedule 3: Consequential amendments](schedules/0003-consequential-amendments.md)

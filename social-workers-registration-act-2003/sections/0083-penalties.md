@@ -4,13 +4,15 @@
 
   - **(a)** an order that—
 
-    - **(i)** the registration of the registered social worker concerned be cancelled, or suspended for a period of not more than 12 months; or
+    - **(i)** the registration of the social worker concerned be cancelled, or their registration or practising certificate be suspended for a period of not more than 3 years; or
 
-    - **(ii)** for a period of not more than 3 years, he or she may practise as a social worker only in accordance with stated restrictions (as to employment, supervision, or otherwise):
+    - **(ii)** for a period of not more than 3 years, he or she may practise as a social worker only in accordance with stated conditions (as to employment, supervision, or otherwise):
 
   - **(b)** an order that he or she is censured:
 
   - **(c)** an order that he or she pay a fine of not more than $10,000 to the Board:
+
+  - **(ca)** an order that they apologise to the complainant:
 
   - **(d)** an order that he or she undergo stated additional training, professional development, or both:
 
@@ -18,13 +20,13 @@
 
     - **(i)** any investigation made by the Health and Disability Commissioner under the Health and Disability Commissioner Act 1994 in relation to the subject matter of any charge concerned:
 
-    - **(ii)** any inquiry made by a complaints assessment committee in relation to the subject matter of any charge concerned:
+    - **(ii)** any inquiry made by a professional conduct committee in relation to the subject matter of any charge concerned:
 
-    - **(iii)** the prosecution of any charge concerned by the Director of Proceedings or complaints assessment committee:
+    - **(iii)** the prosecution of any charge concerned by the Director of Proceedings or professional conduct committee:
 
     - **(iv)** the hearing concerned.
 
-- **(2)** The Tribunal must not make an order that the social worker's registration be cancelled unless it finds him or her guilty of gross or severe professional misconduct.
+- **(2)** The Tribunal must not make an order cancelling a social worker’s registration unless it has first considered suspension or the imposition of conditions on the person’s registration or practising certificate.
 
 - **(3)** In dealing with a matter that constitutes an offence for which the social worker has been convicted by a court, the Tribunal must not impose a fine.
 
@@ -33,3 +35,14 @@
   - **(a)** whether to make an order that he or she pay a fine; or
 
   - **(b)** the amount of any fine.
+
+## History
+
+- Section 83(1)﻿(a)﻿(i): amended, on 28 February 2019, by section 109(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)﻿(a)﻿(i): amended, on 28 February 2019, by section 109(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)﻿(a)﻿(i): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)﻿(a)﻿(ii): amended, on 28 February 2019, by section 109(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)﻿(ca): inserted, on 28 February 2019, by section 109(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)﻿(e)﻿(ii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)﻿(e)﻿(iii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(2): replaced, on 28 February 2019, by section 109(5) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

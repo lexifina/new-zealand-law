@@ -8,15 +8,17 @@
 
   - **(c)** to maintain the Register:
 
-  - **(d)** if it thinks fit, to adopt conditions subject to which all practising certificates, or the practising certificates of all registered social workers of a particular description, must be issued:
+  - **(d)** if it thinks fit, to adopt conditions subject to which all practising certificates, or the practising certificates of all social workers of a particular description, must be issued:
 
   - **(e)** to consider applications for practising certificates referred to it by the Registrar:
 
-  - **(f)** to recognise New Zealand educational qualifications for the purposes of this Act:
+  - **(f)** to recognise or prescribe New Zealand educational qualifications for the purposes of this Act:
 
   - **(g)** to review the competence of social workers:
 
-  - **(h)** to establish and maintain a code of conduct for registered social workers:
+  - **(ga)** to review social workers’ fitness to practise:
+
+  - **(h)** to establish and maintain a code of conduct for social workers:
 
   - **(i)** in consultation with providers of social work education and training in New Zealand and bodies that set standards for social work education and training in New Zealand, to promote and set standards for such education and training for the purposes of this Act:
 
@@ -30,17 +32,19 @@
 
   - **(l)** to advise, and make recommendations to, the Minister in respect of matters relating to the regulation of the social work profession:
 
-  - **(m)** to appoint the members of the Tribunal:
+  - **(m)**
 
-  - **(n)** to promote and encourage high standards of practice and professional conduct among registered social workers and the employers of social workers:
+  - **(n)** to promote and encourage high standards of practice and professional conduct among social workers and the employers of social workers:
 
-  - **(o)** to consider the cases of registered social workers who may be unable to perform adequately the functions required to practise social work satisfactorily:
+  - **(o)** to consider the cases of social workers who may be unable to satisfactorily perform the functions required to practise as a social worker:
+
+  - **(oa)** to set criteria for reporting serious misconduct or issues of competence or fitness to practise:
 
   - **(p)** subject to this Act, to disclose to the employers or prospective employers of social workers information it has obtained under this Act relating to people who are or have been—
 
     - **(i)** applicants for registration; or
 
-    - **(ii)** registered social workers:
+    - **(ii)** social workers:
 
   - **(q)** to provide administrative and related services for the Tribunal:
 
@@ -49,3 +53,16 @@
 - **(2)** Subsection (1)﻿(h) does not limit or affect the functions or powers of any department of State.
 
 - **(3)** Subsection (1)﻿(p) does not apply to information required by this Act to be kept confidential.
+
+## History
+
+- Section 99(1)﻿(d): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(f): amended, on 28 February 2019, by section 112(1)) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(ga): inserted, on 28 February 2019, by section 112(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(h): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(m): repealed, on 28 February 2019, by section 112(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(n): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(o): amended, on 28 February 2019, by section 112(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(o): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(oa): inserted, on 28 February 2019, by section 112(5) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(p)﻿(ii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

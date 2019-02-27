@@ -1,19 +1,25 @@
 # Section 38: Competence to practise social work
 
-- **(1)** At any time, the Board must find a person's competence to practise social work satisfactory for the purposes of this Act if, and only if,—
+- **(1)** At any time, the Board must find a person's competence to practise as a social worker is satisfactory for the purposes of this Act if—
 
-  - **(a)** either—
-
-    - **(i)** he or she has completed a competence assessment expressly required by the Board for the purpose of determining whether his or her competence to practise social work is satisfactory for the purposes of this Act; or
-
-    - **(ii)** if the Board does not expressly require him or her to complete a competence assessment for the purpose of determining whether his or her competence to practise social work is satisfactory for the purposes of this Act, he or she has completed a competence assessment within the previous 5 years; and
+  - **(a)** they have completed a competence assessment required by the Board for the purpose of determining whether their competence to practise as a social worker is satisfactory for the purposes of this Act; and
 
   - **(b)** in the Board's opinion, reached in the light of the outcome of the assessment, he or she—
 
     - **(i)** has the skill and knowledge required to practise social work in accordance with his or her registration (or proposed registration); and
 
-    - **(ii)** meets the professional standards reasonably to be expected of a registered social worker.
+    - **(ii)** meets the professional standards reasonably to be expected of a social worker.
 
 - **(2)** The Board may direct the Registrar to arrange for the applicants for registration to complete competence assessments for the purposes of subsection (1)﻿(a).
 
+- **(2A)** In the case of an applicant to whom section 6 applies, the Board can give a direction under subsection (2) only if section 6(2) applies.
+
 - **(3)** Subsection (1) does not prevent the Board, when reviewing under section 39 a person's competence to practise social work, from concluding, without the person's having completed a competence assessment, that it has no reason to believe that his or her competence may be unsatisfactory.
+
+## History
+
+- Section 38(1): amended, on 28 February 2019, by section 57(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 38(1): amended, on 28 February 2019, by section 57(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 38(1)﻿(a): replaced, on 28 February 2019, by section 57(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 38(1)﻿(b)﻿(ii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 38(2A): inserted, on 28 February 2019, by section 57(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

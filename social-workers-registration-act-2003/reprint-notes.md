@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Workers Registration Legislation Act 2019 (2019 No 3):
+Part 1
+
 Burial and Cremation Amendment Act 2016 (2016 No 74): section 11
 
 District Court Act 2016 (2016 No 49): section 261

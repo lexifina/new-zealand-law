@@ -2,7 +2,7 @@
 
 - **(1)** Subsections (2) and (3) apply if the Board decides that it should consider whether to direct the Registrar to—
 
-  - **(a)** issue a practising certificate subject to particular conditions; or
+  - **(a)** issue a practising certificate subject to conditions; or
 
   - **(b)** refuse to issue a practising certificate.
 
@@ -12,14 +12,20 @@
 
   - **(a)** written notice that—
 
-    - **(i)** the Board is considering whether to direct the Registrar to issue a practising certificate subject to particular conditions, or to direct the Registrar to refuse to issue a practising certificate; and
+    - **(i)** the Board is considering whether to direct the Registrar to issue a practising certificate subject to conditions, or to direct the Registrar to refuse to issue a practising certificate; and
 
     - **(ii)** the applicant has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 
-  - **(b)** a copy of any information on which the Board is relying.
+  - **(b)** a copy of any written information and a written summary of any other information on which the Board is relying.
 
 - **(4)** The notice must also state the substance of the grounds on which the Board is considering whether to act.
 
 - **(5)** A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
 - **(6)** The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (5).
+
+## History
+
+- Section 32(1)﻿(a): amended, on 28 February 2019, by section 45(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 32(3)﻿(a)﻿(i): amended, on 28 February 2019, by section 45(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 32(3)﻿(b): amended, on 28 February 2019, by section 45(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

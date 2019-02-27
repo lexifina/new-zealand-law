@@ -1,6 +1,6 @@
 # Section 82: Grounds on which Tribunal may make order
 
-- **(1)** The Tribunal may make an order under section 83 in respect of a registered social worker if, after conducting a hearing on a charge laid against the social worker, it is satisfied that the social worker—
+- **(1)** The Tribunal may make an order under section 83 in respect of a social worker if, after conducting a hearing on a charge laid against the social worker, it is satisfied that the social worker—
 
   - **(a)** has been guilty of professional misconduct; or
 
@@ -16,18 +16,34 @@
 
     - **(ii)** was committed in circumstances that reflect adversely on the social worker's fitness to practise as a social worker; or
 
-  - **(d)** has failed to comply with restrictions on his or her registration, or restrictions stated under section 77(1)﻿(b).
+  - **(d)** has failed to comply with conditions on his or her registration, or conditions stated under section 77(1)﻿(b).
 
-- **(2)** A registered social worker is guilty of professional misconduct if he or she—
+- **(2)** A social worker is guilty of professional misconduct if he or she—
 
   - **(a)** breaches the code of conduct; or
 
-  - **(b)** while employed or engaged as a social worker, claims or holds himself or herself out to be registered while not holding a current practising certificate.
+  - **(b)** while practising as a social worker, claims or holds himself or herself out to be registered while not holding a current practising certificate; or
 
-- **(3)** The Tribunal must not make an order under section 83 in respect of an offence for which a registered social worker was convicted if, when the Board decided he or she should be registered, it was—
+  - **(c)** fails to report to the Board as required by section 51(1A); or
+
+  - **(d)** commits an act or omission that, in the opinion of the Tribunal, has brought or is likely to bring discredit to the social work profession.
+
+- **(3)** The Tribunal must not make an order under section 83 in respect of an offence for which a social worker was convicted if, when the Board decided he or she should be registered, it was—
 
   - **(a)** aware of the conviction; and
 
   - **(b)** adequately informed of the circumstances of the offence.
 
-- **(4)** A registered social worker is not guilty of a disciplinary offence just because he or she has practised honestly and in good faith a theory of social work that is not in conflict with the code of conduct.
+- **(4)** A social worker is not guilty of a disciplinary offence just because he or she has practised honestly and in good faith a theory of social work that is not in conflict with the code of conduct.
+
+## History
+
+- Section 82(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(1)﻿(d): amended, on 28 February 2019, by section 107(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(2): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(2)﻿(b): amended, on 28 February 2019, by section 107(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(2)﻿(b): amended, on 28 February 2019, by section 107(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(2)﻿(c): inserted, on 28 February 2019, by section 107(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(2)﻿(d): inserted, on 28 February 2019, by section 107(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(3): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(4): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

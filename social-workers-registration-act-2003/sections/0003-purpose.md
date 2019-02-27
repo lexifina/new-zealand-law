@@ -12,7 +12,7 @@ The purpose of this Act is—
 
   - **(i)** establish a board to register social workers, and provide for its powers; and
 
-  - **(ii)** establish a tribunal to consider complaints about registered social workers; and
+  - **(ii)** establish a tribunal to consider complaints about social workers; and
 
 - **(c)** to provide for the Board to promote the benefits of registration of social workers—
 
@@ -21,3 +21,7 @@ The purpose of this Act is—
   - **(ii)** among people practising social work; and
 
 - **(d)** to enhance the professionalism of social workers.
+
+## History
+
+- Section 3(b)﻿(ii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
