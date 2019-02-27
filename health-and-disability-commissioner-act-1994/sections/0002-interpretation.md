@@ -70,9 +70,9 @@
 
     - **(ii)** a person who was conditionally or unconditionally registered, or has held a certificate of registration, under a former health registration enactment; and
 
-    - **(iii)** a person who is receiving training or gaining experience under the supervision of a health practitioner
+    - **(iii)** a person who is receiving training or gaining experience under the supervision of a health practitioner; and
 
-    - **(iii)** a registered social worker within the meaning of the Social Workers Registration Act 2003
+    - **(iv)** a social worker within the meaning of the Social Workers Registration Act 2003
 
   **health services**—
 
@@ -145,7 +145,7 @@
 - Section 2(1) *health care institution*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *health care institution* paragraph (c): replaced, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 2(1) *health practitioner*: inserted, on 18 September 2004, by section 3(4) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
-- Section 2(1) *health practitioner* second paragraph (b)﻿(iii): added, on 1 October 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *health practitioner* paragraph (b): replaced, on 28 February 2019, by section 148(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 2(1) *health professional body*: repealed, on 18 September 2004, by section 3(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) *health registration enactment*: repealed, on 18 September 2004, by section 3(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) *health treatment*: inserted, on 1 November 2008, by section 90(2) of the Human Tissue Act 2008 (2008 No 28).

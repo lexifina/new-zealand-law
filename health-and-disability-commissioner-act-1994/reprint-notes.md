@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Workers Registration Legislation Act 2019 (2019 No 3): section 148
+
 Intelligence and Security Act 2017 (2017 No 10): section 335
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
