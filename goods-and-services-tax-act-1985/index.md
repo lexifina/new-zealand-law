@@ -190,6 +190,7 @@
 - [Section 78E: Alteration of agreed price in relation to supply mistakenly believed to be of a going concern](sections/0078e-alteration-of-agreed-price-in-relation-to-supply-mistakenly-believed-t.md)
 - [Section 78F: Liability in relation to supplies of land](sections/0078f-liability-in-relation-to-supplies-of-land.md)
 - [Section 78G: Railways vesting: zero-rating and timing of tax calculations and documents](sections/0078g-railways-vesting-zero-rating-and-timing-of-tax-calculations-and-docume.md)
+- [Section 78H: Land in Waitara vested in Te Kōwhatu Tū Moana to be zero-rated](sections/0078h-land-in-waitara-vested-in-te-kowhatu-tu-moana-to-be-zero-rated.md)
 - [Section 79: Disclosure of information](sections/0079-disclosure-of-information.md)
 - [Section 80: Power to extend time for doing anything under Act](sections/0080-power-to-extend-time-for-doing-anything-under-act.md) *(repealed)*
 - [Section 81: Regulations](sections/0081-regulations.md) *(repealed)*
