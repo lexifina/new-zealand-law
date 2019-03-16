@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Authorising the reclamation and disposal of certain land in Thames Borough](sections/0002-authorising-the-reclamation-and-disposal-of-certain-land-in-thames-bor.md)
-- [Section 3: Exchange of certain land subject to the Waitara Harbour Act 1940 for certain recreation reserve and stopped street](sections/0003-exchange-of-certain-land-subject-to-the-waitara-harbour-act-1940-for-c.md)
+- [Section 3: Exchange of certain land subject to the Waitara Harbour Act 1940 for certain recreation reserve and stopped street](sections/0003-exchange-of-certain-land-subject-to-the-waitara-harbour-act-1940-for-c.md) *(repealed)*
 - [Section 4: Reservation of part of a closed cemetery near Whangarei City for municipal purposes](sections/0004-reservation-of-part-of-a-closed-cemetery-near-whangarei-city-for-munic.md)
 - [Section 5: Providing for the granting to the Wellington Racing Club Incorporated of part of certain land set aside for the Wallaceville Animal Research Station](sections/0005-providing-for-the-granting-to-the-wellington-racing-club-incorporated.md)
 - [Section 6: Vesting land belonging to the trustees of the Oxford Mechanics Institute in the Corporation of the County of Oxford](sections/0006-vesting-land-belonging-to-the-trustees-of-the-oxford-mechanics-institu.md)
