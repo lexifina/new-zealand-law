@@ -51,7 +51,7 @@
 
 *Harbour Board*
 
-- [Section 36: Section 7 of Waitara Harbour Act 1940 repealed](sections/0036-section-7-of-waitara-harbour-act-1940-repealed.md)
+- [Section 36: Section 7 of Waitara Harbour Act 1940 repealed](sections/0036-section-7-of-waitara-harbour-act-1940-repealed.md) *(repealed)*
 
 *Electric Power Board*
 
