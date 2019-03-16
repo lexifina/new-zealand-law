@@ -20,7 +20,7 @@
 
   **reorganisation** means the changes provided for the governance arrangements of Te Atiawa in subpart 1
 
-  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007
+  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007
 
   **tax charity** has the meaning given in section YA 1 of the Income Tax Act 2007
 

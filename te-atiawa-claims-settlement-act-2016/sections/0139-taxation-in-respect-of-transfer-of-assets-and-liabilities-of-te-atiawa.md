@@ -26,7 +26,7 @@
 
   where—
 
-  - **(x)** is the total amounts derived by the trustees of Te Atiawa (Taranaki) Settlements Trust that, but for the application of sections CW 41 and CW 42 of the Income Tax Act 2007, would have been taxable income derived by those trustees before the commencement of this Act
+  - **(x)** is the total amounts derived by the trustees of Te Atiawa (Taranaki) Settlements Trust that, but for the application of sections CW 41 and CW 42 of the Income Tax Act 2007, would have been taxable income derived by those trustees before the commencement of this Act
 
   - **(y)** is the total of the amounts described in variable x that have been distributed before the commencement of this Act.
 

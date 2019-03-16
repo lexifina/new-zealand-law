@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): section 64(f)
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347

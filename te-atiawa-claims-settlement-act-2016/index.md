@@ -237,7 +237,9 @@
 
 #### Subpart 3: Waitara endowment land
 
-- [Section 117: Waitara endowment land](sections/0117-waitara-endowment-land.md)
+> Subpart 3: repealed, on 17 March 2019, by section 64(f) of the New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)).
+
+- [Section 117: Waitara endowment land](sections/0117-waitara-endowment-land.md) *(repealed)*
 
 ### Part 4: Governance reorganisation and taxation provisions
 
