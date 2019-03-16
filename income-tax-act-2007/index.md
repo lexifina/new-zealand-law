@@ -937,6 +937,7 @@
 - [Section CZ 32: Treatment of certain petroleum storage facilities](sections/cz-0032-treatment-of-certain-petroleum-storage-facilities.md)
 - [Section CZ 33: Transitional exception for accommodation provided to ministers of religion](sections/cz-0033-transitional-exception-for-accommodation-provided-to-ministers-of-reli.md)
 - [Section CZ 34: Income arising from tax accounting provision for aircraft engine overhauls](sections/cz-0034-income-arising-from-tax-accounting-provision-for-aircraft-engine-overh.md)
+- [Section CZ 35: Amounts derived by Te Kōwhatu Tū Moana](sections/cz-0035-amounts-derived-by-te-kowhatu-tu-moana.md)
 
 ### Part D: Deductions
 
