@@ -78,7 +78,7 @@
 
   - **(c)** **voting interest** has the meaning set out in paragraph (a) of the definition of *voting interest* in section YA 1 of the Income Tax Act 2007.
 
-- **(4)** For the purpose of subsection (1)﻿(a) and (1)﻿(b), if a person (person A) and another person (person B) are **associated persons** under any of subsection (1)﻿(c) to (1)﻿(i), person A is treated as holding anything held by person B.
+- **(4)** For the purpose of subsection (1)﻿(a) and (1)﻿(b), if a person (person A) and another person (person B) are **associated persons** under any of subsection (1)﻿(bb) to (1)﻿(i), person A is treated as holding anything held by person B.
 
 - **(5)**
 
@@ -110,6 +110,7 @@
 - Section 2A(3)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2A(3)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2A(3)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(4): amended, on 18 March 2019, by section 296 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 2A(5): repealed, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(6): amended, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(6)﻿(b): substituted, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).

@@ -298,7 +298,9 @@
 
   **provisional tax** means provisional tax as defined in section YA 1 of the Income Tax Act 2007
 
-  **public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, and the Office of the Clerk of the House of Representatives; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
+  **public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, the Office of the Clerk of the House of Representatives, public purpose Crown-controlled companies, and the New Zealand Lottery Grants Board; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
+
+  **public purpose Crown-controlled company** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Railways assets and liabilities, Railways assets**, and **Railways liabilities** have the same meaning as in section EZ 68 of the Income Tax Act 2007
 
@@ -511,8 +513,10 @@
 - Section 2(1) *prize competition*: inserted, on 17 July 2013, by section 120(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *provisional tax*: inserted, on 1 October 2007, by section 283(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *provisional tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *public authority*: amended, on 18 March 2019, by section 295(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 2(1) *public authority*: amended (with effect in relation to the Parliamentary Service on 1 October 1986 and in relation to the Office of the Clerk of the House of Representatives on 1 August 1988), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *public authority*: amended, on 10 April 1995, by section 2(2)﻿(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) *public purpose Crown-controlled company*: inserted, on 18 March 2019, by section 295(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 2(1) *Railways assets and liabilities, Railways assets*, and *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *Railways vesting*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *refiner of fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

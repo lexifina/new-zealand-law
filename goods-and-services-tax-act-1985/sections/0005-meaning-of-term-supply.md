@@ -205,7 +205,9 @@
 
   - **(d)** the supply of the contract of insurance is a supply of remote services that is zero-rated under section 11A(1)﻿(x).
 
-- **(13A)** For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of a Crown Bank Account under section 41 of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred for the principal purpose of making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
+- **(13AA)** If a registered person claims a deduction in accordance with section 20(3) and (3K) for supplies of goods and services used in the course or furtherance of an activity that is not a taxable activity, and does not make an election under section 20(3KB) in relation to the activity before receiving a payment under a contract of insurance in the course or furtherance of the activity, subsection (13) applies to the payment as if the activity were a taxable activity of the registered person.
+
+- **(13A)** For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of a Crown Bank Account under section 41 of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred with the intention of using the supply for making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
 
 - **(13B)** For the purposes of this Act, where—
 
@@ -252,6 +254,8 @@
 - **(23)** If section 11(1)﻿(mb) is treated as applying to a supply of goods and, after the date on which the relevant transaction is settled, it is found that the provision does not apply, the recipient of the supply is treated as if they were a supplier making, on the date of settlement, a supply of those goods that is chargeable with tax under section 8(1).
 
 - **(24)** If a supply that wholly or partly consists of land is made, and the supply includes the provision of services, the supply of the services is treated as a supply of goods for the purposes of section 11(1)﻿(mb).
+
+- **(24B)** If a registered person claims a deduction in accordance with section 20(3) and (3K) for supplies of goods and services used in the course or furtherance of an activity that is not a taxable activity, and does not make an election under section 20(3KB) in relation to the activity before making a supply of goods and services used in the course or furtherance of the activity, the supply is a taxable supply.
 
 - **(25)** For the purposes of this Act, an amount charged for the late payment of an account is treated as being consideration for a supply of services in the course or furtherance of a taxable activity, whether the amount is described as a fee, penalty, or other charge.
   But this subsection does not apply to the extent to which the amount is penalty or default interest, or a charge in the nature of penalty or default interest, that is imposed under—
@@ -355,6 +359,8 @@
 - Section 5(13) proviso paragraph (c): inserted (with effect on 1 January 2005), on 2 November 2012, by section 209(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(13) proviso paragraph (c): amended, on 1 October 2016, by section 53(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(13) proviso paragraph (d): inserted, on 1 October 2016, by section 53(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 5(13AA): inserted (with effect on 15 May 2018), on 18 March 2019, by section 297(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 5(13A): amended (with effect on 1 April 2011), on 18 March 2019, by section 297(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5(13A): substituted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 5(13A): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 5(13B): inserted, on 2 September 1996 (applying to supplies made on or after 1 October 1986), by section 52(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
@@ -371,6 +377,7 @@
 - Section 5(22): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(23): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 5(24B): inserted (with effect on 15 May 2018), on 18 March 2019, by section 297(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5(25): inserted (with effect on 1 April 2003), on 2 November 2012, by section 209(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(26): inserted (with effect on 1 April 2003), on 2 November 2012, by section 209(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(27): inserted, on 1 October 2016, by section 53(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

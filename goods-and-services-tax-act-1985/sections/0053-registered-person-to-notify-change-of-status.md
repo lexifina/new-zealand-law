@@ -2,7 +2,7 @@
 
 - **(1)** Subject to this Act, every registered person shall within 21 days notify the Commissioner of—
 
-  - **(a)** any change in the name, address, constitution, or nature of the principal taxable activity or activities of that registered person:
+  - **(a)** any change in the name, address, or nature of the principal taxable activity or activities of that registered person:
 
   - **(b)** any change of address from which, or the name in which, any taxable activity is carried on by that registered person:
 
@@ -25,6 +25,7 @@
 ## History
 
 - Section 53(1): amended, on 2 June 2016, by section 194(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 53(1)﻿(a): amended, on 18 March 2019, by section 304 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 53(1)﻿(c): substituted (with effect on 17 March 1988), on 24 March 1988, by section 2(4) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 53(1)﻿(c): amended (with effect on 1 October 2007), on 17 July 2013, by section 139 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 53(1)﻿(c): amended, on 1 October 2007, by section 294 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

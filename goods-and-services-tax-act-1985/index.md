@@ -205,3 +205,4 @@
 - [Section 85B: Certain contracts entered into before 1 October 2016](sections/0085b-certain-contracts-entered-into-before-1-october-2016.md)
 - [Section 86: Alternative method of accounting for transitional supplies](sections/0086-alternative-method-of-accounting-for-transitional-supplies.md)
 - [Section 87: Change of accounting basis: transitional provision for certain local authorities](sections/0087-change-of-accounting-basis-transitional-provision-for-certain-local-au.md)
+- [Section 88: Valuation: non-profit body making certain supplies, deregistering, or acquiring certain assets of non-profit body](sections/0088-valuation-non-profit-body-making-certain-supplies-deregistering-or-acq.md)

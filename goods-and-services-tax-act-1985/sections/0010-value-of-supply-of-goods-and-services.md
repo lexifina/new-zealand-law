@@ -32,9 +32,9 @@
 
   - **(c)** the supply is not a fringe benefit that the supplier has, or is deemed to have, provided or granted under the FBT rules of the Income Tax Act 2007 to the recipient, being a person employed under a contract of service by the supplier.
 
-- **(3A)** Subsection (3) does not apply to a supply if—
+- **(3A)** Subsection (3) does not apply to a supply to the extent—
 
-  - **(a)** the recipient acquired the supply for the principal purpose of making taxable supplies; and
+  - **(a)**
 
   - **(b)** the recipient is entitled to make a deduction under section 20(3) in respect of the supply, or would be entitled to make such a deduction if—
 
@@ -62,13 +62,13 @@
 
     - **(ii)** the supplier and the recipient are associated persons.
 
-- **(3C)** Subsection (3) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand if—
+- **(3C)** Subsection (3) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand, or that is a supply of remote services for which the recipient is required to account for output tax under section 20(3JC), if—
 
   - **(a)** the amount of the consideration for the supply is a deduction under the Income Tax Act 2007 for the recipient of the supply; or
 
   - **(b)** the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2007 for the recipient of the supply if the recipient had given any consideration for the supply.
 
-- **(3D)** Subsection (3) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand if—
+- **(3D)** Subsection (3) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand, or that is a supply of remote services for which the recipient is required to account for output tax under section 20(3JC), if—
 
   - **(a)** the recipient of the supply is a branch or division that is treated by section 56B as being a separate person; and
 
@@ -213,12 +213,16 @@
 - Section 10(3)﻿(b): substituted, on 3 April 2006, by section 287(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(3)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3A): substituted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3A): amended, on 18 March 2019, by section 299(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 10(3A)﻿(a): repealed (with effect on 1 April 2011), on 18 March 2019, by section 299(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 10(3AB): inserted, on 3 April 2006 (applying for supplies made on or after 1 October 1986), by section 287(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(3B): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 10(3C): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3C): amended (with effect on 1 October 2016), on 18 March 2019, by section 299(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 10(3C)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3C)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3D): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3D): amended (with effect on 1 October 2016), on 18 March 2019, by section 299(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 10(3D)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3D)﻿(b)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3E): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

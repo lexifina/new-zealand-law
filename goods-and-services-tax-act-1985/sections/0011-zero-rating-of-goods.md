@@ -184,7 +184,7 @@
 
     - **(iii)** the supplies of the interest in land under the lease agreements meet the requirements set out in subsection (1)﻿(mb):
 
-  - **(d)** a registered person who is a non-profit body that is resident in New Zealand and acquires goods is treated, to the extent to which the person acquires the goods with an intention of using them other than for making exempt supplies, as acquiring the goods with the intention of using them for making taxable supplies.
+  - **(d)** a registered person who is a non-profit body that is resident in New Zealand and acquires goods is treated, to the extent to which the person acquires the goods with an intention of using them other than for making exempt supplies, as acquiring the goods with the intention of using them in the course or furtherance of the taxable activity of the registered person, except if the registered person uses the goods solely in the course or furtherance of an activity for which the registered person makes an election under section 20(3KB).
 
 - **(9)** For the purpose of this section—
 
@@ -262,6 +262,7 @@
 - Section 11(8D)﻿(b): replaced (with effect on 1 April 2011), on 30 March 2017, by section 352(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(8D)﻿(c)﻿(iii): amended, on 30 March 2017, by section 352(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(8D)﻿(d): inserted, on 30 March 2017, by section 352(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11(8D)﻿(d): amended, on 18 March 2019, by section 300 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 11(9) *consumable stores*: inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(9) *consumable stores* paragraph (a): amended (with effect on 24 October 2001), on 19 December 2007, by section 273(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(9) *foreign-going ship*: substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

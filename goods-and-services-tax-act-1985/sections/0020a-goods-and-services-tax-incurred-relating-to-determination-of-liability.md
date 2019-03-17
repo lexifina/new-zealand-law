@@ -42,7 +42,7 @@
 
   - **(d)** any objection or challenge or appeal which, in the opinion of the Commissioner, is of an inconsequential or frivolous nature.
 
-- **(4)** Any amount received by the registered person at any time, whether by way of reimbursement, award of the court, recovery, or otherwise howsoever in respect of goods and services deemed under this section to be acquired by the registered person for the principal purpose of making taxable supplies, shall be deemed to be supplied by that registered person in the course of a taxable activity in the taxable period in which it is received.
+- **(4)** Any amount received by the registered person at any time, whether by way of reimbursement, award of the court, recovery, or otherwise howsoever in respect of goods and services deemed under this section to be acquired by the registered person with the intention of using the supply for making taxable supplies, shall be deemed to be supplied by that registered person in the course of a taxable activity in the taxable period in which it is received.
 
 ## History
 
@@ -66,3 +66,4 @@
 - Section 20A(3)﻿(c): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 20A(3)﻿(ca): inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 3(2) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 20A(3)﻿(d): amended, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 3(3) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 20A(4): amended (with effect on 1 April 2011), on 18 March 2019, by section 302 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
