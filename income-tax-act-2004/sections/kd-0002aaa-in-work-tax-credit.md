@@ -56,7 +56,7 @@
 
     - **(i)** described in paragraph (b)﻿(v), (viii), (ix), (xi), (xii), (xiii), (xiv), and (xv) of the definition of *salary or wages*:
 
-    - **(ii)** a withholding payment of the kind specified in Part E of the Schedule of the Income Tax (Withholding Payments) Regulations 1979:
+    - **(ii)** a withholding payment of the kind specified in Part Eof the Schedule of the Income Tax (Withholding Payments) Regulations 1979:
 
     - **(iii)** paid as a result of an incapacity, suffered before 1 January 2006, due to personal injury by accident within the meaning of section 26 of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
 

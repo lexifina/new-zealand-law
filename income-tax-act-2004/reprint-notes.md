@@ -1,16 +1,18 @@
 # Income Tax Act 2004: reprint notes
 
-### Eprint notes
+### Reprint notes
 
 ### 1: General
 
-This is an eprint of the Income Tax Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is an reprint of the Income Tax Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2: About this eprint
+### 2: About this reprint
 
-This eprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
+This reprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
 
-### 3: Amendments incorporated in this eprint
+### 3: Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): sections 360–364
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 385–394 (as amended by section 415(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
 
@@ -65,3 +67,5 @@ Part 1
 Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
 Charities Act 2005 (2005 No 39): sections 65–68
+
+Income Tax Amendment Act 2005

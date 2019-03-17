@@ -36,7 +36,7 @@
 
   - **(c)** shares in a company or interests in a partnership deemed to be held by a person by reason of the application of paragraph (a) are, for the purposes of applying paragraph (a) or (b), treated as being held directly by that person, but shares or interests deemed to be held by a person by reason of the application of paragraph (b) are not treated as being held by that person for the purpose of again applying paragraph (b) in order to make another person the deemed holder of those shares or interests.
 
-- **(3)** In sections CX 6(1)﻿(b), CX 6B, DB 10, DS 4, DT 2, EC 10(4)﻿(b), EE 33 to EE 36, EE 50, EE 51, EW 45, EW 50, EZ 11, EZ 38, and FC 13, subpart FG, sections FH 1(2), GC 14B, GD 13, HK 11, HL 6, HL 9, KC 6, KH 2, and LC 1, subpart LF, and section NH 7, the definitions in section OB 1 of *returning share transfer* and *share-lending arrangement*, and sectionsOE 7, and OE 8, and in the international tax rules, associated persons or persons associated with each other are—
+- **(3)** In sections CX 6(1)﻿(b), CX 6B, DB 10, DS 4, DT 2, EC 10(4)﻿(b), EE 33 to EE 36, EE 50, EE 51, EW 45, EW 50, EZ 11, EZ 38, and FC 13, subpart FG, sections FH 1(2), GC 14B, GD 13, HK 11, HL 6, HL 9, KC 6, KH 2, and LC 1, subpart LF, and section NH 7, the definitions in section OB 1 of *returning share transfer* and *share-lending arrangement*, and sections OE 7, and OE 8, and in the international tax rules, associated persons or persons associated with each other are—
 
   - **(a)** any 2 companies where—
 

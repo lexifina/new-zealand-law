@@ -2982,6 +2982,8 @@
 #### Subpart MD: Refunds
 
 - [Section MD 1: Refund of excess tax](sections/md-0001-refund-of-excess-tax.md)
+- [Section MD 1B: Treatment of certain refunds made on income statements: 2005–06, 2006–07, and 2007–08 income years](sections/md-0001b-treatment-of-certain-refunds-made-on-income-statements-200506-200607-a.md)
+- [Section MD 1C: Treatment of certain refunds not paid within 4-year period: 2005–06, 2006–07, and 2007–08 income years](sections/md-0001c-treatment-of-certain-refunds-not-paid-within-4-year-period-200506-2006.md)
 - [Section MD 2: Limit on refunds and allocations of tax](sections/md-0002-limit-on-refunds-and-allocations-of-tax.md)
 - [Section MD 2A: Limits on refunds of tax for certain qualifying unit trusts and group investment funds](sections/md-0002a-limits-on-refunds-of-tax-for-certain-qualifying-unit-trusts-and-group.md)
 - [Section MD 2B: Limits on refunds of tax in relation to Maori authorities](sections/md-0002b-limits-on-refunds-of-tax-in-relation-to-maori-authorities.md)

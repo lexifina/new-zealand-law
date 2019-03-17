@@ -2945,13 +2945,27 @@ where—
 
 **income-tested benefit** —
 
-- **(a)**
+- **(a)** means any of the following benefits paid or payable under the Social Security Act 1964:
+
+  - **(i)** domestic purposes benefit:
+
+  - **(ii)** emergency benefit:
+
+  - **(iii)** independent youth benefit:
+
+  - **(iv)** invalids’ benefit:
+
+  - **(v)** sickness benefit:
+
+  - **(vi)** unemployment benefit:
+
+  - **(vii)** widows’ benefit
 
 - **(b)**
 
-- **(c)** does not include a supplement or benefit paid or payable under any of sections 61DB, 61DC, 61DD, 61DE, 61EA, 61G, and 69C of the Social Security Act 1964
+- **(c)**
 
-> income-tested benefit: paragraphs (a) and (b of this definition were repealed, as from 1 April 2005, by section 11(8) Taxation (Working for Families) Act 2004 (2004 No 52).
+> income-tested benefit: paragraphs (b) and (c) of this definition were repealed, as from 1 April 2005, by section 11(8) Taxation (Working for Families) Act 2004 (2004 No 52).
 
 **increase in savings** is defined in section KG 1(3) (Rebate for savings in special farm, fishing vessel, and home ownership accounts) for the purposes of that section
 
@@ -7183,7 +7197,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - **(b)** one or more of paragraphs (a) and (c) to (e) of the definition of *qualifying unit trust*, treating the group investment fund as a unit trust
 
-> widely-held GIF: this definition was inserted, as from 21 May 2007, by section 49(18) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19). *See* section 49(22) of that Act as to the application of this amendment as from the 2008–09 income year.
+> widely-held GIF: this definition was inserted, as from 21 May 2007, by section 49(18) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19). *See* section 49(22) of that Act as to the application of this amendment as from the 2008–09 income year.
 
 **widely-held superannuation fund** means a superannuation fund that meets the requirements of—
 
@@ -7191,7 +7205,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - **(b)** one or more of paragraphs (a) and (c) to (e) of the definition of *qualifying unit trust*, treating the superannuation fund as a unit trust
 
-> widely-held superannuation fund: this definition was inserted, as from 21 May 2007, by section 49(18) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19). *See* section 49(22) of that Act as to the application of this amendment as from the 2008–09 income year.
+> widely-held superannuation fund: this definition was inserted, as from 21 May 2007, by section 49(18) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19). *See* section 49(22) of that Act as to the application of this amendment as from the 2008–09 income year.
 
 **widely-held trust** means a unit trust or group investment fund to which 1 of the following applies
 
@@ -7208,7 +7222,7 @@ short-term agreement for the sale and purchase of property or services means an 
 **wine** is defined in section CV 4 (Regulations:
 Australian wine producer rebate) for the purposes of that section
 
-> wine: this definition was inserted, as from 21 December 2005, by section 191(72) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+> wine: this definition was inserted, as from 21 December 2005, by section 191(72) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 **withdrawable share**—
 
@@ -7283,11 +7297,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *civil union partner*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - complying fund rules: this definition was inserted, as from 18 December 2006, by section 155(6) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *complying fund rules* paragraph (a): amended, on 1 April 2008, by section 12(2)﻿(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- complying fund rules: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(3) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting 7, 9, and 17 for 7, and 9.
+- complying fund rules: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting 7, 9, and 17 for 7, and 9.
 - Section OB 1 *complying fund rules* paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by section 12(2)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- complying fund rules: paragraph (cb) of this definition was inserted, as from 21 May 2007, by section 49(4) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19). *See* section 49(19) of that Act as to the application of this amendment for a superannuation fund and an employee's superannuation accumulation, on and after 1 July 2007, unless the fund is approved by the Government Actuary as a complying superannuation fund before 17 May 2007. Section 49(20) of that Act states, If subsection (4) does not apply, because of subsection (19), the law that would apply if subsection (4) did not exist applies instead.
+- complying fund rules: paragraph (cb) of this definition was inserted, as from 21 May 2007, by section 49(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19). *See* section 49(19) of that Act as to the application of this amendment for a superannuation fund and an employee's superannuation accumulation, on and after 1 July 2007, unless the fund is approved by the Government Actuary as a complying superannuation fund before 17 May 2007. Section 49(20) of that Act states, If subsection (4) does not apply, because of subsection (19), the law that would apply if subsection (4) did not exist applies instead.
 - Section OB 1 *complying fund rules* paragraph (cc): inserted, on 1 April 2008, by section 12(2)﻿(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- complying fund rules: paragraph (eb) of this definition was inserted, as from 1 July 2007, by section 49(5) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- complying fund rules: paragraph (eb) of this definition was inserted, as from 1 July 2007, by section 49(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *complying fund rules* paragraph (i): substituted, on 1 April 2008, by section 12(2)﻿(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *complying fund rules* paragraph (j): substituted, on 1 April 2008, by section 12(2)﻿(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *complying fund rules* paragraph (k): repealed, on 1 April 2008, by section 12(2)﻿(e) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -7318,8 +7332,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *employee* paragraph (b): amended (with effect on 1 April 2005), on 6 October 2009, by section 844(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - employee's superannuation accumulation: this definition was inserted, as from 18 December 2006, by section 155(12) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *employee's superannuation accumulation* paragraph (a): substituted, on 1 April 2008, by section 12(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- employee's superannuation accumulation: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(6)﻿(a) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by omitting completely.
-- employee's superannuation accumulation: paragraph (ab) of this definition was inserted, as from 1 July 2007, by section 49(6)﻿(b) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- employee's superannuation accumulation: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(6)﻿(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by omitting completely.
+- employee's superannuation accumulation: paragraph (ab) of this definition was inserted, as from 1 July 2007, by section 49(6)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *employer contribution*: inserted, on 1 April 2008, by section 12(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *employment* paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *employment* paragraph (e): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(11) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7379,9 +7393,9 @@ Australian wine producer rebate) for the purposes of that section
 - lease: paragraph (ab) of this definition was inserted, as from 1 April 2006, by section 191(31) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
 - lease: paragraph (ab) of this definition was repealed, as from 18 December 2006, by section 155(28) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *lease* paragraph (d): amended (with effect from 20 June 2007), on 19 December 2007, by section 182(26) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- lease: paragraph (d) of this definition (the words before subpara (i)) was amended, as from 1 October 2005, by section 261(13(a)﻿(i) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression FC 8I for the expression FC 8G.
-- lease: paragraph (d) of this definition was amended, as from 1 October 2005, by section 261(13(a)﻿(ii) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words operating lease, before the words outstanding balance,.
-- lease: paragraph (d)﻿(iib) of this definition was inserted, as from 1 October 2005, by section 261(13(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- lease: paragraph (d) of this definition (the words before subpara (i)) was amended, as from 1 October 2005, by section 261(13(a)﻿(i) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression FC 8I for the expression FC 8G.
+- lease: paragraph (d) of this definition was amended, as from 1 October 2005, by section 261(13(a)﻿(ii) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words operating lease, before the words outstanding balance,.
+- lease: paragraph (d)﻿(iib) of this definition was inserted, as from 1 October 2005, by section 261(13(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section OB 1 *market value circumstance* paragraph (a)﻿(ii): amended (with effect on 25 February 2008), on 6 October 2009, by section 844(16) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *member credit contributions*: substituted (with effect from 1 July 2007), on 19 December 2007, by section 12(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *member credit contributions* paragraph (a)﻿(iib): inserted (with effect on 1 July 2007), on 6 October 2009, by section 844(17) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

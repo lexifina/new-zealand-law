@@ -88,7 +88,7 @@
 
     - **(ii)** shares in a company that is a unit trust that have a market value of more than 20% of the total market value of all shares in the company.
 
-*Defined in this Act: amount, company, dividend, excepted financial arrangement, FIF income, financial arrangement, foreign investment vehicle, futures contract, income, interest, investor, portfolio class fraction, portfolio class investment value, portfolio entity investment, portfolio investment entity, portfolio investor class, portfolio land company, share*
+*Defined in this Act: amount, company, dividend, excepted financial arrangement, FIF income, financial arrangement, foreign investment vehicle, futures contract, income, interest, investor, portfolio class fraction, portfolio class investment value, portfolio entity investment, portfolio investment entity, portfolio investor allocated income, portfolio investor class, portfolio land company, share, superannuation fund, voting interest*
 
 ## History
 

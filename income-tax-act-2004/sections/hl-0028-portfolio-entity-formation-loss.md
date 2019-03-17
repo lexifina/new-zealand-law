@@ -64,7 +64,7 @@
 
   - **(c)** **rate** is the rate of tax for companies given by schedule 1, part A, clause 5 (Basic rates of income tax and specified superannuation contribution withholding tax).
 
-*Defined in this Act: amount, net income, net loss, portfolio allocation period, portfolio class net income, portfolio entity formation loss, portfolio investment entity, portfolio tax rate entity*
+*Defined in this Act: amount, dividend withholding payment credit, imputation credit, Maori authority credit, net income, net loss, portfolio allocation period, portfolio class net income, portfolio entity formation loss, portfolio entity investment, portfolio investment entity, portfolio investor class, portfolio tax rate entity, resident withholding tax*
 
 ## History
 
