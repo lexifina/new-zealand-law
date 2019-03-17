@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): section 366
+
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): section 40
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
