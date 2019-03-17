@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): section 368
+
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): section 100
 
 District Court Act 2016 (2016 No 49): section 261

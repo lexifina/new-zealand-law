@@ -76,7 +76,7 @@ In this Act, unless the context otherwise requires,—
 
 **financial service provider** means a person who provides or offers to provide a financial service
 
-**FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+**FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
 **in the business of providing a financial service** has the meaning given by section 6
 
@@ -136,7 +136,7 @@ In this Act, unless the context otherwise requires,—
 
 **senior manager** means, in relation to a financial service provider, a person who is not a director but occupies a position that allows the person to exercise significant influence over the management or administration of that provider (for example, a chief executive or a chief financial officer)
 
-**tax agent** has the meaning given by section 3(1) of the Tax Administration Act 1994
+**tax agent** has the meaning given by section 3(1) of the Tax Administration Act 1994 and, for the purposes of this Act, includes a representative and nominated person as those terms are defined in section 3(1) of the Tax Administration Act 1994
 
 **wholesale client** has the meaning set out in section 49.
 
@@ -166,4 +166,5 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *reserve scheme*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *responsible financial service provider*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *retail client*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *tax agent*: amended, on 18 March 2019, by section 368 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4 *wholesale client*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
