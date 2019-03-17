@@ -9,6 +9,10 @@
 - **(2)** The first event is the change of use, or change of location of use, of an item of property, as a result of which a person is denied a deduction for an amount of depreciation loss for the item for the next income year.
   The event is treated as occurring on the first day of the next income year, and includes a change in use of an item for the purposes of the definition of **commercial fit-out** and a change in the status of a building related to an item for the purposes of that definition.
 
+### Event timing for person’s becoming tax exempt
+
+- **(2B)** Despite subsection (2), if the event is connected to a person’s income becoming exempt income, the event is treated as occurring immediately before the person’s income becomes exempt.
+
 ### Loss or theft
 
 - **(3)** The second event is the loss or theft of an item of property, if the item is not recovered in the income year in which the loss or theft occurs.
@@ -69,6 +73,8 @@
 - Section EE 47(1) heading: amended, on 30 March 2017, by section 63(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 47(1): amended, on 30 March 2017, by section 63(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 47(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 53(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 47(2B) heading: inserted (with effect on 28 June 2018), on 18 March 2019, by section 165 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EE 47(2B): inserted (with effect on 28 June 2018), on 18 March 2019, by section 165 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EE 47(4) heading: substituted (with effect on 4 September 2010), on 29 August 2011, by section 26 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 47(4): substituted (with effect on 4 September 2010), on 29 August 2011, by section 26 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 47(11) heading: inserted, on 1 April 2017, by section 63(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

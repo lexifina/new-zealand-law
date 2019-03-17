@@ -1,5 +1,7 @@
 # Section EH 57: Amendment of assessment
 
-Despite the time bar, the Commissioner may amend an assessment at any time in order to give effect to any of sections EH 48, EH 51, and EH 52.
+*[repealed]*
 
-*Defined in this Act: assessment, Commissioner, time bar*
+## History
+
+- Section EH 57: repealed, on 18 March 2019, by section 169(8) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

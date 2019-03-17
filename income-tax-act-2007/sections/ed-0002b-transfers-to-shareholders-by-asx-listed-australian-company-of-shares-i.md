@@ -6,17 +6,17 @@
 
   - **(a)** a company (the *splitting company*) is an ASX-listed Australian company under subsection (8); and
 
-  - **(b)** the splitting company transfers the shares in a company (the *subsidiary*) owned by the splitting company to the shareholders of the splitting company; and
+  - **(b)** shares in a company (the *subsidiary*) that is a member of the same group of companies as the splitting company (the *group*), are issued or transferred (the *share transfer*) to—
 
-  - **(c)** for each shareholder (the *participating shareholder*) who holds shares in the subsidiary immediately after the transfer of shares (the *share transfer*), any difference between the participating shareholder’s proportion of the total shares in the subsidiary held immediately after the share transfer and the participating shareholder’s proportion of the total shares in the splitting company held by participating shareholders immediately before the share transfer, is negligible or may be ignored under subsection (2); and
+    - **(i)** shareholders of the splitting company or of a company that is a member of the group:
+
+    - **(ii)** a member of the group; and
+
+  - **(c)** the subsidiary is a member of the group immediately before the share transfer; and
 
   - **(d)** the share transfer is not a payment of assessable income or exempt income under the Income Tax Assessment Act 1936 (Aust).
 
-- **(2)** For the purpose of subsection (1)﻿(c), a difference between a shareholder’s proportion of the total shares in the subsidiary and the shareholder’s proportion of the total shares in the splitting company held by participating shareholders may be ignored if the difference arises from the transfer or non-transfer of ownership interests under the share transfer, where—
-
-  - **(a)** the ownership interests have a market value that is a negligible proportion of the total market value of ownership interests in the subsidiary; and
-
-  - **(b)** each transfer or non-transfer is intended to facilitate the share transfer or is the direct result of impossibility or impracticability for a shareholder caused by the requirements of laws relating to securities.
+- **(2)**
 
 ### Cost of shares in splitting company after transfer
 
@@ -74,7 +74,13 @@
 
   - **(e)** is required under the Income Tax Assessment Act 1997 (Aust) and Income Tax Assessment Act 1936 (Aust) to maintain a franking account.
 
+*Defined in this Act: amount, ASX-listed Australian company, available subscribed capital, company, dividend, double tax agreement, group of companies, market value, resident in Australia, share, shareholder*
+
 ## History
 
 - Section ED 2B: inserted, on 29 March 2018 (with effect on 1 April 2016 and applying for the 2016–17 and later income years), by section 65(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section ED 2B(1)﻿(b): replaced (with effect on 1 April 2016), on 18 March 2019, by section 163(1) (and see section 163(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section ED 2B(1)﻿(c): replaced (with effect on 1 April 2016), on 18 March 2019, by section 163(1) (and see section 163(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section ED 2B(2): repealed (with effect on 1 April 2016), on 18 March 2019, by section 163(2) (and see section 163(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section ED 2B(8)﻿(c): replaced, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by section 65(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section ED 2B list of defined terms *group of companies*: inserted (with effect on 1 April 2016), on 18 March 2019, by section 163(3) (and see section 163(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

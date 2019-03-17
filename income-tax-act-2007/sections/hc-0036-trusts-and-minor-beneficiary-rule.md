@@ -2,7 +2,7 @@
 
 ### Trusts excluded from application of minor beneficiary rule
 
-- **(1)** Section HC 35(2) does not apply to an amount of beneficiary income derived by a minor if all settlements on the trust were made by—
+- **(1)** Section HC 35(2) does not apply to an amount of beneficiary income derived by a minor if all settlements on the trust meet the requirements of section HC 37(1) or were made by—
 
   - **(a)** a person who is neither a relative or a guardian of the minor, nor a person associated with a relative or a guardian; or
 
@@ -59,6 +59,7 @@
 
 ## History
 
+- Section HC 36(1): amended, on 18 March 2019, by section 213 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 36(5) *associated person* or *person associated*: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 36(5) *guardian* paragraph (a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section HC 36(5) *relative*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

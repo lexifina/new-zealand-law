@@ -1,0 +1,15 @@
+# Section CW 52B: Disability support services
+
+### Exempt income
+
+- **(1)** An amount of income derived by or on behalf of a person or their carer is exempt income of the relevant person if the amount is paid by the Ministry of Health or a District Health Board for the purpose of the purchase of disability support services in relation to the person.
+
+### Meaning
+
+- **(2)** In this section, *disability support services* has the meaning given in section 6(1) of the New Zealand Public Health and Disability Act 2000.
+
+*Defined in this Act: exempt income, income, pay, person*
+
+## History
+
+- Section CW 52B: inserted (with effect on 1 April 2015), on 18 March 2019, by section 142(1) (and see section 142(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

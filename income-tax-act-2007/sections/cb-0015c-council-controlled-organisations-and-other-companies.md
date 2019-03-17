@@ -2,7 +2,7 @@
 
 ### Exclusion from application of some land provisions: kinds of associated persons
 
-- **(1)** Sections CB 9(2), CB 10(2), and CB 11(2) do not apply to a person (*person A*) despite the activities of an associated person (*person B*) if—
+- **(1)** Sections CB 9(2), CB 10(2), and CB 11(1)﻿(b)﻿(ii) do not apply to a person (*person A*) despite the activities of an associated person (*person B*) if—
 
   - **(a)** person A is a local authority or—
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section CB 15C: inserted (with effect on 1 September 2015), on 30 March 2017, by section 12 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CB 15C(1): amended (with effect on 1 September 2015), on 18 March 2019, by section 120 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

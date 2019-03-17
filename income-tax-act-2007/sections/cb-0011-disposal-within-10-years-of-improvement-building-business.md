@@ -2,26 +2,30 @@
 
 ### Income
 
-- **(1)** An amount that a person derives from disposing of land is income of the person if—
+- **(1)** An amount that a person derives from disposing of land is income of the person if they dispose of the land and—
 
-  - **(a)** they dispose of the land within 10 years of completing improvements to it; and
+  - **(a)** within 10 years before the disposal, the person or an associate of the person completed improvements to the land; and
 
-  - **(b)** at the time they began the improvements, they carried on a business of erecting buildings, whether or not the land was acquired for the purpose of the business.
+  - **(b)** at the time the improvements were begun,—
 
-### Income: associated person in business of erecting buildings
+    - **(i)** the person carried on a business of erecting buildings:
 
-- **(2)** An amount that a person (**person A**) derives from disposing of land within 10 years of completing improvements on it is income of person A if another person (**person B**) associated with person A at the time the improvements were begun carried on a business of erecting buildings, whether or not—
+    - **(ii)** an associate of the person carried on a business of erecting buildings.
 
-  - **(a)** person A carried on a business of erecting buildings; or
+### Person or associate
 
-  - **(b)** the land was acquired for the purpose of person B’s business.
+- **(2)** Subsection (1) applies whether or not the land was acquired for the person’s business or an associate’s business.
 
 ### Exclusions
 
-- **(3)** Subsection (2) is overridden by the exclusion for bodies controlled by a local authority in section CB 15C and subsections (1) and (2) are overridden by the exclusions for residential land in section CB 16 and for business premises in section CB 19.
+- **(3)** Subsection (1)﻿(b)﻿(ii) is overridden by the exclusions in sections CB 15C and CB 15D, for bodies linked or associated with a local authority and for companies in the same wholly-owned group as Housing New Zealand Corporation, and subsections (1) and (2) are overridden by the exclusions in sections CB 16 and CB 19, for residential land and for business premises.
 
 *Defined in this Act: amount, associated person, business, dispose, improvements, income, land, year*
 
 ## History
 
-- Section CB 11(3): amended (with effect on 1 September 2015), on 30 March 2017, by section 11 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CB 11(1) heading: replaced (with effect on 1 April 2008), on 18 March 2019, by section 118(1) (and see section 118(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 11(1): replaced (with effect on 1 April 2008), on 18 March 2019, by section 118(1) (and see section 118(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 11(2) heading: replaced (with effect on 1 April 2008), on 18 March 2019, by section 118(1) (and see section 118(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 11(2): replaced (with effect on 1 April 2008), on 18 March 2019, by section 118(1) (and see section 118(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 11(3): replaced (with effect on 1 July 2017), on 18 March 2019, by section 118(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

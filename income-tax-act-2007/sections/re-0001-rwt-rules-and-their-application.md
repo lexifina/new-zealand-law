@@ -8,7 +8,7 @@
 
   - **(b)** sections LA 4, LA 6, and LB 3 (which relate to tax credits for RWT); and
 
-  - **(c)** sections 15N, 25 to 28, 32E to 32L, 50 to 55, 78D, and 99, Part 9, sections 170 to 172, and 185 of the Tax Administration Act 1994.
+  - **(c)** sections 25 to 28, 32E to 32L, 50 to 55, 78D, 99, and 124ZF, Part 9, sections 170 to 172, and 185 of the Tax Administration Act 1994.
 
 ### Application
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section RE 1(1)﻿(c): amended (with effect on 1 April 2008), on 7 December 2009, by section 105(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RE 1(1)﻿(c): amended, on 18 March 2019, by section 260(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

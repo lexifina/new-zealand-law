@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for a person and an income year (the *current year*) before the 2019–20 income year when the person,—
+- **(1)** This section applies for a person and an income year (the *current year*) before the 2024–25 income year when the person,—
 
   - **(a)** in or before the current year, receives insurance or compensation (the *earthquake compensation*) for items of depreciable property (the *affected property*), each of which is—
 
@@ -96,7 +96,7 @@
 
   - **(a)** at the end of the income year, if—
 
-    - **(i)** the income year is the 2018–19 income year; and
+    - **(i)** the income year is the 2023–24 income year; and
 
     - **(ii)** the owning company does not acquire the replacement property relating to the replacement interest and the affected property before the end of the income year; and
 
@@ -173,7 +173,9 @@
 ## History
 
 - Section EZ 23BB: inserted (with effect on 4 September 2010), on 27 February 2014, by section 65 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23BB(1): amended (with effect on 4 September 2010), on 18 March 2019, by section 185(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EZ 23BB(1)﻿(g): amended, on 2 June 2016, by section 42(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EZ 23BB(9)﻿(a)﻿(i): amended (with effect on 4 September 2010), on 18 March 2019, by section 185(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EZ 23BB(10): amended, on 2 June 2016, by section 42(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23BB list of defined terms *notify*: inserted, on 2 June 2016, by section 42(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23BB list of defined terms *settlor*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

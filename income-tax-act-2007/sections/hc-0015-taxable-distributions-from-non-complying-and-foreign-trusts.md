@@ -38,13 +38,21 @@
 
 - **(5)** For the purposes of subsection (4)﻿(c),—
 
-  - **(a)** the profit does not include—
+  - **(a)** the profit or other capital gain does not include a gain that must be taken into account for the purposes of determining an income tax liability:
 
-    - **(i)** a gain that must be taken into account for the purposes of determining an income tax liability; or
+  - **(ab)** if the trustee is not a trustee of a trust referred to in paragraph (ac), the profit or other capital gain does not include an amount of capital gain (the *gain amount*) that is derived by the trustee through a transaction or a series of transactions if—
 
-    - **(ii)** a capital gain derived by the trustee through a transaction or series of transactions between the trustee and a person associated with them:
+    - **(i)** the transaction or series of transactions is between the trustee and an associated person who is not a natural person or corporate trustee; and
+
+    - **(ii)** the gain amount is greater than the capital gain that the trustee would derive from a transaction at market value:
+
+  - **(ac)** if the trustee is a trustee of a trust, for which a CFC is a settlor and no person is treated as a settlor under section HC 28(3) or (4), the profit or other capital gain does not include an amount of capital gain that is derived by the trustee through a transaction or a series of transactions between the trustee and an associated person:
 
   - **(b)** the amount of the profit is determined after subtracting any capital loss that the trustee incurs in the income year in which the amount was derived.
+
+### Certain capital gains for trustee of foreign trust
+
+- **(5B)** For a foreign trust, profit described in subsection (5)﻿(ab) or (ac) is income of the trustee for the purposes of section HC 16.
 
 ### Amounts not subject to ordering rule
 
@@ -60,7 +68,11 @@
 
 - Section HC 15(4)﻿(cb): inserted, on 1 April 2014, by section 83(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 15(4)﻿(cc): inserted, on 1 April 2014, by section 83(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section HC 15(5)﻿(a)﻿(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 262(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15(5)﻿(a): replaced, on 18 March 2019, by section 209(1) (and see section 209(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 15(5)﻿(ab): inserted, on 18 March 2019, by section 209(1) (and see section 209(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 15(5)﻿(ac): inserted, on 18 March 2019, by section 209(1) (and see section 209(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 15(5B) heading: inserted, on 18 March 2019, by section 209(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 15(5B): inserted, on 18 March 2019, by section 209(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 15 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

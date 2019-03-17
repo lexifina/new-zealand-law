@@ -4,7 +4,7 @@
 
 - **(1)** For the purposes of this subpart, a **charitable or other public benefit gift**—
 
-  - **(a)** means a monetary gift of $5 or more that is paid to a society, institution, association, organisation, trust, or fund, described in subsection (2) or listed in schedule 32 (Recipients of charitable or other public benefit gifts) (the *entity*):
+  - **(a)** means a gift of money of $5 or more that is paid to a society, institution, association, organisation, trust, or fund, described in subsection (2) or listed in schedule 32 (Recipients of charitable or other public benefit gifts) (the *entity*):
 
   - **(b)** includes a subscription of $5 or more paid to an entity only if the subscription does not confer any rights arising from membership in that entity or any other society, institution, association, organisation, trust, or fund:
 
@@ -38,10 +38,10 @@
 
 ## History
 
+- Section LD 3(1)﻿(a): amended (with effect on 1 April 2008), on 18 March 2019, by section 230(1) (and see section 230(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LD 3(1)﻿(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 201(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(1)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 201(2)﻿(a) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(1)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 201(2)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section LD 3(1)﻿(a): amended, on 27 February 2014, by section 103 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section LD 3(2): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 201(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(2)﻿(ab): inserted, on 30 June 2014, by section 131(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LD 3(2)﻿(ac): inserted (with effect on 14 April 2014), on 30 June 2014, by section 131(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

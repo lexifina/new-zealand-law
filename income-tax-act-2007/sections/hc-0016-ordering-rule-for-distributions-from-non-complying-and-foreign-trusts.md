@@ -13,7 +13,7 @@
 
   - **(b)** second, an amount of income, other than beneficiary income, that the trustee has derived in an earlier income year:
 
-  - **(c)** third, an amount that the trustee derives in the income year from the realisation of a capital asset of the trust or another capital gain:
+  - **(c)** third, an amount that the trustee derives in the income year from the realisation of a capital asset of the trust or another capital gain and that is not income under section HC 15(5B) for the purposes of this section:
 
   - **(d)** fourth, an amount that the trustee has derived in an earlier income year from the realisation of a capital asset of the trust or another capital gain:
 
@@ -59,7 +59,7 @@
 
     - **(iii)** on which no settlement has been made after 17 December 1987; or
 
-  - **(c)** a distribution from a trust other than a non-complying trust that is settled by a natural person who makes an election under section HC 30(2).
+  - **(c)** a distribution from a trust, other than a non-complying trust, that is settled by a natural person and for which an election is made under section HC 30(2).
 
 ### Exclusions: taxable distributions
 
@@ -70,3 +70,8 @@
 - **(8)** In this section, a **non-discretionary trust** is a trust in relation to which the trustee has no discretion as to the source, nature, and amount of distributions to beneficiaries, including but not limited to the classification of trust property as capital or income.
 
 *Defined in this Act: amount, beneficiary income, complying trust, corpus, deduction, distribution, exempt income, foreign trust, income, income tax, income year, net income, New Zealand resident, non-complying trust, non-discretionary trust, settlement, tax year, taxable distribution, taxable income, trust rules, trustee, trustee income*
+
+## History
+
+- Section HC 16(2)﻿(c): replaced, on 18 March 2019, by section 210(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 16(6)﻿(c): replaced, on 18 March 2019, by section 210(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

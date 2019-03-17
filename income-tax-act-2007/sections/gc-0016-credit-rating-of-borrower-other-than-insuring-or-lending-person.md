@@ -78,11 +78,13 @@
 
 - **(10)** The credit rating of a borrower under this subsection is the higher of—
 
-  - **(a)** the credit rating for long-term senior unsecured debt of the member, of the borrower’s worldwide group under subpart FE, that has the most such debt, reduced by,—
+  - **(a)** the credit rating, for debt that is long-term senior unsecured debt and not related-party debt or between associated non-residents, of the member, of the borrower’s worldwide group under subpart FE, that has the most such debt, reduced by,—
 
     - **(i)** if the member has a credit rating lower than BBB+, the division (the *notch*) that is the smallest division within the credit rating category or is the division between credit rating categories:
 
     - **(ii)** if the member has a credit rating of BBB+ or higher, 2 notches:
+
+  - **(ab)** if no member of the borrower’s worldwide group under subpart FE has long-term senior unsecured debt, the credit rating of the member of the borrower’s worldwide group with the highest credit rating, which may be determined without considering the credit ratings of members that are reasonably considered to be unlikely to have the highest credit rating:
 
   - **(b)** the credit rating for long-term senior unsecured debt that the borrower would have under section GC 13 in the absence of this section and section GC 15.
 
@@ -90,12 +92,16 @@
 
 - **(11)** The credit rating of a borrower under this subsection is—
 
-  - **(a)** the credit rating of the borrower, or a member of the borrower’s New Zealand group, for existing long-term senior unsecured debt that is not related-party debt, if the borrower or member has such a credit rating; or
+  - **(a)** the credit rating of the borrower, or a member of the borrower’s New Zealand group, for existing long-term senior debt that is not related-party debt, if the borrower or member has such a credit rating; or
 
-  - **(b)** the credit rating corresponding to the rate of interest incurred by the borrower, or a member of the borrower’s New Zealand group, for existing long-term senior unsecured debt that is not related-party debt.
+  - **(b)** the credit rating corresponding to the rate of interest incurred by the borrower, or a member of the borrower’s New Zealand group, for existing long-term senior debt that is not related-party debt.
 
 *Defined in this Act: cross-border related borrowing, financial arrangement, generally accepted accounting practice, loan, net loss, non-resident owning body, ownership interest, quarter, related-party debt, return of income, ultimate owner*
 
 ## History
 
 - Section GC 16: inserted, on 1 July 2018, by section 42(1) (and see section 42(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 16(10)﻿(a): amended (with effect on 1 July 2018), on 18 March 2019, by section 206(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section GC 16(10)﻿(ab): inserted (with effect on 1 July 2018), on 18 March 2019, by section 206(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section GC 16(11)﻿(a): amended (with effect on 1 July 2018), on 18 March 2019, by section 206(3)﻿(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section GC 16(11)﻿(b): amended (with effect on 1 July 2018), on 18 March 2019, by section 206(3)﻿(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

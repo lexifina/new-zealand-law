@@ -24,7 +24,7 @@
 
   - **(a)** the transfer is a cash distribution; and
 
-  - **(b)** the distribution is a deduction under subpart HE (Mutual associations) or any other provision of this Act; and
+  - **(b)** the distribution is a deduction under section DV 19 (Association rebates) or any other provision of this Act; and
 
   - **(c)** the board does not choose to treat the distribution as a dividend under section OB 73 (Statutory producer boards attaching imputation credits to cash distributions).
 
@@ -34,13 +34,13 @@
 
   - **(a)** the transfer is a cash distribution; and
 
-  - **(b)** the distribution is a deduction under subpart HE or any other provision of this Act; and
+  - **(b)** the distribution is a deduction under section DV 19 or any other provision of this Act; and
 
   - **(c)** the company does not choose to treat the distribution as a dividend under section OB 82 (When and how co-operative company makes election).
 
-### Relationship with section DV 18 and subpart HE
+### Relationship with sections DV 18 and DV 19
 
-- **(5)** For the purposes of subsections (3)﻿(b) and (4)﻿(b), subpart HE is not overridden by section DV 18 (Statutory producer boards and co-operative companies).
+- **(5)** For the purposes of subsections (3)﻿(b) and (4)﻿(b), section DV 19 is not overridden by section DV 18 (Statutory producer boards and co-operative companies).
 
 *Defined in this Act: arrangement, associated person, company, co-operative company, deduction, share, shareholder, statutory producer board, transfer of value, trustee*
 
@@ -48,3 +48,7 @@
 
 - Section CD 6(1)﻿(a)﻿(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 13(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 6(1)﻿(a)﻿(iii): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 13(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 6(3)﻿(b): amended (with effect on 1 April 2008), on 18 March 2019, by section 130(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CD 6(4)﻿(b): amended (with effect on 1 April 2008), on 18 March 2019, by section 130(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CD 6(5) heading: amended (with effect on 1 April 2008), on 18 March 2019, by section 130(3)﻿(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CD 6(5): amended (with effect on 1 April 2008), on 18 March 2019, by section 130(3)﻿(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

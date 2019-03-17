@@ -139,7 +139,7 @@
 
 ### Group acting in concert
 
-- **(6)** A group of persons meets the requirements of this subsection if the members of the group act in concert and each is described in section FE 2(1)﻿(a) to (db).
+- **(6)**
 
 *Defined in this Act: attributable FIF income method, CFC, company, excess debt entity, excess debt outbound company, group funding debt, income interest, income year, interest, natural person, New Zealand, New Zealand banking group, New Zealand net equity, non-resident passive income, reporting bank, tax year, total group assets, total group non-debt liabilities, trustee*
 
@@ -173,8 +173,8 @@
 - Section FE 5(1F) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1F): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(3): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 87(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section FE 5(6) heading: inserted, on 1 July 2018, by section 20(6) (and see section 20(8) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section FE 5(6): inserted, on 1 July 2018, by section 20(6) (and see section 20(8) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 5(6) heading: repealed (with effect on 1 July 2018), on 18 March 2019, pursuant to section 193(1) (and see section 193(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FE 5(6): repealed (with effect on 1 July 2018), on 18 March 2019, by section 193(1) (and see section 193(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section FE 5 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 53(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

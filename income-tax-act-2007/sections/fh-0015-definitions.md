@@ -97,9 +97,9 @@
 
   **hybrid mismatch report** means the publication OECD (2015), *Neutralising the Effects of Hybrid Mismatch Arrangements, Action 2 – 2015 Final Report*, OECD/G20 Base Erosion and Profit Shifting Project, OECD Publishing, Paris
 
-  **mismatch amount** means an amount, arising from a mismatch situation under a provision of this subpart, for which a deduction is allowed under section FH 12 when the amount is set off in a tax year against an amount of surplus assessable income
+  **mismatch amount** means an amount, arising from a mismatch situation under a provision of this subpart, for which a deduction is denied or assessable income is increased under section FH 5, FH 6, FH 8, FH 9, or FH 10
 
-  **mismatch situation** means a situation in which differences between the taxation law of New Zealand and the taxation law of another country or territory in the tax treatment of entities or deducting branches give rise to adjustments to deductions or income under sections FH 5, FH 6, FH 8, FH 9, or FH 10
+  **mismatch situation** means a situation in which differences between the taxation law of New Zealand and the taxation law of another country or territory in the tax treatment of entities or deducting branches may give rise to adjustments to deductions or income under sections FH 5, FH 6, FH 8, FH 9, or FH 10
 
   **related**, for 2 persons, means a relationship under which—
 
@@ -156,3 +156,5 @@
 ## History
 
 - Section FH 15: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 15(1) *mismatch amount*: amended (with effect on 1 July 2018), on 18 March 2019, by section 200(1) (and see section 200(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FH 15(1) *mismatch situation*: amended (with effect on 1 July 2018), on 18 March 2019, by section 200(2) (and see section 200(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

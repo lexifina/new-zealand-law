@@ -8,14 +8,14 @@
 
 - **(2)** The amount is treated as income of the company.
 
-### Relationship with section CB 15C
+### Relationship with sections CB 15C and CB 15D
 
-- **(3)** This section is overridden by section CB 15C (Council-controlled organisations and other companies).
+- **(3)** Subsection (2) is overridden by sections CB 15C and CB 15D (which apply to bodies linked or associated with a local authority or companies in the same wholly-owned group as Housing New Zealand Corporation).
 
 *Defined in this Act: amount, company, consolidated group, income*
 
 ## History
 
 - Section CV 2(1): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 15(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CV 2(3) heading: inserted (with effect on 1 September 2015), on 30 March 2017, by section 30 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section CV 2(3): inserted (with effect on 1 September 2015), on 30 March 2017, by section 30 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CV 2(3) heading: replaced (with effect on 1 July 2017), on 18 March 2019, by section 135 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CV 2(3): replaced (with effect on 1 July 2017), on 18 March 2019, by section 135 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

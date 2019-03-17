@@ -50,7 +50,7 @@
 
   - **(a)** income from the payment would be derived if the classification of the payment or payment instrument were varied, for a payment meeting the requirements of subsection (2):
 
-  - **(b)** the payment is received, for a payment meeting the requirements of subsection (3).
+  - **(b)** the deduction or tax relief referred to in subsection (1)﻿(c) is allowed, for a payment meeting the requirements of subsection (3).
 
 ### Timing of recognised income
 
@@ -61,3 +61,4 @@
 ## History
 
 - Section FH 4: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) and (3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 4(6)﻿(b): amended (with effect on 1 July 2018), on 18 March 2019, by section 196(1) (and see section 196(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

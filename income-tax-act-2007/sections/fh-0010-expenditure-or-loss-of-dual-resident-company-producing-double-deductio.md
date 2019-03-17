@@ -6,7 +6,7 @@
 
 ### Deduction denied for expenditure
 
-- **(2)** The dual resident is denied a deduction for the amount of expenditure that would, in the absence of this section, be allowed as a deduction in the income year.
+- **(2)** The dual resident is denied a deduction for an amount equal to the amount of expenditure that would, in the absence of this section, be allowed as a deduction in the income year reduced by the amount of the expenditure for which the dual tax jurisdiction does not allow a deduction against income or equivalent tax relief because the expenditure is not connected with income that is subject to tax under the taxation law of the jurisdiction.
 
 ### Mismatch amount
 
@@ -17,3 +17,5 @@
 ## History
 
 - Section FH 10: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 10(2): amended (with effect on 1 July 2018), on 18 March 2019, by section 198(1)﻿(a) (and see section 198(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FH 10(2): amended (with effect on 1 July 2018), on 18 March 2019, by section 198(1)﻿(b) (and see section 198(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

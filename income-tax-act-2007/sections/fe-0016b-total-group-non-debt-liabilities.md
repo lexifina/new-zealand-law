@@ -20,7 +20,7 @@
 
   - **(d)** a provision for dividends:
 
-  - **(e)** a deferred liability of a person for tax if—
+  - **(e)** a deferred liability for tax that a person chooses to include in a reduction under this section if—
 
     - **(i)** the deferred liability arises from a difference between the value shown in the financial statements of the person for an asset and the amount of depreciation loss remaining available to the person for the asset; and
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section FE 16B: inserted, on 1 July 2018, by section 31(1) (and see section 31(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 16B(1)﻿(e): amended (with effect on 1 July 2018), on 18 March 2019, by section 194 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

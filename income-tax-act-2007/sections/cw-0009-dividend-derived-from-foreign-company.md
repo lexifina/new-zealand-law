@@ -20,7 +20,7 @@
 
     - **(v)** section EX 37B (Share in grey list company acquired under venture investment agreement):
 
-    - **(vi)** section EX 39 (Terminating exemption for grey list company with numerous New Zealand shareholders):
+    - **(vi)**
 
   - **(b)** a fixed-rate foreign equity:
 
@@ -40,6 +40,7 @@
 
 - Section CW 9: substituted (with effect on 30 June 2009), on 6 October 2009, by section 41(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 9(2)﻿(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 9(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CW 9(2)﻿(a)﻿(vi): repealed, on 18 March 2019, by section 136 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 9(3) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 9(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CW 9(3): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 9(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CW 9 list of defined terms *multi-rate PIE*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 9(3)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

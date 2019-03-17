@@ -20,13 +20,19 @@
 
 - **(6)** The Earthquake Commission.
 
-- **(7)** Auckland Council.
+- **(7)** A local authority.
+
+- **(7B)** A company in which a local authority holds—
+
+  - **(a)** a voting interest of 100%; and
+
+  - **(b)** if a market value circumstance exists for the company, a market value interest of 100%.
 
 - **(8)** A boutique investor class, treating interests combined under section HM 16 as held by 1 person.
 
 - **(9)** A community trust.
 
-- **(10)** Quayside Holdings Limited.
+- **(10)**
 
 > Schedule 29 part A item 4: replaced, on 23 October 2015, by section 7 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 
@@ -34,11 +40,13 @@
 
 > Schedule 29 part A item 4C: inserted, on 23 October 2015, by section 7 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 
-> Schedule 29 part A item 7: amended (with effect on 1 November 2010), on 21 December 2010, by section 138 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+> Schedule 29 part A item 7: replaced, on 18 March 2019, by section 290(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 29 part A item 7B: inserted, on 18 March 2019, by section 290(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 29 part A item 9: added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 123(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Schedule 29 part A item 10: inserted, on 2 November 2012, by section 167 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+> Schedule 29 part A item 10: repealed, on 18 March 2019, by section 290(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ### B
 

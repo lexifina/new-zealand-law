@@ -34,9 +34,9 @@
 
 ### Income arising from renewal of resource consent
 
-- **(7)** A person who incurs expenditure of a type listed in schedule 19, part A, clauses 2 to 5 (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in schedule 19, part C derives income under subsection (8) if—
+- **(7)** A person who incurs expenditure of a type listed in schedule 19, part A, clauses 2 to 5 (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant or making of noise) and not in schedule 19, part C derives income under subsection (8) if—
 
-  - **(a)** the deduction under section DB 46 (Avoiding, remedying, or mitigating effects of discharge of contaminant) for the expenditure is determined by the period for which a resource consent is granted; and
+  - **(a)** the deduction under section DB 46 (Avoiding, remedying, or mitigating effects of discharge of contaminant or making of noise) for the expenditure is determined by the period for which a resource consent is granted; and
 
   - **(b)** the period of the grant of the resource consent is extended by more than 50% in a later income year or a new resource consent is granted for a period that is more than 50% of the total period of the resource consent.
 
@@ -54,4 +54,6 @@
 
 - Section CB 28(1): amended, on 2 June 2016, by section 6(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CB 28(5)﻿(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 28(7): amended (with effect on 1 April 2018), on 18 March 2019, by section 127(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 28(7)﻿(a): amended (with effect on 1 April 2018), on 18 March 2019, by section 127(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CB 28 list of defined terms *apply*: inserted, on 2 June 2016, by section 6(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

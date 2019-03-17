@@ -12,13 +12,13 @@
 
   - **(d)** to the extent to which a debit referred to in paragraph (b) is not offset under paragraph (c), a debit balance immediately arises in the imputation credit account of the group.
 
-### Amount of credit
+### Limit
 
 - **(1B)** The amount of the credit referred to in subsection (1) that is transferred to the imputation credit account of the group is limited to the lesser of—
 
   - **(a)** the amount of the debit balance in the imputation credit account of the group referred to in subsection (1)﻿(d); and
 
-  - **(b)** the amount of the credit balance of the imputation credit account of the group company referred to in subsection (1)﻿(a), determined at the time of the debit to the imputation credit account of the group referred to in subsection (1)﻿(b).
+  - **(b)** the amount of the credit balance of the imputation credit account of the group company referred to in subsection (1)﻿(a), d﻿etermined at the time of the debit to the imputation credit account of the group referred to in subsection (1)﻿(b).
 
 ### Table reference
 
@@ -49,7 +49,7 @@
 ## History
 
 - Section OP 22(1)﻿(c): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 174(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section OP 22(1)﻿(d): inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 174(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section OP 22(1B) heading: inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 174(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section OP 22(1B): inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 174(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 22(1)﻿(d): replaced (with effect on 29 March 2018), on 18 March 2019, by section 244(1) (and see section 244(3) and (4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section OP 22(1B) heading: replaced (with effect on 29 March 2018), on 18 March 2019, by section 244(2) (and see section 244(3) and (4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section OP 22(1B): replaced (with effect on 29 March 2018), on 18 March 2019, by section 244(2) (and see section 244(3) and (4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section OP 22(2): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

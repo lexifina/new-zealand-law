@@ -1,5 +1,7 @@
 # Section EH 59: Deposits from which refunds come
 
-Each refund a person is given is treated as coming from the total amount of their deposits in the order in which they made the deposits.
+*[repealed]*
 
-*Defined in this Act: amount, deposit, person*
+## History
+
+- Section EH 59: repealed, on 18 March 2019, by section 169(8) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

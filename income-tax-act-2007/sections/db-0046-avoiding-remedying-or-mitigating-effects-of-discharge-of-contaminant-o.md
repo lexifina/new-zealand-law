@@ -1,4 +1,4 @@
-# Section DB 46: Avoiding, remedying, or mitigating effects of discharge of contaminant
+# Section DB 46: Avoiding, remedying, or mitigating effects of discharge of contaminant or making of noise
 
 ### When this section applies
 
@@ -8,7 +8,7 @@
 
   - **(b)** the person incurs, in the business or in ending the operations of the business, expenditure that is—
 
-    - **(i)** of a kind listed in schedule 19, in either part A or B (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in schedule 19, part C; and
+    - **(i)** of a kind listed in schedule 19, in either part A or B (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant or making of noise) and not in schedule 19, part C; and
 
     - **(ii)** not incurred in relation to revenue account property other than land that is subject to section CB 8 (Disposal: land used for landfill, if notice of election); and
 
@@ -83,4 +83,6 @@
 
 ## History
 
+- Section DB 46 heading: amended (with effect on 1 April 2018), on 18 March 2019, by section 152(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section DB 46(1)﻿(b)﻿(i): amended (with effect on 1 April 2018), on 18 March 2019, by section 152(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section DB 46(1)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 38(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

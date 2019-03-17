@@ -21,19 +21,27 @@
 
 - **(3)** If an election under subsection (2) is made, the trust is treated as follows:
 
-  - **(a)** as a foreign trust to the extent to which the distribution consists of an amount derived by the trustee before the date of the election:
+  - **(a)** as a foreign trust to the extent to which the distribution consists of an amount derived by the trustee before the date of the election and which does not give rise after the transition date to an income tax liability that is paid before the distribution is made:
 
-  - **(b)** as a complying trust to the extent to which the distribution consists of an amount derived by the trustee on or after the date on which the election is made, if the requirements of section HC 10(1)﻿(a) are met for the trustee income derived after the date of the election:
+  - **(b)** as a complying trust to the extent to which the distribution consists of an amount that is derived by the trustee—
 
-  - **(c)** as a non-complying trust if the election is made but the requirements of section HC 10(1)﻿(a) are not met, for any distribution not within paragraph (a).
+    - **(i)** before the date of the election and gives rise on or after the transition date to an income tax liability that is paid before the distribution is made; or
+
+    - **(ii)** on or after the date of the election, if the requirements of section HC 10(1)﻿(a) are met for the trustee income derived on or after the date of the election:
+
+  - **(c)** as a non-complying trust to the extent to which the distribution consists of an amount that would not be included in a distribution described in paragraphs (a) and (b).
 
 ### Tax consequences when no election made
 
 - **(4)** If an election under subsection (2) is not made, the trust is treated as follows:
 
-  - **(a)** as a foreign trust to the extent to which the distribution consists of an amount derived by the trustee before the election expiry date:
+  - **(a)** as a foreign trust to the extent to which the distribution consists of an amount that is derived by the trustee before the election expiry date and does not give rise on or after the transition date to an income tax liability:
 
-  - **(b)** as a non-complying trust to the extent to which a distribution consists of an amount derived by the trustee on or after the election expiry date.
+  - **(b)** as a non-complying trust to the extent to which the distribution consists of an amount that is derived by the trustee—
+
+    - **(i)** before the election expiry date and gives rise on or after the transition date to an income tax liability; or
+
+    - **(ii)** on or after the election expiry date:
 
 ### Election expiry date
 
@@ -53,4 +61,8 @@
 
 ## History
 
-- Section HC 30(4)﻿(a): amended (with effect on 1 April 2008), on 30 June 2014, by section 123 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section HC 30(3)﻿(a): amended, on 18 March 2019, by section 212(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 30(3)﻿(b): replaced, on 18 March 2019, by section 212(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 30(3)﻿(c): replaced, on 18 March 2019, by section 212(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 30(4)﻿(a): replaced, on 18 March 2019, by section 212(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 30(4)﻿(b): replaced, on 18 March 2019, by section 212(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

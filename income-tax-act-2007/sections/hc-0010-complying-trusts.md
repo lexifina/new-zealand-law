@@ -26,7 +26,7 @@
 
     - **(i)** before the time of distribution; and
 
-    - **(ii)** within 12 months of the date on which the settlor referred to in section HC 30(1) becomes resident in New Zealand; and
+    - **(ii)** by the election expiry date given by section HC 30(5) for section HC 30(2); and
 
   - **(b)** the requirements of subsection (1)﻿(a) are met for trustee income derived after the election date.
 
@@ -43,5 +43,6 @@
 ## History
 
 - Section HC 10(1)﻿(ab): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 185(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 10(2)﻿(a)﻿(ii): replaced, on 18 March 2019, by section 208 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 10(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 185(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 10(4): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 185(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

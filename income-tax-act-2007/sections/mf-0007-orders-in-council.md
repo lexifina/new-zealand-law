@@ -4,17 +4,13 @@
 
 - **(1)** The Governor-General may, by Order in Council,—
 
-  - **(a)** increase the amounts in section MD 3(4)﻿(a)﻿(i) and (b)﻿(i) and (ii) (Calculation of family tax credit) by amounts that—
+  - **(a)** increase the amounts in section MD 3(4)﻿(a) and (b) (Calculation of family tax credit) by amounts that—
 
     - **(i)** correspond to the movement in the New Zealand Consumers Price Index that has not yet been taken into account by an increase:
 
     - **(ii)** are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 
-  - **(ab)** increase the amount in—
-
-    - **(i)** section MD 3(4)﻿(a)﻿(ii) to equal the corresponding amount in section MD 3(4)﻿(a)﻿(i), if the amount in section MD 3(4)﻿(a)﻿(i) would otherwise be the greater:
-
-    - **(ii)** section MD 3(4)﻿(b)﻿(iii) to equal the corresponding amount in section MD 3(4)﻿(b)﻿(ii), if the amount in section MD 3(4)﻿(b)﻿(ii) would otherwise be the greater:
+  - **(ab)**
 
   - **(b)** increase the amounts appearing as items in the formula for the in-work tax credit set out in section MD 10(3) (Calculation of in-work tax credit):
 
@@ -62,11 +58,7 @@
 
 ### Order in Council under subsection (1)﻿(ab)
 
-- **(2C)** An Order in Council must be made under subsection (1)﻿(ab) if an Order in Council under subsection (1)﻿(a) would otherwise result in—
-
-  - **(a)** the amount in section MD 3(4)﻿(a)﻿(i) exceeding the amount in section MD 3(4)﻿(a)﻿(ii):
-
-  - **(b)** the amount in section MD 3(4)﻿(b)﻿(ii) exceeding the amount in section MD 3(4)﻿(b)﻿(iii).
+- **(2C)**
 
 ### Timing of Order in Council
 
@@ -88,11 +80,12 @@
 
 ## History
 
+- Section MF 7(1)﻿(a): amended (with effect on 1 July 2018), on 18 March 2019, by section 241(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(1)﻿(a): amended, on 24 May 2011, by section 6(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(1)﻿(a): amended (with effect on 20 May 2010), on 28 May 2010, by section 94(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)﻿(a): amended, on 1 April 2008, by section 489(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)﻿(a)﻿(i): replaced, on 1 April 2018, by section 56(1) (and see section 56(4) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section MF 7(1)﻿(ab): inserted, on 24 May 2011, by section 6(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MF 7(1)﻿(ab): repealed (with effect on 1 July 2018), on 18 March 2019, by section 241(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(1)﻿(b): amended, on 1 April 2008, by section 489(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)﻿(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by section 94(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)﻿(d): amended, on 1 April 2008, by section 489(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -106,8 +99,8 @@
 - Section MF 7(2B) heading: replaced, on 1 April 2018, by section 56(3) (and see section 56(4) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2B): replaced, on 1 April 2018, by section 56(3) (and see section 56(4) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2B): amended, on 1 July 2018, by section 21(3) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section MF 7(2C) heading: inserted, on 24 May 2011, by section 6(3) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section MF 7(2C): inserted, on 24 May 2011, by section 6(3) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MF 7(2C) heading: repealed (with effect on 1 July 2018), on 18 March 2019, pursuant to section 241(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MF 7(2C): repealed (with effect on 1 July 2018), on 18 March 2019, by section 241(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(4) heading: amended, on 1 April 2008, by section 489(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(4): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section MF 7(4): amended, on 1 April 2008, by section 489(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

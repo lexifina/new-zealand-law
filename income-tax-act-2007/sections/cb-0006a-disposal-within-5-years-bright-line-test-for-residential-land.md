@@ -28,9 +28,9 @@
 
 - **(3)** Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the owner of a leasehold estate with a perpetual right of renewal, is income if the bright-line date for the freehold estate is within 5 years of the grant of the leasehold estate.
 
-### Contingent interest
+### Estate or interest acquired upon completion of land development or subdivision
 
-- **(4)** Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the freehold estate is within 5 years of the person acquiring an interest, in relation to the land, that is contingent upon the completion of the land development or subdivision.
+- **(4)** Despite subsection (1), an amount that a person derives from disposing of an estate or interest in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the estate or interest is within 5 years of the person entering into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
 
 ### Start of 5-year period for transfers by registration if trustees change
 
@@ -91,6 +91,10 @@
 - Section CB 6A(2)﻿(a)﻿(ii): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section CB 6A(3): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 6(1)﻿(e) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CB 6A(3): amended (with effect on 1 October 2015), on 13 May 2016, by section 40(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section CB 6A(4) heading: replaced (with effect on 1 October 2015), on 18 March 2019, by section 115(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 6A(4): amended (with effect on 1 October 2015), on 18 March 2019, by section 115(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 6A(4): amended (with effect on 1 October 2015), on 18 March 2019, by section 115(c) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 6A(4): amended (with effect on 1 October 2015), on 18 March 2019, by section 115(d) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CB 6A(4): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 6(1)﻿(f) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CB 6A(4): amended (with effect on 1 October 2015), on 13 May 2016, by section 40(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section CB 6A(4B) heading: inserted (with effect on 1 October 2015), on 21 February 2017, by section 62(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

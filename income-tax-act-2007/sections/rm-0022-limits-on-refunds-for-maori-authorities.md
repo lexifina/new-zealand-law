@@ -31,7 +31,7 @@
 
 ### Credit for provisional tax
 
-- **(5)** Despite subsection (4), the amount may be credited on a provisional tax instalment date if residual income tax is treated under section 120K of the Tax Administration Act 1994 as payable on the date set out in Part 7 of that Act.
+- **(5)** Despite subsection (4), the amount may be credited on a provisional tax instalment date if residual income tax is treated under the Tax Administration Act 1994 as payable on the date set out in Part 7 of that Act.
 
 ### Relationship with section RZ 6
 
@@ -42,3 +42,4 @@
 ## History
 
 - Section RM 22(1): amended (with effect on 1 April 2013), on 17 July 2013, by section 93 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 22(5): amended (with effect on 1 April 2008), on 18 March 2019, by section 268(1) (and see section 268(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

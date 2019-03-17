@@ -51,19 +51,19 @@
 
 ### Consideration: debtor
 
-- **(4)** The debtor is treated as having paid the amount of debt on the date on which the creditor forgives it, if—
+- **(4)** The debtor is treated as having paid the amount of debt on the date on which the creditor forgives it,—
 
-  - **(a)** the relevant debt, creditor, and debtor are described in subsection (1)﻿(a) or (b):
+  - **(a)** if the relevant debt, creditor, and debtor are described in subsection (1)﻿(a) or (b):
 
-  - **(b)** the proportional debt ratio for the amount equals the proportional ownership ratio.
+  - **(b)** to the extent to which the proportional debt ratio for the amount equals the proportional ownership ratio.
 
 ### Consideration: creditor
 
-- **(5)** The creditor is treated as having been paid the amount of debt on the date on which the creditor forgives it, if—
+- **(5)** The creditor is treated as having been paid the amount of debt on the date on which the creditor forgives it,—
 
-  - **(a)** the relevant debt, creditor, and debtor are described in subsection (1)﻿(a) or (b):
+  - **(a)** if the relevant debt, creditor, and debtor are described in subsection (1)﻿(a) or (b):
 
-  - **(b)** the proportional debt ratio for the amount equals the proportional ownership ratio.
+  - **(b)** to the extent to which the proportional debt ratio for the amount equals the proportional ownership ratio.
 
 ### Some definitions
 
@@ -81,3 +81,9 @@
 
 - Section EW 46C: inserted (with effect on 1 April 2008), on 30 March 2017, by section 75(1) (and see section 75(2)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EW 46C(2)﻿(ab): inserted, on 1 July 2017, by section 76 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EW 46C(4): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(1)﻿(a) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EW 46C(4)﻿(a): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(1)﻿(b) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EW 46C(4)﻿(b): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(1)﻿(c) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EW 46C(5): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(2)﻿(a) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EW 46C(5)﻿(a): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(2)﻿(b) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EW 46C(5)﻿(b): amended (with effect on 1 April 2008), on 18 March 2019, by section 181(2)﻿(c) (and see section 181(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

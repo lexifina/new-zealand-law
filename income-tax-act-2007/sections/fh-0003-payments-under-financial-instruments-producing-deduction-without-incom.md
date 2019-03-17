@@ -46,7 +46,7 @@
 
   - **(b)** *payee tax* is the total of amounts—
 
-    - **(i)** calculated by multiplying the amount of the payment that is recognised by the payee jurisdiction as income arising from the payment received by the payee with a timing that meets the requirements of subsection (6) by the rate of tax imposed by the taxation law of the payee jurisdiction on the class of income that the payee is recognised as receiving:
+    - **(i)** calculated by multiplying the amount of the payment that is recognised by the payee jurisdiction as ordinary income arising from the payment received by the payee with a timing that meets the requirements of subsection (6) by the rate of tax imposed by the taxation law of the payee jurisdiction on the class of income that the payee is recognised as receiving:
 
     - **(ii)** of income tax imposed by a country or territory outside New Zealand on a person (the *CFC payee*) other than the payee, on an amount of income corresponding to attributed CFC income relating to the payment and attributed to the CFC payee with a timing that meets the requirements of subsection (6) plus the amount of any credit for withholding tax on the payment taken into account in determining the amount of income tax imposed:
 
@@ -81,3 +81,4 @@
 ## History
 
 - Section FH 3: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) and (3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 3(5)﻿(b)﻿(i): amended (with effect on 1 July 2018), on 18 March 2019, by section 195(1) (and see section 195(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

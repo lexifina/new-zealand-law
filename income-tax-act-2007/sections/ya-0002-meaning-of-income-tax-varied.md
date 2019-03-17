@@ -24,7 +24,7 @@
 
   - **(a)** section BB 3(1):
 
-  - **(b)** sections BG 1 (Tax avoidance) and GA 1 (Commissioner’s power to adjust):
+  - **(b)** sections BG 1 (Tax avoidance), GA 1 (Commissioner’s power to adjust), and GB 54 (Arrangements involving establishments):
 
   - **(c)** the definition of **tax avoidance**.
 
@@ -63,6 +63,7 @@
 
 ## History
 
+- Section YA 2(3)﻿(b): amended (with effect on 1 July 2018), on 18 March 2019, by section 279(1) (and see section 279(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 2(5): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 133(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 2(6) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 558(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 2(6): repealed (with effect on 30 June 2009), on 6 October 2009, by section 558(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

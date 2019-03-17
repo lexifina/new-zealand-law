@@ -73,6 +73,8 @@
 
 > Heading: inserted (with effect on 1 September 2015), on 30 March 2017, by section 12 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
+> Heading: inserted (with effect on 1 July 2017), on 18 March 2019, by section 121 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 > Heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 26(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -112,6 +114,10 @@
 *Exclusions for bodies controlled by local authorities*
 
 - [Section CB 15C: Council-controlled organisations and other companies](sections/cb-0015c-council-controlled-organisations-and-other-companies.md)
+
+*Exclusions for Housing New Zealand Corporation and wholly-owned group*
+
+- [Section CB 15D: Housing New Zealand Corporation and wholly-owned group](sections/cb-0015d-housing-new-zealand-corporation-and-wholly-owned-group.md)
 
 *Exclusions for residential land*
 
@@ -372,6 +378,8 @@
 - [Section CG 7B: Disposals or applications after earlier deductions](sections/cg-0007b-disposals-or-applications-after-earlier-deductions.md)
 - [Section CG 7C: Disposal or rerecognition of derecognised non-depreciable assets](sections/cg-0007c-disposal-or-rerecognition-of-derecognised-non-depreciable-assets.md)
 - [Section CG 8: Capital contributions](sections/cg-0008-capital-contributions.md)
+- [Section CG 8B: Recoveries after deductions for high-priced bloodstock removed from New Zealand](sections/cg-0008b-recoveries-after-deductions-for-high-priced-bloodstock-removed-from-ne.md)
+- [Section CG 8C: Recoveries after deductions for high-priced bloodstock disposed of to non-residents](sections/cg-0008c-recoveries-after-deductions-for-high-priced-bloodstock-disposed-of-to.md)
 - [Section CG 9: Recovery of deductions for aircraft engine overhaul](sections/cg-0009-recovery-of-deductions-for-aircraft-engine-overhaul.md)
 
 #### Subpart CH: Adjustments
@@ -678,6 +686,7 @@
 *Income of certain entities*
 
 - [Section CW 38: Public authorities](sections/cw-0038-public-authorities.md)
+- [Section CW 38B: Public purpose Crown-controlled companies](sections/cw-0038b-public-purpose-crown-controlled-companies.md)
 - [Section CW 39: Local authorities](sections/cw-0039-local-authorities.md)
 - [Section CW 40: Local and regional promotion bodies](sections/cw-0040-local-and-regional-promotion-bodies.md)
 - [Section CW 40B: Te Urewera Board](sections/cw-0040b-te-urewera-board.md)
@@ -695,6 +704,7 @@
 - [Section CW 50: Veterinary services bodies](sections/cw-0050-veterinary-services-bodies.md)
 - [Section CW 51: Herd improvement bodies](sections/cw-0051-herd-improvement-bodies.md)
 - [Section CW 52: Community trusts](sections/cw-0052-community-trusts.md)
+- [Section CW 52B: Disability support services](sections/cw-0052b-disability-support-services.md)
 - [Section CW 53: Distributions from complying trusts](sections/cw-0053-distributions-from-complying-trusts.md)
 - [Section CW 54: Foreign-sourced amounts derived by trustees](sections/cw-0054-foreign-sourced-amounts-derived-by-trustees.md)
 - [Section CW 55: Maori authority distributions](sections/cw-0055-maori-authority-distributions.md)
@@ -928,6 +938,7 @@
 - [Section CZ 23: Employee benefits for Canterbury earthquake relief: exempt income](sections/cz-0023-employee-benefits-for-canterbury-earthquake-relief-exempt-income.md)
 - [Section CZ 24: Employee benefits for Canterbury earthquake relief: not fringe benefits](sections/cz-0024-employee-benefits-for-canterbury-earthquake-relief-not-fringe-benefits.md)
 - [Section CZ 25: Land and buildings as revenue account property affected by Canterbury earthquakes and replaced—insurance or compensation, Government purchase](sections/cz-0025-land-and-buildings-as-revenue-account-property-affected-by-canterbury.md)
+- [Section CZ 25B: Land and buildings as revenue account property affected by Hurunui/Kaikōura earthquakes and replaced—insurance or compensation](sections/cz-0025b-land-and-buildings-as-revenue-account-property-affected-by-hurunui-kai.md)
 - [Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases](sections/cz-0026-land-and-buildings-affected-by-canterbury-earthquakessections-cb-9-to.md)
 - [Section CZ 27: Prior bad debt deductions clawback](sections/cz-0027-prior-bad-debt-deductions-clawback.md)
 - [Section CZ 28: Transitional provision for mineral mining: previously appropriated mining expenditure](sections/cz-0028-transitional-provision-for-mineral-mining-previously-appropriated-mini.md)
@@ -937,6 +948,7 @@
 - [Section CZ 32: Treatment of certain petroleum storage facilities](sections/cz-0032-treatment-of-certain-petroleum-storage-facilities.md)
 - [Section CZ 33: Transitional exception for accommodation provided to ministers of religion](sections/cz-0033-transitional-exception-for-accommodation-provided-to-ministers-of-reli.md)
 - [Section CZ 34: Income arising from tax accounting provision for aircraft engine overhauls](sections/cz-0034-income-arising-from-tax-accounting-provision-for-aircraft-engine-overh.md)
+- [Section CZ 35: Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years](sections/cz-0035-treatment-of-backdated-payments-for-social-rehabilitation-200809-to-20.md)
 - [Section CZ 35: Amounts derived by Te Kōwhatu Tū Moana](sections/cz-0035-amounts-derived-by-te-kowhatu-tu-moana.md)
 
 ### Part D: Deductions
@@ -1063,7 +1075,7 @@
 
 *Pollution control*
 
-- [Section DB 46: Avoiding, remedying, or mitigating effects of discharge of contaminant](sections/db-0046-avoiding-remedying-or-mitigating-effects-of-discharge-of-contaminant.md)
+- [Section DB 46: Avoiding, remedying, or mitigating effects of discharge of contaminant or making of noise](sections/db-0046-avoiding-remedying-or-mitigating-effects-of-discharge-of-contaminant-o.md)
 
 *Repayments*
 
@@ -1317,7 +1329,7 @@
 #### Subpart DQ: Income equalisation schemes and environmental restoration accounts schemes
 
 - [Section DQ 1: Main income equalisation scheme](sections/dq-0001-main-income-equalisation-scheme.md)
-- [Section DQ 2: Adverse event income equalisation scheme](sections/dq-0002-adverse-event-income-equalisation-scheme.md)
+- [Section DQ 2: Adverse event income equalisation scheme](sections/dq-0002-adverse-event-income-equalisation-scheme.md) *(repealed)*
 - [Section DQ 3: Thinning operations income equalisation scheme](sections/dq-0003-thinning-operations-income-equalisation-scheme.md)
 - [Section DQ 4: Environmental restoration accounts scheme](sections/dq-0004-environmental-restoration-accounts-scheme.md)
 
@@ -1629,6 +1641,7 @@
 
 - [Section EC 38: Application of sections EC 39 to EC 48](sections/ec-0038-application-of-sections-ec-39-to-ec-48.md)
 - [Section EC 39: First income year in breeding business](sections/ec-0039-first-income-year-in-breeding-business.md)
+- [Section EC 39B: Stud-founding bloodstock and related terms](sections/ec-0039b-stud-founding-bloodstock-and-related-terms.md)
 - [Section EC 40: Later income years in breeding business](sections/ec-0040-later-income-years-in-breeding-business.md)
 - [Section EC 41: Reduction: bloodstock not previously used for breeding in New Zealand other than as shuttle stallions](sections/ec-0041-reduction-bloodstock-not-previously-used-for-breeding-in-new-zealand-o.md)
 - [Section EC 42: Reduction: bloodstock previously used for breeding in New Zealand](sections/ec-0042-reduction-bloodstock-previously-used-for-breeding-in-new-zealand.md)
@@ -1637,6 +1650,10 @@
 - [Section EC 45: Residual value of bloodstock](sections/ec-0045-residual-value-of-bloodstock.md)
 - [Section EC 46: Use of bloodstock for racing](sections/ec-0046-use-of-bloodstock-for-racing.md)
 - [Section EC 47: Change of use of bloodstock in course of business](sections/ec-0047-change-of-use-of-bloodstock-in-course-of-business.md)
+- [Section EC 47B: Removal of high-priced bloodstock from New Zealand after earlier deductions](sections/ec-0047b-removal-of-high-priced-bloodstock-from-new-zealand-after-earlier-deduc.md)
+- [Section EC 47C: When prospective breeders treated as being in breeding business](sections/ec-0047c-when-prospective-breeders-treated-as-being-in-breeding-business.md)
+- [Section EC 47D: Change of prospective bloodstock breeders’ expectation or intention after earlier deductions](sections/ec-0047d-change-of-prospective-bloodstock-breeders-expectation-or-intention-aft.md)
+- [Section EC 47E: Prospective breeders commencing actual breeding businesses](sections/ec-0047e-prospective-breeders-commencing-actual-breeding-businesses.md)
 - [Section EC 48: Replacement breeding stock](sections/ec-0048-replacement-breeding-stock.md)
 
 #### Subpart ED: Valuation of excepted financial arrangements
@@ -1779,6 +1796,26 @@
 
 #### Subpart EH: Income equalisation schemes
 
+> Heading: repealed, on 18 March 2019, by section 169(1) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: repealed, on 18 March 2019, by section 169(1) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: repealed, on 18 March 2019, by section 169(2) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: repealed, on 18 March 2019, by section 169(3) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: repealed, on 18 March 2019, by section 169(4) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: repealed, on 18 March 2019, by section 169(5) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: repealed, on 18 March 2019, by section 169(6) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: repealed, on 18 March 2019, by section 169(7) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: repealed, on 18 March 2019, by section 169(8) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: repealed, on 18 March 2019, by section 169(9) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 
 *Introductory provisions*
 
@@ -1854,55 +1891,55 @@
 
 *Application*
 
-- [Section EH 37: Persons to whom adverse event income equalisation scheme applies](sections/eh-0037-persons-to-whom-adverse-event-income-equalisation-scheme-applies.md)
+- [Section EH 37: Persons to whom adverse event income equalisation scheme applies](sections/eh-0037-persons-to-whom-adverse-event-income-equalisation-scheme-applies.md) *(repealed)*
 
 *Deposits and accounts*
 
-- [Section EH 38: Adverse event deposit](sections/eh-0038-adverse-event-deposit.md)
-- [Section EH 39: Adverse event income equalisation account](sections/eh-0039-adverse-event-income-equalisation-account.md)
+- [Section EH 38: Adverse event deposit](sections/eh-0038-adverse-event-deposit.md) *(repealed)*
+- [Section EH 39: Adverse event income equalisation account](sections/eh-0039-adverse-event-income-equalisation-account.md) *(repealed)*
 
 *Interest*
 
-- [Section EH 40: Interest on deposits in adverse event income equalisation account](sections/eh-0040-interest-on-deposits-in-adverse-event-income-equalisation-account.md)
+- [Section EH 40: Interest on deposits in adverse event income equalisation account](sections/eh-0040-interest-on-deposits-in-adverse-event-income-equalisation-account.md) *(repealed)*
 
 *Deduction*
 
-- [Section EH 41: Deduction of deposit](sections/eh-0041-deduction-of-deposit.md)
+- [Section EH 41: Deduction of deposit](sections/eh-0041-deduction-of-deposit.md) *(repealed)*
 
 *Refunds: automatic*
 
-- [Section EH 42: Refund of excess deposit](sections/eh-0042-refund-of-excess-deposit.md)
-- [Section EH 43: Income does not include excess deposit](sections/eh-0043-income-does-not-include-excess-deposit.md)
+- [Section EH 42: Refund of excess deposit](sections/eh-0042-refund-of-excess-deposit.md) *(repealed)*
+- [Section EH 43: Income does not include excess deposit](sections/eh-0043-income-does-not-include-excess-deposit.md) *(repealed)*
 
 *Refunds: on application*
 
-- [Section EH 44: Application for refund by person, trustee of estate, Official Assignee, or liquidator](sections/eh-0044-application-for-refund-by-person-trustee-of-estate-official-assignee-o.md)
-- [Section EH 45: Refund on application](sections/eh-0045-refund-on-application.md)
-- [Section EH 46: Income when refund given on application](sections/eh-0046-income-when-refund-given-on-application.md)
-- [Section EH 47: Refund on retirement](sections/eh-0047-refund-on-retirement.md)
-- [Section EH 48: Income when refund given on retirement, and election to allocate amount to earlier year](sections/eh-0048-income-when-refund-given-on-retirement-and-election-to-allocate-amount.md)
-- [Section EH 49: Refund on death](sections/eh-0049-refund-on-death.md)
-- [Section EH 50: Income when refund given on death](sections/eh-0050-income-when-refund-given-on-death.md)
-- [Section EH 51: Income when refund given on death, and election to allocate amount to earlier year](sections/eh-0051-income-when-refund-given-on-death-and-election-to-allocate-amount-to-e.md)
-- [Section EH 52: Income when refund given on death, and election to allocate amount to later year or years](sections/eh-0052-income-when-refund-given-on-death-and-election-to-allocate-amount-to-l.md)
-- [Section EH 53: Refund on bankruptcy](sections/eh-0053-refund-on-bankruptcy.md)
-- [Section EH 54: Income when refund given on bankruptcy](sections/eh-0054-income-when-refund-given-on-bankruptcy.md)
-- [Section EH 55: Refund on liquidation](sections/eh-0055-refund-on-liquidation.md)
-- [Section EH 56: Income when refund given on liquidation](sections/eh-0056-income-when-refund-given-on-liquidation.md)
+- [Section EH 44: Application for refund by person, trustee of estate, Official Assignee, or liquidator](sections/eh-0044-application-for-refund-by-person-trustee-of-estate-official-assignee-o.md) *(repealed)*
+- [Section EH 45: Refund on application](sections/eh-0045-refund-on-application.md) *(repealed)*
+- [Section EH 46: Income when refund given on application](sections/eh-0046-income-when-refund-given-on-application.md) *(repealed)*
+- [Section EH 47: Refund on retirement](sections/eh-0047-refund-on-retirement.md) *(repealed)*
+- [Section EH 48: Income when refund given on retirement, and election to allocate amount to earlier year](sections/eh-0048-income-when-refund-given-on-retirement-and-election-to-allocate-amount.md) *(repealed)*
+- [Section EH 49: Refund on death](sections/eh-0049-refund-on-death.md) *(repealed)*
+- [Section EH 50: Income when refund given on death](sections/eh-0050-income-when-refund-given-on-death.md) *(repealed)*
+- [Section EH 51: Income when refund given on death, and election to allocate amount to earlier year](sections/eh-0051-income-when-refund-given-on-death-and-election-to-allocate-amount-to-e.md) *(repealed)*
+- [Section EH 52: Income when refund given on death, and election to allocate amount to later year or years](sections/eh-0052-income-when-refund-given-on-death-and-election-to-allocate-amount-to-l.md) *(repealed)*
+- [Section EH 53: Refund on bankruptcy](sections/eh-0053-refund-on-bankruptcy.md) *(repealed)*
+- [Section EH 54: Income when refund given on bankruptcy](sections/eh-0054-income-when-refund-given-on-bankruptcy.md) *(repealed)*
+- [Section EH 55: Refund on liquidation](sections/eh-0055-refund-on-liquidation.md) *(repealed)*
+- [Section EH 56: Income when refund given on liquidation](sections/eh-0056-income-when-refund-given-on-liquidation.md) *(repealed)*
 
 *Refunds: general provisions*
 
-- [Section EH 57: Amendment of assessment](sections/eh-0057-amendment-of-assessment.md)
-- [Section EH 58: Minimum refund](sections/eh-0058-minimum-refund.md)
-- [Section EH 59: Deposits from which refunds come](sections/eh-0059-deposits-from-which-refunds-come.md)
+- [Section EH 57: Amendment of assessment](sections/eh-0057-amendment-of-assessment.md) *(repealed)*
+- [Section EH 58: Minimum refund](sections/eh-0058-minimum-refund.md) *(repealed)*
+- [Section EH 59: Deposits from which refunds come](sections/eh-0059-deposits-from-which-refunds-come.md) *(repealed)*
 
 *Transfers*
 
-- [Section EH 60: Transfer of deposit](sections/eh-0060-transfer-of-deposit.md)
+- [Section EH 60: Transfer of deposit](sections/eh-0060-transfer-of-deposit.md) *(repealed)*
 
 *Definitions*
 
-- [Section EH 61: Meaning of adverse event maximum deposit](sections/eh-0061-meaning-of-adverse-event-maximum-deposit.md)
+- [Section EH 61: Meaning of adverse event maximum deposit](sections/eh-0061-meaning-of-adverse-event-maximum-deposit.md) *(repealed)*
 - [Section EH 62: Other definitions](sections/eh-0062-other-definitions.md)
 
 *Thinning operations income equalisation scheme*
@@ -2153,6 +2190,7 @@
 - [Section EW 33: Consideration for hire purchase agreement or finance lease](sections/ew-0033-consideration-for-hire-purchase-agreement-or-finance-lease.md)
 - [Section EW 33B: Foreign ASAPs: designated FX hedges](sections/ew-0033b-foreign-asaps-designated-fx-hedges.md)
 - [Section EW 33C: Consideration in foreign currency: some agreements for sale and purchase](sections/ew-0033c-consideration-in-foreign-currency-some-agreements-for-sale-and-purchas.md)
+- [Section EW 33D: Foreign ASAPs: contingencies for business combinations](sections/ew-0033d-foreign-asaps-contingencies-for-business-combinations.md)
 - [Section EW 34: Consideration in foreign currency](sections/ew-0034-consideration-in-foreign-currency.md)
 - [Section EW 35: Value relevant for non-financial arrangements rule](sections/ew-0035-value-relevant-for-non-financial-arrangements-rule.md)
 
@@ -2525,6 +2563,8 @@
 
 > Heading: inserted, on 30 March 2017 (applying for the 2015–16 and later income years), by section 93(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
+> Heading: inserted, on 18 March 2019, by section 191 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 
 *Life insurance*
 
@@ -2540,6 +2580,7 @@
 - [Section EZ 4: Valuation of livestock bailed or leased as at 2 September 1992](sections/ez-0004-valuation-of-livestock-bailed-or-leased-as-at-2-september-1992.md)
 - [Section EZ 5: Reduction: bloodstock not previously used for breeding in New Zealand: pre-1 August 2006](sections/ez-0005-reduction-bloodstock-not-previously-used-for-breeding-in-new-zealand-p.md)
 - [Section EZ 6: Reduction: broodmare previously used for breeding in New Zealand: pre-1 August 2006](sections/ez-0006-reduction-broodmare-previously-used-for-breeding-in-new-zealand-pre-1.md)
+- [Section EZ 6B: National minimum price threshold for 2019 calendar year](sections/ez-0006b-national-minimum-price-threshold-for-2019-calendar-year.md)
 
 *Patent rights*
 
@@ -2677,6 +2718,10 @@
 
 - [Section EZ 78: Insurance for Hurunui/Kaikōura earthquake damage of property: treatment as disposal and reacquisition](sections/ez-0078-insurance-for-hurunui-kaikoura-earthquake-damage-of-property-treatment.md)
 - [Section EZ 79: Insurance for Hurunui/Kaikōura earthquake damage of property: limit on depreciation recovery income](sections/ez-0079-insurance-for-hurunui-kaikoura-earthquake-damage-of-property-limit-on.md)
+
+*Adverse event income equalisation accounts*
+
+- [Section EZ 80: Transfers of deposits when adverse event income equalisation accounts abolished](sections/ez-0080-transfers-of-deposits-when-adverse-event-income-equalisation-accounts.md)
 
 ### Part F: Recharacterisation of certain transactions
 
@@ -3759,7 +3804,7 @@
 - [Section HM 25: When entity no longer meets investment or investor requirements](sections/hm-0025-when-entity-no-longer-meets-investment-or-investor-requirements.md)
 - [Section HM 26: Starting life insurance business](sections/hm-0026-starting-life-insurance-business.md)
 - [Section HM 27: When multi-rate PIE no longer meets investor interest adjustment requirements](sections/hm-0027-when-multi-rate-pie-no-longer-meets-investor-interest-adjustment-requi.md)
-- [Section HM 28: When listed PIE no longer meets crediting requirement](sections/hm-0028-when-listed-pie-no-longer-meets-crediting-requirement.md)
+- [Section HM 28: When listed PIE no longer meets requirements](sections/hm-0028-when-listed-pie-no-longer-meets-requirements.md)
 - [Section HM 29: Choosing to cancel status](sections/hm-0029-choosing-to-cancel-status.md)
 - [Section HM 30: When foreign PIE equivalent no longer meets requirements](sections/hm-0030-when-foreign-pie-equivalent-no-longer-meets-requirements.md)
 
@@ -3867,7 +3912,7 @@
 
 > Heading: added (with effect on 1 April 2008), on 6 October 2009, by section 294(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: amended (with effect on 1 June 2010), on 7 September 2010, by section 76 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Heading: amended, on 18 March 2019, by section 221(1) (and see section 221(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Heading: inserted (with effect on 14 April 2014), on 30 June 2014, by section 128 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
@@ -3895,11 +3940,12 @@
 
 - [Section HR 8: Transitional residents](sections/hr-0008-transitional-residents.md)
 
-*Financial institution special purpose vehicles*
+*Debt funding special purpose vehicles*
 
-- [Section HR 9: Financial institution special purpose vehicles are transparent](sections/hr-0009-financial-institution-special-purpose-vehicles-are-transparent.md)
+- [Section HR 9: Debt funding special purpose vehicles are transparent if election made by originator](sections/hr-0009-debt-funding-special-purpose-vehicles-are-transparent-if-election-made.md)
+- [Section HR 9BA: Elections to treat debt funding special purpose vehicles as transparent](sections/hr-0009ba-elections-to-treat-debt-funding-special-purpose-vehicles-as-transparen.md)
 - [Section HR 9B: Bankruptcy-remote property during application of section HR 9](sections/hr-0009b-bankruptcy-remote-property-during-application-of-section-hr-9.md)
-- [Section HR 10: What happens when vehicle stops being financial institution special purpose vehicle?](sections/hr-0010-what-happens-when-vehicle-stops-being-financial-institution-special-pu.md)
+- [Section HR 10: What happens when vehicle stops being transparent debt funding special purpose vehicle?](sections/hr-0010-what-happens-when-vehicle-stops-being-transparent-debt-funding-special.md)
 
 *Non-exempt charities: cessation of tax-exempt status*
 
@@ -3924,6 +3970,8 @@
 - [Section HZ 6: Saving of binding rules relating to portfolio investment entities](sections/hz-0006-saving-of-binding-rules-relating-to-portfolio-investment-entities.md)
 - [Section HZ 7: Saving of binding rulings relating to settlements on trusts](sections/hz-0007-saving-of-binding-rulings-relating-to-settlements-on-trusts.md)
 - [Section HZ 8: Retrospective transitional provision for market valuation under section HB 4](sections/hz-0008-retrospective-transitional-provision-for-market-valuation-under-sectio.md)
+- [Section HZ 9: Elections to treat existing debt funding special purpose vehicles as transparent](sections/hz-0009-elections-to-treat-existing-debt-funding-special-purpose-vehicles-as-t.md)
+- [Section HZ 10: What happens when election is made under section HZ 9?](sections/hz-0010-what-happens-when-election-is-made-under-section-hz-9.md)
 
 ### Part I: Treatment of tax losses
 
@@ -6065,6 +6113,8 @@
 *Non-resident financial arrangement income*
 
 - [Section RZ 13: Treatment of prepayments](sections/rz-0013-treatment-of-prepayments.md)
+- [Section RZ 15: Treatment of certain refunds made on income statements: 1 April 2008 to 31 March 2019](sections/rz-0015-treatment-of-certain-refunds-made-on-income-statements-1-april-2008-to.md)
+- [Section RZ 16: Treatment of certain refunds not paid within 4-year period: 1 April 2008 to 31 March 2013](sections/rz-0016-treatment-of-certain-refunds-not-paid-within-4-year-period-1-april-200.md)
 
 ### Part Y: Definitions and related matters
 
@@ -6198,6 +6248,7 @@
 - [Section YZ 2: Saving of effect of section 394L(4A) of Income Tax Act 1976](sections/yz-0002-saving-of-effect-of-section-394l-4a-of-income-tax-act-1976.md)
 - [Section YZ 3: Saving effect of section DF 5 of Income Tax Act 1994](sections/yz-0003-saving-effect-of-section-df-5-of-income-tax-act-1994.md)
 - [Section YZ 4: Saving of effect of certain terms defined in Canterbury Earthquake Recovery Act 2011](sections/yz-0004-saving-of-effect-of-certain-terms-defined-in-canterbury-earthquake-rec.md)
+- [Section YZ 5: New Zealand Memorial Museum Trust — Le Quesnoy: sunset](sections/yz-0005-new-zealand-memorial-museum-trust-le-quesnoy-sunset.md)
 
 ### Part Z: Repeals, amendments, and savings
 
@@ -6223,7 +6274,9 @@
 - [Schedule 14: Depreciable intangible property](schedules/0014-depreciable-intangible-property.md)
 - [Schedule 17: Types and classes of livestock](schedules/0017-types-and-classes-of-livestock.md)
 - [Schedule 18: Categories of livestock for which national standard costs to be declared](schedules/0018-categories-of-livestock-for-which-national-standard-costs-to-be-declar.md)
-- [Schedule 19: Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant](schedules/0019-expenditure-in-avoiding-remedying-or-mitigating-detrimental-effects-of.md)
+- [Schedule 18B: Premier yearling sales](schedules/0018b-premier-yearling-sales.md)
+- [Schedule 18C: Breeds and classes of bloodstock](schedules/0018c-breeds-and-classes-of-bloodstock.md)
+- [Schedule 19: Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant or making of noise](schedules/0019-expenditure-in-avoiding-remedying-or-mitigating-detrimental-effects-of.md)
 - [Schedule 20: Expenditure on farming, horticultural, aquacultural, and forestry improvements](schedules/0020-expenditure-on-farming-horticultural-aquacultural-and-forestry-improve.md)
 - [Schedule 21: Expenditure and activities related to research and development](schedules/0021-expenditure-and-activities-related-to-research-and-development.md) *(repealed)*
 - [Schedule 22: Proscribed R&D activities](schedules/0022-proscribed-r-d-activities.md)
@@ -6238,6 +6291,7 @@
 - [Schedule 32: Recipients of charitable or other public benefit gifts](schedules/0032-recipients-of-charitable-or-other-public-benefit-gifts.md)
 - [Schedule 33: Default fractions of foreign superannuation withdrawals](schedules/0033-default-fractions-of-foreign-superannuation-withdrawals.md)
 - [Schedule 34: Community housing trusts and companies: income and assets of beneficiaries and clients](schedules/0034-community-housing-trusts-and-companies-income-and-assets-of-beneficiar.md)
+- [Schedule 35: Public purpose Crown-controlled companies](schedules/0035-public-purpose-crown-controlled-companies.md)
 - [Schedule 36: Government enterprises](schedules/0036-government-enterprises.md)
 - [Schedule 37: Statutory producer boards](schedules/0037-statutory-producer-boards.md)
 - [Schedule 38: Acts exempting income from tax: income included in family scheme income](schedules/0038-acts-exempting-income-from-tax-income-included-in-family-scheme-income.md)

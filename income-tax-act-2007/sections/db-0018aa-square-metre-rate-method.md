@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** A person may choose to apply this section to determine the amount of a deduction, in an income year, for the proportion of business use of a building (the *premises*) that is used partly for business purposes and partly for other purposes.
+- **(1)** A person may choose to apply this section to determine the amount of a deduction, in an income year, for the proportion of business use of a premises (the *premises*) that is used partly for business purposes and partly for other purposes.
 
 ### Amount of deduction
 
@@ -14,11 +14,11 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** *total premise costs* is the total amount of actual mortgage interest, rates, and rent that the person has paid with respect to the premises in the income year:
+  - **(a)** *total premise costs* is the total amount of actual mortgage interest, rates, and rent that the person has paid with respect to buildings and their curtilage on the premises in the income year:
 
-  - **(b)** *business proportion* is determined by dividing business square metres by the total area of the premises in square metres:
+  - **(b)** *business proportion* is determined by dividing business square metres by the total area of buildings on the premises in square metres:
 
-  - **(c)** *business square metres* is the total area, in square metres, of any separately identifiable parts of the premises that are used primarily for business purposes:
+  - **(c)** *business square metres* is the total area, in square metres, of any separately identifiable parts of buildings on the premises that are used primarily for business purposes:
 
   - **(d)** *square metre rate* is the applicable square metre rate that is published by the Commissioner.
 
@@ -35,3 +35,5 @@
 ## History
 
 - Section DB 18AA: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 71(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DB 18AA(1): amended (with effect on 1 April 2017), on 18 March 2019, by section 150(1) (and see section 150(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section DB 18AA(3): replaced (with effect on 1 April 2017), on 18 March 2019, by section 150(2) (and see section 150(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

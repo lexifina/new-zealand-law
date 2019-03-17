@@ -1,8 +1,12 @@
 # Section YC 12: Public unit trusts
 
-### When this section applies
+### Application by public unit trust
 
-- **(1)** This section applies in relation to a public unit trust if the public unit trust chooses to apply it.
+- **(1)** Subsections (2) to (4) apply in relation to a public unit trust if the public unit trust chooses to apply them.
+
+### Application by subsidiaries
+
+- **(1B)** A person in which a public unit trust holds an ownership interest may choose, when determining the holders of ownership interests in the person, to treat section YC 4 as not applying to the public unit trust as a shareholder company for the person and to treat the ownership interest as being held in the way described in subsection (2).
 
 ### Unit holders treated as notional single person
 
@@ -36,5 +40,9 @@
 
 ## History
 
+- Section YC 12(1) heading: replaced (with effect on 1 April 2008), on 18 March 2019, by section 280(1) (and see section 280(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YC 12(1): replaced (with effect on 1 April 2008), on 18 March 2019, by section 280(1) (and see section 280(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YC 12(1B) heading: inserted (with effect on 1 April 2008), on 18 March 2019, by section 280(2) (and see section 280(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YC 12(1B): inserted (with effect on 1 April 2008), on 18 March 2019, by section 280(2) (and see section 280(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YC 12(4)﻿(b): repealed, on 1 April 2017, by section 291(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YC 12 list of defined terms *FDP account*: repealed, on 1 April 2017, by section 291(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

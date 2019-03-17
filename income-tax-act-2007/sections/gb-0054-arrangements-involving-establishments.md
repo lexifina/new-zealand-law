@@ -10,7 +10,7 @@
 
     - **(ii)** a person in New Zealand (the *intermediary*), who makes under the arrangement a supply of the goods or services to another person in New Zealand (the *recipient*) whose existence is known to the facilitator referred to in paragraph (b), at the time of the facilitated supply; and
 
-  - **(b)** a person (the *facilitator*), who is not an intermediary for the facilitated supply, carries out in New Zealand under the arrangement an activity for the purpose of bringing about the facilitated supply to the recipient; and
+  - **(b)** a person (the *facilitator*), who is not an intermediary for the facilitated supply, carries out in New Zealand under the arrangement an activity for the purpose of bringing about the supply by the intermediary to the recipient or the facilitated supply to the recipient; and
 
   - **(c)** the facilitator—
 
@@ -30,15 +30,15 @@
 
   - **(g)** income of the non-resident from the supply is not attributable, other than under this section, to a permanent establishment in New Zealand of the non-resident; and
 
-  - **(h)** the arrangement has a purpose or effect of affecting the imposition on the non-resident of income tax, or of income tax and the income tax of a country or territory other than New Zealand, by directly or indirectly—
+  - **(h)** the arrangement has a purpose or effect of affecting the imposition on the non-resident of income tax or ancillary tax, or of income tax or ancillary tax and the income tax of a country or territory other than New Zealand, by directly or indirectly—
 
-    - **(i)** altering the incidence of income tax:
+    - **(i)** altering the incidence of income tax or ancillary tax:
 
-    - **(ii)** relieving a person from liability to pay income tax or from a potential or prospective liability to future income tax:
+    - **(ii)** relieving a person from liability to pay income tax or ancillary tax or from a potential or prospective liability to future income tax or ancillary tax:
 
-    - **(iii)** avoiding, postponing, or reducing a liability to income tax or a potential or prospective liability to future income tax; and
+    - **(iii)** avoiding, postponing, or reducing a liability to income tax or ancillary tax or a potential or prospective liability to future income tax or ancillary tax; and
 
-  - **(i)** the purpose is more than merely incidental; and
+  - **(i)** the purpose or effect is more than merely incidental; and
 
   - **(j)** the non-resident, or a group of persons that include the non-resident, is a large multinational group.
 
@@ -55,3 +55,9 @@
 ## History
 
 - Section GB 54: inserted, on 1 July 2018, by section 39(1) (and see section 39(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GB 54(1)﻿(b): amended (with effect on 1 July 2018), on 18 March 2019, by section 204(1) (and see section 204(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section GB 54(1)﻿(h): amended (with effect on 1 July 2018), on 18 March 2019, by section 204(2)﻿(a) (and see section 204(5) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section GB 54(1)﻿(h)﻿(i): amended (with effect on 1 July 2018), on 18 March 2019, by section 204(2)﻿(b) (and see section 204(5) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section GB 54(1)﻿(h)﻿(ii): amended (with effect on 1 July 2018), on 18 March 2019, by section 204(2)﻿(c) (and see section 204(5) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section GB 54(1)﻿(h)﻿(iii): amended (with effect on 1 July 2018), on 18 March 2019, by section 204(2)﻿(d) (and see section 204(5) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section GB 54(1)﻿(i): amended (with effect on 1 July 2018), on 18 March 2019, by section 204(3) (and see section 204(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

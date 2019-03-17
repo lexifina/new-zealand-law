@@ -1,15 +1,7 @@
 # Section EH 49: Refund on death
 
-### When this section applies
+*[repealed]*
 
-- **(1)** This section applies when a person—
+## History
 
-  - **(a)** has an adverse event income equalisation account; and
-
-  - **(b)** dies.
-
-### Refund
-
-- **(2)** Despite section FC 2 (Transfer at market value), the Commissioner must refund to the trustee of the person’s estate the amount that, on the date the deposit ends, is in the person’s adverse event income equalisation account.
-
-*Defined in this Act: adverse event income equalisation account, amount, Commissioner, date the deposit ends, person, trustee*
+- Section EH 49: repealed, on 18 March 2019, by section 169(7) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -50,9 +50,10 @@
 
 - **(7)** The lender’s income is non-resident passive income from which NRWT must be withheld, *see* section RF 2.
 
-*Defined in this Act: amount, approved issuer, associated person, deduction, financial arrangement, financial arrangements rules, interest, non-resident financial arrangement income, non-resident passive income, NRWT, pay, related-party debt, resident in New Zealand*
+*Defined in this Act: amount, associated person, deduction, financial arrangement, financial arrangements rules, interest, non-resident financial arrangement income, non-resident passive income, NRWT, pay, related-party debt, resident in New Zealand*
 
 ## History
 
 - Section RF 2B: inserted, on 30 March 2017, by section 274 (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2B(1): amended, on 29 March 2018 (with effect on 30 March 2017), by section 230 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RF 2B list of defined terms *approved issuer*: repealed, on 18 March 2019, by section 261 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -11,7 +11,7 @@
 
 ### Calculating annualised value
 
-- **(1B)** For the purposes of calculating the amount that is the annualised value referred to in subsection (1)﻿(b), the amount of the extra pay referred to in subsection (1)﻿(a) is excluded.
+- **(1B)** For the purposes of calculating the amount that is the annualised value referred to in subsection (1)﻿(b), the amount of the extra pay referred to in subsection (1)﻿(a) and of extra pays paid to the employee in the period referred to in subsection (1)﻿(b) is excluded.
 
 ### Exclusion: non-resident seasonal workers and non-notified tax codes
 
@@ -69,6 +69,7 @@
 - Section RD 17(1): substituted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(1B): amended (with effect on 1 April 2008), on 18 March 2019, by section 256(1) (and see section 256(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 17(1C) heading: inserted, on 29 March 2018, by section 206(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(1C): inserted, on 29 March 2018, by section 206(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

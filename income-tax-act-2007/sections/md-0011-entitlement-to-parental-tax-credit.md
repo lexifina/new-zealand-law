@@ -8,11 +8,9 @@
 
   - **(ab)** the dependent child is born before 1 July 2018, and, if the expected due date for the dependent child is on or after 1 July 2018, the person has elected in writing to apply this section; and
 
-  - **(b)** neither the person nor their spouse, civil union partner, or de facto partner receives—
+  - **(b)** a person or their spouse, civil union partner, or de facto partner does not receive or have, for 1 or more days during the first 70 days after the date of the dependent child’s birth (the *parental entitlement period*), a social assistance payment or a suspended entitlement to an income-tested benefit; and
 
-    - **(i)** a social assistance payment or has a suspended entitlement to an income-tested benefit at any time during the first 70 days after the date of the dependent child’s birth (the **parental entitlement period**); or
-
-    - **(ii)** a parental leave payment or preterm baby payment under Part 7A of the Parental Leave and Employment Protection Act 1987 at any time for the child.
+  - **(c)** a person or their spouse, civil union partner, or de facto partner does not receive, at any time in the parental entitlement period, a parental leave payment under Part 7A of the Parental Leave and Employment Protection Act 1987.
 
 ### Entitlement
 
@@ -55,8 +53,10 @@
 ## History
 
 - Section MD 11(1)﻿(ab): inserted, on 1 July 2018, by section 17 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section MD 11(1)﻿(b)﻿(i): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
-- Section MD 11(1)﻿(b)﻿(ii): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section MD 11(1)﻿(b): replaced (with effect on 1 April 2015), on 18 March 2019, by section 236 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 11(1)﻿(b): replaced (with effect on 1 April 2008), on 18 March 2019, by section 235 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 11(1)﻿(c): replaced (with effect on 1 April 2016), on 18 March 2019, by section 237 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 11(1)﻿(c): inserted (with effect on 1 April 2008), on 18 March 2019, by section 235 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MD 11(5)﻿(b): replaced, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 11(6)﻿(a): replaced, on 30 March 2017, by section 170(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 11(6)﻿(b): amended, on 30 March 2017, by section 170(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

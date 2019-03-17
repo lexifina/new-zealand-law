@@ -14,7 +14,7 @@
 
   - **(c)** the financial arrangement—
 
-    - **(i)** gives rise to non-resident passive income under section RF 2(1)﻿(d); or
+    - **(i)** gives rise to non-resident passive income under section RF 2(1)﻿(d); or
 
     - **(ii)** would give rise to income referred to in subparagraph (i) in the absence of section RF 2(2B)﻿(c).
 
@@ -88,12 +88,13 @@
 > As this is below 90%, NRFAI arises for the first time in the third year.
 > The NRFAI will be treated as paid under section RF 12E on the last day of the second month after A’s balance date.
 
-*Defined in this Act: amount, amount of tax, approved issuer, arrangement, associated person, company, financial arrangement, financial arrangements rules, fixed establishment, income year, interest, money lent, non-resident, non-resident financial arrangement income, non-resident passive income, New Zealand, New Zealand banking group, NRFAI due date, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand, ring-fenced tax loss, source in New Zealand*
+*Defined in this Act: amount, amount of tax, arrangement, associated person, company, financial arrangement, financial arrangements rules, fixed establishment, income year, interest, money lent, non-resident, non-resident financial arrangement income, non-resident passive income, New Zealand, New Zealand banking group, NRFAI due date, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand, ring-fenced tax loss, source in New Zealand*
 
 ## History
 
 - Section RF 2C: inserted, on 30 March 2017, by section 274 (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2C(4) formula: amended, on 1 July 2018, by section 46(1) (and see section 46(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section RF 2C(5)﻿(c): inserted, on 1 July 2018, by section 46(2) (and see section 46(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section RF 2C list of defined terms *approved issuer*: repealed, on 18 March 2019, by section 262 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RF 2C list of defined terms *arrangement*: inserted, on 1 July 2018, by section 46(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section RF 2C list of defined terms *ring-fenced tax loss*: inserted, on 1 July 2018, by section 46(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

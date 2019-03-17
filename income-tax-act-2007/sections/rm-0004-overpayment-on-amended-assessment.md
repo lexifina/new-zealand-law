@@ -8,7 +8,9 @@
 
   - **(b)** the amount is more than the amount required to be paid by the person under this Part; and
 
-  - **(c)** the 4-year period under section 108 of the Tax Administration Act 1994 beginning from the end of the tax year in which the assessment was amended has not ended.
+  - **(c)** for income tax, the 4-year period under section 108(1) of the Tax Administration Act 1994 beginning from the end of the tax year in which the assessment was amended has not ended; and
+
+  - **(d)** for an ancillary tax or approved issuer levy, the 4-year period under section 108(1C) of that Act beginning from the end of the period in which the return or statement was provided has not ended.
 
 ### Refunds arising from mistakes
 
@@ -18,7 +20,8 @@
 
 ## History
 
-- Section RM 4(1)﻿(c): amended (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by section 88(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 4(1)﻿(c): replaced (with effect on 3 May 2016), on 18 March 2019, by section 265 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RM 4(1)﻿(d): inserted (with effect on 3 May 2016), on 18 March 2019, by section 265 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RM 4(2) heading: repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, pursuant to section 88(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 4(2): repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by section 88(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 4 list of defined terms *income year*: repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by section 88(3)﻿(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

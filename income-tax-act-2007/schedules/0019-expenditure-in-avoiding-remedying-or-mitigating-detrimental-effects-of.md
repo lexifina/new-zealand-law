@@ -1,4 +1,4 @@
-# Schedule 19: Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant
+# Schedule 19: Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant or making of noise
 
 *Made under ss CB 28, DB 46, EK 2, EK 11, EK 12, EK 20, EK 23*
 
@@ -6,33 +6,47 @@
 
 ## 1
 
-expenditure on investigating and testing locations and methods, before a decision is made to use a location or method, for an activity or improvement that is intended to avoid, remedy, or mitigate future detrimental effects on the environment from the discharge of a contaminant
+expenditure on investigating and testing locations and methods, before a decision is made to use a location or method, for an activity or improvement that is intended to avoid, remedy, or mitigate future detrimental effects on the environment from the discharge of a contaminant or on people or animals from the making of noise
+
+> Schedule 19 part A item 1: amended (with effect on 1 April 2018), on 18 March 2019, by section 288(2) (and see section 288(9) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ## 2
 
-expenditure, in the construction of an improvement on land in New Zealand, incurred in order to avoid or mitigate future detrimental effects on the environment from the discharge of a contaminant
+expenditure, in the construction of an improvement on land in New Zealand, incurred in order to avoid or mitigate future detrimental effects on the environment from the discharge of a contaminant or on people or animals from the making of noise
+
+> Schedule 19 part A item 2: amended (with effect on 1 April 2018), on 18 March 2019, by section 288(3) (and see section 288(9) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ## 3
 
-expenditure on screen planting, on land in New Zealand, incurred in association with the construction of an improvement to the land that is intended to avoid, or mitigate future detrimental effects on the environment from the discharge of a contaminant
+expenditure on screen planting, on land in New Zealand, incurred in association with the construction of an improvement to the land that is intended to avoid, or mitigate future detrimental effects on the environment from the discharge of a contaminant or on people or animals from the making of noise
+
+> Schedule 19 part A item 3: amended (with effect on 1 April 2018), on 18 March 2019, by section 288(4) (and see section 288(9) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ## 4
 
-expenditure on riparian planting, on land in New Zealand, incurred in order to avoid or mitigate future detrimental effects on the environment from the discharge of a contaminant
+expenditure on riparian planting, on land in New Zealand, incurred in order to avoid or mitigate future detrimental effects on the environment from the discharge of a contaminant or on people or animals from the making of noise
+
+> Schedule 19 part A item 4: amended (with effect on 1 April 2018), on 18 March 2019, by section 288(5) (and see section 288(9) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ## 5
 
-expenditure on an activity that is intended to avoid or mitigate the future discharge of a contaminant
+expenditure on an activity that is intended to avoid or mitigate the future discharge of a contaminant or the future making of noise
+
+> Schedule 19 part A item 5: amended (with effect on 1 April 2018), on 18 March 2019, by section 288(6) (and see section 288(9) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ### Part B: Expenditure relating to monitoring, remedies, and mitigation
 
 ## 1
 
-expenditure related to monitoring the discharge of a contaminant
+expenditure related to monitoring the discharge of a contaminant or the making of noise
+
+> Schedule 19 part B item 1: amended (with effect on 1 April 2018), on 18 March 2019, by section 288(7) (and see section 288(9) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ## 2
 
-expenditure related to monitoring detrimental effects on the environment from the discharge of a contaminant
+expenditure related to monitoring detrimental effects on the environment from the discharge of a contaminant or on people or animals from the making of noise
+
+> Schedule 19 part B item 2: amended (with effect on 1 April 2018), on 18 March 2019, by section 288(8) (and see section 288(9) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ## 3
 
@@ -69,3 +83,7 @@ expenditure relating to dredging, other than dredging for the principal purpose 
 ## 3
 
 expenditure related to the acquisition of land
+
+## History
+
+- Schedule 19 heading: amended (with effect on 1 April 2018), on 18 March 2019, by section 288(1) (and see section 288(9) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

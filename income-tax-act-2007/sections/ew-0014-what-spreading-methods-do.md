@@ -30,9 +30,16 @@
 
   - **(b)** expenditure incurred by the person in the income year.
 
-*Defined in this Act: amount, financial arrangement, income, income year, spreading method*
+### Binding rulings
+
+- **(4)** The Commissioner may make a binding ruling under section 91CC(1)﻿(b) of the Tax Administration Act 1994 on the use of a spreading method described in subsection (2)﻿(aa) to (e) for the purposes of sections EW 15E and EW 15I.
+
+*Defined in this Act: amount, binding ruling, financial arrangement, income, income year, spreading method*
 
 ## History
 
 - Section EW 14(2)﻿(aa): inserted, on 1 April 2008, by section 364(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 14(2)﻿(e): substituted (with effect on 1 April 2008), on 6 October 2009, by section 133 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 14(4) heading: inserted, on 18 March 2019, by section 176(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EW 14(4): inserted, on 18 March 2019, by section 176(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EW 14 list of defined terms *binding ruling*: inserted, on 18 March 2019, by section 176(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

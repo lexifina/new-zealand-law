@@ -16,6 +16,8 @@
 
     - **(iii)** on terms of the trust:
 
+  - **(ab)** provides, for less than market value, services to the trust or for the benefit of the trust that are more than incidental to the operation of the trust:
+
   - **(b)** provides financial assistance to the trust or for the benefit of the trust with an obligation to pay on demand, and the right to demand is not exercised or is deferred:
 
   - **(c)** is treated as a settlor under section HC 28.
@@ -36,6 +38,14 @@
 
 - **(3C)** Despite subsection (2), a person who makes a contribution to a trust that is a foreign superannuation scheme is not a settlor of the trust.
 
+### Resettlements
+
+- **(3D)** Despite subsection (2), a trustee of a trust (the *head-trust*) who is resident in New Zealand and settles an amount on a second trust (the *sub-trust*), or makes a distribution to, or on terms of, the sub-trust, is not a settlor of the sub-trust if, when the settlement or distribution is made on or to the sub-trust,—
+
+  - **(a)** a settlor of the head-trust exists and each settlor of the head-trust is a non-resident; or
+
+  - **(b)** no settlor of the head-trust exists and the last surviving settlor of the head-trust was a non-resident when that settlor ceased to exist.
+
 ### Indirect settlement
 
 - **(4)** A person may make the transfer or provision in subsection (2) directly or indirectly, or by 1 transaction or a number of transactions, whether connected or otherwise.
@@ -44,22 +54,28 @@
 
 - **(5)** The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
 
-*Defined in this Act: amount, assessable income, Commissioner, employee, employer, foreign superannuation scheme, income, pay, resident in New Zealand, settlor, share, superannuation fund, transfer of value, trust rules, trustee*
+*Defined in this Act: amount, assessable income, Commissioner, distribution, employee, employer, foreign superannuation scheme, income, non-resident, pay, resident in New Zealand, settlor, share, superannuation fund, transfer of value, trust rules, trustee*
 
 ## History
 
 - Section HC 27(1) heading: repealed (with effect on 1 April 2014), on 24 February 2016, pursuant to section 186(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 27(1): repealed (with effect on 1 April 2014), on 24 February 2016, by section 186(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 27(2)﻿(ab): inserted (with effect on 1 April 2008), on 18 March 2019, by section 211(1) (and see section 211(5) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 27(2)﻿(ab): amended, on 18 March 2019, by section 211(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 264(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3B) heading: repealed, on 29 September 2018, pursuant to section 115(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 27(3B): repealed, on 29 September 2018, by section 115(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 27(3C) heading: inserted, on 1 April 2014, by section 84 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 27(3C): inserted, on 1 April 2014, by section 84 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HC 27(3D) heading: inserted, on 18 March 2019, by section 211(3) (and see section 211(6) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 27(3D): inserted, on 18 March 2019, by section 211(3) (and see section 211(6) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *assessable income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *consolidation rules*: repealed (with effect on 1 April 2014), on 24 February 2016, by section 186(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 27 list of defined terms *distribution*: inserted, on 18 March 2019, by section 211(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27 list of defined terms *income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms *non-resident*: inserted, on 18 March 2019, by section 211(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27 list of defined terms *share*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *share purchase agreement*: repealed, on 29 September 2018, by section 115(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 27 list of defined terms *trustee*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

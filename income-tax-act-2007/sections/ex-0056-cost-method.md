@@ -36,7 +36,7 @@
 
     - **(i)** the interest was not an attributing interest for which the person has FIF income or loss for the income year before the relevant income year:
 
-    - **(ii)** the person has used the cost method for the interest for a period of 4 or more income years ending before the relevant income year and has not applied this paragraph to the interest for any of those income years; or
+    - **(ii)** the person chooses to use the amount of the independent valuation and there is a period of at least 4 income years between the start of the relevant income year and their last application of this paragraph to the interest, during which period they used the cost method for the interest for all income years.
 
   - **(c)** the amount calculated using the formula in subsection (4), if paragraphs (a), (ab), (ac), and (b) do not apply and the person’s shareholding (the **current opening shareholding**) at the start of the relevant income year is the same as the person’s shareholding (the **preceding opening shareholding**) at the start of the preceding income year; or
 
@@ -147,6 +147,7 @@
 - Section EX 56(3)﻿(ac): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)﻿(b): amended, on 1 April 2008, by section 396(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)﻿(b)﻿(i): amended, on 1 April 2008, by section 396(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)﻿(b)﻿(ii): replaced (with effect on 1 April 2008), on 18 March 2019, by section 182 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EX 56(3)﻿(c): amended, on 1 April 2008, by section 396(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)﻿(d): amended, on 1 April 2008, by section 396(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)﻿(e): amended, on 1 April 2008, by section 396(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

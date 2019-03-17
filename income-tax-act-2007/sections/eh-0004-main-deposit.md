@@ -46,6 +46,10 @@
 
 ### Limit on making deposit
 
-- **(5)** If a refund has been made to a person for an accounting year under section EH 13 or EH 15, the person may later make a deposit for that accounting year only if the Commissioner is satisfied, before the deposit is made, that all the refund has been used to develop or expand a farmer’s business, if the person is a farmer, or a fishing business, if the person is a fisher, or the means by which a forester derives income from forestry, if the person is a forester.
+- **(5)** If a refund has been made to a person for an accounting year under section EH 13 or EH 15, the person may later make a deposit for that accounting year only if the Commissioner is satisfied, before the deposit is made, that all the refund has been used to develop or expand a farmer’s business, if the person is a farmer, or a fishing business, if the person is a fisher, or the means by which a forester derives income from forestry, if the person is a forester, or has been used for the purpose stated in section EH 15(3)﻿(a) for which the refund was made.
 
 *Defined in this Act: accounting year, business, Commissioner, deposit, farmer, fisher, fishing business, forester, income from forestry, main deposit, main income equalisation account, main maximum deposit, notice, pay, person, specified period*
+
+## History
+
+- Section EH 4(5): amended, on 18 March 2019, by section 167(1) (and see section 167(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

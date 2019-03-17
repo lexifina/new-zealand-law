@@ -30,8 +30,6 @@
 
 - **(5)** In this section,—
 
-  **ownership interest** has the same meaning as in section YC 18(6)
-
   **Railways vesting** has the same meaning as in section EZ 68 (Definitions).
 
 *Defined in this Act: amalgamation rules, consolidation rules, consolidated group, ownership interest, Railways vesting, shareholder, wholly-owned group*
@@ -39,3 +37,4 @@
 ## History
 
 - Section YC 18C: inserted (with effect on 31 December 2012), on 17 July 2013, by section 101 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YC 18C(5) *ownership interest*: repealed (with effect on 1 April 2015), on 18 March 2019, by section 283 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

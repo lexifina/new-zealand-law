@@ -16,6 +16,8 @@
 
     - **(iv)** an amount of income derived from a lease of land, but this subparagraph does not apply if the lessee under the lease is associated with the entity receiving the amount:
 
+    - **(ivb)** insurance, indemnity, or compensation amounts replacing income that would be described in subparagraph (iv):
+
     - **(v)** an amount derived from the disposal of property referred to in section HM 11:
 
     - **(vi)** FIF income:
@@ -43,6 +45,7 @@
 - Section HM 12: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 12 heading: amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(1) heading: inserted, on 29 August 2011, by section 59(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 12(1)﻿(b)﻿(ivb): inserted, on 18 March 2019, by section 218 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HM 12(1)﻿(b)﻿(viii): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(1)﻿(b)﻿(ix): added (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(1)﻿(b)﻿(ix): amended (with effect on 1 April 2012), on 17 July 2013, by section 63 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

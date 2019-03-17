@@ -1,10 +1,7 @@
 # Section EH 46: Income when refund given on application
 
-A refund under section EH 45 is income, under section CB 27 (Income equalisation schemes), derived by the person in the income year in which the Commissioner receives the application for the refund.
-
-*Defined in this Act: apply, Commissioner, income, income year, person*
+*[repealed]*
 
 ## History
 
-- Section EH 46 heading: amended, on 2 June 2016, by section 22(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section EH 46 list of defined terms *apply*: inserted, on 2 June 2016, by section 22(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 46: repealed, on 18 March 2019, by section 169(7) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

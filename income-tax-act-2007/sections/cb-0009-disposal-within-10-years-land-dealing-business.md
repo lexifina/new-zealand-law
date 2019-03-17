@@ -18,10 +18,10 @@
 
 ### Exclusions
 
-- **(3)** Subsection (2) is overridden by the exclusion for bodies controlled by a local authority in section CB 15C and subsections (1) and (2) are overridden by the exclusions for residential land in section CB 16 and for business premises in section CB 19.
+- **(3)** Subsection (2) is overridden by the exclusions in sections CB 15C and CB 15D, for bodies linked or associated with a local authority and for companies in the same wholly-owned group as Housing New Zealand Corporation, and subsections (1) and (2) are overridden by the exclusions in sections CB 16 and CB 19, for residential land and for business premises.
 
 *Defined in this Act: amount, associated person, business, dispose, income, land, year*
 
 ## History
 
-- Section CB 9(3): amended (with effect on 1 September 2015), on 30 March 2017, by section 9 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CB 9(3): replaced (with effect on 1 July 2017), on 18 March 2019, by section 116 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

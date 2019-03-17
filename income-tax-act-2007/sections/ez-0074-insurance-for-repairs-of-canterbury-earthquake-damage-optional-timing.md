@@ -18,9 +18,9 @@
 
 ### Attribution of income from insurance
 
-- **(2)** If the amount of insurance or compensation for the damage (the *insurance receipt*) is derived or able to be reasonably estimated before the end of the 2018–19 income year, the person's income from the insurance receipt is attributed to the earlier of—
+- **(2)** If the amount of insurance or compensation for the damage (the *insurance receipt*) is derived or able to be reasonably estimated before the end of the 2023–24 income year, the person's income from the insurance receipt is attributed to the earlier of—
 
-  - **(a)** the 2018–19 income year:
+  - **(a)** the 2023–24 income year:
 
   - **(b)** the first income year in which—
 
@@ -30,9 +30,9 @@
 
 ### Attribution of deductions for repairs
 
-- **(3)** If the repair cost is incurred or able to be reasonably estimated before the end of the 2018–19 income year, the person's deductions for the repair cost are attributed to the earlier of—
+- **(3)** If the repair cost is incurred or able to be reasonably estimated before the end of the 2023–24 income year, the person's deductions for the repair cost are attributed to the earlier of—
 
-  - **(a)** the 2018–19 income year:
+  - **(a)** the 2023–24 income year:
 
   - **(b)** the first income year in which—
 
@@ -53,3 +53,7 @@
 ## History
 
 - Section EZ 74: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by section 68(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 74(2): amended (with effect on 1 April 2016), on 18 March 2019, by section 190 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 74(2)﻿(a): amended (with effect on 1 April 2016), on 18 March 2019, by section 190 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 74(3): amended (with effect on 1 April 2016), on 18 March 2019, by section 190 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 74(3)﻿(a): amended (with effect on 1 April 2016), on 18 March 2019, by section 190 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

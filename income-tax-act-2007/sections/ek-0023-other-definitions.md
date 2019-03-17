@@ -16,7 +16,7 @@
 
   - **(a)** **provision** is the provision in the person’s financial statements for future expenditure that—
 
-    - **(i)** is of a kind listed in schedule 19, part B (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant); and
+    - **(i)** is of a kind listed in schedule 19, part B (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant or making of noise); and
 
     - **(ii)** is not of a kind listed in schedule 19, part C:
 
@@ -34,4 +34,5 @@
 
 ## History
 
+- Section EK 23(2)﻿(a)﻿(i): amended (with effect on 1 April 2018), on 18 March 2019, by section 174 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EK 23(2)﻿(b)﻿(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

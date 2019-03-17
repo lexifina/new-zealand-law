@@ -1,15 +1,7 @@
 # Section EH 55: Refund on liquidation
 
-### When this section applies
+*[repealed]*
 
-- **(1)** This section applies when a person—
+## History
 
-  - **(a)** has an adverse event income equalisation account; and
-
-  - **(b)** is put into liquidation.
-
-### Refund
-
-- **(2)** The Commissioner must refund to the liquidator appointed for the person the amount that, on the date the deposit ends, is in the person’s adverse event income equalisation account.
-
-*Defined in this Act: adverse event income equalisation account, amount, Commissioner, date the deposit ends, liquidation, person*
+- Section EH 55: repealed, on 18 March 2019, by section 169(7) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -28,7 +28,7 @@
 
     - **(ii)** for an owner of the hybrid entity, is income subject to tax under the taxation law of another country or territory without a credit for tax, other than a withholding tax on the dividend, paid by the person paying the dividend:
 
-  - **(d)** *unrecognised* is the amount of the assessable income of the person from the mismatch situation for the income year that is not subject to tax under the taxation law of the foreign jurisdiction because of the residence of another person, who is not another owner, or because of the source of the income:
+  - **(d)** *unrecognised* is the amount of the assessable income of the person from the mismatch situation for the income year that is not subject to tax under the taxation law of the foreign jurisdiction because of the residence of another person, who is not another owner, or because of the source of the income or the tax status of the payer:
 
   - **(e)** *protected* is the amount of taxable income for which the income tax liability of the person would equal foreign tax credits under subpart LJ (Tax credits for foreign income tax) allowed for the assessable income from the mismatch situation for the income year:
 
@@ -79,3 +79,4 @@
 ## History
 
 - Section FH 12: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 12(4)﻿(d): amended (with effect on 1 July 2018), on 18 March 2019, by section 199(1) (and see section 199(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

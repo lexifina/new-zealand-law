@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for a person and an income year (the *current year*) before the 2019–20 income year when the person,—
+- **(1)** This section applies for a person and an income year (the *current year*) before the 2024–25 income year when the person,—
 
   - **(a)** in or before the current year, derives for buildings or land (the *affected property*), all of which is revenue account property,—
 
@@ -42,15 +42,15 @@
 
 - **(4)** For an item of affected property, replacement property must be a building or land that is revenue account property—
 
-  - **(a)** acquired in or before the person's 2018–19 income year; and
+  - **(a)** acquired in or before the person's 2023–24 income year; and
 
   - **(b)** located in greater Christchurch as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011.
 
-### Amount remaining at end of 2018–19 income year or when person changes intentions, is liquidated, or becomes bankrupt
+### Amount remaining at end of 2023–24 income year or when person changes intentions, is liquidated, or becomes bankrupt
 
 - **(5)** The person has an amount of income for the affected property in the current year equal to the amount of suspended recovery income when—
 
-  - **(a)** the current year ends, if the current year is the 2018–19 income year:
+  - **(a)** the current year ends, if the current year is the 2023–24 income year:
 
   - **(b)** in the current year, the person decides not to replace the affected property:
 
@@ -89,6 +89,7 @@
 ## History
 
 - Section CZ 25: inserted (with effect on 4 September 2010), on 2 November 2012, by section 19 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CZ 25(1): amended (with effect on 4 September 2010), on 18 March 2019, by section 147(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CZ 25(1): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(1)﻿(a)﻿(i): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(1)﻿(a)﻿(ii): amended (with effect on 19 April 2016), on 2 June 2016, by section 10(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -98,8 +99,11 @@
 - Section CZ 25(1)﻿(d): amended, on 2 June 2016, by section 10(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CZ 25(2): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(3)﻿(a): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(4)﻿(a): amended (with effect on 4 September 2010), on 18 March 2019, by section 147(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CZ 25(4)﻿(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(9) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(5) heading: amended (with effect on 4 September 2010), on 18 March 2019, by section 147(3)﻿(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CZ 25(5) heading: amended (with effect on 4 September 2010), on 27 February 2014, by section 28(10) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(5)﻿(a): amended (with effect on 4 September 2010), on 18 March 2019, by section 147(3)﻿(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CZ 25(5)﻿(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(11) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(6): amended, on 2 June 2016, by section 10(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CZ 25 list of defined terms *notify*: inserted, on 2 June 2016, by section 10(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

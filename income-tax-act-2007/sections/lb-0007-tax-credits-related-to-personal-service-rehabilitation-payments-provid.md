@@ -30,10 +30,17 @@
 
   - **(b)** *tax rate* is the rate of tax applying to the personal service rehabilitation payment under section RD 10B (Amounts of tax for schedular payments).
 
-*Defined in this Act: amount, amount of tax, income year, pay, personal service rehabilitation payment, tax credit, tax year*
+### Reimbursement payments
+
+- **(5)** For the purposes of this section and section LB 8, the payment of a personal service rehabilitation payment for a period includes a payment made under the Accident Compensation Act 2001 that is received as a reimbursement payment in a later period.
+
+*Defined in this Act: amount, amount of tax, income year, pay, personal service rehabilitation payment, reimbursement payment, tax credit, tax year*
 
 ## History
 
 - Section LB 7: added, on 1 July 2008, by section 438(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LB 7(1)﻿(a)﻿(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section LB 7(4)﻿(b): replaced, on 1 April 2017, by section 82 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section LB 7(5) heading: inserted (with effect on 1 April 2018), on 18 March 2019, by section 228(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section LB 7(5): inserted (with effect on 1 April 2018), on 18 March 2019, by section 228(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section LB 7 list of defined terms *reimbursement payment*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 228(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

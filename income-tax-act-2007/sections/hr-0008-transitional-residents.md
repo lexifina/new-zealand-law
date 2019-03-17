@@ -74,9 +74,9 @@
 
   - **(a)** the time within which the person's return of income must be filed under section 37 of the Tax Administration Act 1994; or
 
-  - **(b)** if the person or their tax agent applies for it, a further time allowed by the Commissioner.
+  - **(b)** if the person, their tax agent, or their representative applies for it, a further time allowed by the Commissioner.
 
-*Defined in this Act: apply, foreign-sourced amount, New Zealand resident, non-resident, notice, resident in New Zealand, tax credit, transitional resident*
+*Defined in this Act: apply, foreign-sourced amount, New Zealand resident, non-resident, notice, representative, resident in New Zealand, tax credit, transitional resident*
 
 ## History
 
@@ -92,4 +92,6 @@
 - Section HR 8(5): amended, on 1 July 2018, by section 5 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section HR 8(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7): added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(7)﻿(b): amended, on 18 March 2019, by section 220(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 8 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section HR 8 list of defined terms *representative*: inserted, on 18 March 2019, by section 220(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

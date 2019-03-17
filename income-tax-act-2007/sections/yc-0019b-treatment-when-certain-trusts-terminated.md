@@ -14,10 +14,12 @@
 
 ### Definition
 
-- **(3)** In this section, **ownership interest** has the meaning given in section YC 18(6).
+- **(3)**
 
 *Defined in this Act: company, New Zealand, ownership interest, trustee*
 
 ## History
 
 - Section YC 19B: inserted (with effect on 1 January 2011), on 2 November 2012, by section 158 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YC 19B(3) heading: repealed (with effect on 1 April 2015), on 18 March 2019, pursuant to section 284 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YC 19B(3): repealed (with effect on 1 April 2015), on 18 March 2019, by section 284 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

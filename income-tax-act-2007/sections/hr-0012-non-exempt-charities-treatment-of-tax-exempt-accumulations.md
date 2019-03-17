@@ -38,7 +38,9 @@
 
     - **(ii)** in accordance with the Maori Fisheries Act 2004:
 
-  - **(c)** assets other than money gifted or left to the person when they met the requirements to derive exempt income under section CW 41 or CW 42.
+  - **(c)** assets other than money gifted or left to the person when they met the requirements to derive exempt income under section CW 41 or CW 42:
+
+  - **(d)** assets that are land set apart in a Maori reservation for the purposes of a marae or meeting place under Part 17 of the Te Ture Whenua Maori Act 1993.
 
 ### Person’s rules
 
@@ -77,3 +79,4 @@
 ## History
 
 - Section HR 12: replaced, on 29 March 2018 (with effect on 6 April 2016), by section 137 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HR 12(3)﻿(d): inserted (with effect on 14 April 2014), on 18 March 2019, by section 226(7) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

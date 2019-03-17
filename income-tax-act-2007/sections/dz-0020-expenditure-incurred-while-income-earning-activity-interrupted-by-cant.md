@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for a person and an income year (the *current year*) before the 2019–20 income year when—
+- **(1)** This section applies for a person and an income year (the *current year*) before the 2024–25 income year when—
 
   - **(a)** the person has an income-earning activity in greater Christchurch (as defined in section 4 of the Canterbury Earthquake Recovery Act 2011) immediately before a Canterbury earthquake (as defined in that section); and
 
@@ -12,7 +12,7 @@
 
   - **(d)** the interruption expenditure does not meet the requirements of the general permission for the person and the income-earning activity but would do so but for the interruption; and
 
-  - **(e)** the person resumes the income-earning activity in an income year (the *resumption year*) before the 2019–20 income year.
+  - **(e)** the person resumes the income-earning activity in an income year (the *resumption year*) before the 2024–25 income year.
 
 ### Deduction for interruption expenditure
 
@@ -31,3 +31,5 @@
 ## History
 
 - Section DZ 20: replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by section 44(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DZ 20(1): amended (with effect on 1 April 2016), on 18 March 2019, by section 157 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section DZ 20(1)﻿(e): amended (with effect on 1 April 2016), on 18 March 2019, by section 157 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

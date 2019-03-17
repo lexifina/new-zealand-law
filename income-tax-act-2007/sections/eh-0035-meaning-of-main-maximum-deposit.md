@@ -22,7 +22,7 @@
 
     - **(i)** the farmer derived income only from the farming or agricultural business in the accounting year; and
 
-    - **(ii)** the farmer did not make a payment under section EH 38 for the farming or agricultural business for the accounting year.
+    - **(ii)**
 
 ### Maximum deposit of fisher
 
@@ -41,3 +41,7 @@
   - **(b)** an unlimited amount.
 
 *Defined in this Act: accounting year, amount, business, corresponding income year, deposit, farmer, fisher, fishing business, forester, income, main income equalisation account, main maximum deposit, net income, income year, pay, person, tax year*
+
+## History
+
+- Section EH 35(3)﻿(b)﻿(ii): repealed, on 18 March 2019, by section 168(1) (and see section 168(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -8,7 +8,7 @@
 
   - **(b)** has met their obligations under sections RP 13 to RP 16; and
 
-  - **(c)** files a correct subsidy claim form under section 15M of the Tax Administration Act 1994.
+  - **(c)** files a correct subsidy claim form under section 124R of the Tax Administration Act 1994.
 
 ### Notification requirements
 
@@ -40,6 +40,11 @@
 
 ### Prescribing amount of subsidy
 
-- **(6)** The Governor-General may from time to time by Order in Council prescribe the amount of the subsidy to be paid for an employee of an employer who contracts the services of a listed PAYE intermediary under section 15J of the Tax Administration Act 1994.
+- **(6)** The Governor-General may from time to time by Order in Council prescribe the amount of the subsidy to be paid for an employee of an employer who contracts the services of a listed PAYE intermediary under section 124O of the Tax Administration Act 1994.
 
 *Defined in this Act: amount, amount of tax, Commissioner, employee, employer, employer monthly schedule, listed PAYE intermediary, pay, PAYE income payment, subsidy claim form*
+
+## History
+
+- Section RP 4(1)﻿(c): amended, on 18 March 2019, by section 293 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RP 4(6): amended, on 18 March 2019, by section 293 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

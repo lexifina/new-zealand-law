@@ -18,9 +18,9 @@
 
 ### Attribution of income from insurance and disposal
 
-- **(2)** If the amount of insurance or compensation for the damage (the *insurance receipt*) is derived or able to be reasonably estimated before the end of the 2018–19 income year, the person's income from the insurance receipt and the consideration derived from the disposal of the item is attributed to the earlier of—
+- **(2)** If the amount of insurance or compensation for the damage (the *insurance receipt*) is derived or able to be reasonably estimated before the end of the 2023–24 income year, the person's income from the insurance receipt and the consideration derived from the disposal of the item is attributed to the earlier of—
 
-  - **(a)** the 2018–19 income year:
+  - **(a)** the 2023–24 income year:
 
   - **(b)** the first income year in which—
 
@@ -32,9 +32,9 @@
 
 ### Attribution of deductions
 
-- **(3)** If the disposal cost is incurred or able to be reasonably estimated before the end of the 2018–19 income year, the person's deductions for the disposal cost and for depreciation loss under section EE 48 (Effect of disposal or event) are attributed to the earlier of—
+- **(3)** If the disposal cost is incurred or able to be reasonably estimated before the end of the 2023–24 income year, the person's deductions for the disposal cost and for depreciation loss under section EE 48 (Effect of disposal or event) are attributed to the earlier of—
 
-  - **(a)** the 2018–19 income year:
+  - **(a)** the 2023–24 income year:
 
   - **(b)** the first income year in which—
 
@@ -57,3 +57,7 @@
 ## History
 
 - Section EZ 73: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by section 68(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 73(2): amended (with effect on 1 April 2016), on 18 March 2019, by section 189 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 73(2)﻿(a): amended (with effect on 1 April 2016), on 18 March 2019, by section 189 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 73(3): amended (with effect on 1 April 2016), on 18 March 2019, by section 189 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 73(3)﻿(a): amended (with effect on 1 April 2016), on 18 March 2019, by section 189 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

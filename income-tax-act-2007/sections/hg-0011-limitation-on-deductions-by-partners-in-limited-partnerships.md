@@ -14,7 +14,11 @@
 
 ### No deduction
 
-- **(2)** The partner is denied the deduction for an income year to the extent to which their limited partnership deduction for the income year is greater than the amount (the *partner’s basis*) calculated using the formula in subsection (3) on the last day of the income year.
+- **(2)** The partner is denied the deduction for an income year to the extent of the lesser of—
+
+  - **(a)** the greater of zero and the amount calculated by subtracting, from their limited partnership deduction for the income year, the amount (the *partner’s basis*) calculated using the formula in subsection (3) on the last day of the income year; and
+
+  - **(b)** the greater of zero and the amount calculated by subtracting, from their limited partnership deduction for the income year, the amount of assessable income that they have by virtue of section HG 2 for the limited partnership and the income year.
 
 ### Partner’s basis
 
@@ -132,11 +136,12 @@
 
   - **(b)** the market value of the recourse property for the secured debt to the extent of the interest that the partner and the partner's associates have in it, net of higher-ranking calls whether actual, future, or contingent, divided by the total number of guarantors described in the definition of **guarantor**, paragraph (a), who have an interest in the recourse property or have a partner's associate with an interest in the recourse property.
 
-*Defined in this Act: amount, capital contribution, deduction, dividends, entering partner, exiting partner, FIF, FIF income, FIF loss, guarantor, income, income year, limited partnership deduction, loan, net income, net loss, partner, partner’s associate, partnership, recourse property, secured amounts*
+*Defined in this Act: amount, assessable income, capital contribution, deduction, dividends, entering partner, exiting partner, FIF, FIF income, FIF loss, guarantor, income, income year, limited partnership, limited partnership deduction, loan, net income, net loss, partner, partner’s associate, partnership, recourse property, secured amounts*
 
 ## History
 
 - Section HG 11: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HG 11(2): replaced (with effect on 1 April 2008), on 18 March 2019, by section 216(1) (and see section 216(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HG 11(7)﻿(a): replaced (with effect on 1 April 2008), on 2 November 2012, by section 85(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(7)﻿(ab): inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(7B) heading: inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -152,9 +157,11 @@
 - Section HG 11(12) *partner's associate* paragraph (a): amended (with effect on 1 April 2012), on 2 November 2012, by section 85(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(12) *resource property*: inserted (with effect on 1 April 2012), on 2 November 2012, by section 85(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(12) *secured amounts*: replaced (with effect on 1 April 2012), on 2 November 2012, by section 85(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HG 11 list of defined terms *assessable income*: inserted (with effect on 1 April 2008), on 18 March 2019, by section 216(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HG 11 list of defined terms *exiting partner*: inserted, on 30 March 2017, by section 139(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 11 list of defined terms *FIF loss*: inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(7) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11 list of defined terms *guarantor*: inserted (with effect on 1 April 2012), on 2 November 2012, by section 85(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HG 11 list of defined terms *limited partnership*: inserted (with effect on 1 April 2008), on 18 March 2019, by section 216(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HG 11 list of defined terms *loan*: inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(9) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11 list of defined terms *recourse property*: inserted (with effect on 1 April 2012), on 2 November 2012, by section 85(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11 list of defined terms *secured amounts*: inserted (with effect on 1 April 2012), on 2 November 2012, by section 85(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

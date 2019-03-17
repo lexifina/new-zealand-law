@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a person or entity (the *payer*) incurs an amount of expenditure in an income year relating to a payment to another person and meeting the requirements of subsection (2), or incurs in an income year a charge meeting the requirements of subsection (3), and—
 
-  - **(a)** the payment or charge is not assessable income of the person who receives the payment or benefits from the charge; and
+  - **(a)**
 
   - **(b)** the amount or charge would be allowed as a deduction in the income year for the payer in the absence of this section and sections FH 7 to FH 11; and
 
@@ -20,7 +20,7 @@
 
 - **(2)** Expenditure relating to a payment by a payer that is a New Zealand resident, or a New Zealand deducting branch of a non-resident, to a payee meets the requirement of this subsection if—
 
-  - **(a)** the payee is a non-resident; and
+  - **(a)** the payee is a non-resident who receives the payment other than through a New Zealand deducting branch of the payee; and
 
   - **(b)** the payment is made under a structured arrangement or, when the expenditure is incurred, the payer is in a control group with the payee or is the same person as the payee.
 
@@ -53,3 +53,5 @@
 ## History
 
 - Section FH 5: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 5(1)﻿(a): repealed (with effect on 1 July 2018), on 18 March 2019, by section 197(1) (and see section 197(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FH 5(2)﻿(a): replaced (with effect on 1 July 2018), on 18 March 2019, by section 197(2) (and see section 197(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

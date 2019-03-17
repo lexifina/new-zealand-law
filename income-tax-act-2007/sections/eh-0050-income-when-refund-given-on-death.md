@@ -1,11 +1,7 @@
 # Section EH 50: Income when refund given on death
 
-### Year of income
+*[repealed]*
 
-- **(1)** A refund under section EH 49 is income, under section CB 27 (Income equalisation schemes), derived by the person immediately before their death.
+## History
 
-### When year of income may be different
-
-- **(2)** However, section EH 51 or EH 52 applies instead of subsection (1) if the circumstances described in section EH 51(1) or EH 52(1) apply in the person’s case.
-
-*Defined in this Act: income, person*
+- Section EH 50: repealed, on 18 March 2019, by section 169(7) (and see section 169(11) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

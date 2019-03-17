@@ -54,9 +54,15 @@
 
 - **(7)** Company B is treated as allowed the pre-transfer deductions that company A is allowed for amounts of depreciation loss under section EZ 7 or EZ 8, or for an amount of expenditure or loss under another amortisation provision of this Act.
 
+### Exception for Housing New Zealand Corporation and consolidated group
+
+- **(8)** Subsections (1) to (7) do not apply to Housing New Zealand Corporation or a company in the same consolidated group as Housing New Zealand Corporation.
+
 *Defined in this Act: acquire, adjusted tax value, amortising property, amount, company, consolidated group, deduction, depreciation loss, financial arrangement, financial arrangements rules, income, market value, other amortisation provision, pool, revenue account property, trading stock*
 
 ## History
 
 - Section FM 15(5)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FM 15(5)﻿(b)﻿(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FM 15(8) heading: inserted (with effect on 1 July 2017), on 18 March 2019, by section 202 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FM 15(8): inserted (with effect on 1 July 2017), on 18 March 2019, by section 202 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

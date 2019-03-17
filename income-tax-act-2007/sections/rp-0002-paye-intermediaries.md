@@ -2,7 +2,7 @@
 
 ### Transferring obligations
 
-- **(1)** An employer may arrange to transfer their pay-as-you-earn (PAYE) and employer’s superannuation contribution tax (ESCT) obligations to a person approved under section 15D or 15G of the Tax Administration Act 1994 as a PAYE intermediary or a listed PAYE intermediary.
+- **(1)** An employer may arrange to transfer their pay-as-you-earn (PAYE) and employer’s superannuation contribution tax (ESCT) obligations to a person approved under section 124I or 124L of the Tax Administration Act 1994 as a PAYE intermediary or a listed PAYE intermediary.
 
 ### Paying amounts of tax and filing returns
 
@@ -21,3 +21,7 @@
   - **(b)** the person holds at the time they stop being an intermediary.
 
 *Defined in this Act: amount of tax, Commissioner, employer, ESCT, ESCT rules, listed PAYE intermediary, pay, PAYE, PAYE intermediary, PAYE rules, return of income*
+
+## History
+
+- Section RP 2(1): amended, on 18 March 2019, by section 293 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

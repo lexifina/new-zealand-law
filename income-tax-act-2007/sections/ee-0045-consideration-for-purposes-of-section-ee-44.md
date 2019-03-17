@@ -33,10 +33,10 @@
 
 ### Change of use or location of use
 
-- **(5)** The consideration that a person derives from the event described in section EE 47(2) is the item’s market value.
+- **(5)** The consideration that a person derives from the event described in section EE 47(2) is the item’s market value.
   Two qualifications are—
 
-  - **(a)** if the person makes a taxable supply, market value means the market value minus any GST that would be charged on the supply:
+  - **(a)** if the person is a registered person, “market value” means the market value excluding the amount of GST that would have been charged if the market value is treated as being consideration received for a taxable supply by the person:
 
   - **(b)** this subsection does not apply to a transfer under a relationship agreement.
 
@@ -91,6 +91,7 @@
 - Section EE 45(2) heading: substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(2): substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(3): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(5)﻿(a): replaced, on 18 March 2019, by section 164 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EE 45(6): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(7): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(8) heading: substituted (with effect on 4 September 2010), on 29 August 2011, by section 25(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

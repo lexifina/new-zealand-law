@@ -10,7 +10,7 @@
 
 ### Refunds of adverse event deposit
 
-- **(3)** An amount of adverse event deposit made under section EH 39 (Adverse event income equalisation account) in relation to the 2002–03 or earlier income year that is refunded to the person in the 2003–04 or later income year under any of sections EH 45, EH 47, and EH 53 (which relate to refunds on application) is not included in family scheme income.
+- **(3)**
 
 ### Treatment of interest
 
@@ -21,3 +21,5 @@
 ## History
 
 - Section MZ 3: added (with effect on 1 April 2008), on 6 October 2009, by section 371(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MZ 3(3) heading: repealed, on 18 March 2019, pursuant to section 243(1) (and see section 243(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MZ 3(3): repealed, on 18 March 2019, by section 243(1) (and see section 243(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

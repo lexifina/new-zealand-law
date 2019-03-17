@@ -2,7 +2,7 @@
 
 ### Exempt income
 
-- **(1)** Income that a non-resident person derives in a tax year from performing personal or professional services in New Zealand during a visit is exempt income if—
+- **(1)** Income that a non-resident person derives from performing personal or professional services in New Zealand during a visit is exempt income if—
 
   - **(a)** the visit is for 92 or fewer days, counting the days of arrival and departure as a whole day each; and
 
@@ -28,4 +28,5 @@
 
 ## History
 
+- Section CW 19(1): amended (with effect on 30 March 2017), on 18 March 2019, by section 137 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 19(1)﻿(b): replaced, on 30 March 2017 (applying for a person for a visit beginning on or after 1 April 2017), by section 34(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

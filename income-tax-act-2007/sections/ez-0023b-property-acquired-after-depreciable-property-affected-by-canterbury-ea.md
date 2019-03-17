@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for a person and an income year (the *current year*) before the 2019–20 income year when the person,—
+- **(1)** This section applies for a person and an income year (the *current year*) before the 2024–25 income year when the person,—
 
   - **(a)** in or before the current year, receives insurance or compensation (the *earthquake compensation*) for items of depreciable property (the *affected property*), each of which is—
 
@@ -108,7 +108,7 @@
 
 - **(8)** The person has, in the current year, an amount of depreciation recovery income for an affected class equal to the amount of suspended recovery income for the affected class—
 
-  - **(a)** at the end of the current year, if that year is the 2018–19 income year and neither of paragraphs (b) and (c) apply earlier; or
+  - **(a)** at the end of the current year, if that year is the 2023–24 income year and neither of paragraphs (b) and (c) apply earlier; or
 
   - **(b)** when in the current year the person decides not to acquire more replacement property, if neither of paragraphs (a) and (c) apply earlier; or
 
@@ -175,6 +175,7 @@
 - Section EZ 23B: inserted (with effect on 4 September 2010), on 29 August 2011, by section 43 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EZ 23B(1) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(1): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(1): amended (with effect on 4 September 2010), on 18 March 2019, by section 184(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EZ 23B(1)﻿(f): amended, on 2 June 2016, by section 41(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23B(2) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(2): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -195,6 +196,7 @@
 - Section EZ 23B(7)﻿(b): repealed (with effect on 4 September 2010), on 27 February 2014, by section 64(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(8) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(8): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(8)﻿(a): amended (with effect on 4 September 2010), on 18 March 2019, by section 184(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EZ 23B(9): amended, on 2 June 2016, by section 41(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23B(11B) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(11B): inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

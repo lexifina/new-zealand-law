@@ -24,6 +24,8 @@ Bangladesh Flood Appeal Trust
 
 Books for Africa
 
+Books for Cambodia Trust
+
 Byond Disaster Relief New Zealand
 
 Cambodia Trust (Aotearoa-New Zealand)
@@ -38,9 +40,13 @@ Child Rescue Charitable Trust
 
 Childfund New Zealand Limited
 
+Children of the Light
+
 Christian Blind Mission International (New Zealand)
 
 Christian World Service
+
+Circuit International
 
 Community Action Overseas (Oxfam NZ)
 
@@ -58,6 +64,8 @@ Deepavali Charitable Trust
 
 DIPS’N Charitable Trust (International)
 
+Effective Altruism NZ Charitable Trust
+
 Educational Aid for International Development Trust Board
 
 Every Home Global Concern Incorporated
@@ -66,7 +74,13 @@ Face Nepal Charitable Trust Board New Zealand
 
 First Steps Himalaya
 
+Flame Cambodia
+
+Flow Foundation
+
 Flying for Life Charitable Trust
+
+Forgotten Sherpas of Nepal
 
 Fountain of Peace Children’s Foundation New Zealand
 
@@ -76,7 +90,11 @@ Fund for Timor
 
 GC Aid
 
+Global Development Group Limited
+
 Global Hope
+
+Good Trust
 
 Greater Mekong Subregion Tertiary Education Consortium Trust
 
@@ -96,6 +114,8 @@ Hope International Charitable Trust
 
 Hornsby Pacific Education Trust
 
+INF Humanitarian Aid Trust
+
 Ingwavuma Orphan Trust Fund of New Zealand
 
 International Christian Aid (ICA)
@@ -111,6 +131,8 @@ Karunai Illam Trust
 Kyrgyzstan New Zealand Rural Trust
 
 L Women of Africa Fund
+
+LIFT International
 
 Limbs 4 All Charitable Trust
 
@@ -152,6 +174,8 @@ New Zealand Viet Nam Health Trust
 
 NPH New Zealand Charitable Trust
 
+Nyingje Trust
+
 OneSight New Zealand
 
 Open Home Foundation International Trust
@@ -168,8 +192,6 @@ Orphans of Nepal
 
 Orphans Refugees and Aid (ORA International) of NZ Charitable Trust
 
-Partners Relief and Development NZ
-
 Plan New Zealand
 
 Raphael (The Ryder-Cheshire Foundations of New Zealand)
@@ -179,6 +201,8 @@ Register of Engineers for Disaster Relief New Zealand
 RNZWCS Limited
 
 Ruel Foundation
+
+Rwenzori Special Needs Foundation (NZ)
 
 Sampoerna Foundation Limited
 
@@ -198,6 +222,8 @@ So They Can
 SpinningTop Trust
 
 Sport and Recreation New Zealand
+
+St Columban’s Mission Society Trust Board
 
 St Stanislas Charitable Trust of New Zealand
 
@@ -292,6 +318,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Bicycles for Humanity, Auckland*: repealed (with effect on 3 December 2015), on 30 March 2017, by section 297(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
+> Schedule 32 *Books for Cambodia Trust*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 > Schedule 32 *Bright Hope International Trust*: repealed, on 6 October 2009, by section 589(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *Byond Disaster Relief New Zealand*: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by section 256(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -302,9 +330,13 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Childfund New Zealand Limited*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Schedule 32 *Children of the Light*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 > Schedule 32 *Children on the Edge (NZ) Trust*: repealed (with effect on 28 March 2011), on 24 February 2016, by section 240(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 > Schedule 32 *Christian Children's Fund of New Zealand Limited (CCFNZ)*: repealed, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *Circuit International*: inserted (with effect on 10 April 2016), on 18 March 2019, by section 291(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 32 *Cure Kids*: inserted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 124(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -314,13 +346,21 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Education Aid for International Development Trust Board*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Schedule 32 *Effective Altruism NZ Charitable Trust*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 > Schedule 32 *Every Home Global Concern Incorporated*: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 149(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 > Schedule 32 *Face Nepal Charitable Trust Board New Zealand*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 > Schedule 32 *First Steps Himalaya*: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by section 297(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
+> Schedule 32 *Flame Cambodia*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 32 *Flow Foundation*: inserted (with effect on 4 September 2018), on 18 March 2019, by section 291(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 > Schedule 32 *Flying for Life Charitable Trust*: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by section 256(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Schedule 32 *Forgotten Sherpas of Nepal*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 32 *Fountain of Peace Children’s Foundation New Zealand*: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by section 297(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
@@ -328,7 +368,11 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *GC Aid*: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by section 297(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
+> Schedule 32 *Global Development Group Limited*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 > Schedule 32 *Global Hope*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *Good Trust*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 32 *Hagar Humanitarian Aid Trust*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -342,6 +386,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Hornsby Pacific Education Trust*: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by section 297(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
+> Schedule 32 *INF Humanitarian Aid Trust*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 > Schedule 32 *Ingwavuma Orphan Trust Fund of New Zealand*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *International Needs Humanitarian Aid Trust*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -353,6 +399,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *Kyrgyzstan New Zealand Rural Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *L Women of Africa Fund*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *LIFT International*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 32 *Limbs 4 All Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -378,6 +426,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *NPH New Zealand Charitable Trust*: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by section 297(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
+> Schedule 32 *Nyingje Trust*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 > Schedule 32 *NZ-Iraqi Relief Charitable Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 32 *OneSight New Zealand*: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 105(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -390,13 +440,15 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Orphans Refugees and Aid (ORA International) of NZ Charitable Trust*: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by section 297(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-> Schedule 32 *Partners Relief and Development NZ*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 32 *Partners Relief and Development NZ*: repealed (with effect on 10 April 2016), on 18 March 2019, by section 291(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 32 *Queen Elizabeth II Diamond Jubilee Trust*: repealed, on 1 April 2014, by section 168(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 32 *RNZWCS Limited*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)﻿(d) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 32 *Ruel Foundation*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)﻿(e) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 32 *Rwenzori Special Needs Foundation (NZ)*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 32 *School Aid: Global Partnerships Through Schools*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 168(1)﻿(e) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -409,6 +461,12 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *So They Can*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 > Schedule 32 *SpinningTop Trust*: inserted (with effect on 28 March 2011), on 24 February 2016, by section 240(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+> Schedule 32 *St Columban’s Mission Society Trust Board*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 32 *Talkingtech Foundation Trust*: repealed (with effect on 4 September 2018), on 18 March 2019, by section 291(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 32 *Talkingtech Foundation Trust*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 291(1) (and see section 291(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 32 *Te Tuao Tawahi: Volunteer Service Abroad Incorporated*: inserted, on 21 December 2010, by section 139(1)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
