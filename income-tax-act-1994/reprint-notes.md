@@ -1,16 +1,18 @@
 # Income Tax Act 1994: reprint notes
 
-### Eprint notes
+### Reprint notes
 
 ### 1: General
 
-This is an eprint of the Income Tax Act 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Income Tax Act 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2: About this eprint
+### 2: About this reprint
 
-This eprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
+This reprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
 
-### 3: Amendments incorporated in this eprint
+### 3: Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): sections 369–371
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): sections 290–293
 

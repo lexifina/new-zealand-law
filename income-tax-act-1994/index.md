@@ -82,6 +82,14 @@
 
 > Section HH 4(7C): replaced (with effect on 1 April 1997 and applying for the 1997–98 and later income years), on 24 February 2016, by section 291(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
+> Section KD 2AB(1)﻿(a): replaced, on 18 March 2019 (with effect on 1 July 2002), by section 369 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Section KD 2AB(1)﻿(b): replaced, on 18 March 2019 (with effect on 1 July 2002), by section 369 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Section MD 1(b): replaced, on 18 March 2019 (with effect on 1 April 2000), by section 370 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Section MD 1B: inserted, on 18 March 2019 (with effect on 1 April 2000), by section 371(1) (see section 371(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 > Section ME 1(2)﻿(i): amended (with effect from 1 April 2002), on 19 December 2007, by section 285 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Section ME 4(1)﻿(a)﻿(ii): amended (with effect on 1 April 1995), on 8 December 2009, by section 164 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
