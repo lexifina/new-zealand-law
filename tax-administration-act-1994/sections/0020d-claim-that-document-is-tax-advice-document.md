@@ -24,21 +24,21 @@
 
 - **(4)** A claim that a document is a tax advice document for a person must be made—
 
-  - **(a)** if the requirement to disclose information is under section 16 or under section 16 and either of sections 16B and 16C—
+  - **(a)** if the requirement to disclose information is under section 17 or under section 17 or 17C—
 
     - **(i)** on the day on which the Commissioner or an officer of the department exercises the right of inspection or removal that leads to the claim:
 
     - **(ii)** by a later date to which the Commissioner agrees:
 
-  - **(b)** if the requirement to disclose information is under section 17, by the date that is the later of the following:
+  - **(b)** if the requirement to disclose information is under section 17B or 17C, by the date that is the later of the following:
 
     - **(i)** the date that is given by the Commissioner in the request for disclosure of the information:
 
     - **(ii)** the date that is 28 days after the date of the request by the Commissioner for disclosure of the information:
 
-  - **(c)** if the requirement to disclose information is under section 17A or section 18, by the date on which the court requires the production of information:
+  - **(c)** if the requirement to disclose information is under section 17H, 17J, or 17K, by the date on which the court requires the production of information:
 
-  - **(d)** if the requirement to disclose information is under section 19, by the date on which the Commissioner requires the production of information:
+  - **(d)** if the requirement to disclose information is under section 17I, by the date on which the Commissioner requires the production of information:
 
   - **(e)** if the requirement to disclose information is under a discovery obligation, by the date by which the discovery obligation requires the disclosure of information.
 
@@ -60,7 +60,10 @@
 - Section 20D(3)﻿(d): amended, on 29 August 2011, by section 152(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20D(3)﻿(e): amended, on 29 August 2011, by section 152(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20D(4): amended, on 29 August 2011, by section 152(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20D(4)﻿(a): amended, on 18 December 2006, by section 174 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 20D(4)﻿(a): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20D(4)﻿(b): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20D(4)﻿(c): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20D(4)﻿(d): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20D(4)﻿(d): amended, on 6 October 2009, by section 602(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20D(4)﻿(e): inserted, on 6 October 2009, by section 602(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20D(5): amended, on 2 June 2016, by section 85 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

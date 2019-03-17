@@ -8,9 +8,9 @@
 
 - **(4)** In this section and in sections 150A, 150B, and 152, references—
 
-  - **(a)** to an offence against section 143A(1)﻿(b) or section 143H(1) means an offence relating to any of sections 6 to 12, 16 to 20, 35, 40, 81 to 87, 105, 147, 150C, 224(1), and 227; and
+  - **(a)** to an offence against section 143A(1)﻿(b) or section 143H(1) means an offence relating to any of sections 6 to 12, 16 to 18J, 105, 147, 150C, 224(1), and 227; and
 
-  - **(b)** to an offence against section 147(1) means an offence relating to any of sections 16 to 19, 35, and 40,—
+  - **(b)** to an offence against section 147(1) means an offence relating to any of sections 16 to 17E, 17H, and 17I, 35, and 40,—
 
   and references to sections 143A(1)﻿(b), 143H(1), and 147(1), are to be construed accordingly.
 
@@ -20,3 +20,5 @@
 - Section 150 heading: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 150(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 150(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 150(4)﻿(a): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 150(4)﻿(b): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

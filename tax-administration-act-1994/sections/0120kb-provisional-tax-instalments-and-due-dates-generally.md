@@ -8,6 +8,8 @@
 
 - **(2)** A provisional taxpayer's residual income tax is due and payable as set out in section RC 9 of the Income Tax Act 2007.
 
+- **(2B)** Despite subsection (2), a provisional taxpayer’s residual income tax is due and payable in 3 instalments, on the dates of instalments B, D, and F for their corresponding income year, if section RC 13(1)﻿(b) or RC 14(1)﻿(b) of the Income Tax Act 2007 applies to the taxpayer.
+
 - **(3)** If a provisional taxpayer uses a GST ratio to determine the amount of provisional tax payable, and an adjustment to a base amount referred to in section RC 8 of the Income Tax Act 2007 will, or is likely to, change the amount payable, the taxpayer may ask the Commissioner to make the adjustment and reassess their liability.
 
 - **(4)** For the purposes of this section and sections 120KBB to 120KE, **residual income tax** means a person's residual income tax for a tax year as defined in section YA 1 of the Income Tax Act 2007—
@@ -20,6 +22,7 @@
 
 - Section 120KB: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120KB(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120KB(2B): inserted (with effect on 1 October 2007), on 18 March 2019, by section 79(1) (and see section 79(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KB(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120KB(4): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 114(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KB(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

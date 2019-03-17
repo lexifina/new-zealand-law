@@ -19,13 +19,13 @@
 
   - **(b)**
 
-  - **(bb)** **SB** for secondary employment earnings for an employee whose annual income is not more than $14,000:
+  - **(bb)** **SB** for secondary employment earnings for an employee whose total PAYE income payments are not more than $14,000:
 
-  - **(c)** **S** for secondary employment earnings for an employee whose annual income is more than $14,000 but not more than $48,000:
+  - **(c)** **S** for secondary employment earnings for an employee whose total PAYE income payments are more than $14,000 but not more than $48,000:
 
-  - **(d)** **SH** for secondary employment earnings for an employee whose annual income is more than $48,000 but is not more than $70,000:
+  - **(d)** **SH** for secondary employment earnings for an employee whose total PAYE income payments are more than $48,000 but is not more than $70,000:
 
-  - **(e)** **ST** for secondary employment earnings for an employee whose annual income is more than $70,000:
+  - **(e)** **ST** for secondary employment earnings for an employee whose total PAYE income payments are more than $70,000:
 
   - **(f)** **CAE** for salary or wages for employment as a casual agricultural employee:
 
@@ -63,10 +63,14 @@
 - Section 24B(3)﻿(ab): inserted, on 1 April 2009, by section 39(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)﻿(b): repealed, on 1 April 2013 (applying for the 2013–14 and later tax years), by section 10(2) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 24B(3)﻿(bb): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 130(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 24B(3)﻿(bb): amended, on 18 March 2019, by section 21 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(3)﻿(c): replaced, on 1 April 2009, by section 16(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 24B(3)﻿(c): amended, on 18 March 2019, by section 21 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(3)﻿(c): amended (with effect on 1 April 2010), on 29 March 2018, by section 278(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 24B(3)﻿(d): replaced, on 1 April 2009, by section 16(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 24B(3)﻿(d): amended, on 18 March 2019, by section 21 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(3)﻿(e): replaced, on 1 October 2008, by section 18(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 24B(3)﻿(e): amended, on 18 March 2019, by section 21 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(3)﻿(gb): inserted (with effect on 1 April 2009), on 6 October 2009 (applying for 2009–10 and later income years), by section 607(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 24B(3)﻿(h): repealed, on 2 June 2016, by section 88(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24B(3B): inserted, on 2 June 2016, by section 88(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

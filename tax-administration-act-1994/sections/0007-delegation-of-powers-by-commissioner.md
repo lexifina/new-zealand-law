@@ -8,7 +8,7 @@
 
 - **(2)** However, the Commissioner may not delegate to a person outside the Public Service (as described in section 41(2A) of the State Sector Act 1988) any of the following functions or powers:
 
-  - **(a)** the Commissioner’s functions or powers in relation to obtaining information from and about taxpayers (sections 16 to 21 of this Act); and
+  - **(a)** the Commissioner’s functions or powers in relation to obtaining information from and about taxpayers (sections 16 to 17L of this Act); and
 
   - **(b)** the Commissioner’s functions or powers in relation to imposing civil and criminal penalties on taxpayers in various circumstances (Part 9 of this Act, subpart 3 of Part 4 of the Student Loan Scheme Act 2011, and Part 12 of the Child Support Act 1991); and
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 7: replaced, on 18 July 2013, by section 61 of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 7(2)﻿(a): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

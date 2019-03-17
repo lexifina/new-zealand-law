@@ -8,11 +8,13 @@
 
   - **(c)** the characteristics of the taxpayers who may enter into the arrangement would not affect the content of the ruling.
 
+- **(1B)** The Commissioner may make a product ruling on the status of a person, item, or matter under section 91CB(2) or (3), whether in relation to an arrangement or not.
+
 - **(2)** The Commissioner may make a product ruling on how a taxation law applies to the arrangement described in an application whether or not reference was made to that taxation law in the application.
 
 - **(3)** The Commissioner may decline to make a product ruling if—
 
-  - **(a)** the Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
+  - **(a)** the Commissioner considers that the correctness of the ruling would depend on which conditions were stipulated about a future event or other matter; or
 
   - **(b)** the arrangement on which the ruling is sought, or a separately identifiable part of that arrangement, is substantially the same as an arrangement which is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
 
@@ -22,7 +24,7 @@
 
 - **(4)** The Commissioner may not make a product ruling if—
 
-  - **(a)** the application for the ruling would require the Commissioner to determine a proscribed question; or
+  - **(a)** the application for the ruling would require the Commissioner to determine a proscribed question, other than a matter referred to in section 91CB(3); or
 
   - **(b)** at the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
 
@@ -41,10 +43,12 @@
 ## History
 
 - Section 91F: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91F(1B): inserted, on 18 March 2019, by section 64(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91F(3)﻿(a): amended, on 18 March 2019, by section 64(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91F(3)﻿(b): replaced, on 7 September 2010, by section 160(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91F(3)﻿(bb): inserted, on 7 September 2010, by section 160(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91F(3)﻿(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 89(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91F(4)﻿(a): amended, on 7 September 2010, by section 160(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91F(4)﻿(a): amended, on 18 March 2019, by section 64(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91F(4)﻿(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 89(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91F(4)﻿(d): replaced, on 23 September 1997, by section 76(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91F(4)﻿(e): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 89(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

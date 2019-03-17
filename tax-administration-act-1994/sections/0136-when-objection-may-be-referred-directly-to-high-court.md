@@ -105,9 +105,9 @@
 
   - **(b)** make any assessment which the Commissioner was empowered to make at the time the Commissioner made the assessment to which the objection relates, or direct the Commissioner to make such an assessment, in which case an assessment shall be made by the Commissioner so as to conform to that direction.
 
-- **(18)** Notwithstanding subsection (17), where the objection relates to a determination made under section 90(1) of this Act, or under section 64E of the Income Tax Act 1976, or under section 245S of that Act as in force before its repeal by section 49 of the Income Tax Amendment Act (No 2) 1993, the High Court shall not make a determination or alter the determination under subsection (17)﻿(a) or subsection (17)﻿(b), but may direct the Commissioner to alter the determination to such extent as may be necessary to conform to the decision of the High Court and with such effect as provided in section 90(6) of this Act or, where appropriate, section 245S of the Income Tax Act 1976 as so previously in force:
+- **(18)** Notwithstanding subsection (17), where the objection relates to a determination or binding ruling made under section 90(1) of this Act, or under section 64E of the Income Tax Act 1976, or under section 245S of that Act as in force before its repeal by section 49 of the Income Tax Amendment Act (No 2) 1993, the High Court shall not make a determination or binding ruling or alter the determination or ruling under subsection (17)﻿(a) or subsection (17)﻿(b), but may direct the Commissioner to alter the determination or ruling to such extent as may be necessary to conform to the decision of the High Court and with such effect as provided in section 90(6) of this Act or, where appropriate, section 245S of the Income Tax Act 1976 as so previously in force:
 
-  provided that no such fresh determination shall be made by the Commissioner before the resolution of the appeal procedures.
+  provided that no such fresh determination or ruling shall be made by the Commissioner before the resolution of the appeal procedures.
 
 - **(19)** The time bar shall not apply with respect to—
 
@@ -134,4 +134,7 @@
 - Section 136(12): amended, on 2 June 2016, by section 164(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 136(14): amended, on 2 June 2016, by section 164(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 136(17)﻿(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 136(18): amended, on 18 March 2019, by section 91(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 136(18): amended, on 18 March 2019, by section 91(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 136(18) proviso: amended, on 18 March 2019, by section 91(c) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 136(19)﻿(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

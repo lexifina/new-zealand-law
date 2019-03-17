@@ -28,7 +28,7 @@
 
   - **(a)** the person did not have the information in the person's knowledge, possession or control; and
 
-  - **(b)** no non-resident, who under section 17(1C) was controlled directly or indirectly by the person, had the information in the non-resident's knowledge, possession or control.
+  - **(b)** no non-resident, who under section 17E(1) was controlled directly or indirectly by the person, had the information in the non-resident's knowledge, possession or control.
 
 - **(2B)** No person may be convicted of an offence against subsection (1)﻿(ab) if the relevant failure to register occurred through no fault of the person.
 
@@ -54,6 +54,7 @@
 - Section 143(1B): amended, on 29 August 2011, by section 182(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143(1C): inserted, on 1 October 2006, by section 254 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 143(2): replaced, on 25 November 2003, by section 133 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 143(2)﻿(b): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 143(2B): inserted, on 1 July 2014, by section 174(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(2C): inserted, on 1 July 2017, by section 18 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143(4): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 36(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

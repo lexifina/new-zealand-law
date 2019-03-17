@@ -1,8 +1,7 @@
 # Section 88: Secrecy obligations not to prevent disclosure in arrangements for relief from double taxation and exchange of information
 
-Notwithstanding any obligation of secrecy imposed by any enactment, the Commissioner may disclose such information as is required to be disclosed under a double tax agreement or tax recovery agreement to a person authorised to receive such information under the law of the territory in relation to which the double tax agreement or tax recovery agreement has been made.
+*[repealed]*
 
 ## History
 
-- Section 88: replaced, on 23 September 1997, by section 72 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 88: amended, on 20 May 1999 (applying on and after 20 May 1999), by section 72(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 88: repealed, on 18 March 2019, by section 49 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

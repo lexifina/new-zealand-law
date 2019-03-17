@@ -25,3 +25,4 @@
 ## History
 
 - Section 55B: inserted, on 29 March 2018, by section 323 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 55B(1): replaced (with effect on 29 March 2018), on 18 March 2019, by section 44(1) (and see section 44(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

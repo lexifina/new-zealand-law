@@ -10,7 +10,7 @@
 
 - **(2)** For the purposes of determining an application under this section, the District Court Judge, court, or Taxation Review Authority may require the document to be produced to the District Court Judge, court, or Taxation Review Authority.
 
-- **(3)** An application under this section may be made in the course of an inquiry under section 18 to the District Court Judge who is holding the inquiry.
+- **(3)** An application under this section may be made in the course of an inquiry under section 17J to the District Court Judge who is holding the inquiry.
 
 - **(4)** An application under this section may be made in the course of proceedings before a court or Taxation Review Authority.
 
@@ -26,4 +26,5 @@
 - Section 20G(1)﻿(b): replaced, on 6 October 2009, by section 604(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20G(2): amended, on 29 August 2011, by section 155(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20G(2): amended, on 6 October 2009, by section 604(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20G(3): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20G(4): inserted, on 6 October 2009, by section 604(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

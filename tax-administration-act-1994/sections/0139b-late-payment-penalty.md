@@ -45,6 +45,10 @@
 
   - **(b)** GST for a GST return period ending after 31 March 2017:
 
+  - **(bb)** further income tax under section OB 65, OB 66, OK 21, or OK 22 of the Income Tax Act 2007 imposed for the 2018–19 and later income years:
+
+  - **(bc)** imputation additional tax under section OB 71 or OB 72 of that Act imposed for the 2018–19 and later income years:
+
   - **(c)** provisional tax or income tax for the 2017–18 or later income years:
 
   - **(d)** described in section MF 5 or MF 6 of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits, and relates to the 2017–18 or later income years:
@@ -114,6 +118,8 @@
 - Section 139B(2): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2B): replaced, on 1 April 2017, by section 120(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 139B(2B)﻿(bb): inserted (with effect on 1 April 2018), on 18 March 2019, by section 95 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 139B(2B)﻿(bc): inserted (with effect on 1 April 2018), on 18 March 2019, by section 95 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 139B(3): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3B): replaced, on 17 October 2002 (applying on and after 1 December 2002), by section 88(4) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).

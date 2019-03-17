@@ -1,0 +1,20 @@
+# Section 91FF: Conditions on which product ruling based
+
+- **(1)** If the Commissioner considers that the correctness of a product ruling would depend on conditions being stipulated about a future event or other matter, the Commissioner may—
+
+  - **(a)** stipulate the conditions on which the Commissioner bases the ruling; or
+
+  - **(b)** decline to make the ruling.
+
+- **(2)**
+
+- **(3)** The Commissioner may stipulate conditions about the answer to a proscribed question other than a matter referred to in section 91CB(3), and stipulating those conditions is treated as not determining the proscribed question for the purposes of section 91F(4)﻿(a).
+
+## History
+
+- Section 91FF: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91FF heading: replaced, on 18 March 2019, by section 67(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91FF(1): amended, on 18 March 2019, by section 67(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91FF(1)﻿(a): replaced, on 18 March 2019, by section 67(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91FF(2): repealed, on 18 March 2019, by section 67(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91FF(3): replaced, on 18 March 2019, by section 67(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -1,6 +1,6 @@
 # Section 80KK: Payment by instalment of family tax credit and Best Start tax credit (without abatement)
 
-- **(1)** This section applies when the Commissioner considers, on the basis of information provided under an information sharing agreement referred to in section 81A by the chief executive, that a person is entitled to—
+- **(1)** This section applies when the Commissioner considers, on the basis of information provided under an information sharing agreement referred to in section 18E(2) by the chief executive, that a person is entitled to—
 
   - **(a)** the family tax credit:
 
@@ -38,6 +38,7 @@
 
 - Section 80KK: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 80KK heading: amended, on 1 July 2018, by section 31(1) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(1): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 80KK(1): amended, on 1 July 2018, by section 31(2) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(1): amended, on 31 August 2017, by section 324 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 80KK(1)﻿(a): inserted, on 1 July 2018, by section 31(2) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).

@@ -42,7 +42,7 @@
 
   - **(ec)** the Income Tax Act 2007, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
 
-    - **(i)** sections 90 or 90AC in relation to a financial arrangement; or
+    - **(i)** sections 90 or 90AC in relation to a financial arrangement, other than as permitted by section 91CC; or
 
     - **(ii)** section 90A in relation to the extent to which a financial arrangement provides funds to a party under the arrangement; or
 
@@ -61,6 +61,33 @@
     - **(ii)** section RD 24 of the Income Tax Act 2007.
 
 - **(1A)** The Commissioner may make a binding ruling under section 91GB.
+
+- **(1B)** The Commissioner may make a binding ruling on how the record-keeping requirements of this Act apply.
+  The provisions are—
+
+  - **(a)** section 15M:
+
+  - **(b)** section 17G:
+
+  - **(c)** section 22:
+
+  - **(d)** section 22AA:
+
+  - **(e)** section 22AAB:
+
+  - **(f)** section 22A:
+
+  - **(g)** section 22B:
+
+  - **(h)** section 24:
+
+  - **(i)** section 26:
+
+  - **(j)** section 32:
+
+  - **(k)** section 87:
+
+  - **(l)** section 152.
 
 - **(2)** The Commissioner may also make a binding ruling on how the Commissioner will exercise his or her discretion under a provision specified in subsection (1).
 
@@ -95,10 +122,13 @@
 - Section 91C(1)﻿(eb): amended (with effect on 1 April 2008), on 8 December 2009, by section 139(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)﻿(eb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)﻿(ec): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 91C(1)﻿(ec)﻿(i): amended, on 18 March 2019, by section 54(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(1)﻿(f): amended (with effect on 1 April 2008), on 17 July 2013, by section 113(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 91C(1)﻿(f): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by section 230(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)﻿(f)﻿(i): amended (with effect on 1 April 2008), on 17 July 2013, by section 113(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 91C(1)﻿(f)﻿(i): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by section 230(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)﻿(f)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 76(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91C(1B): inserted, on 18 March 2019, by section 54(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91C(1B)﻿(b): replaced, on 18 March 2019, by section 54(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(4): inserted, on 19 December 2007 (applying for 2008–09 income year and later income years), by section 230(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -8,17 +8,25 @@
 
   **accepted software package** means a computer program or group of computer programs that is used for business, accounting, tax, or other purposes and is accepted by the Commissioner for use in communicating information to the Commissioner and receiving information from the Commissioner
 
+  **accident compensation legislation** is defined in section 143E(5) for the purposes of that section
+
   **accounting period**, in section 107, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **activities undertaken as an airport operator**, in section 42, has the meaning given to airport operator activities in section HR 7 of the Income Tax Act 2007
 
+  **agency** is defined in section 18E(6) for the purposes of that section and section 18F
+
   **amount payable** is defined in section 157(10) for the purposes of that section
+
+  **applicant** is defined in schedule 7, part C, subpart 2, clause 46(2) for the purposes of that clause
+
+  **applicant information** is defined in schedule 7, part C, subpart 2, clause 46(2) for the purposes of that clause
 
   **apply**, for a mode of communication, has the meaning set out in section 14C
 
   **approved advisor group** is defined in section 20B(5)
 
-  **approved credit reporting agency** is defined in section 85N for the purposes of Part 4
+  **approved credit reporting agency** is defined in schedule 7, part C, subpart 1, clause 33(10) for the purposes of that clause
 
   **approved organisation** is an organisation—
 
@@ -56,19 +64,19 @@
 
   - **(e)** an amendment by the Commissioner of an assessment
 
-  **authorised officer**—
+  **authorised officer** is defined in the following clauses for the purposes of that clause:
 
-  - **(a)** is defined in section 82(9) for the purposes of that section:
+  - **(a)** schedule 7, part C, subpart 1, clause 25(4):
 
-  - **(b)**
+  - **(b)** schedule 7, part C, subpart 2, clause 41(9):
 
-  - **(c)**
+  - **(c)** schedule 7, part C, subpart 2, clause 43(8):
 
-  - **(d)**
+  - **(d)** schedule 7, part C, subpart 2, clause 45(7)
 
-  - **(e)** is defined in section 81(8)﻿(aa) for the purposes of section 81(4)﻿(y):
+  **authorised officer of the Ministry** is defined in schedule 7, part C, subpart 2, clause 44(6) for the purposes of that clause
 
-  - **(f)** is defined in section 82AA(3) for the purposes of that section
+  **authorised officer of the Police** is defined in schedule 7, part C, subpart 2, clause 44(6) for the purposes of that clause
 
   **award** is defined in section 130(6) for the purposes of that section
 
@@ -84,9 +92,9 @@
 
   **basis of exemption**, in section 208(1)﻿(f), is the basis of exemption referred to in section 32E(2)
 
-  **beneficiary** is defined in section 82(9) for the purposes of that section
+  **beneficiary** is defined in schedule 7, part C, subpart 2, clause 41(9) for the purposes of that clause
 
-  **beneficiary information** is defined in section 82(9) for the purposes of that section
+  **beneficiary information** is defined in schedule 7, part C, subpart 2, clause 41(9) for the purposes of that clause
 
   **bill of exchange**, in section 144, means a bill of exchange within the meaning of the Bills of Exchange Act 1908; and includes a promissory note within the meaning of that Act, other than a bank note
 
@@ -116,6 +124,12 @@
 
   **challenge notice** means a notice issued by the Commissioner in accordance with section 89P
 
+  **chief executive** is defined in the following clauses for the purpose of that clause:
+
+  - **(a)** schedule 7, part C, subpart 1, clause 35(4):
+
+  - **(b)** schedule 7, part C, subpart 2, clause 43(8)
+
   **civil penalty** means—
 
   - **(a)** a late filing penalty; or
@@ -142,6 +156,8 @@
 
   **commercial production**, in section 91(1)﻿(d), has the same meaning as in section YA 1 of the Income Tax Act 2007
 
+  **Commission** is defined in schedule 7, part C, subpart 1, clause 35(4) for the purposes of that clause
+
   **Commissioner of Inland Revenue**, or **Commissioner**, means the Commissioner of Inland Revenue appointed or deemed to have been appointed under this Act; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Commissioner
 
   **Commissioner-set instalment date** is defined in section 139C for the purposes of that section
@@ -157,6 +173,8 @@
   - **(b)** does not include a private binding ruling
 
   **Commissioner's statement of position** means the statement of position that the Commissioner issues pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under section 89M(8) or section 89M(11)
+
+  **company** is defined in schedule 7, part C, subpart 1, clause 35(4) for the purposes of that clause
 
   **competent authority**—
 
@@ -174,11 +192,11 @@
 
   **co-operative company**, in section 64, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **Corporation** is defined in section 82(9) for the purposes of that section
+  **Corporation** is defined in schedule 7, part C, subpart 2, clause 41(9) for the purposes of that clause
 
   **correct tax position** means the correct tax position established under 1 or more tax laws
 
-  **credit report** is defined in section 85N for the purposes of Part 4
+  **credit report** is defined in schedule 7, part C, subpart 1, clause 33(11) for the purposes of that clause
 
   **CRS applied standard** means the CRS standard as modified by section 185O for the determination of requirements under this Act
 
@@ -302,13 +320,23 @@
 
   before being liable to pay a penalty or (in the case of paragraph (a)) interest under Part 7
 
-  **duty of the Commissioner** is defined in section 81(8) for the purposes of section 81
+  **earnings as a self-employed person** is defined in schedule 7, part C, subpart 2, clause 42(3) for the purposes of that clause
 
-  **earnings related compensation** is defined in section 82(9) for the purposes of that section
+  **earnings as a shareholder-employee** is defined in schedule 7, part C, subpart 2, clause 42(3) for the purposes of that clause
 
-  **employee** is defined in section 46(7) for the purposes of that section
+  **earnings-related compensation** is defined in schedule 7, part C, subpart 2, clause 41(9) for the purposes of that clause
 
-  **employer**, in section 47, has the same meaning as in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007
+  **employee**—
+
+  - **(a)** is defined in section 46(7) for the purposes of that section:
+
+  - **(b)** is defined in section 143E(5) for the purposes of that section
+
+  **employer**—
+
+  - **(a)** in section 47, has the same meaning as in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007:
+
+  - **(b)** is defined in schedule 7, part C, subpart 2, clause 42(3) for the purposes of that clause
 
   **encumbrance**, in respect of an estate or interest in land, means any trust, contract, easement, condition, or contingency affecting the same, and any restriction, however imposed, on the owner's power of user, alienation, or disposition
 
@@ -334,6 +362,10 @@
 
   **FATCA agreement** means the *Agreement between the Government of New Zealand and the Government of the United States of America to Improve International Tax Compliance and to Implement FATCA*, commonly known as the intergovernmental agreement, which was brought into force for New Zealand by the Double Tax Agreements (United States of America—FATCA) Order 2014 (LI 2014/209), as amended from time to time
 
+  **fines defaulter** is defined in schedule 7, part C, subpart 2, clause 43(8) for the purposes of that clause
+
+  **fines defaulter information** is defined in schedule 7, part C, subpart 2, clause 43(8) for the purposes of that clause
+
   **first payment period**, in section 47 and 173, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
@@ -346,7 +378,7 @@
 
   - **(a)** includes use as evidence in court proceedings:
 
-  - **(b)** does not include removal to make copies under section 16B
+  - **(b)** does not include removal to make copies under sections 17C and 17D
 
   **gift-exempt body**, in sections 32, 58, and 89, means—
 
@@ -390,15 +422,13 @@
 
   **information**, for the purpose of Part 11B, includes a self-certification
 
-  **information holder** is defined in section 20B(1) for the purposes of sections 20B to 20F
+  **information demand** means a notice under section 17B
 
-  **information requisition** is defined in section 21(8) for the purposes of that section
+  **information holder** is defined in section 20B(1) for the purposes of sections 20B to 20F
 
   **initial late payment penalty** means a late payment penalty imposed under section 139B(2)﻿(a)
 
   **Inland Revenue Acts** means the Acts specified in Schedule 1 of this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 of the Inland Revenue Department Act 1974
-
-  **Inland Revenue officer** is defined in section 81(8) for the purposes of section 81
 
   **instalment date**, in sections 120KB to 120KE, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -412,7 +442,15 @@
 
   **interest period** is defined in section 120C for the purposes of Part 7
 
-  **issuing officer** is defined in sections 16(7) and 16C(8) for the purposes of those sections
+  **issuing officer** is defined in section 17D(6) for the purposes of that section
+
+  **large multinational group**, for an income year or a period set by the Commissioner under section 78G, means a consolidated accounting group that, in the income year or period,—
+
+  - **(a)** has a member resident in New Zealand or income with a source in New Zealand; and
+
+  - **(b)** has a member resident in a country or territory other than New Zealand; and
+
+  - **(c)** in the preceding income year or period, has annual consolidated group revenue equal to or exceeding the exemption threshold referred to in paragraph 5.53 of the OECD transfer pricing guidelines
 
   **late filing penalty** means a civil penalty imposed under section 139A or 139AAA for not providing on time a tax return described in section 139A(1) or 139AAA(1), as applicable
 
@@ -438,7 +476,7 @@
 
     - **(viii)** interest on unpaid casino duty under section 12Q of the Gaming Duties Act 1971 for casino wins
 
-  **legal personal representative** is defined in section 81 for the purposes of that section
+  **legal personal representative** is defined in schedule 7, part B, clause 15(2) for the purposes of that clause
 
   **legal practitioner** is defined in section 20 for the purposes of that section
 
@@ -458,6 +496,8 @@
 
   **Minister** means the Minister of Finance
 
+  **Ministry** is defined in schedule 7, part C, subpart 2, clause 44(6) for the purposes of that clause
+
   **natural person**—
 
   - **(a)** does not include a natural person who is acting in the capacity of trustee:
@@ -465,6 +505,18 @@
   - **(b)** for the purposes of sections 177 and 177A, includes a natural person who is acting in the capacity of trustee
 
   **new provisional taxpayer** means a person who has an initial provisional tax liability as described in section YA 1 of the Income Tax Act 2007
+
+  **nominated person** means a person who—
+
+  - **(a)** is nominated under section 124F by another person to act on their behalf in relation to—
+
+    - **(i)** their tax affairs:
+
+    - **(ii)** their social policy entitlements and obligations; and
+
+  - **(b)** is treated by the Commissioner as a nominated person; and
+
+  - **(c)** does not later have their status as a nominated person disallowed by the Commissioner
 
   **non-exempt person** is defined in section 53(1) for the purposes of that section and section 27
 
@@ -502,7 +554,7 @@
 
   **officer of the department** includes any person employed in the service of the department and any person employed in the service of the Government of any overseas country or territory who is for the time being attached or seconded to the department
 
-  **offshore payment** is defined in section 21(8) for the purposes of that section
+  **offshore payment** is defined in section 17F(7) for the purposes of that section
 
   **offshore person** means,—
 
@@ -523,6 +575,8 @@
   - **(b)** if the Commissioner sets a new due date for performing the tax obligation, on or before the new due date
 
   **outstanding tax**, in sections 139BA, 176, 177, 177A, 177B and 177C, means tax that is payable before or after a due date
+
+  **parental leave** is defined in schedule 7, part C, subpart 2, clause 46(2) for the purposes of that clause
 
   **passive income**, in the application of the CRS applied standard to a person or entity for a period, means an amount that is not income from a transaction entered into in the ordinary course of the business of a dealer in financial assets and that is—
 
@@ -560,11 +614,9 @@
 
   **permit area**, in section 91(1)﻿(d), has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **person incorrectly assumed to be a provisional taxpayer** is defined in section 120K for the purposes of that section
+  **permitted disclosure** is defined in section 16C(5) for the purposes of subpart 3A and schedule 7
 
-  **person to whom this section applies** is defined in section 86(5) for the purposes of that section
-
-  **person with access to restricted information** is defined in section 87(5) for the purposes of that section
+  **personal information** is defined in schedule 7, part C, subpart 2, clause 45(7) for the purposes of that clause
 
   **petroleum mining operations**, in section 91, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -586,7 +638,9 @@
 
   - **(c)** the payment is derived in the pay period and is of the same amount as another payment that the employee chooses, if the employee derives payments in the period from 2 or more employers and 2 or more of the payments are of the same amount
 
-  **private dwelling** is defined in section 16(7) for the purposes of that section
+  **private domestic worker** is defined in schedule 7, part C, subpart 2, clause 42(3) for the purposes of that clause
+
+  **private dwelling** is defined in section 17(5) for the purposes of that section and section 17D
 
   **proceedings** means proceedings commenced before a hearing authority under Part 8 or Part 8A; and includes a document that a tax law requires to be filed with a hearing authority, or to be served on a person, in connection with the proceedings
 
@@ -595,6 +649,8 @@
   **promoter** is defined in section 141EC
 
   **property**, in section 90, has the same meaning as in paragraph (b) of the definition of that term in section YA 1 of the Income Tax Act 2007
+
+  **property or documents** is defined in section 17(5) for the purposes of that section and sections 16 and 16B
 
   **proposed adjustment** means—
 
@@ -614,6 +670,8 @@
 
   - **(d)** what is commercially acceptable practice, for the purposes of any provision of that Act that expressly refers to commercially acceptable practice
 
+  **provider of digital services** means a person who provides digital services to enable another person who is a user of the services to communicate information to, and receive information from, the Commissioner
+
   **provisional tax associate** is defined in section 120KBB(4) for the purposes of Part 7
 
   **provisional tax interest avoidance arrangement** is defined in section 120KBB(4) for the purposes of Part 7
@@ -623,6 +681,8 @@
   **provisional tax payable** is defined in section 139C
 
   **provisional taxpayer** means a person who is liable to pay provisional tax under section RC 3 of the Income Tax Act 2007
+
+  **public services** is defined in section 18E(5) for the purposes of that section and sections 16B and 18F
 
   **ratio instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -654,7 +714,15 @@
 
   **relinquishment**, in section 91, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **reportable unpaid tax** is defined in section 85N for the purposes of Part 4
+  **reportable unpaid tax** is defined in schedule 7, part C, subpart 1, clause 33(12) for the purposes of that clause
+
+  **representative** means a person who—
+
+  - **(a)** is eligible under section 124D(2) to act as a representative; and
+
+  - **(b)** is approved by the Commissioner as a representative; and
+
+  - **(c)** does not later have their approval of representative status disallowed by the Commissioner
 
   **request**, for a mode of communication, has the meaning set out in section 14B
 
@@ -672,6 +740,8 @@
 
   **response period** is defined in section 89AB
 
+  **responsible department** is defined in schedule 7, part C, subpart 2, clause 46(2) for the purposes of that clause
+
   **restricted information**, in sections 87 and 205, means any information that the Commissioner has obtained under the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department, or arising out of such other functions as may from time to time have been lawfully conferred on the Commissioner
 
   **return period** means—
@@ -679,6 +749,12 @@
   - **(a)** the period covered by a tax return, or which would be covered by a tax return if one were provided:
 
   - **(b)** for a tax return that relates to a transaction, the time within which the transaction must be returned
+
+  **revenue information** is defined in section 16C(2) for the purposes of Part 3, subpart 3A and schedule 7
+
+  **revenue law** is defined in section 16C(1) for the purposes of Part 3, subpart 3A and schedule 7
+
+  **revenue officer** is defined in section 16C(4) for the purposes of Part 3, subpart 3A
 
   **RWT exemption certificate** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -700,7 +776,17 @@
 
   **security**, for the purposes of section 7A, means a security given to the Commissioner to secure the performance of a tax obligation, and includes a mortgage or charge or other encumbrance over, or pledge of, an asset or right, and a guarantee or indemnity
 
+  **self-employed person** is defined in schedule 7, part C, subpart 2, clause 42(3) for the purposes of that clause
+
+  **sensitive revenue information** is defined in section 16C(3) for the purposes of Part 3, subpart 3A and schedule 7
+
+  **serious threat** is defined in section 18J(2) for the purposes of that section
+
+  **sex offence** is defined in schedule 7, part C, subpart 2, clause 44(6) for the purposes of that clause
+
   **shortfall penalty** means a penalty imposed under any of sections 141AA to 141K for taking an incorrect tax position or for doing or failing to do anything specified or described in those sections
+
+  **social security agreement** is defined in schedule 7, part C, subpart 2, clause 45(7) for the purposes of that clause
 
   **special tax code certificate** means a special tax code certificate under section 24F(1B)﻿(b)
 
@@ -846,13 +932,9 @@
 
   **tax agent** means a person who—
 
-  - **(a)** is eligible under section 34B(2) to be a tax agent; and
+  - **(a)** is eligible under section 124C(3) to be a tax agent; and
 
-  - **(b)** is listed by the Commissioner as a tax agent—
-
-    - **(i)** before the date on which the Taxation (Business Taxation and Remedial Matters) Act 2007 receives the Royal assent:
-
-    - **(ii)** on or after the date on which that Act receives the Royal assent, after the person applies under section 34B to be listed by the Commissioner; and
+  - **(b)** is listed by the Commissioner as a tax agent; and
 
   - **(c)** is not later removed by the Commissioner from the list of tax agents
 
@@ -984,6 +1066,42 @@
 
   under the tax law
 
+  **victim** is defined in schedule 7, part C, subpart 2, clause 44(6) for the purposes of that clause
+
+  **workplace legislation** means—
+
+  - **(a)** Electricity Act 1992:
+
+  - **(b)** Employment Relations Act 2000:
+
+  - **(c)** Equal Pay Act 1972:
+
+  - **(d)** Gas Act 1992:
+
+  - **(e)** Hazardous Substances and New Organisms Act 1996:
+
+  - **(f)** Health and Safety in Employment Act 1992:
+
+  - **(g)** Health and Safety at Work Act 2015:
+
+  - **(h)** Holidays Act 2003:
+
+  - **(i)** Machinery Act 1950:
+
+  - **(j)** Minimum Wage Act 1983:
+
+  - **(k)** Parental Leave and Employment Protection Act 1987:
+
+  - **(l)** Volunteers Employment Protection Act 1973:
+
+  - **(m)** Wages Protection Act 1983:
+
+  - **(n)** WorkSafe New Zealand Act 2013:
+
+  - **(o)** an Act under or in relation to which a labour inspector or an employee of WorkSafe New Zealand or designated agency exercise their functions:
+
+  - **(p)** any regulations made under the Acts listed in paragraphs (a) to (o).
+
 - **(2)** Unless the context otherwise requires, and having regard to the context where there is more than 1 definition of the same term, other terms used in this Act have the same meanings as they have in the Income Tax Act 2007.
 
 - **(3)**
@@ -997,32 +1115,34 @@
 - Section 3(1) *acceptable interpretation*: repealed, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by section 82(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *acceptable tax position*: inserted, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by section 82(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *accepted software package*: inserted, on 2 June 2016, by section 76(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) *accident compensation legislation*: inserted, on 18 March 2019, by section 5(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *accounting period*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *activities as an airport operator*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *activities undertaken as an airport operator*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *activities undertaken as an airport operator*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *additional tax*: repealed, on 26 July 1997 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *agency*: inserted, on 18 March 2019, by section 5(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *applicant*: inserted, on 18 March 2019, by section 5(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *applicant information*: inserted, on 18 March 2019, by section 5(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *apply*: inserted, on 2 June 2016, by section 76(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *approved advisor group*: inserted, on 21 June 2005, by section 120(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 3(1) *approved credit reporting agency*: inserted, on 1 April 2017, by section 101(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *approved credit reporting agency*: replaced, on 18 March 2019, by section 5(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *approved organisation*: inserted, on 1 October 2006, by section 210(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *arrangement*: replaced, on 26 March 2003, by section 82(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *ask*: inserted, on 2 June 2016, by section 76(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *assessment*: inserted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 82(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *assessment* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *assessment* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *authorised officer* paragraph (b): repealed, on 31 August 2017, by section 299(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 3(1) *authorised officer* paragraph (c): repealed, on 31 August 2017, by section 299(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 3(1) *authorised officer* paragraph (d): repealed, on 31 August 2017, by section 299(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 3(1) *authorised officer* paragraph (e): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
-- Section 3(1) *authorised officer* paragraph (f): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
+- Section 3(1) *authorised officer*: replaced, on 18 March 2019, by section 5(6) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *authorised officer of the Ministry*: inserted, on 18 March 2019, by section 5(7) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *authorised officer of the Police*: inserted, on 18 March 2019, by section 5(7) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *authorised savings institution*: repealed, on 2 June 2016, by section 76(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *bank account*: inserted, on 1 October 2015, by section 4(2) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) *base amount*: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *base amount*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *basis of exemption*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *beneficiary*: replaced, on 31 August 2017, by section 299(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 3(1) *beneficiary information*: replaced, on 31 August 2017, by section 299(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *beneficiary*: replaced, on 18 March 2019, by section 5(8) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *beneficiary information*: replaced, on 18 March 2019, by section 5(9) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *benefit*: repealed, on 31 August 2017, by section 299(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *benefit*: amended, on 31 August 2017, by section 299(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *bill of exchange*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(4) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1038,6 +1158,7 @@
 - Section 3(1) *challenge* paragraph (ab): inserted, on 29 August 2011, by section 142(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *challenge notice*: inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by section 142(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *Charities Commission*: repealed, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 3(1) *chief executive*: inserted, on 18 March 2019, by section 5(11) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *civil penalty*: replaced (with effect on 1 April 1997), on 23 September 1997, by section 68(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *civil penalty* paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *civil penalty* paragraph (cb): inserted, on 26 March 2003, by section 82(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -1048,12 +1169,13 @@
 - Section 3(1) *combined tax and earner premium deduction* or *combined tax and earner levy deduction*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *combined tax and earner-related payment*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *commercial production*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *Commission*: inserted, on 18 March 2019, by section 5(12) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *Commissioner-set instalment date*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(7) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *Commissioner's official opinion*: inserted, on 7 September 2010, by section 126(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *Commissioner’s official opinion* paragraph (a)﻿(i): amended, on 2 June 2016, by section 76(5)﻿(a) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *Commissioner’s official opinion* paragraph (a)﻿(ii): amended, on 2 June 2016, by section 76(5)﻿(b) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *Commissioner's statement of position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(7) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *company*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) *company*: inserted, on 18 March 2019, by section 5(13) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *competent authority*: replaced, on 1 July 2014, by section 151(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *competent objection*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(9) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *consideration*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1063,11 +1185,12 @@
 - Section 3(1) *contract payment*: inserted, on 21 December 2004, by section 88(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *contract payment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *co-operative company*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *Corporation*: replaced, on 18 March 2019, by section 5(14) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *correct tax position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(10) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *CRS applied standard*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *CRS publication*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *CRS standard*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 3(1) *credit report*: inserted, on 1 April 2017, by section 101(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *credit report*: replaced, on 18 March 2019, by section 5(15) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *date interest starts*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(10) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *day of determination of final liability*: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(11) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *day of determination of final liability* paragraph (a)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -1103,10 +1226,12 @@
 - Section 3(1) *dividend treated as interest*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *document*: inserted, on 29 August 2011, by section 142(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *due date*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(18) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *duty of the Commissioner*: inserted, on 29 August 2011, by section 142(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 3(1) *employer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *employer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1) *employer*: amended, on 25 September 2000 (applying on and after 1 April 2001, for an employer who pays fringe benefit tax on an annual basis and to 2001–2002 and subsequent income years, for an employer who pays fringe benefit tax on an income year basis), by section 34(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
+- Section 3(1) *duty of the Commissioner*: repealed, on 18 March 2019, by section 5(16) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *earnings as a self-employed person*: inserted, on 18 March 2019, by section 5(17) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *earnings as a shareholder-employee*: inserted, on 18 March 2019, by section 5(17) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *earnings-related compensation*: replaced, on 18 March 2019, by section 5(18) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *employee*: replaced, on 18 March 2019, by section 5(19) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *employer*: replaced, on 18 March 2019, by section 5(20) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *encumbrance*: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *entitlement card*: repealed, on 31 August 2017, by section 299(12) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *exceptional circumstance*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(20) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1123,6 +1248,8 @@
 - Section 3(1) *family tax credit*: repealed, on 24 May 1999 (applying on and after 1 October 1999), by section 15 of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 3(1) *family trust*: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 73(3) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *FATCA agreement*: inserted, on 1 July 2017, by section 9(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *fines defaulter*: inserted, on 18 March 2019, by section 5(22) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *fines defaulter information*: inserted, on 18 March 2019, by section 5(22) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *first instalment date*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(22) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *first PAYE period*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *first payment period*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1134,6 +1261,7 @@
 - Section 3(1) *fringe benefit*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *fringe benefit tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(23) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *full and complete inspection*: inserted, on 18 December 2006, by section 169(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(1) *full and complete inspection* paragraph (b): amended, on 18 March 2019, by section 5(23) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *gift-exempt body* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *gift-exempt body* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *gift-exempt body* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -1146,6 +1274,8 @@
 - Section 3(1) *GST ratio*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *hearing authority*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(24) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *holder*: repealed, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(i) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) *information demand*: inserted, on 18 March 2019, by section 5(28) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *information requisition*: repealed, on 18 March 2019, by section 5(29) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *implementation date*: repealed, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(i) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *income statement*: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(f) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *income statement*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -1160,7 +1290,7 @@
 - Section 3(1) *information holder*: inserted, on 21 June 2005, by section 120(3) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *initial late payment penalty*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(28) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *initial late payment penalty*: amended, on 19 December 2007, by section 188(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 3(1) *Inland Revenue officer*: inserted, on 29 August 2011, by section 142(9) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 3(1) *Inland Revenue officer*: repealed, on 18 March 2019, by section 5(30) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *instalment date*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *instalment date*: amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *instalment portion*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(30) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1173,8 +1303,9 @@
 - Section 3(1) *interest period*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(32) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *IR5 taxpayer*: repealed, on 24 February 2016, by section 245(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) *issuer*: repealed, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(i) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 3(1) *issuing officer*: inserted, on 1 September 2013, by section 302(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 3(1) *issuing officer*: replaced, on 18 March 2019, by section 5(31) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *judicial officer*: repealed, on 1 September 2013, by section 302(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 3(1) *large multinational group*: inserted, on 18 March 2019, by section 5(32) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *late filing penalty*: replaced (with effect on 1 April 2008), on 6 October 2009, by section 596(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *late payment penalty*: replaced, on 20 May 1999 (applying on and after 1 April 1997), by section 62(1)﻿(d) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *late payment penalty* paragraph (b): amended, on 27 March 2001 (applying on and after 1 April 2002), by section 44(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
@@ -1183,14 +1314,17 @@
 - Section 3(1) *late payment penalty* paragraph (b)﻿(iii): repealed, on 24 February 2016, by section 245(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) *late payment penalty* paragraph (b)﻿(iv): repealed, on 21 December 2010, by section 143(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) *late payment penalty* paragraph (b)﻿(viii): amended, on 21 December 2004, by section 88(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 3(1) *legal personal representative*: replaced, on 18 March 2019, by section 5(33) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *life insurer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *maintain*: inserted, on 1 July 2017, by section 9(6) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *Maori*: repealed, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 82(8) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *Maori authority distribution penalty tax*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *Ministry*: inserted, on 18 March 2019, by section 5(34) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *natural person*: inserted, on 29 March 2018, by section 261(11) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *new provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *new return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *New Zealand tax*: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 3(1) *nominated person*: inserted, on 18 March 2019, by section 5(35) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *non-qualifying objection*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(35) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *non-qualifying objection* paragraph (c): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *non-resident seasonal worker*: inserted (with effect on 1 April 2008), on 30 June 2014, by section 151(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -1200,12 +1334,14 @@
 - Section 3(1) *notice of proposed adjustment* paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 189(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *notify*: inserted, on 2 June 2016, by section 76(8) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *officer*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(37) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *offshore payment*: amended, on 18 March 2019, by section 5(37) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *offshore person*: inserted, on 1 October 2015, by section 4(3) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) *on time*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(38) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *original return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *other income*: repealed, on 20 August 1997 (applying to tax on taxable income for 1998–99 and subsequent income years), by section 12 of the Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
 - Section 3(1) *outstanding tax*: inserted, on 17 October 2002 (applying on and after 1 December 2002), by section 73(4) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *paid*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(39) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *parental leave*: inserted, on 18 March 2019, by section 5(39) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *passive income*: inserted, on 1 July 2017, by section 9(7) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *PAYE period*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *payment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1216,9 +1352,13 @@
 - Section 3(1) *period of deferral* paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 189(5)﻿(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *period of deferral* paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 189(5)﻿(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *permit area*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *permitted disclosure*: inserted, on 18 March 2019, by section 5(40) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *person*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(44) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *person incorrectly assumed to be a provisional taxpayer*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(45) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *person incorrectly assumed to be a provisional taxpayer*: repealed, on 18 March 2019, by section 5(41) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *person incorrectly assumed to be a taxpayer*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(45) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *person to whom this section applies*: repealed, on 18 March 2019, by section 5(41) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *person with access to restricted information*: repealed, on 18 March 2019, by section 5(41) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *personal information*: inserted, on 18 March 2019, by section 5(42) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *petroleum mining operations*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *petroleum permit*: replaced (with effect on 1 April 2005), on 2 November 2012, by section 170(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 3(1) *petroleum permit*: amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 170(3)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -1228,18 +1368,23 @@
 - Section 3(1) *policyholder net loss*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *prescribed*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *primary employment earnings*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *private domestic worker*: inserted, on 18 March 2019, by section 5(44) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *private dwelling*: replaced, on 18 March 2019, by section 5(45) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *proceedings*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(46) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *professional trustee*: inserted, on 16 November 2015, by section 20 of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section 3(1) *promoter*: inserted, on 7 September 2010, by section 126(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *property*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *property*: amended, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(e) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) *property or documents*: inserted, on 18 March 2019, by section 5(46) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *proposed adjustment*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *proscribed question*: inserted, on 7 September 2010, by section 126(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 3(1) *provider of digital services*: inserted, on 18 March 2019, by section 5(48) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *provisional tax associate*: inserted, on 1 April 2017, by section 101(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *provisional tax interest avoidance arrangement*: inserted, on 1 April 2017, by section 101(6) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *provisional tax paid*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *provisional tax payable*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *public services*: inserted, on 18 March 2019, by section 5(49) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *qualifying person*: repealed, on 31 August 2017, by section 299(13) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *qualifying resident foreign trustee*: repealed, on 21 February 2017, by section 9(8) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *qualifying tax in dispute*: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(48) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1255,7 +1400,8 @@
 - Section 3(1) *relative*: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 73(5) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *relief company*: inserted, on 30 June 2014, by section 151(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *relinquishment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *reportable unpaid tax*: inserted, on 1 April 2017, by section 101(7) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *reportable unpaid tax*: replaced, on 18 March 2019, by section 5(52) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *representative*: inserted, on 18 March 2019, by section 5(53) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *request*: inserted, on 2 June 2016, by section 76(8) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *resident foreign trustee*: inserted, on 1 October 2006, by section 210(11) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *resident foreign trustee* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1264,10 +1410,12 @@
 - Section 3(1) *residual income tax* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *residual income tax* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *response period*: replaced (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 6 October 2009, by section 596(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 3(1) *responsible department*: repealed, on 31 August 2017, by section 299(15) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 3(1) *responsible department*: amended, on 31 August 2017, by section 299(14) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *responsible department*: inserted, on 18 March 2019, by section 5(55) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(c) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *return period*: replaced, on 20 May 1999 (applying on and after 1 April 1999), by section 62(1)﻿(f) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) *revenue information*: inserted, on 18 March 2019, by section 5(56) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *revenue law*: inserted, on 18 March 2019, by section 5(56) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *revenue officer*: inserted, on 18 March 2019, by section 5(56) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *RWT exemption certificate*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *RWT rate*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 126(6) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *second instalment date*: repealed, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(14) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -1275,11 +1423,16 @@
 - Section 3(1) *second payment period*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *secondary employment earnings*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *security*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(55) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *self-employed person*: inserted, on 18 March 2019, by section 5(57) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *sensitive revenue information*: inserted, on 18 March 2019, by section 5(58) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *serious threat*: inserted, on 18 March 2019, by section 5(58) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *sex offence*: inserted, on 18 March 2019, by section 5(58) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *separated person*: repealed, on 17 October 2002 (applying on 1 December 2002), by section 73(6) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *settlement*: repealed, on 21 February 2017, by section 9(9) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *settlor*: repealed, on 21 February 2017, by section 9(10) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *shortfall penalty*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(56) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *shortfall penalty*: amended (with effect on 1 April 2005), on 21 June 2005, by section 120(4) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 3(1) *social security agreement*: inserted, on 18 March 2019, by section 5(60) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *special account*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *special tax code certificate*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *special tax code certificate*: amended, on 2 June 2016, by section 76(10) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -1328,6 +1481,8 @@
 - Section 3(1) *tax advice document*: inserted, on 21 June 2005, by section 120(5) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *tax advisor*: inserted, on 21 June 2005, by section 120(5) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *tax agent*: replaced, on 19 December 2007, by section 188(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) *tax agent* paragraph (a): amended, on 18 March 2019, by section 5(63)﻿(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *tax agent* paragraph (b): replaced, on 18 March 2019, by section 5(63)﻿(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *tax code certificate*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax code notification*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax contextual information*: inserted, on 21 June 2005, by section 120(6) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
@@ -1380,7 +1535,9 @@
 - Section 3(1) *unacceptable tax position*: inserted, 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by section 82(10) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *underestimation penalty*: repealed, on 23 September 1997 (applying to 1998–99 and subsequent income years), by section 68(6) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *unpaid tax*: inserted, on 26 July 1996 (applying on and from 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(65) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *victim*: inserted, on 18 March 2019, by section 5(67) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *withdrawal tax*: repealed, on 2 June 2016, by section 76(13) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) *workplace legislation*: inserted, on 18 March 2019, by section 5(68) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(3): repealed (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 210(19) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(4): repealed (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 210(19) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

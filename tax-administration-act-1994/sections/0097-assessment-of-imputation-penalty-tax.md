@@ -10,7 +10,7 @@
 
   - **(b)** in section 113, the term **tax already assessed** included any imputation penalty tax already assessed under this section.
 
-- **(4)** An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under section BB1 of the Income Tax Act 2007, and Part 8A of this Act shall apply accordingly.
+- **(4)** An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 8A of this Act shall apply accordingly.
 
 ## History
 

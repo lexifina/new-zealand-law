@@ -58,7 +58,7 @@
 
 - **(7)** In this section, **employee** includes any person who receives or is entitled to receive a payment that would, but for section RD 3B or RD 3C of the Income Tax Act 2007, be a PAYE income payment.
 
-- **(8)** For the purposes of the new rules relating to the delivery of employment income information set out in section 200 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018, the Governor-General may, by Order in Council, on the recommendation of the Minister of Revenue, make regulations providing—
+- **(8)** For the purposes of the new rules relating to the delivery of employment income information set out in section 275 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018, the Governor-General may, by Order in Council, on the recommendation of the Minister of Revenue, make regulations providing—
 
   - **(a)** the nature and type of errors that are able to be corrected by an employer or PAYE intermediary:
 
@@ -89,4 +89,5 @@
 - Section 46(7): amended (with effect on 30 March 2017), on 29 March 2018, by section 311 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 46(8): inserted, on 29 March 2018, by section 312 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 46(8): amended (with effect on 29 March 2018), on 18 March 2019, by section 42 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 46(9): inserted, on 29 March 2018, by section 312 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

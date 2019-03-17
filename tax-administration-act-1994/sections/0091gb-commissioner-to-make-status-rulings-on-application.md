@@ -8,7 +8,7 @@
 
   - **(a)** the application is frivolous or vexatious; or
 
-  - **(b)** the Commissioner considers that the correctness of the private or product ruling would depend on which assumptions were made about a future event or other matter; or
+  - **(b)** the Commissioner considers that the correctness of a private or product ruling would depend on an understanding about a future event or other matter; or
 
   - **(c)** the Commissioner considers that it would be unreasonable to make a ruling in view of the resources available to the Commissioner.
 
@@ -16,3 +16,4 @@
 
 - Section 91GB: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 97(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91GB heading: amended, on 2 June 2016, by section 153 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 91GB(3)﻿(b): replaced, on 18 March 2019, by section 69 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

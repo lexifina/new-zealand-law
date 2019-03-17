@@ -38,7 +38,7 @@
 
     - **(i)** the care and management provisions in sections 6 and 6A:
 
-    - **(ii)** the information provisions in sections 16 to 21:
+    - **(ii)** the information provisions in sections 16 to 17L:
 
     - **(iii)** the secrecy provisions in Part 4:
 
@@ -83,3 +83,4 @@
 ## History
 
 - Section 227B: inserted, on 21 February 2017, by section 129 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 227B(3)﻿(b)﻿(ii): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

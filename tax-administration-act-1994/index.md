@@ -29,6 +29,7 @@
 - [Section 12: Official seal](sections/0012-official-seal.md)
 - [Section 13: Proof of signature of Commissioner](sections/0013-proof-of-signature-of-commissioner.md)
 - [Section 13B: Use of electronic signatures for tax administration purposes](sections/0013b-use-of-electronic-signatures-for-tax-administration-purposes.md)
+- [Section 13C: Annual report](sections/0013c-annual-report.md)
 - [Section 14: Modes of communication: general provisions](sections/0014-modes-of-communication-general-provisions.md)
 - [Section 14B: Asking, requesting, or informing](sections/0014b-asking-requesting-or-informing.md)
 - [Section 14C: Applying or notifying](sections/0014c-applying-or-notifying.md)
@@ -36,7 +37,6 @@
 - [Section 14E: Overriding provisions](sections/0014e-overriding-provisions.md)
 - [Section 14F: Giving information by personal delivery, post, fax, or electronic means](sections/0014f-giving-information-by-personal-delivery-post-fax-or-electronic-means.md)
 - [Section 14G: Contact addresses](sections/0014g-contact-addresses.md)
-- [Section 15: Annual report](sections/0015-annual-report.md)
 
 ### Part 2A: Taxpayer's tax obligations
 
@@ -47,54 +47,10 @@
 
 ### Part 2B: Intermediaries for PAYE, provisional tax, and resident passive income
 
-> Part 2B: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: inserted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by section 50(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+> Part 2B heading: repealed, on 18 March 2019, by section 9(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Heading: repealed (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-
-*PAYE intermediaries*
-
-- [Section 15C: PAYE intermediaries and listed PAYE intermediaries](sections/0015c-paye-intermediaries-and-listed-paye-intermediaries.md)
-- [Section 15D: Application for approval as PAYE intermediary](sections/0015d-application-for-approval-as-paye-intermediary.md)
-- [Section 15E: Revocation of approval](sections/0015e-revocation-of-approval.md)
-- [Section 15F: Fitness of applicants](sections/0015f-fitness-of-applicants.md)
-- [Section 15G: Application for approval as listed PAYE intermediary](sections/0015g-application-for-approval-as-listed-paye-intermediary.md)
-- [Section 15H: Grounds for revocation of listing](sections/0015h-grounds-for-revocation-of-listing.md)
-- [Section 15I: Procedure for revocation of listing](sections/0015i-procedure-for-revocation-of-listing.md)
-- [Section 15J: Employers’ arrangements with PAYE intermediaries](sections/0015j-employers-arrangements-with-paye-intermediaries.md)
-- [Section 15K: Privacy requirements](sections/0015k-privacy-requirements.md)
-- [Section 15L: Amended monthly schedules](sections/0015l-amended-monthly-schedules.md)
-- [Section 15M: Subsidy claim forms](sections/0015m-subsidy-claim-forms.md)
-
-*RWT proxies*
-
-- [Section 15N: RWT proxies](sections/0015n-rwt-proxies.md)
-
-*Tax pooling intermediaries*
-
-- [Section 15O: Establishing tax pooling accounts](sections/0015o-establishing-tax-pooling-accounts.md)
-- [Section 15P: Role of Commissioner](sections/0015p-role-of-commissioner.md)
-- [Section 15Q: Applications to establish tax pooling accounts](sections/0015q-applications-to-establish-tax-pooling-accounts.md)
-- [Section 15R: Fitness of applicants](sections/0015r-fitness-of-applicants.md)
-- [Section 15S: Requirements for applications to establish tax pooling accounts](sections/0015s-requirements-for-applications-to-establish-tax-pooling-accounts.md)
-- [Section 15T: Winding up tax pooling accounts](sections/0015t-winding-up-tax-pooling-accounts.md)
-
-*AIM method*
-
-- [Section 15U: Approval of approved AIM providers](sections/0015u-approval-of-approved-aim-providers.md)
-- [Section 15V: Revocation of approval of AIM providers: Commissioner](sections/0015v-revocation-of-approval-of-aim-providers-commissioner.md)
-- [Section 15W: Revocation of approval of AIM providers: provider](sections/0015w-revocation-of-approval-of-aim-providers-provider.md)
-- [Section 15X: Publication of approval, revocation, etc](sections/0015x-publication-of-approval-revocation-etc.md)
-- [Section 15Y: AIM method: approval of large business AIM-capable system](sections/0015y-aim-method-approval-of-large-business-aim-capable-system.md)
-- [Section 15Z: AIM method: approval of person over $5,000,000](sections/0015z-aim-method-approval-of-person-over-5-000-000.md)
 - [Section 15U: Requirements for applications to establish tax pooling accounts](sections/0015u-requirements-for-applications-to-establish-tax-pooling-accounts.md) *(repealed)*
 - [Section 15V: Winding up tax pooling accounts](sections/0015v-winding-up-tax-pooling-accounts.md) *(repealed)*
 
@@ -103,6 +59,80 @@
 - [Section 15W: RWT proxies](sections/0015w-rwt-proxies.md) *(repealed)*
 
 ### Part 3: Information, record-keeping, and returns
+
+
+#### Subpart 3A: Collection, use, and disclosure of revenue information
+
+> Subpart 3A heading: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: repealed, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+
+*Commissioner's powers to obtain information*
+
+- [Section 16: Purposes of subpart](sections/0016-purposes-of-subpart.md)
+- [Section 16B: Principles on which subpart based](sections/0016b-principles-on-which-subpart-based.md)
+- [Section 16C: Key terms](sections/0016c-key-terms.md)
+
+*Collection of information*
+
+- [Section 17: Commissioner may obtain information by accessing property or documents](sections/0017-commissioner-may-obtain-information-by-accessing-property-or-documents.md)
+- [Section 17A: Court orders for production of information or return](sections/0017a-court-orders-for-production-of-information-or-return.md) *(repealed)*
+- [Section 17B: Commissioner may require information or production of documents](sections/0017b-commissioner-may-require-information-or-production-of-documents.md)
+- [Section 17C: Commissioner’s powers in relation to documents](sections/0017c-commissioners-powers-in-relation-to-documents.md)
+- [Section 17D: Warrants](sections/0017d-warrants.md)
+- [Section 17E: Information or documents treated as in persons’ knowledge, possession, or control](sections/0017e-information-or-documents-treated-as-in-persons-knowledge-possession-or.md)
+
+*Particular information demands and inquiries*
+
+- [Section 17F: Commissioner may require information about offshore payments](sections/0017f-commissioner-may-require-information-about-offshore-payments.md)
+- [Section 17G: Commissioner may require information from large multinational groups](sections/0017g-commissioner-may-require-information-from-large-multinational-groups.md)
+- [Section 17H: Court may make order for provision of information](sections/0017h-court-may-make-order-for-provision-of-information.md)
+- [Section 17I: Commissioner may conduct inquiries](sections/0017i-commissioner-may-conduct-inquiries.md)
+- [Section 17J: Commissioner may apply for District Court Judge to conduct inquiries](sections/0017j-commissioner-may-apply-for-district-court-judge-to-conduct-inquiries.md)
+- [Section 17K: Questions and statements made in inquiries](sections/0017k-questions-and-statements-made-in-inquiries.md)
+
+*Regulations*
+
+- [Section 17L: Regulations providing for regular collection of bulk data](sections/0017l-regulations-providing-for-regular-collection-of-bulk-data.md)
+
+*Use of information*
+
+- [Section 17M: Use of information](sections/0017m-use-of-information.md)
+
+*Confidentiality of information*
+
+- [Section 18: Confidentiality of sensitive revenue information](sections/0018-confidentiality-of-sensitive-revenue-information.md)
+- [Section 18B: Requirements for revenue officers and other persons](sections/0018b-requirements-for-revenue-officers-and-other-persons.md)
+
+*Permitted disclosures*
+
+- [Section 18C: Permitted disclosures](sections/0018c-permitted-disclosures.md)
+- [Section 18D: Disclosures made in carrying into effect revenue laws](sections/0018d-disclosures-made-in-carrying-into-effect-revenue-laws.md)
+- [Section 18E: Disclosures made under information-sharing arrangements](sections/0018e-disclosures-made-under-information-sharing-arrangements.md)
+- [Section 18F: Regulations for information-sharing for public services purposes](sections/0018f-regulations-for-information-sharing-for-public-services-purposes.md)
+- [Section 18G: Disclosures to persons and their representatives](sections/0018g-disclosures-to-persons-and-their-representatives.md)
+- [Section 18H: Disclosures to other agencies for certain specified purposes](sections/0018h-disclosures-to-other-agencies-for-certain-specified-purposes.md)
+- [Section 18I: Disclosures for international purposes](sections/0018i-disclosures-for-international-purposes.md)
+- [Section 18J: Disclosures for risk of harm purposes](sections/0018j-disclosures-for-risk-of-harm-purposes.md)
+- [Section 18K: Commissioner to notify Minister where funds of gift-exempt body applied for non-charitable purpose, etc](sections/0018k-commissioner-to-notify-minister-where-funds-of-gift-exempt-body-applie.md)
+- [Section 19: Inquiry by Commissioner](sections/0019-inquiry-by-commissioner.md) *(repealed)*
+
+#### Subpart 3AB: Tax advice documents
+
+> Subpart 3AB heading: inserted, on 18 March 2019, by section 11 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Heading: repealed, on 29 March 2018, by section 277 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
@@ -124,16 +154,6 @@
 
 > Heading: repealed, on 1 April 2017, by section 318 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-
-*Commissioner's powers to obtain information*
-
-- [Section 16: Commissioner may access premises to obtain information](sections/0016-commissioner-may-access-premises-to-obtain-information.md)
-- [Section 16B: Power to remove and copy documents](sections/0016b-power-to-remove-and-copy-documents.md)
-- [Section 16C: Power to remove and retain documents for inspection](sections/0016c-power-to-remove-and-retain-documents-for-inspection.md)
-- [Section 17: Information to be furnished on request of Commissioner](sections/0017-information-to-be-furnished-on-request-of-commissioner.md)
-- [Section 17A: Court orders for production of information or return](sections/0017a-court-orders-for-production-of-information-or-return.md)
-- [Section 18: Inquiry before a District Court Judge](sections/0018-inquiry-before-a-district-court-judge.md)
-- [Section 19: Inquiry by Commissioner](sections/0019-inquiry-by-commissioner.md)
 - [Section 20: Privilege for confidential communications between legal practitioners and their clients](sections/0020-privilege-for-confidential-communications-between-legal-practitioners.md)
 - [Section 20B: No requirement to disclose tax advice document](sections/0020b-no-requirement-to-disclose-tax-advice-document.md)
 - [Section 20C: Treatment of document](sections/0020c-treatment-of-document.md)
@@ -141,8 +161,8 @@
 - [Section 20E: Document or part of document included in tax advice document](sections/0020e-document-or-part-of-document-included-in-tax-advice-document.md)
 - [Section 20F: Person must disclose tax contextual information from tax advice document](sections/0020f-person-must-disclose-tax-contextual-information-from-tax-advice-docume.md)
 - [Section 20G: Challenge to claim that document is tax advice document](sections/0020g-challenge-to-claim-that-document-is-tax-advice-document.md)
-- [Section 21: Information requisitions in relation to offshore payments](sections/0021-information-requisitions-in-relation-to-offshore-payments.md)
-- [Section 21BA: Information required to be provided by large multinational group](sections/0021ba-information-required-to-be-provided-by-large-multinational-group.md)
+- [Section 21: Information requisitions in relation to offshore payments](sections/0021-information-requisitions-in-relation-to-offshore-payments.md) *(repealed)*
+- [Section 21BA: Information required to be provided by large multinational group](sections/0021ba-information-required-to-be-provided-by-large-multinational-group.md) *(repealed)*
 
 *Taxpayer's obligations to keep records*
 
@@ -243,7 +263,7 @@
 - [Section 33C: Return not required for certain providers of personal services](sections/0033c-return-not-required-for-certain-providers-of-personal-services.md)
 - [Section 33D: Return not required for non-resident seasonal worker](sections/0033d-return-not-required-for-non-resident-seasonal-worker.md)
 - [Section 34: Presumption as to authority of person making return](sections/0034-presumption-as-to-authority-of-person-making-return.md)
-- [Section 34B: Commissioner to list tax agents](sections/0034b-commissioner-to-list-tax-agents.md)
+- [Section 34B: Commissioner to list tax agents](sections/0034b-commissioner-to-list-tax-agents.md) *(repealed)*
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
 - [Section 36: Commissioner may approve furnishing of return information by electronic means](sections/0036-commissioner-may-approve-furnishing-of-return-information-by-electroni.md)
 - [Section 36A: Electronic format of employer monthly schedule and PAYE payment form](sections/0036a-electronic-format-of-employer-monthly-schedule-and-paye-payment-form.md)
@@ -425,36 +445,37 @@
 
 ### Part 4: Secrecy
 
-- [Section 81: Officers to maintain secrecy](sections/0081-officers-to-maintain-secrecy.md)
-- [Section 81A: Disclosure of information under approved information sharing agreement](sections/0081a-disclosure-of-information-under-approved-information-sharing-agreement.md)
-- [Section 81BA: Government agency communication](sections/0081ba-government-agency-communication.md)
-- [Section 81B: Disclosure of information concerning tax advisor or person acting as tax agent](sections/0081b-disclosure-of-information-concerning-tax-advisor-or-person-acting-as-t.md)
-- [Section 82: Disclosure of information for matching purposes](sections/0082-disclosure-of-information-for-matching-purposes.md)
-- [Section 82AA: Disclosure to ensure correct information included in New Zealand Business Number Register](sections/0082aa-disclosure-to-ensure-correct-information-included-in-new-zealand-busin.md)
+> Part 4 heading: repealed, on 18 March 2019, by section 49 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+- [Section 81: Officers to maintain secrecy](sections/0081-officers-to-maintain-secrecy.md) *(repealed)*
+- [Section 81A: Disclosure of information under approved information sharing agreement](sections/0081a-disclosure-of-information-under-approved-information-sharing-agreement.md) *(repealed)*
+- [Section 81BA: Government agency communication](sections/0081ba-government-agency-communication.md) *(repealed)*
+- [Section 81B: Disclosure of information concerning tax advisor or person acting as tax agent](sections/0081b-disclosure-of-information-concerning-tax-advisor-or-person-acting-as-t.md) *(repealed)*
+- [Section 82: Disclosure of information for matching purposes](sections/0082-disclosure-of-information-for-matching-purposes.md) *(repealed)*
+- [Section 82AA: Disclosure to ensure correct information included in New Zealand Business Number Register](sections/0082aa-disclosure-to-ensure-correct-information-included-in-new-zealand-busin.md) *(repealed)*
 - [Section 82A: Disclosure of information to prevent cessation of benefit payments](sections/0082a-disclosure-of-information-to-prevent-cessation-of-benefit-payments.md) *(repealed)*
 - [Section 83: Disclosure of information for purposes of entitlement card](sections/0083-disclosure-of-information-for-purposes-of-entitlement-card.md) *(repealed)*
 - [Section 84: Disclosure of information for WFF tax credit double payment identification](sections/0084-disclosure-of-information-for-wff-tax-credit-double-payment-identifica.md) *(repealed)*
 - [Section 85: Disclosure of address information in relation to debtors](sections/0085-disclosure-of-address-information-in-relation-to-debtors.md) *(repealed)*
-- [Section 85A: Disclosure of certain information in relation to fines defaulters](sections/0085a-disclosure-of-certain-information-in-relation-to-fines-defaulters.md)
-- [Section 85B: Disclosure of information for purposes of mutual assistance provision contained in social security agreement](sections/0085b-disclosure-of-information-for-purposes-of-mutual-assistance-provision.md)
-- [Section 85C: Use and supply of information supplied for purposes of section 85B](sections/0085c-use-and-supply-of-information-supplied-for-purposes-of-section-85b.md)
+- [Section 85A: Disclosure of certain information in relation to fines defaulters](sections/0085a-disclosure-of-certain-information-in-relation-to-fines-defaulters.md) *(repealed)*
+- [Section 85B: Disclosure of information for purposes of mutual assistance provision contained in social security agreement](sections/0085b-disclosure-of-information-for-purposes-of-mutual-assistance-provision.md) *(repealed)*
+- [Section 85C: Use and supply of information supplied for purposes of section 85B](sections/0085c-use-and-supply-of-information-supplied-for-purposes-of-section-85b.md) *(repealed)*
 - [Section 85D: Ministry of Education to provide information as to study status of student loan borrowers](sections/0085d-ministry-of-education-to-provide-information-as-to-study-status-of-stu.md) *(repealed)*
-- [Section 85E: Disclosure of information for assessment of levies](sections/0085e-disclosure-of-information-for-assessment-of-levies.md)
-- [Section 85F: Disclosure of information for verification of government screen production payment entitlement](sections/0085f-disclosure-of-information-for-verification-of-government-screen-produc.md)
+- [Section 85E: Disclosure of information for assessment of levies](sections/0085e-disclosure-of-information-for-assessment-of-levies.md) *(repealed)*
+- [Section 85F: Disclosure of information for verification of government screen production payment entitlement](sections/0085f-disclosure-of-information-for-verification-of-government-screen-produc.md) *(repealed)*
 - [Section 85G: Disclosure of information in relation to Working for Families tax credits](sections/0085g-disclosure-of-information-in-relation-to-working-for-families-tax-cred.md) *(repealed)*
 - [Section 85GB: Government Actuary to provide information to Commissioner for purpose of administration of KiwiSaver Act 2006](sections/0085gb-government-actuary-to-provide-information-to-commissioner-for-purpose.md) *(repealed)*
 - [Section 85GC: Use of information supplied under section 85GB](sections/0085gc-use-of-information-supplied-under-section-85gb.md) *(repealed)*
-- [Section 85H: Disclosure of information for purposes of Parental Leave and Employment Protection Act 1987](sections/0085h-disclosure-of-information-for-purposes-of-parental-leave-and-employmen.md)
-- [Section 85I: Use of Parental Leave and Employment Protection Act 1987, Best Start tax credit, and parental tax credit information to determine entitlement](sections/0085i-use-of-parental-leave-and-employment-protection-act-1987-best-start-ta.md)
-- [Section 85J: Disclosure of information for administration of Australian wine producer rebate](sections/0085j-disclosure-of-information-for-administration-of-australian-wine-produc.md)
-- [Section 85K: New Zealand Police and Ministry of Justice to provide information concerning sex offences for purposes of child support exemptions](sections/0085k-new-zealand-police-and-ministry-of-justice-to-provide-information-conc.md)
-- [Section 85L: Use of information supplied under section 85K](sections/0085l-use-of-information-supplied-under-section-85k.md)
-- [Section 85M: Disclosure of information relating to some offences to the Registrar of Companies](sections/0085m-disclosure-of-information-relating-to-some-offences-to-the-registrar-o.md)
-- [Section 85N: Disclosure of information to approved credit reporting agencies](sections/0085n-disclosure-of-information-to-approved-credit-reporting-agencies.md)
-- [Section 86: Other persons to maintain secrecy](sections/0086-other-persons-to-maintain-secrecy.md)
-- [Section 87: Further secrecy requirements](sections/0087-further-secrecy-requirements.md)
-- [Section 88: Secrecy obligations not to prevent disclosure in arrangements for relief from double taxation and exchange of information](sections/0088-secrecy-obligations-not-to-prevent-disclosure-in-arrangements-for-reli.md)
-- [Section 89: Commissioner to notify Minister where funds of gift-exempt body applied for non-charitable purpose, etc](sections/0089-commissioner-to-notify-minister-where-funds-of-gift-exempt-body-applie.md)
+- [Section 85H: Disclosure of information for purposes of Parental Leave and Employment Protection Act 1987](sections/0085h-disclosure-of-information-for-purposes-of-parental-leave-and-employmen.md) *(repealed)*
+- [Section 85I: Use of Parental Leave and Employment Protection Act 1987, Best Start tax credit, and parental tax credit information to determine entitlement](sections/0085i-use-of-parental-leave-and-employment-protection-act-1987-best-start-ta.md) *(repealed)*
+- [Section 85J: Disclosure of information for administration of Australian wine producer rebate](sections/0085j-disclosure-of-information-for-administration-of-australian-wine-produc.md) *(repealed)*
+- [Section 85K: New Zealand Police and Ministry of Justice to provide information concerning sex offences for purposes of child support exemptions](sections/0085k-new-zealand-police-and-ministry-of-justice-to-provide-information-conc.md) *(repealed)*
+- [Section 85L: Use of information supplied under section 85K](sections/0085l-use-of-information-supplied-under-section-85k.md) *(repealed)*
+- [Section 85M: Disclosure of information relating to some offences to the Registrar of Companies](sections/0085m-disclosure-of-information-relating-to-some-offences-to-the-registrar-o.md) *(repealed)*
+- [Section 85N: Disclosure of information to approved credit reporting agencies](sections/0085n-disclosure-of-information-to-approved-credit-reporting-agencies.md) *(repealed)*
+- [Section 86: Other persons to maintain secrecy](sections/0086-other-persons-to-maintain-secrecy.md) *(repealed)*
+- [Section 87: Further secrecy requirements](sections/0087-further-secrecy-requirements.md) *(repealed)*
+- [Section 88: Secrecy obligations not to prevent disclosure in arrangements for relief from double taxation and exchange of information](sections/0088-secrecy-obligations-not-to-prevent-disclosure-in-arrangements-for-reli.md) *(repealed)*
 
 ### Part 4A: Disputes procedures
 
@@ -598,6 +619,8 @@
 - [Section 91A: Purpose of this Part](sections/0091a-purpose-of-this-part.md)
 - [Section 91B: Interpretation](sections/0091b-interpretation.md)
 - [Section 91C: Taxation laws in respect of which binding rulings may be made](sections/0091c-taxation-laws-in-respect-of-which-binding-rulings-may-be-made.md)
+- [Section 91CB: Binding rulings on certain matters](sections/0091cb-binding-rulings-on-certain-matters.md)
+- [Section 91CC: Binding rulings on certain determination matters](sections/0091cc-binding-rulings-on-certain-determination-matters.md)
 
 *Public rulings*
 
@@ -616,7 +639,7 @@
 - [Section 91EC: Applying for a private ruling](sections/0091ec-applying-for-a-private-ruling.md)
 - [Section 91ED: Disclosure requirements](sections/0091ed-disclosure-requirements.md)
 - [Section 91EE: Commissioner may request further information](sections/0091ee-commissioner-may-request-further-information.md)
-- [Section 91EF: Assumptions in making a private ruling](sections/0091ef-assumptions-in-making-a-private-ruling.md)
+- [Section 91EF: Conditions on which private ruling based](sections/0091ef-conditions-on-which-private-ruling-based.md)
 - [Section 91EG: Right to consultation](sections/0091eg-right-to-consultation.md)
 - [Section 91EH: Content and notification of a private ruling](sections/0091eh-content-and-notification-of-a-private-ruling.md)
 - [Section 91EI: Withdrawal of a private ruling](sections/0091ei-withdrawal-of-a-private-ruling.md)
@@ -630,7 +653,7 @@
 - [Section 91FC: Applying for a product ruling](sections/0091fc-applying-for-a-product-ruling.md)
 - [Section 91FD: Disclosure requirements](sections/0091fd-disclosure-requirements.md)
 - [Section 91FE: Commissioner may request further information](sections/0091fe-commissioner-may-request-further-information.md)
-- [Section 91FF: Assumptions in making a product ruling](sections/0091ff-assumptions-in-making-a-product-ruling.md)
+- [Section 91FF: Conditions on which product ruling based](sections/0091ff-conditions-on-which-product-ruling-based.md)
 - [Section 91FG: Right to consultation](sections/0091fg-right-to-consultation.md)
 - [Section 91FH: Content and notification of a product ruling](sections/0091fh-content-and-notification-of-a-product-ruling.md)
 - [Section 91FI: Extension of a product ruling](sections/0091fi-extension-of-a-product-ruling.md) *(repealed)*
@@ -697,7 +720,7 @@
 - [Section 111: Commissioner to give notice of assessment to taxpayer](sections/0111-commissioner-to-give-notice-of-assessment-to-taxpayer.md)
 - [Section 112: Commissioner to make determination of life insurer's policyholder net loss](sections/0112-commissioner-to-make-determination-of-life-insurer-s-policyholder-net.md) *(repealed)*
 - [Section 113: Commissioner may at any time amend assessments](sections/0113-commissioner-may-at-any-time-amend-assessments.md)
-- [Section 113A: Correction of minor errors in subsequent returns](sections/0113a-correction-of-minor-errors-in-subsequent-returns.md)
+- [Section 113A: Correction of certain errors in subsequent returns](sections/0113a-correction-of-certain-errors-in-subsequent-returns.md)
 - [Section 113B: Amended assessments if dividend recovered or repaid](sections/0113b-amended-assessments-if-dividend-recovered-or-repaid.md)
 - [Section 113C: Amended assessments for attributed repatriation dividends](sections/0113c-amended-assessments-for-attributed-repatriation-dividends.md) *(repealed)*
 - [Section 113D: Amended assessments for research and development tax credits](sections/0113d-amended-assessments-for-research-and-development-tax-credits.md)
@@ -769,10 +792,72 @@
 - [Section 123: Amount in nature of interest to be added to fringe benefit tax paid on annual or income year basis](sections/0123-amount-in-nature-of-interest-to-be-added-to-fringe-benefit-tax-paid-on.md) *(repealed)*
 - [Section 124: Interest to be charged and payable with respect to certain dividend withholding payments](sections/0124-interest-to-be-charged-and-payable-with-respect-to-certain-dividend-wi.md) *(repealed)*
 
+### Part 7B: Third-party providers
+
+> Part 7B: inserted, on 18 March 2019, by section 84 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted, on 18 March 2019, by section 84 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by section 50(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+> Heading: amended, on 18 March 2019, by section 9(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+- [Section 124B: What this Part does](sections/0124b-what-this-part-does.md)
+
+*Tax agents, representatives, and nominated persons*
+
+- [Section 124C: Tax agents](sections/0124c-tax-agents.md)
+- [Section 124D: Representatives](sections/0124d-representatives.md)
+- [Section 124E: Information requirements for tax agents and representatives](sections/0124e-information-requirements-for-tax-agents-and-representatives.md)
+- [Section 124F: Nominated persons](sections/0124f-nominated-persons.md)
+- [Section 124G: Refusal, removal, or disallowance of status of tax agents, representatives, and nominated persons](sections/0124g-refusal-removal-or-disallowance-of-status-of-tax-agents-representative.md)
+
+*PAYE intermediaries*
+
+- [Section 124H: PAYE intermediaries and listed PAYE intermediaries](sections/0124h-paye-intermediaries-and-listed-paye-intermediaries.md)
+- [Section 124I: Application for approval as PAYE intermediary](sections/0124i-application-for-approval-as-paye-intermediary.md)
+- [Section 124J: Revocation of approval](sections/0124j-revocation-of-approval.md)
+- [Section 124K: Fitness of applicants](sections/0124k-fitness-of-applicants.md)
+- [Section 124L: Application for approval as listed PAYE intermediary](sections/0124l-application-for-approval-as-listed-paye-intermediary.md)
+- [Section 124M: Grounds for revocation of listing](sections/0124m-grounds-for-revocation-of-listing.md)
+- [Section 124N: Procedure for revocation of listing](sections/0124n-procedure-for-revocation-of-listing.md)
+- [Section 124O: Employers’ arrangements with PAYE intermediaries](sections/0124o-employers-arrangements-with-paye-intermediaries.md)
+- [Section 124P: Privacy requirements](sections/0124p-privacy-requirements.md)
+- [Section 124Q: Amended monthly schedules](sections/0124q-amended-monthly-schedules.md)
+- [Section 124R: Subsidy claim forms](sections/0124r-subsidy-claim-forms.md)
+
+*Tax pooling intermediaries*
+
+- [Section 124S: Establishing tax pooling accounts](sections/0124s-establishing-tax-pooling-accounts.md)
+- [Section 124T: Role of Commissioner](sections/0124t-role-of-commissioner.md)
+- [Section 124U: Applications to establish tax pooling accounts](sections/0124u-applications-to-establish-tax-pooling-accounts.md)
+- [Section 124V: Fitness of applicants](sections/0124v-fitness-of-applicants.md)
+- [Section 124W: Requirements for applications to establish tax pooling accounts](sections/0124w-requirements-for-applications-to-establish-tax-pooling-accounts.md)
+- [Section 124X: Winding up tax pooling accounts](sections/0124x-winding-up-tax-pooling-accounts.md)
+
+*Approved AIM providers*
+
+- [Section 124Y: Approval of approved AIM providers](sections/0124y-approval-of-approved-aim-providers.md)
+- [Section 124Z: Revocation of approval of AIM providers: Commissioner](sections/0124z-revocation-of-approval-of-aim-providers-commissioner.md)
+- [Section 124ZB: Revocation of approval of AIM providers: provider](sections/0124zb-revocation-of-approval-of-aim-providers-provider.md)
+- [Section 124ZC: Publication of approval or revocation](sections/0124zc-publication-of-approval-or-revocation.md)
+- [Section 124ZD: AIM method: approval of large business AIM-capable system](sections/0124zd-aim-method-approval-of-large-business-aim-capable-system.md)
+- [Section 124ZE: AIM method: approval of person over $5,000,000](sections/0124ze-aim-method-approval-of-person-over-5-000-000.md)
+
+*RWT proxies*
+
+- [Section 124ZF: RWT proxies](sections/0124zf-rwt-proxies.md)
+
 ### Part 8: Objections
 
-- [Section 124A: Application of Part 8](sections/0124a-application-of-part-8.md)
 - [Section 125: Certain rights of objection not conferred](sections/0125-certain-rights-of-objection-not-conferred.md)
+- [Section 125A: Application of Part 8](sections/0125a-application-of-part-8.md)
 - [Section 126: Procedure for objections to assessments](sections/0126-procedure-for-objections-to-assessments.md)
 - [Section 127: Commissioner to consider objections and may amend assessment](sections/0127-commissioner-to-consider-objections-and-may-amend-assessment.md)
 - [Section 128: Payment of disputed tax where competent objection lodged](sections/0128-payment-of-disputed-tax-where-competent-objection-lodged.md)
@@ -890,9 +975,10 @@
 - [Section 143: Absolute liability offences](sections/0143-absolute-liability-offences.md)
 - [Section 143A: Knowledge offences](sections/0143a-knowledge-offences.md)
 - [Section 143B: Evasion or similar offence](sections/0143b-evasion-or-similar-offence.md)
-- [Section 143C: Offence for failure of officers of department to maintain secrecy](sections/0143c-offence-for-failure-of-officers-of-department-to-maintain-secrecy.md)
-- [Section 143D: Offence for failure of other persons to maintain secrecy](sections/0143d-offence-for-failure-of-other-persons-to-maintain-secrecy.md)
-- [Section 143E: Secrecy requirements where information given by department](sections/0143e-secrecy-requirements-where-information-given-by-department.md)
+- [Section 143C: Offences related to disclosure of sensitive revenue information by revenue officers](sections/0143c-offences-related-to-disclosure-of-sensitive-revenue-information-by-rev.md)
+- [Section 143D: Offences related to disclosure of certain information by persons other than revenue officers](sections/0143d-offences-related-to-disclosure-of-certain-information-by-persons-other.md)
+- [Section 143E: Offences related to disclosure of certain information to employees](sections/0143e-offences-related-to-disclosure-of-certain-information-to-employees.md)
+- [Section 143EB: Offences related to disclosure of certain information by employers and directors](sections/0143eb-offences-related-to-disclosure-of-certain-information-by-employers-and.md)
 - [Section 143F: Offence in relation to inquiries](sections/0143f-offence-in-relation-to-inquiries.md)
 - [Section 143G: Offence in relation to court orders](sections/0143g-offence-in-relation-to-court-orders.md)
 - [Section 143H: Obstruction](sections/0143h-obstruction.md)
@@ -1156,6 +1242,7 @@
 - [Section 225: Regulations](sections/0225-regulations.md)
 - [Section 225AA: Regulations: co-operative dairy and marketing companies](sections/0225aa-regulations-co-operative-dairy-and-marketing-companies.md)
 - [Section 225A: Power to make interim payments of WFF tax credit](sections/0225a-power-to-make-interim-payments-of-wff-tax-credit.md)
+- [Section 225AB: Order in Council amending schedule 18B of Income Tax Act 2007](sections/0225ab-order-in-council-amending-schedule-18b-of-income-tax-act-2007.md)
 - [Section 225B: Order in Council amending Schedule 27](sections/0225b-order-in-council-amending-schedule-27.md)
 - [Section 225BA: Order under section 225B is confirmable instrument](sections/0225ba-order-under-section-225b-is-confirmable-instrument.md)
 - [Section 225C: Order in Council amending Schedule 38 of Income Tax Act 2007](sections/0225c-order-in-council-amending-schedule-38-of-income-tax-act-2007.md)
@@ -1172,6 +1259,7 @@
 - [Section 227B: Regulations providing for transitional exemptions and other matters](sections/0227b-regulations-providing-for-transitional-exemptions-and-other-matters.md)
 - [Section 227C: Transitional provision: voluntary application of employment income information provisions](sections/0227c-transitional-provision-voluntary-application-of-employment-income-info.md)
 - [Section 227D: Transitional provision for certain filing requirements of employers](sections/0227d-transitional-provision-for-certain-filing-requirements-of-employers.md)
+- [Section 227F: Transitional provisions related to information disclosures](sections/0227f-transitional-provisions-related-to-information-disclosures.md)
 - [Section 228: Commissioner and department](sections/0228-commissioner-and-department.md)
 - [Section 229: References to department, etc](sections/0229-references-to-department-etc.md)
 
@@ -1179,3 +1267,4 @@
 
 - [Schedule 1: Inland Revenue Acts](schedules/0001-inland-revenue-acts.md)
 - [Schedule 2: Application of CRS standard](schedules/0002-application-of-crs-standard.md)
+- [Schedule 7: Disclosure rules](schedules/0007-disclosure-rules/index.md)

@@ -2,11 +2,13 @@
 
 - **(1)** Subject to section 91EF, the Commissioner must make a private ruling on how a taxation law applies, or would apply, to a person and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
 
+- **(1B)** The Commissioner may make a private ruling on the status of a person, item, or matter under section 91CB otherwise than in relation to an arrangement.
+
 - **(2)** The Commissioner may make a private ruling on how a taxation law applies to the arrangement described in an application whether or not reference was made to that taxation law in the application.
 
 - **(3)** The Commissioner may decline to make a private ruling if—
 
-  - **(a)** the Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
+  - **(a)** the Commissioner considers that the correctness of the ruling would depend on which conditions were stipulatedabout a future event or other matter; or
 
   - **(b)** the arrangement on which the ruling is sought, or a separately identifiable part of that arrangement, is substantially the same as an arrangement which is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
 
@@ -16,7 +18,7 @@
 
 - **(4)** The Commissioner may not make a private ruling if—
 
-  - **(a)** the application for the ruling would require the Commissioner to determine a proscribed question; or
+  - **(a)** the application for the ruling would require the Commissioner to determine a proscribed question, other than a matter referred to in section 91CB(3); or
 
   - **(b)** at the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
 
@@ -48,7 +50,9 @@
 
   - **(j)** the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice.
 
-- **(4A)** Subsection (4)﻿(a) does not apply if the application for the ruling relates to how either sections GC 6 to GC 14 or YD 5 of the Income Tax Act 2007 applies, or would apply, to the person applying for the ruling and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
+- **(4A)** Subsection (4)﻿(a) does not apply if the application for the ruling relates to how either sections GC 6 to GC 19 or YD 5 of the Income Tax Act 2007 applies, or would apply, to the person applying for the ruling and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
+
+- **(4B)** In this section and sections 91EA to 91ED, 91EH, and 91EI, a reference to an arrangement is ignored for the purposes of a ruling by the Commissioner under section 91CB on the status of a person, item, or matter.
 
 - **(5)** The Commissioner may not, before 1 April 1996 or such other date as may be specified by the Governor-General by Order in Council for the purposes of this subsection, make a private ruling on an arrangement if that arrangement was entered into before the date on which the Commissioner received the application for the ruling.
 
@@ -59,12 +63,14 @@
 - Section 91E: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91E heading: amended, on 2 June 2016, by section 142(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91E(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(1B): inserted, on 18 March 2019, by section 57(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91E(3)﻿(a): amended, on 18 March 2019, by section 57(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91E(3)﻿(b): amended, on 7 September 2010, by section 154(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(3)﻿(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)﻿(b): amended (with effect on 1 October 1996), on 23 September 1997, by section 75(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91E(3)﻿(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3B): inserted, on 2 November 2012, by section 195 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 91E(4)﻿(a): amended, on 7 September 2010, by section 154(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91E(4)﻿(a): amended, on 18 March 2019, by section 57(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91E(4)﻿(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)﻿(d)﻿(i): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)﻿(d)﻿(ii): replaced, on 23 September 1997, by section 75(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -80,5 +86,7 @@
 - Section 91E(4)﻿(j): amended, on 7 September 2010, by section 154(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)﻿(j): amended (with effect on 17 October 2002), on 25 November 2003, by section 121 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 91E(4A): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(8) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4A): amended (with effect on 1 July 2018), on 18 March 2019, by section 57(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91E(4A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 91E(4B): inserted, on 18 March 2019, by section 57(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91E(6): repealed, on 21 June 2005, by section 141 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

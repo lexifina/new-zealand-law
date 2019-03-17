@@ -24,7 +24,7 @@
 
   - **(b)** by 30 June after the end of the tax year, if the PIE is a superannuation fund or retirement savings scheme.
 
-- **(5)** The PIE must, at least once in a tax year, ask an investor to provide their tax rate under sections HM 56 to HM 59 of that Act.
+- **(5)** The PIE must, at least once in a tax year, ask an investor to provide their tax rate under sections HM 56 to HM 58 of that Act.
   However, this subsection does not apply in relation to a foreign investment PIE and a notified foreign investor.
 
 - **(6)** The PIE must ask a person when they become an investor to provide their tax file number to the PIE.
@@ -51,7 +51,7 @@
 - Section 31C(2C): inserted, on 29 August 2011, by section 159(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(3): replaced, on 1 April 2011, by section 144 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 31C(4): replaced, on 1 April 2011, by section 144 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 31C(5): amended, on 29 August 2011, by section 159(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 31C(5): amended, on 18 March 2019, by section 29 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 31C(7): inserted, on 29 August 2011, by section 159(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(8): inserted, on 29 August 2011, by section 159(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(9): inserted, on 17 July 2013, by section 111 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

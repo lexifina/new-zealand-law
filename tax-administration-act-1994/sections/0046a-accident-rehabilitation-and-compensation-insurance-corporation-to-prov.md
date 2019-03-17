@@ -14,7 +14,7 @@
 
 - **(3)** Where the Commissioner receives information from the Corporation, the Commissioner may cause a comparison of the information to be made with the information held by the Commissioner which relates to that person in order to assess the entitlement of that person, or of the person with whom that person lives in a marriage, civil union, or de facto relationship, to the child tax credit.
 
-- **(4)** Notwithstanding section 81, access by a person to information in respect of that person provided to the Commissioner by the Corporation shall be governed by the provisions of the Privacy Act 1993.
+- **(4)** Notwithstanding section 18(1), access by a person to information in respect of that person provided to the Commissioner by the Corporation shall be governed by the provisions of the Privacy Act 1993.
 
 - **(5)** In this section,—
 
@@ -38,6 +38,7 @@
 - Section 46A(3): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 46A(3): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 46A(3): amended, on 24 May 1999 (applying on and after 1 October 1999), by section 18(1) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
+- Section 46A(4): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 46A(5) *child tax credit*: inserted, on 24 May 1999 (applying on and after 1 October 1999), by section 18(2) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 46A(5) *child tax credit*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 46A(5) *Corporation*: amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).

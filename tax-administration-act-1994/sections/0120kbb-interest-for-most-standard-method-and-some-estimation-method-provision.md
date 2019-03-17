@@ -10,14 +10,14 @@
 
   - **(d)** there is no provisional tax interest avoidance arrangement in relation to the person.
 
-- **(2)** If the person pays the amount of the instalments for the tax year other than the last 1, on or before those relevant instalment dates for the tax year in accordance with sections RC 9 and RC 10 of the Income Tax Act 2007, then, despite section 120KB(2) of this Act,—
+- **(2)** If the person pays the amount of the instalments for the tax year other than the last 1, on or before those relevant instalment dates for the tax year in accordance with sections RC 9 and RC 10 of the Income Tax Act 2007, then, despite section 120KB(2) and (2B) of this Act,—
 
   - **(a)** the person’s residual income tax for the tax year is not due and payable as set out in section RC 9 of the Income Tax Act 2007 for those relevant instalment dates; and
 
   - **(b)** the amount of their residual income tax minus the total amount of those relevant instalments for the tax year is due and payable on the last instalment date for the tax year.
     A negative amount is treated as overpaid tax on the last instalment date, with nothing due and payable on the date.
 
-- **(3)** If the person fails to pay the amount of any instalments for the tax year other than the last 1 on or before the relevant instalment dates for the tax year in accordance with sections RC 9 and RC 10 of the Income Tax Act 2007, then, despite section 120KB(2) of this Act,—
+- **(3)** If the person fails to pay the amount of any instalments for the tax year other than the last 1 on or before the relevant instalment dates for the tax year in accordance with sections RC 9 and RC 10 of the Income Tax Act 2007, then, despite section 120KB(2) and (2B) of this Act,—
 
   - **(a)** the person’s residual income tax is not due and payable as set out in section RC 9 of the Income Tax Act 2007 for an instalment; and
 
@@ -48,4 +48,6 @@
 ## History
 
 - Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 115(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 120KBB(2): amended (with effect on 1 April 2017), on 18 March 2019, by section 80(1) (and see section 80(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 120KBB(3): amended (with effect on 1 April 2017), on 18 March 2019, by section 80(2), of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(4)﻿(c)﻿(iii): amended (with effect on 1 April 2017 and applying for the 2017–18 and later income years), on 29 March 2018, by section 345(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
