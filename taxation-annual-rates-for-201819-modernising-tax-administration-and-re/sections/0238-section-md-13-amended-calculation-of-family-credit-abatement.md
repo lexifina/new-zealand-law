@@ -1,0 +1,5 @@
+# Section 238: Section MD 13 amended (Calculation of family credit abatement)
+
+- **(1)** In section MD 13(3)﻿(a)﻿(i), replace $36,350, 22.5 cents with $42,700, 25 cents.
+
+- **(2)** In section MD 13(3)﻿(a)﻿(ii), replace $36,350, 22.5 cents with $42,700, 25 cents.
