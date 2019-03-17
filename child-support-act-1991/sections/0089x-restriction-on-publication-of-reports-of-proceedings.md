@@ -16,7 +16,7 @@
 
   - **(b)** is intended for circulation among members of the legal profession, employees of the Crown, relationship counsellors, mediators, or social workers.
 
-- **(5)** Nothing in section 81 of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this subpart—
+- **(5)** Nothing in section 18(1) of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this subpart—
 
   - **(a)** with the leave of the Commissioner or the Family Court; or
 
@@ -28,4 +28,5 @@
 - Section 89X(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 89X(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 89X(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 89X(5): amended, on 18 March 2019, by section 326 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89X(5)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

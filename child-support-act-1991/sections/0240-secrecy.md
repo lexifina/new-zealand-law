@@ -74,7 +74,7 @@
 
   - **(b)** using information obtained under any of the Inland Revenue Acts for the purposes of carrying into effect the provisions of this Act.
 
-- **(9)** Sections 81 to 87 of the Tax Administration Act 1994 shall not prevent officers of the Inland Revenue Department from advising persons who potentially are liable persons of the amount of child support that is likely to be payable by that person, based on the income of that person.
+- **(9)** sections 18 to 18J of the Tax Administration Act 1994 shall not prevent officers of the Inland Revenue Department from advising persons who potentially are liable persons of the amount of child support that is likely to be payable by that person, based on the income of that person.
 
 - **(10)**
 
@@ -105,6 +105,7 @@
 - Section 240(6)﻿(b): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 240(6)﻿(bb): inserted, on 26 September 2006, by section 45(3) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 240(9): amended, on 18 March 2019, by section 326 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 240(9): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 240(9): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 240(10): repealed, on 31 August 2017, by section 383(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

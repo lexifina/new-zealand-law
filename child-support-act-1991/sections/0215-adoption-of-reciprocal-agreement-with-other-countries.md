@@ -10,10 +10,11 @@
 
 - **(2)** The Governor-General may, by the same or a subsequent Order in Council, specify the date on which any Order in Council made under subsection (1) is to come into force or cease to be in force, which in either case may be a date before or on or after the date on which the Order in Council is so made.
 
-- **(3)** Where any agreement has effect under this section, the obligation as to secrecy imposed by any enactment, and in particular by section 81 of the Tax Administration Act 1994, shall not prevent the Commissioner or any authorised officer of the Inland Revenue Department from disclosing to any authorised officer of the government with which the agreement is made such information as is required to be disclosed under the agreement.
+- **(3)** Where any agreement has effect under this section, the obligation as to secrecy imposed by any enactment, and in particular by section 18(1) of the Tax Administration Act 1994, shall not prevent the Commissioner or any authorised officer of the Inland Revenue Department from disclosing to any authorised officer of the government with which the agreement is made such information as is required to be disclosed under the agreement.
 
 ## History
 
 - Section 215(1): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 215(1)﻿(a): amended, on 26 September 2006, by section 39(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 215(3): amended, on 18 March 2019, by section 326 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 215(3): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
