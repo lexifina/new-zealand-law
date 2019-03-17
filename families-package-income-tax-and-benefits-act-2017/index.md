@@ -75,16 +75,16 @@
 *Income Tax Act 2007 amended*
 
 - [Section 47: Income Tax Act 2007 amended](sections/0047-income-tax-act-2007-amended.md)
-- [Section 48: Section MD 3 amended (Calculation of family tax credit)](sections/0048-section-md-3-amended-calculation-of-family-tax-credit.md)
-- [Section 49: Section MD 3 amended (Calculation of family tax credit)](sections/0049-section-md-3-amended-calculation-of-family-tax-credit.md)
-- [Section 50: Section MD 13 amended (Calculation of family credit abatement)](sections/0050-section-md-13-amended-calculation-of-family-credit-abatement.md)
-- [Section 51: Section MD 13 amended (Calculation of family credit abatement)](sections/0051-section-md-13-amended-calculation-of-family-credit-abatement.md)
+- [Section 48: Section MD 3 amended (Calculation of family tax credit)](sections/0048-section-md-3-amended-calculation-of-family-tax-credit.md) *(repealed)*
+- [Section 49: Section MD 3 amended (Calculation of family tax credit)](sections/0049-section-md-3-amended-calculation-of-family-tax-credit.md) *(repealed)*
+- [Section 50: Section MD 13 amended (Calculation of family credit abatement)](sections/0050-section-md-13-amended-calculation-of-family-credit-abatement.md) *(repealed)*
+- [Section 51: Section MD 13 amended (Calculation of family credit abatement)](sections/0051-section-md-13-amended-calculation-of-family-credit-abatement.md) *(repealed)*
 - [Section 52: Section ME 1 amended (Minimum family tax credit)](sections/0052-section-me-1-amended-minimum-family-tax-credit.md)
 - [Section 53: Section MF 4D repealed (Calculation of instalments: 1 April 2010 to 30 September 2010)](sections/0053-section-mf-4d-repealed-calculation-of-instalments-1-april-2010-to-30-s.md)
 - [Section 54: Section MF 4E repealed (Calculation of instalments: 1 October 2010 to 31 March 2011)](sections/0054-section-mf-4e-repealed-calculation-of-instalments-1-october-2010-to-31.md)
 - [Section 55: New sections MF 4F and MF 4G inserted](sections/0055-new-sections-mf-4f-and-mf-4g-inserted.md)
 - [Section 56: Section MF 7 amended (Orders in Council)](sections/0056-section-mf-7-amended-orders-in-council.md)
-- [Section 57: Section MF 7 amended (Orders in Council)](sections/0057-section-mf-7-amended-orders-in-council.md)
+- [Section 57: Section MF 7 amended (Orders in Council)](sections/0057-section-mf-7-amended-orders-in-council.md) *(repealed)*
 
 *Amendments to Taxation (Annual Rates and Budget Measures) Act 2011*
 

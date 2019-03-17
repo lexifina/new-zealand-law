@@ -4,4 +4,4 @@
 
 - **(2)** In section 61I(1)﻿(c), replace Area 2; or with Area 2.
 
-- **(3)** Repeal section 61I(1)﻿(d).
+- **(3)** Repeal section 61I(1)﻿(d).
