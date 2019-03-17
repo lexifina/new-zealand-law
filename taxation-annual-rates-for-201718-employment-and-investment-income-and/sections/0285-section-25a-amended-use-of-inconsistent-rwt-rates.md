@@ -2,5 +2,8 @@
 
 - **(1)** Renumber section 25A as section 26B.
 
-- **(2)** In section 26B(2), replace for the person. with for the person.
-  If the Commissioner notifies the payer of the inconsistent rate, the Commissioner must notify the payee at the same time.
+- **(2)**
+
+## History
+
+- Section 285(2): repealed, on 18 March 2019, by section 352 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

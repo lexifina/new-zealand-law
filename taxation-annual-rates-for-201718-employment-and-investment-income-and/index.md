@@ -195,7 +195,7 @@
 - [Section 183: Section RC 3 amended (Who is required to pay provisional tax?)](sections/0183-section-rc-3-amended-who-is-required-to-pay-provisional-tax.md)
 - [Section 184: Section RC 19 amended (Disposal of assets)](sections/0184-section-rc-19-amended-disposal-of-assets.md)
 - [Section 185: New section RC 35B inserted (Treatment of overpaid provisional tax instalments calculated using AIM method)](sections/0185-new-section-rc-35b-inserted-treatment-of-overpaid-provisional-tax-inst.md)
-- [Section 186: Section RD 2 amended (PAYE rules and their application)](sections/0186-section-rd-2-amended-paye-rules-and-their-application.md)
+- [Section 186: Section RD 2 amended (PAYE rules and their application)](sections/0186-section-rd-2-amended-paye-rules-and-their-application.md) *(repealed)*
 - [Section 187: Section RD 3B amended (Shareholders who are employees, for some companies: income other than PAYE)](sections/0187-section-rd-3b-amended-shareholders-who-are-employees-for-some-companie.md)
 - [Section 188: Section RD 3C amended (Shareholders who are employees, for some companies: PAYE and income other than PAYE)](sections/0188-section-rd-3c-amended-shareholders-who-are-employees-for-some-companie.md)
 - [Section 189: Section RD 4 replaced (Payment of amounts of tax to Commissioner)](sections/0189-section-rd-4-replaced-payment-of-amounts-of-tax-to-commissioner.md)
@@ -224,7 +224,7 @@
 - [Section 212: Section RD 51 amended (Calculation of all-inclusive pay)](sections/0212-section-rd-51-amended-calculation-of-all-inclusive-pay.md)
 - [Section 213: Section RD 52 amended (Calculation for certain employees when information lacking)](sections/0213-section-rd-52-amended-calculation-for-certain-employees-when-informati.md)
 - [Section 214: Section RD 57 amended (Private use of motor vehicle: when schedular value used)](sections/0214-section-rd-57-amended-private-use-of-motor-vehicle-when-schedular-valu.md)
-- [Section 215: Section RD 64 amended (ESCT rules and their application)](sections/0215-section-rd-64-amended-esct-rules-and-their-application.md)
+- [Section 215: Section RD 64 amended (ESCT rules and their application)](sections/0215-section-rd-64-amended-esct-rules-and-their-application.md) *(repealed)*
 - [Section 216: Section RD 65 amended (Employer’s superannuation cash contributions)](sections/0216-section-rd-65-amended-employers-superannuation-cash-contributions.md)
 - [Section 217: New section RD 67B inserted (Calculating amounts of tax following changes to rates or thresholds)](sections/0217-new-section-rd-67b-inserted-calculating-amounts-of-tax-following-chang.md)
 - [Section 218: Section RE 2 amended (Resident passive income)](sections/0218-section-re-2-amended-resident-passive-income.md)
@@ -275,15 +275,15 @@
 - [Section 260: Tax Administration Act 1994](sections/0260-tax-administration-act-1994.md)
 - [Section 261: Section 3 amended (Interpretation)](sections/0261-section-3-amended-interpretation.md)
 - [Section 262: Section 14G amended (Contact addresses)](sections/0262-section-14g-amended-contact-addresses.md)
-- [Section 263: Section 15C amended (PAYE intermediaries and listed PAYE intermediaries)](sections/0263-section-15c-amended-paye-intermediaries-and-listed-paye-intermediaries.md)
+- [Section 263: Section 15C amended (PAYE intermediaries and listed PAYE intermediaries)](sections/0263-section-15c-amended-paye-intermediaries-and-listed-paye-intermediaries.md) *(repealed)*
 - [Section 264: Section 15F amended (Fitness of applicants)](sections/0264-section-15f-amended-fitness-of-applicants.md)
-- [Section 265: Sections 15G, 15H, and 15I repealed](sections/0265-sections-15g-15h-and-15i-repealed.md)
-- [Section 266: Section 15J amended (Employers’ arrangements with PAYE intermediaries)](sections/0266-section-15j-amended-employers-arrangements-with-paye-intermediaries.md)
+- [Section 265: Sections 15G, 15H, and 15I repealed](sections/0265-sections-15g-15h-and-15i-repealed.md) *(repealed)*
+- [Section 266: Section 15J amended (Employers’ arrangements with PAYE intermediaries)](sections/0266-section-15j-amended-employers-arrangements-with-paye-intermediaries.md) *(repealed)*
 - [Section 267: Section 15L amended (Amended monthly schedules)](sections/0267-section-15l-amended-amended-monthly-schedules.md)
-- [Section 268: Section 15M repealed (Subsidy claim forms)](sections/0268-section-15m-repealed-subsidy-claim-forms.md)
+- [Section 268: Section 15M repealed (Subsidy claim forms)](sections/0268-section-15m-repealed-subsidy-claim-forms.md) *(repealed)*
 - [Section 269: New subpart heading inserted (Commissioner’s powers to obtain information)](sections/0269-new-subpart-heading-inserted-commissioners-powers-to-obtain-informatio.md)
 - [Section 270: New subpart heading inserted (Taxpayers’ obligations to keep records)](sections/0270-new-subpart-heading-inserted-taxpayers-obligations-to-keep-records.md)
-- [Section 271: Section 22 amended (Keeping of business and other records)](sections/0271-section-22-amended-keeping-of-business-and-other-records.md)
+- [Section 271: Section 22 amended (Keeping of business and other records)](sections/0271-section-22-amended-keeping-of-business-and-other-records.md) *(repealed)*
 - [Section 272: New section 22AA inserted (Records to be kept by employers and PAYE intermediaries)](sections/0272-new-section-22aa-inserted-records-to-be-kept-by-employers-and-paye-int.md)
 - [Section 273: New section 22AAB inserted (Records to be kept by payers of passive income)](sections/0273-new-section-22aab-inserted-records-to-be-kept-by-payers-of-passive-inc.md)
 - [Section 274: Section 23 amended (Keeping of returns where information transmitted electronically)](sections/0274-section-23-amended-keeping-of-returns-where-information-transmitted-el.md)
@@ -295,7 +295,7 @@
 - [Section 280: Cross-heading and section 24J repealed](sections/0280-cross-heading-and-section-24j-repealed.md)
 - [Section 281: Section 24K amended (Certain information required in returns)](sections/0281-section-24k-amended-certain-information-required-in-returns.md)
 - [Section 282: Sections 24L, 24LB, 24LC, 24M, 24N, and 24P repealed](sections/0282-sections-24l-24lb-24lc-24m-24n-and-24p-repealed.md)
-- [Section 283: Cross-heading and section 24Q amended](sections/0283-cross-heading-and-section-24q-amended.md)
+- [Section 283: Cross-heading and section 24Q amended](sections/0283-cross-heading-and-section-24q-amended.md) *(repealed)*
 - [Section 284: New heading inserted (RWT rates, certificates, and records)](sections/0284-new-heading-inserted-rwt-rates-certificates-and-records.md)
 - [Section 285: Section 25A amended (Use of inconsistent RWT rates)](sections/0285-section-25a-amended-use-of-inconsistent-rwt-rates.md)
 - [Section 286: Section 25 amended (RWT withholding certificates)](sections/0286-section-25-amended-rwt-withholding-certificates.md)

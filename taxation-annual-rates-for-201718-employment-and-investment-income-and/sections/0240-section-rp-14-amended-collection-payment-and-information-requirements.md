@@ -1,6 +1,6 @@
 # Section 240: Section RP 14 amended (Collection, payment, and information requirements)
 
-- **(1)** In section RP 14(ab), replace section 24Q with section 15ZB.
+- **(1)**
 
 - **(2)** Replace section RP 14(b) with:
 
@@ -15,3 +15,7 @@
   - **(a)** insert employment income information:
 
   - **(b)** delete employer monthly schedule and PAYE income payment form.
+
+## History
+
+- Section 240(1): repealed, on 18 March 2019, by section 348 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

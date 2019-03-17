@@ -1,3 +1,7 @@
 # Section 283: Cross-heading and section 24Q amended
 
-Renumber section 24Q as section 15ZB and insert the cross-heading *Payroll donations* before it.
+*[repealed]*
+
+## History
+
+- Section 283: repealed, on 18 March 2019, by section 346 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

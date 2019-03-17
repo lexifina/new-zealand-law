@@ -1,7 +1,7 @@
 # Section 215: Section RD 64 amended (ESCT rules and their application)
 
-- **(1)** In section RD 64(1)﻿(c), replace sections 15C to 15M with sections 15C to 15F, 15J to 15L.
+*[repealed]*
 
-- **(2)** Replace section RD 64(1)﻿(c) with:
+## History
 
-  - **(c)** sections 15C to 15F, 15J to 15L, 22AA, subparts 3C and 3D, section 47, Part 9, and schedules 4 and 5 of the Tax Administration Act 1994.
+- Section 215: repealed, on 18 March 2019, by section 346 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

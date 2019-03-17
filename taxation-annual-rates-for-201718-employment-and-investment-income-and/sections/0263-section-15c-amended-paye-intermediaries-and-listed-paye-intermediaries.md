@@ -1,5 +1,7 @@
 # Section 263: Section 15C amended (PAYE intermediaries and listed PAYE intermediaries)
 
-- **(1)** In section 15C, replace the section heading with *PAYE intermediaries*.
+*[repealed]*
 
-- **(2)** Repeal section 15C(2).
+## History
+
+- Section 263: repealed, on 18 March 2019, by section 346 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

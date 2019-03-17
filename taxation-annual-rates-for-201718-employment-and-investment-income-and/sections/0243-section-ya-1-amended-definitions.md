@@ -222,7 +222,7 @@
 
 - **(51)** In the definition of **offshore RLWT person**, paragraph (c), in the words before the subparagraphs, replace a person with a person, other than a statutory trustee company.
 
-- **(52)** In the definition of **pay**, in paragraph (bb), replace section 24Q with section 15ZB.
+- **(52)**
 
 - **(53)** Insert, in appropriate alphabetical order:
 
@@ -338,3 +338,13 @@
 - **(90)** Subsections (8), (12), (27), (31), (32), (39), (40), (57), (58), (61), (62), (63), (80), and (87) apply for the 2018–19 and later income years.
 
 - **(91)** Subsections (4), (11), (16), (59), and (71) apply to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent.
+
+- **(92)** Despite subsection (91), subsections (4), (11), (16), (59), and (71) do not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+- **(93)** Despite subsection (91), subsections (4), (11), (16), (59), and (71) do not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+## History
+
+- Section 243(52): repealed, on 18 March 2019, by section 349(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 243(92): inserted (with effect on 29 March 2018), on 18 March 2019, by section 349(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 243(93): inserted (with effect on 29 March 2018), on 18 March 2019, by section 349(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
