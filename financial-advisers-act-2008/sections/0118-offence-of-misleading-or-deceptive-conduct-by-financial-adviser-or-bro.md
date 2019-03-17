@@ -1,6 +1,6 @@
 # Section 118: Offence of misleading or deceptive conduct by financial adviser or broker
 
-A person who knowingly or recklessly contravenes section 34(1) or section 77L commits an offence and is liable on conviction to a fine,—
+A person who knowingly or recklessly contravenes section 34(1) or section 77L commits an offence and is liable on conviction to a fine,—
 
 - **(a)** in the case of an individual, not exceeding $100,000:
 

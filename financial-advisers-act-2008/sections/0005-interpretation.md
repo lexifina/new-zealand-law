@@ -356,7 +356,7 @@ In this Act, unless the context otherwise requires,—
 
 **Takeovers Code** means the takeovers code in force under the Takeovers Act 1993
 
-**tax agent** has the same meaning as in section 3(1) of the Tax Administration Act 1994
+**tax agent** has the same meaning as in section 3(1) of the Tax Administration Act 1994 and, for the purposes of this Act, includes a representative and nominated person as those terms are defined in section 3(1) of the Tax Administration Act 1994
 
 **teacher** means a person in a teaching position in the general education system
 
@@ -467,6 +467,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *standard conditions*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *standard conditions*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *statutory officer*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *tax agent*: amended, on 18 March 2019, by section 367 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5 *trust account*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *trustee corporation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *wholesale client*: added, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
