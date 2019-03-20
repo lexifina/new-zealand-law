@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
+Part 2
+
 Electoral Amendment Act 2017 (2017 No 9): section 114
 
 District Court Act 2016 (2016 No 49): section 261
@@ -27,7 +30,7 @@ Local Electoral Amendment Act 2015
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 76
 
-Local Electoral Amendment Act (No 2) 2013
+Local Electoral Amendment Act (No 2) 2013
 
 Local Electoral Amendment Act 2013
 

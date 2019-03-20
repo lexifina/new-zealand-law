@@ -1,6 +1,6 @@
 # Schedule 1A: Provisions relating to Māori wards and Māori constituencies
 
-*Made under s 19ZH*
+*Made under s 19ZH*
 
 ## Contents
 

@@ -38,7 +38,7 @@
 
   **elector** means any person entitled under any law for the time being in force to vote at an election or poll, as the case may be, held under this Act
 
-  **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
+  **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
 
   **electoral officer** means a person appointed under section 12(1); and includes any person for the time being exercising all or any of the duties and powers of that person
 
