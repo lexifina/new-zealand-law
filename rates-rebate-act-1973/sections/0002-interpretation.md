@@ -30,7 +30,19 @@
 
     - **(i)** any capital money received from any source:
 
-    - **(ii)** any war widows' pensions or war disablement pension:
+    - **(ii)** any payment made under the Veterans’ Support Act 2014 other than—
+
+      - **(A)** weekly income compensation; or
+
+      - **(B)** weekly compensation (whether for a veteran or the veteran’s family); or
+
+      - **(C)** veteran’s pension; or
+
+      - **(D)** retirement lump sum; or
+
+      - **(E)** children’s pension; or
+
+      - **(F)** dependant’s pension:
 
     - **(iii)** any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) that the chief executive of the department for the time being responsible for the administration of the Social Security Act 2018 determines is analogous to a payment described in subparagraph (ii):
 
@@ -40,7 +52,9 @@
 
     - **(vi)** any family tax credit payable under the Income Tax Act 2007:
 
-    - **(vii)** any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the Social Security Act 2018 or a veteran's pension under Part 6 of the Veterans' Support Act 2014 or a veteran's pension under the Social Welfare (Transitional Provisions) Act 1990, being salary or wages earned in respect of a period before the date of commencement of that benefit or pension
+    - **(vii)** any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the Social Security Act 2018 or a veteran's pension under Part 6 of the Veterans' Support Act 2014 or a veteran's pension under the Social Welfare (Transitional Provisions) Act 1990, being salary or wages earned in respect of a period before the date of commencement of that benefit or pension:
+
+    - **(viii)** any winter energy payment received under the Social Security Act 2018
 
   **local authority** means a local authority within the meaning of the Local Government Act 2002
 
@@ -109,6 +123,7 @@
 - Section 2(1) *income* paragraph (c): replaced, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 2(1) *income* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *income* paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *income* paragraph (d)﻿(ii): replaced, on 21 March 2019, by section 34(1) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) *income* paragraph (d)﻿(iii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *income* paragraph (d)﻿(iii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) *income* paragraph (d)﻿(vi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -119,6 +134,7 @@
 - Section 2(1) *income* paragraph (d)﻿(vii): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) *income* paragraph (d)﻿(vii): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 2(1) *income* paragraph (d)﻿(vii): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 2(1) *income* paragraph (d)﻿(viii): inserted, on 21 March 2019, by section 34(2) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *operator*: inserted (with effect from 1 July 2018), on 3 February 2018, by section 4(2) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) *partner*: inserted, on 1 July 2006, by section 5(4) of the Relationships (Statutory References) Act 2005 (2005 No 3).

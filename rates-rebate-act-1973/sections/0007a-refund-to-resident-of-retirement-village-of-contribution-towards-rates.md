@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a resident of a retirement village—
 
-  - **(a)** who has a residential unit in the retirement village that is not separately rated; and
+  - **(a)** who has a residential unit in the retirement village but is not a ratepayer in respect of that unit; and
 
   - **(b)** who contributes to the outgoings of the retirement village.
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 7A: inserted (with effect from 1 July 2018), on 3 February 2018, by section 5 of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 7A(1)﻿(a): replaced, on 21 March 2019, by section 35 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).

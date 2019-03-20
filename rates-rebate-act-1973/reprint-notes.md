@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
+Part 7
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Rates Rebate (Specified Amounts) Order 2018
