@@ -32,7 +32,7 @@
 
 - **(8)** A declaration (including a modified declaration) may be revoked or varied by a subsequent declaration using the procedure in subsection (1), and that subsection applies with all necessary modifications.
 
-- **(9)** For the purposes of subsection (1), the public notice required by section 83(1)﻿(e) of the Local Government Act 2002 must explain the right of appeal under subsection (3).
+- **(9)** When the special consultative procedure is used for the purposes of subsection (1), the council must, in addition to the matters referred to in section 83(1)﻿(b)﻿(i) to (iii) of the Local Government Act 2002, ensure that an explanation of the right of appeal under subsection (3) is publicly available.
 
 - **(10)** In this section,—
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 336: replaced, on 7 July 2004, by section 9 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 336(9): replaced, on 21 March 2019, by section 12 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
