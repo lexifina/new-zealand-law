@@ -2,19 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**disability assist dog** means a dog certified by one of the following organisations as being a dog trained to assist (or as being a dog in training to assist) a person with a disability:
-
-- **(a)** Hearing Dogs for Deaf People New Zealand:
-
-- **(b)** Mobility Assistance Dogs Trust:
-
-- **(c)** New Zealand Epilepsy Assist Dogs Trust:
-
-- **(d)** Royal New Zealand Foundation of the Blind:
-
-- **(e)** Top Dog Companion Trust:
-
-- **(f)** an organisation specified in an Order in Council made under section 78D
+**disability assist dog** means a dog certified by one of the organisations listed in Schedule 5 as being a dog that has been trained (or is being trained) to assist a person with a disability
 
 **district** means the district of a territorial authority
 
@@ -137,7 +125,7 @@ but does not include any person who has seized or taken custody of the dog under
 ## History
 
 - Section 2 *companion dog*: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 2 *disability assist dog*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 *disability assist dog*: replaced, on 21 March 2019, by section 4 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *guide dog*: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 *hearing ear dog*: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).

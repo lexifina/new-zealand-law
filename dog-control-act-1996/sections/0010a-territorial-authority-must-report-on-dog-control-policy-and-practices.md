@@ -22,18 +22,16 @@
 
   - **(g)** the number of prosecutions taken by the territorial authority under this Act.
 
-- **(3)** The territorial authority must give public notice of the report—
+- **(3)** The territorial authority must—
 
-  - **(a)** by means of a notice published in—
+  - **(a)** give public notice, as defined in section 5(1) of the Local Government Act 2002, of the report; and
 
-    - **(i)** 1 or more daily newspapers circulating in the territorial authority district; or
+  - **(b)** make the report publicly available, as described in section 5(3) of that Act.
 
-    - **(ii)** 1 or more other newspapers that have at least an equivalent circulation in that district to the daily newspapers circulating in that district; and
-
-  - **(b)** by any means that the territorial authority thinks desirable in the circumstances.
-
-- **(4)** The territorial authority must also, within 1 month after adopting the report, send a copy of it to the Secretary for Local Government.
+- **(4)**
 
 ## History
 
 - Section 10A: inserted, on 1 December 2003, by section 6 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 10A(3): replaced, on 21 March 2019, by section 5 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 10A(4): repealed, on 21 March 2019, by section 5 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).

@@ -159,7 +159,7 @@
 - [Section 78A: Regulations adding further breed or type to Schedule 4](sections/0078a-regulations-adding-further-breed-or-type-to-schedule-4.md)
 - [Section 78B: Procedure for bringing Order in Council made under section 78A into force](sections/0078b-procedure-for-bringing-order-in-council-made-under-section-78a-into-fo.md)
 - [Section 78C: Matters to which Minister must have regard before recommending Order in Council under section 78A](sections/0078c-matters-to-which-minister-must-have-regard-before-recommending-order-i.md)
-- [Section 78D: Regulations authorising organisation to certify dogs as disability assist dogs](sections/0078d-regulations-authorising-organisation-to-certify-dogs-as-disability-ass.md)
+- [Section 78D: Regulations amending Schedule 5](sections/0078d-regulations-amending-schedule-5.md)
 - [Section 79: Consequential amendments](sections/0079-consequential-amendments.md)
 - [Section 80: Repeals](sections/0080-repeals.md)
 
@@ -169,3 +169,4 @@
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Breed and type of dog subject to ban on importation and muzzling](schedules/0004-breed-and-type-of-dog-subject-to-ban-on-importation-and-muzzling.md)
+- [Schedule 5: Organisations authorised to certify dogs as disability assist dogs](schedules/0005-organisations-authorised-to-certify-dogs-as-disability-assist-dogs.md)
