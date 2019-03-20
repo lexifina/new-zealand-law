@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
+Part 5
+
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
