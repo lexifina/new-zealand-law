@@ -20,7 +20,7 @@
 
   - **(b)** a statement of the nature of the unforeseen and urgent need for revenue and the reasons why that need cannot reasonably be met by any other means, having regard to the manner in which the local authority has, in its long-term plan, allocated the costs of the activities or groups of activities to which the need for revenue relates.
 
-- **(5)** The local authority must, within 20 working days after making a resolution, send a copy of it to the Secretary of Local Government.
+- **(5)** A local authority must, within 20 working days after making a resolution, make the resolution publicly available on an Internet site maintained by it or on its behalf to which the public has free access.
 
 ## History
 
@@ -31,3 +31,4 @@
 - Section 23(3)﻿(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 23(4): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 23(4)﻿(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 23(5): replaced, on 21 March 2019, by section 32 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).

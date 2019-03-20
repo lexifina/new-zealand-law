@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
+Part 6
+
 Education Amendment Act 2018 (2018 No 40): section 24
 
 Land Transfer Act 2017 (2017 No 30): section 250
