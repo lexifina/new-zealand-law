@@ -6,28 +6,40 @@
 
 Legal entity name
 
-Trading name or names
+Trading name(s)
 
 Registered address
 
-Location identifier
+Trading area(s)
 
 NZBN
-
-Start date
 
 Kind of entity
 
 Status
+
+Industry classification
+
+Director(s)
+
+Owner(s)
+
+Website
 
 ### Part 2: Public primary business data for unincorporated entities
 
-Location identifier
+Trading area(s)
 
 NZBN
-
-Start date
 
 Kind of entity
 
 Status
+
+Industry classification
+
+Website
+
+## History
+
+- Schedule 3: replaced, on 30 March 2019, by clause 3 of the New Zealand Business Number (Primary Business Data) Order 2018 (LI 2018/273).

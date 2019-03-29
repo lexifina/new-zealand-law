@@ -4,70 +4,56 @@
 
 ### Part 1: Other primary business data for corporate and public entities
 
-Industry classification
+Phone number
 
-GST status
-
-GST effective date
+Email address
 
 Postal address
 
-Physical address
+Address for service
 
-Principal place of activity
+Office address
 
-Director(s)
+Delivery address
 
-Website
+Invoice address
 
-Phone number
+GST number
 
-Email
+Payment bank account number
 
-Other address(es)
-
-Australian Business Number
-
-Australian Company Number
-
-Australian service address
-
-Owner
+Australian Business Number (**ABN**)
 
 ### Part 2: Other primary business data for unincorporated entities
 
 Legal entity name
 
-Industry classification
-
-GST status
-
-GST effective date
-
-Registered address
-
-Postal address
-
-Physical address
-
-Principal place of activity
+Trading name(s)
 
 Director(s)
 
-Website
-
-Trading name(s)
+Owner(s)
 
 Phone number
 
-Email
+Email address
 
-Other address(es)
+Postal address
 
-Australian Business Number
+Address for service
 
-Australian Company Number
+Office address
 
-Australian service address
+Delivery address
 
-Owner
+Invoice address
+
+GST number
+
+Payment bank account number
+
+Australian Business Number (**ABN**)
+
+## History
+
+- Schedule 4: replaced, on 30 March 2019, by clause 3 of the New Zealand Business Number (Primary Business Data) Order 2018 (LI 2018/273).
