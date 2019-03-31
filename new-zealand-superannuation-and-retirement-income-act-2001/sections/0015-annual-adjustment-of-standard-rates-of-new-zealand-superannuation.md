@@ -4,7 +4,7 @@
 
   **CPI** means the consumers price index-all groups published by Statistics New Zealand
 
-  **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code M stated in section 24B of the Tax Administration Act 1994.
+  **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code M stated in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994.
 
 - **(2)** Subject to subsection (3), the rates of New Zealand superannuation stated in paragraphs (a), (b), and (c) of clause 1 and paragraph (b) of clause 2 of Schedule 1 must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December one year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
 
@@ -30,6 +30,7 @@
 
 - Section 15(1) *CPI*: amended (with effect on 20 May 2010), on 28 May 2010, by section 3(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 - Section 15(1) *earner premium*: repealed, on 11 May 2005, by section 63(2) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 15(1) *standard tax*: amended, on 1 April 2019, by section 259 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 15(1) *standard tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 15(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by section 3(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 - Section 15(2A): amended, on 31 May 2016, by section 9 of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).

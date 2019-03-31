@@ -19,12 +19,14 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): clauses 4, 5(2)
+
 Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45):
 Part 1
 
 Social Security Act 2018 (2018 No 32): section 459
 
-Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19): clauses 6, 7(2)
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): section 259
 
 New Zealand Superannuation (Political Commitment) Order 2018
 
