@@ -24,6 +24,8 @@ Part 2
 
 Social Security Act 2018 (2018 No 32): section 459
 
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): section 259
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 District Court Act 2016 (2016 No 49): section 261

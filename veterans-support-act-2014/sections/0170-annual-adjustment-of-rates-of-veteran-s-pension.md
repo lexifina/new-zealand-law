@@ -10,7 +10,7 @@
 
   **earner levy** means the levy payable under section 219(1) of the Accident Compensation Act 2001
 
-  **standard tax** means the amount of tax, calculated on a weekly basis, that would be deductible in accordance with tax code M specified in section 24B of the Tax Administration Act 1994.
+  **standard tax** means the amount of tax, calculated on a weekly basis, that would be deductible in accordance with tax code M specified in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994.
 
 - **(3)** Subject to subsections (5) and (6), the relationship rate, the single living alone rate, and the single sharing accommodation rate must be adjusted upwards to reflect any percentage movement upwards in the CPI between—
 
@@ -40,4 +40,5 @@
 
 ## History
 
+- Section 170(2) *standard tax*: amended, on 1 April 2019, by section 259 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 170(4): amended, on 31 May 2016, by section 12 of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
