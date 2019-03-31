@@ -14,7 +14,9 @@
 
       - **(B)** where the due date is a new due date or, in the case of GST, a later due date for payment of the tax, the day after the original due date for payment of the tax:
 
-    - **(ii)** if the Commissioner refunds or applies tax which should be kept and taken into account in respect of satisfying a taxpayer's tax liability at a due date, the day after the day the Commissioner refunds or applies the tax; and
+    - **(ii)** if the Commissioner refunds or applies tax that should be kept and taken into account in satisfying a taxpayer’s tax liability at a due date, the day after the day on which the Commissioner refunds or applies the tax, unless subparagraph (iib) applies to the taxpayer; and
+
+    - **(iib)** for a qualifying individual, if the Commissioner refunds, amends the amount of a refund, or applies tax that should be kept and taken into account in satisfying the individual’s tax liability at a due date, the day after the due date for payment of the tax; and
 
     - **(iii)** for a provisional taxpayer to whom section 120KE(7) applies, the day after whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date; and
 
@@ -28,7 +30,7 @@
 
     - **(ii)** if a tax return is also to be provided in respect of the tax, the day after the tax return is provided; and
 
-    - **(iii)** for a taxpayer to whom section 80D applies, the date on which the initial income statement is issued; and
+    - **(iii)** for a taxpayer whose assessment for a tax year is made under Part 3, subpart 3B, the date on which their assessment arises under section 22I(2) or (3); and
 
     - **(iv)** for a provisional taxpayer other than one to whom section 120KE(1) or (3) applies, the first day of the income year; and
 
@@ -101,13 +103,15 @@
 ## History
 
 - Section 120C: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 120C(1) *date interest starts* paragraph (a)﻿(ii): replaced, on 1 April 2019, by section 77(1) (and see section 77(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 120C(1) *date interest starts* paragraph (a)﻿(iib): inserted, on 1 April 2019, by section 77(1) (and see section 77(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120C(1) *date interest starts* paragraph (a)﻿(iii): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) *date interest starts* paragraph (b): amended (with effect on 5 February 2017), on 21 February 2017, by section 113(a) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120C(1) *date interest starts* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *date interest starts* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 120C(1) *date interest starts* paragraph (b): amended, on 25 September 2000 (applying on and after 1 April 2000), by section 37(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(i): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120C(1) *date interest starts* paragraph (b)﻿(iii): inserted, on 7 October 1998, by section 31(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 120C(1) *date interest starts* paragraph (b)﻿(iii): replaced, on 1 April 2019, by section 77(2) (and see section 77(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(iv): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(v): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(v)﻿(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

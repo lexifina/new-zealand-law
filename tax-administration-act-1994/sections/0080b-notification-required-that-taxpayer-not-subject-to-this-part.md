@@ -1,18 +1,7 @@
 # Section 80B: Notification required that taxpayer not subject to this Part
 
-- **(1)** A natural person who receives an income statement and who is not subject to this Part in a tax year because the person does not meet the requirements of section 33AA(1), must inform the Commissioner that the person is not (for that tax year) subject to this Part.
-
-- **(2)** The information required must be received by the Commissioner no later than the person's terminal tax date for the tax year to which the income statement relates.
-
-- **(3)**
-
-- **(4)** An income statement to which section 80B(1) refers is to be regarded as not having been issued.
+*[repealed]*
 
 ## History
 
-- Section 80B: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 80B(1): amended, on 1 April 2016, by section 190 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 80B(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 80B(2): replaced, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 102(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 80B(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 80B(3): repealed, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 102(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80B: repealed, on 1 April 2019, by section 45(1) (and see section 45(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -12,7 +12,7 @@
 
 - **(2A)** For the purpose of subsection (2), section 33(2) does not apply.
 
-- **(2B)** A taxpayer to whom section 80F applies who has not furnished an amended income statement for an assessment period may dispute a deemed assessment under section 80H only by furnishing an amended income statement for the assessment period.
+- **(2B)** For a taxpayer who is an individual, when an assessment for a tax year is made as described in section 22I(3), the taxpayer may dispute the assessment only by making an adjustment to their final account for the tax year.
 
 - **(2C)** A taxpayer who has not provided a GST tax return for a GST return period may not dispute the assessment made by the Commissioner other than by providing a GST return for the GST return period.
 
@@ -38,7 +38,7 @@
 - Section 89D(1): amended, on 1 April 2011, by section 153 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 89D(2): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 203(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2A): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 203(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 89D(2B): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 203(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89D(2B): replaced, on 1 April 2019, by section 52 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89D(2C): inserted, on 21 December 2004 (applying for GST return periods that begin on or after 1 April 2005), by section 96(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89D(2D): inserted, on 3 April 2006, by section 233 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89D(2D): amended, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 191(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

@@ -33,7 +33,11 @@
 
   - **(c)** when the taxpayer files their return after the due date, the day after the date on which the return is filed.
 
-- **(3)** Despite subsection (2)﻿(b) and (bb), a taxpayer who has an early balance date must, for tax withheld or deducted on their behalf or a tax credit for expenditure on research and development, choose a day after the end of the tax year in which the amount was withheld or deducted or the tax year corresponding to the accounting year to which the credit relates.
+- **(3)** Despite subsection (2)﻿(b) and (bb),—
+
+  - **(a)** a taxpayer who has an early balance date must, for tax withheld or deducted on their behalf or a tax credit for expenditure on research and development, choose a day after the end of the tax year in which the amount was withheld or deducted or the tax year corresponding to the accounting year to which the credit relates:
+
+  - **(b)** a taxpayer who has excess tax withheld or deducted on their behalf and has filed a tax return for the tax year in which the excess tax arises before the end of that tax year must, for the excess tax, choose the day on or after the date that the return is filed.
 
 ## History
 
@@ -45,4 +49,4 @@
 - Section 173L(2)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 173L(2)﻿(bb): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 691(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173L(2B): inserted (applying for taxable periods ending on or after 1 April 2018), on 29 March 2018, by section 362(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 173L(3): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 691(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 173L(3): replaced, on 1 April 2019, by section 102 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

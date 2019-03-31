@@ -79,15 +79,13 @@
 
   - **(g)** section 22B:
 
-  - **(h)** section 24:
+  - **(h)** section 26:
 
-  - **(i)** section 26:
+  - **(i)** section 32:
 
-  - **(j)** section 32:
+  - **(j)** section 87:
 
-  - **(k)** section 87:
-
-  - **(l)** section 152.
+  - **(k)** section 152.
 
 - **(2)** The Commissioner may also make a binding ruling on how the Commissioner will exercise his or her discretion under a provision specified in subsection (1).
 
@@ -129,6 +127,5 @@
 - Section 91C(1)﻿(f)﻿(i): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by section 230(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)﻿(f)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 76(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91C(1B): inserted, on 18 March 2019, by section 54(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 91C(1B)﻿(b): replaced, on 18 March 2019, by section 54(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91C(1B): replaced, on 1 April 2019, by section 54(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(4): inserted, on 19 December 2007 (applying for 2008–09 income year and later income years), by section 230(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

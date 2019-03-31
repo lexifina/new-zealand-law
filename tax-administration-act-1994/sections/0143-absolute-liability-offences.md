@@ -42,7 +42,7 @@
 
   - **(c)** on every other occasion the person is convicted of the same type of offence, to a fine not exceeding $12,000.
 
-- **(4)** In this section and in sections 143A and 143B, **tax return** includes an income statement.
+- **(4)** In this section and in sections 143A and 143B, **tax return** includes an individual’s final account under Part 3, subpart 3B.
 
 ## History
 
@@ -58,3 +58,4 @@
 - Section 143(2B): inserted, on 1 July 2014, by section 174(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(2C): inserted, on 1 July 2017, by section 18 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143(4): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 36(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 143(4): amended, on 1 April 2019, by section 99(1) (and see section 99(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

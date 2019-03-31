@@ -16,7 +16,7 @@
 
   - **(c)** a provision referring to a tax position taken in a tax return refers to a tax position taken explicitly or implicitly in the tax return:
 
-  - **(ca)** a provision referring to a tax position taken in an income statement refers to a tax position taken explicitly or implicitly in the income statement, whether or not the tax position was included by the Commissioner in the income statement:
+  - **(ca)** a provision referring to a tax position taken under Part 3, subpart 3B refers to a tax position taken explicitly or implicitly in an individual’s final account for a tax year, whether or not the tax position arises from information included by the Commissioner in the individual’s pre-populated account:
 
   - **(d)** a provision referring to a taxpayer's obligation to pay an amount of tax refers to the taxpayer's obligation to pay tax to the Commissioner:
 
@@ -80,7 +80,7 @@
 
 - Section 4A: inserted, on 26 July 1996, by section 4 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 4A(1)﻿(b)﻿(ii): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 4A(1)﻿(ca): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 4(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 4A(1)﻿(ca): replaced, on 1 April 2019, by section 6(1) (and see section 6(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4A(2)﻿(a): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 597(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4A(2)﻿(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 4A(2)﻿(bb): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

@@ -1,7 +1,7 @@
 # Section 36E: Election available to other employers
 
-An employer that is not required to furnish an employer monthly schedule electronically may elect to furnish that schedule in an electronic format prescribed by the Commissioner.
+*[repealed]*
 
 ## History
 
-- Section 36E: inserted, on 7 October 1998 (applying to employer monthly schedules, forms, and returns furnished on and after 1 April 1999), by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 36E: repealed, on 1 April 2019, by section 309 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

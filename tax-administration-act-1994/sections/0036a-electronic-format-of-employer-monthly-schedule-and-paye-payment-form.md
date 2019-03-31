@@ -1,27 +1,7 @@
 # Section 36A: Electronic format of employer monthly schedule and PAYE payment form
 
-- **(1)** The Commissioner must prescribe 1 or more electronic formats in which an employer monthly schedule must be furnished by an employer or a PAYE intermediary that is required to furnish that schedule in an electronic format.
-
-- **(2)** The Commissioner may prescribe 1 or more electronic formats in which a PAYE payment form must be furnished by an employer or a PAYE intermediary that has elected to furnish that payment form in electronic format.
-
-- **(2B)** An employer or PAYE intermediary to whom section RD 22(1) of the Income Tax Act 2007 applies must provide their employer monthly schedules and PAYE income payment forms to the Commissioner by electronic means and in the required format.
-  But the requirement to file electronically does not apply if the employer—
-
-  - **(a)** is not a new employer and has gross amounts of tax for PAYE income payments and employer's superannuation contributions payable for the preceding tax year of less than $100,000:
-
-  - **(b)** is a new employer but only in relation to the months in the income year for which the total amounts of tax for PAYE income payments and employer's superannuation contributions remain under the $100,000 threshold:
-
-  - **(c)** is authorised under section 36B to provide the schedule and form in a format other than an electronic format.
-
-- **(3)** A format prescribed under subsection (1) or (2) may relate to an employer, a class of employers, a PAYE intermediary, or a class of PAYE intermediaries and is subject to the conditions specified by the Commissioner, whether generally or in a particular case.
+*[repealed]*
 
 ## History
 
-- Section 36A: inserted, on 7 October 1998 (applying to employer monthly schedules, forms, and returns furnished on or after 1 April 1999), by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 36A heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 36A(1): amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 91(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 36A(2): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 620(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 36A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 36A(2): amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 91(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 36A(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 620(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 36A(3): amended, on 26 March 2003 (applying for pay periods beginning on or after 1 April 2004), by section 91(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 36A: repealed, on 1 April 2019, by section 303 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

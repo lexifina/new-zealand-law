@@ -12,7 +12,7 @@
 
   - **(bc)** a civil penalty imposed under section 215 of the KiwiSaver Act 2006; and
 
-  - **(bd)** a penalty for not paying employer monthly schedule amount imposed by section 141ED; and
+  - **(bd)** an employers’ withholding payment penalty imposed by section 141ED; and
 
   - **(c)** interest under Part 7—
 
@@ -30,4 +30,5 @@
 - Section 183D(1)﻿(bc): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 183D(1)﻿(bc): amended, on 1 April 2009, by section 25 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 183D(1)﻿(bd): inserted, on 1 April 2008, by section 265 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 183D(1)﻿(bd): amended, on 1 April 2019, by section 365 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 183D(2): replaced, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).

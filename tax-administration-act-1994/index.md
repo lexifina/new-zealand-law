@@ -61,9 +61,9 @@
 ### Part 3: Information, record-keeping, and returns
 
 
-#### Subpart 3A: Collection, use, and disclosure of revenue information
+#### Subpart 3A: Commissioner’s powers to obtain information
 
-> Subpart 3A heading: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+> Subpart 3A heading: replaced, on 1 April 2019, by section 269 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 > Heading: repealed, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
@@ -134,26 +134,6 @@
 
 > Subpart 3AB heading: inserted, on 18 March 2019, by section 11 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-> Heading: repealed, on 29 March 2018, by section 277 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-
-> Heading: inserted (with effect on 6 January 2010), on 6 October 2009, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-
-> Heading: repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-
-> Heading: repealed, on 1 April 2017, by section 318 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-
 - [Section 20: Privilege for confidential communications between legal practitioners and their clients](sections/0020-privilege-for-confidential-communications-between-legal-practitioners.md)
 - [Section 20B: No requirement to disclose tax advice document](sections/0020b-no-requirement-to-disclose-tax-advice-document.md)
 - [Section 20C: Treatment of document](sections/0020c-treatment-of-document.md)
@@ -164,54 +144,116 @@
 - [Section 21: Information requisitions in relation to offshore payments](sections/0021-information-requisitions-in-relation-to-offshore-payments.md) *(repealed)*
 - [Section 21BA: Information required to be provided by large multinational group](sections/0021ba-information-required-to-be-provided-by-large-multinational-group.md) *(repealed)*
 
+#### Subpart 3AC: Taxpayers’ obligations to keep records
+
+> Subpart 3AC heading: inserted, on 1 April 2019 (replaced 18 March 2019 (with effect from 1 April 2019), by section 12 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5)), by section 270 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Heading: repealed, on 1 April 2019, by section 270 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+
 *Taxpayer's obligations to keep records*
 
 - [Section 21B: Preparing financial statements](sections/0021b-preparing-financial-statements.md)
 - [Section 21C: Preparing financial statements: Orders in Council](sections/0021c-preparing-financial-statements-orders-in-council.md)
 - [Section 22: Keeping of business and other records](sections/0022-keeping-of-business-and-other-records.md)
+- [Section 22AA: Records to be kept by employers and PAYE intermediaries](sections/0022aa-records-to-be-kept-by-employers-and-paye-intermediaries.md)
+- [Section 22AAC: Keeping of returns where information transmitted electronically](sections/0022aac-keeping-of-returns-where-information-transmitted-electronically.md)
 - [Section 22A: Records required under subpart EW of Income Tax Act 2007](sections/0022a-records-required-under-subpart-ew-of-income-tax-act-2007.md)
 - [Section 22B: Further records required](sections/0022b-further-records-required.md)
-- [Section 23: Keeping of returns where information transmitted electronically](sections/0023-keeping-of-returns-where-information-transmitted-electronically.md)
+
+#### Subpart 3B: Reporting of income information by individuals
+
+> Subpart 3B: inserted, on 1 April 2019, by section 16(1) (and see section 16(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+- [Section 22C: Outline of subpart](sections/0022c-outline-of-subpart.md)
+- [Section 22D: Key terms](sections/0022d-key-terms.md)
+- [Section 22E: Information included in pre-populated accounts](sections/0022e-information-included-in-pre-populated-accounts.md)
+- [Section 22F: Information requirements](sections/0022f-information-requirements.md)
+- [Section 22G: Amending accounts for incorrect or missing information](sections/0022g-amending-accounts-for-incorrect-or-missing-information.md)
+- [Section 22H: Finalising accounts](sections/0022h-finalising-accounts.md)
+- [Section 22I: Returns and assessments](sections/0022i-returns-and-assessments.md)
+- [Section 22J: Commissioner’s power in relation to certain amounts of tax payable](sections/0022j-commissioners-power-in-relation-to-certain-amounts-of-tax-payable.md)
+- [Section 22K: No obligation to provide information: de minimis and certain other amounts](sections/0022k-no-obligation-to-provide-information-de-minimis-and-certain-other-amou.md)
+- [Section 22L: Information particulars](sections/0022l-information-particulars.md)
+- [Section 22M: Setting electronic and non-electronic requirements](sections/0022m-setting-electronic-and-non-electronic-requirements.md)
+
+#### Subpart 3C: Employment income information
+
+> Subpart 3C: inserted, on 1 April 2019, by section 275 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Heading: repealed, on 1 April 2019, by section 276 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Heading: repealed, on 29 March 2018, by section 277 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+- [Section 23B: Employment income information: outline of provisions](sections/0023b-employment-income-information-outline-of-provisions.md)
+- [Section 23C: Meaning of employment income information](sections/0023c-meaning-of-employment-income-information.md)
+- [Section 23D: Employers’ groups for delivery of information](sections/0023d-employers-groups-for-delivery-of-information.md)
+- [Section 23E: Online group of employers](sections/0023e-online-group-of-employers.md)
+- [Section 23F: Non-electronic group of employers](sections/0023f-non-electronic-group-of-employers.md)
+- [Section 23G: Exemption for certain employers in online group](sections/0023g-exemption-for-certain-employers-in-online-group.md)
+- [Section 23H: New group of employers](sections/0023h-new-group-of-employers.md)
+- [Section 23I: Employment income information requirements for employees](sections/0023i-employment-income-information-requirements-for-employees.md)
+- [Section 23J: Delivery of employment income information for certain special payments](sections/0023j-delivery-of-employment-income-information-for-certain-special-payments.md)
+- [Section 23K: Employment income information requirements relating to employee share schemes](sections/0023k-employment-income-information-requirements-relating-to-employee-share.md)
+- [Section 23L: Employment income information for new and departing employees](sections/0023l-employment-income-information-for-new-and-departing-employees.md)
+- [Section 23M: Employment income information when employment ended](sections/0023m-employment-income-information-when-employment-ended.md)
+- [Section 23N: Correction of errors](sections/0023n-correction-of-errors.md)
+- [Section 23O: Setting electronic and non-electronic filing requirements](sections/0023o-setting-electronic-and-non-electronic-filing-requirements.md)
+- [Section 23P: Employment income information: payroll software](sections/0023p-employment-income-information-payroll-software.md)
+- [Section 23Q: Employment income information: variation of requirements](sections/0023q-employment-income-information-variation-of-requirements.md)
 
 *Other obligations to keep and provide records*
 
-- [Section 24: Records to be kept by employer or PAYE intermediary](sections/0024-records-to-be-kept-by-employer-or-paye-intermediary.md)
+- [Section 24: Records to be kept by employer or PAYE intermediary](sections/0024-records-to-be-kept-by-employer-or-paye-intermediary.md) *(repealed)*
 
 *Offshore persons’ bank accounts and tax file numbers*
 
 - [Section 24BA: Offshore persons’ bank accounts and tax file numbers](sections/0024ba-offshore-persons-bank-accounts-and-tax-file-numbers.md) *(repealed)*
 
+#### Subpart 3D: Tax codes and tax rates for certain payments
+
+> Subpart 3D heading: inserted, on 1 April 2019, by section 279 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Heading: repealed, on 1 April 2019, by section 279 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Heading: repealed, on 1 April 2019, by section 280 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+
 *PAYE tax codes*
 
 - [Section 24B: PAYE tax codes](sections/0024b-paye-tax-codes.md)
-- [Section 24C: Tax code for payment that includes income-tested benefits](sections/0024c-tax-code-for-payment-that-includes-income-tested-benefits.md)
+- [Section 24C: Notified tax codes](sections/0024c-notified-tax-codes.md)
+- [Section 24D: Tax codes provided by Commissioner](sections/0024d-tax-codes-provided-by-commissioner.md)
 - [Section 24D: Tax code for parental leave payment](sections/0024d-tax-code-for-parental-leave-payment.md) *(repealed)*
-- [Section 24E: Tax code for employment as private domestic worker](sections/0024e-tax-code-for-employment-as-private-domestic-worker.md)
-- [Section 24F: Special tax codes](sections/0024f-special-tax-codes.md)
-- [Section 24G: Use of incorrect tax codes or tax rates](sections/0024g-use-of-incorrect-tax-codes-or-tax-rates.md)
-- [Section 24H: When entitlement to use tax code ends](sections/0024h-when-entitlement-to-use-tax-code-ends.md)
-- [Section 24I: PAYE tax code notification and certificate](sections/0024i-paye-tax-code-notification-and-certificate.md)
-- [Section 24IB: Special tax code notification](sections/0024ib-special-tax-code-notification.md)
+- [Section 24DB: Use of unsuitable tax codes](sections/0024db-use-of-unsuitable-tax-codes.md)
+- [Section 24E: Non-notified tax codes](sections/0024e-non-notified-tax-codes.md)
+- [Section 24F: Rates of tax for schedular payments: standard, payee, and set rates](sections/0024f-rates-of-tax-for-schedular-payments-standard-payee-and-set-rates.md)
+- [Section 24G: Special tax rates for schedular payments](sections/0024g-special-tax-rates-for-schedular-payments.md)
+- [Section 24H: Exempt schedular payments](sections/0024h-exempt-schedular-payments.md)
+- [Section 24I: Notification requirements](sections/0024i-notification-requirements.md)
+- [Section 24IB: Variation of requirements](sections/0024ib-variation-of-requirements.md)
 
 *PAYE certificates, notification, and applications*
 
-- [Section 24J: Proof of payment](sections/0024j-proof-of-payment.md)
-- [Section 24K: Certain information required in returns](sections/0024k-certain-information-required-in-returns.md)
-- [Section 24L: Schedular notification](sections/0024l-schedular-notification.md)
-- [Section 24LB: Schedular tax rate elected by payee](sections/0024lb-schedular-tax-rate-elected-by-payee.md)
-- [Section 24LC: Schedular tax rate prescribed by Commissioner](sections/0024lc-schedular-tax-rate-prescribed-by-commissioner.md)
-- [Section 24M: Exemption certificates for schedular payments](sections/0024m-exemption-certificates-for-schedular-payments.md)
-- [Section 24N: Special tax rate certificates for schedular payments](sections/0024n-special-tax-rate-certificates-for-schedular-payments.md)
+- [Section 24J: Proof of payment](sections/0024j-proof-of-payment.md) *(repealed)*
+- [Section 24L: Schedular notification](sections/0024l-schedular-notification.md) *(repealed)*
+- [Section 24LB: Schedular tax rate elected by payee](sections/0024lb-schedular-tax-rate-elected-by-payee.md) *(repealed)*
+- [Section 24LC: Schedular tax rate prescribed by Commissioner](sections/0024lc-schedular-tax-rate-prescribed-by-commissioner.md) *(repealed)*
+- [Section 24M: Exemption certificates for schedular payments](sections/0024m-exemption-certificates-for-schedular-payments.md) *(repealed)*
+- [Section 24N: Special tax rate certificates for schedular payments](sections/0024n-special-tax-rate-certificates-for-schedular-payments.md) *(repealed)*
 - [Section 24O: Certain information required from agricultural, horticultural, or viticultural employers](sections/0024o-certain-information-required-from-agricultural-horticultural-or-viticu.md) *(repealed)*
-- [Section 24P: Variation of requirements](sections/0024p-variation-of-requirements.md)
+- [Section 24P: Variation of requirements](sections/0024p-variation-of-requirements.md) *(repealed)*
 
-*Payroll donations*
+#### Subpart 3E: RWT rates, certificates, and records
 
-- [Section 24Q: Transfer of payroll donations by employers](sections/0024q-transfer-of-payroll-donations-by-employers.md)
+> Subpart 3E heading: inserted, on 1 April 2019, by section 284 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Heading: repealed, on 1 April 2019, by section 284 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
 
 *RWT rates, certificates, and records*
 
-- [Section 25A: Use of inconsistent RWT rates](sections/0025a-use-of-inconsistent-rwt-rates.md)
+- [Section 25A: Use of unsuitable RWT rates](sections/0025a-use-of-unsuitable-rwt-rates.md)
 - [Section 25: RWT withholding certificates](sections/0025-rwt-withholding-certificates.md)
 - [Section 26: Records to be kept for RWT purposes](sections/0026-records-to-be-kept-for-rwt-purposes.md)
 - [Section 27: Provision of tax file numbers](sections/0027-provision-of-tax-file-numbers.md)
@@ -219,6 +261,17 @@
 - [Section 28B: Notification of investors’ tax file numbers](sections/0028b-notification-of-investors-tax-file-numbers.md)
 - [Section 28C: Person advising retirement savings scheme of retirement scheme prescribed rate](sections/0028c-person-advising-retirement-savings-scheme-of-retirement-scheme-prescri.md)
 - [Section 28D: Information required from notified foreign investors](sections/0028d-information-required-from-notified-foreign-investors.md)
+
+#### Subpart 3F: Statements, notices, and certificates
+
+> Subpart 3F heading: inserted, on 1 April 2019, by section 291 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 - [Section 29: Shareholder dividend statement to be provided by company](sections/0029-shareholder-dividend-statement-to-be-provided-by-company.md)
 - [Section 30: Statement to shareholder when FDP credit attached to dividend](sections/0030-statement-to-shareholder-when-fdp-credit-attached-to-dividend.md) *(repealed)*
 - [Section 30A: Statement to shareholder when CTR credit attached to dividend](sections/0030a-statement-to-shareholder-when-ctr-credit-attached-to-dividend.md) *(repealed)*
@@ -254,35 +307,55 @@
 
 - [Section 32N: Information requirements when payments for foreign dividends reduced](sections/0032n-information-requirements-when-payments-for-foreign-dividends-reduced.md) *(repealed)*
 
+#### Subpart 3G: Returns
+
+> Subpart 3G heading: inserted, on 1 April 2019, by section 300 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Heading: repealed, on 1 April 2019, by section 300 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Heading: inserted, on 1 April 2019, by section 309 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+
+> Heading: inserted, on 1 April 2019, by section 30 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+> Heading: repealed, on 1 April 2017, by section 318 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+
 *Returns, etc*
 
 - [Section 33: Returns of income](sections/0033-returns-of-income.md)
-- [Section 33AA: Exceptions to requirement for return of income](sections/0033aa-exceptions-to-requirement-for-return-of-income.md)
+- [Section 33AA: Exceptions to requirement for return of income](sections/0033aa-exceptions-to-requirement-for-return-of-income.md) *(repealed)*
 - [Section 33A: Annual returns of income not required](sections/0033a-annual-returns-of-income-not-required.md) *(repealed)*
 - [Section 33B: Return not required for certain scheduler gross income](sections/0033b-return-not-required-for-certain-scheduler-gross-income.md) *(repealed)*
-- [Section 33C: Return not required for certain providers of personal services](sections/0033c-return-not-required-for-certain-providers-of-personal-services.md)
-- [Section 33D: Return not required for non-resident seasonal worker](sections/0033d-return-not-required-for-non-resident-seasonal-worker.md)
+- [Section 33C: Return not required for certain providers of personal services](sections/0033c-return-not-required-for-certain-providers-of-personal-services.md) *(repealed)*
+- [Section 33D: Return not required for non-resident seasonal worker](sections/0033d-return-not-required-for-non-resident-seasonal-worker.md) *(repealed)*
+- [Section 33E: Research and development tax credits: supplementary return](sections/0033e-research-and-development-tax-credits-supplementary-return.md)
 - [Section 34: Presumption as to authority of person making return](sections/0034-presumption-as-to-authority-of-person-making-return.md)
 - [Section 34B: Commissioner to list tax agents](sections/0034b-commissioner-to-list-tax-agents.md) *(repealed)*
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
 - [Section 36: Commissioner may approve furnishing of return information by electronic means](sections/0036-commissioner-may-approve-furnishing-of-return-information-by-electroni.md)
-- [Section 36A: Electronic format of employer monthly schedule and PAYE payment form](sections/0036a-electronic-format-of-employer-monthly-schedule-and-paye-payment-form.md)
+- [Section 36A: Electronic format of employer monthly schedule and PAYE payment form](sections/0036a-electronic-format-of-employer-monthly-schedule-and-paye-payment-form.md) *(repealed)*
 - [Section 36AB: Electronic return requirements for multi-rate PIEs](sections/0036ab-electronic-return-requirements-for-multi-rate-pies.md)
-- [Section 36B: Other formats of employer monthly schedule](sections/0036b-other-formats-of-employer-monthly-schedule.md)
+- [Section 36B: Other formats of employer monthly schedule](sections/0036b-other-formats-of-employer-monthly-schedule.md) *(repealed)*
 - [Section 36BB: Electronic format for details required for tax pooling intermediaries](sections/0036bb-electronic-format-for-details-required-for-tax-pooling-intermediaries.md)
 - [Section 36BC: Electronic format for details required under subpart EK of Income Tax Act 2007](sections/0036bc-electronic-format-for-details-required-under-subpart-ek-of-income-tax.md)
 - [Section 36BD: Electronic filing requirements for registered persons](sections/0036bd-electronic-filing-requirements-for-registered-persons.md)
+- [Section 36BE: Research and development tax credits: electronic formats](sections/0036be-research-and-development-tax-credits-electronic-formats.md)
 - [Section 36C: Particulars furnished in electronic format](sections/0036c-particulars-furnished-in-electronic-format.md)
-- [Section 36CA: Electronic filing exemption for new businesses](sections/0036ca-electronic-filing-exemption-for-new-businesses.md)
-- [Section 36D: Non-electronic filing of employer monthly schedule](sections/0036d-non-electronic-filing-of-employer-monthly-schedule.md)
-- [Section 36E: Election available to other employers](sections/0036e-election-available-to-other-employers.md)
+- [Section 36CA: Electronic filing exemption for new businesses](sections/0036ca-electronic-filing-exemption-for-new-businesses.md) *(repealed)*
+- [Section 36D: Non-electronic filing of employer monthly schedule](sections/0036d-non-electronic-filing-of-employer-monthly-schedule.md) *(repealed)*
+- [Section 36E: Election available to other employers](sections/0036e-election-available-to-other-employers.md) *(repealed)*
+
+*Returns and return dates*
+
 - [Section 37: Dates by which annual returns to be furnished](sections/0037-dates-by-which-annual-returns-to-be-furnished.md)
 - [Section 38: Returns to annual balance date](sections/0038-returns-to-annual-balance-date.md)
 - [Section 39: Consequential adjustments on change in balance date](sections/0039-consequential-adjustments-on-change-in-balance-date.md)
 - [Section 39B: Changes in return dates: taxpayers with provisional tax and GST liabilities](sections/0039b-changes-in-return-dates-taxpayers-with-provisional-tax-and-gst-liabili.md)
 - [Section 40: General requirements for returns](sections/0040-general-requirements-for-returns.md)
 - [Section 41: Annual returns by persons who receive credit under family scheme](sections/0041-annual-returns-by-persons-who-receive-credit-under-family-scheme.md)
-- [Section 41A: Returns by persons with tax credits for charitable or other public benefit gifts](sections/0041a-returns-by-persons-with-tax-credits-for-charitable-or-other-public-ben.md)
+- [Section 41A: Returns in relation to charitable or other public benefit gifts](sections/0041a-returns-in-relation-to-charitable-or-other-public-benefit-gifts.md)
 - [Section 41B: Return by person applying for tax credit on redundancy payment](sections/0041b-return-by-person-applying-for-tax-credit-on-redundancy-payment.md)
 - [Section 42: Returns by joint venturers, partners, and partnerships](sections/0042-returns-by-joint-venturers-partners-and-partnerships.md)
 - [Section 42B: Returns by look-through companies and owners of interests](sections/0042b-returns-by-look-through-companies-and-owners-of-interests.md)
@@ -298,7 +371,7 @@
 - [Section 45: AIM method information: taxpayers](sections/0045-aim-method-information-taxpayers.md)
 - [Section 45B: AIM method information: approved AIM providers](sections/0045b-aim-method-information-approved-aim-providers.md)
 - [Section 45: New Zealand superannuitant to estimate other income](sections/0045-new-zealand-superannuitant-to-estimate-other-income.md) *(repealed)*
-- [Section 46: Employers to make returns as to employees](sections/0046-employers-to-make-returns-as-to-employees.md)
+- [Section 46: Employers to make returns as to employees](sections/0046-employers-to-make-returns-as-to-employees.md) *(repealed)*
 - [Section 46A: Accident Rehabilitation and Compensation Insurance Corporation to provide information as to recipients of weekly compensation](sections/0046a-accident-rehabilitation-and-compensation-insurance-corporation-to-prov.md)
 
 *Fringe benefits*
@@ -309,7 +382,7 @@
 - [Section 46E: FBT returns: information for calculations](sections/0046e-fbt-returns-information-for-calculations.md)
 - [Section 47: ESCT statements provided by employers and others](sections/0047-esct-statements-provided-by-employers-and-others.md)
 - [Section 47B: RSCT statements provided by retirement scheme contributor or retirement savings scheme](sections/0047b-rsct-statements-provided-by-retirement-scheme-contributor-or-retiremen.md)
-- [Section 48: Special arrangements for supply of information by employer or PAYE intermediary to Commissioner](sections/0048-special-arrangements-for-supply-of-information-by-employer-or-paye-int.md)
+- [Section 48: Special arrangements for supply of information by employer or PAYE intermediary to Commissioner](sections/0048-special-arrangements-for-supply-of-information-by-employer-or-paye-int.md) *(repealed)*
 - [Section 48B: Reconciliation statement for retirement scheme contribution withholding tax](sections/0048b-reconciliation-statement-for-retirement-scheme-contribution-withholdin.md)
 - [Section 49: NRWT withholding certificates and annual reconciliations](sections/0049-nrwt-withholding-certificates-and-annual-reconciliations.md)
 - [Section 50: Statement of payment of RWT](sections/0050-statement-of-payment-of-rwt.md)
@@ -324,6 +397,7 @@
 - [Section 55: Consequence of inability to provide tax file numbers](sections/0055-consequence-of-inability-to-provide-tax-file-numbers.md)
 - [Section 55B: Information relating to offshore persons and tax file numbers](sections/0055b-information-relating-to-offshore-persons-and-tax-file-numbers.md)
 - [Section 56: Returns of special accounts](sections/0056-returns-of-special-accounts.md) *(repealed)*
+- [Section 56B: Certain information required in returns](sections/0056b-certain-information-required-in-returns.md)
 - [Section 57: Maori authority to make returns of income](sections/0057-maori-authority-to-make-returns-of-income.md)
 - [Section 57B: Return requirements for multi-rate PIEs](sections/0057b-return-requirements-for-multi-rate-pies.md)
 - [Section 58: Returns of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0058-returns-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
@@ -346,6 +420,13 @@
 - [Section 68A: Statement when CTR credit attached to dividend](sections/0068a-statement-when-ctr-credit-attached-to-dividend.md) *(repealed)*
 - [Section 68B: Distribution statement required when Maori authority makes distribution](sections/0068b-distribution-statement-required-when-maori-authority-makes-distributio.md)
 - [Section 68C: Tax credit relating to KiwiSaver and complying superannuation fund members: member credit form](sections/0068c-tax-credit-relating-to-kiwisaver-and-complying-superannuation-fund-mem.md)
+
+*Research and development*
+
+- [Section 68CB: Research and development tax credits: general approval 2019–20 income year pilot](sections/0068cb-research-and-development-tax-credits-general-approval-201920-income-ye.md)
+- [Section 68CC: Research and development tax credits: greater than $2 million approval 2019–20 income year pilot](sections/0068cc-research-and-development-tax-credits-greater-than-2-million-approval-2.md)
+- [Section 68CD: Research and development tax credits: approved research and development cap](sections/0068cd-research-and-development-tax-credits-approved-research-and-development.md)
+- [Section 68CE: Research and development tax credits: publication of details](sections/0068ce-research-and-development-tax-credits-publication-of-details.md)
 - [Section 68D: Statements in relation to research and development tax credits: single persons](sections/0068d-statements-in-relation-to-research-and-development-tax-credits-single.md) *(repealed)*
 - [Section 68E: Statements in relation to research and development tax credits: internal software development groups](sections/0068e-statements-in-relation-to-research-and-development-tax-credits-interna.md) *(repealed)*
 - [Section 68F: Requirements for statements in relation to research and development tax credits](sections/0068f-requirements-for-statements-in-relation-to-research-and-development-ta.md) *(repealed)*
@@ -377,17 +458,17 @@
 
 ### Part 3A: Income statements
 
-> Part 3A: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+> Part 3A: repealed, on 1 April 2019, by section 45(1) (and see section 45(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-- [Section 80A: Application](sections/0080a-application.md)
-- [Section 80B: Notification required that taxpayer not subject to this Part](sections/0080b-notification-required-that-taxpayer-not-subject-to-this-part.md)
-- [Section 80C: Requests for income statements](sections/0080c-requests-for-income-statements.md)
-- [Section 80D: Commissioner must issue income statement](sections/0080d-commissioner-must-issue-income-statement.md)
-- [Section 80E: Particulars to be included in income statement](sections/0080e-particulars-to-be-included-in-income-statement.md)
-- [Section 80F: Taxpayer obligations and assessment on receipt of income statement](sections/0080f-taxpayer-obligations-and-assessment-on-receipt-of-income-statement.md)
-- [Section 80G: Income statement deemed return](sections/0080g-income-statement-deemed-return.md)
-- [Section 80H: Income statement deemed assessment](sections/0080h-income-statement-deemed-assessment.md)
-- [Section 80I: Deemed matters](sections/0080i-deemed-matters.md)
+- [Section 80A: Application](sections/0080a-application.md) *(repealed)*
+- [Section 80B: Notification required that taxpayer not subject to this Part](sections/0080b-notification-required-that-taxpayer-not-subject-to-this-part.md) *(repealed)*
+- [Section 80C: Requests for income statements](sections/0080c-requests-for-income-statements.md) *(repealed)*
+- [Section 80D: Commissioner must issue income statement](sections/0080d-commissioner-must-issue-income-statement.md) *(repealed)*
+- [Section 80E: Particulars to be included in income statement](sections/0080e-particulars-to-be-included-in-income-statement.md) *(repealed)*
+- [Section 80F: Taxpayer obligations and assessment on receipt of income statement](sections/0080f-taxpayer-obligations-and-assessment-on-receipt-of-income-statement.md) *(repealed)*
+- [Section 80G: Income statement deemed return](sections/0080g-income-statement-deemed-return.md) *(repealed)*
+- [Section 80H: Income statement deemed assessment](sections/0080h-income-statement-deemed-assessment.md) *(repealed)*
+- [Section 80I: Deemed matters](sections/0080i-deemed-matters.md) *(repealed)*
 
 ### Part 3B: Credits of tax
 
@@ -723,7 +804,8 @@
 - [Section 113A: Correction of certain errors in subsequent returns](sections/0113a-correction-of-certain-errors-in-subsequent-returns.md)
 - [Section 113B: Amended assessments if dividend recovered or repaid](sections/0113b-amended-assessments-if-dividend-recovered-or-repaid.md)
 - [Section 113C: Amended assessments for attributed repatriation dividends](sections/0113c-amended-assessments-for-attributed-repatriation-dividends.md) *(repealed)*
-- [Section 113D: Amended assessments for research and development tax credits](sections/0113d-amended-assessments-for-research-and-development-tax-credits.md)
+- [Section 113D: Amended assessments for research and development tax credits](sections/0113d-amended-assessments-for-research-and-development-tax-credits.md) *(repealed)*
+- [Section 113E: Amended assessments: research and development tax credits](sections/0113e-amended-assessments-research-and-development-tax-credits.md)
 - [Section 114: Validity of assessments](sections/0114-validity-of-assessments.md)
 - [Section 115: Determination of claims for foreign tax credits](sections/0115-determination-of-claims-for-foreign-tax-credits.md) *(repealed)*
 - [Section 116: Notice of foreign tax credit determination to taxpayer](sections/0116-notice-of-foreign-tax-credit-determination-to-taxpayer.md) *(repealed)*
@@ -785,6 +867,7 @@
 - [Section 120V: Interest on overpaid RWT](sections/0120v-interest-on-overpaid-rwt.md)
 - [Section 120VB: Interest on overpaid AIM method provisional tax](sections/0120vb-interest-on-overpaid-aim-method-provisional-tax.md)
 - [Section 120VC: Interest on some provisional tax](sections/0120vc-interest-on-some-provisional-tax.md)
+- [Section 120VD: Interest on tax credits for charitable or other public benefit gifts](sections/0120vd-interest-on-tax-credits-for-charitable-or-other-public-benefit-gifts.md)
 - [Section 120W: Commissioner's official opinions](sections/0120w-commissioner-s-official-opinions.md)
 - [Section 120X: Petroleum miners’ tax losses](sections/0120x-petroleum-miners-tax-losses.md) *(repealed)*
 - [Section 121: Interest to be charged where residual income tax exceeds provisional tax](sections/0121-interest-to-be-charged-where-residual-income-tax-exceeds-provisional-t.md) *(repealed)*
@@ -808,6 +891,12 @@
 
 > Heading: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Heading: repealed, on 1 April 2019, by section 24(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted, on 1 April 2019, by section 24(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted, on 1 April 2019, by section 25 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
 - [Section 124B: What this Part does](sections/0124b-what-this-part-does.md)
 
 *Tax agents, representatives, and nominated persons*
@@ -829,7 +918,7 @@
 - [Section 124N: Procedure for revocation of listing](sections/0124n-procedure-for-revocation-of-listing.md)
 - [Section 124O: Employers’ arrangements with PAYE intermediaries](sections/0124o-employers-arrangements-with-paye-intermediaries.md)
 - [Section 124P: Privacy requirements](sections/0124p-privacy-requirements.md)
-- [Section 124Q: Amended monthly schedules](sections/0124q-amended-monthly-schedules.md)
+- [Section 124Q: Amended employment income information](sections/0124q-amended-employment-income-information.md)
 - [Section 124R: Subsidy claim forms](sections/0124r-subsidy-claim-forms.md)
 
 *Tax pooling intermediaries*
@@ -854,10 +943,21 @@
 
 - [Section 124ZF: RWT proxies](sections/0124zf-rwt-proxies.md)
 
+*Payroll donations*
+
+
+*Payroll donations*
+
+- [Section 124ZG: Transfer of payroll donations by employers](sections/0124zg-transfer-of-payroll-donations-by-employers.md)
+
+*Research and development*
+
+- [Section 124ZH: Approved research providers](sections/0124zh-approved-research-providers.md)
+
 ### Part 8: Objections
 
-- [Section 125: Certain rights of objection not conferred](sections/0125-certain-rights-of-objection-not-conferred.md)
 - [Section 125A: Application of Part 8](sections/0125a-application-of-part-8.md)
+- [Section 125: Certain rights of objection not conferred](sections/0125-certain-rights-of-objection-not-conferred.md)
 - [Section 126: Procedure for objections to assessments](sections/0126-procedure-for-objections-to-assessments.md)
 - [Section 127: Commissioner to consider objections and may amend assessment](sections/0127-commissioner-to-consider-objections-and-may-amend-assessment.md)
 - [Section 128: Payment of disputed tax where competent objection lodged](sections/0128-payment-of-disputed-tax-where-competent-objection-lodged.md)
@@ -942,7 +1042,7 @@
 - [Section 141EA: Shortfall penalty and provisional tax](sections/0141ea-shortfall-penalty-and-provisional-tax.md)
 - [Section 141EB: Promoter penalties](sections/0141eb-promoter-penalties.md)
 - [Section 141EC: Definition of promoter](sections/0141ec-definition-of-promoter.md)
-- [Section 141ED: Not paying employer monthly schedule amount](sections/0141ed-not-paying-employer-monthly-schedule-amount.md)
+- [Section 141ED: Penalty for unpaid amounts of employers’ withholding payments](sections/0141ed-penalty-for-unpaid-amounts-of-employers-withholding-payments.md)
 - [Section 141F: Commissioner to determine portions in which shortfall penalty payable by taxpayer and officers of taxpayer](sections/0141f-commissioner-to-determine-portions-in-which-shortfall-penalty-payable.md)
 - [Section 141FB: Reduction of penalties for previous behaviour](sections/0141fb-reduction-of-penalties-for-previous-behaviour.md)
 - [Section 141FC: Loss attributing qualifying companies—reduction of shortfall penalties](sections/0141fc-loss-attributing-qualifying-companiesreduction-of-shortfall-penalties.md) *(repealed)*
@@ -965,7 +1065,7 @@
 - [Section 142D: Due date for repayment of excess refund or credit of tax](sections/0142d-due-date-for-repayment-of-excess-refund-or-credit-of-tax.md)
 - [Section 142E: Due dates for payment of imputation penalty tax](sections/0142e-due-dates-for-payment-of-imputation-penalty-tax.md)
 - [Section 142F: Due date for payment of deferrable tax](sections/0142f-due-date-for-payment-of-deferrable-tax.md)
-- [Section 142G: Due date for payment of non-electronic filing penalty](sections/0142g-due-date-for-payment-of-non-electronic-filing-penalty.md)
+- [Section 142G: Due date for payment of non-electronic filing penalties](sections/0142g-due-date-for-payment-of-non-electronic-filing-penalties.md)
 - [Section 142GB: Due date for payment of penalty by member of large multinational group](sections/0142gb-due-date-for-payment-of-penalty-by-member-of-large-multinational-group.md)
 - [Section 142H: Failures of financial institutions to meet requirements under Part 11B and CRS applied standard](sections/0142h-failures-of-financial-institutions-to-meet-requirements-under-part-11b.md)
 - [Section 142I: Failures to meet requirements under Part 11B to provide information, including self-certifications](sections/0142i-failures-to-meet-requirements-under-part-11b-to-provide-information-in.md)
@@ -1259,7 +1359,10 @@
 - [Section 227B: Regulations providing for transitional exemptions and other matters](sections/0227b-regulations-providing-for-transitional-exemptions-and-other-matters.md)
 - [Section 227C: Transitional provision: voluntary application of employment income information provisions](sections/0227c-transitional-provision-voluntary-application-of-employment-income-info.md)
 - [Section 227D: Transitional provision for certain filing requirements of employers](sections/0227d-transitional-provision-for-certain-filing-requirements-of-employers.md)
+- [Section 227E: Transitional provision: application of investment income information provisions](sections/0227e-transitional-provision-application-of-investment-income-information-pr.md)
+- [Section 227EB: Transitional provisions: publication requirements related to RWT-exempt status and certain exemption certificates](sections/0227eb-transitional-provisions-publication-requirements-related-to-rwt-exempt.md)
 - [Section 227F: Transitional provisions related to information disclosures](sections/0227f-transitional-provisions-related-to-information-disclosures.md)
+- [Section 227G: Transitional provision related to individuals’ income information](sections/0227g-transitional-provision-related-to-individuals-income-information.md)
 - [Section 228: Commissioner and department](sections/0228-commissioner-and-department.md)
 - [Section 229: References to department, etc](sections/0229-references-to-department-etc.md)
 
@@ -1267,4 +1370,8 @@
 
 - [Schedule 1: Inland Revenue Acts](schedules/0001-inland-revenue-acts.md)
 - [Schedule 2: Application of CRS standard](schedules/0002-application-of-crs-standard.md)
+- [Schedule 3: Record-keeping requirements](schedules/0003-record-keeping-requirements.md)
+- [Schedule 4: Reporting of employment income information](schedules/0004-reporting-of-employment-income-information.md)
+- [Schedule 5: Certain tax codes and rates](schedules/0005-certain-tax-codes-and-rates/index.md)
 - [Schedule 7: Disclosure rules](schedules/0007-disclosure-rules/index.md)
+- [Schedule 8: Reporting of income information by individuals and treatment of certain amounts](schedules/0008-reporting-of-income-information-by-individuals-and-treatment-of-certai/index.md)

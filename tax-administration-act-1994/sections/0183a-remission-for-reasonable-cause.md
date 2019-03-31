@@ -18,13 +18,13 @@
 
   - **(h)** a civil penalty imposed under section 215 of the KiwiSaver Act 2006:
 
-  - **(i)** a penalty for not paying employer monthly schedule amount imposed by section 141ED.
+  - **(i)** an employers’ withholding payment penalty imposed by section 141ED.
 
 - **(1A)** The Commissioner may remit the penalty if the Commissioner is satisfied that—
 
   - **(a)** a penalty to which this section applies arises as a result of an event or circumstance beyond the control of a taxpayer; and
 
-  - **(b)** as a consequence of that event or circumstance the taxpayer has a reasonable justification or excuse for not furnishing the tax return or an employer monthly schedule, or not furnishing an employer monthly schedule in a prescribed electronic format, or not paying the tax on time; and
+  - **(b)** as a consequence of that event or circumstance the taxpayer has a reasonable justification or excuse for not furnishing the tax return or their employment income information, or not furnishing their employment income information in a prescribed electronic format, or not paying the tax on time; and
 
   - **(c)** the taxpayer corrected the failure to comply as soon as practicable.
 
@@ -53,4 +53,6 @@
 - Section 183A(1)﻿(h): amended, on 1 April 2009, by section 23 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 183A(1)﻿(h): amended, on 1 April 2008, by section 264 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 183A(1)﻿(i): inserted, on 1 April 2008, by section 264 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 183A(1)﻿(i): amended, on 1 April 2019, by section 363(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 183A(1A): inserted, on 7 October 1998 (applying to penalties that arise on and after 1 April 1999), by section 39(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 183A(1A)﻿(b): amended, on 1 April 2019, by section 363(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

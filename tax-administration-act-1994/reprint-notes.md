@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): sections 23–37
+
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5):
 Part 2
 
@@ -123,8 +125,6 @@ Accident Compensation Amendment Act 2010 (2010 No 1): sections 5(1)﻿(b), 49
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63):
 Part 2
 
-Immigration Act 2009 (2009 No 51): section 406(1)
-
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34):
 Part 2
 
@@ -132,7 +132,7 @@ Māori Trustee Amendment Act 2009 (2009 No 12): section 30(2)﻿(a)
 
 Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 16, 17, 26, 39, 40
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 10, 11, 18, 55, 56
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): section 55
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 28, 29
 

@@ -2,7 +2,7 @@
 
 - **(1)** The application of a time bar that is referred to in subsection (3) may be delayed for a taxpayer by a waiver—
 
-  - **(a)** for not more than 12 months from the time at which the time bar would otherwise apply if—
+  - **(a)** for 12 months from the time at which the time bar would otherwise apply if—
 
     - **(i)** the taxpayer and the Commissioner agree to the waiver; and
 
@@ -24,7 +24,7 @@
 
   - **(c)** the time bar occurring under section 108 (as that section applied before it was amended by section 29 of the Tax Administration Amendment Act (No 2) 1996) after the period of 4 years from the end of the year in which the notice of original assessment was issued; and
 
-  - **(d)** the time bar occurring under section 108(1), (1A), (1B), and (1C) (as amended by section 29 of the Tax Administration Amendment Act (No 2) 1996) after the period of 4 years from the end of the tax year in which the taxpayer provides a return of income; and
+  - **(d)** the time bar occurring under section 108(1), (1B), and (1C) (as amended by section 29 of the Tax Administration Amendment Act (No 2) 1996) after the period of 4 years from the end of the tax year in which the taxpayer provides a return of income; and
 
   - **(e)** the time bar occurring under the former section 31 of the Goods and Services Tax Act 1985 (as that section applied on 30 September 1996) after the period of 4 years from the end of the month in which the GST return was provided or, as the case may be, the assessment made; and
 
@@ -37,12 +37,12 @@
 - Section 108B: replaced, on 20 May 1999 (applying on and after 1 October 1996, but does not apply to a waiver made under this section if the waiver was signed and delivered to the Commissioner before 17 November 1998), by section 101(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 108B(1): replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by section 116(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(1)﻿(a): replaced, on 2 June 2016, by section 159(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 108B(1)﻿(a): amended, on 1 April 2019, by section 73(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108B(1)﻿(b): amended, on 2 June 2016, by section 159(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 108B(1B): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by section 116(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(2): amended, on 18 December 2006, by section 194(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 108B(2B): inserted, on 18 December 2006, by section 194(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 108B(3)﻿(d): amended (with effect on 3 May 2016), on 29 March 2018, by section 342(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 108B(3)﻿(d): amended (with effect on 1 April 2008), on 29 March 2018, by section 342(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 108B(3)﻿(d): amended, on 1 April 2019, by section 73(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108B(3)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 108B(3)﻿(f): amended, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 116(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(3)﻿(g): repealed, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 116(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

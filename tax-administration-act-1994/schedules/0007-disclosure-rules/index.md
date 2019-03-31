@@ -62,7 +62,7 @@
 - [Clause 36: Registrar of Companies: offences under Companies Act 1993](0036-registrar-of-companies-offences-under-companies-act-1993.md)
 - [Clause 37: KiwiSaver providers: KiwiSaver details](0037-kiwisaver-providers-kiwisaver-details.md)
 - [Clause 38: Agencies for research and development](0038-agencies-for-research-and-development.md)
-- [Clause 39: Agencies for Australian wine producer rebate](0039-agencies-for-australian-wine-producer-rebate.md)
+- [Clause 39: Agencies for research and development](0039-agencies-for-research-and-development.md)
 
 #### Subpart 2: Disclosures in provisions related to exchanges of information
 

@@ -12,8 +12,9 @@
 
   - **(a)** for a non-filing taxpayer, on or before 20 May next following the last day of the tax year in which the payment is made; and
 
-  - **(b)** for a filing taxpayer, on the same date that the Commissioner issues the person with an income statement for the tax year in which the payment is made.
+  - **(b)** for a filing taxpayer, on the date that the Commissioner provides a pre-populated account for the person under section 22E for the tax year in which the payment is made.
 
 ## History
 
 - Section 80KM: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 80KM(3)﻿(b): amended, on 1 April 2019, by section 47 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

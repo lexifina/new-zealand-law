@@ -38,9 +38,9 @@
 
   - **(e)** is an employer to whom the FBT rules apply or is a person who provides any fringe benefit to any person who, in relation to any employer to whom the FBT rules apply, is an employee:
 
-  - **(eb)** has a tax credit under section LH 2 of the Income Tax Act 2007:
+  - **(eb)** has a tax credit under subpart LY of the Income Tax Act 2007:
 
-  - **(ec)** is a listed research provider under section LH 15 of that Act:
+  - **(ec)** is an approved research provider:
 
   - **(ed)** is an employer to whom section RD 13B of that Act applies in relation to the treatment of a tax credit for a payroll donation:
 
@@ -70,15 +70,15 @@
 
   - **(kb)**
 
-  - **(kc)** the amount of the person's tax credit under section LH 2 of the Income Tax Act 2007; and
+  - **(kc)** the amount of the person's tax credit under subpart LY of the Income Tax Act 2007; and
 
-  - **(kd)** the person's compliance with section LH 15(1) of that Act, if the person is a listed research provider under section LH 15 of that Act, to show—
+  - **(kd)** if the person is an approved research provider, the following matters:
 
-    - **(i)** they meet the start-up requirements and the other continuing requirements; and
+    - **(i)** ongoing compliance with section 124ZH(4); and
 
-    - **(ii)** the amounts derived and incurred by them in performing the research and development activities on behalf of other persons; and
+    - **(ii)** amounts derived and incurred by the person performing research and development activities on behalf of other persons; and
 
-  - **(ke)** the transfer under section 24Q of an amount of an employee's payroll donation to the recipient of the donation; and
+  - **(ke)** the transfer under section 169B of an amount of an employee's payroll donation to the recipient of the donation; and
 
   - **(l)** every employer's superannuation cash contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer's superannuation cash contribution, the occasion of making it, and any related tax credit under section MK 1(2) of the Income Tax Act 2007; and
 
@@ -110,7 +110,7 @@
 
 - **(2C)** If there are more than 1 resident foreign trustee of a foreign trust, the resident foreign trustees may appoint one of themselves as an agent for the purposes of keeping the records required by subsection (2).
 
-- **(3)** A taxpayer who meets the requirements of section 33AA(1), or is issued an income statement or required to request or be issued an income statement, and who is required by subsection (2) to retain records of income of that taxpayer from which tax has been withheld or deducted at source need retain those records only until the expiry of 12 months after the end of the income year in which the income was received by the taxpayer.
+- **(3)** A qualifying individual who is required by subsection (2) to retain records of their assessable income, must retain those records for a period of 12 months after the end of the income year in which the individual derived the income.
 
 - **(4)** This section shall not require the retention of any records—
 
@@ -214,7 +214,8 @@
 - Section 22(2)﻿(d): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)﻿(eb): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 22(2)﻿(ec): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)﻿(eb): amended, on 1 April 2019, by section 26(1) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 22(2)﻿(ec): replaced, on 1 April 2019, by section 26(2) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 22(2)﻿(ed): inserted (with effect on 6 January 2010), on 6 October 2009, by section 605(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 22(2)﻿(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(f): amended, on 1 April 2017, by section 302(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -233,8 +234,10 @@
 - Section 22(2)﻿(k): amended (with effect on 1 July 2011 and applying for records relating to income years beginning on or after that date), on 7 May 2012, by section 140(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)﻿(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(kc): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 22(2)﻿(kd): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)﻿(kc): amended, on 1 April 2019, by section 26(3) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 22(2)﻿(kd): replaced, on 1 April 2019, by section 26(4) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 22(2)﻿(ke): inserted (with effect on 6 January 2010), on 6 October 2009, by section 605(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 22(2)﻿(ke): amended, on 1 April 2019, by section 15(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22(2)﻿(l): amended (with effect on 1 April 2008), on 2 November 2012, by section 171(1)﻿(d) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2)﻿(l): amended, on 1 April 2008, by section 17 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 22(2)﻿(l): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -249,11 +252,7 @@
 - Section 22(2BA): inserted, on 2 November 2012, by section 171(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by section 211(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(3): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 22(3): amended, on 1 April 2016, by section 171(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 22(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 22(3): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(3): replaced, on 1 April 2019, by section 15(2) (and see section 15(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22(4)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(4)﻿(b): amended, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section 22(4)﻿(c): inserted, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

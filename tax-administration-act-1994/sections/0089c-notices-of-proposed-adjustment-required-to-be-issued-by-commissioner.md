@@ -34,7 +34,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 
 - **(ka)** the assessment corrects a tax position taken by the taxpayer in relation to a tax position taken by a look-through company in a return of income under section 42B, and the Commissioner and the company have completed the disputes process for that return of income and that tax position; or
 
-- **(l)** the assessment results from an income statement under Part 3A; or
+- **(l)** the assessment results from an amendment made under section 22G(6); or
 
 - **(lba)** the assessment is of a penalty under section 142H or 142I; or
 
@@ -56,8 +56,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(k): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(3)﻿(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(k): amended, on 7 October 1998 (applying to assessments made or deemed to be made on or after 1 April 1999), by section 25(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 89C(ka): inserted, on 1 April 2011, by section 152 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 89C(l): inserted, on 7 October 1998 (applying to assessments made or deemed to be made on and after 1 April 1999), by section 25(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 89C(l): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89C(l): replaced, on 1 April 2019, by section 51 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89C(lba): inserted, on 1 July 2017, by section 13 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 89C(lb): inserted, on 29 August 2011, by section 166 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
