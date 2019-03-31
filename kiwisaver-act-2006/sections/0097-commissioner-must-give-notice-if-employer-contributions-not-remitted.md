@@ -1,9 +1,13 @@
 # Section 97: Commissioner must give notice if employer contributions not remitted
 
-- **(1)** This section applies if—
+- **(1)** This section applies for a PAYE period when—
 
-  - **(a)** an employer, for a PAYE period, shows a payment of employer contribution under this subpart on either or both of a remittance certificate or an employer monthly schedule; and
+  - **(a)** an employer is required to provide a return in relation to an amount of employer contribution under this subpart, and includes a reference to the payment in their employment income information under the Tax Administration Act 1994; and
 
-  - **(b)** the payment is not received in full by the Commissioner by the time the Commissioner receives either or both of the remittance certificate or the employer monthly schedule for that PAYE period.
+  - **(b)** the Commissioner does not receive the payment in full by the due date for the payment.
 
-- **(2)** The Commissioner must give notice to the employer that the payment has not been received.
+- **(2)** The Commissioner must notify the employer that the payment has not been received.
+
+## History
+
+- Section 97: replaced, on 1 April 2019, by section 385 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

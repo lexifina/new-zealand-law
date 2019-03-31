@@ -2,11 +2,11 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** an employer, for a PAYE period, shows payments of employer contribution under this subpart on either or both of a remittance certificate or an employer monthly schedule; and
+  - **(a)** an employer, for a PAYE period, shows payments of employer contribution under this subpart in their employment income information; and
 
-  - **(b)** the total amount received by the Commissioner for that PAYE period by way of total deductions and employer contribution in respect of all of the employer’s employees is less than the amounts shown on either or both of the remittance certificate or employer monthly schedule in respect of those matters.
+  - **(b)** the total amount received by the Commissioner for that PAYE period by way of total deductions and employer contribution in respect of all of the employer’s employees is less than the amounts shown in the employment income information in respect of those matters.
 
-- **(2)** The amount of employer contribution (gross of any ESCT payable under the ESCT rules) that is treated as received by the Commissioner for the purpose of this subpart is so much of the payment that is actually received by the Commissioner that exceeds the amounts shown on the remittance certificate and employer monthly schedule in respect of total deductions.
+- **(2)** The amount of employer contribution (gross of any ESCT payable under the ESCT rules) that is treated as received by the Commissioner for the purpose of this subpart is so much of the payment that is actually received by the Commissioner that exceeds the amounts shown in their employment income information in respect of total deductions.
 
 - **(3)** In this section, **total deductions** means the total of the following:
 
@@ -22,6 +22,9 @@
 
 ## History
 
+- Section 98(1)﻿(a): amended, on 1 April 2019, by section 386(1)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 98(1)﻿(b): amended, on 1 April 2019, by section 386(1)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 98(2): amended, on 1 April 2019, by section 386(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 98(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 98(3)﻿(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 98(3)﻿(c): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

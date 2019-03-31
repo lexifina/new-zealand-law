@@ -1,6 +1,6 @@
-# Section 102: Who may apply for contributions holiday
+# Section 102: Who may apply for savings suspension
 
-A person to whom subpart 1 (deductions of contributions from salary or wages) applies may apply to the Commissioner for a contributions holiday—
+A person to whom subpart 1 (deductions of contributions from salary or wages) applies may apply to the Commissioner for a savings suspension—
 
 - **(a)** at any time after the Commissioner receives the first contribution in respect of that person, if the person is suffering, or likely to suffer, financial hardship; or
 
@@ -14,5 +14,7 @@ A person to whom subpart 1 (deductions of contributions from salary or wages) ap
 
 ## History
 
+- Section 102 heading: amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 102: amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 102(b)﻿(ii): amended, on 19 December 2007, by section 67 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 102(b)﻿(iii): added, on 19 December 2007, by section 67 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

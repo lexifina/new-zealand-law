@@ -84,13 +84,15 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
 - **(1)** For each pay period, an employee member must contribute to the KiwiSaver scheme at least the minimum contribution rate of that employee’s salary or wages in accordance with sections 64 to 68.
 
-- **(2)** Subclause (1) does not apply if the employee is taking a contributions holiday or for the period that the employee has a valid non-deduction notice under section 112B that they have given to their employer.
+- **(2)** Subclause (1) does not apply if the employee is taking a savings suspension or for the period that the employee has a valid non-deduction notice under section 112B that they have given to their employer.
 
 - **(3)** For the purposes of this clause, a member does not contribute to the KiwiSaver scheme, if the contributions are made for a purpose other than—
 
   - **(a)** to enable the payment of future benefits to the member under the KiwiSaver scheme; or
 
   - **(b)** to enable the payment of fees in respect of the KiwiSaver scheme.
+
+> Schedule 1 clause 3(2): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 1 clause 3(2): amended (with effect on 1 July 2012), on 2 November 2012, by section 238(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -544,9 +546,13 @@ If a member dies, the manager must,—
 
 > Schedule 1 clause 14C: inserted, on 1 April 2014, by section 140(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-## 15: Contributions holiday
+## 15: Savings suspension
 
-An employee member may, at any time, take a contributions holiday in accordance with subpart 4 of Part 3.
+An employee member may, at any time, take a savings suspension in accordance with subpart 4 of Part 3.
+
+> Schedule 1 clause 15 heading: replaced, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 1 clause 15: amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ## 16: Transfer of members
 

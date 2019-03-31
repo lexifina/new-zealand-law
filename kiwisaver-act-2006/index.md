@@ -227,31 +227,39 @@
 - [Section 101J: Failure to pay: Commissioner](sections/0101j-failure-to-pay-commissioner.md) *(repealed)*
 - [Section 101K: Recovered amounts](sections/0101k-recovered-amounts.md) *(repealed)*
 
-#### Subpart 4: Contributions holiday
+#### Subpart 4: Savings suspension
+
+> Part 3 subpart 4 heading: replaced, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 
-*Applications for contributions holiday*
+*Applications for savings suspension*
 
-- [Section 102: Who may apply for contributions holiday](sections/0102-who-may-apply-for-contributions-holiday.md)
-- [Section 103: How to apply for contributions holiday](sections/0103-how-to-apply-for-contributions-holiday.md)
-- [Section 104: Granting of contributions holiday](sections/0104-granting-of-contributions-holiday.md)
-- [Section 105: Commissioner must give notice of grant of contributions holiday](sections/0105-commissioner-must-give-notice-of-grant-of-contributions-holiday.md)
-- [Section 106: When deductions stop at start of contributions holiday](sections/0106-when-deductions-stop-at-start-of-contributions-holiday.md)
-- [Section 107: Employers to whom contributions holiday applies](sections/0107-employers-to-whom-contributions-holiday-applies.md)
-- [Section 108: Contributions holidays have 3-month minimum life](sections/0108-contributions-holidays-have-3-month-minimum-life.md)
+- [Section 102: Who may apply for savings suspension](sections/0102-who-may-apply-for-savings-suspension.md)
+- [Section 103: How to apply for savings suspension](sections/0103-how-to-apply-for-savings-suspension.md)
+- [Section 104: Granting of savings suspension](sections/0104-granting-of-savings-suspension.md)
+- [Section 105: Commissioner must give notice of grant of savings suspension](sections/0105-commissioner-must-give-notice-of-grant-of-savings-suspension.md)
+- [Section 106: When deductions stop at start of savings suspension](sections/0106-when-deductions-stop-at-start-of-savings-suspension.md)
+- [Section 107: Employers to whom savings suspension applies](sections/0107-employers-to-whom-savings-suspension-applies.md)
+- [Section 108: Savings suspensions have 3-month minimum life](sections/0108-savings-suspensions-have-3-month-minimum-life.md)
 
-*End of contributions holiday*
+*End of savings suspension*
 
-- [Section 109: Commissioner must give notice before contributions holiday ends](sections/0109-commissioner-must-give-notice-before-contributions-holiday-ends.md)
-- [Section 110: Commissioner must give notice to employer of end of contributions holiday](sections/0110-commissioner-must-give-notice-to-employer-of-end-of-contributions-holi.md)
-- [Section 111: When deductions start at end of contributions holiday](sections/0111-when-deductions-start-at-end-of-contributions-holiday.md)
+- [Section 109: Commissioner must give notice before savings suspensions ends](sections/0109-commissioner-must-give-notice-before-savings-suspensions-ends.md)
+- [Section 110: Commissioner must give notice to employer of end of savings suspension](sections/0110-commissioner-must-give-notice-to-employer-of-end-of-savings-suspension.md)
+- [Section 111: When deductions start at end of savings suspension](sections/0111-when-deductions-start-at-end-of-savings-suspension.md)
 
-*Revocation and reinstatement of contributions holiday*
+*Revocation and reinstatement of savings suspension*
 
-- [Section 112: Revocation and reinstatement of contributions holiday](sections/0112-revocation-and-reinstatement-of-contributions-holiday.md)
+- [Section 112: Revocation and reinstatement of savings suspension](sections/0112-revocation-and-reinstatement-of-savings-suspension.md)
 - [Section 112B: Non-deduction notices](sections/0112b-non-deduction-notices.md)
 - [Section 113: Refund of initial contributions](sections/0113-refund-of-initial-contributions.md)
-- [Section 114: Refunds if employee loses, etc, contributions holiday notice](sections/0114-refunds-if-employee-loses-etc-contributions-holiday-notice.md)
+- [Section 114: Refunds if employee loses, etc, savings suspension notice](sections/0114-refunds-if-employee-loses-etc-savings-suspension-notice.md)
 
 ### Part 4: Additional governance provisions
 
@@ -502,6 +510,7 @@
 - [Section 238: Protection from non-compliance: Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](sections/0238-protection-from-non-compliance-taxation-annual-rates-returns-filing-an.md)
 - [Section 239: Protection from non-compliance: Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015](sections/0239-protection-from-non-compliance-taxation-kiwisaver-homestart-and-remedi.md)
 - [Section 240: Protection from non-compliance: KiwiSaver Budget Measures Act 2015](sections/0240-protection-from-non-compliance-kiwisaver-budget-measures-act-2015.md)
+- [Section 241: Protection from non-compliance: Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](sections/0241-protection-from-non-compliance-taxation-annual-rates-for-201819-modern.md)
 
 ### Schedules
 

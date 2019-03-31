@@ -14,7 +14,7 @@
 
   - **(b)** 8% of the employee’s gross salary or wages if the employee gives his or her employer a notice requiring contributions to be deducted at that rate.
 
-- **(2)** Despite subsection (1), the employee may choose a contribution rate of 3%, 4%, or 8% of their gross salary or wages by giving notice to their employer of the rate they choose.
+- **(2)** Despite subsection (1), the employee may choose a contribution rate of 3%, 4%, 6%, 8%, or 10% of their gross salary or wages by giving notice to their employer of the rate they choose.
 
 - **(3)** The new rate applies to the next payment of salary or wages that is calculated after the employer receives that notice.
 
@@ -29,5 +29,5 @@
 - Section 64(1)﻿(a)﻿(iii): inserted, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 231(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 64(1)﻿(ab): inserted, on 1 April 2009, by section 43(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 64(2): substituted (with effect on 1 April 2009), on 6 October 2009, by section 721 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 64(2): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 231(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 64(2): amended, on 1 April 2019, by section 314 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 64(3B): inserted, on 1 April 2018, by section 381 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

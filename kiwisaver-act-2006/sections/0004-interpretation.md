@@ -24,8 +24,6 @@
 
   **contribution rate**, in relation to an employer and a particular employee, has the meaning given by section 64
 
-  **contributions holiday**, in respect of an employee, means a period in respect of which the deduction of contributions is not required to be made from his or her salary or wages in accordance with subpart 4 of Part 3
-
   **court** means, in relation to any matter, the court, tribunal, or arbitral tribunal by or before which the matter falls to be determined
 
   **Crown**, for the avoidance of doubt, includes a Minister of the Crown, a government department, and the Commissioner
@@ -78,9 +76,9 @@
 
   - **(a)** in relation to a person (**person A**) who is not a private domestic worker, the person (**person B**) who pays, or is liable to pay, salary or wages to person A:
 
-  - **(b)** for the purposes of subparts 1 and 3 of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B:
+  - **(b)** for the purposes of subparts 1 and 3 of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(4) of the Income Tax Act 2007, the private domestic worker, not person B:
 
-  - **(c)** for the purposes of subpart 3A of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying subpart 3A of Part 3
+  - **(c)** for the purposes of subpart 3A of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(4) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying subpart 3A of Part 3
 
   **employer contribution**—
 
@@ -100,13 +98,13 @@
 
   - **(b)** pays any of the administration costs or costs in relation to benefits to be provided under the scheme in respect of the employees of the employer who are members of the scheme
 
-  **employer monthly schedule** has the same meaning as in section YA 1 of the Income Tax Act 2007
-
   **employer’s chosen KiwiSaver scheme** means a KiwiSaver scheme chosen by an employer under section 47 to be the scheme of which the employer’s employees will become members if the employees do not choose their own KiwiSaver schemes
 
   **employer’s superannuation contribution** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **employment** means employment (including the activities referred to in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007) for which salary or wages is payable
+
+  **employment income information** has the meaning set out in section 23C of the Tax Administration Act 1994
 
   **ESCT rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -146,11 +144,25 @@
 
   **investment manager** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-  **KiwiSaver deduction notice** means a notice given by an employee to his or her employer under section 22 or 34 that requires deductions of contributions to be made from his or her salary or wages
-
   **KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **KiwiSaver scheme rules** means the provisions implied in the trust deed of a KiwiSaver scheme under section 116 and Schedule 1
+
+  **KiwiSaver status** means the information that an employee must give their employer in a form authorised by the Commissioner, as follows:
+
+  - **(a)** whether or not they are a member of an existing KiwiSaver scheme or are choosing to opt in to a scheme:
+
+  - **(b)** if they are an existing member,—
+
+    - **(i)** their deduction rate:
+
+    - **(ii)** whether they are on a contribution holiday:
+
+    - **(iii)** whether they wish to cease deductions under section 112B(1) of the KiwiSaver Act 2006:
+
+    - **(iv)** whether they have chosen to opt out of a scheme:
+
+  - **(c)** if they are a new member, the information as required by the Commissioner, including the nomination of a contribution rate
 
   **managed investment scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
@@ -226,8 +238,6 @@
 
   **register of managed investment schemes** means the register of managed investment schemes kept under Schedule 2 of the Financial Markets Conduct Act 2013
 
-  **remittance certificate** means a PAYE payment form as defined in section YA 1 of the Income Tax Act 2007
-
   **restricted scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **retirement scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
@@ -236,7 +246,9 @@
 
   - **(a)** it excludes—
 
-    - **(i)** salary or wages described in section RD 5(4), (6)﻿(b) to (bc), (6)﻿(c), and (8) and RD 68 of the Income Tax Act 2007; and
+    - **(i)** salary or wages described in section RD 5(4), (6)﻿(b) to (bc), (6)﻿(bh), and (8) and RD 68 of the Income Tax Act 2007; and
+
+    - **(iaa)** salary or wages described in section RD 5(10) of the Income Tax Act 2007 if they are an overpayment of an amount of an employer’s superannuation cash contribution that an employee chooses to have treated as salary or wages under section RD 68 of that Act; and
 
     - **(ia)** a payment under a Voluntary Bonding Scheme that is funded by the Ministry for Primary Industries, the Ministry of Health, or the Ministry of Education; and
 
@@ -262,6 +274,8 @@
 
     - **(ii)** the amount is a **redundancy payment** for the purposes of the Income Tax Act 2007
 
+  **savings suspension**, in respect of an employee, means a period in respect of which the deduction of contributions is not required to be made from his or her salary or wages in accordance with subpart 4 of Part 3
+
   **scheme** means any type or form of managed investment scheme
 
   **superannuation scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
@@ -286,6 +300,7 @@
 - Section 4(1) *Australian complying superannuation scheme*: inserted, on 1 July 2013, by section 176(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) *benefit*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *complying superannuation fund*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *contributions holiday*: repealed, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4(1) *Crown contribution*: substituted, on 1 July 2007, by section 58 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -302,12 +317,15 @@
 - Section 4(1) *defined contribution scheme*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *department*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *employer*: substituted (with effect on 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer* paragraph (b): amended, on 1 April 2019, by section 374(1)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *employer* paragraph (b): amended, on 1 April 2008, by section 27(5)﻿(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer* paragraph (c): amended, on 1 April 2019, by section 374(1)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *employer* paragraph (c): amended, on 1 April 2008, by section 27(5)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer contribution*: inserted, on 1 April 2008, by section 27(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *employer monthly schedule*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *employer monthly schedule*: repealed, on 1 April 2019, by section 374(1)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *employer’s superannuation contribution*: inserted, on 1 April 2008, by section 27(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employment*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *employment income information*: inserted, on 1 April 2019, by section 374(1)﻿(c) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *ESCT rules*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *exempt employer*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *fee* paragraph (d): amended, on 1 December 2014, by section 75(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -319,9 +337,11 @@
 - Section 4(1) *independent trustee*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *investment manager*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *investment statement*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *KiwiSaver deduction notice*: repealed, on 1 April 2019, by section 374(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *KiwiSaver scheme*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *KiwiSaver scheme rules*: amended, on 1 December 2014, by section 75(9) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *KiwiSaver schemes register*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *KiwiSaver status*: inserted, on 1 April 2019, by section 374(1)﻿(d) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *managed investment scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *manager*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *member's accumulation*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -340,14 +360,14 @@
 - Section 4(1) *register of managed investment schemes*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *registered superannuation scheme*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *related company*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *remittance certificate*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *remittance certificate*: repealed, on 1 April 2019, by section 374(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *restricted KiwiSaver scheme* or *restricted scheme*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *restricted scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *retirement scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *salary or wages* paragraph (a)﻿(i): amended (with effect on 7 December 2014), on 31 March 2015, by section 4(a) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section 4(1) *salary or wages* paragraph (a)﻿(i): amended (with effect on 1 April 2008), on 29 August 2011, by section 210(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 4(1) *salary or wages* paragraph (a)﻿(i): amended, on 1 April 2019, by section 308(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 4(1) *salary or wages* paragraph (a)﻿(iaa): inserted, on 1 April 2019, by section 308(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4(1) *salary or wages* paragraph (a)﻿(ia): inserted, on 17 July 2013, by section 147(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) *salary or wages* paragraph (a)﻿(ib): repealed (with effect on 1 April 2008), on 29 August 2011, by section 210(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 4(1) *salary or wages* paragraph (a)﻿(v)﻿(A): amended, on 31 March 2015, by section 4(c) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
@@ -356,6 +376,7 @@
 - Section 4(1) *salary or wages* paragraph (a)﻿(vi): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 209(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *salary or wages* paragraph (b)﻿(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 147(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 4(1) *savings suspension*: inserted, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4(1) *scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *SSCWT rules*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *superannuation scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

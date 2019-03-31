@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): sections 308–321
+
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): sections 374–389
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
@@ -48,9 +50,9 @@ Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 201
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): sections 228–238
 
-Student Loan Scheme Act 2011 (2011 No 62): section 223
-
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 210, 211
+
+Student Loan Scheme Act 2011 (2011 No 62): section 223
 
 KiwiSaver Amendment Act 2011
 
