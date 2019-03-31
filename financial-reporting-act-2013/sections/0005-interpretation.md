@@ -60,7 +60,7 @@
 
   - **(e)** a retirement village (within the meaning of the Retirement Villages Act 2003):
 
-  - **(f)** a society, a branch of a society, or a credit union registered or deemed to be registered under the Friendly Societies and Credit Unions Act 1982:
+  - **(f)** a society or a branch of a society registered or deemed to be registered under the Friendly Societies and Credit Unions Act 1982:
 
   - **(g)** the Crown, a department, or an office of Parliament (within the meaning of those terms in section 2(1) of the Public Finance Act 1989) or an organisation named or described in Schedule 4 of that Act:
 
@@ -127,6 +127,7 @@
 
 - Section 5(1) *accredited body*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) *approved association*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) *entity* paragraph (f): amended, on 1 April 2019, by section 57(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 5(1) *Institute*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) *qualified statutory accountant*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) *Registrar*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
