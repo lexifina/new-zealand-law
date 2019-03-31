@@ -40,7 +40,7 @@
 
   **CPI** means the consumers price index-all groups published by Statistics New Zealand
 
-  **standard tax** means the amount of tax reckoned on a weekly basis that would be withholdable in accordance with tax code M stated in section 24B of the Tax Administration Act 1994.
+  **standard tax** means the amount of tax reckoned on a weekly basis that would be withholdable in accordance with tax code M stated in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994.
 
 - **(4)** The power to make regulations under subsection (1) includes (and is deemed always to have included) power to make regulations—
 
@@ -67,6 +67,7 @@
 - Section 303(3D): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3E): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3F): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3F) *standard tax*: amended, on 1 April 2019, by section 259 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 303(4): inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 303(4)﻿(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 303(4)﻿(b): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

@@ -36,6 +36,8 @@ Education (Extension of Application Period) Order 2018 (LI 2018/128): clause 3
 
 Education (Tertiary Education and Other Matters) Amendment Act 2018
 
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): section 259
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Land Transfer Act 2017 (2017 No 30): section 250
