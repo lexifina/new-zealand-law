@@ -54,7 +54,7 @@
 
   **overseas company** means a company incorporated outside New Zealand
 
-  **preferential claims** means the claims referred to in Schedule 7 of the Companies Act 1993 (except clause 1(1) of that schedule)
+  **preferential claims** means the claims referred to in Schedule 7 of the Companies Act 1993 (except clause 1(1) of that schedule)
 
   **proceeds** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
@@ -98,7 +98,7 @@
 
   - **(c)** a society registered under the Incorporated Societies Act 1908, means the Registrar of Incorporated Societies:
 
-  - **(d)** a friendly society or a credit union registered under the Friendly Societies and Credit Unions Act 1982, means the Registrar of Friendly Societies and Credit Unions:
+  - **(d)** a friendly society or a credit union registered or incorporated under the Friendly Societies and Credit Unions Act 1982, means the Registrar of Friendly Societies and Credit Unions:
 
   - **(e)** any other body corporate registered under any enactment, means any person discharging the powers, functions, and duties of a registrar under that enactment
 
@@ -118,10 +118,11 @@
 - Section 2(1) *local authority*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *new value*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *Official Assignee*: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 2(1) *preferential claims*: amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 2(1) *preferential claims*: amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) *proceeds*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *purchase money security interest*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *receiver* paragraph (c): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 2(1) *Registrar* paragraph (a): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) *Registrar* paragraph (d): amended, on 1 April 2019, by section 61(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 2(1) *security agreement*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *security interest*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
