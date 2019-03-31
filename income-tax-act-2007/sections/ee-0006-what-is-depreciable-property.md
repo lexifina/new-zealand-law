@@ -6,7 +6,9 @@
 
   - **(a)** in deriving assessable income; or
 
-  - **(b)** in carrying on a business for the purpose of deriving assessable income.
+  - **(b)** in carrying on a business for the purpose of deriving assessable income; or
+
+  - **(c)** in deriving exempt income, and it is used in performing research and development activities.
 
   Subsections (2) to (4) expand on this subsection.
 
@@ -32,4 +34,10 @@
 
 - **(4)** For the purposes of this subpart, a person who owns a geothermal well is, for the geothermal energy proving period, treated as acquiring the well as property that declines in value and is to be available for use in carrying on a business for the purpose of deriving assessable income.
 
-*Defined in this Act: acquire, assessable income, business, depreciable intangible property, depreciable property, geothermal energy proving period, geothermal well, property*
+*Defined in this Act: acquire, assessable income, business, depreciable intangible property, depreciable property, geothermal energy proving period, geothermal well, property, research and development activities*
+
+## History
+
+- Section EE 6(1)﻿(b): amended, on 1 April 2019, by section 6(1) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section EE 6(1)﻿(c): inserted, on 1 April 2019, by section 6(1) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section EE 6 list of defined terms *research and development activities*: inserted, on 1 April 2019, by section 6(2) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).

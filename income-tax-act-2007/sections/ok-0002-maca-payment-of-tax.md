@@ -20,6 +20,8 @@
 
   - **(c)** income tax paid by a credit under section LE 1 (Tax credits for imputation credits); or
 
+  - **(cb)** income tax paid by crediting a research and development tax credit against income tax liability; or
+
   - **(cb)**
 
   - **(d)** further income tax applied under section OK 23 to pay income tax or provisional tax.
@@ -28,8 +30,10 @@
 
 - **(4)** The credit date is the day the tax is paid.
 
-*Defined in this Act: further income tax, income, income tax, Maori authority, Maori authority credit, pay, provisional tax, tax year*
+*Defined in this Act: further income tax, income, income tax, Maori authority, Maori authority credit, pay, research and development tax credit, provisional tax, tax year*
 
 ## History
 
+- Section OK 2(3)﻿(cb): inserted, on 1 April 2019, by section 14(1) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section OK 2(3)﻿(cb): repealed (with effect on 1 April 2009), on 30 March 2017, by section 220 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 2 *research and development tax credit*: inserted, on 1 April 2019, by section 14(2) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).

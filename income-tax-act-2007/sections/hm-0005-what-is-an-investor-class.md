@@ -16,7 +16,7 @@
 
 - **(4)** Each investor’s interest in the investment as a proportion of the value of their entitlement must not differ from the average value for the group and the investment by 2.5% or more unless—
 
-  - **(a)** the investment is an arrangement under which the PIE is assured of receiving sufficient proceeds from the investments to repay each investor in the group an amount contributed to it; and:
+  - **(a)** the investment is an arrangement under which the PIE is assured of receiving sufficient proceeds from the investments to repay each investor in the group an amount contributed to it; and
 
   - **(b)** the excess in any difference between the proportion for the investor and the average value for the group arises from differences between the notified investor rates of those investors in the group.
 

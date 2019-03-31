@@ -28,6 +28,8 @@
 
   - **(c)** includes an amount of income that a person derives under section CE 9 (Restrictive covenants) or CE 10 (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
 
+  - **(cb)** includes an unrepaid PAYE income overpayment that is treated as all or part of an amount of extra pay under section RD 8B(2)﻿(b); and
+
   - **(d)** does not include a payment of exempt income.
 
 ### Limit on retrospective increase in salary or wages
@@ -57,13 +59,14 @@
 
   - **(b)** it excludes a contract for services described in paragraph (b) of the definition.
 
-*Defined in this Act: amount, amount of tax, employment, exempt income, income, pay, pay period, salary or wages*
+*Defined in this Act: amount, amount of tax, employment, exempt income, income, pay, pay period, salary or wages, unrepaid PAYE income overpayment*
 
 ## History
 
 - Section RD 7(1)﻿(b)﻿(iv): replaced, on 1 April 2018, by section 193(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(1)﻿(bb): inserted, on 1 April 2017, by section 56(1) (and see section 56(3)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 7(1)﻿(bb): amended, on 29 September 2018, by section 192 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(1)﻿(cb): inserted, on 1 April 2019, by section 253(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 7(2) heading: repealed, on 1 April 2018, pursuant to section 193(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(2): repealed, on 1 April 2018, by section 193(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(3) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -73,3 +76,4 @@
 - Section RD 7(5) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(5): inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7 list of defined terms *amount of tax*: inserted, on 1 April 2017, by section 56(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7 list of defined terms *unrepaid PAYE income overpayment*: inserted, on 1 April 2019, by section 253(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -80,7 +80,7 @@
 
   - **(fb)** a dividend paid by a company and derived by another company, if the dividend is fully imputed and the paying company chooses to exclude the dividend from being resident passive income:
 
-  - **(g)** a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment:
+  - **(g)** a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment, other than a dividend referred to in section CW 10(3):
 
   - **(gb)** an amount treated as a dividend under section CB 32C (Dividend income for first year of look-through company):
 
@@ -121,7 +121,7 @@
 - Section RE 2(5)﻿(c): repealed (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 146(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 2(5)﻿(f): amended, on 21 December 2010, by section 129(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RE 2(5)﻿(fb): inserted, on 1 April 2017, by section 265(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section RE 2(5)﻿(g): amended, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2(5)﻿(g): amended, on 1 April 2019, by section 218(4) (and see section 218(6) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 2(5)﻿(gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 265(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 2(5)﻿(h): added, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(5)﻿(i): added, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -22,7 +22,7 @@
 
 ### Notifying Commissioner of change to method
 
-- **(4)** An employer may not change the method of calculating the value of the benefit for an income year unless the employer notifies the Commissioner of the proposed change at least 1 year before the start of the income year in which the change is to occur.
+- **(4)** An employer may not change the method of calculating the value of the benefit for an income year, other than from a method given by a paragraph of subsection (5) to the method given by the other paragraph of subsection (5), unless the employer notifies the Commissioner of the proposed change at least 1 year before the start of the income year in which the change is to occur.
 
 ### Effectiveness of election in some cases
 
@@ -42,13 +42,23 @@
 
 ### Market interest
 
-- **(5)** In this section, **market interest** means the amount of interest calculated at the interest rate that would apply to a borrower belonging to a group of persons to whom a loan of the kind provided to the employee is offered when the group meets the following requirements:
+- **(5)** In this section, **market interest** means the amount of interest calculated at the rate of interest that—
 
-  - **(a)** the group has a comparable credit risk to the group to which the employee belongs; and
+  - **(a)** would apply to a borrower belonging to a group of persons to whom a loan of the kind provided to the employee is offered when—
 
-  - **(b)** membership of the group arises from a factor or factors that do not include a connection between a member and the employer; and
+    - **(i)** the group has a comparable credit risk to the group to which the employee belongs; and
 
-  - **(c)** the group is sufficient in number to ensure a transaction on an arm’s-length basis.
+    - **(ii)** membership of the group arises from a factor or factors that do not include a connection between a member and the employer; and
+
+    - **(iii)** the group is sufficient in number to ensure a transaction on an arm’s length basis; or
+
+  - **(b)** is the lowest rate of interest for a loan, of the kind provided to the employee, that is provided by the lender—
+
+    - **(i)** to customers for which the characteristics that are treated by the lender as relevant to the rate of interest for a loan are similar to those of the employee; and
+
+    - **(ii)** in the ordinary course of business; and
+
+    - **(iii)** during the quarter (the *loan quarter*) in which the loan is provided to the employee, or during the preceding quarter if calculating the rate for the loan quarter is impracticable.
 
 ### Calculating amount of interest
 
@@ -59,9 +69,11 @@
 ## History
 
 - Section RD 35(1): replaced, on 24 February 2016, by section 225(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RD 35(4): amended, on 1 April 2019, by section 258(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 35(4B) heading: inserted, on 24 February 2016, by section 225(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RD 35(4B): inserted, on 24 February 2016, by section 225(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RD 35(4C) heading: inserted, on 24 February 2016, by section 225(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RD 35(4C): inserted, on 24 February 2016, by section 225(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RD 35(5): replaced, on 1 April 2019, by section 258(2) (and see section 258(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 35 list of defined terms *group of companies*: inserted, on 24 February 2016, by section 225(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RD 35 list of defined terms *year*: inserted, on 24 February 2016, by section 225(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

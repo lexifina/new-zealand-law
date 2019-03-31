@@ -19,14 +19,20 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): sections 4 to 22
+
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5):
 Part 3
 
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): section 65
 
+Income Tax (Minimum Family Tax Credit) Order 2018
+
 Education Amendment Act 2018 (2018 No 40): section 24
 
 Social Security Act 2018 (2018 No 32): section 459
+
+Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): section 58
 
 Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16):
 Part 1

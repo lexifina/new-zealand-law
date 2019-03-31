@@ -14,9 +14,9 @@
 
   - **(a)** the employer or PAYE intermediary must not withhold the amount of tax for a PAYE income payment to the employee; and
 
-  - **(b)** information concerning the employee must not be included in an employer monthly schedule; and
+  - **(b)** information concerning the employee must not be included in employment income information; and
 
-  - **(c)** the **no notification** rate referred to in section 24B(3B) of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
+  - **(c)** a non-notified tax code under section 24E of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
 
 ### When subsection (3) no longer applies
 
@@ -32,11 +32,14 @@
 - **(6)** An amount paid to the Commissioner under subsection (5) is treated as the amount of tax for a PAYE income payment made on the date of the Commissioner’s notice.
   Section 120U of the Tax Administration Act 1994 overrides this subsection.
 
-*Defined in this Act: amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, employee, employer, employer monthly schedule, exempt income, income tax, notice, notify, pay, PAYE income payment, PAYE intermediary*
+*Defined in this Act: amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, employee, employer, employment income information, exempt income, income tax, notice, notify, pay, PAYE income payment, PAYE intermediary*
 
 ## History
 
-- Section RD 23(3)﻿(c): amended, on 29 March 2018 (with effect on 2 June 2016), by section 209(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 23(3)﻿(b): amended, on 1 April 2019, by section 209(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 23(3)﻿(c): amended, on 1 April 2019, by section 209(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 23(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 23 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 23 list of defined terms *employer monthly schedule*: repealed, on 1 April 2019, by section 209(4)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 23 list of defined terms *employment income information*: inserted, on 1 April 2019, by section 209(4)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 23 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

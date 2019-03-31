@@ -22,7 +22,7 @@
 ### Rates for extra pays: non-resident seasonal workers
 
 - **(2C)** The amount of tax for an extra pay that is paid to a non-resident seasonal worker is calculated at the rate set out in schedule 2, part B, table 1, row 1B (Basic tax rates for PAYE income payments).
-  This rate applies for both a worker who has notified their employer under section 24B of the Tax Administration Act 1994 of their tax code under schedule 2, part A, clause 8, and a worker to whom section 24B(3C) of that Act applies.
+  This rate applies for both a worker who has notified their employer under section 24C of the Tax Administration Act 1994 of their tax code under schedule 2, part A, clause 8, and a worker to whom schedule 5, part B, clause 3 of that Act applies.
   This subsection overrides subsection (2).
 
 ### Rates for extra pays: non-notified tax codes
@@ -57,6 +57,8 @@
 - Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2C) heading: inserted, on 29 March 2018, by section 198(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2C): inserted, on 29 March 2018, by section 198(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2C): amended, on 1 April 2019, by section 198(3)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2C): amended, on 1 April 2019, by section 198(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2D) heading: inserted, on 29 March 2018, by section 198(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2D): inserted, on 29 March 2018, by section 198(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(3)﻿(a): replaced, on 1 April 2017, by section 90 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

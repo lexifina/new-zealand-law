@@ -52,6 +52,11 @@
   - **(c)** if the person has a 1-month taxable period under section 15 of the Goods and Services Tax Act 1985, on the 12 instalment dates in the months set out in schedule 3, part A, columns A to F1 for their corresponding income year.
     The amount of each instalment is provided by section RC 10B.
 
+### Part-year change into AIM
+
+- **(4C)** A person who chooses to change to the AIM method under section RC 5(5B)﻿(a)﻿(ii) must use the relevant remaining instalment dates for them under the AIM method.
+  The amount of each relevant instalment is calculated under section RC 10B.
+
 ### Provisional tax when GST paid on 6-monthly basis
 
 - **(5)** A person liable to pay provisional tax who pays GST on a 6-monthly basis must pay provisional tax on the 2 interest instalment dates for the tax year in the months set out in schedule 3, part A, columns C and F for their corresponding income year.
@@ -105,6 +110,8 @@
 - Section RC 9(4)﻿(bb): inserted, on 1 April 2018, by section 37(1) (and see section 37(4) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 9(4B) heading: inserted, on 1 April 2018, by section 37(2) (and see section 37(4) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 9(4B): inserted, on 1 April 2018, by section 37(2) (and see section 37(4) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 9(4C) heading: inserted, on 1 April 2019, by section 249(1) (and see section 249(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RC 9(4C): inserted, on 1 April 2019, by section 249(1) (and see section 249(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RC 9(6): amended, on 1 April 2018, by section 37(3) (and see section 37(4) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 9(7): amended, on 1 April 2008, by section 529(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 9(9): amended, on 1 April 2008, by section 529(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

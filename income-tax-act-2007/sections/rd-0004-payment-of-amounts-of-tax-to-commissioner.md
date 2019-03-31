@@ -1,27 +1,64 @@
 # Section RD 4: Payment of amounts of tax to Commissioner
 
-### Payments monthly or fortnightly
+### Payments monthly or twice-monthly
 
-- **(1)** An employer or PAYE intermediary who withholds an amount of tax for a PAYE income payment must pay the amount to the Commissioner as follows
+- **(1)** An employer or PAYE intermediary who withholds an amount of tax for a PAYE income payment must pay the amount to the Commissioner as follows:
 
-  - **(a)** on a monthly basis, if they are an employer to whom section RD 22(3) or (4) applies:
+  - **(a)** on a monthly basis, if they are an employer to whom subsection (2) applies:
 
   - **(b)** for 2 payment periods in a month, if paragraph (a) does not apply.
 
+### Monthly payments
+
+- **(2)** For the purposes of subsection (1)﻿(a), an employer must pay the amount of tax withheld by the 20th day of the month following the month in which the PAYE income payment is made if they are—
+
+  - **(a)** an employer who—
+
+    - **(i)** is not a new employer; and
+
+    - **(ii)** has, for the preceding tax year, gross amounts of tax of less than $500,000 withheld under section RA 5(1)﻿(a) and (c) (Tax obligations for employment-related taxes):
+
+  - **(b)** a new employer who has, for the current tax year, gross amounts of tax withheld under section RA 5(1)﻿(a) and (c) that total less than $500,000.
+
+### Twice-monthly payments
+
+- **(3)** An employer to whom subsection (1)﻿(b) applies must pay the amount of tax withheld to the Commissioner by the dates referred to in section RA 15(2) (Payment dates for interim and other tax payments).
+
 ### Liability when amount not withheld
 
-- **(2)** If some or all of the amount of tax for a PAYE income payment is not withheld under subsection (1), the employee in relation to whom the payment is made must—
+- **(4)** If some or all of the amount of tax for a PAYE income payment is not withheld under subsection (1), the employee in relation to whom the payment is required to have been made must pay to the Commissioner under section RD 21 an amount equal to the amount of tax by the 20th day of the month following the month in which the PAYE income payment was made.
 
-  - **(a)** pay an amount equal to the amount of tax to the Commissioner by the 20th day of the month following that in which the PAYE income payment was made; and
+### Amounts aggregated for threshold purposes
 
-  - **(b)** provide an employer monthly schedule to the Commissioner by the date described in paragraph (a).
+- **(5)** For the purposes of determining whether a threshold referred to in subsection (2)﻿(a)﻿(ii) and (b) is reached, if the employer ends their business and starts a new business, or operates 2 or more businesses at the same time, all amounts of tax withheld must be aggregated.
 
-### When taxable activity ends
+### Persons treated as single employers
 
-- **(3)** Section RA 17 (Payment date when RWT exemption certificate expires) overrides subsection (1).
+- **(6)** For the purposes of this section, the following are treated as 1 employer:
 
-*Defined in this Act: amount, amount of tax, Commissioner, employee, employer, employer monthly schedule, pay, PAYE income payment, PAYE intermediary*
+  - **(a)** 2 or more companies if they are part of a group of companies at a time in the relevant tax year:
+
+  - **(b)** all partners in a partnership:
+
+  - **(c)** all persons in whom property has become vested, or to whom the control of property has passed in the case of—
+
+    - **(i)** an estate of a deceased person; or
+
+    - **(ii)** a trustee of a trust; or
+
+    - **(iii)** a company in liquidation; or
+
+    - **(iv)** an assigned estate; or
+
+    - **(v)** another fiduciary relationship.
+
+### Threshold changes by Order in Council
+
+- **(7)** The Governor-General may, on the recommendation of the Minister of Revenue, make an Order in Council amending the threshold amount referred to in subsection (2).
+  Before making the recommendation, the Minister must undertake consultation on the proposed amendment that is appropriate and reasonable for the purposes of this section.
+
+*Defined in this Act: amount, amount of tax, business, Commissioner, company, employee, employer, gross, group of companies, partner, partnership, pay, PAYE income payment, PAYE intermediary, tax year, trustee*
 
 ## History
 
-- Section RD 4(2): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 125(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RD 4: replaced, on 1 April 2019, by section 189 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

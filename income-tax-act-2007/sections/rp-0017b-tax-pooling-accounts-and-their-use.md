@@ -14,7 +14,9 @@
 
   - **(c)** an increased amount of tax described in subsection (3):
 
-  - **(d)** interest under Part 7 of the Tax Administration Act 1994 on an increased amount of tax described in subsection (3).
+  - **(d)** interest under Part 7 of the Tax Administration Act 1994 on an increased amount of tax described in subsection (3):
+
+  - **(e)** interest under Part 7 of the Tax Administration Act 1994 on the provisional tax or terminal tax described in subsection (4).
 
 ### When original liability increased
 
@@ -56,7 +58,7 @@
 
 ### Transfers for provisional tax or terminal tax
 
-- **(4)** A person who chooses to use funds in a tax pooling account to satisfy an obligation for provisional tax other than under the AIM method or terminal tax for a tax year may ask the tax pooling intermediary to arrange the transfer of an amount to their tax account with the Commissioner as follows:
+- **(4)** A person who chooses to use funds in a tax pooling account to satisfy an obligation for provisional tax (other than under the AIM method) for a tax year, terminal tax for a tax year, or interest under Part 7 of the Tax Administration Act 1994 on the provisional tax or terminal tax may ask the tax pooling intermediary to arrange the transfer of an amount to their tax account with the Commissioner as follows:
 
   - **(a)** on or before the date that is 75 days after their terminal tax date for the tax year unless paragraph (b) or (c) applies:
 
@@ -85,7 +87,11 @@
 
 - **(7)** The maximum amount that a person may ask a tax pooling intermediary to transfer to meet an obligation to pay tax is—
 
-  - **(a)** for a transfer under subsection (4)﻿(a) or (b), the amount payable:
+  - **(a)** for a transfer under subsection (4)﻿(a) or (b), the total of—
+
+    - **(i)** the provisional tax or terminal tax payable:
+
+    - **(ii)** interest under Part 7 of the Tax Administration Act 1994 on the provisional tax or terminal tax:
 
   - **(b)** for a transfer under subsection (4)﻿(c), the amount of the funds deposited by the person under section RP 18:
 
@@ -148,13 +154,15 @@
 - Section RP 17B: inserted, on 6 October 2009, by section 551 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 17B(2): replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(2)﻿(a): amended, on 1 April 2018, by section 44(1) (and see section 44(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RP 17B(2)﻿(d): amended, on 1 April 2019, by section 272(1) (and see section 272(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RP 17B(2)﻿(e): inserted, on 1 April 2019, by section 272(1) (and see section 272(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 17B(3)﻿(ab): inserted, on 29 August 2011, by section 126(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(3)﻿(ac): inserted, on 29 August 2011, by section 126(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(3)﻿(bb): inserted (with effect on 3 July 2014), on 24 February 2016, by section 230(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(3)﻿(c): amended, on 29 August 2011, by section 126(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4) heading: substituted, on 29 August 2011, pursuant to section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4): substituted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RP 17B(4): amended, on 1 April 2018, by section 44(2) (and see section 44(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RP 17B(4): amended, on 1 April 2019, by section 272(2) (and see section 272(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 17B(4B) heading: inserted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4B): inserted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(5) heading: replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -166,6 +174,7 @@
 - Section RP 17B(6): amended (with effect on 3 July 2014), on 24 February 2016, by section 230(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(7) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(7): added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(7)﻿(a): replaced, on 1 April 2019, by section 272(3) (and see section 272(4) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 17B(7)﻿(c): replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(7)﻿(d): replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(8) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(8) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

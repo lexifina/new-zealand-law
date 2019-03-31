@@ -19,7 +19,7 @@
 ### Payment of amount of tax
 
 - **(3)** An employer or person who makes an employer's superannuation cash contribution on behalf of an employee or past employee must pay to the Commissioner the amount of tax for the contribution.
-  The amount is payable in 2 payment periods in a month as set out in section RA 15 (Payment dates for interim and other tax payments) unless they are an employer to whom section RD 22(3) applies.
+  The amount is payable in 2 payment periods in a month as set out in section RA 15 (Payment dates for interim and other tax payments) unless they are an employer to whom RD 4(2) applies.
 
 ### Contributions to KiwiSaver schemes and complying superannuation funds
 
@@ -69,6 +69,7 @@
 - Section RD 65(1): replaced (with effect on 1 April 2008), on 2 November 2012, by section 140(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 519(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 65(2)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 519(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 65(3): amended, on 1 April 2019, by section 216 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 65(3): amended (with effect on 1 April 2008), on 2 November 2012, by section 140(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(3): amended (with effect on 1 April 2012), on 2 November 2012, by section 140(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(4) heading: repealed, on 1 April 2012, pursuant to section 9(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).

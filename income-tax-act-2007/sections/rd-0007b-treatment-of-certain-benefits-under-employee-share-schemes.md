@@ -15,11 +15,11 @@
 
   - **(a)** calculating the amount of tax that must be withheld and paying the amount to the Commissioner as described in section RD 4(1); and
 
-  - **(b)** including the amount of the benefit in their employer monthly schedule under section RD 22(1); and
+  - **(b)** including the value of the benefit in their employment income information under subpart 3C of the Tax Administration Act 1994.
 
-  - **(c)** making the disclosure referred to in paragraph (b) within the time required under section RD 6(3)﻿(a).
+  - **(c)**
 
-*Defined in this Act: amount, amount of tax, associated person, Commissioner, employee, employee share scheme, employer, employer monthly schedule, employment income, extra pay, pay, share purchase scheme, tax*
+*Defined in this Act: amount, amount of tax, associated person, Commissioner, employee, employee share scheme, employer, employment income, employment income information, extra pay, pay, share purchase scheme, tax*
 
 ## History
 
@@ -30,6 +30,9 @@
 - Section RD 7B(2) heading: repealed, on 29 September 2018, by section 195(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7B(2): repealed, on 29 September 2018, by section 195(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7B(3): amended, on 29 September 2018, by section 195(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B(3)﻿(c): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 88(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 7B(3)﻿(b): replaced, on 1 April 2019, by section 196(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B(3)﻿(c): repealed, on 1 April 2019, by section 196(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7B list of defined terms *employee share scheme*: inserted, on 29 September 2018, by section 195(4)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B list of defined terms *employer monthly schedule*: repealed, on 1 April 2019, by section 196(2)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B list of defined terms *employment income information*: inserted, on 1 April 2019, by section 196(2)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7B list of defined terms *share purchase agreement*: repealed, on 29 September 2018, by section 195(4)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

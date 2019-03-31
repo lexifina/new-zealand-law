@@ -8,13 +8,13 @@
 
 - **(1B)** An amount transferred and credited to the tax account of a person for provisional tax or terminal tax is treated as follows:
 
-  - **(a)** for an amount credited on or before the person's terminal tax date for a tax year, as income tax paid to meet a provisional tax obligation under the provisional tax rules:
+  - **(a)** for an amount credited on or before the date that is, or would have been, the person’s final instalment date for a tax year, as income tax paid to meet a provisional tax obligation under the provisional tax rules:
 
-  - **(b)** for an amount credited after the person's terminal tax date for a tax year,—
+  - **(b)** for an amount credited after the date that is, or would have been, the person’s final instalment date for a tax year,—
 
     - **(i)** first, as applied under section 120F of the Tax Administration Act 1994 to pay interest that the person is liable to pay; and
 
-    - **(ii)** secondly, as income tax paid to meet the person's provisional tax obligation.
+    - **(ii)** secondly, as income tax paid to meet the person’s provisional tax obligation.
 
 ### Credited on date of deposit or later
 
@@ -56,6 +56,8 @@
 - Section RP 19(1B) heading: inserted, on 6 October 2009, by section 553(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(1B): inserted, on 6 October 2009, by section 553(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(1B): amended (with effect on 3 July 2014), on 24 February 2016, by section 231 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 19(1B)﻿(a): replaced, on 1 April 2019, by section 273(1) (and see section 273(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RP 19(1B)﻿(b): replaced, on 1 April 2019, by section 273(1) (and see section 273(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 19(2): amended, on 2 June 2016, by section 66(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19(2): amended, on 6 October 2009, by section 553(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(3): substituted, on 29 August 2011, by section 127 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

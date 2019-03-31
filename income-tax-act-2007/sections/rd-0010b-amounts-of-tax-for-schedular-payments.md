@@ -4,35 +4,42 @@
 
 - **(1)** This section applies to determine the amount of tax for a schedular payment for the purposes of section RD 10(3)﻿(a).
 
-### Rate when no notification
-
-- **(2)** The person making the schedular payment must withhold, as tax,—
-
-  - **(a)** 45% of the schedular payment, if the person has not been notified of the payee’s name and tax file number under section 24L of the Tax Administration Act 1994 and paragraph (b) does not apply:
-
-  - **(b)** 20% of the schedular payment, if the person has not been notified of the payee’s name and tax file number under section 24L of the Tax Administration Act 1994 and the payee is a company that is a non-resident contractor.
-
 ### Basic rates
 
-- **(3)** If the person making the schedular payment has been notified of the payee’s name and tax file number under section 24L of the Tax Administration Act 1994, the tax rate that applies to a schedular payment is—
+- **(2)** When the person making the schedular payment has been notified under section 24I of the Tax Administration Act 1994 of the payee’s name and tax file number, the person must withhold an amount of tax for the payment at—
 
-  - **(a)** the payee’s elected rate under section 24LB of the Tax Administration Act 1994, if the payee chooses an elected rate under that section and paragraph (c) of this subsection does not apply:
+  - **(a)** the payee’s elected rate, for a payee, other than a payee referred to in paragraph (b), who chooses a tax rate under section 24F(3) of that Act:
 
-  - **(b)** the relevant rate set out in schedule 4 (Standard rates of tax for schedular payments), if the payee does not choose an elected rate under section 24LB of the Tax Administration Act 1994 and paragraph (c) of this subsection does not apply:
+  - **(b)** the special tax rate set by the Commissioner, for a payee who has been provided with a special tax rate under section 24G of that Act:
 
-  - **(c)** if the Commissioner has provided the payee with a special tax rate certificate under section 24N of the Tax Administration Act 1994, the tax rate set out in the certificate.
+  - **(c)** in other cases, the applicable tax rate set out in schedule 4 (Standard rates of tax for schedular payments).
 
-### Commissioner prescribed tax rate and deduction amount
+### Rates set by Commissioner
 
-- **(4)** Despite subsection (3), if the person making the schedular payment has been notified of an applicable tax rate prescribed by the Commissioner under section 24LC(1) of the Tax Administration Act 1994, the person must use that prescribed and notified tax rate for the payment.
-  The person must also deduct or extract from schedular payments payable to the payee, the amount prescribed under section 24LC(3) of that Act and pay it to the Commissioner.
+- **(3)** Despite subsection (2), if the person making the schedular payment has been notified of a rate under section 24F(4) of that Act, the person must use that rate in relation to the payment, subtracting the amount notified or the amount equal to the percentage prescribed, as applicable, and paying the amount to the Commissioner.
+
+### Default rates
+
+- **(4)** When the person making the schedular payment has not been notified of the payee’s name and tax file number under section 24I, the person must withhold an amount of tax for the payment that is—
+
+  - **(a)** for a payee that is a company that is non-resident, 20% of the amount of the payment:
+
+  - **(b)** in all other cases, 45% of the amount of the payment.
 
 ### Non-resident entertainer rate
 
 - **(5)** Despite subsections (2), (3), and (4), the tax rate, if the payee is a non-resident entertainer, is 0.20.
 
-*Defined in this Act: amount of tax, company, non-resident contractor, non-resident entertainer, notify, pay, schedular payment, tax, tax file number*
+*Defined in this Act: amount, amount of tax, Commissioner, company, non-resident contractor, non-resident entertainer, notify, pay, schedular payment, tax, tax file number*
 
 ## History
 
 - Section RD 10B: inserted, on 1 April 2017, by section 91 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 10B(2) heading: replaced, on 1 April 2019, by section 199(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B(2): replaced, on 1 April 2019, by section 199(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B(3) heading: replaced, on 1 April 2019, by section 199(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B(3): replaced, on 1 April 2019, by section 199(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B(4) heading: replaced, on 1 April 2019, by section 199(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B(4): replaced, on 1 April 2019, by section 199(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B list of defined terms *amount*: inserted, on 1 April 2019, by section 199(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B list of defined terms *Commissioner*: inserted, on 1 April 2019, by section 199(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

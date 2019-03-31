@@ -32,7 +32,7 @@
 
 ### Definition
 
-- **(5)** In this section and sections CW 42 and CW 43, **tax charity** means,—
+- **(5)** **Tax charity** means,—
 
   - **(a)** a trustee, a society, or an institution, registered as a charitable entity under the Charities Act 2005:
 
@@ -61,6 +61,7 @@
 - Section CW 41(4): substituted, on 1 April 2008, by section 331 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 41(5) heading: added, on 1 July 2008, by section 20(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41(5): added, on 1 July 2008, by section 20(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41(5): amended, on 1 April 2019, by section 140 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 41(5)﻿(a): amended, on 29 March 2018 (with effect on 1 July 2008), by section 37(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 41(5)﻿(b): amended, on 29 March 2018 (with effect on 1 July 2008), by section 37(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 41(5)﻿(c): amended, on 29 March 2018 (with effect on 1 July 2008), by section 37(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

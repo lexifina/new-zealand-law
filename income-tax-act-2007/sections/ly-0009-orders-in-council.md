@@ -1,0 +1,49 @@
+# Section LY 9: Orders in Council
+
+### Purpose
+
+- **(1)** The purpose of subsection (2) is to provide a power to maintain the intent of the research and development tax credit regime in accordance with its stated purpose in section LY 1(1).
+
+### Order in Council
+
+- **(2)** The Governor-General may, by Order in Council made on the joint recommendation of the Minister of Revenue and the Minister of Research, Science, and Innovation,—
+
+  - **(a)** add the description of an activity or of an expenditure or loss, as applicable, to—
+
+    - **(i)** schedule 21:
+
+    - **(ii)** schedule 21B:
+
+  - **(b)** remove the description of an activity or of an expenditure or loss, as applicable, from—
+
+    - **(i)** schedule 21:
+
+    - **(ii)** schedule 21B.
+
+### Recommendation
+
+- **(3)** Before making a recommendation referred to in subsection (2), the Ministers must be satisfied that—
+
+  - **(a)** they have consulted with persons they consider to be appropriate in light of the relevant addition or removal; and
+
+  - **(b)** they have had regard to—
+
+    - **(i)** the purpose in section LY 1(1) and maintaining the intent of the definitions of research and development activity and eligible research and development expenditure; and
+
+    - **(ii)** the effect of the recommendation on the creation of new scientific or technological knowledge; and
+
+    - **(iii)** the fiscal impact of the recommendation.
+
+### Application for future tax years
+
+- **(4)** An addition or removal by Order in Council under this section must apply for the income year corresponding to the tax year after the tax year in which it is made, and subsequent income years.
+
+### Sunset
+
+- **(5)** An Order in Council under this section expires on the date that is 3 years after the last day of the tax year that the Order first applies for.
+
+*Defined in this Act: eligible research and development expenditure, income year, loss, research and development activity, research and development tax credits, tax year*
+
+## History
+
+- Section LY 9: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).

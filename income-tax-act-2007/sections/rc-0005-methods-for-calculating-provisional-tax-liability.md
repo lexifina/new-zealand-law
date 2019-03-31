@@ -34,7 +34,11 @@
 
 - **(5B)** A person must use the AIM method under section RC 7B to determine their provisional tax liability for the tax year (the *current tax year*), other than a transitional year, if the person—
 
-  - **(a)** has chosen to use the AIM method for the current tax year on or before the first instalment date for them under the AIM method, and the current tax year is not a transitional year; and
+  - **(a)** has chosen to either—
+
+    - **(i)** use the AIM method for the current tax year on or before their first instalment date under the AIM method; or
+
+    - **(ii)** change part-year to use the AIM method for their remaining instalment dates under the AIM method for the current tax year, and they use either the standard method or GST ratio method at the beginning of the current tax year and, before changing to use the AIM method, they met all of their provisional tax obligations under the relevant method, from the beginning of the current tax year; and
 
   - **(b)** has an AIM-capable accounting system that is up-to-date for relevant tax law for the corresponding income year and for determinations under section 91AAX of the Tax Administration Act 1994 for the corresponding income year; and
 
@@ -82,6 +86,7 @@
 - Section RC 5(4): amended, on 1 October 2008, by section 39 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RC 5(5B) heading: inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5(5B): inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5(5B)﻿(a): replaced, on 1 April 2019, by section 248(1) (and see section 248(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RC 5(5C) heading: inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5(5C): inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5 list of defined terms *AIM-capable accounting system*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)

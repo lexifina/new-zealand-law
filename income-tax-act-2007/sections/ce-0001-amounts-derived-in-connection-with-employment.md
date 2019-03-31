@@ -24,6 +24,28 @@
 
 - **(1B)**
 
+### Unrepaid overpayments
+
+- **(1C)** A person who receives an amount that is an unrepaid PAYE income overpayment is treated as deriving the amount in connection with their employment or service—
+
+  - **(a)** for the income year in which they receive the amount, if paragraph (b) does not apply; or
+
+  - **(b)** on the payday for which the employment income information of the employer who paid the amount to the person includes an upwards adjustment for the amount under regulations made under section 23N of the Tax Administration Act 1994.
+
+### Repaid overpayments
+
+- **(1D)** An amount received by a person that is a PAYE-related overpayment is not income of the person to the extent to which—
+
+  - **(a)** the amount has been repaid to the employer who paid the amount to the person:
+
+  - **(b)** the amount is repayable to that employer by the person under an agreement between them and none of the following apply:
+
+    - **(i)** the person breaches the agreement and does not remedy the breach within 2 months:
+
+    - **(ii)** that employer considers that the person will not comply with the agreement in the future:
+
+  - **(c)** the amount is recoverable under section 248 of the Accident Compensation Act 2001.
+
 ### Meaning of accommodation
 
 - **(2)** For the purposes of this section, and sections CE 1B to CE 1E, CW 16B to CW 16F, CW 17CB, CZ 23, CZ 29, and CZ 30 (which relate to accommodation provided in connection with employment), **accommodation**—
@@ -56,6 +78,10 @@
 
   - **(b)** in sections CW 16B to CW 16F, CZ 29, and CZ 30, includes a company that is part of the same group of companies as the employer.
 
+### Persons on shadow payrolls
+
+- **(3B)** A PAYE income payment that is paid by a non-resident employer to a person who undertakes employment services in New Zealand but who remains on the employer’s payroll system in a country or territory outside New Zealand is treated as derived by the person on the 20th day after payment when the employer chooses to deliver their employment income information under section 23J(3) of the Tax Administration Act 1994.
+
 ### Amendment of exclusions by Order in Council
 
 - **(4)** For the purposes of subsection (2), the Governor-General may by Order in Council make regulations to add to the types of accommodation that are excluded by paragraph (b) of the definition of **accommodation** from the rules relating to accommodation provided in connection with employment.
@@ -68,7 +94,7 @@
 
   - **(b)** apply for income years that do not precede the 2015–16 income year.
 
-*Defined in this Act: accommodation, amount, employee share scheme, expenditure on account of an employee, extra pay, income, salary or wages*
+*Defined in this Act: accommodation, amount, employee share scheme, employer, employment income information, expenditure on account of an employee, extra pay, income, income year, New Zealand, non-resident, payday, PAYE income payment, PAYE-related overpayment, salary or wages, unrepaid PAYE income overpayment*
 
 ## History
 
@@ -78,14 +104,29 @@
 - Section CE 1(1)﻿(d): amended, on 29 September 2018, by section 17(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1(1B) heading: repealed, on 1 April 2015, pursuant to section 14(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(1B): repealed, on 1 April 2015, by section 14(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 1(1C) heading: inserted, on 1 April 2019, by section 132(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CE 1(1C): inserted, on 1 April 2019, by section 132(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CE 1(1D) heading: inserted, on 1 April 2019, by section 132(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CE 1(1D): inserted, on 1 April 2019, by section 132(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CE 1(2) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 24(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CE 1(2): replaced, on 1 April 2015, by section 14(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(3) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(3): inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 1(3B) heading: inserted, on 1 April 2019, by section 17(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1(3B): inserted, on 1 April 2019, by section 17(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1(4) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(4): inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5): inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 24(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CE 1 list of defined terms *employee share scheme*: inserted, on 29 September 2018, by section 17(3)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms *employer*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms *employment income information*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms *income year*: inserted, on 1 April 2019, by section 132(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CE 1 list of defined terms *New Zealand*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms *non-resident*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms *payday*: inserted, on 1 April 2019, by section 132(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CE 1 list of defined terms *PAYE income payment*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms *PAYE-related overpayment*: inserted, on 1 April 2019, by section 132(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CE 1 list of defined terms *share purchase agreement*: repealed, on 29 September 2018, by section 17(3)﻿(c) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms *unrepaid PAYE income overpayment*: inserted, on 1 April 2019, by section 132(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

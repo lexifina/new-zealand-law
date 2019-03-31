@@ -3155,6 +3155,10 @@
 
 > Heading: inserted, on 1 July 2018, by section 39(1) (and see section 39(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
+> Heading: inserted, on 1 April 2019, by section 205 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Heading: inserted, on 1 April 2019, by section 7 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
 
 *Arrangements involving dividend stripping*
 
@@ -3299,6 +3303,14 @@
 *Arrangements involving establishments and non-resident businesses*
 
 - [Section GB 54: Arrangements involving establishments](sections/gb-0054-arrangements-involving-establishments.md)
+
+*Arrangements involving tax credits for charitable or other public benefit gifts*
+
+- [Section GB 55: Arrangements involving tax credits for charitable or other public benefit gifts](sections/gb-0055-arrangements-involving-tax-credits-for-charitable-or-other-public-bene.md)
+
+*Arrangements involving research and development tax credits*
+
+- [Section GB 56: Arrangements involving research and development tax credits](sections/gb-0056-arrangements-involving-research-and-development-tax-credits.md)
 
 #### Subpart GC: Market value substituted
 
@@ -4396,6 +4408,21 @@
 
 - [Section LU 1: Tax credits for mineral miners](sections/lu-0001-tax-credits-for-mineral-miners.md)
 
+#### Subpart LY: Research and development tax credits
+
+> Subpart LY: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+- [Section LY 1: Research and development tax credits](sections/ly-0001-research-and-development-tax-credits.md)
+- [Section LY 2: Key terms](sections/ly-0002-key-terms.md)
+- [Section LY 3: When this subpart applies](sections/ly-0003-when-this-subpart-applies.md)
+- [Section LY 4: Calculation of tax credit](sections/ly-0004-calculation-of-tax-credit.md)
+- [Section LY 5: Eligible research and development expenditure](sections/ly-0005-eligible-research-and-development-expenditure.md)
+- [Section LY 6: Contracted research and development expenditure](sections/ly-0006-contracted-research-and-development-expenditure.md)
+- [Section LY 7: Foreign research and development expenditure](sections/ly-0007-foreign-research-and-development-expenditure.md)
+- [Section LY 8: Carry forward for remaining research and development tax credits](sections/ly-0008-carry-forward-for-remaining-research-and-development-tax-credits.md)
+- [Section LY 9: Orders in Council](sections/ly-0009-orders-in-council.md)
+- [Section LY 10: Evaluation](sections/ly-0010-evaluation.md)
+
 #### Subpart LZ: Terminating provisions
 
 > Heading: repealed, on 30 June 2014, by section 134 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -4680,6 +4707,7 @@
 - [Section OB 8: ICA resident withholding tax withheld](sections/ob-0008-ica-resident-withholding-tax-withheld.md)
 - [Section OB 9: ICA dividend derived with imputation credit](sections/ob-0009-ica-dividend-derived-with-imputation-credit.md)
 - [Section OB 9B: ICA attributed PIE income with imputation credit](sections/ob-0009b-ica-attributed-pie-income-with-imputation-credit.md)
+- [Section OB 9C: ICA credit for research and development tax credit](sections/ob-0009c-ica-credit-for-research-and-development-tax-credit.md)
 - [Section OB 10: ICA dividend derived with FDP credit](sections/ob-0010-ica-dividend-derived-with-fdp-credit.md) *(repealed)*
 - [Section OB 11: ICA payment of FDP](sections/ob-0011-ica-payment-of-fdp.md) *(repealed)*
 - [Section OB 12: ICA transfer from FDP account](sections/ob-0012-ica-transfer-from-fdp-account.md) *(repealed)*
@@ -5161,6 +5189,7 @@
 - [Section OK 5: MACA distribution with Maori authority credit](sections/ok-0005-maca-distribution-with-maori-authority-credit.md)
 - [Section OK 6: MACA dividend derived with imputation credit](sections/ok-0006-maca-dividend-derived-with-imputation-credit.md)
 - [Section OK 6B: MACA attributed PIE income with imputation credit](sections/ok-0006b-maca-attributed-pie-income-with-imputation-credit.md)
+- [Section OK 6C: MACA research and development tax credit](sections/ok-0006c-maca-research-and-development-tax-credit.md)
 - [Section OK 7: MACA dividend derived with FDP credit](sections/ok-0007-maca-dividend-derived-with-fdp-credit.md) *(repealed)*
 - [Section OK 8: MACA resident withholding tax withheld](sections/ok-0008-maca-resident-withholding-tax-withheld.md)
 - [Section OK 9: MACA reversal of tax advantage arrangement](sections/ok-0009-maca-reversal-of-tax-advantage-arrangement.md)
@@ -5294,6 +5323,7 @@
 - [Section OP 10: Consolidated ICA allocation from company with overpaid provisional tax](sections/op-0010-consolidated-ica-allocation-from-company-with-overpaid-provisional-tax.md)
 - [Section OP 11: Consolidated ICA payment of further income tax](sections/op-0011-consolidated-ica-payment-of-further-income-tax.md)
 - [Section OP 11B: Consolidated ICA expenditure on research and development](sections/op-0011b-consolidated-ica-expenditure-on-research-and-development.md) *(repealed)*
+- [Section OP 11C: Consolidated ICA credit for research and development tax credit](sections/op-0011c-consolidated-ica-credit-for-research-and-development-tax-credit.md)
 - [Section OP 12: Consolidated ICA dividend derived with imputation credit](sections/op-0012-consolidated-ica-dividend-derived-with-imputation-credit.md)
 - [Section OP 13: Consolidated ICA dividend derived with FDP credit](sections/op-0013-consolidated-ica-dividend-derived-with-fdp-credit.md) *(repealed)*
 - [Section OP 14: Consolidated ICA payment of FDP](sections/op-0014-consolidated-ica-payment-of-fdp.md) *(repealed)*
@@ -5686,6 +5716,7 @@
 - [Section RD 7: Extra pay](sections/rd-0007-extra-pay.md)
 - [Section RD 7B: Treatment of certain benefits under employee share schemes](sections/rd-0007b-treatment-of-certain-benefits-under-employee-share-schemes.md)
 - [Section RD 8: Schedular payments](sections/rd-0008-schedular-payments.md)
+- [Section RD 8B: Treatment of PAYE-related overpayments](sections/rd-0008b-treatment-of-paye-related-overpayments.md)
 
 *Calculating amounts of tax*
 
@@ -5711,9 +5742,9 @@
 *Paying amounts of tax*
 
 - [Section RD 21: When amounts of tax not withheld or payment insufficient](sections/rd-0021-when-amounts-of-tax-not-withheld-or-payment-insufficient.md)
-- [Section RD 22: Returns for amounts of tax paid to Commissioner](sections/rd-0022-returns-for-amounts-of-tax-paid-to-commissioner.md)
+- [Section RD 22: Providing employment income information to Commissioner](sections/rd-0022-providing-employment-income-information-to-commissioner.md)
 - [Section RD 23: Bonds given by employers of certain non-resident employees](sections/rd-0023-bonds-given-by-employers-of-certain-non-resident-employees.md)
-- [Section RD 24: Exemption certificates for non-resident contractors](sections/rd-0024-exemption-certificates-for-non-resident-contractors.md)
+- [Section RD 24: Exemptions for non-resident contractors](sections/rd-0024-exemptions-for-non-resident-contractors.md)
 
 *Fringe benefit tax (FBT) rules and fringe benefits*
 
@@ -5970,7 +6001,7 @@
 - [Section RM 2: Refunds for overpaid tax](sections/rm-0002-refunds-for-overpaid-tax.md)
 - [Section RM 3: Refunds for overpaid FDP](sections/rm-0003-refunds-for-overpaid-fdp.md) *(repealed)*
 - [Section RM 4: Overpayment on amended assessment](sections/rm-0004-overpayment-on-amended-assessment.md)
-- [Section RM 5: Overpayment on income statements](sections/rm-0005-overpayment-on-income-statements.md)
+- [Section RM 5: Overpayment on income statements](sections/rm-0005-overpayment-on-income-statements.md) *(repealed)*
 - [Section RM 6: Refunds after 4-year period ends](sections/rm-0006-refunds-after-4-year-period-ends.md) *(repealed)*
 - [Section RM 6B: Refunds for overpaid AIM method instalments](sections/rm-0006b-refunds-for-overpaid-aim-method-instalments.md)
 - [Section RM 7: Refunds to PAYE intermediaries](sections/rm-0007-refunds-to-paye-intermediaries.md)
@@ -6046,7 +6077,7 @@
 *Employers’ responsibilities*
 
 - [Section RP 7: General responsibilities of employers](sections/rp-0007-general-responsibilities-of-employers.md)
-- [Section RP 8: Information required from employers](sections/rp-0008-information-required-from-employers.md)
+- [Section RP 8: Information for PAYE intermediaries](sections/rp-0008-information-for-paye-intermediaries.md)
 - [Section RP 9: Authorised transfers from accounts](sections/rp-0009-authorised-transfers-from-accounts.md)
 - [Section RP 10: When transfers from accounts not authorised](sections/rp-0010-when-transfers-from-accounts-not-authorised.md)
 - [Section RP 11: Employer's superannuation cash contributions](sections/rp-0011-employer-s-superannuation-cash-contributions.md)
@@ -6278,7 +6309,9 @@
 - [Schedule 18C: Breeds and classes of bloodstock](schedules/0018c-breeds-and-classes-of-bloodstock.md)
 - [Schedule 19: Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant or making of noise](schedules/0019-expenditure-in-avoiding-remedying-or-mitigating-detrimental-effects-of.md)
 - [Schedule 20: Expenditure on farming, horticultural, aquacultural, and forestry improvements](schedules/0020-expenditure-on-farming-horticultural-aquacultural-and-forestry-improve.md)
+- [Schedule 21: Excluded activities for research and development activities tax credits](schedules/0021-excluded-activities-for-research-and-development-activities-tax-credit.md)
 - [Schedule 21: Expenditure and activities related to research and development](schedules/0021-expenditure-and-activities-related-to-research-and-development.md) *(repealed)*
+- [Schedule 21B: Expenditure or loss for research and development tax credits](schedules/0021b-expenditure-or-loss-for-research-and-development-tax-credits.md)
 - [Schedule 22: Proscribed R&D activities](schedules/0022-proscribed-r-d-activities.md)
 - [Schedule 23: Meaning of permanent establishment](schedules/0023-meaning-of-permanent-establishment/index.md)
 - [Schedule 24: International tax rules: grey list countries](schedules/0024-international-tax-rules-grey-list-countries.md)

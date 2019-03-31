@@ -17,13 +17,13 @@
 
 - **(1C)** This section does not apply to—
 
-  - **(a)** a non-resident seasonal worker who—
+  - **(a)** a non-resident seasonal worker—
 
-    - **(i)** has a tax code under section 24B(3C) of the Tax Administration Act 1994; or
+    - **(i)** who has notified their employer of their tax code, for which *see* section RD 10(2C):
 
-    - **(ii)** has notified their employer of their tax code under section 24B(3)﻿(gb) of that Act:
+    - **(ii)** to whom schedule 5, part B, clause 3 of the Tax Administration Act 1994 applies:
 
-  - **(b)** an employee who has a no notification tax code under section 24B(3B) of that Act.
+  - **(b)** an employee who has a non-notified tax code referred to in schedule 2, part A, clause 3.
 
 ### Rates applying
 
@@ -39,7 +39,7 @@
 
 ### When secondary tax codes apply
 
-- **(3)** Despite subsection (2), if the person pays an amount of extra pay to an employee in relation to which the employee has notified the person that a secondary code under section 24B(3)﻿(bb), (c), (d), or (e) of the Tax Administration Act 1994 applies, the rate under schedule 2, part B, table 1 applying to the extra pay is determined using the formula—
+- **(3)** Despite subsection (2), if the person pays an amount of extra pay to an employee in relation to which the employee has notified the person that a secondary code under schedule 5, part A, clause 4, rows 3 to 6 of the Tax Administration Act 1994 applies, the rate under schedule 2, part B, table 1 applying to the extra pay is determined using the formula—
 
 > extra pay + annualised amount + low threshold amount.
 
@@ -71,11 +71,12 @@
 - Section RD 17(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B): amended (with effect on 1 April 2008), on 18 March 2019, by section 256(1) (and see section 256(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 17(1C) heading: inserted, on 29 March 2018, by section 206(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 17(1C): inserted, on 29 March 2018, by section 206(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 17(1C): replaced, on 1 April 2019, by section 206(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(3): amended, on 1 April 2019, by section 206(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17 list of defined terms *non-resident seasonal worker*: inserted, on 29 March 2018, by section 206(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

@@ -54,18 +54,26 @@
 
 ### When subsection (8) applies
 
-- **(7)** Subsection (8) applies when an employer to whom section RD 22(2B) (Returns for amounts of tax paid to Commissioner) and section 46(1) of the Tax Administration Act 1994 apply—
-
-  - **(a)** has made an election under section RD 7B (Treatment of certain benefits under employee share schemes) to withhold and pay an amount of tax in relation to a benefit received by an employee share scheme beneficiary under this section; or
-
-  - **(b)** is required to furnish an employer monthly schedule under section 46(6B) of the Tax Administration Act 1994 in relation to a benefit received by an employee share scheme beneficiary under this section.
+- **(7)** Subsection (8) applies when an employer is required to provide employment income information under sections RD 22(3) (Providing employment income information to Commissioner) and 23E to 23H of the Tax Administration Act 1994, as modified by section 23K of that Act, in relation to a benefit received under an employee share scheme.
 
 ### Deferral of income recognition
 
-- **(8)** Despite section CE 1(1)﻿(d), the employee share scheme beneficiary is treated as deriving employment income in relation to the benefit in the PAYE income payment form period after the 1 in which they receive the benefit.
+- **(8)** Despite section CE 1(1)﻿(d), the employee share scheme beneficiary is treated as deriving employment income in relation to the benefit on the ESS deferral date.
 
-*Defined in this Act: amount, amount of tax, consideration, deduction, employee, employee share scheme, employee share scheme beneficiary, employer, employer monthly schedule, employment income, foreign-sourced amount, income, market value, non-residents’ foreign-sourced income, pay, PAYE income payment form period, replacement employee share scheme, resident in New Zealand, share, share scheme taxing date*
+### Meaning of ESS deferral date
+
+- **(9)** For the purposes of this section and sections RD 6 and RD 7B (which relate to employee share schemes), the **ESS deferral date** is the 20th day after the share scheme taxing date for the employee share scheme beneficiary.
+
+*Defined in this Act: amount, amount of tax, consideration, deduction, employee, employee share scheme, employee share scheme beneficiary, employer, employment income, employment income information, ESS deferral date, foreign-sourced amount, income, market value, non-residents’ foreign-sourced income, pay, replacement employee share scheme, resident in New Zealand, share, share scheme taxing date*
 
 ## History
 
 - Section CE 2: replaced, on 29 September 2018, by section 19 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2(7): replaced, on 1 April 2019, by section 20(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2(8): amended, on 1 April 2019, by section 20(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2(9) heading: inserted, on 1 April 2019, by section 20(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2(9): inserted, on 1 April 2019, by section 20(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2 list of defined terms *employer monthly schedule*: repealed, on 1 April 2019, by section 20(4)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2 list of defined terms *employment income information*: inserted, on 1 April 2019, by section 20(4)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2 list of defined terms *ESS deferral date*: inserted, on 1 April 2019, by section 20(4)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2 list of defined terms *PAYE income payment form period*: repealed, on 1 April 2019, by section 20(4)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

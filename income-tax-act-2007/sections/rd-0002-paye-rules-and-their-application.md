@@ -12,7 +12,7 @@
 
   - **(d)** sections RP 2 to RP 16 (which relate to PAYE intermediaries); and
 
-  - **(e)** sections 24, 24B to 24P, 48, 124H to 124R, 133, Part 9, and sections 167 to 169 of the Tax Administration Act 1994.
+  - **(e)** subparts 3C and 3D, sections 22AA, 124H to 124R, 133, Part 9, sections 167 to 169, and schedules 4 and 5 of the Tax Administration Act 1994.
 
 ### Application
 
@@ -27,4 +27,4 @@
 ## History
 
 - Section RD 2(1)﻿(b): substituted, on 6 January 2010, by section 502 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 2(1)﻿(e): replaced, on 18 March 2019, by section 251(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RD 2(1)﻿(e): replaced, on 1 April 2019, by section 251(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

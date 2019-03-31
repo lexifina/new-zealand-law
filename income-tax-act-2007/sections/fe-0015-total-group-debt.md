@@ -8,7 +8,7 @@
 
     - **(i)** provides funds to the natural person, the entity, or another member of the group; and
 
-    - **(ii)** gives rise to an amount for which the natural person, the entity, or another member of the group, would have a deduction; and:
+    - **(ii)** gives rise to an amount for which the natural person, the entity, or another member of the group, would have a deduction; and
 
     - **(iii)** the deduction is not denied under section FH 3 (Payments under financial instruments producing deduction without income) as an unrecognised amount under section FH 3(2) or under section FH 7 or FH 11 (which provide for the matching of deductions and income from multi-jurisdictional arrangements):
 

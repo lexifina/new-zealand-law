@@ -14,7 +14,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **prescribed amount** is $26,156:
+  - **(a)** **prescribed amount** is $26,572:
 
   - **(b)** **net family scheme income** is the net family scheme income, calculated using the formula in section ME 3, for a relationship period containing the entitlement period, of—
 
@@ -41,7 +41,7 @@
 - Section ME 1 heading: substituted, on 1 April 2008, by section 480(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by section 480(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 113(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)﻿(a): amended, on 1 April 2018, by section 52(1) (and see section 52(2) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section ME 1(3)﻿(a): amended, on 1 April 2019, by clause 3(1) (and see clause 3(2) for application) of the Income Tax (Minimum Family Tax Credit) Order 2018 (LI 2018/239).
 - Section ME 1(3)﻿(b): amended, on 1 April 2008, by section 480(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms *family tax credit*: repealed, on 1 April 2008, by section 480(4)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 480(4)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -18,8 +18,9 @@
 
 - **(4)** If the taxpayer derives a dividend to which subsection (2) applies, they do not have a credit under section LE 1 (Tax credits for imputation credits) for an imputation credit attached to the dividend.
 
-*Defined in this Act: amount, dividend, filing taxpayer, imputation credit, non-filing taxpayer, non-resident passive income, NRWT, schedular income, schedular income tax liability, terminal tax*
+*Defined in this Act: amount, dividend, filing taxpayer, imputation credit, non-resident passive income, NRWT, schedular income, schedular income tax liability, terminal tax*
 
 ## History
 
 - Section RB 3(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 497(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RB 3 list of defined terms *non-filing taxpayer*: repealed, on 1 April 2019, by section 246 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

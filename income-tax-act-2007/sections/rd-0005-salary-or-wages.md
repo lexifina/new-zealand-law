@@ -10,7 +10,7 @@
 
     - **(i)** a bonus, commission, gratuity, overtime pay, or other pay of any kind; and
 
-    - **(ii)** a payment described in subsections (2) to (8); and
+    - **(ii)** a payment described in subsections (2) to (10); and
 
     - **(iii)** an accident compensation earnings-related payment; and
 
@@ -86,6 +86,8 @@
 
   - **(bg)** weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, clause 54, 55, 58, or 59 of the Veterans’ Support Act 2014:
 
+  - **(bh)** the amount of an honorarium that is paid by the Fire and Emergency New Zealand to a volunteer as defined in section CW 62B(4):
+
   - **(c)** a basic grant and independent circumstances grant made under regulations made under section 193 of the Education Act 1964, section 303 of the Education Act 1989, or an enactment substituted for those sections.
 
 ### Parental leave and preterm baby payments
@@ -100,11 +102,15 @@
 
 - **(9)** An amount of an employer's superannuation cash contribution that an employee chooses to have treated as salary or wages under section RD 68 is included in salary or wages.
 
-*Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employee, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension*
+### Unrepaid PAYE income overpayments
+
+- **(10)** An unrepaid PAYE income overpayment that is treated as salary or wages under section RD 8B(2)﻿(a) is included in salary or wages.
+
+*Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employee, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, New Zealand superannuation, pay, salary or wages, schedular payment, unrepaid PAYE income overpayment, veteran’s pension*
 
 ## History
 
-- Section RD 5(1)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 504(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(1)﻿(b)﻿(ii): amended, on 1 April 2019, by section 252(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 5(1)﻿(b)﻿(iiib): inserted, on 5 December 2017, by section 30 of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section RD 5(1)﻿(b)﻿(iv): repealed (with effect on 7 December 2014), on 31 March 2015, by section 14(1) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(1)﻿(c)﻿(v): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 126(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -127,6 +133,7 @@
 - Section RD 5(6)﻿(be): inserted, on 31 March 2015, by section 14(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)﻿(bf): inserted, on 31 March 2015, by section 14(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)﻿(bg): inserted, on 31 March 2015, by section 14(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section RD 5(6)﻿(bh): inserted, on 1 April 2019, by section 252(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 5(6)﻿(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 122(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 5(7) heading: replaced, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section RD 5(7): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
@@ -135,7 +142,10 @@
 - Section RD 5(8): amended, on 1 April 2015, by section 138 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RD 5(9) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 504(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(9): added (with effect on 1 April 2008), on 6 October 2009, by section 504(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(10) heading: inserted, on 1 April 2019, by section 252(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RD 5(10): inserted, on 1 April 2019, by section 252(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 5 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 504(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms *employee*: inserted (with effect on 1 April 2008), on 27 February 2014, by section 123(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RD 5 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 504(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms *living alone payment*: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section RD 5 list of defined terms *unrepaid PAYE income overpayment*: inserted, on 1 April 2019, by section 252(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
