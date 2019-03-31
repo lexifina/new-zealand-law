@@ -6,7 +6,7 @@
 
   **local authority** means a local authority within the meaning of the Local Government Act 2002
 
-  **society** means any building society within the meaning of the Building Societies Act 1965, any industrial and provident society registered or deemed to be registered under the Industrial and Provident Societies Act 1908, or any friendly society or branch thereof or credit union registered or deemed to be registered under the Friendly Societies and Credit Unions Act 1982
+  **society** means any building society within the meaning of the Building Societies Act 1965, any industrial and provident society registered or deemed to be registered under the Industrial and Provident Societies Act 1908, or any friendly society or branch thereof or credit union registered, deemed to be registered, or incorporated under the Friendly Societies and Credit Unions Act 1982
 
   **trustees of a superannuation fund** means the trustees or administering body of any pension plan or superannuation fund; and includes the Government Superannuation Fund Authority and the Board of Trustees of the National Provident Fund.
 
@@ -40,6 +40,7 @@
 
 - Section 65(1) *bank*: replaced, on 22 May 1998, by section 22(1) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
 - Section 65(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 65(1) *society*: amended, on 1 April 2019, by section 55(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 65(1) *society*: amended, on 1 April 1983, by section 161(1) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
 - Section 65(1) *trustees of a superannuation fund*: amended, on 2 October 2001, by section 40 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 65(1) *trustees of a superannuation fund*: amended, on 1 October 1995, by section 31 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
