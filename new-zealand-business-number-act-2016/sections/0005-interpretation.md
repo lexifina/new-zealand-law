@@ -26,7 +26,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** if the trust has more than 1 trustee, the trustees acting jointly in their capacity as trustees:
 
-- **(g)** a society, a branch of a society, or a credit union registered or deemed to be registered under the Friendly Societies and Credit Unions Act 1982:
+- **(g)** a society or a branch of a society registered or deemed to be registered under the Friendly Societies and Credit Unions Act 1982:
 
 - **(h)** a thing that regulations declare to be an entity for the purposes of this Act, either generally or in specified circumstances
 
@@ -74,4 +74,5 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *entity* paragraph (g): amended, on 1 April 2019, by section 59(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 5 *government agency* paragraph (e): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

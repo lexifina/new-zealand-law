@@ -21,4 +21,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 New Zealand Business Number (Primary Business Data) Order 2018
 
+Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): section 59
+
 Intelligence and Security Act 2017 (2017 No 10): section 335
