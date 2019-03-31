@@ -20,7 +20,7 @@
 
 - **(5)** Notice of the giving of a direction under subsection (1) shall be published by the Registrar in the *Gazette* and in some newspaper in general circulation in the neighbourhood of the registered office of the credit union.
 
-- **(6)** Nothing in any direction given under this section shall make it unlawful for a credit union to borrow from a bank under section 109(2) if the credit union has first obtained the consent in writing of the Registrar.
+- **(6)** Nothing in any direction given under this section shall make it unlawful for a credit union to borrow from a bank if the credit union has first obtained the consent in writing of the Registrar.
 
 - **(7)** For the purposes of this section and of any direction given under it, if any indebtedness of a member to a credit union is set off to any extent against the share capital credited to him, then, to that extent, the setting off shall be treated as a repayment of that share capital.
 
@@ -31,3 +31,7 @@
 - **(10)** Subject to subsection (9), any obligation to make to a credit union a payment which the credit union is prohibited from accepting by a direction under this section shall be wholly rescinded.
 
 - **(11)** A credit union may, within 1 month after the date of publication of a direction in the *Gazette* under subsection (5), appeal to the High Court against the whole or any part of the direction; but, until the appeal is determined, the direction shall have effect according to its tenor.
+
+## History
+
+- Section 139(6): amended, on 1 April 2019, by section 40 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).

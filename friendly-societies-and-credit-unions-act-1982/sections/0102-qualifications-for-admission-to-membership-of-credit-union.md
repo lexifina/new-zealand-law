@@ -10,7 +10,7 @@
 
   - **(d)** being employed by a particular employer or particular employers:
 
-  - **(e)** being a member of a bona fide organisation or bona fide organisations or being otherwise associated with members of the organisation or organisations for a purpose other than that of forming a society to be registered as a credit union:
+  - **(e)** being a member of a bona fide organisation or bona fide organisations or being otherwise associated with members of the organisation or organisations for a purpose other than that of incorporating a credit union:
 
   - **(f)** any other qualification that can be objectively determined:
 
@@ -37,5 +37,6 @@
 ## History
 
 - Section 102(1): substituted, on 22 November 2006, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 102(1)﻿(e): amended, on 1 April 2019, by section 18 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 102(2): substituted, on 22 November 2006, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 - Section 102(4): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

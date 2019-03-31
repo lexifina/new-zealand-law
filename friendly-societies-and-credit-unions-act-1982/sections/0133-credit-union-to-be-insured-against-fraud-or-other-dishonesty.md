@@ -1,6 +1,6 @@
 # Section 133: Credit union to be insured against fraud or other dishonesty
 
-- **(1)** No society shall be registered as a credit union unless the Registrar is satisfied that, on registration, there will be in force in relation to that society a policy of insurance complying with the requirements of this section.
+- **(1)** A credit union must have a policy of insurance that complies with the requirements of this section.
 
 - **(2)** In order to comply with this section, a policy of insurance—
 
@@ -14,10 +14,12 @@
 
 - **(3)** In this section, **prescribed** means prescribed from time to time by the Governor-General by Order in Council; and different exceptions, amounts, limits, and conditions may be prescribed in respect of different credit unions or classes of credit union.
 
-- **(4)** Notwithstanding any amount prescribed for the purpose of subsection (2)﻿(b), a policy of insurance will still comply with this section if that prescribed amount is reduced by the amount the credit union has obtained as security in respect of the fidelity of its officers pursuant to section 114(2) or section 114(4).
+- **(4)**
 
 - **(5)** Every credit union which, at any time, fails to maintain in force a policy of insurance complying with the requirements of this section, and every member of the committee of management of such a credit union, commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
 ## History
 
+- Section 133(1): replaced, on 1 April 2019, by section 32(1) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 133(4): repealed, on 1 April 2019, by section 32(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 133(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

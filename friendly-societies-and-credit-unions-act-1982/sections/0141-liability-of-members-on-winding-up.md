@@ -1,6 +1,6 @@
 # Section 141: Liability of members on winding up
 
-Where a credit union is wound up pursuant to section 138, the liability of a present or past member of the credit union to contribute for payment of the debts and liabilities of the credit union, the expenses of winding up, and the adjustment of the rights of contributories amongst themselves, shall be qualified as follows:
+Where a credit union is wound up pursuant to section 137A or 138, the liability of a present or past member of the credit union to contribute for payment of the debts and liabilities of the credit union, the expenses of winding up, and the adjustment of the rights of contributories amongst themselves, shall be as follows:
 
 - **(a)** no person who ceased to be a member not less than 1 year before the beginning of the winding up shall be liable to contribute:
 
@@ -14,4 +14,6 @@ Where a credit union is wound up pursuant to section 138, the liability of a pre
 
 ## History
 
+- Section 141: amended, on 1 April 2019, by section 42(1) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 141: amended, on 1 April 2019, by section 42(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 141(d): amended, on 31 August 2012, by section 16 of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).

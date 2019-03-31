@@ -1,3 +1,7 @@
 # Section 116: Priority on death, bankruptcy, etc, of officer
 
-The provisions of section 36 (which relates to the priority of claims on the death or bankruptcy of an officer of a society or branch registered under Part 2) shall, as far as they are applicable and with any necessary modification, apply in respect of officers of a credit union as if they were officers of a society registered under the said Part 2.
+*[repealed]*
+
+## History
+
+- Section 116: repealed, on 1 April 2019, by section 29 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).

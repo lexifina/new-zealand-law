@@ -1,17 +1,7 @@
 # Section 115: Duty of officers of credit union to account
 
-- **(1)** Every officer of a credit union having the receipt or charge of money shall—
+*[repealed]*
 
-  - **(a)** at such times as he is required to do so by the rules of the credit union; or
+## History
 
-  - **(b)** on demand; or
-
-  - **(c)** on notice in writing requiring him to do so given or left at his last or usual place of residence,—
-
-  render such account as may be required by the credit union, or by the trustees or committee of management of the credit union; and shall, on demand or on notice as in paragraph (c), pay over all money and deliver all property in his hands or custody to such person as the credit union, or the trustees or the committee, may appoint.
-
-- **(2)** In case of any neglect or refusal to deliver the account or to pay over the money or to deliver the property in accordance with subsection (1), the trustees or authorised officers of the credit union—
-
-  - **(a)** may sue upon any bond or security given under section 114; or
-
-  - **(b)** may apply to the District Court for an order requiring the officer to remedy that neglect or to comply with the provisions of subsection (1).
+- Section 115: repealed, on 1 April 2019, by section 29 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).

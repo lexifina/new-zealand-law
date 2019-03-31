@@ -12,13 +12,19 @@
 
 - **(5)** The manner of holding meetings (and of giving notice, when required, of the business to be transacted at any meeting), provision for the calling of an annual general meeting, and the manner of making, altering, or rescinding rules.
 
-- **(6)** The appointment and removal of a committee of management (by whatever name), of a treasurer and other officers, and of trustees.
+- **(6)** The appointment and removal of a committee of management (by whatever name known) and of other officers.
+
+> Schedule 4 clause 6: replaced, on 1 April 2019, by section 53(1) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 - **(7)** The denomination of share capital and a determination of the minimum and maximum amount of the interest in the shares of the credit union which may be held by any member.
 
 - **(8)** Provision for the manner of withdrawal of shares and for payment of the balance due thereon on withdrawal from the credit union.
 
 - **(9)** The mode and circumstances, expressed either generally or specifically, in which loans to members are to be made and repaid, including any special provision for the insurance of members in relation to loans made to them.
+
+- **(9A)** Whether or not the credit union is to make loans of the kind referred to in section 110(1)﻿(b) and, if it is, the mode and circumstances, expressed either generally or specifically, in which the loans are to be made and repaid, including any special provision for the insurance of any person to whom a loan is made.
+
+> Schedule 4 clause 9A: inserted, on 1 April 2019, by section 53(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 - **(10)** The investment of funds, the keeping of the accounts, and the audit of the accounts at least once a year.
 
@@ -36,10 +42,16 @@
 
 - **(16)** The right of members of the credit union to apply to the Registrar for an investigation of the affairs of the credit union.
 
-- **(17)** Provision for the dissolution of the credit union, including provision requiring any assets remaining after the payment of debts, repayment of share capital, and discharge of other liabilities—
+- **(16A)** Provision about when, and by whom, a request may be made under section 140(2)﻿(b).
 
-  - **(a)** to be transferred to another credit union, or association of credit unions; or
+> Schedule 4 clause 16A: inserted, on 1 April 2019, by section 53(3) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+- **(17)** Provision requiring, on the credit union’s winding-up under section 137A or 138 or on or before its removal from the register under section 140, any assets remaining after the payment of debts, repayment of share capital, and discharge of other liabilities—
+
+  - **(a)** to be transferred to another credit union, or an association of credit unions; or
 
   - **(b)** if not so transferred, to be applied for charitable purposes.
+
+> Schedule 4 clause 17: replaced, on 1 April 2019, by section 53(4) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 - **(18)** Such other matters as may be specified by the Registrar.

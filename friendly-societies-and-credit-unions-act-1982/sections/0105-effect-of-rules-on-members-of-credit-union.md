@@ -1,6 +1,12 @@
 # Section 105: Effect of rules on members of credit union
 
-- **(1)** The rules of a credit union shall bind the credit union and its members and all persons claiming through them respectively to the same extent as if each member had subscribed his name, and there were in such rules a covenant on the part of himself, his executors, and administrators to conform to such rules subject to the provisions of this Act.
+- **(1)** The rules of a credit union are binding, in accordance with their terms, as between—
+
+  - **(a)** the credit union and each member; and
+
+  - **(b)** each member.
+
+- **(1A)** Subsection (1) is subject to the rest of this Act.
 
 - **(2)** Subject to subsection (3), all money payable by a member to a credit union shall be deemed to be a debt due from the member to the credit union, and shall be recoverable as such.
 
@@ -14,4 +20,6 @@
 
 ## History
 
+- Section 105(1): replaced, on 1 April 2019, by section 21 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 105(1A): inserted, on 1 April 2019, by section 21 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 105(4): substituted, on 22 November 2006, by section 7 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

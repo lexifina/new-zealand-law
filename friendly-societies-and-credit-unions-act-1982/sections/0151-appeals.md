@@ -10,7 +10,7 @@
 
 - **(2)** Except where otherwise provided by this Act, every such appeal shall be brought within 1 month after the date on which the appellant was notified of the decision appealed against, or within such further period as the court may allow.
 
-- **(3)** Where a decision of the Registrar is to cancel or suspend any registration or suspend any business, then, except where this Act otherwise provides, that decision shall be of no effect until,—
+- **(3)** Where a decision of the Registrar under Part 2 is to cancel or suspend any registration or suspend any business, then, except where this Act otherwise provides, that decision shall be of no effect until,—
 
   - **(a)** where notice of an appeal against that decision has been given within the period specified in subsection (2), the appeal is determined; or
 
@@ -29,3 +29,7 @@
   - **(b)** give to the Registrar such directions as it thinks just as to the reconsideration or otherwise of the whole or any part of the matter that is referred back for reconsideration.
 
 - **(8)** The Registrar shall, in reconsidering any matter so referred back to him, have regard to the court's reasons for giving a direction and to the court's directions under subsection (7).
+
+## History
+
+- Section 151(3): amended, on 1 April 2019, by section 46 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).

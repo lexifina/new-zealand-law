@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 
 ### Part 1: Registrar and officers
 
@@ -20,6 +21,8 @@
 
 ### Part 2: Friendly and other societies
 
+> Heading: inserted, on 1 April 2019, by section 12 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
 > Heading: replaced, on 1 April 2014, by section 67 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 
@@ -30,7 +33,7 @@
 - [Section 13: Certain societies not disentitled to registration because of division of funds](sections/0013-certain-societies-not-disentitled-to-registration-because-of-division.md)
 - [Section 14: Branches to be registered concurrently with society](sections/0014-branches-to-be-registered-concurrently-with-society.md)
 - [Section 15: Actuary to certify rates of contributions before registration](sections/0015-actuary-to-certify-rates-of-contributions-before-registration.md)
-- [Section 16: Revising Barrister may examine rules](sections/0016-revising-barrister-may-examine-rules.md)
+- [Section 16: Revising Barrister may examine rules](sections/0016-revising-barrister-may-examine-rules.md) *(repealed)*
 - [Section 17: Acknowledgment of registration](sections/0017-acknowledgment-of-registration.md)
 - [Section 18: Refusal to register](sections/0018-refusal-to-register.md)
 - [Section 19: Establishment of new branches](sections/0019-establishment-of-new-branches.md)
@@ -41,8 +44,8 @@
 
 - [Section 22: Acknowledgment of registration deemed to be acknowledgment of rules](sections/0022-acknowledgment-of-registration-deemed-to-be-acknowledgment-of-rules.md)
 - [Section 23: Amendment of rules](sections/0023-amendment-of-rules.md)
-- [Section 24: Revising Barrister or actuary may examine amendments](sections/0024-revising-barrister-or-actuary-may-examine-amendments.md)
-- [Section 25: Acknowledgment of registration of amendment of rules](sections/0025-acknowledgment-of-registration-of-amendment-of-rules.md)
+- [Section 24: Actuary may examine amendments](sections/0024-actuary-may-examine-amendments.md)
+- [Section 25: Registration of amendment of rules](sections/0025-registration-of-amendment-of-rules.md)
 - [Section 26: Amendment of rules by Registrar](sections/0026-amendment-of-rules-by-registrar.md)
 - [Section 27: Society or branch to supply copy of rules](sections/0027-society-or-branch-to-supply-copy-of-rules.md)
 
@@ -88,6 +91,14 @@
 - [Section 56: Participation in government of other society or branch or contribution to its funds](sections/0056-participation-in-government-of-other-society-or-branch-or-contribution.md)
 - [Section 57: Powers of society or branch with respect to land](sections/0057-powers-of-society-or-branch-with-respect-to-land.md)
 - [Section 58: Public Trust or trustee company may hold securities and invest funds for societies](sections/0058-public-trust-or-trustee-company-may-hold-securities-and-invest-funds-f.md)
+
+*Friendly society securities*
+
+- [Section 58A: Registered friendly society that is licensed insurer may offer friendly society securities](sections/0058a-registered-friendly-society-that-is-licensed-insurer-may-offer-friendl.md)
+- [Section 58B: Meaning of distribution](sections/0058b-meaning-of-distribution.md)
+- [Section 58C: Distribution must be authorised](sections/0058c-distribution-must-be-authorised.md)
+- [Section 58D: Distribution must not be authorised unless registered friendly society solvent](sections/0058d-distribution-must-not-be-authorised-unless-registered-friendly-society.md)
+- [Section 58E: Solvency test](sections/0058e-solvency-test.md)
 
 *Accounting records and financial reporting*
 
@@ -157,40 +168,63 @@
 
 ### Part 3: Credit unions
 
+> Heading: replaced, on 1 April 2019, by section 13 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+> Heading: replaced, on 1 April 2019, by section 24 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+> Heading: inserted, on 1 April 2019, by section 26 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
 > Heading: inserted, on 31 August 2012, by section 13 of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 
 > Heading: replaced, on 1 April 2014, by section 76 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
+> Heading: inserted, on 1 April 2019, by section 35 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
 > Heading: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
+> Heading: amended, on 1 April 2019, by section 37 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
-*Registration*
 
-- [Section 98: Credit unions to be registered](sections/0098-credit-unions-to-be-registered.md)
-- [Section 99: Exemptions from registration](sections/0099-exemptions-from-registration.md)
-- [Section 100: Society may register as credit union](sections/0100-society-may-register-as-credit-union.md)
+*Incorporation*
+
+- [Section 98: Credit unions to be incorporated under this Part](sections/0098-credit-unions-to-be-incorporated-under-this-part.md)
+- [Section 99: Exemptions from incorporation under this Part](sections/0099-exemptions-from-incorporation-under-this-part.md)
+- [Section 100: Persons eligible to incorporate credit union](sections/0100-persons-eligible-to-incorporate-credit-union.md)
+- [Section 100A: Application for incorporation of credit union](sections/0100a-application-for-incorporation-of-credit-union.md)
+- [Section 100B: Incorporation of credit union](sections/0100b-incorporation-of-credit-union.md)
 - [Section 101: Objects of credit union](sections/0101-objects-of-credit-union.md)
 - [Section 102: Qualifications for admission to membership of credit union](sections/0102-qualifications-for-admission-to-membership-of-credit-union.md)
-- [Section 103: Name to contain words “credit union”](sections/0103-name-to-contain-words-credit-union.md)
-- [Section 104: Registration and rules of credit union](sections/0104-registration-and-rules-of-credit-union.md)
+- [Section 103: Name of credit union](sections/0103-name-of-credit-union.md)
+- [Section 104: Registration and rules of credit union](sections/0104-registration-and-rules-of-credit-union.md) *(repealed)*
 - [Section 105: Effect of rules on members of credit union](sections/0105-effect-of-rules-on-members-of-credit-union.md)
 - [Section 106: Membership of credit union, voting rights](sections/0106-membership-of-credit-union-voting-rights.md)
+- [Section 106A: Members not liable for obligations of credit union](sections/0106a-members-not-liable-for-obligations-of-credit-union.md)
+- [Section 106B: Amendment of credit union’s rules](sections/0106b-amendment-of-credit-unions-rules.md)
+- [Section 106C: Credit union to supply copy of rules](sections/0106c-credit-union-to-supply-copy-of-rules.md)
 
-*Operation of credit union*
+*Shares and securities*
 
 - [Section 107: Credit union to have shares](sections/0107-credit-union-to-have-shares.md)
 - [Section 107A: Credit union may offer credit union securities](sections/0107a-credit-union-may-offer-credit-union-securities.md)
+
+*Capacity, powers, and validity of actions*
+
+- [Section 107B: Capacity and powers of credit union](sections/0107b-capacity-and-powers-of-credit-union.md)
+- [Section 107C: Validity of actions](sections/0107c-validity-of-actions.md)
+- [Section 107D: Dealings between credit union and other persons](sections/0107d-dealings-between-credit-union-and-other-persons.md)
+- [Section 107E: No constructive notice](sections/0107e-no-constructive-notice.md)
+- [Section 107F: High Court may restrain credit union from acting contrary to Act or credit union’s rules](sections/0107f-high-court-may-restrain-credit-union-from-acting-contrary-to-act-or-cr.md)
 - [Section 108: General prohibition on taking deposits](sections/0108-general-prohibition-on-taking-deposits.md) *(repealed)*
-- [Section 109: Power of credit union to borrow money](sections/0109-power-of-credit-union-to-borrow-money.md)
-- [Section 109A: Power of credit union to appoint supervisor for debt securities](sections/0109a-power-of-credit-union-to-appoint-supervisor-for-debt-securities.md)
-- [Section 110: Credit union may make loans to members](sections/0110-credit-union-may-make-loans-to-members.md)
+- [Section 109: Power of credit union to borrow money](sections/0109-power-of-credit-union-to-borrow-money.md) *(repealed)*
+- [Section 109A: Power of credit union to appoint supervisor for debt securities](sections/0109a-power-of-credit-union-to-appoint-supervisor-for-debt-securities.md) *(repealed)*
+- [Section 110: Credit union may make loans to members and enterprises related to members, etc](sections/0110-credit-union-may-make-loans-to-members-and-enterprises-related-to-memb.md)
 - [Section 111: Minister may fix maximum amount of loans to members](sections/0111-minister-may-fix-maximum-amount-of-loans-to-members.md) *(repealed)*
-- [Section 112: Credit union property to vest in trustees](sections/0112-credit-union-property-to-vest-in-trustees.md)
-- [Section 113: Credit union may hold land](sections/0113-credit-union-may-hold-land.md)
-- [Section 114: Officers of credit union to give security](sections/0114-officers-of-credit-union-to-give-security.md)
-- [Section 115: Duty of officers of credit union to account](sections/0115-duty-of-officers-of-credit-union-to-account.md)
-- [Section 116: Priority on death, bankruptcy, etc, of officer](sections/0116-priority-on-death-bankruptcy-etc-of-officer.md)
-- [Section 117: Investment of surplus funds](sections/0117-investment-of-surplus-funds.md)
+- [Section 112: Credit union property to vest in trustees](sections/0112-credit-union-property-to-vest-in-trustees.md) *(repealed)*
+- [Section 113: Credit union may hold land](sections/0113-credit-union-may-hold-land.md) *(repealed)*
+- [Section 114: Officers of credit union to give security](sections/0114-officers-of-credit-union-to-give-security.md) *(repealed)*
+- [Section 115: Duty of officers of credit union to account](sections/0115-duty-of-officers-of-credit-union-to-account.md) *(repealed)*
+- [Section 116: Priority on death, bankruptcy, etc, of officer](sections/0116-priority-on-death-bankruptcy-etc-of-officer.md) *(repealed)*
+- [Section 117: Investment of surplus funds](sections/0117-investment-of-surplus-funds.md) *(repealed)*
 
 *Distribution to members*
 
@@ -226,17 +260,41 @@
 - [Section 131: Inspection of books and accounts of credit union](sections/0131-inspection-of-books-and-accounts-of-credit-union.md) *(repealed)*
 - [Section 132: Financial statements must be available](sections/0132-financial-statements-must-be-available.md)
 - [Section 133: Credit union to be insured against fraud or other dishonesty](sections/0133-credit-union-to-be-insured-against-fraud-or-other-dishonesty.md)
-- [Section 134: Guarantee funds](sections/0134-guarantee-funds.md)
-- [Section 135: Amalgamation of credit unions and transfer of engagements](sections/0135-amalgamation-of-credit-unions-and-transfer-of-engagements.md)
+- [Section 133A: Method of contracting](sections/0133a-method-of-contracting.md)
+- [Section 133B: Attorneys](sections/0133b-attorneys.md)
+- [Section 134: Guarantee funds](sections/0134-guarantee-funds.md) *(repealed)*
+
+*Amalgamations and transfers of engagements*
+
+- [Section 135: Amalgamation of credit unions and transfer of engagements of 1 credit union to another credit union](sections/0135-amalgamation-of-credit-unions-and-transfer-of-engagements-of-1-credit.md)
+- [Section 135A: Members of credit union to be given information about proposed amalgamation or transfer of engagements](sections/0135a-members-of-credit-union-to-be-given-information-about-proposed-amalgam.md)
+- [Section 135B: Secured creditors and public notice](sections/0135b-secured-creditors-and-public-notice.md)
+- [Section 135C: Registration of special resolutions for amalgamation or transfer of engagements](sections/0135c-registration-of-special-resolutions-for-amalgamation-or-transfer-of-en.md)
+- [Section 135D: Other registers](sections/0135d-other-registers.md)
+- [Section 135E: Powers of court in relation to proposed amalgamation or transfer of engagements](sections/0135e-powers-of-court-in-relation-to-proposed-amalgamation-or-transfer-of-en.md)
 - [Section 136: Registrar may approve amalgamations or transfers of engagements of credit unions](sections/0136-registrar-may-approve-amalgamations-or-transfers-of-engagements-of-cre.md)
 
-*Inspection, liquidation, and suspension of business*
+*Inspection, liquidation, suspension of business, removal from register, and restoration to register*
 
 - [Section 137: Registrar may appoint inspectors or call special meeting](sections/0137-registrar-may-appoint-inspectors-or-call-special-meeting.md)
-- [Section 138: Registrar may apply to put credit union into liquidation](sections/0138-registrar-may-apply-to-put-credit-union-into-liquidation.md)
+- [Section 137A: Members may resolve to put credit union into liquidation](sections/0137a-members-may-resolve-to-put-credit-union-into-liquidation.md)
+- [Section 138: High Court may put credit union into liquidation](sections/0138-high-court-may-put-credit-union-into-liquidation.md)
 - [Section 138A: Transitional provisions applying to liquidation of credit unions](sections/0138a-transitional-provisions-applying-to-liquidation-of-credit-unions.md) *(repealed)*
 - [Section 139: Registrar may suspend business of credit union](sections/0139-registrar-may-suspend-business-of-credit-union.md)
-- [Section 140: Cancellation or suspension of registration, and dissolution of credit union](sections/0140-cancellation-or-suspension-of-registration-and-dissolution-of-credit-u.md)
+- [Section 140: Removal from register](sections/0140-removal-from-register.md)
+- [Section 140A: Notice of intention to remove from register](sections/0140a-notice-of-intention-to-remove-from-register.md)
+- [Section 140B: Objection to removal from register](sections/0140b-objection-to-removal-from-register.md)
+- [Section 140C: Objections under section 140B(1)﻿(a), (b), or (c)](sections/0140c-objections-under-section-140b-1-a-b-or-c.md)
+- [Section 140D: Objections under section 140B(1)﻿(d) or (e)](sections/0140d-objections-under-section-140b-1-d-or-e.md)
+- [Section 140E: Registrar must send information to person who requests removal](sections/0140e-registrar-must-send-information-to-person-who-requests-removal.md)
+- [Section 140F: High Court may order that credit union not be removed](sections/0140f-high-court-may-order-that-credit-union-not-be-removed.md)
+- [Section 140G: Liability of officers, members, and others to continue](sections/0140g-liability-of-officers-members-and-others-to-continue.md)
+- [Section 140H: Restoration of credit union to register](sections/0140h-restoration-of-credit-union-to-register.md)
+- [Section 140I: Registrar may restore credit union to register](sections/0140i-registrar-may-restore-credit-union-to-register.md)
+- [Section 140J: Notice of proposed restoration](sections/0140j-notice-of-proposed-restoration.md)
+- [Section 140K: High Court may order restoration of credit union](sections/0140k-high-court-may-order-restoration-of-credit-union.md)
+- [Section 140L: Registrar or High Court may require provisions of this Act to be complied with](sections/0140l-registrar-or-high-court-may-require-provisions-of-this-act-to-be-compl.md)
+- [Section 140M: Other High Court orders](sections/0140m-other-high-court-orders.md)
 - [Section 141: Liability of members on winding up](sections/0141-liability-of-members-on-winding-up.md)
 
 *Nomination of shares*
@@ -245,10 +303,10 @@
 
 *Associations of credit unions*
 
-- [Section 143: Associations of credit unions to be registered](sections/0143-associations-of-credit-unions-to-be-registered.md)
+- [Section 143: Associations of credit unions may be incorporated under this Part](sections/0143-associations-of-credit-unions-may-be-incorporated-under-this-part.md)
 - [Section 144: Membership of association](sections/0144-membership-of-association.md)
-- [Section 145: Application for registration of association](sections/0145-application-for-registration-of-association.md)
-- [Section 146: Registration of association](sections/0146-registration-of-association.md)
+- [Section 145: Application for incorporation of association](sections/0145-application-for-incorporation-of-association.md)
+- [Section 146: Incorporation of association](sections/0146-incorporation-of-association.md)
 
 ### Part 4: Miscellaneous provisions
 
@@ -261,10 +319,10 @@
 - [Section 151: Appeals](sections/0151-appeals.md)
 - [Section 152: Regulations](sections/0152-regulations.md)
 - [Section 153: Offences and penalties](sections/0153-offences-and-penalties.md)
-- [Section 154: Recovery of fines, etc, imposed on society, branch, or credit union](sections/0154-recovery-of-fines-etc-imposed-on-society-branch-or-credit-union.md)
+- [Section 154: Recovery of fines, etc, imposed on society or branch](sections/0154-recovery-of-fines-etc-imposed-on-society-or-branch.md)
 - [Section 155: Status of trustees and officers for purposes of Crimes Act 1961](sections/0155-status-of-trustees-and-officers-for-purposes-of-crimes-act-1961.md)
 - [Section 156: Liability of officers and of members of committee on commission of offence](sections/0156-liability-of-officers-and-of-members-of-committee-on-commission-of-off.md)
-- [Section 157: Institution of legal proceedings by or against society or branch or credit union](sections/0157-institution-of-legal-proceedings-by-or-against-society-or-branch-or-cr.md)
+- [Section 157: Institution of legal proceedings by or against society or branch](sections/0157-institution-of-legal-proceedings-by-or-against-society-or-branch.md)
 - [Section 158: Proof of documents](sections/0158-proof-of-documents.md)
 - [Section 159: Fines imposed under rules recoverable as a debt](sections/0159-fines-imposed-under-rules-recoverable-as-a-debt.md)
 - [Section 160: Savings and transitional provisions](sections/0160-savings-and-transitional-provisions.md)
@@ -272,10 +330,11 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Purposes for which friendly societies may be established](schedules/0001-purposes-for-which-friendly-societies-may-be-established.md)
 - [Schedule 2: Matters to be provided for by the rules of societies registered under Part 2](schedules/0002-matters-to-be-provided-for-by-the-rules-of-societies-registered-under.md)
 - [Schedule 3: Matters to be provided for by the rules of or for branches registered under Part 2](schedules/0003-matters-to-be-provided-for-by-the-rules-of-or-for-branches-registered.md)
 - [Schedule 4: Matters to be provided for in rules of credit unions](schedules/0004-matters-to-be-provided-for-in-rules-of-credit-unions.md)
-- [Schedule 5: Persons, societies, or bodies of persons exempt from registration as a credit union](schedules/0005-persons-societies-or-bodies-of-persons-exempt-from-registration-as-a-c.md)
+- [Schedule 5: Persons exempt from incorporation as a credit union](schedules/0005-persons-exempt-from-incorporation-as-a-credit-union.md)
 - [Schedule 6: Enactments amended](schedules/0006-enactments-amended.md)
 - [Schedule 7: Enactments repealed](schedules/0007-enactments-repealed.md)
