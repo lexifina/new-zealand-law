@@ -26,7 +26,7 @@
 - [Section 8: Meaning of carrying on insurance business in New Zealand](sections/0008-meaning-of-carrying-on-insurance-business-in-new-zealand.md)
 - [Section 9: Bank may declare that person is not carrying on insurance business in New Zealand in certain circumstances](sections/0009-bank-may-declare-that-person-is-not-carrying-on-insurance-business-in.md)
 - [Section 10: Meaning of associated person and holding entity](sections/0010-meaning-of-associated-person-and-holding-entity.md)
-- [Section 11: Application of Act to friendly societies and credit unions](sections/0011-application-of-act-to-friendly-societies-and-credit-unions.md)
+- [Section 11: Application of Act to friendly societies](sections/0011-application-of-act-to-friendly-societies.md)
 
 *Bank's functions*
 
