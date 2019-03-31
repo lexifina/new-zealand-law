@@ -19,5 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): clauses 3, 5(1)
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 20
