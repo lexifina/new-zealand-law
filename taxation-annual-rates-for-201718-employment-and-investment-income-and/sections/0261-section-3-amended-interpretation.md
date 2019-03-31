@@ -12,7 +12,7 @@
 
 - **(5)** Insert, in appropriate alphabetical order:
 
-  **employment income information** is defined in section 23C for the purposes of subpart 3C, sections 15L, 23, 36, 47, 80D, 139A, 139AA(4), 141AA, 141ED, 142, 142G, and 227C, and schedules 3 and 4
+  **employment income information** is defined in section 23C for the purposes of subpart 3C, sections 23, 36, 47, 80D, 124Q, 139A, 139AA(4), 141AA, 141ED, 142, 142G, and 227C, and schedules 3 and 4
 
 - **(6)** Insert, in appropriate alphabetical order:
 
@@ -109,3 +109,7 @@
     - **(ii)** overstates a tax benefit, credit, or advantage of any type or description whatever by or benefiting the taxpayer or another person; but
 
   - **(b)** for a person that has taken a tax position for section 46(6B) (the *tax position*) and has not made an election under section RD 7B of the Income Tax Act 2007, the amount of tax that they would have been liable to pay, if they had made an election under section RD 7B of that Act for the period, for the difference between the tax position and the correct tax position
+
+## History
+
+- Section 261(5): amended, on 1 April 2019, by section 350 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
