@@ -166,7 +166,7 @@
 
   **social housing provider** means HNZ or a registered community housing provider
 
-  **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with tax code M specified in section 24B of the Tax Administration Act 1994
+  **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with tax code M specified in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994
 
   **State housing assets** means State housing land within the meaning of section 2(1) of the Housing Act 1955; and includes—
 
@@ -240,6 +240,7 @@
 - Section 2(1) ***social housing***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***social housing provider***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***standard tax***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *standard tax*: amended, on 1 April 2019, by section 259 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 2(1) ***study grant***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *subsidiary*: repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *tailored agreement*: inserted, on 28 May 2015, by section 4 of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
