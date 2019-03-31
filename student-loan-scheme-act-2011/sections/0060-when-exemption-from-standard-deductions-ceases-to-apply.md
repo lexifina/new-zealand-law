@@ -12,6 +12,10 @@
 
 - **(2)** From the date on which section 57 ceases to apply in relation to a borrower,—
 
-  - **(a)** the repayment code SL or STC, as applicable, applies to the borrower; and
+  - **(a)** the repayment code SL or TTC, as applicable, applies to the borrower; and
 
   - **(b)** sections 34 to 37 and 40 apply in relation to the borrower.
+
+## History
+
+- Section 60(2)﻿(a): amended, on 1 April 2019, by section 332 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
