@@ -14,11 +14,7 @@
 
 - **(5)**
 
-- **(6)** If a person's taxable income for a tax year has not been assessed, the Commissioner must determine the person's taxable income,—
-
-  - **(a)** if an income statement has been issued, on that basis; and
-
-  - **(b)** in any other case, on the basis of the income and any other particulars known to the Commissioner.
+- **(6)** If a person’s taxable income for a tax year has not been assessed, the Commissioner must determine the person’s taxable income on the basis of the income and any other particulars known to the Commissioner.
 
 - **(7)** This section is subject to—
 
@@ -34,4 +30,5 @@
 - Section 35(3): repealed, on 25 February 2016, by section 14(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 35(4): repealed, on 25 February 2016, by section 14(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 35(5): repealed, on 25 February 2016, by section 14(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35(6): replaced, on 1 April 2019, by section 323 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 35(7): replaced, on 25 February 2016, by section 14(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
