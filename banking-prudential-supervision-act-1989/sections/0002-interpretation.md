@@ -12,9 +12,7 @@
 
   **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-  **Deputy Chief Executive** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors of the Bank, the Deputy Governor designated by the Board as the Deputy Chief Executive
-
-  **Deputy Governor** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors, each of those persons
+  **Deputy Governor** means the Deputy Governor of the Bank appointed under section 43 or 48B
 
   **designated settlement system** has the meaning set out in section 156M
 
@@ -37,6 +35,8 @@
   - **(d)** any book, map, plan, graph, or drawing:
 
   - **(e)** any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+
+  **economic objective** means an economic objective set out in section 8(1) (or in an Order in Council made under section 12)
 
   **financial institution** means any person including a body of persons whether incorporated or not, who carries on the business of borrowing and lending money, or providing financial services, or both, and without limiting the generality of the foregoing includes—
 
@@ -66,7 +66,9 @@
 
   - **(e)** a debt security in respect of which any amount payable is payable in a country other than New Zealand or in a foreign currency
 
-  **Governor** means the Governor of the Bank appointed under this Act
+  **formulating**, in relation to monetary policy, has the meaning set out in section 8(3)
+
+  **Governor** means the Governor of the Bank appointed under section 40 or 48
 
   **holding company** means a holding company within the meaning of section 5 of the Companies Act 1993
 
@@ -237,16 +239,21 @@
 - Section 2(1) *clearing house*: repealed, on 24 November 2009, by section 4(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *code of conduct*: inserted, on 21 December 2018, by section 5(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) *debt security*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) *Deputy Chief Executive*: repealed, on 1 April 2019, by section 5(3) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 2(1) *Deputy Governor*: replaced, on 1 April 2019, by section 5(3) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) *designated payment system*: repealed, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *designated settlement system*: inserted, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *director*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *disclosure statement*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *economic objective*: inserted, on 1 April 2019, by section 5(2) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) *financial institution* paragraph (a): replaced, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *financial institution* paragraph (d): amended, on 1 November 2006, by section 4 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 2(1) *financial product*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *financial year*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *foreign exchange* paragraph (e): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) *formulating*: inserted, on 1 April 2019, by section 5(2) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No59).
+- Section 2(1) *Governor*: replaced, on 1 April 2019, by section 5(4) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) *holding company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *home country supervisor*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *home jurisdiction*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

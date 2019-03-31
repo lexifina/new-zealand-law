@@ -1,3 +1,7 @@
 # Section 185: Consequential amendments
 
-The enactments listed in Schedule 1 are hereby amended in the manner indicated in that schedule.
+*[repealed]*
+
+## History
+
+- Section 185: repealed, on 1 April 2019, by section 35 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

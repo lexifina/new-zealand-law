@@ -22,7 +22,7 @@
 
   - **(c)** if the Board agrees, the Board's report prepared in accordance with section 53A; and
 
-  - **(d)** any other information that is necessary, in conjunction with any policy statements published under section 15, to enable an informed assessment to be made of the Bank's performance in carrying out its functions during the financial year.
+  - **(d)** any other information that is necessary, in conjunction with any reports published under section 15C or 15D, to enable an informed assessment to be made of the Bank's performance in carrying out its functions during the financial year.
 
 - **(3)** The documents delivered to the Minister under subsection (1) stand referred, by virtue of this section, to the House of Representatives.
 
@@ -30,3 +30,4 @@
 
 - Section 163: replaced, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 163(2)﻿(aaa): inserted, on 10 September 2008, by section 27 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 163(2)﻿(d): amended, on 1 April 2019, by section 32 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

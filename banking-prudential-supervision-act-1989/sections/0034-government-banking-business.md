@@ -1,5 +1,7 @@
 # Section 34: Government banking business
 
-- **(1)** Subject to the Public Finance Act 1989, the Bank may, in accordance with an agreement with the Minister, undertake all or part of the banking business of the Government.
+*[repealed]*
 
-- **(2)** Any such agreement may provide for the Bank to charge for the provision of banking services.
+## History
+
+- Section 34: repealed, on 1 April 2019, by section 35 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

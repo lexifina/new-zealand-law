@@ -1,3 +1,7 @@
 # Section 6: Branches and agencies
 
-The Bank may establish branches and agencies and appoint agents in New Zealand or elsewhere.
+*[repealed]*
+
+## History
+
+- Section 6: repealed, on 1 April 2019, by section 35 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

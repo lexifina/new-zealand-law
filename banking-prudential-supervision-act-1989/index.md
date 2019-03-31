@@ -14,7 +14,7 @@
 ### Part 1: Constitution of Reserve Bank of New Zealand
 
 - [Section 5: Reserve Bank of New Zealand](sections/0005-reserve-bank-of-new-zealand.md)
-- [Section 6: Branches and agencies](sections/0006-branches-and-agencies.md)
+- [Section 6: Branches and agencies](sections/0006-branches-and-agencies.md) *(repealed)*
 
 ### Part 2: Functions and powers of Reserve Bank
 
@@ -25,21 +25,25 @@
 
 *Monetary policy*
 
-- [Section 8: Primary function of Bank](sections/0008-primary-function-of-bank.md)
-- [Section 9: Policy targets](sections/0009-policy-targets.md)
-- [Section 10: Formulation and implementation of monetary policy](sections/0010-formulation-and-implementation-of-monetary-policy.md)
-- [Section 11: Governor to ensure policy targets followed](sections/0011-governor-to-ensure-policy-targets-followed.md)
-- [Section 12: Bank may be directed to formulate and implement monetary policy for different economic objective](sections/0012-bank-may-be-directed-to-formulate-and-implement-monetary-policy-for-di.md)
-- [Section 13: Bank's primary function not affected](sections/0013-bank-s-primary-function-not-affected.md)
-- [Section 14: Advice concerning effects of monetary policy](sections/0014-advice-concerning-effects-of-monetary-policy.md)
-- [Section 15: Policy statements](sections/0015-policy-statements.md)
+- [Section 8: Function to formulate monetary policy through MPC](sections/0008-function-to-formulate-monetary-policy-through-mpc.md)
+- [Section 9: Function to implement monetary policy](sections/0009-function-to-implement-monetary-policy.md)
+- [Section 10: Remit for MPC](sections/0010-remit-for-mpc.md)
+- [Section 11: Other matters relating to remit](sections/0011-other-matters-relating-to-remit.md)
+- [Section 12: Order providing for different economic objective or objectives](sections/0012-order-providing-for-different-economic-objective-or-objectives.md)
+- [Section 13: Order must include replacement remit](sections/0013-order-must-include-replacement-remit.md)
+- [Section 14: Effect of order on current remit](sections/0014-effect-of-order-on-current-remit.md)
+- [Section 15: Period may be extended](sections/0015-period-may-be-extended.md)
+- [Section 15A: Revocation of order](sections/0015a-revocation-of-order.md)
+- [Section 15B: Functions under sections 8 and 9 not affected](sections/0015b-functions-under-sections-8-and-9-not-affected.md)
+- [Section 15C: Regular reports on monetary policy](sections/0015c-regular-reports-on-monetary-policy.md)
+- [Section 15D: Longer-term report on formulation and implementation of monetary policy](sections/0015d-longer-term-report-on-formulation-and-implementation-of-monetary-polic.md)
 
 *Foreign exchange*
 
 - [Section 16: Dealing in foreign exchange by Bank](sections/0016-dealing-in-foreign-exchange-by-bank.md)
 - [Section 17: Power of Minister to direct Bank to deal in foreign exchange within guidelines](sections/0017-power-of-minister-to-direct-bank-to-deal-in-foreign-exchange-within-gu.md)
 - [Section 18: Power of Minister to fix exchange rates for foreign exchange dealing by Bank](sections/0018-power-of-minister-to-fix-exchange-rates-for-foreign-exchange-dealing-b.md)
-- [Section 19: Effect of directions on policy targets](sections/0019-effect-of-directions-on-policy-targets.md)
+- [Section 19: Effect of directions on operational objectives](sections/0019-effect-of-directions-on-operational-objectives.md)
 - [Section 20: Effect of directions on monetary policy](sections/0020-effect-of-directions-on-monetary-policy.md)
 - [Section 21: Foreign exchange gains and losses](sections/0021-foreign-exchange-gains-and-losses.md)
 - [Section 22: Temporary suspension of foreign exchange business](sections/0022-temporary-suspension-of-foreign-exchange-business.md)
@@ -58,10 +62,10 @@
 *Other functions and powers*
 
 - [Section 31: Bank to act as lender of last resort](sections/0031-bank-to-act-as-lender-of-last-resort.md)
-- [Section 32: Bank may provide settlement account services](sections/0032-bank-may-provide-settlement-account-services.md)
+- [Section 32: Bank may provide settlement account services](sections/0032-bank-may-provide-settlement-account-services.md) *(repealed)*
 - [Section 33: Policy advice](sections/0033-policy-advice.md)
-- [Section 34: Government banking business](sections/0034-government-banking-business.md)
-- [Section 35: Financial products registry services](sections/0035-financial-products-registry-services.md)
+- [Section 34: Government banking business](sections/0034-government-banking-business.md) *(repealed)*
+- [Section 35: Financial products registry services](sections/0035-financial-products-registry-services.md) *(repealed)*
 - [Section 36: Bank may require financial institution to supply information](sections/0036-bank-may-require-financial-institution-to-supply-information.md)
 - [Section 37: Failure to supply information](sections/0037-failure-to-supply-information.md)
 - [Section 38: Requirement that information be audited](sections/0038-requirement-that-information-be-audited.md)
@@ -69,18 +73,25 @@
 
 ### Part 3: Management of Reserve Bank
 
+> Heading: inserted, on 1 April 2019, by section 29 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+> Heading: inserted, on 1 April 2019, by section 29 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
 
 *Governor and Deputy Governor*
 
 - [Section 40: Governor](sections/0040-governor.md)
 - [Section 41: Duties of Governor](sections/0041-duties-of-governor.md)
-- [Section 42: Conditions of employment of Governor](sections/0042-conditions-of-employment-of-governor.md)
+- [Section 42: Conditions of appointment of Governor](sections/0042-conditions-of-appointment-of-governor.md)
 - [Section 43: Deputy Governor](sections/0043-deputy-governor.md)
-- [Section 44: Conditions of employment of Deputy Governor](sections/0044-conditions-of-employment-of-deputy-governor.md)
-- [Section 45: Removal of Deputy Governor from office](sections/0045-removal-of-deputy-governor-from-office.md)
+- [Section 44: Term of appointment and conditions of appointment of Deputy Governor](sections/0044-term-of-appointment-and-conditions-of-appointment-of-deputy-governor.md)
+- [Section 45: Extension of term of Governor or Deputy Governor](sections/0045-extension-of-term-of-governor-or-deputy-governor.md)
+- [Section 45A: Validity of appointments](sections/0045a-validity-of-appointments.md)
 - [Section 46: Disqualification of Governor and Deputy Governor](sections/0046-disqualification-of-governor-and-deputy-governor.md)
-- [Section 47: Incapacity of Governor and Deputy Chief Executive](sections/0047-incapacity-of-governor-and-deputy-chief-executive.md)
+- [Section 47: Incapacity of Governor and Deputy Governor](sections/0047-incapacity-of-governor-and-deputy-governor.md)
 - [Section 48: Vacancy in office of Governor](sections/0048-vacancy-in-office-of-governor.md)
+- [Section 48A: Deputy Governor may act pending appointment](sections/0048a-deputy-governor-may-act-pending-appointment.md)
+- [Section 48B: Vacancy in office of Deputy Governor](sections/0048b-vacancy-in-office-of-deputy-governor.md)
 - [Section 49: Removal of Governor from office](sections/0049-removal-of-governor-from-office.md)
 - [Section 50: Removal of Deputy Governor from office by Order in Council](sections/0050-removal-of-deputy-governor-from-office-by-order-in-council.md)
 - [Section 51: Delegation](sections/0051-delegation.md)
@@ -90,13 +101,15 @@
 - [Section 52: Board of directors](sections/0052-board-of-directors.md)
 - [Section 53: Duties of Board](sections/0053-duties-of-board.md)
 - [Section 53A: Board must prepare annual report](sections/0053a-board-must-prepare-annual-report.md)
+- [Section 53B: Board must supply reports or other information to Minister](sections/0053b-board-must-supply-reports-or-other-information-to-minister.md)
+- [Section 53C: Bank must supply reports or information to Board](sections/0053c-bank-must-supply-reports-or-information-to-board.md)
 - [Section 54: Membership of Board](sections/0054-membership-of-board.md)
 - [Section 55: Term of office of non-executive directors](sections/0055-term-of-office-of-non-executive-directors.md)
 - [Section 56: Considerations affecting appointment of non-executive directors](sections/0056-considerations-affecting-appointment-of-non-executive-directors.md)
 - [Section 57: Extraordinary vacancies](sections/0057-extraordinary-vacancies.md)
 - [Section 58: Disqualification of non-executive directors](sections/0058-disqualification-of-non-executive-directors.md)
 - [Section 59: Removal from office of non-executive directors](sections/0059-removal-from-office-of-non-executive-directors.md)
-- [Section 59A: Chairperson of Board](sections/0059a-chairperson-of-board.md)
+- [Section 59A: Chairperson and deputy chairperson of Board](sections/0059a-chairperson-and-deputy-chairperson-of-board.md)
 - [Section 60: Meetings of Board](sections/0060-meetings-of-board.md)
 - [Section 60A: Teleconference meeting](sections/0060a-teleconference-meeting.md)
 - [Section 60B: Directors to be notified of meetings](sections/0060b-directors-to-be-notified-of-meetings.md)
@@ -104,6 +117,26 @@
 - [Section 61: Directors to disclose interests](sections/0061-directors-to-disclose-interests.md)
 - [Section 62: Committees](sections/0062-committees.md)
 - [Section 63: Fees and expenses of non-executive directors](sections/0063-fees-and-expenses-of-non-executive-directors.md)
+
+*Monetary policy committee*
+
+- [Section 63A: Establishment of monetary policy committee](sections/0063a-establishment-of-monetary-policy-committee.md)
+- [Section 63B: Functions of MPC](sections/0063b-functions-of-mpc.md)
+- [Section 63C: Membership of MPC](sections/0063c-membership-of-mpc.md)
+- [Section 63D: Charter](sections/0063d-charter.md)
+- [Section 63E: Content of charter](sections/0063e-content-of-charter.md)
+- [Section 63F: Replacement charter](sections/0063f-replacement-charter.md)
+- [Section 63G: Consultation about replacement charter](sections/0063g-consultation-about-replacement-charter.md)
+- [Section 63H: Publication of charter](sections/0063h-publication-of-charter.md)
+- [Section 63I: Status of charter](sections/0063i-status-of-charter.md)
+- [Section 63J: Code of conduct](sections/0063j-code-of-conduct.md)
+- [Section 63K: Content of code](sections/0063k-content-of-code.md)
+- [Section 63L: Publication and status of code](sections/0063l-publication-and-status-of-code.md)
+- [Section 63M: Other matters](sections/0063m-other-matters.md)
+
+*Appointment procedure*
+
+- [Section 63N: Appointment procedure](sections/0063n-appointment-procedure.md)
 
 ### Part 4: Use of words ‘bank’, ‘banker’, and ‘banking’
 
@@ -682,22 +715,22 @@
 - [Section 179: Protection from liability](sections/0179-protection-from-liability.md)
 - [Section 179A: Indemnity](sections/0179a-indemnity.md)
 - [Section 180: Amendment to Income Tax Act 1976](sections/0180-amendment-to-income-tax-act-1976.md) *(repealed)*
-- [Section 181: Amendments to Securities Act 1978](sections/0181-amendments-to-securities-act-1978.md)
-- [Section 182: Amendments to Superannuation Schemes Act 1989](sections/0182-amendments-to-superannuation-schemes-act-1989.md)
+- [Section 181: Amendments to Securities Act 1978](sections/0181-amendments-to-securities-act-1978.md) *(repealed)*
+- [Section 182: Amendments to Superannuation Schemes Act 1989](sections/0182-amendments-to-superannuation-schemes-act-1989.md) *(repealed)*
 - [Section 183: Amendments to Trustee Banks Restructuring Act 1988](sections/0183-amendments-to-trustee-banks-restructuring-act-1988.md) *(repealed)*
-- [Section 184: Amendment to Securities Amendment Act 1988](sections/0184-amendment-to-securities-amendment-act-1988.md)
-- [Section 185: Consequential amendments](sections/0185-consequential-amendments.md)
-- [Section 186: Repeals and savings](sections/0186-repeals-and-savings.md)
+- [Section 184: Amendment to Securities Amendment Act 1988](sections/0184-amendment-to-securities-amendment-act-1988.md) *(repealed)*
+- [Section 185: Consequential amendments](sections/0185-consequential-amendments.md) *(repealed)*
+- [Section 186: Repeals and savings](sections/0186-repeals-and-savings.md) *(repealed)*
 - [Section 187: References to trading banks to be read as references to registered banks](sections/0187-references-to-trading-banks-to-be-read-as-references-to-registered-ban.md)
-- [Section 188: Savings](sections/0188-savings.md)
-- [Section 189: Procedure for applying this Act to persons subject to statutory management under Reserve Bank of New Zealand Act 1964](sections/0189-procedure-for-applying-this-act-to-persons-subject-to-statutory-manage.md)
-- [Section 190: Transitional provisions in relation to Part 5A and Part 5C of Reserve Bank of New Zealand Act 1964](sections/0190-transitional-provisions-in-relation-to-part-5a-and-part-5c-of-reserve.md)
-- [Section 191: Transitional provisions in relation to office holders](sections/0191-transitional-provisions-in-relation-to-office-holders.md)
-- [Section 192: Transitional provision in relation to accounts of Bank](sections/0192-transitional-provision-in-relation-to-accounts-of-bank.md)
+- [Section 188: Savings](sections/0188-savings.md) *(repealed)*
+- [Section 189: Procedure for applying this Act to persons subject to statutory management under Reserve Bank of New Zealand Act 1964](sections/0189-procedure-for-applying-this-act-to-persons-subject-to-statutory-manage.md) *(repealed)*
+- [Section 190: Transitional provisions in relation to Part 5A and Part 5C of Reserve Bank of New Zealand Act 1964](sections/0190-transitional-provisions-in-relation-to-part-5a-and-part-5c-of-reserve.md) *(repealed)*
+- [Section 191: Transitional provisions in relation to office holders](sections/0191-transitional-provisions-in-relation-to-office-holders.md) *(repealed)*
+- [Section 192: Transitional provision in relation to accounts of Bank](sections/0192-transitional-provision-in-relation-to-accounts-of-bank.md) *(repealed)*
 
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
-- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 2: Remit and monetary policy committee](schedules/0002-remit-and-monetary-policy-committee/index.md)
 - [Schedule 3: General provisions relating to material incorporated by reference](schedules/0003-general-provisions-relating-to-material-incorporated-by-reference.md) *(repealed)*
 - [Schedule 4: General provisions relating to search warrants issued under Part 5D](schedules/0004-general-provisions-relating-to-search-warrants-issued-under-part-5d.md) *(repealed)*

@@ -8,7 +8,7 @@
 
   - **(c)** the specific impacts, outcomes, or objectives that the Bank seeks to achieve or contribute to:
 
-  - **(d)** how the Bank intends to perform its functions and conduct its operations to achieve those impacts, outcomes, or objectives:
+  - **(d)** how the Bank (whether acting itself or through the MPC) intends to perform its functions and conduct its operations to achieve those impacts, outcomes, or objectives:
 
   - **(da)** if a direction has been given under section 68B, how the Bank has had regard to the direction:
 
@@ -24,15 +24,17 @@
 
   - **(j)** any other matters that are reasonably necessary to achieve an understanding of the Bank’s intentions and direction.
 
-- **(2)** Each statement of intent must be dated and signed by the Governor and the Deputy Chief Executive.
+- **(2)** Each statement of intent must be dated and signed by the Governor and the Deputy Governor.
 
 ## History
 
 - Section 162B: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 162B(1)﻿(c): replaced, on 10 September 2008, by section 24(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)﻿(d): replaced, on 10 September 2008, by section 24(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)﻿(d): amended, on 1 April 2019, by section 31(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 162B(1)﻿(da): inserted, on 10 September 2008, by section 24(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)﻿(g): inserted, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)﻿(h): inserted, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)﻿(i): inserted, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)﻿(j): inserted, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(2): amended, on 1 April 2019, by section 31(2) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

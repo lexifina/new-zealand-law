@@ -2,7 +2,7 @@
 
 - **(1)** The Minister and the Governor may enter into a funding agreement that specifies the amount of the Bank's income that may be paid or applied in meeting the operating expenses incurred by the Bank in each financial year in carrying out its functions and exercising its powers under—
 
-  - **(a)** Part 2 (except sections 16, 32, 34, and 35):
+  - **(a)** Part 2 (except section 16):
 
   - **(b)** Parts 3 to 5:
 
@@ -31,5 +31,6 @@
 ## History
 
 - Section 159(1): replaced, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 159(1)﻿(a): amended, on 1 April 2019, by section 30 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 159(1)﻿(da): repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 159(1)﻿(ea): inserted, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).

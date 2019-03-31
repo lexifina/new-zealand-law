@@ -1,12 +1,16 @@
 # Section 58: Disqualification of non-executive directors
 
-No person shall be appointed, or reappointed, to the office of non-executive director of the Bank, or hold that office, if that person—
+No person may be appointed or reappointed, or continue to hold, the office of non-executive director of the Bank if that person—
 
 - **(a)** is a member of Parliament; or
 
-- **(b)** is an employee of a registered bank or a licensed insurer or a licensed NBDT (as defined in the Non-bank Deposit Takers Act 2013); or
+- **(b)** is a director or an employee of a registered bank or a licensed insurer or a licensed NBDT (as defined in the Non-bank Deposit Takers Act 2013); or
 
-- **(c)** is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
+- **(c)** is a member of the MPC; or
+
+- **(ca)** is subject to a property order under the Protection of Personal and Property Rights Act 1988; or
+
+- **(cb)** is an undischarged bankrupt; or
 
 - **(d)** is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
 
@@ -22,8 +26,13 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 ## History
 
+- Section 58: amended, on 1 April 2019, by section 24(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 58(b): amended, on 1 April 2019, by section 24(2) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 58(b): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 58(b): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 58(c): replaced, on 1 April 2019, by section 24(3) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 58(ca): inserted, on 1 April 2019, by section 24(3) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 58(cb): inserted, on 1 April 2019, by section 24(3) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 58(f): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 58(g): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 58(h): replaced, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).

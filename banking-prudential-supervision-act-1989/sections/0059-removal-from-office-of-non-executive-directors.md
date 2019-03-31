@@ -8,4 +8,12 @@
 
   - **(b)** has been guilty of misconduct; or
 
-  - **(c)** has obstructed, hindered, or prevented the Governor from discharging the responsibilities of the Governor under this Act.
+  - **(c)** has obstructed, hindered, or prevented—
+
+    - **(i)** the Governor from discharging the responsibilities of the Governor under this Act; or
+
+    - **(ii)** the MPC from discharging the responsibilities of the MPC under this Act.
+
+## History
+
+- Section 59(2)﻿(c): replaced, on 1 April 2019, by section 25 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

@@ -1,11 +1,7 @@
 # Section 190: Transitional provisions in relation to Part 5A and Part 5C of Reserve Bank of New Zealand Act 1964
 
-- **(1)** Subject to subsection (2), Part 5C of the Reserve Bank of New Zealand Act 1964 (as substituted by section 10 of the Reserve Bank of New Zealand Amendment Act 1986) shall, notwithstanding the repeal of that Act, continue in force and apply for a period of 12 months from and after the commencement of this Act to every person that was, immediately before the commencement of this Act, a specified institution within the meaning of section 38K of that Act.
+*[repealed]*
 
-- **(2)** Any application for registration as a registered bank, made under section 38C of the Reserve Bank of New Zealand Act 1964 (as inserted by section 10 of the Reserve Bank of New Zealand Amendment Act 1986) and not determined before the commencement of this Act shall be determined under this Act.
+## History
 
-- **(3)** Nothing in subsection (1) applies to:
-
-  - **(a)** a registered bank:
-
-  - **(b)** a person that is exempted from the application of that subsection by the Bank by notice in the *Gazette*.
+- Section 190: repealed, on 1 April 2019, by section 35 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

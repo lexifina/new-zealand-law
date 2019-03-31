@@ -1,3 +1,7 @@
 # Section 192: Transitional provision in relation to accounts of Bank
 
-The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Zealand Act 1964 shall, notwithstanding the repeal of that Act by section 186(1), continue in force in relation to the financial year of the Bank ending on 31 March 1990.
+*[repealed]*
+
+## History
+
+- Section 192: repealed, on 1 April 2019, by section 35 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

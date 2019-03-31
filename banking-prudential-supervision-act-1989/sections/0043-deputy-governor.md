@@ -1,7 +1,11 @@
 # Section 43: Deputy Governor
 
-- **(1)** There shall be either 1 Deputy Governor or 2 Deputy Governors of the Bank who shall be appointed by the Board on the recommendation of the Governor.
+- **(1)** There is a Deputy Governor of the Bank who must be appointed by the Minister on the recommendation of the Board.
 
-- **(2)** If 2 Deputy Governors are appointed, the Board shall, on the recommendation of the Governor, designate 1 of them as the Deputy Chief Executive of the Bank.
+- **(2)** The Board must consult the Governor before making its recommendation.
 
-- **(3)** Subject to this Act, the Deputy Governor or Deputy Governors, as the case may be, shall perform such duties and functions as are determined by the Governor.
+- **(3)** The Deputy Governor must perform the duties and functions that are determined by the Governor (to the extent that those duties and functions are consistent with the conditions of appointment determined by the Board).
+
+## History
+
+- Section 43: replaced, on 1 April 2019, by section 13 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

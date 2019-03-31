@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59): sections 5(1), 6, 36
+Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018
 
 Land Transfer Act 2017 (2017 No 30): section 250
 
@@ -91,10 +91,6 @@ Treasurer (Statutory References) Act 1997 (1997 No 20): section 2
 
 Financial Reporting Amendment Act 1997 (1997 No 17): section 6
 
-Securities Amendment Act 1996 (1996 No 100): sections 6(6), 16(2)﻿(b)
-
-Reserve Bank of New Zealand Act Commencement Order 1995
-
 Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34)
 
 Banking Act Repeal Act 1995 (1995 No 32): section 2(4)
@@ -106,8 +102,6 @@ Income Tax Act 1994 (1994 No 164): section YB 3(1)
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
 Reserve Bank of New Zealand Amendment Act 1993
-
-Companies Amendment Act 1993 (1993 No 108): section 63
 
 Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32)
 

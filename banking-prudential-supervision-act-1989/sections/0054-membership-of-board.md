@@ -18,8 +18,9 @@
 
   - **(c)** the fact that any non-executive director is disqualified from appointment under section 58.
 
-- **(5)** Subsection (3) is subject to sections 47 and 48.
+- **(5)** Subsection (3) is subject to sections 47 and 48A.
 
 ## History
 
 - Section 54: replaced, on 21 August 2003, by section 7 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 54(5): amended, on 1 April 2019, by section 23 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

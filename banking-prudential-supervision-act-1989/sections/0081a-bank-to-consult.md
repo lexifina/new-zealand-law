@@ -16,9 +16,10 @@
 
 - **(2)** Failure to comply with subsection (1) does not affect the validity of any Order in Council under section 81(1).
 
-- **(3)** Any action taken by the Bank before the coming into force of the Reserve Bank of New Zealand Amendment Act 1995 that would, if this section had then been in force, have constituted action taken under this section, shall be treated as having been taken under this section.
+- **(3)**
 
 ## History
 
 - Section 81A: inserted, on 24 March 1995, by section 7 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 - Section 81A(1)﻿(a)﻿(i): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 81A(3): repealed, on 1 April 2019, by section 35 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
