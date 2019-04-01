@@ -151,7 +151,7 @@
 
 #### Subpart 3: Transitional provisions
 
-- [Section 55: Financial Reporting Act 1993 continues to apply to issuers](sections/0055-financial-reporting-act-1993-continues-to-apply-to-issuers.md)
+- [Section 55: Financial Reporting Act 1993 continues to apply to issuers](sections/0055-financial-reporting-act-1993-continues-to-apply-to-issuers.md) *(repealed)*
 - [Section 56: Former law for FMC reporting entities generally continues to apply to accounting periods that commence before commencement of section](sections/0056-former-law-for-fmc-reporting-entities-generally-continues-to-apply-to.md)
 - [Section 57: FMC reporting entity that is issuer or trustee of scheme that is not yet registered](sections/0057-fmc-reporting-entity-that-is-issuer-or-trustee-of-scheme-that-is-not-y.md)
 - [Section 58: Financial reporting standards and auditing and assurance standards continue in effect](sections/0058-financial-reporting-standards-and-auditing-and-assurance-standards-con.md)
