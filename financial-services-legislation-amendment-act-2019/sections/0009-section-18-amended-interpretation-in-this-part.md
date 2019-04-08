@@ -1,0 +1,3 @@
+# Section 9: Section 18 amended (Interpretation in this Part)
+
+In section 18, definition of **financial product**, paragraph (b), replace financial product (within the meaning of section 5 of the Financial Advisers Act 2008) with financial advice product.
