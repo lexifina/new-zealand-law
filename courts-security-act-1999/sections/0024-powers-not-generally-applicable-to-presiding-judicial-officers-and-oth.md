@@ -16,7 +16,9 @@
 
   - **(g)** persons holding office as tenancy adjudicators under the Residential Tenancies Act 1986:
 
-  - **(h)** individual persons, or classes of persons, exempted from the application of sections 12 to 23 by regulations made under section 36.
+  - **(ga)** persons holding office as a member of a court, a tribunal, or any other body referred to in section 3(5)﻿(l):
+
+  - **(h)** individual persons, or classes of persons, while exempted from the application of sections 12 to 23 by the chief executive.
 
 - **(2)** A court security officer may not exercise any of the powers or duties in sections 12 to 23 in relation to a person who the court security officer is satisfied is in at least 1 of the categories in subsection (1).
 
@@ -25,3 +27,5 @@
 ## History
 
 - Section 24(1)﻿(f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 24(1)﻿(ga): inserted, on 8 April 2019, by section 20(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 24(1)﻿(h): amended, on 8 April 2019, by section 20(2) of the Courts Matters Act 2018 (2018 No 50).

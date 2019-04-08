@@ -19,6 +19,10 @@
 - [Section 10: Courts in which court security officers may exercise powers and duties](sections/0010-courts-in-which-court-security-officers-may-exercise-powers-and-duties.md)
 - [Section 11: Courtrooms in which court security officers may be present](sections/0011-courtrooms-in-which-court-security-officers-may-be-present.md)
 
+*Right of public to enter and remain in court*
+
+- [Section 11A: Right of public to enter and remain in areas of court open to public](sections/0011a-right-of-public-to-enter-and-remain-in-areas-of-court-open-to-public.md)
+
 *Powers and duties of court security officers*
 
 - [Section 12: Power to ask for identification](sections/0012-power-to-ask-for-identification.md)
@@ -29,8 +33,11 @@
 - [Section 16: Power to seize detected items](sections/0016-power-to-seize-detected-items.md)
 - [Section 17: Power to ask to take detected items into temporary custody](sections/0017-power-to-ask-to-take-detected-items-into-temporary-custody.md)
 - [Section 18: Duty of court security officer relating to taking of items into temporary custody](sections/0018-duty-of-court-security-officer-relating-to-taking-of-items-into-tempor.md)
+- [Section 18A: General power to deny entry to, or remove person from, court](sections/0018a-general-power-to-deny-entry-to-or-remove-person-from-court.md)
 - [Section 19: Power to detain if court security officer has reasonable grounds to believe person may have committed specified offence](sections/0019-power-to-detain-if-court-security-officer-has-reasonable-grounds-to-be.md)
+- [Section 19A: Power to detain in other circumstances](sections/0019a-power-to-detain-in-other-circumstances.md)
 - [Section 20: Powers to seize items and detain persons](sections/0020-powers-to-seize-items-and-detain-persons.md)
+- [Section 20A: Power to pursue person](sections/0020a-power-to-pursue-person.md)
 - [Section 21: Power to use reasonable force](sections/0021-power-to-use-reasonable-force.md)
 - [Section 22: Consequences of denial of entry to, or removal from, court](sections/0022-consequences-of-denial-of-entry-to-or-removal-from-court.md)
 - [Section 23: Duty of court security officer to inform of consequences when person denied entry or removed](sections/0023-duty-of-court-security-officer-to-inform-of-consequences-when-person-d.md)
@@ -42,7 +49,7 @@
 - [Section 26: When powers applicable to persons in custody of certain agencies](sections/0026-when-powers-applicable-to-persons-in-custody-of-certain-agencies.md)
 - [Section 27: Powers not generally applicable in courtroom where proceedings being heard](sections/0027-powers-not-generally-applicable-in-courtroom-where-proceedings-being-h.md)
 - [Section 28: When powers applicable in courtroom where proceedings being heard](sections/0028-when-powers-applicable-in-courtroom-where-proceedings-being-heard.md)
-- [Section 29: Powers not generally applicable if Police involved](sections/0029-powers-not-generally-applicable-if-police-involved.md)
+- [Section 29: Powers not generally applicable if Police or other agencies involved](sections/0029-powers-not-generally-applicable-if-police-or-other-agencies-involved.md)
 
 *Offence to obstruct court security officer*
 
