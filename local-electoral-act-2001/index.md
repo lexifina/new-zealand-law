@@ -211,6 +211,7 @@
 
 - [Section 73: Adjournment of election or poll](sections/0073-adjournment-of-election-or-poll.md)
 - [Section 73A: Adjournment of electoral processes](sections/0073a-adjournment-of-electoral-processes.md)
+- [Section 73B: Electoral officer may abandon voting method](sections/0073b-electoral-officer-may-abandon-voting-method.md)
 
 *Voting, processing, and counting of votes*
 
@@ -239,6 +240,12 @@
 
 ### Part 4: Disputed elections and polls
 
+> Heading: amended, on 9 April 2019, by section 9 of the Local Electoral Matters Act 2019 (2019 No 7).
+
+> Heading: inserted, on 9 April 2019, by section 10 of the Local Electoral Matters Act 2019 (2019 No 7).
+
+> Heading: inserted, on 9 April 2019, by section 10 of the Local Electoral Matters Act 2019 (2019 No 7).
+
 
 *Recount of votes cast at election*
 
@@ -246,7 +253,7 @@
 - [Section 91: Scrutineers at recount](sections/0091-scrutineers-at-recount.md)
 - [Section 92: Conduct of recount](sections/0092-conduct-of-recount.md)
 
-*Inquiry into election or poll*
+*Petition for inquiry into election or poll*
 
 - [Section 93: Petition for inquiry](sections/0093-petition-for-inquiry.md)
 - [Section 94: Specified grounds only to be investigated](sections/0094-specified-grounds-only-to-be-investigated.md)
@@ -258,6 +265,21 @@
 - [Section 100: Costs of inquiry](sections/0100-costs-of-inquiry.md)
 - [Section 101: Return of deposit](sections/0101-return-of-deposit.md)
 - [Section 102: New election or poll if election or poll declared void](sections/0102-new-election-or-poll-if-election-or-poll-declared-void.md)
+
+*Application by electoral officer for inquiry into election or poll*
+
+- [Section 102A: Application by electoral officer for inquiry](sections/0102a-application-by-electoral-officer-for-inquiry.md)
+- [Section 102B: Preliminary or official results not to be announced or declared](sections/0102b-preliminary-or-official-results-not-to-be-announced-or-declared.md)
+- [Section 102C: Deposit of electoral records](sections/0102c-deposit-of-electoral-records.md)
+- [Section 102D: Notice of application](sections/0102d-notice-of-application.md)
+- [Section 102E: Who may be respondent](sections/0102e-who-may-be-respondent.md)
+- [Section 102F: Time for holding inquiry](sections/0102f-time-for-holding-inquiry.md)
+- [Section 102G: Result of inquiry](sections/0102g-result-of-inquiry.md)
+- [Section 102H: Provisions that apply to inquiry](sections/0102h-provisions-that-apply-to-inquiry.md)
+- [Section 102I: New election or poll if election or poll declared void](sections/0102i-new-election-or-poll-if-election-or-poll-declared-void.md)
+
+*Order to be final*
+
 - [Section 103: Order to be final](sections/0103-order-to-be-final.md)
 
 ### Part 5: Electoral donations and expenses

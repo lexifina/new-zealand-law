@@ -6,7 +6,7 @@
 
   - **(b)** authorising the use of one or both electoral systems in elections and polls, or any specified class of election or poll, or any specified election or poll, describing each authorised electoral system, and prescribing conditions, standards, performance measures, and forms for the operation of that system:
 
-  - **(c)** authorising the use of 1 or more voting methods in elections and polls, or any specified class of election or poll, or any specified election or poll, describing each authorised voting method, and prescribing conditions, standards, performance measures, and forms for the operation of that method:
+  - **(c)** authorising the use of 1 or more voting methods in elections and polls, or any specified class of election or poll, or any specified election or poll (or, for the purpose of conducting a trial of a voting method, by a specified class of elector or by all electors in any specified class of election or poll or in any specified election or poll), describing each authorised voting method, and prescribing conditions, standards, performance measures, and forms for the operation of that method:
 
   - **(d)** prescribing conditions, standards, performance measures, procedures, and forms for the operation of special voting:
 
@@ -38,5 +38,6 @@
 
 ## History
 
+- Section 139(1)﻿(c): amended, on 9 April 2019, by section 11 of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 139(1)﻿(ha): inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 139(1)﻿(la): inserted, on 25 December 2002, by section 45 of the Local Electoral Amendment Act 2002 (2002 No 85).

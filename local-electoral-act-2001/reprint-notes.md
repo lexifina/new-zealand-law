@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Electoral Matters Act 2019 (2019 No 7):
+Part 1
+
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
 Part 2
 

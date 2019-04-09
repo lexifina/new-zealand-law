@@ -132,7 +132,7 @@
 
   - **(c)** any form of electronic voting:
 
-  - **(d)** any method of voting involving a combination of more than 1 of the methods of voting referred to in paragraphs (a) to (c):
+  - **(d)** any method of voting involving a combination of or choice between more than 1 of the methods of voting referred to in paragraphs (a) to (c):
 
   - **(e)** any other method of voting (however described)
 
@@ -187,4 +187,5 @@
 - Section 5(1) *Single Transferable Voting*: inserted, on 7 July 2004, by section 3(3) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 5(1) ***subdivision***: amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) *voting method* paragraph (d): amended, on 9 April 2019, by section 4 of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 5(1) *ward*: added, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
