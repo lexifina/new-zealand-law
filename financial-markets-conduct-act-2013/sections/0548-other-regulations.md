@@ -4,7 +4,7 @@
 
 ### Part 2 fair dealing
 
-  - **(a)** declaring financial products (within the meaning of section 5 of the Financial Advisers Act 2008) as financial products for the purposes of any provision of Part 2 or section 464:
+  - **(a)** declaring financial advice products as financial products for the purposes of any provision of Part 2 or section 464:
 
   - **(b)** prescribing circumstances for the purposes of section 34(2)﻿(e):
 
@@ -16,11 +16,15 @@
 
     - **(i)** excluding dealing from being dealing in financial products for the purposes of this Act:
 
+    - **(ia)** declaring products to be financial advice products:
+
     - **(ii)** declaring classes of services not to be financial services for the purposes of any provision of this Act:
 
     - **(iii)**
 
     - **(iv)** prescribing services for the purposes of the definition of prescribed intermediary services and applying subpart 4 or 5 of Part 6 (or both) to those services:
+
+    - **(iva)** specifying persons as product providers for the purposes of the definition of product provider in section 6(1):
 
     - **(v)** declaring interests or rights not to be securities for the purposes of this Act:
 
@@ -43,6 +47,8 @@
   - **(i)** prescribing the information that must be prepared and provided under clause 6 of Schedule 3, the times or events referred to in that clause, and the manner of providing the information (including prescribing the manner in which the information is to be presented, calculated, or prepared):
 
   - **(j)** prescribing provisions to be implied in a trust deed of a Schedule 3 scheme (which may, without limitation, specify duties under the trust deed, including by supplementing, or adding to, any duties prescribed by this Act):
+
+  - **(ja)** prescribing criteria, requirements, or both for the purposes of clause 2(1)﻿(b)﻿(iv) of Schedule 3:
 
 ### Registers
 
@@ -110,4 +116,8 @@
 
 ## History
 
+- Section 548(1)﻿(a): amended, on 9 April 2019, by section 49(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 548(1)﻿(d)﻿(ia): inserted, on 9 April 2019, by section 49(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 548(1)﻿(d)﻿(iii): repealed, on 1 April 2017, by section 548(3).
+- Section 548(1)﻿(d)﻿(iva): inserted, on 9 April 2019, by section 49(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 548(1)﻿(ja): inserted, on 9 April 2019, by section 49(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

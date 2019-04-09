@@ -78,7 +78,7 @@
 
   - **(k)** prescribing markets and persons for the purposes of clause 20(4) of Schedule 1:
 
-  - **(l)** prescribing kinds of category 2 products or currency forwards for the purposes of clause 21(c) or (d) of Schedule 1:
+  - **(l)** prescribing kinds of financial products or currency forwards for the purposes of clause 21(a), (c), or (d) or 38(4)﻿(a) of Schedule 1:
 
   - **(la)** prescribing circumstances for the purposes of section 453(b)﻿(ii):
 
@@ -108,6 +108,7 @@
 - Section 543(1)﻿(d): amended, on 9 August 2017, by section 90(5) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 543(1)﻿(e): amended, on 9 August 2017, by section 90(6) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 543(1)﻿(ea): inserted, on 9 August 2017, by section 90(7) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(l): replaced, on 9 April 2019, by section 47 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 543(1)﻿(la): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 543(1)﻿(lb): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 543(3): inserted, on 9 August 2017, by section 90(8) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

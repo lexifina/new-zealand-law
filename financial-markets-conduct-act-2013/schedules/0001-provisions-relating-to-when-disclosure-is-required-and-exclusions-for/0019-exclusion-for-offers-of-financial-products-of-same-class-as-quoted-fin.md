@@ -10,7 +10,7 @@
 
   - **(d)** in the case of an offer by way of issue, it is a term of the offer that the issuer will take any necessary steps to ensure that the financial products are, immediately after the issue, quoted; and
 
-  - **(e)** in the case of an offer by way of sale, the financial products are quoted at the time of the offer and the offeror has reasonable grounds to believe that the financial products will, immediately after the sale, remain quoted; and
+  - **(e)** in the case of an offer by way of sale, the offeror has reasonable grounds to believe that the financial products will, immediately after sale, be quoted; and
 
   - **(f)** the market rules of the licensed market on which the financial products are quoted contain continuous disclosure provisions.
 
@@ -32,5 +32,6 @@
 
 ## History
 
+- Schedule 1 clause 19(1)﻿(e): replaced, on 9 April 2019, by section 56(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 1 clause 19(1A): inserted, on 9 August 2017, by section 95(5) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule 1 clause 19(1B): inserted, on 9 August 2017, by section 95(5) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

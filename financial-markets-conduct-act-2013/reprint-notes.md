@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Services Legislation Amendment Act 2019 (2019 No 8):
+Part 1
+
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
 Part 1 subpart 7
 

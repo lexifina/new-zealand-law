@@ -10,7 +10,7 @@
 
     - **(ii)** a convertible note; and
 
-    - **(iii)** a redeemable share in an entity that would otherwise be an equity security (except a share redeemable only at the option of the entity); but
+    - **(iii)** a redeemable share in an entity that would otherwise be an equity security (except a share redeemable only at the option of the entity or a redeemable share in an industrial and provident society); but
 
   - **(c)** does not include—
 
@@ -101,3 +101,7 @@
     - **(i)** a security that is declared under subpart 3 of Part 9 to be a financial product of a different kind:
 
     - **(ii)** a security that is declared under subpart 3 of Part 9 not to be a financial product.
+
+## History
+
+- Section 8(1)﻿(b)﻿(iii): amended, on 9 April 2019, by section 6 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

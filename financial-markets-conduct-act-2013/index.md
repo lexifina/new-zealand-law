@@ -9,6 +9,8 @@
 
 ### Part 1: Preliminary provisions
 
+> Heading: inserted, on 9 April 2019, by section 8 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
 
 *Purposes*
 
@@ -30,6 +32,10 @@
 - [Section 12: Meaning of associated person and related body corporate](sections/0012-meaning-of-associated-person-and-related-body-corporate.md)
 - [Section 13: Miscellaneous interpretation provisions relating to statements and information](sections/0013-miscellaneous-interpretation-provisions-relating-to-statements-and-inf.md)
 - [Section 14: Status of examples](sections/0014-status-of-examples.md)
+
+*Transitional, savings, and related provisions*
+
+- [Section 14A: Transitional, savings, and related provisions](sections/0014a-transitional-savings-and-related-provisions.md)
 
 *Act binds the Crown*
 
@@ -1104,6 +1110,7 @@
 
 - [Section 570: Application of subpart](sections/0570-application-of-subpart.md)
 - [Section 571: Status and publication of instruments](sections/0571-status-and-publication-of-instruments.md)
+- [Section 571A: Deferral of obligations to publish, notify, and make available non-class exemptions](sections/0571a-deferral-of-obligations-to-publish-notify-and-make-available-non-class.md)
 - [Section 572: Variation and revocation](sections/0572-variation-and-revocation.md)
 
 #### Subpart 6: Recognition and application regimes
@@ -1140,15 +1147,17 @@
 - [Section 593: Rules of private international law not to apply](sections/0593-rules-of-private-international-law-not-to-apply.md)
 - [Section 594: Other regulations for registration of judgments under application regime](sections/0594-other-regulations-for-registration-of-judgments-under-application-regi.md)
 
-#### Subpart 8: Transitional and miscellaneous provisions
+#### Subpart 8: Miscellaneous provisions
+
+> Subpart 8 heading: amended, on 9 April 2019, by section 54 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 - [Section 595: Registers](sections/0595-registers.md)
 - [Section 596: Schedule 3 schemes](sections/0596-schedule-3-schemes.md)
-- [Section 597: Transitional provisions](sections/0597-transitional-provisions.md)
+- [Section 597: Transitional provisions](sections/0597-transitional-provisions.md) *(repealed)*
 
 ### Schedules
 
 - [Schedule 1: Provisions relating to when disclosure is required and exclusions for offers and services](schedules/0001-provisions-relating-to-when-disclosure-is-required-and-exclusions-for/index.md)
 - [Schedule 2: Registers](schedules/0002-registers/index.md)
 - [Schedule 3: Schedule 3 schemes](schedules/0003-schedule-3-schemes/index.md)
-- [Schedule 4: Transitional provisions](schedules/0004-transitional-provisions/index.md)
+- [Schedule 4: Transitional, savings, and related provisions](schedules/0004-transitional-savings-and-related-provisions/index.md)

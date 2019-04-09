@@ -1,6 +1,6 @@
-# Schedule 4: Transitional provisions
+# Schedule 4: Transitional, savings, and related provisions
 
-*Made under s 597*
+*Made under s 14A*
 
 ## Contents
 
@@ -151,3 +151,44 @@
 - [Clause 68: Extension of licences to cover substantially the same matters under new law](0068-extension-of-licences-to-cover-substantially-the-same-matters-under-ne.md)
 - [Clause 69: Governance requirements for PIE call fund units, PIE term fund units, and bank notice products that are specified units](0069-governance-requirements-for-pie-call-fund-units-pie-term-fund-units-an.md)
 - [Clause 70: Certain superannuation schemes that elect to be treated as registered](0070-certain-superannuation-schemes-that-elect-to-be-treated-as-registered.md)
+
+### Part 6: Transitional provisions relating to Financial Services Legislation Amendment Act 2019
+
+> Schedule 4 Part 6: inserted, on 9 April 2019, by section 59(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+
+#### Subpart 1: Transitional licences
+
+> Schedule 4 Part 6 subpart 1: inserted, on 9 April 2019, by section 59(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+- [Clause 71: FMA may issue transitional licence](0071-fma-may-issue-transitional-licence.md)
+- [Clause 72: Duration and coverage of transitional licence](0072-duration-and-coverage-of-transitional-licence.md)
+- [Clause 73: When transitional licence must be issued](0073-when-transitional-licence-must-be-issued.md)
+- [Clause 74: Licence may cover authorised bodies](0074-licence-may-cover-authorised-bodies.md)
+- [Clause 75: Certain transitional licence holders may not engage nominated representatives](0075-certain-transitional-licence-holders-may-not-engage-nominated-represen.md)
+- [Clause 76: Transitional licence may authorise entity to be engaged](0076-transitional-licence-may-authorise-entity-to-be-engaged.md)
+- [Clause 77: Application of Part 6 of Act, etc](0077-application-of-part-6-of-act-etc.md)
+- [Clause 78: FMA may refuse to consider application made before specified time, event, or circumstance](0078-fma-may-refuse-to-consider-application-made-before-specified-time-even.md)
+
+#### Subpart 2: Renewal of financial adviser authorisation and QFE status not required in transitional period
+
+> Schedule 4 Part 6 subpart 2: inserted, on 9 April 2019, by section 59(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+- [Clause 79: Renewal of financial adviser authorisation and QFE status not required in transitional period](0079-renewal-of-financial-adviser-authorisation-and-qfe-status-not-required.md)
+
+#### Subpart 3: Preparation of code
+
+> Schedule 4 Part 6 subpart 3: inserted, on 9 April 2019, by section 59(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+- [Clause 80: Code may be prepared before commencement](0080-code-may-be-prepared-before-commencement.md)
+
+#### Subpart 5: Transitional and savings regulations
+
+> Schedule 4 Part 6 subpart 5: inserted, on 9 April 2019, by section 59(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+- [Clause 90: Transitional and savings regulations](0090-transitional-and-savings-regulations.md)
+
+## History
+
+- Schedule 4 heading: amended, on 9 April 2019, by section 59(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 4 heading: amended, on 9 April 2019, by section 59(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
