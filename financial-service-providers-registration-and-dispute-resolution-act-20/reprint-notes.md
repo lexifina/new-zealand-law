@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Services Legislation Amendment Act 2019 (2019 No 8): sections 88 and 94
+
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): section 368
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): section 100

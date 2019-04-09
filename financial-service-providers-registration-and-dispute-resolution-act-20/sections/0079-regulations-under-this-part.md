@@ -16,6 +16,8 @@
 
   - **(d)** prescribing rules for a class of approved dispute resolution scheme or for all approved dispute resolution schemes in the event that approval of those schemes is withdrawn:
 
+  - **(da)** prescribing matters for the purposes of section 67(1)﻿(f), including the circumstances in which information must be provided under that paragraph, the information that must be provided, and to whom and the manner in which it must be provided:
+
   - **(e)** prescribing the information that must be included in every annual report supplied in accordance with section 68, which must include—
 
     - **(i)** information about any independent review that occurred within the previous 12 months; and
@@ -68,6 +70,7 @@
 - Section 79(1)﻿(aa): inserted, on 7 June 2014, by section 43(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)﻿(ca): inserted, on 7 June 2014, by section 43(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)﻿(cb): inserted, on 7 June 2014, by section 43(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)﻿(da): inserted, on 9 April 2019, by section 94 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 79(1A): inserted, on 1 July 2010, by section 35(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 79(1B): inserted, on 7 June 2014, by section 43(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1C): inserted, on 7 June 2014, by section 43(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

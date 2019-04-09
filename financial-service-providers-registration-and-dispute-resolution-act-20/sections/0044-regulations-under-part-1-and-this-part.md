@@ -4,11 +4,25 @@
 
   - **(aa)** declaring a class of contract to be a contract of insurance for the purposes of this Act:
 
-  - **(a)** prescribing a financial service for the purposes of section 5(1)(n):
+  - **(a)** prescribing a financial service for the purposes of section 5(1)﻿(ma) or (n):
+
+  - **(aaa)** prescribing circumstances for the purposes of section 7A(1)﻿(d):
+
+  - **(aab)** prescribing a threshold or thresholds for the purposes of section 7A(2)﻿(c) and the circumstances in which that paragraph does not apply:
 
   - **(ab)** exempting any service or person or class of service or persons from the application of this Act, and prescribing the terms and conditions (if any) of the exemption:
 
-  - **(b)** specifying information or documents to be included in, or provided with, applications, and requiring documents to be signed by specified persons:
+  - **(ac)** providing for the circumstances in which section 12A applies and prescribing terms and conditions for the purposes of that section:
+
+  - **(b)** specifying information or documents to be included in, or provided with, applications or other documents required under this Act, and requiring documents to be signed by specified persons:
+
+  - **(ba)** prescribing information to be provided under section 16(1A), the time or times at which that information must be provided, and other matters relating to the manner in which the information is provided:
+
+  - **(bb)** specifying warnings or other information about, or in connection with, the registration of a financial service provider that must be included in advertising for the service, in information or documents provided to persons who receive or may receive the service, or otherwise in information or documents of the classes specified in the regulations (for example, a warning that registration does not mean that the provider is subject to active regulation or oversight):
+
+  - **(bc)** prescribing the circumstances in which the duty referred to in paragraph (bb) applies and the manner in which the duty must be carried out:
+
+  - **(bd)** providing for matters referred to in section 22D(4):
 
   - **(c)** prescribing procedures, requirements, and other matters, not inconsistent with this Part or with the purposes described in section 26, relating to the register, including matters that relate to—
 
@@ -32,13 +46,37 @@
 
   - **(f)** providing for any other matters contemplated by Part 1 or by this Part, necessary for its administration, or necessary for giving it full effect.
 
+- **(1AA)** The Minister must, before making a recommendation under subsection (1)﻿(aaa), be satisfied that the regulations are necessary or desirable—
+
+  - **(a)** to promote 1 or more of the purposes of this Act as specified in section 2A, 9, or 47; and
+
+  - **(b)** to protect, or prevent damage to, the integrity or reputation of—
+
+    - **(i)** New Zealand’s financial markets; or
+
+    - **(ii)** New Zealand’s law or regulatory arrangements for regulating those markets.
+
 - **(1A)** The Minister must, in relation to a recommendation under subsection (1)﻿(ab),—
 
   - **(a)** before making a recommendation, have regard to New Zealand's obligations under the FATF Recommendations; and
 
   - **(b)** not make the recommendation unless the Minister is satisfied that the costs of compliance with this Act would be unreasonable or not justified by the benefit of compliance.
 
-- **(2)** Without limiting subsection (1)﻿(b), information or documents may be prescribed under that subsection for the purpose of assisting any person with the person’s powers, functions, or duties as a licensing authority under the relevant enactment identified in Schedule 2 (regardless of whether or not that information or documentation is collected for the purposes of this Part).
+- **(2)** Information or documents may be prescribed under subsection (1)﻿(b) or (c)﻿(ii) for either or both of the following purposes (whether or not that information or documentation is collected or contained in the register for the purposes of this Part):
+
+  - **(a)** the purpose of assisting any person in the exercise of the person’s powers or the performance of the person’s functions or duties under this Act or any other relevant legislation:
+
+  - **(b)** the purpose of assisting a Minister, a department of State, or the Reserve Bank of New Zealand in administering this Act or any other relevant legislation.
+
+- **(2A)** In subsection (2), **other relevant legislation** means any of the following:
+
+  - **(a)** any licensing enactment:
+
+  - **(b)** any financial markets legislation:
+
+  - **(c)** the Credit Contracts and Consumer Finance Act 2003.
+
+- **(2B)** Subsection (2) does not limit subsection (1)﻿(b) or (c).
 
 - **(3)** The Registrar may refuse to perform a function or exercise a power until a prescribed fee or levy is paid.
 
@@ -54,7 +92,19 @@
 
 - Section 44(1): amended, on 1 July 2010, by section 24(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 44(1)﻿(aa): inserted, on 1 July 2010, by section 24(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 44(1)﻿(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 44(1)﻿(a): amended, on 9 April 2019, by section 88(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)﻿(aaa): inserted, on 9 April 2019, by section 88(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)﻿(aab): inserted, on 9 April 2019, by section 88(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 44(1)﻿(ab): inserted, on 1 July 2010, by section 24(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(1)﻿(ac): inserted, on 9 April 2019, by section 88(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)﻿(b): amended, on 9 April 2019, by section 88(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)﻿(ba): inserted, on 9 April 2019, by section 88(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)﻿(bb): inserted, on 9 April 2019, by section 88(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)﻿(bc): inserted, on 9 April 2019, by section 88(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)﻿(bd): inserted, on 9 April 2019, by section 88(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1AA): inserted, on 9 April 2019, by section 88(6) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 44(1A): inserted, on 1 July 2010, by section 24(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(2): replaced, on 9 April 2019, by section 88(7) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(2A): inserted, on 9 April 2019, by section 88(7) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(2B): inserted, on 9 April 2019, by section 88(7) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 44(3): amended, on 1 July 2010, by section 24(5) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
