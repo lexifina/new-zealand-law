@@ -4,7 +4,7 @@ After section 51, insert:
 
 ## 51A: Presenting prohibited firearm at other person
 
-- **(1)** Every person commits an offence and is liable on conviction to imprisonment for a term of not exceeding 7 years who, unless for some lawful purpose, presents at any other person—
+- **(1)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who, unless for some lawful purpose, presents at any other person—
 
   - **(a)** a prohibited firearm; or
 

@@ -49,9 +49,9 @@ In section 212, definition of **unauthorised weapon**, replace paragraph (b)﻿(
 
 In section 3(1), definition of **arms**, replace restricted weapon, imitation firearm, or explosive (as those terms are defined in section 2 of the Arms Act 1983), with prohibited magazine, restricted weapon, imitation firearm, or explosive (as those terms are defined in the Arms Act 1983),.
 
-Replace section 45(1)﻿(a) with:
+Replace section 45(1)﻿(b) with:
 
-- **(a)** against section 44, 44A, 45, 50, 50A, 50B, 50D, 51, 53A, 54, 54A, or 55 of the Arms Act 1983; or
+- **(b)** against section 44, 44A, 45, 50, 50A, 50B, 50D, 51, 53A, 54, 54A, or 55 of the Arms Act 1983; or
 
 ### Part 2: Amendment to legislative instrument
 
