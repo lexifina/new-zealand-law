@@ -1,0 +1,15 @@
+# Section 56: New section 53A inserted (Use or attempted use of prohibited firearm to resist or prevent arrest or commit offence)
+
+After section 53, insert:
+
+## 53A: Use or attempted use of prohibited firearm to resist or prevent arrest or commit offence
+
+- **(1)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 10 years who makes, or attempts to make, any use whatsoever of any prohibited firearm with intent to resist or prevent the lawful arrest or lawful detention of—
+
+  - **(a)** themselves:
+
+  - **(b)** any other person.
+
+- **(2)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who, at the time of committing an offence punishable by imprisonment for a term of 3 years or more, possesses a prohibited firearm.
+
+- **(3)** It is a defence to a prosecution for an offence against subsection (2) if the defendant proves that they possessed the prohibited firearm for a lawful purpose.
