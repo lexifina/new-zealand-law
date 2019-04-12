@@ -66,7 +66,7 @@ In this Act, unless the context otherwise requires,—
 
 **manager**, in relation to a treatment centre, means the person who is in charge of the treatment centre, by whatever name called
 
-**medical practitioner** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister** means the Minister of Health
 
@@ -117,3 +117,4 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *chief executive*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 4 *medical practitioner*: replaced, on 12 April 2019, by section 50 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
