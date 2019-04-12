@@ -5,6 +5,11 @@
 ## Contents
 
 
+### Part 1: Provisions relating to Act as enacted
+
+> Schedule 1 Part 1 heading: inserted, on 12 April 2019, by section 6 of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+
+
 *Interpretation*
 
 - [Clause 1: Changeover and saved defined](0001-changeover-and-saved-defined.md)
@@ -116,3 +121,10 @@
 - [Clause 74: Section 169 amended (Interpretation)](0074-section-169-amended-interpretation.md)
 - [Clause 75: Schedule 2 amended](0075-schedule-2-amended.md)
 - [Clause 76: Schedule 6 amended](0076-schedule-6-amended.md)
+
+### Part 2: Provisions relating to Social Security (Winter Energy Payment) Amendment Act 2019
+
+> Schedule 1 Part 2: inserted, on 12 April 2019, by section 7 of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+
+- [Clause 77: Purported winter energy payment for winter period for 2018 calendar year: payments contrary to section 61FG(2)﻿(c) and (d) of Social Security Act 1964](0077-purported-winter-energy-payment-for-winter-period-for-2018-calendar-ye.md)
+- [Clause 78: Purported winter energy payment for winter period for 2018 calendar year: payments contrary to section 61FJ(2) of Social Security Act 1964](0078-purported-winter-energy-payment-for-winter-period-for-2018-calendar-ye.md)
