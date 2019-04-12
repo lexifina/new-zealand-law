@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): section 73
+
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): section 40
 
 Maritime Powers Extension Act 2018 (2018 No 38):
