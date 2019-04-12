@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): section 73
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
