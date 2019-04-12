@@ -2,7 +2,7 @@
 
 - **(1)** This subsection applies to—
 
-  - **(a)** a person who is affected by a determination by the Commissioner that a firearm is a military style semi-automatic firearm; and
+  - **(a)**
 
   - **(b)** a person whose application for 1 of the following has been refused:
 
@@ -16,7 +16,9 @@
 
     - **(v)** an endorsement under section 30, 30B, or 36:
 
-    - **(vi)** a permit under section 35 to procure a pistol, military style semi-automatic firearm, or restricted weapon; and
+    - **(vi)** a permit under section 35 to possess a pistol or restricted weapon:
+
+    - **(vii)** a permit under section 35A to possess a prohibited item; and
 
   - **(c)** a person who has had 1 of the following issued subject to conditions imposed by a member of the Police or revoked:
 
@@ -28,7 +30,9 @@
 
     - **(iv)** an endorsement under section 30, 30B, or 36:
 
-    - **(v)** a permit under section 35 to procure a pistol, military style semi-automatic firearm, or restricted weapon; and
+    - **(v)** a permit under section 35 to possess a pistol or restricted weapon:
+
+    - **(vi)** a permit under section 35A to possess a prohibited item; and
 
   - **(d)** a person who has been served with a notice under section 41 or 59.
 
@@ -53,5 +57,10 @@
 ## History
 
 - Section 62(1): replaced, on 11 December 2013, by section 11(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 62(1)﻿(a): repealed, on 12 April 2019, by section 62(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 62(1)﻿(b)﻿(vi): replaced, on 12 April 2019, by section 62(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 62(1)﻿(b)﻿(vii): inserted, on 12 April 2019, by section 62(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 62(1)﻿(c)﻿(v): replaced, on 12 April 2019, by section 62(3) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 62(1)﻿(c)﻿(vi): inserted, on 12 April 2019, by section 62(3) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 62(1A): inserted, on 11 December 2013, by section 11(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 62(2): amended, on 11 December 2013, by section 11(2) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).

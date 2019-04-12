@@ -28,6 +28,8 @@
 
   **Commissioner** means the Commissioner of Police
 
+  **exempt person** means a person listed in section 4A(1)
+
   **explosive**—
 
   - **(a)** means any substance or mixture or combination of substances which in its normal state is capable either of decomposition at such rapid rate as to result in an explosion or of producing a pyrotechnic effect; and
@@ -62,51 +64,35 @@
 
   **member of the Police** means a Police employee within the meaning of section 4 of the Policing Act 2008
 
-  **military style semi-automatic firearm** means a firearm (other than a pistol) that is—
-
-  - **(a)** a semi-automatic firearm having 1 or more of the following features:
-
-    - **(i)** a folding or telescopic butt:
-
-    - **(ii)** a magazine designed to hold 0.22-inch rimfire cartridges that—
-
-      - **(A)** is capable of holding more than 15 cartridges; or
-
-      - **(B)** is detachable, and by its appearance indicates that it is capable of holding more than 15 cartridges:
-
-    - **(iii)** a magazine (other than one designed to hold 0.22-inch rimfire cartridges) that—
-
-      - **(A)** is capable of holding more than 7 cartridges; or
-
-      - **(B)** is detachable, and by its appearance indicates that it is capable of holding more than 10 cartridges:
-
-    - **(iv)** bayonet lugs:
-
-    - **(v)** a flash suppressor:
-
-    - **(vi)** a component of a kind defined or described by an order under section 74A as a pistol grip for the purposes of this definition; or
-
-  - **(b)** a semi-automatic firearm of a make and model declared by an order under section 74A to be a military style semi-automatic firearm for the purposes of this Act; or
-
-  - **(c)** a semi-automatic firearm of a description declared by an order under section 74A to be a military style semi-automatic firearm for the purposes of this Act; or
-
-  - **(d)** a semi-automatic firearm that has a feature of a kind defined or described in an order under section 74A as a feature of military style semi-automatic firearms for the purposes of this Act
-
   **part**—
 
-  - **(a)** in relation to a pistol, restricted weapon, or military style semi-automatic firearm, includes any thing, such as a butt, stock, magazine, silencer, or sight, which, while not essential for the discharge by a pistol, restricted weapon, or military style semi-automatic firearm of any shot, bullet, missile, or other projectile, is designed or intended to be an integral part of a pistol, restricted weapon, or military style semi-automatic firearm; and
+  - **(a)** in relation to a pistol or a restricted weapon, includes any thing, such as a butt, stock, magazine, silencer, or sight, that, although not essential for the discharge by a pistol or a restricted weapon of any shot, bullet, missile, or other projectile, is designed to be, or is intended to be, an integral part of the pistol or restricted weapon; and
 
-  - **(b)** in relation to any other firearm, means the action for that firearm
+  - **(b)** in relation to a prohibited firearm, includes any thing, such as a butt, stock, magazine (other than a prohibited magazine), silencer, or sight, that, although not essential for the discharge by the prohibited firearm of any shot, bullet, missile, or other projectile, is designed to be, or is intended to be, an integral part of the prohibited firearm; and
+
+  - **(c)** in relation to any firearm (other than a pistol, restricted weapon, or prohibited firearm), means the action for that firearm and, if relevant, includes the upper receiver and lower receiver, whether together or individually; and
+
+  - **(d)** in relation to any firearm, includes any thing, such as bolt carrier group parts, trigger group parts, lower parts kits, barrel, gas block, gas tube, folding or telescoping stock, magazine loader, sub-calibre conversion kits, and carbine stock
 
   **pistol** means any firearm that is designed or adapted to be held and fired with 1 hand; and includes any firearm that is less than 762 millimetres in length
+
+  **prohibited ammunition** has the meaning given in section 2D
+
+  **prohibited firearm** has the meaning given in section 2A
+
+  **prohibited item** means a prohibited firearm, a prohibited magazine, a prohibited part, or any or all of those things, as the case requires
+
+  **prohibited magazine** has the meaning given in section 2B
+
+  **prohibited part** has the meaning given in section 2C
 
   **public place** has the meaning given to it by section 2 of the Summary Offences Act 1981
 
   **restricted airgun** means an airgun that,—
 
-  - **(a)** without any of the attachments with which it is customarily used, has the appearance of being a pistol, a restricted weapon, or a military style semi-automatic firearm; or
+  - **(a)** without any of the attachments with which it is customarily used, has the appearance of being a pistol, prohibited firearm, or restricted weapon; or
 
-  - **(b)** with some or all of the attachments with which it is customarily used, has the appearance of being a pistol, a restricted weapon, or a military style semi-automatic firearm; or
+  - **(b)** with some or all of the attachments with which it is customarily used, has the appearance of being a pistol, prohibited firearm, or restricted weapon; or
 
   - **(c)** is designed for use in airsoft or paintball sports and,—
 
@@ -138,20 +124,29 @@
 
   - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
-- **(2)** For the purposes of the definition of **restricted airgun** in subsection (1), an airgun can have the appearance of a pistol, restricted weapon, military style semi-automatic firearm, or firearm capable of full automatic fire without having the appearance of any particular model of pistol, restricted weapon, military style semi-automatic firearm, or firearm capable of full automatic fire.
+- **(2)** For the purposes of the definition of **restricted airgun** in subsection (1), an airgun can have the appearance of a pistol, restricted weapon, prohibited firearm, or firearm capable of full automatic fire without having the appearance of any particular model of pistol, restricted weapon, prohibited firearm, or firearm capable of full automatic fire.
 
 ## History
 
 - Section 2(1) *anti-personnel mine*: inserted, on 9 December 1998, by section 28 of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 2(1) *antique firearm*: substituted, on 1 November 1992, by section 2(1) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 2(1) *cluster munition*: inserted, on 1 August 2010, by section 20(2) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+- Section 2(1) *exempt person*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *explosive* paragraph (d): substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 2(1) *member of the Police*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *military style semi-automatic firearm*: replaced, on 11 December 2013, by section 4(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Section 2(1) *part*: inserted, on 1 November 1992, by section 2(2) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2(1) *military style semi-automatic firearm*: repealed, on 12 April 2019, by section 4(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *part*: replaced, on 12 April 2019, by section 4(3) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *prohibited ammunition*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *prohibited firearm*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *prohibited item*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *prohibited magazine*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *prohibited part*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *restricted airgun*: inserted, on 11 December 2013, by section 4(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 2(1) *restricted airgun* paragraph (a): amended, on 12 April 2019, by section 4(4) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *restricted airgun* paragraph (b): amended, on 12 April 2019, by section 4(4) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *semi-automatic firearm*: inserted, on 11 December 2013, by section 4(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 2(1) *sporting configuration*: repealed, on 11 December 2013, by section 4(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 2(1) *working day*: added, on 1 November 1992, by section 2(3) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): inserted, on 11 December 2013, by section 4(2) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 2(2): amended, on 12 April 2019, by section 4(5) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).

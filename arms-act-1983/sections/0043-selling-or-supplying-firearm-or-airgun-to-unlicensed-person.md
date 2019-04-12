@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who—
 
-  - **(a)** sells or supplies a firearm (other than a pistol, military style semi-automatic firearm, or restricted weapon) to any person who is not the holder of a firearms licence or a dealer's licence or a permit issued for the purposes of section 16(1); or
+  - **(a)** sells or supplies a firearm (other than a pistol, prohibited item, or restricted weapon) to any person who is not the holder of a firearms licence or a dealer's licence or a permit issued for the purposes of section 16(1); or
 
   - **(b)** sells or supplies an airgun to any natural person who is under the age of 18 years and is not the holder of a firearms licence.
 
@@ -14,7 +14,7 @@
 
 - **(3)** It is a good defence to a prosecution for an offence against paragraph (a) or paragraph (b) of subsection (1) if the defendant proves,—
 
-  - **(a)** in the case of a prosecution relating to the possession of a firearm (not being a pistol, military style semi-automatic firearm, or restricted weapon) by any person,—
+  - **(a)** in the case of a prosecution relating to the possession of a firearm (not being a pistol, prohibited item, or restricted weapon) by any person,—
 
     - **(i)** that the firearm was in the possession of that person for use under the immediate supervision of the holder of a firearms licence; and
 
@@ -31,5 +31,7 @@
 ## History
 
 - Section 43(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(1)﻿(a): amended, on 12 April 2019, by section 44 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 43(1)﻿(a): amended, on 1 November 1992, by section 20(a) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 43(3)﻿(a): amended, on 12 April 2019, by section 44 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 43(3)﻿(a): amended, on 1 November 1992, by section 20(b) of the Arms Amendment Act 1992 (1992 No 95).

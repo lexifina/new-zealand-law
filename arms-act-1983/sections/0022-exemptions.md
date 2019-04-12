@@ -28,7 +28,7 @@
 
 - **(2)** It is a good defence to a prosecution for an offence against section 20 or section 21 if the defendant proves,—
 
-  - **(a)** in the case of a prosecution relating to the possession of a firearm (not being a pistol or a restricted weapon) by any person,—
+  - **(a)** in the case of a prosecution relating to the possession of a firearm (not being a pistol, prohibited firearm, or restricted weapon) by any person,—
 
     - **(i)** that the firearm was in the possession of that person for use under the immediate supervision of the holder of a firearms licence; and
 
@@ -39,3 +39,7 @@
     - **(i)** that the airgun was in the possession of that person for use under the immediate supervision of either a person of or over the age of 18 years or the holder of a firearms licence; and
 
     - **(ii)** that at all times while that person was in possession of the airgun, that person was under the immediate supervision of either a person of or over the age of 18 years or the holder of a firearms licence.
+
+## History
+
+- Section 22(2)﻿(a): amended, on 12 April 2019, by section 26 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).

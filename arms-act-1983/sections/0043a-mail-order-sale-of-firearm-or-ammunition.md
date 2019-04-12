@@ -12,7 +12,7 @@
 
 - **(2)** Nothing in this section applies in relation to—
 
-  - **(a)** any pistol, restricted weapon, or military style semi-automatic firearm; or
+  - **(a)** any pistol, restricted weapon, or prohibited item; or
 
   - **(b)** any ammunition for a firearm to which paragraph (a) or paragraph (b) or paragraph (c) of section 22(1) applies.
 
@@ -20,3 +20,4 @@
 
 - Section 43A: inserted, on 1 November 1992, by section 21 of the Arms Amendment Act 1992 (1992 No 95).
 - Section 43A(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43A(2)﻿(a): amended, on 12 April 2019, by section 46 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
