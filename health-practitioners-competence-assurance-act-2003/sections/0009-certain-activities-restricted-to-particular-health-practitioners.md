@@ -22,7 +22,7 @@
 
 - **(6)** Every person commits an offence punishable on conviction by a fine not exceeding $30,000 who contravenes subsection (4).
 
-- **(7)** An Order in Council under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** An Order in Council under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

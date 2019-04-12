@@ -4,7 +4,7 @@
 
 - **(2)** Every notice under section 130 or section 131 comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice in the *Gazette*.
 
-- **(3)** A notice under section 130 or 131 is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** A notice under section 130 or 131 is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(4)** Each authority must ensure that an up-to-date version of each notice that the authority has published under section 130 or section 131 is—
 

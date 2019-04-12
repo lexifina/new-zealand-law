@@ -1,4 +1,4 @@
-# Section 69: Interim suspension of practising certificate pending prosecution or investigation
+# Section 69: Inclusion of conditions in health practitioner’s scope of practice or interim suspension of practising certificate pending prosecution or investigation if appropriateness of practitioner’s conduct in doubt
 
 - **(1)** This section applies if a practitioner is alleged to have engaged in conduct that—
 
@@ -22,7 +22,7 @@
 
   - **(b)** given the health practitioner a reasonable opportunity to make written submissions and be heard on the question, either personally or by his or her representative.
 
-- **(4)** The authority must revoke an order under subsection (2) as soon as practicable after—
+- **(4)** The authority must order the revocation of an order under subsection (2) as soon as practicable after—
 
   - **(a)** the authority is satisfied that the appropriateness of the practitioner's conduct in his or her professional capacity is no longer in doubt; or
 
@@ -32,4 +32,10 @@
 
   - **(d)** if the investigation on which the practitioner's suspension is based has been completed, the authority is satisfied that the practitioner will not be charged as a result of the investigation.
 
-- **(5)** An order under subsection (2) or subsection (4) takes effect immediately, and the authority must ensure that the practitioner is notified as soon as practicable.
+- **(5)** An order made under subsection (4) takes effect immediately.
+
+## History
+
+- Section 69 heading: replaced, on 12 April 2019, by section 23(1) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 69(4): amended, on 12 April 2019, by section 23(2) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 69(5): replaced, on 12 April 2019, by section 23(3) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).

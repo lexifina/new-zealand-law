@@ -24,8 +24,9 @@
 
   - **(b)** if no time is specified, until it is revoked under section 99.
 
-- **(7)** Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who contravenes an order made under subsection (2).
+- **(7)** Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, without reasonable excuse, contravenes an order made under subsection (2).
 
 ## History
 
+- Section 95(7): amended, on 12 April 2019, by section 28 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 - Section 95(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

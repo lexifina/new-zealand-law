@@ -24,8 +24,6 @@
 
   **medical officer of health** has the same meaning as in section 2(1) of the Health Act 1956
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) as a practitioner of the profession of medicine
-
   **mental or physical condition** means any mental or physical condition or impairment; and includes, without limitation, a condition or impairment caused by alcohol or drug abuse
 
   **Minister** means the Minister of Health
@@ -65,3 +63,7 @@
 - **(2)** A reference in this Act to an authority responsible for a profession is a reference to the authority that is appointed in respect of the profession concerned.
 
 - **(3)** In Parts 4 and 5, **health practitioner** includes a former health practitioner.
+
+## History
+
+- Section 5(1) *medical practitioner*: repealed, on 12 April 2019, by section 4 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).

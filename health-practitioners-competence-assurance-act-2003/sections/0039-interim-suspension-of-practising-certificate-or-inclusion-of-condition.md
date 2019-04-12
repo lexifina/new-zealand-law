@@ -22,10 +22,14 @@
 
   - **(b)** given the health practitioner a reasonable opportunity to make written submissions and be heard on the question, either personally or by his or her representative.
 
-- **(4)** An order made under subsection (2) takes effect from the day on which the health practitioner receives a copy of the order or from any later date stated in the order.
+- **(4)** If an order is made under this section following a review conducted on receipt of a notice given under section 34(1) or (2), the Registrar of the responsible authority must, as soon as practicable after the making of the order, inform the person from whom the notice was received that an order under subsection (2)﻿(a), (b)﻿(i) or (ii), as the case may be, has been made.
 
 - **(5)** An order under subsection (2) ceases to have effect on the later of—
 
   - **(a)** the completion of the review; or
 
   - **(b)** the attainment of a pass in any examination or assessment specified in the order under section 38(1)﻿(c).
+
+## History
+
+- Section 39(4): replaced, on 12 April 2019, by section 14 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).

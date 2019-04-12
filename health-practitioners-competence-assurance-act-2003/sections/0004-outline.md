@@ -72,7 +72,7 @@
 
   - **(e)** require authorities to maintain public registers of health practitioners.
 
-- **(7)** Part 7 contains (in subpart 1) miscellaneous provisions, including provisions of general application (such as, for example, a provision on the way notice is to be given under the Act), consequential amendments, repeals, savings, and (in subpart 2) transitional provisions, including provisions for the continued recognition of the registration of health practitioners who were, immediately before the expiry of 1 year beginning on the date on which this Act received the Royal assent, registered under a health-registration statute.
+- **(7)** Part 7 contains (in subpart 1) miscellaneous provisions, including provisions of general application (such as, for example, a provision on the way notice is to be given under the Act), consequential amendments, repeals, savings, and (in subpart 2) transitional provisions, including provisions for the continued recognition of the registration of health practitioners who were, immediately before the expiry of 1 year beginning on the date on which this Act received the Royal assent, registered under a health-registration statute.
 
 - **(8)** This section is only a guide to the general scheme of this Act.
 

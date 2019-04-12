@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Health Practitioners Competence Assurance Amendment Act 2019
+
 Statutes Amendment Act 2016 (2016 No 104):
 Part 15
 

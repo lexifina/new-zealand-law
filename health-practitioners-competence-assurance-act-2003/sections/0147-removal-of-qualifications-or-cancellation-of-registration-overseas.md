@@ -1,16 +1,16 @@
 # Section 147: Removal of qualifications, or cancellation of registration, overseas
 
-- **(1)** The responsible authority may review the registration of a health practitioner who is registered by virtue of an overseas qualification if satisfied that—
+- **(1)** The responsible authority may review the registration of a health practitioner if the authority is satisfied that—
 
-  - **(a)** the educational establishment that gave him or her the overseas qualification has cancelled or suspended it (or taken action equivalent to cancelling or suspending it); or
+  - **(a)** the health practitioner is registered by virtue of an overseas qualification and the educational establishment that gave the practitioner the qualification has cancelled or suspended it (or taken action equivalent to cancelling or suspending it); or
 
   - **(b)** an overseas authority that maintains a register of people registered or licensed as health professionals has, as a result of disciplinary action taken against the health practitioner,—
 
-    - **(i)** removed his or her name from that register; or
+    - **(i)** removed the practitioner’s name from the register; or
 
-    - **(ii)** suspended his or her registration; or
+    - **(ii)** suspended the practitioner’s registration; or
 
-    - **(iii)** taken action equivalent to removing his or her name from that register or suspending his or her registration.
+    - **(iii)** taken action equivalent to removing the practitioner’s name from the register or suspending the practitioner’s registration.
 
 - **(2)** The authority must take all reasonably practicable steps to ensure that the health practitioner is given—
 
@@ -35,3 +35,7 @@
     - **(ii)** direct the Registrar to cancel the entry in the register relating to the health practitioner.
 
 - **(6)** The Registrar must take all reasonably practicable steps to ensure that the health practitioner is given a copy of any direction under subsection (5).
+
+## History
+
+- Section 147(1): replaced, on 12 April 2019, by section 43 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).

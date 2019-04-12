@@ -1,6 +1,6 @@
 # Section 12: Qualifications must be prescribed
 
-- **(1)** Each authority must, by notice published in the *Gazette*, prescribe the qualification or qualifications for every scope of practice that the authority describes under section 11.
+- **(1)** Each authority must, by notice published in the *Gazette*, prescribe the qualification or qualifications for every scope of practice that the authority describes under section 11.
 
 - **(2)** In prescribing qualifications under subsection (1), an authority may designate 1 or more of the following as qualifications for any scope of practice that the authority describes under section 11:
 
@@ -17,3 +17,12 @@
 - **(3)** A notice under subsection (1) may state that 1 or more qualifications or experience of 1 or more kinds, or both, is required for each scope of practice that the authority describes under section 11.
 
 - **(4)** An authority must monitor every New Zealand educational institution that it accredits for the purpose of subsection (2)﻿(a), and may monitor any overseas educational institution that it accredits for that purpose.
+
+- **(5)** An authority may, at any time, give notice to an educational institution accredited under subsection (2)﻿(a) that the institution’s accreditation is revoked.
+
+- **(6)** The revocation of an educational institution’s accreditation does not affect the registration of a health practitioner who qualified to practise within a scope of practice on the basis of having a degree or diploma from that institution.
+
+## History
+
+- Section 12(5): inserted, on 12 April 2019, by section 6 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 12(6): inserted, on 12 April 2019, by section 6 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).

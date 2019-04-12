@@ -18,7 +18,7 @@
 
 - **(3)** The Minister may recommend that an Order in Council be made under subsection (1) only if satisfied of the matters stated in section 116.
 
-- **(4)** An Order in Council under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An Order in Council under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

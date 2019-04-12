@@ -12,18 +12,26 @@ The functions of each authority appointed in respect of a health profession are 
 
 - **(e)** to recognise, accredit, and set programmes to ensure the ongoing competence of health practitioners:
 
-- **(f)** to receive and act on information from health practitioners, employers, and the Health and Disability Commissioner about the competence of health practitioners:
+- **(f)** to receive information from any person about the practice, conduct, or competence of health practitioners and, if it is appropriate to do so, act on that information:
 
 - **(g)** to notify employers, the Accident Compensation Corporation, the Director-General of Health, and the Health and Disability Commissioner that the practice of a health practitioner may pose a risk of harm to the public:
 
 - **(h)** to consider the cases of health practitioners who may be unable to perform the functions required for the practice of the profession:
 
-- **(i)** to set standards of clinical competence, cultural competence, and ethical conduct to be observed by health practitioners of the profession:
+- **(i)** to set standards of clinical competence, cultural competence (including competencies that will enable effective and respectful interaction with Māori), and ethical conduct to be observed by health practitioners of the profession:
 
 - **(j)** to liaise with other authorities appointed under this Act about matters of common interest:
+
+- **(ja)** to promote and facilitate inter-disciplinary collaboration and co-operation in the delivery of health services:
 
 - **(k)** to promote education and training in the profession:
 
 - **(l)** to promote public awareness of the responsibilities of the authority:
 
 - **(m)** to exercise and perform any other functions, powers, and duties that are conferred or imposed on it by or under this Act or any other enactment.
+
+## History
+
+- Section 118(f): replaced, on 12 April 2019, by section 37(1) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 118(i): amended, on 12 April 2019, by section 37(2) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 118(ja): inserted, on 12 April 2019, by section 37(3) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).

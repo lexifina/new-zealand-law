@@ -8,6 +8,10 @@
 
 - **(4)** The Tribunal may permit a person appearing as a witness before it to give evidence by tendering a written statement and, if the Tribunal thinks fit, verifying it by oath.
 
-- **(5)** The Evidence Act 1908 applies to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
+- **(5)** The Evidence Act 2006 applies to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
 
 - **(6)** Subclause (5) is subject to subclauses (1) to (3).
+
+## History
+
+- Schedule 1 clause 6(5): amended, on 12 April 2019, by section 48 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).

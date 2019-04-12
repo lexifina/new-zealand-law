@@ -15,6 +15,7 @@
 - [Section 3: Purpose of Act](sections/0003-purpose-of-act.md)
 - [Section 4: Outline](sections/0004-outline.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 5A: Transitional, savings, and related provisions](sections/0005a-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 *Key provisions*
@@ -79,7 +80,7 @@
 - [Section 46: Power to seek medical advice](sections/0046-power-to-seek-medical-advice.md)
 - [Section 47: Duty of Registrar](sections/0047-duty-of-registrar.md)
 - [Section 48: Interim suspension of practising certificate or inclusion of conditions in scope of practice in cases of suspected inability to perform required functions due to mental or physical condition](sections/0048-interim-suspension-of-practising-certificate-or-inclusion-of-condition.md)
-- [Section 49: Power to order medical examination](sections/0049-power-to-order-medical-examination.md)
+- [Section 49: Power to order examination or testing](sections/0049-power-to-order-examination-or-testing.md)
 - [Section 50: Restrictions may be imposed in case of inability to perform required functions](sections/0050-restrictions-may-be-imposed-in-case-of-inability-to-perform-required-f.md)
 - [Section 51: Revocation of suspension or conditions](sections/0051-revocation-of-suspension-or-conditions.md)
 
@@ -107,8 +108,10 @@
 - [Section 65: Response to complaints referred by Health and Disability Commissioner](sections/0065-response-to-complaints-referred-by-health-and-disability-commissioner.md)
 - [Section 66: Health and Disability Commissioner must notify authority of pending complaint](sections/0066-health-and-disability-commissioner-must-notify-authority-of-pending-co.md)
 - [Section 67: Notification of convictions](sections/0067-notification-of-convictions.md)
-- [Section 68: Referral of complaints and notices of conviction to professional conduct committee](sections/0068-referral-of-complaints-and-notices-of-conviction-to-professional-condu.md)
-- [Section 69: Interim suspension of practising certificate pending prosecution or investigation](sections/0069-interim-suspension-of-practising-certificate-pending-prosecution-or-in.md)
+- [Section 67A: Action to be taken by authority on receipt of notice of conviction](sections/0067a-action-to-be-taken-by-authority-on-receipt-of-notice-of-conviction.md)
+- [Section 68: Referral of information to professional conduct committee](sections/0068-referral-of-information-to-professional-conduct-committee.md)
+- [Section 69: Inclusion of conditions in health practitioner’s scope of practice or interim suspension of practising certificate pending prosecution or investigation if appropriateness of practitioner’s conduct in doubt](sections/0069-inclusion-of-conditions-in-health-practitioners-scope-of-practice-or-i.md)
+- [Section 69A: Interim suspension of practising certificate pending prosecution or investigation if risk of harm to public](sections/0069a-interim-suspension-of-practising-certificate-pending-prosecution-or-in.md)
 - [Section 70: No action to be taken while matter under investigation by Health and Disability Commissioner](sections/0070-no-action-to-be-taken-while-matter-under-investigation-by-health-and-d.md)
 
 *Professional conduct committees*
@@ -141,6 +144,7 @@
 
 - [Section 91: Laying of charge before Tribunal](sections/0091-laying-of-charge-before-tribunal.md)
 - [Section 92: Notice of disciplinary proceedings to be given to practitioner](sections/0092-notice-of-disciplinary-proceedings-to-be-given-to-practitioner.md)
+- [Section 92A: Chairperson may prohibit publication of names pending hearing of charge](sections/0092a-chairperson-may-prohibit-publication-of-names-pending-hearing-of-charg.md)
 - [Section 93: Interim suspension of registration or imposition of restrictions on practice](sections/0093-interim-suspension-of-registration-or-imposition-of-restrictions-on-pr.md)
 - [Section 94: Health practitioner may apply for revocation of order](sections/0094-health-practitioner-may-apply-for-revocation-of-order.md)
 - [Section 95: Hearings to be public unless Tribunal orders otherwise](sections/0095-hearings-to-be-public-unless-tribunal-orders-otherwise.md)
@@ -155,8 +159,10 @@
 
 *Funding of Tribunal and recovery of costs and fines*
 
-- [Section 104: Resourcing of Tribunal and nomination of executive officers](sections/0104-resourcing-of-tribunal-and-nomination-of-executive-officers.md)
-- [Section 105: Recovery of fines and costs](sections/0105-recovery-of-fines-and-costs.md)
+- [Section 103A: Resourcing Tribunal’s administration costs](sections/0103a-resourcing-tribunals-administration-costs.md)
+- [Section 104: Resourcing costs of proceedings and nomination of executive officers](sections/0104-resourcing-costs-of-proceedings-and-nomination-of-executive-officers.md)
+- [Section 104A: Recovery of costs, fees, and expenses](sections/0104a-recovery-of-costs-fees-and-expenses.md)
+- [Section 105: Recovery of costs and expenses of Health and Disability Commissioner or Director of Proceedings](sections/0105-recovery-of-costs-and-expenses-of-health-and-disability-commissioner-o.md)
 
 ### Part 5: Appeals
 
@@ -171,12 +177,31 @@
 
 ### Part 6: Structures and administration
 
+> Heading: inserted, on 12 April 2019, by section 35 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+> Heading: inserted, on 12 April 2019, by section 36 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+> Heading: inserted, on 12 April 2019, by section 39 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+> Heading: inserted, on 12 April 2019, by section 41 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
 
 *Continuation and establishment of authorities*
 
 - [Section 114: Authorities appointed](sections/0114-authorities-appointed.md)
 - [Section 115: Authorities may be appointed in respect of additional professions](sections/0115-authorities-may-be-appointed-in-respect-of-additional-professions.md)
 - [Section 116: Conditions for designating health services as health profession](sections/0116-conditions-for-designating-health-services-as-health-profession.md)
+
+*Amalgamation of authorities*
+
+- [Section 116A: Authorities may be amalgamated](sections/0116a-authorities-may-be-amalgamated.md)
+- [Section 116B: Effect of amalgamation](sections/0116b-effect-of-amalgamation.md)
+- [Section 116C: Final report of authority](sections/0116c-final-report-of-authority.md)
+- [Section 116D: Members not entitled to compensation for loss of office](sections/0116d-members-not-entitled-to-compensation-for-loss-of-office.md)
+
+*List of authorities*
+
+- [Section 116E: Director-General of Health to publish list of responsible authorities](sections/0116e-director-general-of-health-to-publish-list-of-responsible-authorities.md)
 
 *Status and functions of authorities*
 
@@ -189,6 +214,11 @@
 - [Section 120: Membership of authorities](sections/0120-membership-of-authorities.md)
 - [Section 121: Term of office](sections/0121-term-of-office.md)
 - [Section 122: Vacation of office](sections/0122-vacation-of-office.md)
+
+*Performance reviews of authorities*
+
+- [Section 122A: Performance reviews](sections/0122a-performance-reviews.md)
+- [Section 122B: Information about implementation of recommendations to be included in annual report](sections/0122b-information-about-implementation-of-recommendations-to-be-included-in.md)
 
 *Powers of Minister*
 
@@ -208,6 +238,10 @@
 - [Section 133: Application of fees, etc](sections/0133-application-of-fees-etc.md)
 - [Section 134: Annual report](sections/0134-annual-report.md)
 
+*Information about health practitioners*
+
+- [Section 134A: Authority to provide to Director-General of Health information about health practitioners](sections/0134a-authority-to-provide-to-director-general-of-health-information-about-h.md)
+
 *Corporate and administrative matters governed by Schedule 3*
 
 - [Section 135: Further provisions relating to authorities in Schedule 3](sections/0135-further-provisions-relating-to-authorities-in-schedule-3.md)
@@ -218,7 +252,7 @@
 - [Section 137: Register may be kept in parts](sections/0137-register-may-be-kept-in-parts.md)
 - [Section 138: Information to be registered](sections/0138-information-to-be-registered.md)
 - [Section 139: Certificates of registered information](sections/0139-certificates-of-registered-information.md)
-- [Section 140: Health practitioners must notify Registrar of address](sections/0140-health-practitioners-must-notify-registrar-of-address.md)
+- [Section 140: Health practitioners must notify Registrar of addresses for service](sections/0140-health-practitioners-must-notify-registrar-of-addresses-for-service.md)
 - [Section 141: Changes of name](sections/0141-changes-of-name.md)
 - [Section 142: Health practitioner may ask for registration to be cancelled](sections/0142-health-practitioner-may-ask-for-registration-to-be-cancelled.md)
 - [Section 143: Entry to be cancelled on death of health practitioner](sections/0143-entry-to-be-cancelled-on-death-of-health-practitioner.md)
@@ -247,7 +281,18 @@
 - [Section 154: Authorities may withhold information in certain circumstances](sections/0154-authorities-may-withhold-information-in-certain-circumstances.md)
 - [Section 155: Proceedings not invalid because of defect in appointment](sections/0155-proceedings-not-invalid-because-of-defect-in-appointment.md)
 - [Section 156: Notice and service of documents](sections/0156-notice-and-service-of-documents.md)
+- [Section 156A: Orders of authority](sections/0156a-orders-of-authority.md)
+- [Section 156B: When orders of authority or Tribunal take effect](sections/0156b-when-orders-of-authority-or-tribunal-take-effect.md)
 - [Section 157: Publication of orders](sections/0157-publication-of-orders.md)
+- [Section 157A: Meaning of naming policy](sections/0157a-meaning-of-naming-policy.md)
+- [Section 157B: Authorities to issue naming policies](sections/0157b-authorities-to-issue-naming-policies.md)
+- [Section 157C: Consultation on naming policies](sections/0157c-consultation-on-naming-policies.md)
+- [Section 157D: Naming policies to be available on Internet](sections/0157d-naming-policies-to-be-available-on-internet.md)
+- [Section 157E: When naming policies come into force](sections/0157e-when-naming-policies-come-into-force.md)
+- [Section 157F: Review of naming policies](sections/0157f-review-of-naming-policies.md)
+- [Section 157G: Naming policies to be consistent with law](sections/0157g-naming-policies-to-be-consistent-with-law.md)
+- [Section 157H: Status of naming policies](sections/0157h-status-of-naming-policies.md)
+- [Section 157I: Authority naming health practitioner in accordance with naming policy protected by qualified privilege](sections/0157i-authority-naming-health-practitioner-in-accordance-with-naming-policy.md)
 - [Section 158: Application of Trans-Tasman Mutual Recognition Act 1997](sections/0158-application-of-trans-tasman-mutual-recognition-act-1997.md)
 - [Section 159: Reference to medical practitioners in other enactments](sections/0159-reference-to-medical-practitioners-in-other-enactments.md)
 - [Section 160: Reference to chiropractors in other enactments](sections/0160-reference-to-chiropractors-in-other-enactments.md)
@@ -372,6 +417,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Provisions applying to Health Practitioners Disciplinary Tribunal](schedules/0001-provisions-applying-to-health-practitioners-disciplinary-tribunal/index.md)
 - [Schedule 2: Bodies continued in existence and appointed as authorities in respect of health professions](schedules/0002-bodies-continued-in-existence-and-appointed-as-authorities-in-respect.md)
 - [Schedule 3: Provisions applying to authorities](schedules/0003-provisions-applying-to-authorities/index.md)
