@@ -13,3 +13,7 @@
     - **(ii)** award a lump sum that is not greater than could be awarded under subparagraph (i) as compensation for a delay in the payment of all or part of that amount; or
 
     - **(iii)** determine not to award interest or a lump sum.
+
+## History
+
+- Section 24(2)﻿(b)﻿(i): 5% per annum prescribed as maximum rate of interest, on 12 April 2019, by regulation 4 of the Interest on Money Claims Regulations 2019 (LI 2019/51).

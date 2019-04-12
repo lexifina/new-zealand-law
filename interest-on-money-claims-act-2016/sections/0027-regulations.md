@@ -12,7 +12,7 @@
 
   - **(e)** prescribing when a judgment debt or an instalment of a judgment debt is paid or deemed to be paid for the purposes of any provision of this Act:
 
-  - **(f)** providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect:
+  - **(f)** providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
 - **(2)** Regulations for the purposes of subsection (1)﻿(e) may make different provision for different methods of payment, and for different circumstances relating to a payment or method of payment (including, without limitation, circumstances concerning the location of persons involved in a payment and any regulatory requirement, limitation, or other matter that may affect when, how, by whom, or the time within which a payment may be made).
 
