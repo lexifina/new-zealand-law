@@ -1,6 +1,6 @@
 # Section 89: Application of Legislation Act 2012 to *Gazette* notices
 
-Every matter approved or prescribed under this Act that is required to be published in the *Gazette* is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+Every matter approved or prescribed under this Act that is required to be published in the *Gazette* is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

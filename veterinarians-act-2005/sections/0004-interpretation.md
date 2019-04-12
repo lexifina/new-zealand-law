@@ -36,7 +36,7 @@ In this Act, unless the context otherwise requires,—
 
 **medical assessment** means a medical assessment conducted under section 55
 
-**medical practitioner** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **member** means a member of the Council
 
@@ -89,3 +89,4 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *health practitioner*: inserted, on 12 December 2012, by section 4 of the Veterinarians Amendment Act 2012 (2012 No 116).
+- Section 4 *medical practitioner*: replaced, on 12 April 2019, by section 50 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
