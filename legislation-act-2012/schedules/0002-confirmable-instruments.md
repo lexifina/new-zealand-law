@@ -7,9 +7,11 @@
 | Agricultural Compounds and Veterinary Medicines Act 1997 |  | 81E |
 | Animal Products Act 1999 |  | 118 |
 | Antarctica (Environmental Protection) Act 1994 |  | 55(2) |
+| Arms Act 1983 |  | 74A(a) |
 | Arms Act 1983 |  | 74A(b) |
 | Arms Act 1983 |  | 74A(c) |
 | Arms Act 1983 |  | 74A(d) |
+| Arms Act 1983 |  | 74A(e) |
 | Biosecurity Act 1993 |  | 100L |
 | Biosecurity Act 1993 |  | 100ZB |
 | Biosecurity Act 1993 |  | 137 |
@@ -59,6 +61,8 @@
 | Veterans' Support Act 2014 |  | 190(2) |
 | Waste Minimisation Act 2008 |  | 41(1)﻿(e) |
 | Wine Act 2003 |  | 89 |
+
+> Schedule 2: amended, on 12 April 2019, by section 73 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
 > Schedule 2: amended, on 30 December 2018, by section 65 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
