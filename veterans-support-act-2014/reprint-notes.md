@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): section 50
+
 Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45):
 Part 2
 

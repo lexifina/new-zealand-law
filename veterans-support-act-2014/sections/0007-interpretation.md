@@ -86,7 +86,7 @@ In this Act, unless the context otherwise requires,—
 
 **impairment** means a loss or abnormality of psychological, physiological, or anatomical function or structure
 
-**medical practitioner** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **member of the armed forces** means a person who is or has been a member of a New Zealand armed force raised by the Governor-General on behalf of the Sovereign,—
 
@@ -165,3 +165,7 @@ In this Act, unless the context otherwise requires,—
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
 - **(c)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
+
+## History
+
+- Section 7 *medical practitioner*: replaced, on 12 April 2019, by section 50 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
