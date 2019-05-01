@@ -7,3 +7,7 @@
 - **(3)** Sections 305, 306, 307(1), 308, and 309(1) to (9), (11), and (12) come into force on 26 November 2018.
 
 - **(4)** The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+## History
+
+- Section 2(1): sections 181(1), 182(1), 183(1), 187(2), 188, 191(1), 195(2), and 340(1) brought into force, on 1 May 2019, by clause 2 of the Tribunals Powers and Procedures Legislation Act Commencement Order 2019 (LI 2019/59).
