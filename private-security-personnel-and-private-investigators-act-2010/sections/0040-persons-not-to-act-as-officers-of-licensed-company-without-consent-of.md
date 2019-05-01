@@ -4,7 +4,7 @@
 
 - **(2)** A licensee may at any time apply in writing to a Licensing Authority for approval of any person under subsection (1).
 
-- **(3)** An application for approval of any person must be in the prescribed form and accompanied by the prescribed fee (if any).
+- **(3)** An application for approval of any person must be in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities and accompanied by the prescribed fee (if any).
 
 - **(4)** A Licensing Authority must not give its approval under subsection (1) in respect of a person unless the Licensing Authority is satisfied that—
 
@@ -20,6 +20,7 @@
 
 - Section 40(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 40(2): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 40(3): amended, on 1 May 2019, by section 188 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 40(4): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 40(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 40(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

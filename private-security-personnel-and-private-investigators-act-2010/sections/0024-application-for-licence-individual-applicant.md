@@ -2,7 +2,7 @@
 
 - **(1)** An application by an individual for a licence must be made to a Licensing Authority in the manner prescribed by regulations made under this Act and must—
 
-  - **(a)** be in the prescribed form; and
+  - **(a)** be in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
 
   - **(b)** be accompanied by a photograph of the applicant, authenticated in accordance with any prescribed requirements; and
 
@@ -33,4 +33,5 @@
 ## History
 
 - Section 24(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24(1)﻿(a): amended, on 1 May 2019, by section 181(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 24(1)﻿(c): amended, on 14 November 2018, by section 181(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
