@@ -4,4 +4,4 @@
 
   - **(gb)** income tax paid by crediting a research and development tax credit against income tax liability; or
 
-- **(2)** In section OB 7, in the list of defined terms, insert research and development tax credit.
+- **(2)** In section OP 7, in the list of defined terms, insert research and development tax credit.

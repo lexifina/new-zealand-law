@@ -16,7 +16,7 @@
 
 - **(5)** In the definition of *continuity provisions*, before paragraph (fb), insert:
 
-  - **(fba)** section LY 8 (Carry forward for remaining research and development tax credits):
+  - **(fba)** section LY 8 (Carry forward for remaining research and development tax credits); and
 
 - **(6)** Insert, in appropriate alphabetical order:
 
@@ -30,7 +30,7 @@
 
   - **(a)** replace in subpart MX (Tax credits for R&D tax losses) with in subparts LY (Research and development tax credits) and MX (Tax credits for R&D tax losses):
 
-  - **(b)** replace and EA 3 (Prepayments) with EA 3 (Prepayments), and GB 56 (Arrangements involving research and development tax credits).
+  - **(b)** replace EA 3 (Prepayments) with EA 3 (Prepayments), GB 56 (Arrangements involving research and development tax credits).
 
 - **(9)** Insert, in appropriate alphabetical order:
 

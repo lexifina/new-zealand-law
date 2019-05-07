@@ -1,6 +1,6 @@
 # Section 10: New subpart LY inserted (Research and development tax credits)
 
-After subpart LX, insert:
+After subpart LU, insert:
 
 ### LY: Research and development tax credits
 
