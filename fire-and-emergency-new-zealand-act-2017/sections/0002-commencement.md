@@ -30,6 +30,10 @@
 
 - **(5)** Sections 80 to 140 (which relate to levies) come into force on a date, not earlier than 1 July 2018, appointed by the Governor-General by Order in Council.
 
-- **(6)** If sections 80 to 140 are not previously brought into force under subsection (5), those sections come into force on 1 July 2019.
+- **(6)** If sections 80 to 140 are not previously brought into force under subsection (5), those sections come into force on 1 July 2024.
 
 - **(7)** The rest of this Act comes into force on 1 July 2017.
+
+## History
+
+- Section 2(6): amended, on 8 May 2019, by section 4 of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).

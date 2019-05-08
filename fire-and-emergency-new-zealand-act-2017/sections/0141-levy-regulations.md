@@ -1,6 +1,6 @@
 # Section 141: Levy regulations
 
-- **(1)** For the purpose of this Part, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing a levy in respect of property that is insured against physical loss or damage.
+- **(1)** For the purpose of this Part, the Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with sections 142 and 143, make regulations prescribing a levy in respect of property that is insured against physical loss or damage.
 
 - **(2)** The regulations must,—
 
@@ -70,4 +70,11 @@
 
   - **(b)** the likely effect of the exemption or waiver on the cost-effectiveness and efficiency of the administration of the levy and this Part.
 
+- **(4A)** Regulations prescribing a rate of levy under subsection (2) or (3)﻿(a) or prescribing a maximum amount of levy under subsection (3)﻿(b) must not come into force earlier than 4 months after the date on which they are published.
+
 - **(5)** If the Minister recommends the making of regulations under subsection (3)﻿(e) or (f), the Minister’s reasons must be published together with the regulations.
+
+## History
+
+- Section 141(1): amended, on 8 May 2019, by section 5(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 141(4A): inserted, on 8 May 2019, by section 5(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).

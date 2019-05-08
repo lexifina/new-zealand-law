@@ -1,6 +1,6 @@
 # Section 143: Consultation about levy regulations
 
-- **(1)** The Minister must be reasonably satisfied that subsections (2) to (4) have been complied with before the Minister makes a recommendation under section 142(4).
+- **(1)** The Minister must be reasonably satisfied that subsections (2) to (4) have been complied with before the Minister makes a determination under section 142(3).
 
 - **(2)** FENZ must consult levy payers, policyholders, and any other persons that FENZ considers are likely to be substantially affected, or their representatives, about—
 
@@ -26,6 +26,11 @@
 
 - **(5)** Regulations made under section 141 are not invalid on the grounds that—
 
-  - **(a)** subsections (2) to (4) were not complied with before the Minister recommended the making of the regulations; or
+  - **(a)** subsections (2) to (4) were not complied with before the Minister made a determination under section 142(3); or
 
   - **(b)** the consultation carried out was about a specific rate or specific rates of levy that differ from the rate or rates set in the regulations.
+
+## History
+
+- Section 143(1): amended, on 8 May 2019, by section 7(1) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 143(5)﻿(a): amended, on 8 May 2019, by section 7(2) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
