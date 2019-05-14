@@ -12,7 +12,23 @@
 
   - **(e)** to establish and maintain any criteria for teacher registration under Part 31 that the Teaching Council considers necessary or desirable:
 
+  - **(ea)** to review, at any time, the criteria for teacher registration established under paragraph (e) and, after consultation with the Minister,—
+
+    - **(i)** vary, delete, or replace 1 or more of the criteria; or
+
+    - **(ii)** add 1 or more criteria; or
+
+    - **(iii)** delete all of the criteria and substitute new criteria:
+
   - **(f)** to establish and maintain standards for qualifications that lead to teacher registration:
+
+  - **(fa)** to review, at any time, the standards for qualifications established under paragraph (f) and, after consultation with the Minister,—
+
+    - **(i)** vary, delete, or replace 1 or more of the standards; or
+
+    - **(ii)** add 1 or more standards; or
+
+    - **(iii)** delete all of the standards and substitute new standards:
 
   - **(g)** to conduct, in conjunction with quality assurance agencies, approvals of teacher education programmes:
 
@@ -48,4 +64,6 @@
 - Section 382 heading: amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 382(1): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 382(1)﻿(e): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 382(1)﻿(ea): inserted, on 14 May 2019, by section 13(1) of the Education Amendment Act 2019 (2019 No 18).
+- Section 382(1)﻿(fa): inserted, on 14 May 2019, by section 13(2) of the Education Amendment Act 2019 (2019 No 18).
 - Section 382(3): amended, on 29 September 2018, by section 10 of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).

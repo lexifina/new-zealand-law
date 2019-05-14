@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2019 (2019 No 18):
+Part 1
+
 Children's Amendment Act 2018 (2018 No 58): section 10(1)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
@@ -43,6 +46,10 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Education (Update) Amendment Act 2017
+
+Education Amendment Act 2018
+
+Education Amendment Act 2019
 
 Intelligence and Security Act 2017 (2017 No 10): section 260
 

@@ -6,12 +6,9 @@
 
   - **(b)** cancels the school's registration under section 35M.
 
-- **(2)** Suspension under section 35K continues until the Secretary—
-
-  - **(a)** is satisfied that the welfare of the students at the school is no longer at risk; or
-
-  - **(b)** cancels the school's registration under section 35M, after taking action under section 35J(2).
+- **(2)**
 
 ## History
 
 - Section 35L: inserted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35L(2): repealed, on 14 May 2019, by section 11 of the Education Amendment Act 2019 (2019 No 18).

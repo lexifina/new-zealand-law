@@ -1,6 +1,6 @@
 # Section 11PB: Enrolment schemes of certain State schools
 
-- **(1)** Sections 11A to 11PA apply to Kura Kaupapa Maori, designated character schools, State integrated schools, State schools that are accredited as enrolling communities of online learning, and special schools, and to their enrolment schemes, subject to the following modifications:
+- **(1)** Sections 11A to 11PA apply to Kura Kaupapa Maori, designated character schools, State integrated schools, and special schools, and to their enrolment schemes, subject to the following modifications:
 
   - **(a)** all references to overcrowding or the likelihood of overcrowding must be read as if they were references to there being, or being likely to be, more applicants for enrolments at the school than there are places available; and
 
@@ -14,7 +14,7 @@
 
     - **(iii)** subsection (3)﻿(b) does not apply; and
 
-  - **(ca)** in the case of an enrolling community of online learning operated by a State school, the application of the sections must not result in inconsistency with conditions set by the Minister under section 35X; and
+  - **(ca)**
 
   - **(d)** in the case of a Kura Kaupapa Maori, the application of the sections must not result in inconsistency with section 156; and
 
@@ -27,8 +27,9 @@
 ## History
 
 - Section 11PB: inserted, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11PB(1): amended, on 14 May 2019, by section 7(1) of the Education Amendment Act 2019 (2019 No 18).
 - Section 11PB(1): amended, on 19 May 2017, by section 19(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
-- Section 11PB(1)﻿(ca): inserted, on 19 May 2017, by section 19(2) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 11PB(1)﻿(ca): repealed, on 14 May 2019, by section 7(2) of the Education Amendment Act 2019 (2019 No 18).
 - Section 11PB(1)﻿(d): amended, on 19 May 2017, by section 19(3) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 11PB(1)﻿(f): amended, on 19 May 2017, by section 19(4)﻿(a) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 11PB(1)﻿(f): amended, on 19 May 2017, by section 19(4)﻿(b) of the Education (Update) Amendment Act 2017 (2017 No 20).

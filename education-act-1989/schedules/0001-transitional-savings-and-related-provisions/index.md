@@ -76,6 +76,14 @@
 - [Clause 23: No compensation for loss of office](0023-no-compensation-for-loss-of-office.md)
 - [Clause 24: Temporary power of direction](0024-temporary-power-of-direction.md)
 
+### Part 8: Provisions relating to Education Amendment Act 2019
+
+> Schedule 1 Part 8: inserted, on 14 May 2019, by section 15 of the Education Amendment Act 2019 (2019 No 18).
+
+- [Clause 24A: Interpretation](0024a-interpretation.md)
+- [Clause 24B: Transitional provision in relation to criteria for registration as private school](0024b-transitional-provision-in-relation-to-criteria-for-registration-as-pri.md)
+- [Clause 25: Transitional provision in relation to suspension of private school](0025-transitional-provision-in-relation-to-suspension-of-private-school.md)
+
 ## History
 
 - Schedule 1: replaced, on 19 May 2017, by section 156(1) of the Education (Update) Amendment Act 2017 (2017 No 20).

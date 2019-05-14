@@ -28,6 +28,7 @@
 - [Section 5A: Cohort entry policy](sections/0005a-cohort-entry-policy.md)
 - [Section 5B: Determining term start dates under cohort entry policy](sections/0005b-determining-term-start-dates-under-cohort-entry-policy.md)
 - [Section 5C: Adoption or revocation of cohort entry policy](sections/0005c-adoption-or-revocation-of-cohort-entry-policy.md)
+- [Section 5D: Publication of mid-term dates](sections/0005d-publication-of-mid-term-dates.md)
 - [Section 6: Restrictions on enrolment at secondary school](sections/0006-restrictions-on-enrolment-at-secondary-school.md)
 - [Section 7: Additional restrictions on enrolment at correspondence school](sections/0007-additional-restrictions-on-enrolment-at-correspondence-school.md)
 - [Section 7A: Certain domestic students may be required to pay fees for tuition from correspondence schools](sections/0007a-certain-domestic-students-may-be-required-to-pay-fees-for-tuition-from.md)
@@ -111,7 +112,7 @@
 
 > Heading: inserted, on 19 May 2017, by section 37 of the Education (Update) Amendment Act 2017 (2017 No 20).
 
-- [Section 20: New Zealand citizens and residents between 6 and 16 to go to school](sections/0020-new-zealand-citizens-and-residents-between-6-and-16-to-go-to-school.md)
+- [Section 20: New Zealand citizens and residents between 6 and 16 must be enrolled at registered school](sections/0020-new-zealand-citizens-and-residents-between-6-and-16-must-be-enrolled-a.md)
 - [Section 21: Long term exemptions from enrolment](sections/0021-long-term-exemptions-from-enrolment.md)
 - [Section 22: Secretary may exempt from enrolment](sections/0022-secretary-may-exempt-from-enrolment.md)
 - [Section 22A: Secretary may exempt from enrolment persons placed in residence or programme under Oranga Tamariki Act 1989](sections/0022a-secretary-may-exempt-from-enrolment-persons-placed-in-residence-or-pro.md)
@@ -173,7 +174,7 @@
 *Actions by Secretary in regard to schools registered under section 35A*
 
 - [Section 35J: Secretary's actions in regard to schools registered under section 35A](sections/0035j-secretary-s-actions-in-regard-to-schools-registered-under-section-35a.md)
-- [Section 35K: Suspension of registration if welfare of students may be at risk](sections/0035k-suspension-of-registration-if-welfare-of-students-may-be-at-risk.md)
+- [Section 35K: Suspension of registration if welfare of students may be at risk](sections/0035k-suspension-of-registration-if-welfare-of-students-may-be-at-risk.md) *(repealed)*
 - [Section 35L: Duration of suspension](sections/0035l-duration-of-suspension.md)
 - [Section 35M: Process for cancellation of registration](sections/0035m-process-for-cancellation-of-registration.md)
 
@@ -516,6 +517,7 @@
 
 - [Section 117: Other provisions applying to boards](sections/0117-other-provisions-applying-to-boards.md)
 - [Section 118: Regulations about board elections](sections/0118-regulations-about-board-elections.md)
+- [Section 118A: Regulations about planning, implementation, monitoring, and reporting](sections/0118a-regulations-about-planning-implementation-monitoring-and-reporting.md)
 - [Section 119: Savings](sections/0119-savings.md)
 
 ### Part 10: Teacher registration
@@ -1813,6 +1815,7 @@
 - [Section 380B: Removal of members](sections/0380b-removal-of-members.md)
 - [Section 381: Duties of members of Teaching Council](sections/0381-duties-of-members-of-teaching-council.md)
 - [Section 382: Functions of Teaching Council](sections/0382-functions-of-teaching-council.md)
+- [Section 382A: Issue of statement of Government policy relating to Teaching Council’s functions](sections/0382a-issue-of-statement-of-government-policy-relating-to-teaching-councils.md)
 - [Section 383: Powers of Teaching Council](sections/0383-powers-of-teaching-council.md)
 - [Section 384: Ministerial powers](sections/0384-ministerial-powers.md)
 - [Section 385: Reports](sections/0385-reports.md)
