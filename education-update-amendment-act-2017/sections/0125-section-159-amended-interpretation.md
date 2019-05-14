@@ -1,9 +1,7 @@
 # Section 125: Section 159 amended (Interpretation)
 
-- **(1)** In section 159(1), insert in its appropriate alphabetical order:
+*[repealed]*
 
-  **enrolling community of online learning** has the same meaning as in section 2(1)
+## History
 
-- **(2)** In section 159(1), replace the definition of **private training establishment** with:
-
-  **private training establishment** means an establishment, other than an institution, that provides post-school education or vocational training and includes an establishment that is accredited as a community of online learning
+- Section 125: repealed, on 14 May 2019, by section 40 of the Education Amendment Act 2019 (2019 No 18).

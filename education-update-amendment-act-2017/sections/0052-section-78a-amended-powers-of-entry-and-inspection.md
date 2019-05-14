@@ -1,9 +1,7 @@
 # Section 52: Section 78A amended (Powers of entry and inspection)
 
-- **(1)** In section 78A(1)﻿(a), after school, insert or community of online learning.
+*[repealed]*
 
-- **(2)** In section 78A(1)﻿(b), after school, insert or community.
+## History
 
-- **(3)** In section 78A(1A), after school, insert or community in each place.
-
-- **(4)** In section 78A(5), after school, insert or community of online learning.
+- Section 52: repealed, on 14 May 2019, by section 31 of the Education Amendment Act 2019 (2019 No 18).

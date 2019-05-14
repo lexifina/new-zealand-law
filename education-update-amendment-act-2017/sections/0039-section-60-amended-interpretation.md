@@ -6,8 +6,10 @@
 
   **community of learning** means a community of learning approved by the Minister in accordance with section 71C
 
-- **(3)** In section 60, insert in its appropriate alphabetical order:
-
-  **community of online learning** has the meaning given in section 2(1)
+- **(3)**
 
 - **(4)** In section 60, repeal the definition of **charter**.
+
+## History
+
+- Section 39(3): repealed, on 14 May 2019, by section 30 of the Education Amendment Act 2019 (2019 No 18).

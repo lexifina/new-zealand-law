@@ -1,3 +1,7 @@
 # Section 133: Section 238I amended (Purpose and administration of export education levy)
 
-In section 238I(1A) and (1B), after establishment, insert or enrolling community of online learning in each place.
+*[repealed]*
+
+## History
+
+- Section 133: repealed, on 14 May 2019, by section 41 of the Education Amendment Act 2019 (2019 No 18).

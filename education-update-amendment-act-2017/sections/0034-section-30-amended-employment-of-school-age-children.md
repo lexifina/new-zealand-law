@@ -1,5 +1,7 @@
 # Section 34: Section 30 amended (Employment of school-age children)
 
-- **(1)** In section 30(1)﻿(b), replace a correspondence school with an enrolling community of online learning.
+*[repealed]*
 
-- **(2)** In section 30(1)﻿(d)﻿(ii), replace a correspondence school with an enrolling community of online learning.
+## History
+
+- Section 34: repealed, on 14 May 2019, by section 27 of the Education Amendment Act 2019 (2019 No 18).

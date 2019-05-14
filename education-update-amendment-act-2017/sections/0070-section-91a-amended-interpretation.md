@@ -1,5 +1,7 @@
 # Section 70: Section 91A amended (Interpretation)
 
-In section 91A(1), insert in its appropriate alphabetical order:
+*[repealed]*
 
-**enrolling community of online learning** has the same meaning as in section 2(1)
+## History
+
+- Section 70: repealed, on 14 May 2019, by section 33 of the Education Amendment Act 2019 (2019 No 18).

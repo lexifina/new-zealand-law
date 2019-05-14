@@ -1,5 +1,7 @@
 # Section 132: Section 238D amended (Interpretation)
 
-In section 238D, definition of **provider**, after paragraph (a), insert:
+*[repealed]*
 
-- **(aa)** an enrolling community of online learning; or
+## History
+
+- Section 132: repealed, on 14 May 2019, by section 41 of the Education Amendment Act 2019 (2019 No 18).

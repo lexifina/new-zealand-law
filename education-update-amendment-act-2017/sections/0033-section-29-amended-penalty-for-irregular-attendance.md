@@ -1,5 +1,7 @@
 # Section 33: Section 29 amended (Penalty for irregular attendance)
 
-Replace section 29(1)﻿(b) with:
+*[repealed]*
 
-- **(b)** while enrolled at an enrolling community of online learning, does not meet the attendance requirements prescribed in regulations made under section 35ZN,—
+## History
+
+- Section 33: repealed, on 14 May 2019, by section 27 of the Education Amendment Act 2019 (2019 No 18).

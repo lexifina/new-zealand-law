@@ -8,7 +8,7 @@
 
 ## 4: Interpretation
 
-In this schedule, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
 **assets** has the same meaning as in clause 2 of Schedule 20
 
@@ -78,16 +78,9 @@ Careers New Zealand is dissolved.
 
 - **(3)** This clause overrides section 5B(3) and (4).
 
-- **(4)** After Part 5 of Schedule 1, insert:
+- **(4)**
 
-### 6: Provisions relating to communities of online learning
+## History
 
-## 12: Transitional provisions relating to communities of online learning
-
-- **(1)** A school that was, immediately before the commencement of this clause, a correspondence school is to be treated as fully accredited as an enrolling community of online learning.
-
-- **(2)** A school that was, immediately before the commencement of this clause, a correspondence school offering early childhood education classes may continue to offer such classes.
-
-- **(3)** Every person who is lawfully enrolled at a correspondence school immediately before the commencement of this clause and who is entitled under section 3 to a free education at a State school is to be treated as having been enrolled at that school.
-
-- **(4)** In this clause, **enrolling community of online learning** has the same meaning as in section 2(1).
+- Section 156(2): amended, on 14 May 2019, by section 44(1) of the Education Amendment Act 2019 (2019 No 18).
+- Section 156(4): repealed, on 14 May 2019, by section 44(2) of the Education Amendment Act 2019 (2019 No 18).

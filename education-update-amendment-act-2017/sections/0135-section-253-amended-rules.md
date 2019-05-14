@@ -1,5 +1,7 @@
 # Section 135: Section 253 amended (Rules)
 
-After section 253(1)﻿(gb), insert:
+*[repealed]*
 
-- **(gc)** prescribing quality assurance requirements that must be met by communities of online learning:
+## History
+
+- Section 135: repealed, on 14 May 2019, by section 41 of the Education Amendment Act 2019 (2019 No 18).

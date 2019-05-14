@@ -2,4 +2,8 @@
 
 - **(1)** In section 35Q(2)﻿(b), replace an integrated school with a State integrated school.
 
-- **(2)** In section 35Q(2)﻿(c), replace a correspondence school with an enrolling community of online learning.
+- **(2)**
+
+## History
+
+- Section 36(2): repealed, on 14 May 2019, by section 28 of the Education Amendment Act 2019 (2019 No 18).

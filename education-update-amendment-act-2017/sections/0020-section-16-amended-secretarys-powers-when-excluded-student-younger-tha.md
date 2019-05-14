@@ -2,6 +2,11 @@
 
 - **(1)** In section 16(1)﻿(b), replace an integrated school with a State integrated school.
 
-- **(2)** In section 16(1)﻿(ba), delete ; or.
+- **(2)**
 
-- **(3)** Repeal section 16(1)﻿(c).
+- **(3)**
+
+## History
+
+- Section 20(2): repealed, on 14 May 2019, by section 23 of the Education Amendment Act 2019 (2019 No 18).
+- Section 20(3): repealed, on 14 May 2019, by section 23 of the Education Amendment Act 2019 (2019 No 18).

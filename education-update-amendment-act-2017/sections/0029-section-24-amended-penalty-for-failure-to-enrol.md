@@ -1,9 +1,7 @@
 # Section 29: Section 24 amended (Penalty for failure to enrol)
 
-Replace section 24(1) with:
+*[repealed]*
 
-- **(1)** The parent of a person required by this Act to be enrolled at a registered school or enrolling community of online learning who fails or refuses to ensure that the person is enrolled at a registered school or enrolling community of online learning—
+## History
 
-  - **(a)** commits an offence; and
-
-  - **(b)** is liable on conviction to a fine not exceeding $3,000.
+- Section 29: repealed, on 14 May 2019, by section 25 of the Education Amendment Act 2019 (2019 No 18).

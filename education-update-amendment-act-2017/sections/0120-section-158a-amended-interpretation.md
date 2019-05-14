@@ -1,5 +1,7 @@
 # Section 120: Section 158A amended (Interpretation)
 
-In section 158A, insert in its appropriate alphabetical order:
+*[repealed]*
 
-**enrolling community of online learning** has the same meaning as in section 2(1)
+## History
+
+- Section 120: repealed, on 14 May 2019, by section 38 of the Education Amendment Act 2019 (2019 No 18).

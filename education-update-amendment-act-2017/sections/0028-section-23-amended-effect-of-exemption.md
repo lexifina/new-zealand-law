@@ -1,5 +1,7 @@
 # Section 28: Section 23 amended (Effect of exemption)
 
-- **(1)** In section 23(a), after school, insert or enrolling community of online learning.
+*[repealed]*
 
-- **(2)** In section 23(b), after school, insert or enrolling community of online learning.
+## History
+
+- Section 28: repealed, on 14 May 2019, by section 25 of the Education Amendment Act 2019 (2019 No 18).

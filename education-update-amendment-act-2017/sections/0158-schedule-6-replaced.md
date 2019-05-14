@@ -16,13 +16,13 @@
 
 - **(2)** A board must prepare its first strategic plan and annual implementation plan when required by regulations made under section 118A to do so.
 
-- **(2A)** If, at the commencement of this clause, a board has a charter in effect for the 2019 year, the charter will be treated as the board’s first strategic plan.
+- **(2A)** If, at the commencement of this clause, a board has a charter in effect for the 2022 year, the charter will be treated as the board’s first strategic plan.
 
-- **(2B)** If a board’s strategic plan is its 2019 school charter, the statement of variance is not required to include a comparison with an annual implementation plan.
+- **(2B)** If a board’s strategic plan is its 2022 school charter, the statement of variance is not required to include a comparison with an annual implementation plan.
 
-- **(2C)** However, a board with a 2019 school charter as its strategic plan must continue to update the annually updated sections of its charter until its first annual implementation plan is required under regulations made under section 118A.
+- **(2C)** However, a board with a 2022 school charter as its strategic plan must continue to update the annually updated sections of its charter until its first annual implementation plan is required under regulations made under section 118A.
 
-- **(2D)** The annually updated sections of a 2019 school charter must be updated no later than a date fixed by the Secretary.
+- **(2D)** The annually updated sections of a 2022 school charter must be updated no later than a date fixed by the Secretary.
 
 - **(3)** A board that has been accredited as a community of online learning must fulfil any requirements specified in regulations made under section 35ZN.
 
@@ -86,7 +86,7 @@
 
 - **(1)** A strategic plan expires 3 years after the plan takes effect.
 
-- **(2)** However, a 2019 school charter (which is a document that is to be treated as a board’s first strategic plan) expires when replaced by a strategic plan adopted in accordance with regulations made under section 118A.
+- **(2)** However, a 2022 school charter (which is a document that is to be treated as a board’s first strategic plan) expires when replaced by a strategic plan adopted in accordance with regulations made under section 118A.
 
 - **(3)** If there is no new plan to replace the expired plan, the expired plan will continue to apply for a period approved by the Secretary.
 
@@ -122,6 +122,7 @@ A board must ensure that its strategic plan and annual implementation plan are a
 
 ## History
 
+- Section 158(2): amended, on 14 May 2019, by section 45 of the Education Amendment Act 2019 (2019 No 18).
 - Section 158(2): amended, on 24 October 2018, by section 23(10) of the Education Amendment Act 2018 (2018 No 40).
 - Section 158(2): amended, on 24 October 2018, by section 23(11) of the Education Amendment Act 2018 (2018 No 40).
 - Section 158(2): amended, on 24 October 2018, by section 23(12) of the Education Amendment Act 2018 (2018 No 40).

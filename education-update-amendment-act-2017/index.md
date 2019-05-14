@@ -17,7 +17,7 @@
 - [Section 8: Section 4D amended (Boards to reimburse the Crown for expenditure in respect of international students)](sections/0008-section-4d-amended-boards-to-reimburse-the-crown-for-expenditure-in-re.md)
 - [Section 9: Section 5 replaced (Restrictions on enrolment at primary school)](sections/0009-section-5-replaced-restrictions-on-enrolment-at-primary-school.md)
 - [Section 10: New sections 5A to 5C inserted](sections/0010-new-sections-5a-to-5c-inserted.md)
-- [Section 11: Sections 7 and 7A repealed](sections/0011-sections-7-and-7a-repealed.md)
+- [Section 11: Sections 7 and 7A repealed](sections/0011-sections-7-and-7a-repealed.md) *(repealed)*
 - [Section 12: Section 11B amended (Interpretation)](sections/0012-section-11b-amended-interpretation.md)
 - [Section 13: Section 11H amended (Process for developing and adopting enrolment scheme)](sections/0013-section-11h-amended-process-for-developing-and-adopting-enrolment-sche.md)
 - [Section 14: New section 11IA inserted (Development of enrolment scheme by Secretary)](sections/0014-new-section-11ia-inserted-development-of-enrolment-scheme-by-secretary.md)
@@ -32,19 +32,19 @@
 - [Section 23: Section 17D amended (Re-enrolment of excluded or expelled student)](sections/0023-section-17d-amended-re-enrolment-of-excluded-or-expelled-student.md)
 - [Section 24: Section 18AA amended (Secretary may make rules)](sections/0024-section-18aa-amended-secretary-may-make-rules.md)
 - [Section 25: Section 20 replaced (New Zealand citizens and residents between 6 and 16 to go to school)](sections/0025-section-20-replaced-new-zealand-citizens-and-residents-between-6-and-1.md)
-- [Section 26: Section 21 amended (Long term exemptions from enrolment)](sections/0026-section-21-amended-long-term-exemptions-from-enrolment.md)
-- [Section 27: Section 22 amended (Secretary may exempt from enrolment)](sections/0027-section-22-amended-secretary-may-exempt-from-enrolment.md)
-- [Section 28: Section 23 amended (Effect of exemption)](sections/0028-section-23-amended-effect-of-exemption.md)
-- [Section 29: Section 24 amended (Penalty for failure to enrol)](sections/0029-section-24-amended-penalty-for-failure-to-enrol.md)
+- [Section 26: Section 21 amended (Long term exemptions from enrolment)](sections/0026-section-21-amended-long-term-exemptions-from-enrolment.md) *(repealed)*
+- [Section 27: Section 22 amended (Secretary may exempt from enrolment)](sections/0027-section-22-amended-secretary-may-exempt-from-enrolment.md) *(repealed)*
+- [Section 28: Section 23 amended (Effect of exemption)](sections/0028-section-23-amended-effect-of-exemption.md) *(repealed)*
+- [Section 29: Section 24 amended (Penalty for failure to enrol)](sections/0029-section-24-amended-penalty-for-failure-to-enrol.md) *(repealed)*
 - [Section 30: Section 25 amended (Students required to enrol must attend school)](sections/0030-section-25-amended-students-required-to-enrol-must-attend-school.md)
 - [Section 31: Section 25A amended (Release from tuition on religious or cultural grounds)](sections/0031-section-25a-amended-release-from-tuition-on-religious-or-cultural-grou.md)
-- [Section 32: Section 28 replaced (Secretary may require parents of certain children to enrol them at correspondence school)](sections/0032-section-28-replaced-secretary-may-require-parents-of-certain-children.md)
-- [Section 33: Section 29 amended (Penalty for irregular attendance)](sections/0033-section-29-amended-penalty-for-irregular-attendance.md)
-- [Section 34: Section 30 amended (Employment of school-age children)](sections/0034-section-30-amended-employment-of-school-age-children.md)
+- [Section 32: Section 28 replaced (Secretary may require parents of certain children to enrol them at correspondence school)](sections/0032-section-28-replaced-secretary-may-require-parents-of-certain-children.md) *(repealed)*
+- [Section 33: Section 29 amended (Penalty for irregular attendance)](sections/0033-section-29-amended-penalty-for-irregular-attendance.md) *(repealed)*
+- [Section 34: Section 30 amended (Employment of school-age children)](sections/0034-section-30-amended-employment-of-school-age-children.md) *(repealed)*
 - [Section 35: New section 35GA and cross-heading inserted](sections/0035-new-section-35ga-and-cross-heading-inserted.md)
 - [Section 36: Section 35Q amended (Suspensions and expulsions of students from private schools to be notified to Secretary)](sections/0036-section-35q-amended-suspensions-and-expulsions-of-students-from-privat.md)
 - [Section 37: New section 35S and cross-heading inserted](sections/0037-new-section-35s-and-cross-heading-inserted.md)
-- [Section 38: New Part 3A inserted](sections/0038-new-part-3a-inserted.md)
+- [Section 38: New Part 3A inserted](sections/0038-new-part-3a-inserted.md) *(repealed)*
 - [Section 39: Section 60 amended (Interpretation)](sections/0039-section-60-amended-interpretation.md)
 - [Section 40: New cross-heading above section 60A inserted](sections/0040-new-cross-heading-above-section-60a-inserted.md)
 - [Section 41: Section 60A amended (National education guidelines)](sections/0041-section-60a-amended-national-education-guidelines.md)
@@ -58,7 +58,7 @@
 - [Section 49: Section 77 amended (Guidance and counselling)](sections/0049-section-77-amended-guidance-and-counselling.md)
 - [Section 50: New cross-heading above section 78 inserted](sections/0050-new-cross-heading-above-section-78-inserted.md)
 - [Section 51: New cross-heading above section 78A inserted](sections/0051-new-cross-heading-above-section-78a-inserted.md)
-- [Section 52: Section 78A amended (Powers of entry and inspection)](sections/0052-section-78a-amended-powers-of-entry-and-inspection.md)
+- [Section 52: Section 78A amended (Powers of entry and inspection)](sections/0052-section-78a-amended-powers-of-entry-and-inspection.md) *(repealed)*
 - [Section 53: Section 78B repealed (Entry where private school suspected of being unregistered)](sections/0053-section-78b-repealed-entry-where-private-school-suspected-of-being-unr.md)
 - [Section 54: New cross-heading above section 78C inserted](sections/0054-new-cross-heading-above-section-78c-inserted.md)
 - [Section 55: New cross-heading above section 78D inserted](sections/0055-new-cross-heading-above-section-78d-inserted.md)
@@ -73,11 +73,11 @@
 - [Section 64: Section 78R amended (Annual review of interventions)](sections/0064-section-78r-amended-annual-review-of-interventions.md)
 - [Section 65: Section 78S amended (Application of interventions to integrated schools)](sections/0065-section-78s-amended-application-of-interventions-to-integrated-schools.md)
 - [Section 66: Part 8 heading amended](sections/0066-part-8-heading-amended.md)
-- [Section 67: Section 81A repealed (Grants for correspondence schools)](sections/0067-section-81a-repealed-grants-for-correspondence-schools.md)
+- [Section 67: Section 81A repealed (Grants for correspondence schools)](sections/0067-section-81a-repealed-grants-for-correspondence-schools.md) *(repealed)*
 - [Section 68: Section 87 replaced (Annual reports)](sections/0068-section-87-replaced-annual-reports.md)
 - [Section 69: New section 87AB inserted (Annual report to be made available)](sections/0069-new-section-87ab-inserted-annual-report-to-be-made-available.md)
-- [Section 70: Section 91A amended (Interpretation)](sections/0070-section-91a-amended-interpretation.md)
-- [Section 71: Section 91B replaced (Application)](sections/0071-section-91b-replaced-application.md)
+- [Section 70: Section 91A amended (Interpretation)](sections/0070-section-91a-amended-interpretation.md) *(repealed)*
+- [Section 71: Section 91B replaced (Application)](sections/0071-section-91b-replaced-application.md) *(repealed)*
 - [Section 72: Section 92 amended (Interpretation)](sections/0072-section-92-amended-interpretation.md)
 - [Section 73: New cross-heading above section 93 inserted](sections/0073-new-cross-heading-above-section-93-inserted.md)
 - [Section 74: Section 93 amended (Schools and special institutions to have boards of trustees)](sections/0074-section-93-amended-schools-and-special-institutions-to-have-boards-of.md)
@@ -113,7 +113,7 @@
 - [Section 104: Section 149 amended (Intermediate departments)](sections/0104-section-149-amended-intermediate-departments.md)
 - [Section 105: Section 150 amended (Contributing schools)](sections/0105-section-150-amended-contributing-schools.md)
 - [Section 106: Section 151 amended (Provision of education at composite schools)](sections/0106-section-151-amended-provision-of-education-at-composite-schools.md)
-- [Section 107: Section 152 repealed (Correspondence schools)](sections/0107-section-152-repealed-correspondence-schools.md)
+- [Section 107: Section 152 repealed (Correspondence schools)](sections/0107-section-152-repealed-correspondence-schools.md) *(repealed)*
 - [Section 108: Section 153 amended (Minister may change class of school)](sections/0108-section-153-amended-minister-may-change-class-of-school.md)
 - [Section 109: Section 154 amended (Closure of schools)](sections/0109-section-154-amended-closure-of-schools.md)
 - [Section 110: Section 154A amended (Minister may redesignate, or remove designation from, schools)](sections/0110-section-154a-amended-minister-may-redesignate-or-remove-designation-fr.md)
@@ -126,29 +126,29 @@
 - [Section 117: Section 156AB amended (Election or appointment of boards of continuing schools)](sections/0117-section-156ab-amended-election-or-appointment-of-boards-of-continuing.md)
 - [Section 118: Section 156AC amended (Alternative constitutions for continuing schools)](sections/0118-section-156ac-amended-alternative-constitutions-for-continuing-schools.md)
 - [Section 119: Section 157 amended (Consultations)](sections/0119-section-157-amended-consultations.md)
-- [Section 120: Section 158A amended (Interpretation)](sections/0120-section-158a-amended-interpretation.md)
+- [Section 120: Section 158A amended (Interpretation)](sections/0120-section-158a-amended-interpretation.md) *(repealed)*
 - [Section 121: Section 158G amended (Sponsor’s duties)](sections/0121-section-158g-amended-sponsors-duties.md)
 - [Section 122: Section 158R amended (Secretary’s powers when student younger than 16 is excluded from partnership school kura hourua)](sections/0122-section-158r-amended-secretarys-powers-when-student-younger-than-16-is.md)
 - [Section 123: Section 158U amended (Application of this Act to partnership schools kura hourua)](sections/0123-section-158u-amended-application-of-this-act-to-partnership-schools-ku.md)
 - [Section 124: Section 159AAA amended (Object of provisions relating to tertiary education)](sections/0124-section-159aaa-amended-object-of-provisions-relating-to-tertiary-educa.md)
-- [Section 125: Section 159 amended (Interpretation)](sections/0125-section-159-amended-interpretation.md)
+- [Section 125: Section 159 amended (Interpretation)](sections/0125-section-159-amended-interpretation.md) *(repealed)*
 - [Section 126: Section 159AB amended (Importance of tertiary education strategy)](sections/0126-section-159ab-amended-importance-of-tertiary-education-strategy.md)
 - [Section 127: Section 159AE amended (Ministry may hold and disseminate information)](sections/0127-section-159ae-amended-ministry-may-hold-and-disseminate-information.md)
 - [Section 128: Section 159E replaced (Charging)](sections/0128-section-159e-replaced-charging.md)
 - [Section 129: Section 159F amended (Functions of Commission)](sections/0129-section-159f-amended-functions-of-commission.md)
 - [Section 130: New sections 159FA to 159FD inserted](sections/0130-new-sections-159fa-to-159fd-inserted.md)
-- [Section 131: Section 192 amended (Powers of institutions)](sections/0131-section-192-amended-powers-of-institutions.md)
-- [Section 132: Section 238D amended (Interpretation)](sections/0132-section-238d-amended-interpretation.md)
-- [Section 133: Section 238I amended (Purpose and administration of export education levy)](sections/0133-section-238i-amended-purpose-and-administration-of-export-education-le.md)
-- [Section 134: Section 246 amended (Interpretation)](sections/0134-section-246-amended-interpretation.md)
-- [Section 135: Section 253 amended (Rules)](sections/0135-section-253-amended-rules.md)
+- [Section 131: Section 192 amended (Powers of institutions)](sections/0131-section-192-amended-powers-of-institutions.md) *(repealed)*
+- [Section 132: Section 238D amended (Interpretation)](sections/0132-section-238d-amended-interpretation.md) *(repealed)*
+- [Section 133: Section 238I amended (Purpose and administration of export education levy)](sections/0133-section-238i-amended-purpose-and-administration-of-export-education-le.md) *(repealed)*
+- [Section 134: Section 246 amended (Interpretation)](sections/0134-section-246-amended-interpretation.md) *(repealed)*
+- [Section 135: Section 253 amended (Rules)](sections/0135-section-253-amended-rules.md) *(repealed)*
 - [Section 136: Part 22 repealed](sections/0136-part-22-repealed.md)
 - [Section 137: Section 317 amended (Regulations relating to licensing)](sections/0137-section-317-amended-regulations-relating-to-licensing.md)
 - [Section 138: Section 319 amended (Regulations relating to certification of playgroups)](sections/0138-section-319-amended-regulations-relating-to-certification-of-playgroup.md)
 - [Section 139: Section 319J amended (Centres situated on property owned by, or leased to, the Crown)](sections/0139-section-319j-amended-centres-situated-on-property-owned-by-or-leased-t.md)
-- [Section 140: Section 342 amended (Interpretation)](sections/0140-section-342-amended-interpretation.md)
+- [Section 140: Section 342 amended (Interpretation)](sections/0140-section-342-amended-interpretation.md) *(repealed)*
 - [Section 141: New section 350A inserted (Special provision for chief executive of correspondence school)](sections/0141-new-section-350a-inserted-special-provision-for-chief-executive-of-cor.md)
-- [Section 142: Section 350A replaced (Special provision for chief executive of correspondence school)](sections/0142-section-350a-replaced-special-provision-for-chief-executive-of-corresp.md)
+- [Section 142: Section 350A replaced (Special provision for chief executive of correspondence school)](sections/0142-section-350a-replaced-special-provision-for-chief-executive-of-corresp.md) *(repealed)*
 - [Section 143: Section 357 amended (Cancellation of registration as a teacher)](sections/0143-section-357-amended-cancellation-of-registration-as-a-teacher.md)
 - [Section 144: Section 359 amended (Education Council to keep register of people registered as teachers)](sections/0144-section-359-amended-education-council-to-keep-register-of-people-regis.md)
 - [Section 145: Section 362 amended (Cancellation of practising certificate)](sections/0145-section-362-amended-cancellation-of-practising-certificate.md)

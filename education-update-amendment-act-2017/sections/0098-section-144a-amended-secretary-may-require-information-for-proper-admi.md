@@ -8,7 +8,7 @@
 
     - **(b)**
 
-    - **(c)** a community of online learning:
+    - **(c)**
 
     - **(d)** the service provider who operates any licensed early childhood service (within the meaning of section 309) or any certificated playgroup:
 
@@ -22,4 +22,5 @@
 
 ## History
 
+- Section 98(1): amended, on 14 May 2019, by section 35 of the Education Amendment Act 2019 (2019 No 18).
 - Section 98(1): amended, on 24 October 2018, by section 23(9) of the Education Amendment Act 2018 (2018 No 40).

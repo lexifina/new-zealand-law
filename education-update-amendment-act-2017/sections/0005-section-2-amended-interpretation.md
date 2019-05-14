@@ -14,22 +14,14 @@
 
 - **(3)** In section 2(1), definition of **registered school**, after State school,, insert a State integrated school,.
 
-- **(4)** In section 2(1), after Parts 2, 3,, insert 3A,.
+- **(4)**
 
-- **(5)** In section 2(1), repeal the definition of **correspondence school**.
+- **(5)**
 
-- **(6)** In section 2(1), insert in their appropriate alphabetical order:
+- **(6)**
 
-  **community of online learning** means—
+## History
 
-  - **(a)** an enrolling community of online learning; or
-
-  - **(b)** a supplementary community of online learning
-
-  **enrolling community of online learning** means a registered school or other body corporate that has been accredited to enrol students in full-time online education
-
-  **online education** means primary or secondary education delivered wholly or substantially through the Internet
-
-  **supplementary community of online learning** means a registered school or other body corporate that has been accredited to provide online education to students enrolled at another school or an enrolling community of online learning
-
-  **tertiary education provider** has the same meaning as in section 159(1)
+- Section 5(4): repealed, on 14 May 2019, by section 21 of the Education Amendment Act 2019 (2019 No 18).
+- Section 5(5): repealed, on 14 May 2019, by section 21 of the Education Amendment Act 2019 (2019 No 18).
+- Section 5(6): repealed, on 14 May 2019, by section 21 of the Education Amendment Act 2019 (2019 No 18).

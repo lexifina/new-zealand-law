@@ -1,7 +1,7 @@
 # Section 71: Section 91B replaced (Application)
 
-Replace section 91B with:
+*[repealed]*
 
-## 91B: Application
+## History
 
-Section 91C applies to every State school other than an enrolling community of online learning.
+- Section 71: repealed, on 14 May 2019, by section 33 of the Education Amendment Act 2019 (2019 No 18).

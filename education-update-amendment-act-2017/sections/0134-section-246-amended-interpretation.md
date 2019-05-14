@@ -1,9 +1,7 @@
 # Section 134: Section 246 amended (Interpretation)
 
-- **(1)** In section 246, definition of **relevant school**, after paragraph (c), insert:
+*[repealed]*
 
-  - **(ca)** a community of online learning; or
+## History
 
-- **(2)** In section 246, insert in its appropriate alphabetical order:
-
-  **community of online learning** has the meaning given by section 2(1)
+- Section 134: repealed, on 14 May 2019, by section 41 of the Education Amendment Act 2019 (2019 No 18).
