@@ -242,7 +242,8 @@
 - [Section 93: Free continuing education](sections/0093-free-continuing-education.md) *(repealed)*
 - [Section 94: Fees for continuing education for domestic students](sections/0094-fees-for-continuing-education-for-domestic-students.md) *(repealed)*
 - [Section 95: Report on continuing education](sections/0095-report-on-continuing-education.md)
-- [Section 96: Correspondence schools and classes for continuing education](sections/0096-correspondence-schools-and-classes-for-continuing-education.md) *(repealed)*
+- [Section 96: Correspondence schools and classes for continuing education](sections/0096-correspondence-schools-and-classes-for-continuing-education.md)
+- [Section 96: Correspondence schools and classes for continuing education](sections/0096-correspondence-schools-and-classes-for-continuing-education-part-0003.md) *(repealed)*
 - [Section 96A: Senior Technical Divisions](sections/0096a-senior-technical-divisions.md) *(repealed)*
 - [Section 97: Administration of continuing education](sections/0097-administration-of-continuing-education.md) *(repealed)*
 - [Section 97A: Continuing education organisations](sections/0097a-continuing-education-organisations.md)

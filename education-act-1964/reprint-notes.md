@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2019 (2019 No 18):
+Part 2 subpart 1
+
 Education (Update) Amendment Act 2017 (2017 No 20): section 161(1)
 
 Education Legislation Act 2016 (2016 No 72): section 109(1)
@@ -71,7 +74,7 @@ Education Amendment Act 1976 (1976 No 42)
 
 Private Schools Conditional Integration Act 1975 (1975 No 129): section 83(1), (8), (9)
 
-Education Amendment Act (No 2) 1974
+Education Amendment Act (No 2) 1974
 
 Education Amendment Act 1972
 

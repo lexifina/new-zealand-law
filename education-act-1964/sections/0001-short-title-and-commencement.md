@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): this Act brought into force, on 15 October 1965, by the Education Act Commencement Order 1965 (SR 1965/174).
+- Section 1(2): this Act brought into force, on 15 October 1965, by clause 2 of the Education Act Commencement Order 1965 (SR 1965/174).

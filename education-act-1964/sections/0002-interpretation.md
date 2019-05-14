@@ -14,6 +14,8 @@
 
   **contributing school** means a State primary school that is for the time being established under this Act without provision for classes for pupils of forms 1 and 2 or either of those forms
 
+  **correspondence school** or **correspondence classes** means any school or institution, or any classes, established by the Minister to provide instruction by correspondence
+
   **Department** means the Ministry of Education
 
   **Director-General** means the chief executive of the Ministry of Education
@@ -129,6 +131,7 @@
 - Section 2(1) *composite school*: inserted, on 1 November 1976, by section 2(1) of the Education Amendment Act 1976 (1976 No 42).
 - Section 2(1) *continuation education*: repealed, on 8 November 1974, by section 2(1) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 2(1) *continuing education*: inserted, on 8 November 1974, by section 2(1) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) *correspondence school* or *correspondence classes*: inserted, on 14 May 2019, by section 17 of the Education Amendment Act 2019 (2019 No 18).
 - Section 2(1) *correspondence school* or *correspondence classes*: repealed, on 19 May 2017, by section 161(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) *Department*: substituted, on 1 October 1989, by section 142(1) of the Education Act 1989 (1989 No 80).
 - Section 2(1) *Director-General*: substituted, on 1 October 1989, by section 142(1) of the Education Act 1989 (1989 No 80).
