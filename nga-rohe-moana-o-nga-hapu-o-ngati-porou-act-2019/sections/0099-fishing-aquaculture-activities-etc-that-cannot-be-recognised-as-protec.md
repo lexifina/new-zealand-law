@@ -10,7 +10,7 @@ The following activities cannot be recognised as protected customary activities:
 
   - **(i)** any commercial Māori fishing right or interest, being a right or an interest declared by section 9 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 to be settled; or
 
-  - **(ii)** any non-commercial Māori fishing right or interest, being a right or an interest subject to the declarations in section 10 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992: or
+  - **(ii)** any non-commercial Māori fishing right or interest, being a right or an interest subject to the declarations in section 10 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992:
 
 - **(d)** an activity that relates to—
 

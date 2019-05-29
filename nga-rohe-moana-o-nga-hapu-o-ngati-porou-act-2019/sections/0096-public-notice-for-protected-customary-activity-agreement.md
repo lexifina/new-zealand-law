@@ -36,7 +36,7 @@
 
   - **(f)** the chief executive of Land Information New Zealand; and
 
-  - **(g)** the chief executive of the Department of Conservation.
+  - **(g)** the Director-General.
 
 - **(5)** The notice published in the *Gazette*—
 
