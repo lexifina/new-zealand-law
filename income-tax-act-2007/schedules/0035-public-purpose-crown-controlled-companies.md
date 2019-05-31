@@ -10,6 +10,8 @@ Crown Infrastructure Partners Limited
 
 Education Payroll Limited
 
+New Zealand Green Investment Finance Limited
+
 Ōtākaro Limited
 
 Research and Education Advanced Network New Zealand Limited
@@ -21,6 +23,8 @@ Tāmaki Redevelopment Company Limited
 Tāmaki Regeneration Limited
 
 The Network for Learning Limited
+
+> Schedule 35 New Zealand Green Investment Finance Limited: inserted, on 31 May 2019, by clause 3 of the Income Tax (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/119).
 
 ## History
 

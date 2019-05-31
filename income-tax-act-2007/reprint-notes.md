@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): sections 4 to 22
+Income Tax (New Zealand Green Investment Finance Limited) Order 2019
+
+Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): sections 4–22
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5):
 Part 3
