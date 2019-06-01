@@ -11,6 +11,7 @@
 | Arts Council of New Zealand Toi Aotearoa Act 2014 |  | Section 12 |
 | Auditor Regulation Act 2011 |  | Section 38 |
 | Births, Deaths, Marriages, and Relationships Registration Act 1995 |  | Sections 5, 7(2), 8, 21B, 24, 25, 34, 36, 48(3), 50, 53, 56, 58, 62A, and 62C |
+| Brokering (Weapons and Related Items) Control Act 2018 |  | Section 43 |
 | Building Act 2004 |  | Sections 216, 273, and 298 |
 | Building Societies Act 1965 |  | Section 121A |
 | Chartered Professional Engineers of New Zealand Act 2002 |  | Sections 16 to 19 |
@@ -59,6 +60,8 @@
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 1 June 2019, by section 44 of the Brokering (Weapons and Related Items) Controls Act 2018 (2018 No 9).
 
 > Schedule 2 Part 1: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 

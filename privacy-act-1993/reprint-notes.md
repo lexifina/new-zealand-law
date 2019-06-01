@@ -31,6 +31,8 @@ Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No
 
 Social Security Act 2018 (2018 No 32): section 459
 
+Brokering (Weapons and Related Items) Controls Act 2018 (2018 No 9): section 44
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
