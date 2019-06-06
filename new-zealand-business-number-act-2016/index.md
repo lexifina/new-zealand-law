@@ -83,6 +83,9 @@
 
 - [Section 36: No legal or beneficial interest in NZBN](sections/0036-no-legal-or-beneficial-interest-in-nzbn.md)
 - [Section 37: Regulations](sections/0037-regulations.md)
+- [Section 37A: Regulations relating to fees and charges](sections/0037a-regulations-relating-to-fees-and-charges.md)
+- [Section 37B: Regulations relating to levy](sections/0037b-regulations-relating-to-levy.md)
+- [Section 37C: Minister must consult about fee, charge, or levy regulations](sections/0037c-minister-must-consult-about-fee-charge-or-levy-regulations.md)
 - [Section 38: Giving documents and doing other things in manner determined by Registrar](sections/0038-giving-documents-and-doing-other-things-in-manner-determined-by-regist.md)
 - [Section 39: Offence in relation to NZBN](sections/0039-offence-in-relation-to-nzbn.md)
 - [Section 40: False or misleading statements](sections/0040-false-or-misleading-statements.md)

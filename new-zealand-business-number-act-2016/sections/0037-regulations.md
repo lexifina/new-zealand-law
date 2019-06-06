@@ -14,7 +14,7 @@
 
   - **(f)** prescribing periods of time for the purpose of giving notices or other information, or within which any matter or thing must be done:
 
-  - **(g)** specifying fees and charges payable, or the manner in which fees and charges payable may be calculated, for providing information to third parties under section 26:
+  - **(g)**
 
   - **(h)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
@@ -27,3 +27,7 @@
     - **(i)** consult the Registrar; and
 
     - **(ii)** be satisfied that the declaration is necessary or desirable in order to uphold the integrity of the register.
+
+## History
+
+- Section 37(1)﻿(g): repealed, on 6 June 2019, by section 8 of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).

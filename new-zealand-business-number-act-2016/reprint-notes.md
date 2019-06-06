@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25):
+Part 2
+
 New Zealand Business Number (Primary Business Data) Order 2018
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): section 59
