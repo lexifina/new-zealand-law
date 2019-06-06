@@ -42,6 +42,12 @@
 - [Clause 16: Interpretation](0016-interpretation.md)
 - [Clause 17: Application of section 8(c) of the New Zealand Superannuation and Retirement Income Act 2001](0017-application-of-section-8-c-of-the-new-zealand-superannuation-and-retir.md)
 
+### Part 4: Provision relating to Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019
+
+> Schedule 1 Part 4: inserted, on 6 June 2019, by section 21 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+- [Clause 21: Exercise of powers after enactment and before 1 April 2020](0021-exercise-of-powers-after-enactment-and-before-1-april-2020.md)
+
 ## History
 
 - Schedule 1 heading: replaced, on 21 January 2019, by section 14(1) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
