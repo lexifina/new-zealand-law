@@ -68,6 +68,8 @@ In this Act, unless the context otherwise requires,—
 
 **assessable estate** is defined in section 90(2) for the purposes of subpart 15 of Part 2 (funeral grants)
 
+**average ordinary time weekly earnings** is defined in section 452A(6) for the purposes of section 452A
+
 **bank account** is defined in section 111(2) for the purposes of section 111(1)
 
 **base rate**, of accommodation supplement, has the meaning given to it by regulations made under section 423(1)﻿(d)
@@ -290,6 +292,8 @@ In this Act, unless the context otherwise requires,—
 
 **drug-testing obligation**, in sections 250, 261, 263, and 418(1)﻿(j), means an obligation under section 146(1)﻿(e) (*see also* sections 265 and 411)
 
+**earner levies** is defined in section 452A(6) for the purposes of section 452A
+
 **employee** is defined in clause 20(5) of Schedule 6 for the purposes of clause 20 of Schedule 6
 
 **employment**,—
@@ -446,7 +450,7 @@ In this Act, unless the context otherwise requires,—
 
 **in-hand allowance** means, for the purposes of sections 270, 280, and 341, the component of a youth support payment set out in clause 7 of Part 6 of Schedule 4
 
-**incentive payment**, for the purposes of sections 55, 62, 166, 167, 270, 271, 276, 280 to 282, 288, 289, 418(1)﻿(c) and (d), 452(2)﻿(i), and 453(2)﻿(f), means a payment referred to in any of clauses 8 to 10 of Part 6 of Schedule 4
+**incentive payment**, for the purposes of sections 55, 62, 166, 167, 270, 271, 276, 280 to 282, 288, 289, 418(1)﻿(c) and (d), 452(2)﻿(i), and 452A(2)﻿(d), means a payment referred to in any of clauses 8 to 10 of Part 6 of Schedule 4
 
 **income** has the meaning given to it by Part 2 of Schedule 3, unless that meaning is modified by other enactments in or made under this Act (for example, the following enactments:
 
@@ -872,6 +876,8 @@ In this Act, unless the context otherwise requires,—
 
 **standard costs** is defined in sections 98 and 428(2)﻿(b) for the purposes of subpart 16 of Part 2 and section 428
 
+**standard tax** is defined in section 452A(6) for the purposes of section 452A
+
 **start date** is defined in section 264(4) for the purposes of section 264
 
 **strike** has the same meaning as in section 81 of the Employment Relations Act 2000
@@ -1047,3 +1053,11 @@ In this Act, unless the context otherwise requires,—
 - **(b)** in subpart 3 of Part 5, in relation to a young person who is a spouse or partner of a specified beneficiary and is subject to obligations under section 166, has the extended meaning provided in section 268
 
 **youth support payment** means a young parent payment or youth payment.
+
+> Schedule 2 *average ordinary time weekly earnings*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+> Schedule 2 *earner levies*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+> Schedule 2 *incentive payment*: amended, on 6 June 2019, by section 11(2) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+> Schedule 2 *standard tax*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).

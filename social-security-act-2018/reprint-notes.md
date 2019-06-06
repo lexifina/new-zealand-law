@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23):
+Part 1
+
 Social Security (Winter Energy Payment) Amendment Act 2019
 
 Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): clauses 3, 5(1)

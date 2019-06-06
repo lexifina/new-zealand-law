@@ -34,6 +34,11 @@
 
   - **(c)** the person continues to be ordinarily resident in New Zealand or the overseas country to which that agreement or convention applies.
 
-### Alteration, and annual CPI adjustment, of rates of saved former benefits
+### Alteration, and annual average weekly earnings adjustment, of rates of saved former benefits
 
-- **(6)** Sections 452 and 453 authorise amendments and require adjustments to Parts 10 and 11 of Schedule 4.
+- **(6)** Sections 452 and 452A authorise amendments and require adjustments to Parts 10 and 11 of Schedule 4.
+
+## History
+
+- Schedule 1 clause 55(6) heading: amended, on 6 June 2019, by section 10(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 1 clause 55(6): amended, on 6 June 2019, by section 10(2) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).

@@ -38,7 +38,7 @@
 
 > Schedule 4 Part 6 clause 12: amended, on 1 April 2019, by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
 
-*Made under ss 17, 21, 38, 55, 62, 89, 165–168, 206, 282, 341, 370, 423, 442, 452, 453, Schedules 1, 2*
+*Made under ss 17, 21, 38, 55, 62, 89, 165–168, 206, 282, 341, 370, 423, 442, 452, 452A, 453, Schedules 1, 2*
 
 ## Contents
 
@@ -102,3 +102,7 @@
 ### Part 12: Rates of benefits payable to long-term hospital patients
 
 - [Clause ](9999-part-0012.md)
+
+## History
+
+- Schedule 4 heading: amended, on 6 June 2019, by section 12 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
