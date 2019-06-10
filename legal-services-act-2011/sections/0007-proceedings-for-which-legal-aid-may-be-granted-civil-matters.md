@@ -50,6 +50,8 @@
 
   - **(p)** all applications, submissions, and appeals to any Council or body in any case where an appeal in relation to its decision lies to the Environment Court:
 
+  - **(pa)** proceedings before the tribunal under the Canterbury Earthquakes Insurance Tribunal Act 2019:
+
   - **(q)** proceedings before the tribunal under the Weathertight Homes Resolution Services Act 2006:
 
   - **(r)** proceedings before a Tribunal under subpart 2 of Part 2 of the Prisoners' and Victims' Claims Act 2005 in respect of 1 or more victims' claims under that subpart.
@@ -126,6 +128,7 @@
 - Section 7(1)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(1)﻿(d): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 7(1)﻿(ia): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 7(1)﻿(pa): inserted, on 10 June 2019, by section 69 of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 7(3A): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 - Section 7(3A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 7(3B): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
