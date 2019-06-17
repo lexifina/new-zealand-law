@@ -1,0 +1,23 @@
+# Section 62: Confidentiality of information and documents
+
+- **(1)** This section applies to the following information and documents:
+
+  - **(a)** information and documents supplied or disclosed to, or obtained by, the Registrar under section 60 or 61:
+
+  - **(b)** information derived from information and documents referred to in paragraph (a).
+
+- **(2)** The Registrar must not publish or disclose any information or document to which this section applies unless—
+
+  - **(a)** the information or document is available to the public under any enactment or is otherwise publicly available; or
+
+  - **(b)** the information is in a statistical or summary form; or
+
+  - **(c)** the publication or disclosure of the information or document is for the purposes of, or in connection with, the performance or exercise of any function, power, or duty conferred or imposed on the Registrar by this Act or any other enactment; or
+
+  - **(d)** the publication or disclosure of the information or document is made to a law enforcement or regulatory agency for the purposes of, or in connection with, the performance or exercise of any function, power, or duty conferred or imposed on the law enforcement or regulatory agency by any enactment; or
+
+  - **(e)** the publication or disclosure of the information or document is to a person who the Registrar is satisfied has a proper interest in receiving the information or document; or
+
+  - **(f)** the publication or disclosure of the information or document is with the consent of the person to whom the information or document relates or of the person to whom the information or document is confidential.
+
+- **(3)** In relation to personal information, this section applies subject to the Privacy Act 1993.

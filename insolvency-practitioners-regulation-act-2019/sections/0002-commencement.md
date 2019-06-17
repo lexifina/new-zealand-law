@@ -1,0 +1,19 @@
+# Section 2: Commencement
+
+- **(1)** The following sections come into force on the day after the date of Royal assent:
+
+  - **(a)** sections 3 to 7 (which are preliminary provisions relating to this Act):
+
+  - **(b)** sections 22 to 26 (which enable the Registrar to prescribe licensing and other matters):
+
+  - **(c)** sections 34 to 36 (which relate to the accreditation of bodies):
+
+  - **(d)** sections 39 and 42 to 49 (which relate to policies, directions, and other matters relating to accredited bodies):
+
+  - **(e)** sections 57 to 59 (which provide an exemption from membership of an accredited body for certain overseas practitioners, members of recognised bodies, and members of religious societies and orders):
+
+  - **(f)** sections 69 to 82 (which relate to miscellaneous matters).
+
+- **(2)** The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+- **(3)** Any provision that is not earlier brought into force under subsection (2) comes into force on the first anniversary of the date of Royal assent.
