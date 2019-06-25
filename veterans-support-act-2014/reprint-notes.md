@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Veterans' Support Amendment Act 2019
+
 Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23):
 Part 2 subpart 2
 
