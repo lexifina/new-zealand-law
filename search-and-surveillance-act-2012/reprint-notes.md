@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): section 129
+
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): section 73
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): section 40

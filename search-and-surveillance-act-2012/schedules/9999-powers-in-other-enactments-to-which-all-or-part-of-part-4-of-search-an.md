@@ -193,8 +193,8 @@
 | Road User Charges Act 2012 |  | 79 |  | Constable may obtain and execute a search warrant for evidence of offences against Road User Charges Act 2012 |  | All (except sections 118 and 119 apply to constables only) |
 | Sale and Supply of Alcohol Act 2012 |  | 270 |  | Constable may obtain and execute search warrant if issuing officer is satisfied that there are reasonable grounds for believing that certain contraventions of Sale and Supply of Alcohol Act 2012 are occurring |  | All |
 | Smoke-free Environments Act 1990 |  | 41BA |  | Enforcement officer may obtain and execute search warrant to search for evidential material in relation to suspected offence against Smoke-free Environments Act 1990 |  | All (except sections 118 and 119) |
-| Tax Administration Act 1994 |  | 16 |  | Commissioner of Inland Revenue or authorised employee of Inland Revenue Department may have full and free access to things described in section 16 of Tax Administration Act 1994 for purpose of inspection as described in that section, including making extracts and copies |  | Subparts 1, 3, 4, 7, 9, and 10 (except sections 102, 103(3)﻿(b)﻿(ii), 103(4)﻿(g), 103(7), 115(1)﻿(b), 118, 119, and 130(4)) |
-|  |  | 16C(2) |  | Commissioner of Inland Revenue or authorised employee of Inland Revenue Department may obtain and execute warrant to remove books and documents from place and retain them for full and complete inspection if issuing officer is satisfied that this may be required to enable applicant to exercise his or her functions under section 16 of Tax Administration Act 1994 |  | Subparts 1, 3, 4, 7, 9, and 10 (except sections 102, 103(3)﻿(b)﻿(ii), 103(4)﻿(g), 103(7), 115(1)﻿(b), 118, 119, and 130(4)) |
+| Tax Administration Act 1994 |  | 17 |  | Commissioner of Inland Revenue or authorised employee of Inland Revenue Department may have full and free access to things described in section 17 of Tax Administration Act 1994 for purpose of inspection as described in that section, including making extracts and copies |  | Subparts 1, 3, 4, 7, 9, and 10 (except sections 102, 103(3)﻿(b)﻿(ii), 103(4)﻿(g), 103(7), 115(1)﻿(b), 118, 119, and 130(4)) |
+|  |  | 17D(2) and (3) |  | Commissioner of Inland Revenue or authorised employee of Inland Revenue Department may obtain and execute warrant to remove books and documents from place and retain them for full and complete inspection if issuing officer is satisfied that this may be required to enable applicant to exercise his or her functions under sections 17 and 17D of Tax Administration Act 1994 |  | Subparts 1, 3, 4, 7, 9, and 10 (except sections 102, 103(3)﻿(b)﻿(ii), 103(4)﻿(g), 103(7), 115(1)﻿(b), 118, 119, and 130(4)) |
 | Trade in Endangered Species Act 1989 |  | 37(1) |  | Officer who has reasonable grounds to believe that breach of Trade in Endangered Species Act 1989 or of any regulations made under that Act has occurred may exercise certain entry, inspection, and related powers |  | All (except subpart 3) |
 |  |  | 38(1) and (2) |  | Officer may obtain and execute search warrant to enter and search dwellinghouse or marae if issuing officer is satisfied that there is in that place specimen of endangered, threatened, or exploited species in respect of which offence against Trade in Endangered Species Act 1989 may have been committed, or that there is evidence of such offence at that place or a thing intended to be used for purpose of committing offence |  | All |
 | Unsolicited Electronic Messages Act 2007 |  | 51(4) |  | Enforcement officer may obtain and execute search warrant to search place or thing if there are reasonable grounds for believing that civil liability event has been, or is being, committed at place or thing or that there is on, over, or under place or thing anything that is evidence of civil liability event |  | All (except that sections 118 and 119 apply to constables only) |
@@ -212,6 +212,10 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended (with effect on 18 March 2019), on 26 June 2019, by section 129(a) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+> Schedule: amended (with effect on 18 March 2019), on 26 June 2019, by section 129(b) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 > Schedule: amended, on 1 October 2018, by section 18 of the Maritime Powers Extension Act 2018 (2018 No 38).
 
@@ -255,7 +259,7 @@
 
 > Schedule: amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
-> Schedule: amended, on 1 September 2013, by section 164 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013(2013 No 52).
+> Schedule: amended, on 1 September 2013, by section 164 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 > Schedule: amended, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 
