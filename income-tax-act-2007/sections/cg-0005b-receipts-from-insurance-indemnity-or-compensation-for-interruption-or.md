@@ -6,7 +6,11 @@
 
 ### Income
 
-- **(2)** The part of the insurance, indemnity, or compensation attributable to income (the *replaced income*) that the person would have derived if not for the event is income of the person.
+- **(2)** The amount is income of the person to the extent to which it is attributable to income (the **replaced income**) that—
+
+  - **(a)** the person would have derived if not for the event:
+
+  - **(b)** another person, who assigned the right to receive the amount to the person, would have derived if not for the event.
 
 ### Timing of income
 
@@ -25,5 +29,5 @@
 ## History
 
 - Section CG 5B: inserted (with effect on 4 September 2010), on 29 August 2011, by section 5 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section CG 5B(2): amended (with effect on 4 September 2010), on 2 November 2012, by section 13(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CG 5B(2): replaced (with effect on 1 April 2011), on 26 June 2019, by section 45(1) (and see section 45(2) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CG 5B(3): replaced (with effect on 4 September 2010), on 2 November 2012, by section 13(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

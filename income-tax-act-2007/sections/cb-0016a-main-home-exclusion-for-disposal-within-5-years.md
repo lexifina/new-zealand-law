@@ -22,7 +22,7 @@
 
 ### A definition
 
-- **(3)** In this section, **principal settlor** means, for a trust, a settlor whose settlements for the trust are the greatest or greatest equal, by market value.
+- **(3)** In this section and section EL 9 (Main home exclusion), **principal settlor** means, for a trust, a settlor whose settlements for the trust are the greatest or greatest equal, by market value.
 
 *Defined in this Act: beneficiary, bright-line date, dispose, dwelling, land, main home, person, principal settlor, residential land, settlement, settlor, trustee, year*
 
@@ -31,3 +31,4 @@
 - Section CB 16A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 8(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 16A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 7(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CB 16A(2)﻿(b): amended (with effect on 1 October 2015), on 18 March 2019, by section 122(1) (and see section 122(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 16A(3): amended (with effect on 1 April 2019), on 26 June 2019, by section 44 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

@@ -1,0 +1,37 @@
+# Section EL 10: Exclusion for land held on revenue account
+
+### Land acquired for purposes of business relating to land
+
+- **(1)** Section EL 4 does not apply to residential land of a person that, when disposed of, will give rise to income of the person under section CB 7 (Disposal: land acquired for purposes of business relating to land).
+
+### Income under land sales rules
+
+- **(2)** Section EL 4 does not apply to residential land of a person that, when disposed of, will give rise to income of the person under the land sales provisions other than section CB 7, regardless of when the disposal occurs.
+
+### Notification
+
+- **(3)** In order for land to be excluded under subsection (2), the person must—
+
+  - **(a)** notify the Commissioner that the land is held on revenue account by the date for filing their return of income for the later of—
+
+    - **(i)** the income year in which they acquire the land:
+
+    - **(ii)** the income year in which the land becomes land that, when disposed of, will give rise to income under the land sales provisions:
+
+    - **(iii)** for land that is held at the start of the 2019–20 income year and is land that, when disposed of, will give rise to income under the land sales provisions, the 2019–20 income year:
+
+  - **(b)** be able to identify separately the deductions relating to the land.
+
+### When separate identification not required
+
+- **(4)** Subsection (3)﻿(b) does not apply to a person if all of their residential land, other than land excluded under subsection (1) and sections EL 9, EL 12, and EL 13,—
+
+  - **(a)** has given rise to income of the person under the land sales provisions:
+
+  - **(b)** will give rise to income under the land sales provisions, regardless of when the disposal occurs, and they have notified the Commissioner as described in subsection (3)﻿(a).
+
+*Defined in this Act: acquire, Commissioner, deduction, dispose, income, income year, land sales provisions, notify, residential land*
+
+## History
+
+- Section EL 10: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

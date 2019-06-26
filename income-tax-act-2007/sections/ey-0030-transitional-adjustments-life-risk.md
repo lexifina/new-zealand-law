@@ -69,11 +69,11 @@
 
     - **(ii)** finishes on the day that the policy ceases to be in force:
 
-  - **(b)** for a life insurance policy for which the premium is set for a continuous period beginning before the grandparenting start day and for which the premium does not go up in that period (the *continuous rate period*) ignoring any increase directly linked to the percentage change in the consumer price index if that increase was the subject of agreement before the grandparenting start day, the period that starts on the grandparenting start day and ends on the later of the following:
+  - **(b)** for a life insurance policy for which the premium is set for a continuous period (the *continuous rate period*) beginning before the grandparenting start day, and for which there is no increase in the premium during the continuous rate period other than an increase meeting the requirements of subsection (5BA), the period that—
 
-    - **(i)** the day that is the last day of the continuous rate period:
+    - **(i)** starts on the grandparenting start day; and
 
-    - **(ii)** whichever day described in paragraph (c)﻿(i) and (ii) is earlier:
+    - **(ii)** ends on the later of the day that is the last day of the continuous rate period and whichever day described in paragraph (c)﻿(i) and (ii) is earlier:
 
   - **(c)** for a life insurance policy for which the premium may vary each year, the period that starts on the grandparenting start day and ends on the earlier of the following:
 
@@ -86,6 +86,16 @@
     - **(i)** the day that the policy expires:
 
     - **(ii)** the day that is before the 3 years anniversary of the grandparenting start day.
+
+### Requirements under subsection (5)﻿(b) for premium increase
+
+- **(5BA)** The requirements referred to in subsection (5)﻿(b) for an increase in the premium under a life insurance policy in a year in the continuous rate period are that—
+
+  - **(a)** the increase is made under an agreement entered into before the grandparenting start day; and
+
+  - **(b)** the increase arises from a policy benefit that produces an increase, under a formula in the agreement, in the sum assured under the policy; and
+
+  - **(c)** the increase in the sum assured under the policy during the year does not exceed the greater of 3% and the percentage change in the consumer price index during the period consisting of the last 4 quarters preceding the year.
 
 ### When this section does not apply: life insurance cover increase for whole cover review period
 
@@ -175,7 +185,7 @@
 
     - **(ii)** the life insurer and the employer have entered an agreement about who pays the premium.
 
-*Defined in this Act: amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, shareholder base allowable deduction, shareholder base income, workplace group policy*
+*Defined in this Act: amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurance policy, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, premium, quarter, shareholder base allowable deduction, shareholder base income, workplace group policy, year*
 
 ## History
 
@@ -204,9 +214,11 @@
 - Section EY 30(4)﻿(b): substituted, on 1 July 2010, by section 38(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4)﻿(c): repealed, on 1 July 2010, by section 38(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5): amended, on 1 July 2010, by section 38(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 30(5)﻿(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(7) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(5)﻿(b): replaced (with effect on 1 July 2010), on 26 June 2019, by section 65(1) (and see section 65(4) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30(5)﻿(c)﻿(ii): amended, on 1 July 2010, by section 38(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5)﻿(d): added, on 1 July 2010, by section 38(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5BA) heading: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(2) (and see section 65(4) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EY 30(5BA): inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(2) (and see section 65(4) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30(5B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5B): inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5C) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -228,6 +240,10 @@
 - Section EY 30(15): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(15) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms *employer sponsored group policy*: repealed, on 1 July 2010, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30 list of defined terms *life insurance policy*: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms *pay*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(16) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30 list of defined terms *premium*: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EY 30 list of defined terms *quarter*: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30 list of defined terms *workplace group policy*: added, on 1 July 2010, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30 list of defined terms *year*: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

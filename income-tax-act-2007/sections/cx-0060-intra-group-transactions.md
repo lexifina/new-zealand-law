@@ -10,7 +10,7 @@
 
 ### Excluded income
 
-- **(2)** To the extent to which the amount is not an amount referred to in section FM 8(3)﻿(d), the amount is excluded income of the company.
+- **(2)** The amount, except to the extent to which it is described in section FM 8(3) (Transactions between group companies: income), is excluded income of the company.
 
 *Defined in this Act: amount, company, consolidated group, excluded income, income*
 
@@ -19,4 +19,4 @@
 - Section CX 60(1): replaced, on 1 April 2019, by section 41(1) (and see section 41(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CX 60(1B) heading: inserted, on 1 April 2019, by section 146(1) (and see section 146(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CX 60(1B): inserted, on 1 April 2019, by section 146(1) (and see section 146(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section CX 60(2): amended, on 1 April 2019, by section 41(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CX 60(2): replaced (with effect on 1 April 2019), on 26 June 2019, by section 52(1) (and see section 52(2) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

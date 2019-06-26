@@ -1563,7 +1563,7 @@ GST) the sum of the following amounts, as applicable:
 
 **dispose**,—
 
-- **(a)** in sections CB 6A to CB 16, CB 18, CB 19, CB 21, and CB 22 (which relate to the disposal of land), for land, includes—
+- **(a)** in sections CB 6A to CB 16, CB 18, CB 19, CB 21, CB 22, and subpart EL (which relate to the disposal of land), for land, includes—
 
   - **(i)** compulsory acquisition under any Act by the Crown, a local authority, or a public authority:
 
@@ -2950,7 +2950,7 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(ii)** the loan is made by the seller or by a third party, arranged by the seller, who is engaged in the business of lending money or who habitually lends money in the course of the third party’s business, in which case the arrangement is a hire purchase agreement made at the time the loan is made; and
 
-- **(d)** does not include an agreement under which property in the goods passes absolutely to the person who agrees to purchase them at the time of the agreement or on or at any time before delivery of the goods, unless the agreement is of a kind described in paragraph (a)﻿(i) or (a)﻿(ii); and
+- **(d)** does not include an agreement of a kind described in paragraph (a)﻿(i) or (ii) under which property in the goods passes absolutely, to the person who agrees to purchase the goods, at the time of the agreement or at the time of delivery of the goods or at any time before delivery of the goods; and
 
 - **(e)** does not include an agreement made otherwise than at retail; and
 
@@ -3001,6 +3001,8 @@ Canterbury earthquake relief) for the purposes of that section
 **IFRS** means a New Zealand Equivalent to International Financial Reporting Standard, in effect under the Financial Reporting Act 2013, and as amended from time to time or an equivalent standard issued in its place
 
 **IFRS 4** means the IFRS, numbered NZ IFRS 4, that relates to insurance contracts
+
+**IFRS 9** means the IFRS, numbered 9, that relates to financial reporting of financial assets and financial liabilities
 
 **IFRS designated FX hedge** means a FX hedge that is designated, under IFRS rules, as a hedge for a foreign ASAP for which section EW 32(2B) (Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease) applies
 
@@ -3449,6 +3451,8 @@ Canterbury earthquake relief) for the purposes of that section
 - **(bb)** section EI 4B (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence):
 
 - **(c)** sections FB 3 to FB 5 (which relate to the transfer of land on a settlement of relationship property)
+
+**land sales provisions** is defined in section EL 3 (Definitions for this subpart) for the purposes of subpart EL (Allocation of deductions for excess residential land expenditure)
 
 **LAQC**
 
@@ -4646,7 +4650,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 **NZIAS 32** means New Zealand Equivalent to International Accounting Standard 32, in effect under the Financial Reporting Act 2013 and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 39** means New Zealand Equivalent to International Accounting Standard 39, in effect under the Financial Reporting Act 2013 and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 39**
 
 **NZIAS 41** is defined in section EB 6(3) (Cost) for the purposes of that section
 
@@ -5333,7 +5337,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **principal caregiver** is defined in section MC 10 (Principal caregiver) for the purposes of the child tax credit, WFF tax credit, in-work tax credit, and parental tax credit
 
-**principal settlor** is defined in section CB 16A (Main home exclusion for disposal within 5 years) for the purposes of that section
+**principal settlor** is defined in section CB 16A (Main home exclusion for disposal within 5 years) for the purposes of that section and section EL 9 (Main home exclusion)
 
 **private domestic worker** means a person employed by any other person if—
 
@@ -5876,6 +5880,8 @@ PAYE, RWT, and certain other items)
 
 - **(b)** unless the context otherwise requires, includes RWT required to be withheld under the RWT rules
 
+**residential income** is defined in section EL 3 (Definitions for this subpart) for the purposes of subpart EL (Allocation of deductions for excess residential land expenditure)
+
 **residential land**,—
 
 - **(a)** means—
@@ -5894,9 +5900,15 @@ PAYE, RWT, and certain other items)
 
 **residential land purchase amount** means, in relation to residential land located in New Zealand, an amount paid or payable for the disposal of the land, but excludes a deposit or part payment (the **part-amount**) if deposits and part payments, including the part-amount, total, in aggregate, less than 50% of the purchase price for the land
 
+**residential land-rich entity** is defined in section EL 3 (Definitions for this subpart) for the purposes of sections EL 16 to EL 19 (which relate to the calculation of interests in interposed entities)
+
 **residential mortgage backed security**
 
+**residential portfolio** is defined in section EL 3 (Definitions for this subpart) for the purposes of subpart EL (Allocation of deductions for excess residential land expenditure)
+
 **residential purposes** is defined in section CB 18(3) (Residential exclusion from section CB 14) for the purposes of that section
+
+**residential rental property** is defined in section EL 3 (Definitions for this subpart) for the purposes of subpart EL (Allocation of deductions for excess residential land expenditure)
 
 **resident’s restricted amalgamation** is defined in section FO 3(1) (Resident’s restricted amalgamations) for the purposes of the amalgamation rules
 
@@ -7547,6 +7559,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *development*: amended, on 1 April 2008, by section 550(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *development investments*: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 98(15) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *direct income interest*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(42) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *dispose* paragraph (a): amended (with effect on 1 April 2019), on 26 June 2019, by section 79(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 *dispose* paragraph (a): amended (with effect on 1 October 2015), on 16 November 2015, by section 19(4) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 *dispose* paragraph (c): amended, on 1 April 2014, by section 127(7)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *dispose* paragraph (d): repealed, on 29 September 2018, by section 243(14) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -7794,7 +7807,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *high-priced livestock* paragraph (a)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *high-priced livestock* paragraph (b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *hire purchase agreement* paragraph (a)﻿(i): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2008 to the date of introduction of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Bill, and relating to the application of the Goods and Services Tax Act 1985 to hire purchase agreements, and relying on the provisions of the definition of *hire purchase agreement* as it was before the amendment made by section 144(20) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014), on 30 June 2014, by section 144(20) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section YA 1 *hire purchase agreement* paragraph (d): amended, on 30 June 2014, by section 144(21) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 *hire purchase agreement* paragraph (d): replaced, on 26 June 2019, by section 79(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 *holding company* paragraph (a): substituted, on 1 April 2010, by section 557(91) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *holding company* paragraph (b): repealed, on 1 April 2014, by section 127(12) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *home*: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 7(5) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -7810,6 +7823,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *IFRS*: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *IFRS*: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 *IFRS 4*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(93) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *IFRS 9*: inserted, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 *IFRS designated FX hedge*: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 144(22) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *IFRSE*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(94) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *impaired credit adjustment*: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7885,6 +7899,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *land provisions* paragraph (bba): inserted, on 1 April 2015, by section 144(24) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *land provisions* paragraph (bbab): inserted, on 1 April 2015, by section 144(24) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *land provisions* paragraph (bb): inserted (with effect on 1 April 2013), on 17 July 2013, by section 98(22) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 *land sales provisions*: inserted (with effect on 1 April 2019), on 26 June 2019, by section 79(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 *LAQC*: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(23) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *large budget film grant*: inserted (with effect on 1 January 2010), on 7 September 2010, by section 117(14) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *large budget film grant* paragraph (bb): inserted, on 18 March 2019, by section 278(16) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -8087,8 +8102,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *NZIAS 31*: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 *NZIAS 32*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *NZIAS 32*: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section YA 1 *NZIAS 39*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *NZIAS 39*: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 *NZIAS 39*: repealed, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 *NZIAS 41*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *OECD transfer pricing guidelines*: inserted, on 1 July 2018, by section 49(19) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *offered or was offered or entered into*: amended, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by section 243(50) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -8245,6 +8259,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *present value (net)*: inserted, on 1 July 2010, by section 557(168) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *principal caregiver*: amended, on 1 April 2008, by section 550(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *principal settlor*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(10) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 *principal settlor*: amended (with effect on 1 April 2019), on 26 June 2019, by section 79(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 *principal settlor*: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 243(59) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *private use*: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 98(33) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 154(31) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -8346,9 +8361,13 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *resident group member*: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 130(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *resident in Australia*: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *resident mining operator*: repealed, on 1 April 2014, by section 127(47) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 *residential income*: inserted (with effect on 1 April 2019), on 26 June 2019, by section 79(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 *residential land*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(11) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 *residential land purchase amount*: inserted, on 1 July 2016, by section 50(9) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 *residential land-rich entity*: inserted (with effect on 1 April 2019), on 26 June 2019, by section 79(7) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 *residential mortgage backed security*: repealed, on 18 March 2019, by section 278(34) (and see section 278(43) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 *residential portfolio*: inserted (with effect on 1 April 2019), on 26 June 2019, by section 79(8) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section YA 1 *residential rental property*: inserted (with effect on 1 April 2019), on 26 June 2019, by section 79(9) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 *residual expenditure* paragraph (b)﻿(i): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 127(48) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *residual income tax* paragraph (b)﻿(iiib): inserted, on 1 April 2008, by section 550(56) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *residual income tax* paragraph (b)﻿(iiibb): inserted, on 1 July 2016, by section 50(10) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

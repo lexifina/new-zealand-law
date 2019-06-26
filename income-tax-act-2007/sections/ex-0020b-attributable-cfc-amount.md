@@ -86,7 +86,7 @@
 
     - **(ii)** that is not entered in the ordinary course of a business of the CFC:
 
-    - **(iii)** to the extent to which the income is from a hedging relationship, of a type referred to in NZIAS 39, with income of the CFC referred to in subsection (3) or paragraph (a) or with a transaction producing such income of the CFC.
+    - **(iii)** to the extent to which the income is from a hedging relationship, of a type referred to in IFRS 9, with income of the CFC referred to in subsection (3) or paragraph (a) or with a transaction producing such income of the CFC.
 
 ### Apportioned funding income
 
@@ -308,7 +308,7 @@
 
   - **(b)** is not associated with a person who has owned the property while it had a link with New Zealand.
 
-*Defined in this Act: accounting period, agreement for the sale or purchase of property or services, associated, associated non-attributing active CFC, attributable CFC amount, attributable FIF income method, attributed PIE income, business, CFC, comparative value method, deductible foreign equity distribution, deduction, deemed rate of return method, depreciable property, derivative instrument, dividend, excluded income, exempt income, fair dividend rate method, finance lease, financial arrangement, fixed-rate foreign equity, fully imputed, general insurance, group of persons, hire purchase agreement, income, insurance contract, interest, land, life insurance, life insurance policy, loan, loss, market value circumstance, market value interest, money lent, New Zealand, New Zealand resident, non-attributing active CFC, non-resident, reinsurance contract, relative, resident in New Zealand, revenue account property, royalty, share, short-term agreement for sale and purchase, taxed CFC connection, telecommunications service, voting interest*
+*Defined in this Act: accounting period, agreement for the sale or purchase of property or services, associated, associated non-attributing active CFC, attributable CFC amount, attributable FIF income method, attributed PIE income, business, CFC, comparative value method, deductible foreign equity distribution, deduction, deemed rate of return method, depreciable property, derivative instrument, dividend, excluded income, exempt income, fair dividend rate method, finance lease, financial arrangement, fixed-rate foreign equity, fully imputed, general insurance, group of persons, hire purchase agreement, IFRS 9, income, insurance contract, interest, land, life insurance, life insurance policy, loan, loss, market value circumstance, market value interest, money lent, New Zealand, New Zealand resident, non-attributing active CFC, non-resident, reinsurance contract, relative, resident in New Zealand, revenue account property, royalty, share, short-term agreement for sale and purchase, taxed CFC connection, telecommunications service, voting interest*
 
 ## History
 
@@ -323,6 +323,7 @@
 - Section EX 20B(3)﻿(o): added, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B(3)﻿(p): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(4)﻿(b)﻿(iii): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 20B(4)﻿(b)﻿(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 23(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(4B) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(4B): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -352,6 +353,7 @@
 - Section EX 20B list of defined terms *attributed PIE income*: inserted, on 29 August 2011, by section 36(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B list of defined terms *excluded income*: inserted, on 29 August 2011, by section 36(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B list of defined terms *group of persons*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B list of defined terms *IFRS 9*: inserted, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 20B list of defined terms *market value circumstance*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms *market value interest*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms *taxed CFC connection*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 19(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

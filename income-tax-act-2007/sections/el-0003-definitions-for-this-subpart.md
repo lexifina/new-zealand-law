@@ -1,0 +1,45 @@
+# Section EL 3: Definitions for this subpart
+
+In this subpart,—
+
+**land sales provisions** means sections CB 6A to CB 14 (which relate to amounts derived from disposals of land)
+
+**residential income** means the following amounts that a person derives for an income year in relation to residential land:
+
+- **(a)** rental income which is the amount of income the person derives under sections CC 1 to CC 2 (which relate to amounts derived from the use of land) for the income year in relation to their residential portfolio:
+
+- **(b)** depreciation recovery income which is the amount that the person derives under section CG 1 (Amount of depreciation recovery income) for the income year in relation to their residential portfolio:
+
+- **(c)** an amount of net income that the person would have for the corresponding tax year if their only income were income under the land sales provisions from a disposal of property in their residential portfolio:
+
+- **(d)** an amount of net income that the person would have for the corresponding tax year if their only income were income referred to in paragraphs (a) and (b) in relation to residential land to which section EL 4 does not apply because it is held on revenue account and falls within the exclusion set out in section EL 10
+
+**residential land-rich entity** means—
+
+- **(a)** a close company, partnership, or look-through company if more than 50% of its assets by value are residential land, whether the land is owned directly or indirectly, *see* section EL 19:
+
+- **(b)** a trustee of a trust whose property includes residential rental property if more than 50% of the trust’s assets by value are residential land, whether the land is owned directly or indirectly, *see* section EL 19
+
+*residential portfolio*—
+
+- **(a)** means 1 or more residential rental properties that a person holds in a portfolio for an income year; and
+
+- **(b)** includes a residential rental property that the person has included in their portfolio, whether or not they retain ownership of the property, in the period that—
+
+  - **(i)** starts at the beginning of the income year in which they first acquire a residential rental property that is included in their portfolio; and
+
+  - **(ii)** ends on the last day of the income year in which they dispose of the last of the residential rental properties included in their portfolio; and
+
+- **(c)** does not include a residential rental property in relation to which a person is applying the rules on a property-by-property basis under section EL 6
+
+**residential rental property**—
+
+- **(a)** means residential land for which a person who owns the land is allowed a deduction relating to the use or disposal of the land; and
+
+- **(b)** includes land that, for a time in an income year, is residential land.
+
+*Defined in this Act: acquire, amount, close company, deduction, depreciation recovery income, dispose, income, income year, land sales provisions, look-through company, net income, own, partnership, residential income, residential land, residential land-rich entity, residential portfolio, residential rental property, tax year, trustee*
+
+## History
+
+- Section EL 3: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

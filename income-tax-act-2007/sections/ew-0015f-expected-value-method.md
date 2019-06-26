@@ -44,7 +44,7 @@
 
 - **(3)**
 
-*Defined in this Act: amount, associated person, business, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, foreign ASAP, group of companies, IFRS, notify, NZIAS 39, return of income*
+*Defined in this Act: amount, associated person, business, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, foreign ASAP, group of companies, IFRS, notify, return of income*
 
 ## History
 
@@ -60,4 +60,4 @@
 - Section EW 15F(3): repealed (with effect on 1 October 2008), on 6 October 2009, by section 137(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F list of defined terms *associated person*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F list of defined terms *foreign ASAP*: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 77(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EW 15F list of defined terms *NZIAS 39*: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EW 15F list of defined terms *NZIAS 39*: repealed, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

@@ -81,6 +81,10 @@
 
 - **(11B)** A look-through interest for a look-through company is an excepted financial arrangement.
 
+### Assignment and return of emissions units as part of loan
+
+- **(11C)** An arrangement for the assignment of a pre-1990 forest land emissions unit by the holder to a person who is not an associated person (the *lender*) and for the later assignment of the same or another New Zealand emissions unit by the lender to the holder, as part of a financial arrangement that is a loan to the holder by the lender, is an excepted financial arrangement that is subject to section EW 52B.
+
 ### Share-lending arrangement
 
 - **(12)** A share-lending arrangement is an excepted financial arrangement.
@@ -187,6 +191,8 @@
 - Section EW 5(8): amended, on 1 July 2010, by section 132(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(11B) heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 56(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EW 5(11B): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 56(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EW 5(11C) heading: inserted (with effect on 1 April 2018), on 26 June 2019, by section 63(1) (and see section 63(2) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EW 5(11C): inserted (with effect on 1 April 2018), on 26 June 2019, by section 63(1) (and see section 63(2) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EW 5 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 132(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *life financial reinsurance*: inserted, on 1 July 2010, by section 132(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

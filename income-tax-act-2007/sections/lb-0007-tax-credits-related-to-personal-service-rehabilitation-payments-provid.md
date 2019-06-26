@@ -14,7 +14,11 @@
 
 ### Tax credit
 
-- **(2)** The provider has a tax credit for the tax year corresponding to the income year in which the period falls.
+- **(2)** For the tax year corresponding to the income year in which the payment falls,—
+
+  - **(a)** the provider has a tax credit if the payment is not a reimbursement payment referred to in subsection (5):
+
+  - **(b)** the recipient of the payment has a tax credit if the payment is a reimbursement payment referred to in subsection (5).
 
 ### Amount
 
@@ -40,6 +44,7 @@
 
 - Section LB 7: added, on 1 July 2008, by section 438(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LB 7(1)﻿(a)﻿(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section LB 7(2): replaced (with effect on 1 April 2018), on 26 June 2019, by section 68 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section LB 7(4)﻿(b): replaced, on 1 April 2017, by section 82 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section LB 7(5) heading: inserted (with effect on 1 April 2018), on 18 March 2019, by section 228(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LB 7(5): inserted (with effect on 1 April 2018), on 18 March 2019, by section 228(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

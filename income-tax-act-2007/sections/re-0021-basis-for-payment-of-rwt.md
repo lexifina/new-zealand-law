@@ -4,11 +4,11 @@
 
 - **(1)** Subsections (2) to (5) apply for the purposes of section RA 6(1) (Withholding and payment obligations for passive income) to a person who is required under the RWT rules to withhold RWT for resident passive income consisting of interest.
 
-### Interest of more than $500 in total
+### RWT of $500 or more in total
 
-- **(2)** If the person estimates for a tax year that they will be required to withhold more than $500 in total for each month of the tax year, they must pay the amount of tax to the Commissioner on a monthly basis.
+- **(2)** If the person estimates for a tax year that they will be required to withhold $500 or more in total for each month of the tax year, they must pay the amount of tax to the Commissioner on a monthly basis.
 
-### Interest of less than $500 in total
+### RWT of less than $500 in total
 
 - **(3)** If the person estimates for a tax year that they will be required to withhold less than $500 in total for each month of the tax year, they must pay the amount of tax to the Commissioner in 2 instalments as described in section RA 15 (Payment dates for interim and other tax payments).
 
@@ -29,3 +29,9 @@
 - **(7)** The person must pay the amount of tax to the Commissioner on a monthly basis.
 
 *Defined in this Act: amount of tax, Commissioner, dividend, interest, pay, replacement payment, resident passive income, RWT, RWT rules, tax year, taxable Maori authority distribution*
+
+## History
+
+- Section RE 21(2) heading: amended (with effect on 1 April 2008), on 26 June 2019, by section 76(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section RE 21(2): amended (with effect on 1 April 2008), on 26 June 2019, by section 76(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section RE 21(3) heading: amended (with effect on 1 April 2008), on 26 June 2019, by section 76(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

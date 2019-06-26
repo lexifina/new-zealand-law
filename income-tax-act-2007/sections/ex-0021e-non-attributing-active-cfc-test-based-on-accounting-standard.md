@@ -124,27 +124,27 @@
 
   - **(e)** income, other than rent or interest, from a finance lease or operating lease:
 
-  - **(f)** income or loss from a financial asset, other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, in the form of—
+  - **(f)** income or loss from a financial asset, other than a derivative as defined in IFRS 9 or a share that is not revenue account property, in the form of—
 
     - **(i)** a change in the reported fair value of the asset:
 
-    - **(ii)** a gain or loss on the derecognition, as defined in NZIAS 39, of the asset:
+    - **(ii)** a gain or loss on the derecognition, as defined in IFRS 9, of the asset:
 
     - **(iii)**
 
   - **(fb)** a foreign exchange gain or loss on—
 
-    - **(i)** a financial asset other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
+    - **(i)** a financial asset other than a derivative as defined in IFRS 9 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
 
-    - **(ii)** a financial asset or financial liability other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
+    - **(ii)** a financial asset or financial liability other than a derivative as defined in IFRS 9 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
 
-  - **(g)** income or loss from a derivative instrument, as defined in NZIAS 39, and included in the CFC's statement of income—
+  - **(g)** income or loss from a derivative instrument, as defined in IFRS 9, and included in the CFC's statement of income—
 
     - **(i)** if the instrument is held in the course of a business of the CFC for the purpose of dealing with the derivative instrument:
 
     - **(ii)** if the instrument is not entered in the ordinary course of a business of the CFC:
 
-    - **(iii)** to the extent to which the income or loss is from a hedging relationship, of a type referred to in NZIAS 39, with an amount that would change the numerator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
+    - **(iii)** to the extent to which the income or loss is from a hedging relationship, of a type referred to in IFRS 9, with an amount that would change the numerator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
 
   - **(h)** income or gains from a business of insurance, including income or gains from property used to back insurance assets.
 
@@ -198,27 +198,27 @@
 
   - **(b)** income, other than rent, from a finance lease or operating lease:
 
-  - **(c)** a gain or loss on a financial asset, other than a derivative as defined in NZIAS 39 or a share not on revenue account, in the form of—
+  - **(c)** a gain or loss on a financial asset, other than a derivative as defined in IFRS 9 or a share not on revenue account, in the form of—
 
     - **(i)** a change in the reported fair value of the asset:
 
-    - **(ii)** a gain or loss on the derecognition, as defined in NZIAS 39, of the asset:
+    - **(ii)** a gain or loss on the derecognition, as defined in IFRS 9, of the asset:
 
     - **(iii)**
 
   - **(cb)** a foreign exchange gain or loss on—
 
-    - **(i)** a financial asset other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
+    - **(i)** a financial asset other than a derivative as defined in IFRS 9 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
 
-    - **(ii)** a financial asset or financial liability other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
+    - **(ii)** a financial asset or financial liability other than a derivative as defined in IFRS 9 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
 
-  - **(d)** a gain or loss from a derivative instrument, as defined in NZIAS 39, and included in the CFC's statement of income—
+  - **(d)** a gain or loss from a derivative instrument, as defined in IFRS 9, and included in the CFC's statement of income—
 
     - **(i)** if the derivative instrument is held in the course of a business of the CFC for the purpose of dealing with the derivative instrument:
 
     - **(ii)** if the derivative instrument is not entered in the ordinary course of a business of the CFC:
 
-    - **(iii)** to the extent to which the gain or loss is from a hedging relationship, of a type referred to in NZIAS 39, with an amount that would change the denominator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
+    - **(iii)** to the extent to which the gain or loss is from a hedging relationship, of a type referred to in IFRS 9, with an amount that would change the denominator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
 
   - **(e)** income or a gain from a business of insurance, including from property used to back insurance assets, if the applicable accounting standard is not former generally accepted accounting practice without IFRS.
 
@@ -248,7 +248,7 @@
 
     - **(i)** a change in the reported fair value of the share:
 
-    - **(ii)** income or loss on the derecognition, as defined in NZIAS 39, of the share:
+    - **(ii)** income or loss on the derecognition, as defined in IFRS 9, of the share:
 
     - **(iii)** a foreign exchange gain or loss on the share:
 
@@ -292,7 +292,7 @@
 
     - **(iii)** incompetence of the auditor.
 
-*Defined in this Act: accounting period, associated non-attributing active CFC, attributable CFC amount, CFC, company, dividend, finance lease, financial arrangement, financial asset, financial liability, fixed establishment, former generally accepted accounting practice without IFRS, group of companies, IFRS, income, life insurance policy, non-attributing active CFC, operating lease, premium, revenue account property, royalty, taxed CFC connection, wholly-owned group of companies*
+*Defined in this Act: accounting period, associated non-attributing active CFC, attributable CFC amount, CFC, company, dividend, finance lease, financial arrangement, financial asset, financial liability, fixed establishment, former generally accepted accounting practice without IFRS, group of companies, IFRS, IFRS 9, income, life insurance policy, non-attributing active CFC, operating lease, premium, revenue account property, royalty, taxed CFC connection, wholly-owned group of companies*
 
 ## History
 
@@ -304,8 +304,14 @@
 - Section EX 21E(3)﻿(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(4)﻿(g)﻿(ii): amended (with effect on 30 June 2009), by section 91(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(4)﻿(h): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)﻿(f): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(7)﻿(f)﻿(ii): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E(7)﻿(f)﻿(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(7)﻿(fb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(7) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)﻿(fb)﻿(i): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(7)﻿(fb)﻿(ii): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(7)﻿(g): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(7)﻿(g)﻿(iii): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E(7)﻿(g)﻿(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(8)﻿(e): added, on 29 August 2011, by section 38 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 21E(9)﻿(cb): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -313,10 +319,17 @@
 - Section EX 21E(9)﻿(d): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(10)﻿(a)﻿(i): amended, on 1 April 2014, by section 94(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E(10)﻿(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E(10)﻿(c): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(10)﻿(c)﻿(ii): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E(10)﻿(c)﻿(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(9) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(10)﻿(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(10) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(10)﻿(cb)﻿(i): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(10)﻿(cb)﻿(ii): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(10)﻿(d): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(10)﻿(d)﻿(iii): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E(10)﻿(d)﻿(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(10)﻿(e): amended, on 1 April 2014, by section 94(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(12)﻿(d)﻿(ii): amended, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E(12)﻿(db): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(11) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(12)﻿(f): amended, on 1 April 2014, by section 94(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E(12)﻿(g): amended, on 1 April 2014, by section 94(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -324,5 +337,6 @@
 - Section EX 21E list of defined terms *financial liability*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 91(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E list of defined terms *fixed establishment*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 91(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E list of defined terms *former generally accepted accounting practice without IFRS*: inserted, on 1 April 2014, by section 94(5) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E list of defined terms *IFRS 9*: inserted, on 26 June 2019, by section 80 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E list of defined terms *taxed CFC connection*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 27(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21E list of defined terms *wholly-owned group of companies*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 91(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

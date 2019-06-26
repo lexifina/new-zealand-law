@@ -16,7 +16,7 @@
 
 ### Meaning of reimbursement payment
 
-- **(2)** For the purposes of this section, sections CZ 35, DF 4, and LB 7, **reimbursement payment** means a personal service rehabilitation payment that—
+- **(2)** For the purposes of this section, sections CZ 36, DF 4, and LB 7, **reimbursement payment** means a personal service rehabilitation payment that—
 
   - **(a)** relates to a key aspect of social rehabilitation that is provided to a person in an income year; and
 
@@ -33,4 +33,5 @@
 - Section CW 35(1)﻿(c): amended (with effect on 1 April 2018), on 18 March 2019, by section 138(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 35(2) heading: inserted (with effect on 1 April 2018), on 18 March 2019, by section 138(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 35(2): inserted (with effect on 1 April 2018), on 18 March 2019, by section 138(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CW 35(2): amended (with effect on 1 July 2008), on 26 June 2019, by section 48 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CW 35 list of defined terms *reimbursement payment*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 138(6) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

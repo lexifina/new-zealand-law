@@ -585,7 +585,7 @@
 - [Section CV 6: Crown Research Institutes](sections/cv-0006-crown-research-institutes.md)
 - [Section CV 7: Australian wine producer rebate](sections/cv-0007-australian-wine-producer-rebate.md)
 - [Section CV 8: Regulations: Australian wine producer rebate](sections/cv-0008-regulations-australian-wine-producer-rebate.md)
-- [Section CV 9: Supplementary dividend holding companies](sections/cv-0009-supplementary-dividend-holding-companies.md)
+- [Section CV 9: Supplementary dividend holding companies](sections/cv-0009-supplementary-dividend-holding-companies.md) *(repealed)*
 - [Section CV 10: Foreign dividend payment account companies or conduit tax relief companies](sections/cv-0010-foreign-dividend-payment-account-companies-or-conduit-tax-relief-compa.md) *(repealed)*
 - [Section CV 11: Maori authorities](sections/cv-0011-maori-authorities.md)
 - [Section CV 12: Trustees: amounts received after person’s death](sections/cv-0012-trustees-amounts-received-after-persons-death.md)
@@ -745,6 +745,8 @@
 
 > Heading: inserted (with effect on 26 September 2008), on 6 October 2009, by section 61 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Heading: amended (with effect on 1 April 2018), on 26 June 2019, by section 49 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
 > Heading: inserted, on 29 March 2018, by section 40 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 > Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -866,9 +868,10 @@
 
 - [Section CX 53: Credits for inflation-indexed instruments](sections/cx-0053-credits-for-inflation-indexed-instruments.md)
 
-*Share-lending arrangements*
+*Share-lending arrangements and excepted financial arrangements*
 
 - [Section CX 54: Share-lending collateral under share-lending arrangements](sections/cx-0054-share-lending-collateral-under-share-lending-arrangements.md)
+- [Section CX 54B: Transfers of emissions units under certain excepted financial arrangements](sections/cx-0054b-transfers-of-emissions-units-under-certain-excepted-financial-arrangem.md)
 
 *Portfolio investment income*
 
@@ -948,8 +951,9 @@
 - [Section CZ 32: Treatment of certain petroleum storage facilities](sections/cz-0032-treatment-of-certain-petroleum-storage-facilities.md)
 - [Section CZ 33: Transitional exception for accommodation provided to ministers of religion](sections/cz-0033-transitional-exception-for-accommodation-provided-to-ministers-of-reli.md)
 - [Section CZ 34: Income arising from tax accounting provision for aircraft engine overhauls](sections/cz-0034-income-arising-from-tax-accounting-provision-for-aircraft-engine-overh.md)
-- [Section CZ 35: Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years](sections/cz-0035-treatment-of-backdated-payments-for-social-rehabilitation-200809-to-20.md)
+- [Section CZ 35: Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years](sections/cz-0035-treatment-of-backdated-payments-for-social-rehabilitation-200809-to-20.md) *(repealed)*
 - [Section CZ 35: Amounts derived by Te Kōwhatu Tū Moana](sections/cz-0035-amounts-derived-by-te-kowhatu-tu-moana.md)
+- [Section CZ 36: Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years](sections/cz-0036-treatment-of-backdated-payments-for-social-rehabilitation-200809-to-20.md)
 
 ### Part D: Deductions
 
@@ -965,6 +969,8 @@
 #### Subpart DB: Specific rules for expenditure types
 
 > Heading: substituted (with effect on 1 April 2008), on 29 August 2011, by section 12 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Heading: amended (with effect on 1 April 2018), on 26 June 2019, by section 55 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 > Heading: inserted (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 21(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -1010,16 +1016,17 @@
 - [Section DB 14: Security payment](sections/db-0014-security-payment.md)
 - [Section DB 15: Sureties](sections/db-0015-sureties.md)
 
-*Share-lending arrangements*
+*Share-lending arrangements *and excepted financial arrangements**
 
 - [Section DB 16: Share-lending collateral under share-lending arrangements](sections/db-0016-share-lending-collateral-under-share-lending-arrangements.md)
 - [Section DB 17: Replacement payments and imputation credits under share-lending arrangements](sections/db-0017-replacement-payments-and-imputation-credits-under-share-lending-arrang.md)
+- [Section DB 17B: Transfers of emissions units under certain excepted financial arrangements](sections/db-0017b-transfers-of-emissions-units-under-certain-excepted-financial-arrangem.md)
 
 *Premises or land costs*
 
 - [Section DB 18AA: Square metre rate method](sections/db-0018aa-square-metre-rate-method.md)
-- [Section DB 18A: Ring-fenced allocations: disposal of residential land within 5 years](sections/db-0018a-ring-fenced-allocations-disposal-of-residential-land-within-5-years.md)
-- [Section DB 18AB: Deduction cap: disposal of residential land within 5 years to associated persons](sections/db-0018ab-deduction-cap-disposal-of-residential-land-within-5-years-to-associate.md)
+- [Section DB 18A: Ring-fenced allocations: disposal of residential land within 5 years](sections/db-0018a-ring-fenced-allocations-disposal-of-residential-land-within-5-years.md) *(repealed)*
+- [Section DB 18AB: Deduction cap: disposal of residential land within 5 years to associated persons](sections/db-0018ab-deduction-cap-disposal-of-residential-land-within-5-years-to-associate.md) *(repealed)*
 - [Section DB 18: Transaction costs: leases](sections/db-0018-transaction-costs-leases.md)
 - [Section DB 19: Expenses in application for resource consent](sections/db-0019-expenses-in-application-for-resource-consent.md)
 - [Section DB 20: Destruction of temporary building](sections/db-0020-destruction-of-temporary-building.md)
@@ -2108,6 +2115,61 @@
 - [Section EK 22: Meaning of maximum payment](sections/ek-0022-meaning-of-maximum-payment.md)
 - [Section EK 23: Other definitions](sections/ek-0023-other-definitions.md)
 
+#### Subpart EL: Allocation of deductions for excess residential land expenditure
+
+> Subpart EL: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+> Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+> Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+> Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+> Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+> Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+> Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+
+*Introductory provisions*
+
+- [Section EL 1: Outline of subpart: general](sections/el-0001-outline-of-subpart-general.md)
+- [Section EL 2: Outline of subpart: specific provisions](sections/el-0002-outline-of-subpart-specific-provisions.md)
+- [Section EL 3: Definitions for this subpart](sections/el-0003-definitions-for-this-subpart.md)
+
+*Allocation rules for residential rental property*
+
+- [Section EL 4: Allocation of deductions for loss-making residential rental properties](sections/el-0004-allocation-of-deductions-for-loss-making-residential-rental-properties.md)
+- [Section EL 5: When residential portfolios sold](sections/el-0005-when-residential-portfolios-sold.md)
+- [Section EL 6: Choosing to apply rules on property-by-property basis](sections/el-0006-choosing-to-apply-rules-on-property-by-property-basis.md)
+- [Section EL 7: When property A sold](sections/el-0007-when-property-a-sold.md)
+- [Section EL 8: Treatment of previously transferred amounts on fully-taxed disposals](sections/el-0008-treatment-of-previously-transferred-amounts-on-fully-taxed-disposals.md)
+
+*Exclusions from rules*
+
+- [Section EL 9: Main home exclusion](sections/el-0009-main-home-exclusion.md)
+- [Section EL 10: Exclusion for land held on revenue account](sections/el-0010-exclusion-for-land-held-on-revenue-account.md)
+- [Section EL 11: Exclusion for property held by certain persons and entities](sections/el-0011-exclusion-for-property-held-by-certain-persons-and-entities.md)
+- [Section EL 12: Exclusion for mixed-use assets](sections/el-0012-exclusion-for-mixed-use-assets.md)
+- [Section EL 13: Exclusion for property provided as employee accommodation](sections/el-0013-exclusion-for-property-provided-as-employee-accommodation.md)
+
+*Application of rules by certain entities*
+
+- [Section EL 14: Continuity rules for companies](sections/el-0014-continuity-rules-for-companies.md)
+- [Section EL 15: Transfers between companies in wholly-owned groups](sections/el-0015-transfers-between-companies-in-wholly-owned-groups.md)
+
+*Interposed entities*
+
+- [Section EL 16: Interests in residential land-rich entities](sections/el-0016-interests-in-residential-land-rich-entities.md)
+- [Section EL 17: Calculations for section EL 16](sections/el-0017-calculations-for-section-el-16.md)
+- [Section EL 18: Modifications when entities transparent](sections/el-0018-modifications-when-entities-transparent.md)
+- [Section EL 19: Valuation of assets](sections/el-0019-valuation-of-assets.md)
+
+*Allocation rules for bright-line disposals of land*
+
+- [Section EL 20: Allocation of deductions related to bright-line disposals of residential land](sections/el-0020-allocation-of-deductions-related-to-bright-line-disposals-of-residenti.md)
+
 #### Subpart EM: Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests
 
 > Subpart EM: inserted, on 17 July 2013, by section 49 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -2235,6 +2297,7 @@
 *Treatment of original share acquired under financial arrangement*
 
 - [Section EW 52: Share supplier under share-lending arrangement](sections/ew-0052-share-supplier-under-share-lending-arrangement.md)
+- [Section EW 52B: Excepted financial arrangements involving pre-1990 forest land emissions units](sections/ew-0052b-excepted-financial-arrangements-involving-pre-1990-forest-land-emissio.md)
 
 *One kind of avoidance*
 
@@ -4485,6 +4548,7 @@
 - [Section MB 10: Family scheme income from certain pensions and annuities](sections/mb-0010-family-scheme-income-from-certain-pensions-and-annuities.md)
 - [Section MB 11: Family scheme income from amounts derived by dependent children](sections/mb-0011-family-scheme-income-from-amounts-derived-by-dependent-children.md)
 - [Section MB 12: Family scheme income from non-residents' foreign-sourced income](sections/mb-0012-family-scheme-income-from-non-residents-foreign-sourced-income.md)
+- [Section MB 12B: Family scheme income from trusts, not being beneficiary income, and where recipient not settlor](sections/mb-0012b-family-scheme-income-from-trusts-not-being-beneficiary-income-and-wher.md)
 - [Section MB 13: Family scheme income from other payments](sections/mb-0013-family-scheme-income-from-other-payments.md)
 - [Section MB 14: Remission income of discharged bankrupt excluded](sections/mb-0014-remission-income-of-discharged-bankrupt-excluded.md)
 
@@ -4797,6 +4861,7 @@
 - [Section OB 76: Statutory producer boards attaching FDP credits](sections/ob-0076-statutory-producer-boards-attaching-fdp-credits.md) *(repealed)*
 - [Section OB 77: When and how statutory producer board makes election](sections/ob-0077-when-and-how-statutory-producer-board-makes-election.md)
 - [Section OB 78: Co-operative companies attaching imputation credits to cash distributions](sections/ob-0078-co-operative-companies-attaching-imputation-credits-to-cash-distributi.md)
+- [Section OB 78B: Co-operative companies attaching imputation credits to cash distributions to groups](sections/ob-0078b-co-operative-companies-attaching-imputation-credits-to-cash-distributi.md)
 - [Section OB 79: Co-operative companies attaching imputation credits to notional distributions](sections/ob-0079-co-operative-companies-attaching-imputation-credits-to-notional-distri.md)
 - [Section OB 80: Co-operative companies’ notional distributions that are dividends](sections/ob-0080-co-operative-companies-notional-distributions-that-are-dividends.md)
 - [Section OB 81: Co-operative companies attaching FDP credits](sections/ob-0081-co-operative-companies-attaching-fdp-credits.md) *(repealed)*
@@ -5714,7 +5779,7 @@
 - [Section RD 5: Salary or wages](sections/rd-0005-salary-or-wages.md)
 - [Section RD 6: Certain benefits and payments](sections/rd-0006-certain-benefits-and-payments.md)
 - [Section RD 7: Extra pay](sections/rd-0007-extra-pay.md)
-- [Section RD 7B: Treatment of certain benefits under employee share schemes](sections/rd-0007b-treatment-of-certain-benefits-under-employee-share-schemes.md)
+- [Section RD 7B: Treatment of employee share schemes](sections/rd-0007b-treatment-of-employee-share-schemes.md)
 - [Section RD 8: Schedular payments](sections/rd-0008-schedular-payments.md)
 - [Section RD 8B: Treatment of PAYE-related overpayments](sections/rd-0008b-treatment-of-paye-related-overpayments.md)
 

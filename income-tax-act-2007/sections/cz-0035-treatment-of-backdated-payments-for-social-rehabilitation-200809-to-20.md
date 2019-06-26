@@ -1,21 +1,7 @@
 # Section CZ 35: Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years
 
-### When this section applies
-
-- **(1)** This section applies for income years from the 2008–09 income year to the 2017–18 income year when—
-
-  - **(a)** a person is paid an amount as a personal service rehabilitation payment; and
-
-  - **(b)** the person pays an amount to another person for providing them a key aspect of social rehabilitation, referred to in the definition of *personal service rehabilitation payment*, in an income year; and
-
-  - **(c)** the payment referred to in paragraph (a) that is paid in relation to the service referred to in paragraph (b) is made in an income year that is later than the income year in which the service is provided to the person.
-
-### Treatment of payment
-
-- **(2)** If the Commissioner is satisfied that the tax obligations relating to the personal service rehabilitation payment have been met, the payment is treated as exempt income for the income year in which the person derives the payment.
-
-*Defined in this Act: amount, Commissioner, exempt income, income year, pay, personal service rehabilitation payment*
+*[repealed]*
 
 ## History
 
-- Section CZ 35: inserted (with effect on 1 April 2008), on 18 March 2019, by section 149 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CZ 35: repealed (with effect on 1 April 2008), on 26 June 2019, by section 53 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
