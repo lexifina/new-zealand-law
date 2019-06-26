@@ -30,7 +30,7 @@
 
     - **(ii)** that might reasonably be regarded as private, commercially sensitive, or otherwise confidential; or
 
-    - **(iii)** the release of which could result in loss, harm, or prejudice to a person to whom or to which it relates:
+    - **(iii)** the release of which could result in loss, harm, or prejudice to a person to whom, or an entity to which, it relates:
 
   - **(b)** does not include aggregate or statistical data that may contain information about the person or entity to the extent to which the information does not meet the requirements of paragraph (a).
 
@@ -58,3 +58,4 @@
 ## History
 
 - Section 16C: replaced, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 16C(3)﻿(a)﻿(iii): amended (with effect on 18 March 2019), on 26 June 2019, by section 88 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

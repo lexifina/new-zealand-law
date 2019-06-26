@@ -1,8 +1,8 @@
 # Section 22A: Records required under subpart EW of Income Tax Act 2007
 
-- **(1)** A taxpayer who applies section EW 18 of the Income Tax Act 2007 and who does not use a market approved by the Commissioner under section 90AC(1)﻿(c) must keep, in English, records sufficient to enable the Commissioner to verify that the market value adopted is reliable.
+- **(1)** A taxpayer who applies section EW 18 of the Income Tax Act 2007 and who does not use a market approved by the Commissioner under section 90AC(1)﻿(c) must keep, in English or te reo Maori, records sufficient to enable the Commissioner to verify that the market value adopted is reliable.
 
-- **(2)** A taxpayer who applies section EW 26(2) of the Income Tax Act 2007 must keep, in English, records sufficient to enable the Commissioner to verify that their reason for changing spreading methods was a sound commercial one.
+- **(2)** A taxpayer who applies section EW 26(2) of the Income Tax Act 2007 must keep, in English or te reo Maori, records sufficient to enable the Commissioner to verify that their reason for changing spreading methods was a sound commercial one.
 
 - **(3)** A taxpayer required to retain records must—
 
@@ -29,7 +29,9 @@
 - Section 22A: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 63(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 22A heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22A heading: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22A(1): amended, on 26 June 2019, by section 93(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22A(2): amended, on 26 June 2019, by section 93(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

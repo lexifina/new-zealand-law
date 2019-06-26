@@ -10,6 +10,8 @@
 
   - **(a)** the arrangement is materially different from the arrangement identified in the ruling; or
 
+  - **(ab)** the circumstances are materially different from the circumstances described in the ruling; or
+
   - **(b)** there was a material omission or misrepresentation in, or in connection with, the application for the ruling; or
 
   - **(c)** the private ruling states an assumption that the Commissioner made about a future event or other matter, and the assumption subsequently proves to be materially incorrect; or
@@ -25,6 +27,7 @@
 - Section 91EB(1)﻿(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 84(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EB(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91EB(2): amended, on 7 September 2010, by section 156(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EB(2)﻿(ab): inserted (with effect on 18 March 2019), on 26 June 2019, by section 101 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 91EB(2)﻿(c): replaced, on 2 June 2016, by section 143 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91EB(2)﻿(d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 84(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EB(3): inserted, on 18 March 2019, by section 59 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

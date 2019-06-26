@@ -22,7 +22,7 @@
 
 ### Relationship with Search and Surveillance Act 2012
 
-- **(5)** For the purposes of this section, and in section 17(3), the provisions of subparts 1, 3, 4, 7, 9, and 10 of Part 4 of that Act, other than sections 102, 103(3)﻿(b)﻿(ii), 103(4)﻿(g), 103(7), 115(1)﻿(b), 118, 119, and 130(4) apply.
+- **(5)** For the purposes of this section, and of sections 17 and 17C(1)﻿(d), (3), (5), and (6), the provisions of subparts 1, 3, 4, 7, 9, and 10 of Part 4 of that Act, other than sections 102, 103(3)﻿(b)﻿(ii), 103(4)﻿(g), 103(7), 115(1)﻿(b), 118, 119, and 130(4) apply.
 
 ### Definition for this section
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 17D: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17D(5): amended (with effect on 18 March 2019), on 26 June 2019, by section 90 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

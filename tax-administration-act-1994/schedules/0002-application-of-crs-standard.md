@@ -2,7 +2,9 @@
 
 *Made under s 185O*
 
-### Items modifying CRS standard
+### 1: Items modifying CRS standard
+
+> Schedule 2 Part 1 heading: inserted (with effect on 1 July 2017), on 26 June 2019, by section 105(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 - **(1)** The terms *reporting period*, *calendar year or other appropriate reporting period*, *calendar year*, and *year* mean a 12-month period ending with 31 March, unless the context requires a different interpretation.
 
@@ -55,6 +57,14 @@
 - **(24)** In Section VIII, subparagraph D(5), the term *Participating Jurisdiction* includes New Zealand in addition to jurisdictions determined by the Commissioner to be participating jurisdictions.
 
 - **(25)** In Section VIII, subparagraph E(4), the definition of the term *Related Entity* is the replacement definition given in paragraph 82 of the Commentary on Section VIII.
+
+### 2: Items modifying and clarifying Commentary on the CRS standard
+
+> Schedule 2 Part 2: inserted (with effect on 1 July 2017), on 26 June 2019, by section 105(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+- **(1)** In the application of the *Commentary on the CRS standard* (the *Commentary*) to the interpretation of the definitions of Investment Entity and Custodial Institution in the CRS, a reference in a definition to the Entity’s gross income attributable to [certain activities of the Entity] is treated as being a reference to the total gross income arising for the Entity and other entities that is attributable to the Entity’s performance of the activities.
+
+> Schedule 2 Part 2 item 1: inserted (with effect on 1 July 2017), on 26 June 2019, by section 105(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 ## History
 

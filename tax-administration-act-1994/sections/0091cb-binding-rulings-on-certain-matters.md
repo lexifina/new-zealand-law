@@ -17,20 +17,23 @@
 
 - **(2)** The Commissioner may make a binding ruling on whether an item of property is—
 
-  - **(a)** trading stock as that term is defined in section YA 1 of that Act:
+  - **(a)** trading stock as that term is defined in section YA 1 of the Income Tax Act 2007:
 
   - **(b)** revenue account property as that term is defined in section YA 1 of that Act.
 
 - **(3)** The Commissioner may make a binding ruling as to whether—
 
-  - **(a)** an amount that a person derives from disposing of personal property is income of the person under section CB 4 of that Act:
+  - **(a)** an amount that a person derives from disposing of personal property is income of the person under section CB 4 of the Income Tax Act 2007:
 
   - **(b)** an amount that a person derives from disposing of land is income of the person under section CB 6 or CB 7 of that Act:
 
-  - **(c)** despite paragraph (b) of the definition of **proscribed question**, the test of principal purpose of making taxable supplies in sections 5(13A), 10(3A), 20A(4), and 21HB(1) of the Goods and Services Tax Act 1985 is met.
+  - **(c)**
 
 - **(4)** Despite sections 91E to 91EJ, and 91F to 91FK, a binding ruling made under this section does not require a reference to an arrangement in order for the application of the ruling to be effective.
 
 ## History
 
 - Section 91CB: inserted, on 18 March 2019, by section 55 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91CB(2)﻿(a): amended (with effect on 18 March 2019), on 26 June 2019, by section 100(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 91CB(3)﻿(a): amended (with effect on 18 March 2019), on 26 June 2019, by section 100(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 91CB(3)﻿(c): repealed (with effect on 18 March 2019), on 26 June 2019, by section 100(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

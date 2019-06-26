@@ -20,9 +20,9 @@
 
 - **(4)** For the purposes of the delivery of employment income information, a requirement to deliver the information twice-monthly means that, in determining the date on which the information may be delivered, a payment or benefit is treated as being paid or received on a day in or, at the latest, by the last day of—
 
-  - **(a)** the first payment period in a month when the relevant day falls between the 1st and 15th days of the month; or
+  - **(a)** the first payment period in a month when the relevant day falls in the period that starts on the 1st day of the month and ends on the 15th day of the month; or
 
-  - **(b)** the second payment period in a month when the relevant day falls between the 16th and last day of the month.
+  - **(b)** the second payment period in a month when the relevant day falls in the period that starts on the 16th day of the month and ends on the last day of the month.
 
 ## History
 
@@ -32,3 +32,5 @@
 - Section 23C(2) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23C(3) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23C(4) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 23C(4)﻿(a): amended (with effect on 1 April 2019), on 26 June 2019, by section 95(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 23C(4)﻿(b): amended (with effect on 1 April 2019), on 26 June 2019, by section 95(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

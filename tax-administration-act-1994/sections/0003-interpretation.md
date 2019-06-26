@@ -444,6 +444,8 @@
 
   **instalment date**, in sections 120KB to 120KE, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
+  **integrity of the tax system** is defined in section 6(2)
+
   **interest concession provisional taxpayer** is defined in section 120KBB(4) for the purposes of Part 7
 
   **interest instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
@@ -563,6 +565,8 @@
   - **(a)** means to give notice; and
 
   - **(b)** for a mode of communication, has the meaning set out in section 14C or 14D, as appropriate
+
+  **obvious error** is defined in section 6G for the purposes of Part 2, subpart 2B
 
   **officer**, for the purposes of sections 89C, 141F, 141G, 142C, and 147 and the definition of taxpayer in section 157(10), in relation to a corporate body, includes—
 
@@ -1340,6 +1344,7 @@
 - Section 3(1) *instalment portion*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(30) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *instrument*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8 and 8A of the Tax Administration Act 1994), by section 3(31) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *instrument*, *instrument of conveyance*, and *instrument of nomination of shares*: repealed, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 3(1) *integrity of the tax system*: inserted, on 26 June 2019, by section 82(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 3(1) *interest concession provisional taxpayer*: inserted, on 1 April 2017, by section 101(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *interest instalment date*: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *interest instalment date*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1378,6 +1383,7 @@
 - Section 3(1) *notice of proposed adjustment*: amended, on 26 November 1998 (applying on and after 1 April 1999), by section 25(1) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 3(1) *notice of proposed adjustment* paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 189(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *notify*: inserted, on 2 June 2016, by section 76(8) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) *obvious error*: inserted, on 26 June 2019, by section 82(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 3(1) *officer*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(37) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *offshore payment*: amended, on 18 March 2019, by section 5(37) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *offshore person*: inserted, on 1 October 2015, by section 4(3) of the Tax Administration Amendment Act 2015 (2015 No 83).

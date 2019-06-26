@@ -26,9 +26,9 @@
 
   - **(b)** 1 of the following, as applicable:
 
-    - **(i)** for an amount paid or benefit provided between the 1st and 15th days of a month, the 15th of the month; and
+    - **(i)** for an amount paid or benefit provided in the period that starts on the 1st day of a month and ends on the 15th day of the month, the 15th of the month; and
 
-    - **(ii)** for an amount paid or benefit provided between the 16th and last day of the month, the last day of the month.
+    - **(ii)** for an amount paid or benefit provided in the period that starts on the 16th day of the month and ends on the last day of the month, the last day of the month.
 
 ### Delivery for twice-monthly option
 
@@ -65,6 +65,8 @@
 - Section 23F(1) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23F(2) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23F(3) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 23F(3)﻿(b)﻿(i): amended (with effect on 1 April 2019), on 26 June 2019, by section 96(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 23F(3)﻿(b)﻿(ii): amended (with effect on 1 April 2019), on 26 June 2019, by section 96(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 23F(4) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23F(5) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23F(6) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -16,10 +16,41 @@
 
 ### Part 2: Commissioner and department
 
+
+#### Subpart 2A: Commissioner and department
+
+> Subpart 2A heading: inserted, on 26 June 2019, by section 83 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
 - [Section 5: Inland Revenue Department](sections/0005-inland-revenue-department.md)
-- [Section 6: Responsibility on Ministers and officials to protect integrity of tax system](sections/0006-responsibility-on-ministers-and-officials-to-protect-integrity-of-tax.md)
-- [Section 6A: Commissioner of Inland Revenue](sections/0006a-commissioner-of-inland-revenue.md)
+- [Section 5B: Commissioner of Inland Revenue](sections/0005b-commissioner-of-inland-revenue.md)
+
+#### Subpart 2B: Care and management of tax system
+
+> Subpart 2B heading: inserted, on 26 June 2019, by section 85 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+> Heading: inserted, on 26 June 2019, by section 85 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+> Heading: inserted, on 26 June 2019, by section 85 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+
+*Responsibilities and duties*
+
+- [Section 6: Responsibility of Ministers and officials to protect integrity of tax system](sections/0006-responsibility-of-ministers-and-officials-to-protect-integrity-of-tax.md)
+- [Section 6A: Commissioner’s duty of care and management](sections/0006a-commissioners-duty-of-care-and-management.md)
 - [Section 6B: Directions to Commissioner](sections/0006b-directions-to-commissioner.md)
+
+*Remedial powers*
+
+- [Section 6C: Powers to modify provisions of Inland Revenue Acts](sections/0006c-powers-to-modify-provisions-of-inland-revenue-acts.md)
+- [Section 6D: Modifications made by Order in Council](sections/0006d-modifications-made-by-order-in-council.md)
+- [Section 6E: Exemptions granted by Commissioner](sections/0006e-exemptions-granted-by-commissioner.md)
+- [Section 6F: Consultation on proposed modifications and exemptions](sections/0006f-consultation-on-proposed-modifications-and-exemptions.md)
+- [Section 6G: Meaning of obvious error](sections/0006g-meaning-of-obvious-error.md)
+
+#### Subpart 2C: Functions and powers of Commissioner
+
+> Subpart 2C heading: inserted, on 26 June 2019, by section 86 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
 - [Section 7: Delegation of powers by Commissioner](sections/0007-delegation-of-powers-by-commissioner.md)
 - [Section 7A: Authorisation to take securities](sections/0007a-authorisation-to-take-securities.md)
 - [Section 8: Deputy Commissioners of Inland Revenue](sections/0008-deputy-commissioners-of-inland-revenue.md) *(repealed)*
@@ -30,6 +61,11 @@
 - [Section 13: Proof of signature of Commissioner](sections/0013-proof-of-signature-of-commissioner.md)
 - [Section 13B: Use of electronic signatures for tax administration purposes](sections/0013b-use-of-electronic-signatures-for-tax-administration-purposes.md)
 - [Section 13C: Annual report](sections/0013c-annual-report.md)
+
+#### Subpart 2D: Modes of communication
+
+> Subpart 2D heading: inserted, on 26 June 2019, by section 87 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
 - [Section 14: Modes of communication: general provisions](sections/0014-modes-of-communication-general-provisions.md)
 - [Section 14B: Asking, requesting, or informing](sections/0014b-asking-requesting-or-informing.md)
 - [Section 14C: Applying or notifying](sections/0014c-applying-or-notifying.md)

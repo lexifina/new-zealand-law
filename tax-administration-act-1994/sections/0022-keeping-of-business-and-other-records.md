@@ -98,7 +98,7 @@
 
 - **(2BA)** A taxpayer required by subsection (2) to keep and retain a record must keep and retain the record—
 
-  - **(a)** in English, or in a language in which the Commissioner authorises the taxpayer under subsection (8) to keep the record or the type of record; and
+  - **(a)** in English or te reo Maori, or in a language in which the Commissioner authorises the taxpayer under subsection (8) to keep the record or the type of record; and
 
   - **(b)** at a place in New Zealand, or at a place outside New Zealand where—
 
@@ -160,7 +160,7 @@
 
   - **(a)** a taxpayer to keep and retain a record or type of record—
 
-    - **(i)** in a language other than English:
+    - **(i)** in a language other than English or te reo Maori:
 
     - **(ii)** at a place outside New Zealand:
 
@@ -250,6 +250,7 @@
 - Section 22(2)﻿(n): inserted, on 14 May 2016, by section 77(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2) proviso: repealed, on 2 November 2012, by section 171(1)﻿(e) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2BA): inserted, on 2 November 2012, by section 171(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(2BA)﻿(a): amended, on 26 June 2019, by section 92(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by section 211(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(3): replaced, on 1 April 2019, by section 15(2) (and see section 15(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -271,4 +272,5 @@
 - Section 22(7)﻿(e): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(8): inserted, on 2 November 2012, by section 171(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(8): amended, on 2 June 2016, by section 87 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 22(8)﻿(a)﻿(i): amended, on 26 June 2019, by section 92(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22(9): inserted, on 2 November 2012, by section 171(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
