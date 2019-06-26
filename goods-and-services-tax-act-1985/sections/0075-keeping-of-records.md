@@ -14,7 +14,7 @@
 
 - **(3BA)** A registered person required by subsection (3) to keep and retain a record must keep and retain the record—
 
-  - **(a)** in English, or in a language in which the Commissioner authorises the person under subsection (6) to keep the record or the type of record; and
+  - **(a)** in English or te reo Maori, or in a language in which the Commissioner authorises the person under subsection (6) to keep the record or the type of record; and
 
   - **(b)** at a place in New Zealand, or at a place outside New Zealand where—
 
@@ -40,7 +40,7 @@
 
 - **(3F)** Subsection (3BA) does not apply to require a non-resident supplier whose only supplies are supplies of remote services to which section 8(3)﻿(c) applies, to keep and retain records—
 
-  - **(a)** in English or in a language authorised by the Commissioner; or
+  - **(a)** in English or te reo Maori or in a language authorised by the Commissioner; or
 
   - **(b)** at a place in New Zealand or at a place outside New Zealand authorised by the Commissioner.
 
@@ -60,7 +60,7 @@
 
   - **(a)** a registered person to keep and retain a record or a type of record—
 
-    - **(i)** in a language other than English:
+    - **(i)** in a language other than English or te reo Maori:
 
     - **(ii)** at a place outside New Zealand:
 
@@ -82,12 +82,15 @@
 
   - **(d)** give public notice of an action under subsection (6)﻿(b) or this subsection, in a publication chosen by the Commissioner.
 
+- **(8)** A registered person who is required under this section to keep and maintain records that are in a language other than English must comply with the requirements of sections 24, 24BA, and 25 relating to English words that must appear on a tax invoice, or a debit note or credit note, provided by the registered person.
+
 ## History
 
 - Section 75(2)﻿(c): amended, on 1 April 1991, by section 5(9) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 75(2)﻿(c): amended, on 28 July 1988, by section 4(2) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
 - Section 75(3): replaced (with effect on 2 November 2012), on 17 July 2013, by section 144(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 75(3BA): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 75(3BA)﻿(a): amended, on 26 June 2019, by section 40(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(3B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 21(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 75(3B)﻿(c): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3C): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -96,10 +99,13 @@
 - Section 75(3E): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3E): amended (with effect on 1 April 2011), on 2 November 2012, by section 225(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 75(3F): inserted, on 1 October 2016, by section 73 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 75(3F)﻿(a): amended, on 26 June 2019, by section 40(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(4)﻿(a): amended, on 2 June 2016, by section 201(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(4)﻿(b): amended (with effect on 1 July 1994), on 14 September 1994, by section 9 of the Goods and Services Amendment Act 1994 (1994 No 77).
 - Section 75(5): added, on 1 April 1992, by section 10(2) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 75(5): amended, on 2 June 2016, by section 201(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(6): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 75(6): amended, on 2 June 2016, by section 201(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 75(6)﻿(a)﻿(i): amended, on 26 June 2019, by section 40(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(7): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 75(8): inserted, on 26 June 2019, by section 40(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

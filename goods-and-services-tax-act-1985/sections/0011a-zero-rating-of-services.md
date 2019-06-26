@@ -52,6 +52,8 @@
 
     - **(ii)** are not remote services supplied to a New Zealand resident who is not a registered person; or
 
+  - **(jbb)** the services are the arranging of underlying services that are supplied directly in connection with moveable personal property, other than choses in action, situated outside New Zealand when the services are performed; or
+
   - **(jc)** the services are a supply of services to which section 60(1C)﻿(a) applies, being a supply from an underlying supplier to an operator of a marketplace; or
 
   - **(k)** subject to subsection (2), the services are supplied to a person who is a non-resident and who is outside New Zealand at the time the services are performed, not being services which are—
@@ -179,6 +181,7 @@
 - Section 11A(1)﻿(ib): inserted, on 30 March 2017, by section 353(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(j): replaced (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(jb): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)﻿(jbb): inserted (with effect on 1 October 2016), on 26 June 2019, by section 16(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 11A(1)﻿(jc): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(k): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(k)﻿(i): replaced, on 1 April 2017, by section 353(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

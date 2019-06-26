@@ -28,7 +28,7 @@
 
     - **(ii)** the reversionary interest in the fee simple estate of any leasehold land,—
 
-    that has been used by the registered person for a period of 5 years or more before the date of the supply exclusively for the making of any supply or supplies referred to in paragraph (c) or paragraph (ca):
+    that has been used by the registered person for a period of 5 years or more before the date of the supply exclusively for the making of any supply or supplies referred to in paragraph (c), (ca), or (cb):
 
   - **(e)** the supply of any fine metal, not being a supply which, but for this paragraph, would be charged with tax at the rate of 0% pursuant to section 11.
 
@@ -68,6 +68,7 @@
 - Section 14(1)﻿(ca): inserted (with effect on 3 December 1985), on 8 August 1986, by section 12(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 14(1)﻿(cb): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 92(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 14(1)﻿(d): substituted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by section 6(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 14(1)﻿(d): amended, on 26 June 2019, by section 19 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 14(1)﻿(e): added (with effect on 3 December 1985), on 8 August 1986, by section 12(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 14(1)﻿(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 92(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 14(1B): inserted, on 3 April 2006 (applying in relation to the insertion of section 14(1B)﻿(b) for supplies of financial services that are made on or after 3 April 2006), by section 289(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

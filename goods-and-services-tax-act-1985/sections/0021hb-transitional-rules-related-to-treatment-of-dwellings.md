@@ -9,6 +9,8 @@
 
 - **(4)** A person may choose that a supply of accommodation in premises not be a taxable supply if the premises—
 
+  - **(aa)** were acquired by the person before 1 April 2011; and
+
   - **(a)** met the requirements of the definition of **dwelling** immediately before section 4(3) and (4) of the Taxation (GST and Remedial Matters) Act 2010 amended the definitions of **commercial dwelling** and **dwelling**; and
 
   - **(b)** do not meet the requirements of the definition of **dwelling** because of the amendments referred to in paragraph (a).
@@ -34,6 +36,7 @@
 - Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by section 192(2)﻿(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by section 192(2)﻿(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(4): replaced (with effect on 1 April 2011), on 24 February 2016, by section 278 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 21HB(4)﻿(aa): inserted (with effect on 1 April 2011), on 26 June 2019, by section 24 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 21HB(5): replaced (with effect on 1 April 2011), on 24 February 2016, by section 278 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 21HB(6): inserted, on 1 April 2015 (applying to supplies of accommodation in dwellings affected by the amendments that are acquired before that date), by section 192(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(7): inserted, on 1 April 2015 (applying to supplies of accommodation in dwellings affected by the amendments that are acquired before that date), by section 192(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

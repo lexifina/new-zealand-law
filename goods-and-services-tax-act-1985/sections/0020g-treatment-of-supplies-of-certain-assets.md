@@ -8,9 +8,9 @@
 
   - **(a)** **input tax for asset** is the input tax on expenditure that the person incurs in relation to the use of the asset, other than expenditure that is—
 
-    - **(i)** related solely to the income-earning use of the asset as described in section DG 7 of that Act; or
+    - **(i)** related solely to the taxable use of the asset; or
 
-    - **(ii)** related solely to the private use of the asset, as that term is defined in section DG 4 of that Act:
+    - **(ii)** related solely to the non-taxable use of the asset:
 
   - **(b)** *total income-earning days* is the total number of days in the period on which the person supplies the asset for use and derives consideration for the supply, whether at, above, or below market value as that term is defined in section DG 3(5) of that Act, including any days on which—
 
@@ -44,3 +44,5 @@
 ## History
 
 - Section 20G: inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 131 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20G(2)﻿(a)﻿(i): replaced (with effect on 1 April 2013), on 26 June 2019, by section 22 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 20G(2)﻿(a)﻿(ii): replaced (with effect on 1 April 2013), on 26 June 2019, by section 22 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

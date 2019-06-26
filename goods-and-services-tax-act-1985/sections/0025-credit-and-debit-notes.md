@@ -6,7 +6,7 @@
 
   - **(aa)** the nature of that supply of goods and services has been fundamentally varied or altered; or
 
-  - **(aab)** section 8(4) was incorrectly applied to the treatment of the supply, so that the services were treated as having been supplied in New Zealand when they should have been treated as being supplied outside New Zealand, for a supply—
+  - **(aab)** section 8(4D) was incorrectly applied to the treatment of the supply, so that the services were treated as having been supplied in New Zealand when they should have been treated as being supplied outside New Zealand, for a supply—
 
     - **(i)** made by a non-resident supplier of services to which section 8(3)﻿(c) applies; and
 
@@ -136,6 +136,7 @@
 
 - Section 25(1)﻿(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(1)﻿(aab): inserted, on 1 October 2016, by section 64(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 25(1)﻿(aab): amended (with effect on 1 October 2016), on 26 June 2019, by section 28(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 25(1)﻿(ab): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 25(1)﻿(abb): inserted, on 1 October 2016, by section 64(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 25(2)﻿(a): amended, on 21 June 2005, by section 157 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
