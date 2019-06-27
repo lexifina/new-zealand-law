@@ -2,7 +2,7 @@
 
 - **(1)** The Commissioner must, as soon as practicable after granting an exemption under this Part, take the action that is necessary to give effect to the exemption (whether by revoking any assessment or otherwise).
 
-- **(2)** The Commissioner must, as soon as practicable after being notified or otherwise becoming aware that an exemption under this Part does not apply for the whole or a part of a period for which the exemption was granted, take the action that is necessary to take that matter into account (whether by issuing or amending any assessment, amending any exemption, or otherwise).
+- **(2)** The Commissioner must, as soon as practicable after being notified or otherwise becoming aware, or deciding, that an exemption under this Part does not apply for the whole or a part of a period for which the exemption was granted, take the action that is necessary to take that matter into account (whether by issuing or amending any assessment, amending any exemption, or otherwise).
 
 - **(3)** Subsection (4) applies if 1 or more of the following applies:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 89ZB: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89ZB(2): amended, on 27 June 2019, by section 111 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

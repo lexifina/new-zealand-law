@@ -316,7 +316,7 @@
 
 - [Section 89Y: Application for exemption on grounds relating to sex offence](sections/0089y-application-for-exemption-on-grounds-relating-to-sex-offence.md)
 - [Section 89Z: Grant of exemption to victim of sex offence](sections/0089z-grant-of-exemption-to-victim-of-sex-offence.md)
-- [Section 89ZA: Exemption is void if conviction quashed or finding is reversed or set aside](sections/0089za-exemption-is-void-if-conviction-quashed-or-finding-is-reversed-or-set.md)
+- [Section 89ZA: Exemption is void in certain circumstances](sections/0089za-exemption-is-void-in-certain-circumstances.md)
 
 #### Subpart 5: Miscellaneous provisions concerning exemptions
 

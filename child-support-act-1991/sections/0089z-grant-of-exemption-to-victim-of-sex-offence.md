@@ -4,29 +4,34 @@
 
   - **(a)** the application is made in accordance with that section; and
 
-  - **(b)** the Commissioner is satisfied that the liable parent is a victim of a sex offence; and
+  - **(b)** any of the following apply:
 
-  - **(c)** the Commissioner is satisfied that either—
+    - **(i)** the Commissioner is satisfied that another person has been convicted of a sex offence:
 
-    - **(i)** another person has been convicted of that sex offence; or
+    - **(ii)** the Commissioner is satisfied that another person has been proved before the Youth Court to have committed a sex offence:
 
-    - **(ii)** another person has been proved to have committed that sex offence before the Youth Court; and
+    - **(iii)** in the opinion of the Commissioner, it is likely that another person has committed a sex offence; and
+
+  - **(c)** the Commissioner is satisfied that the liable parent is a victim of that sex offence; and
 
   - **(d)** in the opinion of the Commissioner, it is likely that the child was conceived as a result of that sex offence.
 
+- **(1A)** The Commissioner may act under subsection (1)﻿(b)﻿(iii) even if the other person has been acquitted of the sex offence.
+
 - **(2)** If the Commissioner grants an exemption under subsection (1), the period of exemption commences on the day on which the Commissioner received the application for the exemption.
 
-- **(3)** However, the period of exemption commences on the day on which the Commissioner receives a properly completed application for formula assessment under Part 1 in relation to the child if—
+- **(3)** However, the period of exemption may commence on a day determined by the Commissioner that is earlier than the day on which the Commissioner received the application for exemption if the Commissioner is satisfied that it is—
 
-  - **(a)** that application for formula assessment was made on or after the day on which the person referred to in subsection (1)﻿(c) was convicted of the sex offence or was proved to have committed the sex offence before the Youth Court; and
+  - **(a)** just and equitable as regards the child, the receiving carer, the liable parent, and any other child, carer, or parent that may be affected by the Commissioner’s decision; and
 
-  - **(b)** the liable parent made the application for the exemption under this subpart within 28 days after the date on which notice of the decision under section 17(1) was given by the Commissioner to the liable parent.
+  - **(b)** otherwise proper.
 
 - **(4)** The Commissioner may, for the purpose of determining whether a person is eligible for an exemption under this section, obtain information from the Ministry of Justice, the New Zealand Police, or both in accordance with section 85K of the Tax Administration Act 1994.
 
 ## History
 
 - Section 89Z: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 89Z(1)﻿(c)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 89Z(3): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 89Z(3)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 89Z(1)﻿(b): replaced, on 27 June 2019, by section 109(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89Z(1)﻿(c): replaced, on 27 June 2019, by section 109(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89Z(1A): inserted, on 27 June 2019, by section 109(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89Z(3): replaced, on 27 June 2019, by section 109(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

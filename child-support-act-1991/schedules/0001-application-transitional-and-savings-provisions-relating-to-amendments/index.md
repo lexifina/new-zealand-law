@@ -44,6 +44,12 @@
 - [Clause 10: Amendments to Part 8 (penalties imposed under section 134 before 1 April 2016)](0010-amendments-to-part-8-penalties-imposed-under-section-134-before-1-apri.md)
 - [Clause 11: Insertion of sections 180A and 180C (Writing off of child support debt)](0011-insertion-of-sections-180a-and-180c-writing-off-of-child-support-debt.md)
 
+### Part 3: Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019
+
+> Schedule 1 Part 3: inserted, on 27 June 2019, by section 113 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+- [Clause 12: Exemption for victim of sex offence may take effect on or after 26 September 2006](0012-exemption-for-victim-of-sex-offence-may-take-effect-on-or-after-26-sep.md)
+
 ## History
 
 - Schedule 1: inserted, on 17 April 2013, by section 32 of the Child Support Amendment Act 2013 (2013 No 12).
