@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Dog Control (Schedule 5) Order 2019
+
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
 Part 1
 

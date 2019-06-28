@@ -2,15 +2,27 @@
 
 *Made under ss 2, 78D*
 
+Assistance Dogs New Zealand
+
 Hearing Dogs for Deaf People New Zealand
+
+K9 Medical Detection New Zealand
 
 Mobility Assistance Dogs Trust
 
 New Zealand Epilepsy Assist Dogs Trust
 
+Perfect Partners Assistance Dogs Trust
+
 Royal New Zealand Foundation of the Blind Incorporated
 
-Top Dog Companion Trust
+> Schedule 5 *Assistance Dogs New Zealand*: inserted, on 28 June 2019, by clause 3(2) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
+
+> Schedule 5 *K9 Medical Detection New Zealand*: inserted, on 28 June 2019, by clause 3(2) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
+
+> Schedule 5 *Perfect Partners Assistance Dogs Trust*: inserted, on 28 June 2019, by clause 3(2) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
+
+> Schedule 5 *Top Dog Companion Trust*: repealed, on 28 June 2019, by clause 3(1) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
 
 ## History
 
