@@ -32,7 +32,7 @@ The following section is inserted after section 79:
 
   - **(a)** make an interim order relating to contact under section 28B:
 
-  - **(b)** impose any condition under section 27 relating to the matter set out in subsection (2)(a) of that section:
+  - **(b)** impose any condition under section 27 relating to the matter set out in subsection (2)﻿(a) of that section:
 
   - **(c)** give any directions that the Judge considers necessary.
 

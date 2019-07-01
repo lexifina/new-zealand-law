@@ -8,7 +8,7 @@ Section 36 is amended by repealing subsections (2) and (3) and substituting the 
 
   - **(b)** that person may, within those 10 days, notify the Court that he or she objects to the direction.
 
-- **(3)** Where the respondent or associated respondent notifies the Court, in accordance with subsection (2)(b), that he or she objects to the direction,—
+- **(3)** Where the respondent or associated respondent notifies the Court, in accordance with subsection (2)﻿(b), that he or she objects to the direction,—
 
   - **(a)** the Registrar must, if the respondent or associated respondent wishes to be heard, assign a hearing date, which must be—
 
