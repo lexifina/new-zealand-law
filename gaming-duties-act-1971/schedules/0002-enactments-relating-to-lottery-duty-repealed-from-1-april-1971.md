@@ -1,6 +1,6 @@
 # Schedule 2: Enactments relating to lottery duty repealed (from 1 April 1971)
 
-*Made under s17(1)*
+*Made under s 17(1)*
 
 ### Gaming Amendment Act 1962 (1962 No 114)
 

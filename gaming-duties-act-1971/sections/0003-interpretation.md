@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Board** means the New Zealand Racing Board established by section 7 of the Racing Act 2003
+**Agency** has the same meaning as in section 5(1) of the Racing Act 2003
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in the Tax Administration Act 1994
 
@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **sports betting** has the same meaning as in section 5 of the Racing Act 2003
 
-**totalisator racing betting** has the same meaning as in section 5 of the Racing Act 2003; but does not include equalisator betting within the meaning of section 51 of that Act
+**totalisator racing betting** has the same meaning as in section 5 of the Racing Act 2003; but does not include equalisator betting within the meaning of section 51 of that Act
 
 **winning dividend**—
 
@@ -33,12 +33,13 @@ Terms defined in sections 12B and 12M have the meanings so defined.
 ## History
 
 - Section 3: amended, on 20 December 1991, by section 2 of the Gaming Duties Amendment Act 1991 (1991 No 148).
+- Section 3 *Agency*: inserted, on 1 July 2019, by section 27(1) of the Racing Reform Act 2019 (2019 No 32).
 - Section 3 *betting profits*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 3 *Board*: inserted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+- Section 3 *Board*: repealed, on 1 July 2019, by section 27(1) of the Racing Reform Act 2019 (2019 No 32).
 - Section 3 *Commissioner*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 3 *fixed-odds race betting losses*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3 *fixed-odds race betting profits*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 3 *fixed-odds racing betting*: inserted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+- Section 3 *fixed-odds racing betting*: inserted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3 *fixed-odds sports betting losses*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3 *fixed-odds sports betting profits*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3 *gross investments*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
@@ -50,7 +51,7 @@ Terms defined in sections 12B and 12M have the meanings so defined.
 - Section 3 *race*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3 *race meeting*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3 *racing club*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 3 *restricted totalisator club*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+- Section 3 *restricted totalisator club*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3 *special investments*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3 *sporting event*: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3 *sports betting*: inserted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).

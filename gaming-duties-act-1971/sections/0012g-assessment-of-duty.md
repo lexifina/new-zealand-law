@@ -16,7 +16,7 @@
 
 - **(3)** The Commissioner shall cause written notice to be given to the person of any assessment or amended assessment made under this section, but the omission to give any notice under this subsection shall not invalidate the assessment or in any manner affect its operation.
 
-- **(4)** Where a person has delivered a statement pursuant to section 12D in respect of any return period, and has paid or been assessed for gaming machine duty in respect of that return period, it shall not be lawful for the Commissioner—
+- **(4)** Where a person has delivered a statement pursuant to section 12D in respect of any return period, and has paid or been assessed for gaming machine duty in respect of that return period, it shall not be lawful for the Commissioner—
 
   - **(a)** where an assessment has not been made in respect of the return period, to make an assessment; or
 

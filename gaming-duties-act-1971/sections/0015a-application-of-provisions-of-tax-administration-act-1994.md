@@ -2,7 +2,7 @@
 
 Where a provision of this Act (a **relevant provision**)—
 
-- **(a)** refers to a provision of the Tax Administration Act 1994 that is repealed by the Tax Administration Amendment Act (No 2) 1996; and
+- **(a)** refers to a provision of the Tax Administration Act 1994 that is repealed by the Tax Administration Amendment Act (No 2) 1996; and
 
 - **(b)** incorporates the repealed provision for any purpose to give effect to the relevant provision,—
 

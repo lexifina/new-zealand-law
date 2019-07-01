@@ -36,7 +36,7 @@ where—
 
 **prizes paid** means any amount in money or money's worth, whether in the form of cash or tokens or credits won, or by payment of money or money's worth by any other means, paid or returned as winnings by any gaming machine to persons playing dutiable games
 
-**return period** means any period of 1 calendar month in respect of which a statement of gaming machine profits and gaming duty payable is required to be delivered under section 12D(1); and includes any period in respect of which a statement is required to be delivered under section 12D(2).
+**return period** means any period of 1 calendar month in respect of which a statement of gaming machine profits and gaming duty payable is required to be delivered under section 12D(1); and includes any period in respect of which a statement is required to be delivered under section 12D(2).
 
 ## History
 

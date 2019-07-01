@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Racing Reform Act 2019 (2019 No 32):
+Part 2 subpart 1
+
 Taxation (Transformation:
 First Phase Simplification and Other Measures) Act 2016 (2016 No 27): section 226
 
