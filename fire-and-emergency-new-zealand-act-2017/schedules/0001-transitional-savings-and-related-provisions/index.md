@@ -74,6 +74,8 @@
 - [Clause 23: Levy for transitional period](0023-levy-for-transitional-period.md)
 - [Clause 24: Interpretation in this subpart](0024-interpretation-in-this-subpart.md)
 - [Clause 25: Levy for transitional period payable in respect of property insured against fire](0025-levy-for-transitional-period-payable-in-respect-of-property-insured-ag.md)
+- [Clause 25A: Art and items in collections exempt from levy](0025a-art-and-items-in-collections-exempt-from-levy.md)
+- [Clause 25B: New Zealand Defence Force property exempt from levy](0025b-new-zealand-defence-force-property-exempt-from-levy.md)
 - [Clause 26: Certain provisions of Fire Service Act 1975, and Fire Service Regulations 2003, continue to apply for transitional period](0026-certain-provisions-of-fire-service-act-1975-and-fire-service-regulatio.md)
 - [Clause 27: Regulations relating to levy for transitional period](0027-regulations-relating-to-levy-for-transitional-period.md)
 - [Clause 28: Amounts for which residential buildings and personal property are insured](0028-amounts-for-which-residential-buildings-and-personal-property-are-insu.md)
