@@ -96,49 +96,47 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
 > Schedule 1 clause 3(2): amended (with effect on 1 July 2012), on 2 November 2012, by section 238(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
-## 4: Lock-in of funds to KiwiSaver end payment date
+## 4: Withdrawal age
 
-- **(1)** Subject to other permitted withdrawals, a member may not make a withdrawal from the KiwiSaver scheme until the KiwiSaver end payment date or a date after that date.
+- **(1)** Subject to other permitted withdrawals, a member is not permitted to withdraw amounts from their KiwiSaver scheme before the date on which the member reaches the New Zealand superannuation qualification age.
 
-- **(2)** For the purposes of subclause (1), the KiwiSaver end payment date is the later of—
+- **(2)** Subject to subclauses (4) to (6), a member is permitted to withdraw amounts, not totalling more than the member’s accumulation, from their KiwiSaver scheme on and after the date on which the member reaches the New Zealand superannuation qualification age.
 
-  - **(a)** the date on which the member reaches the New Zealand superannuation qualification age; or
-
-  - **(b)** the 5 year qualification date.
-
-  - **(c)**
-
-- **(3)** A member is entitled to withdraw an amount not more than the member’s accumulation on the later date referred to in subclause (2).
-
-- **(4)** Nothing in this clause requires a member to withdraw from the KiwiSaver scheme on the date specified in subclause (2).
-
-- **(5)** A person ceases, at the option of the provider of the KiwiSaver scheme, to be a member of the KiwiSaver scheme if—
+- **(3)** A person ceases, at the option of the provider of the KiwiSaver scheme, to be a member of the KiwiSaver scheme if—
 
   - **(a)** the balance in all of the member’s accounts reaches zero; and
 
   - **(b)** the provider gives notice to the member that the person’s membership is terminated.
 
-- **(6)** For the purposes of these rules, **5 year qualification date** means the earliest of—
+- **(4)** Despite subclause (2) and subject to other permitted withdrawals (other than under subclause (2)), a person is not permitted to make a withdrawal from their KiwiSaver scheme before the grandparented end payment date, if the person is a grandparented member.
+
+- **(5)** On and after the date on which a grandparented member reaches the grandparented end payment date, the member is permitted to withdraw amounts from their KiwiSaver scheme, not totalling more than the member’s accumulation.
+
+- **(6)** For the purposes of these rules,—
+
+  **5-year grandparenting date** means the earliest of—
 
   - **(a)** the date that is 5 years after the day on which the member first became a member of a KiwiSaver scheme; or
 
   - **(b)** the date that is 5 years after the day, under section 85, on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member; or
 
-  - **(c)** the date that is 5 years after the day on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund.
+  - **(c)** the date that is 5 years after the day on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund
 
-> Schedule 1 clause 4(2)﻿(b): replaced (with effect on 1 July 2012), on 2 November 2012, by section 238(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+  **grandparented end payment date** means the later of—
 
-> Schedule 1 clause 4(2)﻿(c): repealed, on 14 September 2013, by section 105(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+  - **(a)** the date on which the member reaches the New Zealand superannuation qualification age:
 
-> Schedule 1 clause 4(3): amended, on 19 December 2007, by section 102(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+  - **(b)** the 5-year grandparenting date
 
-> Schedule 1 clause 4(6): inserted (with effect on 1 July 2012), on 2 November 2012, by section 238(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+  **grandparented member** means a member for whom 1 of the following dates is before 1 July 2019:
 
-> Schedule 1 clause 4(6): amended, on 14 September 2013, by section 105(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+  - **(a)** the date on which the member first became a member of a KiwiSaver scheme:
 
-> Schedule 1 clause 4(6)﻿(b): amended, on 14 September 2013, by section 105(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+  - **(b)** the date, under section 85, on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member:
 
-> Schedule 1 clause 4(6)﻿(c): inserted, on 14 September 2013, by section 105(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+  - **(c)** the date on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund.
+
+> Schedule 1 clause 4: replaced, on 1 July 2019, by section 320(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ## 4A: No external financial advantages from funds
 

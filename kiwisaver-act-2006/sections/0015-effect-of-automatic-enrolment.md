@@ -14,9 +14,9 @@
 
   - **(a)** an opt-out notice taking effect; or
 
-  - **(b)** the KiwiSaver end payment date referred to in clause 4 of the KiwiSaver scheme rules (which relates to lock-in of funds); or
+  - **(b)** the date the employee may withdraw an amount from the scheme under clause 4 of the KiwiSaver scheme rules (which relates to lock-in of funds); or
 
-  - **(c)** the provider terminating the employee’s membership of a KiwiSaver scheme under clause 4(5) of the KiwiSaver scheme rules (which relates to zero account balances); or
+  - **(c)** the provider terminating the employee’s membership of a KiwiSaver scheme under clause 4(3) of the KiwiSaver scheme rules (which relates to zero account balances); or
 
   - **(d)** the date of withdrawal or transfer to a foreign scheme in the case of permanent emigration under clause 14 of the KiwiSaver scheme rules.
 
@@ -25,3 +25,8 @@
   - **(a)** the dates referred to in subsection (2); or
 
   - **(b)** the date on which section 62 otherwise applies to that payment of salary or wages.
+
+## History
+
+- Section 15(2)﻿(b): amended, on 1 July 2019, by section 309(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 15(2)﻿(c): amended, on 1 July 2019, by section 309(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
