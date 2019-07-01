@@ -27,6 +27,8 @@ Privacy (Information Sharing Agreement between New Zealand Gang Intelligence Cen
 
 Children’s Amendment Act 2018 (2018 No 58): section 10(1)
 
+Family Violence Act 2018 (2018 No 46): section 259(1)
+
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12(1)
 
 Social Security Act 2018 (2018 No 32): section 459
