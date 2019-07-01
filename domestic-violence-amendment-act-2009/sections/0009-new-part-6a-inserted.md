@@ -130,9 +130,9 @@ On the issue of an order, and for the period that the order is in force,—
 
   - **(b)** may be arrested without warrant.
 
-- **(3)** To avoid doubt, subsection (2) applies in respect of a person detained under subsection (1)(a) regardless of whether an order is issued.
+- **(3)** To avoid doubt, subsection (2) applies in respect of a person detained under subsection (1)﻿(a) regardless of whether an order is issued.
 
-- **(4)** The maximum penalty for an offence against subsection (2)(a) is a fine not exceeding $500.
+- **(4)** The maximum penalty for an offence against subsection (2)﻿(a) is a fine not exceeding $500.
 
 - **(5)** In this section, *detain* includes move the person to a Police station.
 
@@ -144,7 +144,7 @@ On the issue of an order, and for the period that the order is in force,—
 
   - **(b)** the consequences that may follow if the person against whom the order is issued contravenes the order.
 
-- **(2)** A constable who issues an order must also, either before or after issue and service of the order, explain to the person for whose safety the order is issued the matters set out in subsection (1)(a) and (b).
+- **(2)** A constable who issues an order must also, either before or after issue and service of the order, explain to the person for whose safety the order is issued the matters set out in subsection (1)﻿(a) and (b).
 
 ## 124K: Duration of Police safety order
 
@@ -166,23 +166,23 @@ On the issue of an order, and for the period that the order is in force,—
 
   - **(a)** using such force as is reasonably necessary; or
 
-  - **(b)** executing a warrant to arrest issued in respect of that person under section 124O(1)(a).
+  - **(b)** executing a warrant to arrest issued in respect of that person under section 124O(1)﻿(a).
 
 - **(3)** Where a person has been taken into custody under subsection (2), the constable may apply to a District Court, by making a complaint in the prescribed form, for a direction or an order under section 124N.
 
-- **(4)** A person who is taken into custody under subsection (2)(a) must be brought before a District Court within 24 hours.
+- **(4)** A person who is taken into custody under subsection (2)﻿(a) must be brought before a District Court within 24 hours.
 
 ## 124M: Issue of summons where person cannot be brought before District Court within 24 hours
 
-- **(1)** If a person who is taken into custody under section 124L(2)(a) is not brought before a District Court within 24 hours, that person must, at or before the expiry of that period,—
+- **(1)** If a person who is taken into custody under section 124L(2)﻿(a) is not brought before a District Court within 24 hours, that person must, at or before the expiry of that period,—
 
   - **(a)** be released; and
 
   - **(b)** be served by a constable with a summons requiring him or her to appear before a District Court at the place and time specified in the summons.
 
-- **(2)** A summons served under subsection (1)(b) must be in the prescribed form.
+- **(2)** A summons served under subsection (1)﻿(b) must be in the prescribed form.
 
-- **(3)** If a person who has been served with a summons under subsection (1)(b) does not attend personally at the place and time specified in the summons, the District Court may issue a warrant, in the prescribed form, to—
+- **(3)** If a person who has been served with a summons under subsection (1)﻿(b) does not attend personally at the place and time specified in the summons, the District Court may issue a warrant, in the prescribed form, to—
 
   - **(a)** arrest him or her; and
 
@@ -206,13 +206,13 @@ On the issue of an order, and for the period that the order is in force,—
 
   - **(c)** if it considers it appropriate in the circumstances to do so,—
 
-    - **(i)** adjourn the proceedings to a specified time and place to enable a District Court Judge to consider whether a temporary protection order should be issued under subsection (2)(b); and
+    - **(i)** adjourn the proceedings to a specified time and place to enable a District Court Judge to consider whether a temporary protection order should be issued under subsection (2)﻿(b); and
 
     - **(ii)** make a direction of the kind specified in paragraph (a) or (b), as the case may require.
 
 - **(2)** If a District Court presided over by a District Court Judge is satisfied that a person has refused or failed to comply with a Police safety order, the Judge may—
 
-  - **(a)** make a direction of the kind specified in subsection (1)(a) or (b); or
+  - **(a)** make a direction of the kind specified in subsection (1)﻿(a) or (b); or
 
   - **(b)** issue, without application from any person, a temporary protection order under section 14 as if—
 
@@ -220,17 +220,17 @@ On the issue of an order, and for the period that the order is in force,—
 
     - **(ii)** every reference in that section to the applicant were a reference to the person named in the Police safety order for whose safety the order was issued (*person S*).
 
-- **(3)** A District Court Judge may issue a temporary protection order under subsection (2)(b) in the absence of person R, person S, or both.
+- **(3)** A District Court Judge may issue a temporary protection order under subsection (2)﻿(b) in the absence of person R, person S, or both.
 
-- **(4)** Subsection (2)(b) is subject to subsection (5).
+- **(4)** Subsection (2)﻿(b) is subject to subsection (5).
 
-- **(5)** A District Court Judge may only issue an order of the kind referred to in subsection (2)(b) if person S—
+- **(5)** A District Court Judge may only issue an order of the kind referred to in subsection (2)﻿(b) if person S—
 
   - **(a)** does not object; and
 
   - **(b)** has not made an application for a protection order against person R that is currently pending determination by a Court.
 
-- **(6)** Where the Court makes a direction of the kind specified in subsection (1)(a) or (b), the Court may direct that the person against whom the order is to be issued be detained in the custody of the Court for a period, not exceeding 2 hours, that may be necessary to enable the order to be issued and served on that person.
+- **(6)** Where the Court makes a direction of the kind specified in subsection (1)﻿(a) or (b), the Court may direct that the person against whom the order is to be issued be detained in the custody of the Court for a period, not exceeding 2 hours, that may be necessary to enable the order to be issued and served on that person.
 
 ## 124O: Issue of warrant to arrest person who contravenes Police safety order or fails to attend adjourned proceedings
 
@@ -238,7 +238,7 @@ On the issue of an order, and for the period that the order is in force,—
 
   - **(a)** a person against whom a Police safety order is issued refuses or fails to comply with the order, or any condition of the order; or
 
-  - **(b)** a person who the District Court is satisfied has refused or failed to comply with a Police safety order does not attend personally at the time and place to which proceedings have been adjourned under section 124N(1)(c)(i).
+  - **(b)** a person who the District Court is satisfied has refused or failed to comply with a Police safety order does not attend personally at the time and place to which proceedings have been adjourned under section 124N(1)﻿(c)﻿(i).
 
 - **(2)** The District Court may issue a warrant in the prescribed form.
 
@@ -266,7 +266,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 ## 124P: Protection order to be issued and served
 
-- **(1)** Where a District Court makes a temporary protection order under section 124N(2)(b), the Registrar of that Court must—
+- **(1)** Where a District Court makes a temporary protection order under section 124N(2)﻿(b), the Registrar of that Court must—
 
   - **(a)** immediately issue the order; and
 

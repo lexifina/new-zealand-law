@@ -14,7 +14,7 @@
 
 - **(3)** Every person who is convicted on indictment of an offence against this section is liable to imprisonment for a term not exceeding 2 years.
 
-- **(4)** To avoid doubt, a failure to comply with a direction made under section 32(1) or (2) to attend a specified programme is not a breach of a protection order under subsection (1)(b).
+- **(4)** To avoid doubt, a failure to comply with a direction made under section 32(1) or (2) to attend a specified programme is not a breach of a protection order under subsection (1)﻿(b).
 
 ## 49A: Offence to fail to comply with direction
 
