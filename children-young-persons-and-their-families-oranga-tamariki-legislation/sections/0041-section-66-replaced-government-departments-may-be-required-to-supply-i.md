@@ -154,7 +154,7 @@ An authorised child welfare and protection agency or an authorised independent p
 
 ## 66K: Consultation to be undertaken when information is requested or proposed to be disclosed under section 66C or 66H
 
-If an authorised child welfare and protection agency or an authorised independent person proposes to disclose information under section 66C or 66H, the agency or person must, if it is practicable and appropriate to do so,—
+If a child welfare and protection agency or an independent person proposes to disclose information under section 66C, or an authorised child welfare and protection agency or an authorised independent person proposes to disclose information under section 66H, the agency or person must, if it is practicable and appropriate to do so,—
 
 - **(a)** inform the child or young person concerned, or their representative, about the proposed disclosure, including the purposes and likely recipients of any disclosure; and
 
@@ -265,3 +265,7 @@ The Code is a legislative instrument and a disallowable instrument for the purpo
 - **(4)** However, if there is any other inconsistency between sections 66 to 66P of this Act and any provisions of the Privacy Act 1993, sections 66 to 66P prevail.
 
 - **(5)** Despite section 344(2) of the Education Act 1989, the chief executive of the Ministry of Education may use national student numbers to gather information for any of the purposes set out in section 66A(1), and the information so gathered may be used for any of those purposes.
+
+## History
+
+- Section 41: amended, on 1 July 2019, by section 29 of the Oranga Tamariki Legislation Act 2019 (2019 No 30).

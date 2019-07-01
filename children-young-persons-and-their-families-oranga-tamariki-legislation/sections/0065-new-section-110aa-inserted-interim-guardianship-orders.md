@@ -20,12 +20,17 @@ After section 110, insert:
 
   - **(d)** dismiss the application.
 
-- **(5)** Even if there are no other proceedings under this Part in relation to a child or young person, the court may, on application by a person entitled to make an application under section 68 (the **applicant**) or a lawyer representing the child or young person, or on its own motion, if it is satisfied that subsection (6) applies, make an interim guardianship order.
+- **(5)** Even if there are no other proceedings under this Part in relation to a child or young person, the court may, on application by a person entitled to make an application under section 68 (the **applicant**), if it is satisfied that subsection (6) applies, make an interim guardianship order.
 
 - **(6)** This subsection applies if it is in the best interests of the child or young person that an interim guardianship order be made as a matter of urgency.
 
 - **(7)** An order under subsection (5) remains in force—
 
-  - **(a)** for the period specified in the order (not exceeding 28 days) unless it is earlier cancelled by the court, on application by the applicant or a lawyer representing the child or young person or on its own motion under subsection (5); or
+  - **(a)** for the period specified in the order (not exceeding 28 days) unless it is earlier discharged by the court on application under section 125; or
 
   - **(b)** until a later date (specified by the court in the order) that the court considers allows sufficient time for a family group conference to be held and, if necessary, an application for another care or protection order to be made.
+
+## History
+
+- Section 65: amended, on 1 July 2019, by section 33(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 65: amended, on 1 July 2019, by section 33(2) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).

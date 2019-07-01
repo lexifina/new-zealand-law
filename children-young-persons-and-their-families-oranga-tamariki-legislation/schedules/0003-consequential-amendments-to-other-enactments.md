@@ -39,7 +39,7 @@ In each place in the specified provisions of the Acts listed in the following ta
 | Health Act 1956 (1956 No 65) |  | Section 22C |
 | Health and Disability Services (Safety) Act 2001 (2001 No 93) |  | Section 8 |
 | Immigration Act 2009 (2009 No 51) |  | Sections 331, 332, 375 |
-| Income Tax Act 2007 (2007 No 97) |  | Sections HC 36, MB 13, MC 10, MD 6, YA 1 |
+| Income Tax Act 2007 (2007 No 97) |  | Sections HC 36, MB 13, MC 10, MD 6, YA 1 |
 | Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 (2003 No 116) |  | Sections 5, 138 |
 | KiwiSaver Act 2006 (2006 No 40) |  | Section 4 |
 | Land Transport Act 1998 (1998 No 110) |  | Section 91A |
