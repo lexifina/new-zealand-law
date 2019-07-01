@@ -42,6 +42,14 @@
 - [Clause 16: Interpretation](0016-interpretation.md)
 - [Clause 17: Application of section 8(c) of the New Zealand Superannuation and Retirement Income Act 2001](0017-application-of-section-8-c-of-the-new-zealand-superannuation-and-retir.md)
 
+### Part 3: Provisions relating to Accident Compensation Amendment Act 2019
+
+> Schedule 1 Part 3: inserted, on 1 July 2019, by section 15 of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+- [Clause 18: Certain veterans may elect rules of former scheme: weekly income compensation](0018-certain-veterans-may-elect-rules-of-former-scheme-weekly-income-compen.md)
+- [Clause 19: Certain veterans may elect rules of former scheme: weekly compensation](0019-certain-veterans-may-elect-rules-of-former-scheme-weekly-compensation.md)
+- [Clause 20: Certain other dependants may elect rules of former scheme](0020-certain-other-dependants-may-elect-rules-of-former-scheme.md)
+
 ### Part 4: Provision relating to Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019
 
 > Schedule 1 Part 4: inserted, on 6 June 2019, by section 21 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).

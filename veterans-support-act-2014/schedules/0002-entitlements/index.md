@@ -116,12 +116,12 @@
 - [Clause 53: Survivor's grant](0053-survivor-s-grant.md)
 - [Clause 54: Weekly compensation for surviving spouse or partner](0054-weekly-compensation-for-surviving-spouse-or-partner.md)
 - [Clause 55: Surviving spouse or partner may choose to convert weekly compensation to aggregated payment or payments](0055-surviving-spouse-or-partner-may-choose-to-convert-weekly-compensation.md)
-- [Clause 56: Relationship between surviving spouse's or partner's weekly compensation and New Zealand superannuation](0056-relationship-between-surviving-spouse-s-or-partner-s-weekly-compensati.md)
-- [Clause 57: Election for purposes of clause 56](0057-election-for-purposes-of-clause-56.md)
+- [Clause 56: Relationship between surviving spouse's or partner's weekly compensation and New Zealand superannuation](0056-relationship-between-surviving-spouse-s-or-partner-s-weekly-compensati.md) *(repealed)*
+- [Clause 57: Election for purposes of clause 56](0057-election-for-purposes-of-clause-56.md) *(repealed)*
 - [Clause 58: Weekly compensation for child](0058-weekly-compensation-for-child.md)
 - [Clause 59: Weekly compensation for other dependants](0059-weekly-compensation-for-other-dependants.md)
-- [Clause 60: Relationship between other dependant's weekly compensation and New Zealand superannuation](0060-relationship-between-other-dependant-s-weekly-compensation-and-new-zea.md)
-- [Clause 61: Election for purposes of clause 60](0061-election-for-purposes-of-clause-60.md)
+- [Clause 60: Relationship between other dependant’s weekly compensation and New Zealand superannuation](0060-relationship-between-other-dependants-weekly-compensation-and-new-zeal.md)
+- [Clause 61: Election for purposes of clause 60](0061-election-for-purposes-of-clause-60.md) *(repealed)*
 - [Clause 62: Maximum payments](0062-maximum-payments.md)
 - [Clause 63: Spouse or partner status or dependency arising after date of injury or illness](0063-spouse-or-partner-status-or-dependency-arising-after-date-of-injury-or.md)
 

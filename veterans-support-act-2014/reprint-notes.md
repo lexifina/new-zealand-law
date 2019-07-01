@@ -26,6 +26,9 @@ Part 2 subpart 2
 
 Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): section 50
 
+Accident Compensation Amendment Act 2019 (2019 No 10):
+Part 2 subpart 2
+
 Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45):
 Part 2
 

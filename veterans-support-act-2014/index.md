@@ -126,7 +126,7 @@
 - [Section 62: Entitlement to weekly income compensation ceases if veteran able to work full-time](sections/0062-entitlement-to-weekly-income-compensation-ceases-if-veteran-able-to-wo.md)
 - [Section 63: Entitlement to compensation reduces if veteran able to work part-time](sections/0063-entitlement-to-compensation-reduces-if-veteran-able-to-work-part-time.md)
 - [Section 64: Extent to which veteran entitled to weekly income compensation under this subpart and under Accident Compensation Act 2001](sections/0064-extent-to-which-veteran-entitled-to-weekly-income-compensation-under-t.md)
-- [Section 65: Relationship between weekly income compensation and New Zealand superannuation or veteran's pension](sections/0065-relationship-between-weekly-income-compensation-and-new-zealand-supera.md)
+- [Section 65: Relationship between weekly income compensation and New Zealand superannuation or veteran’s pension](sections/0065-relationship-between-weekly-income-compensation-and-new-zealand-supera.md)
 
 #### Subpart 5: Spouses, partners, children, and dependants of veterans
 
@@ -207,7 +207,7 @@
 - [Section 101: Entitlement to compensation ceases or abates if veteran able to work](sections/0101-entitlement-to-compensation-ceases-or-abates-if-veteran-able-to-work.md)
 - [Section 102: Extent to which veteran entitled to weekly compensation under this subpart and under Accident Compensation Act 2001](sections/0102-extent-to-which-veteran-entitled-to-weekly-compensation-under-this-sub.md)
 - [Section 103: Weekly compensation is income for purposes of Income Tax Act 2007](sections/0103-weekly-compensation-is-income-for-purposes-of-income-tax-act-2007.md)
-- [Section 104: Relationship between weekly compensation and New Zealand superannuation or veteran's pension](sections/0104-relationship-between-weekly-compensation-and-new-zealand-superannuatio.md)
+- [Section 104: Relationship between weekly compensation and New Zealand superannuation or veteran’s pension](sections/0104-relationship-between-weekly-compensation-and-new-zealand-superannuatio.md)
 
 ### Part 5: Entitlements common to Scheme One and Scheme Two
 
