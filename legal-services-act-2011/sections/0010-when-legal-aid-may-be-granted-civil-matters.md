@@ -46,7 +46,7 @@
 
   - **(a)** any previous proceedings in the matter to which the application relates; and
 
-  - **(b)** any personal protection issues such as (without limitation) any orders relating to domestic violence, protection of personal property rights, compulsory treatment, or compulsory care; and
+  - **(b)** any personal protection issues such as (without limitation) any orders relating to family violence (as defined in section 9 of the Family Violence Act 2018), protection of personal property rights, compulsory treatment, or compulsory care; and
 
   - **(c)**
 
@@ -59,4 +59,5 @@
 - Section 10(2): replaced, on 2 September 2013, by section 6(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 10(2A): inserted, on 2 September 2013, by section 6(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 10(3A): inserted, on 2 September 2013, by section 6(2) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 10(6)﻿(b): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 10(6)﻿(c): repealed, on 2 September 2013, by section 6(3) of the Legal Services Amendment Act 2013 (2013 No 43).

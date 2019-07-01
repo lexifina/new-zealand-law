@@ -24,6 +24,8 @@ Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21): section 69
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 11
 
+Family Violence Act 2018 (2018 No 46): section 259(1)
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149

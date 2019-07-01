@@ -22,7 +22,7 @@
 
   **civil proceedings** includes—
 
-  - **(a)** proceedings under the Marriage Act 1955, the Adoption Act 1955, the Domestic Actions Act 1975, the Property (Relationships) Act 1976, the Family Proceedings Act 1980, the Domestic Violence Act 1995, the Care of Children Act 2004, the Canterbury Earthquakes Insurance Tribunal Act 2019, or subparts 5, 7, 8, and 9 of Part 1 of the Weathertight Homes Resolution Services Act 2006; and
+  - **(a)** proceedings under the Marriage Act 1955, the Adoption Act 1955, the Domestic Actions Act 1975, the Property (Relationships) Act 1976, the Family Proceedings Act 1980, the Family Violence Act 2018, the Care of Children Act 2004, the Canterbury Earthquakes Insurance Tribunal Act 2019, or subparts 5, 7, 8, and 9 of Part 1 of the Weathertight Homes Resolution Services Act 2006; and
 
   - **(b)** proceedings under the Oranga Tamariki Act 1989, other than proceedings in respect of an offence; and
 
@@ -160,7 +160,7 @@
 
   - **(f)** to enable—
 
-    - **(i)** a person to apply for a protection order under Part 2 of the Domestic Violence Act 1995, or an order relating to property under Part 3 of that Act; or
+    - **(i)** a person to apply for a protection order under Part 4 of the Family Violence Act 2018, or an order relating to property under Part 5 of that Act; or
 
     - **(ii)** a person who has applied for an order described in subparagraph (i) to appeal, or respond to an appeal, against the determination of the person's application; or
 
@@ -204,6 +204,7 @@
 
 ## History
 
+- Section 4(1) *civil proceedings* paragraph (a): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) *civil proceedings* paragraph (a): amended, on 10 June 2019, by section 69 of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 4(1) *civil proceedings* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) *civil proceedings* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -212,5 +213,6 @@
 - Section 4(1) *prescribed repayment amount*: amended, on 2 September 2013, by section 4(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application* paragraph (ca): inserted, on 12 December 2014, by section 142(2) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 4(1) *specified application* paragraph (f)﻿(i): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) *specified application* paragraph (g): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) *user charge*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).

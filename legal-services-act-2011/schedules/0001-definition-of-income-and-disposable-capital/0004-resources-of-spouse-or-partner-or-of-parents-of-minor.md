@@ -26,10 +26,14 @@
 
 - **(6)** Without limiting the ways in which persons may have a contrary interest in a matter, person A and person B have a *contrary interest* in a matter if—
 
-  - **(a)** person A applies for or is granted legal aid in connection with proceedings against person B under the Domestic Violence Act 1995; and
+  - **(a)** person A applies for or is granted legal aid in connection with proceedings against person B under the Family Violence Act 2018; and
 
   - **(b)** either—
 
     - **(i)** person A is a minor and person B is person A's parent; or
 
     - **(ii)** person A is the spouse or partner of person B.
+
+## History
+
+- Schedule 1 clause 4(6)﻿(a): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
