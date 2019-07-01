@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Family Violence Act 2018 (2018 No 46): section 259(1)
+
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): sections 31, 32
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149

@@ -38,11 +38,13 @@
 
   - **(e)** the Domestic Actions Act 1975:
 
-  - **(f)** the Domestic Violence Act 1995:
+  - **(f)**
 
   - **(g)** the Family Proceedings Act 1980:
 
   - **(h)** the Family Protection Act 1955:
+
+  - **(ha)** the Family Violence Act 2018:
 
   - **(i)** the Care of Children Act 2004:
 
@@ -66,5 +68,7 @@
 - Section 16A(4)﻿(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 16A(4)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 16A(4)﻿(da): inserted, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
+- Section 16A(4)﻿(f): repealed, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
+- Section 16A(4)﻿(ha): inserted, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 16A(4)﻿(i): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 16A(4)﻿(l): amended, on 13 September 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).

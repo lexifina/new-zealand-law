@@ -12,9 +12,13 @@
 
     - **(iii)** section 159 of the Oranga Tamariki Act 1989:
 
-    - **(iv)** section 81(1)﻿(b) of the Domestic Violence Act 1995:
+    - **(iv)**
 
     - **(v)** section 162 of the Family Proceedings Act 1980:
+
+    - **(va)** section 166(1)﻿(b) of the Family Violence Act 2018:
+
+    - **(vb)** section 166(1)﻿(c) of the Family Violence Act 2018:
 
     - **(vi)** section 37A of the Property (Relationships) Act 1976:
 
@@ -30,9 +34,11 @@
 
     - **(iii)** section 160 of the Oranga Tamariki Act 1989:
 
-    - **(iv)** section 81(1)﻿(a) of the Domestic Violence Act 1995:
+    - **(iv)**
 
     - **(v)** section 162A of the Family Proceedings Act 1980:
+
+    - **(va)** section 166(1)﻿(a) of the Family Violence Act 2018:
 
     - **(vi)** section 65A of the Protection of Personal and Property Rights Act 1988:
 
@@ -138,10 +144,15 @@
 
 - Section 16D: inserted, on 31 March 2014, by section 7 of the Family Courts Amendment Act 2013 (2013 No 78).
 - Section 16D(1)﻿(a)﻿(iii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 16D(1)﻿(a)﻿(iv): repealed, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
+- Section 16D(1)﻿(a)﻿(va): inserted, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
+- Section 16D(1)﻿(a)﻿(vb): inserted, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 16D(1)﻿(a)﻿(vi): amended, on 14 August 2018, by section 32(1) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(1)﻿(a)﻿(vii): inserted, on 14 August 2018, by section 32(2) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(1)﻿(a)﻿(viii): inserted, on 14 August 2018, by section 32(2) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(1)﻿(b)﻿(iii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 16D(1)﻿(b)﻿(iv): repealed, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
+- Section 16D(1)﻿(b)﻿(va): inserted, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 16D(1)﻿(b)﻿(vii): inserted, on 14 August 2018, by section 32(3) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(1)﻿(b)﻿(viii): inserted, on 14 August 2018, by section 32(3) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(6) heading: replaced, on 14 August 2018, by section 32(4) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
