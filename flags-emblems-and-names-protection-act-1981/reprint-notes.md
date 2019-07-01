@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Racing Reform Act 2019 (2019 No 32): section 25(2)
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Statutes Repeal Act 2017 (2017 No 23): section 4(1), (2)
