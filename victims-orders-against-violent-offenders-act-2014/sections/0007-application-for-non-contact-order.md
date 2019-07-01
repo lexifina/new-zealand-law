@@ -4,7 +4,7 @@
 
 - **(2)** However, a victim may not make an application under subsection (1) if—
 
-  - **(a)** there is in force a protection order against the offender made under the Domestic Violence Act 1995 and the victim is a protected person under that order; or
+  - **(a)** there is in force a protection order against the offender made under the Family Violence Act 2018 and the victim is a protected person under that order; or
 
   - **(b)** there is in force a restraining order against the offender made under the Harassment Act 1997 for the protection of the victim.
 
@@ -14,4 +14,9 @@
 
   - **(b)** on notice.
 
-- **(4)** For the purposes of subsection (2), **protected person** has the meaning given to it by section 2 of the Domestic Violence Act 1995.
+- **(4)** For the purposes of subsection (2), **protected person** has the meaning given to it by section 8 of the Family Violence Act 2018.
+
+## History
+
+- Section 7(2)﻿(a): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
+- Section 7(4): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).

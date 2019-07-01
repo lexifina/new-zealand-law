@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **associate** means a person against whom a final non-contact order applies pursuant to a direction made under section 12
 
-**child** means a boy or girl under the age of 14 years
+**child** means a person under the age of 14 years
 
 **court** means the District Court, and includes a District Court Judge
 
@@ -68,8 +68,10 @@ In this Act, unless the context otherwise requires,—
 
 **violent offender** or **offender** has the meaning given to it by section 5
 
-**young person** means a boy or girl of or over the age of 14 years but under 17 years, but does not include a person who is or has been married or is in a civil union.
+**young person** means a person of or over the age of 14 years but under 18 years.
 
 ## History
 
+- Section 4 *child*: amended, on 1 July 2019, by section 58(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 4 *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 4 *young person*: replaced, on 1 July 2019, by section 58(2) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
