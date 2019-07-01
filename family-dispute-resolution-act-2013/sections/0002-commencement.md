@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(2): sections 12 and 13 brought into force, on 31 March 2014, by the Family Dispute Resolution Act Commencement Order 2014 (LI 2014/93).
+- Section 2(2): sections 12 and 13 brought into force, on 31 March 2014, by clause 2 of the Family Dispute Resolution Act Commencement Order 2014 (LI 2014/93).

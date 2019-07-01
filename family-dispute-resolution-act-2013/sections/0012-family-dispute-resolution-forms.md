@@ -4,7 +4,7 @@
 
   - **(a)** at least 1 of the parties to the family dispute is unable to participate effectively in family dispute resolution; or
 
-  - **(b)** at least 1 of the parties to the family dispute, or a child of one of the parties, has been subject to domestic violence by one of the other parties to the dispute; or
+  - **(b)** at least 1 of the parties to the family dispute, or a child of one of the parties, has been subject to family violence by one of the other parties to the dispute; or
 
   - **(c)** a situation exists that gives the FDR provider reasonable grounds for deciding that family dispute resolution is inappropriate for the parties to the family dispute.
 
@@ -34,4 +34,8 @@
 
   - **(b)** the agreement reached in respect of those matters.
 
-- **(9)** An FDR provider cannot be required to attend court to explain the opinion of the FDR provider given under subsection (6)(b).
+- **(9)** An FDR provider cannot be required to attend court to explain the opinion of the FDR provider given under subsection (6)﻿(b).
+
+## History
+
+- Section 12(1)﻿(b): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).

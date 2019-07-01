@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Family Violence Act 2018 (2018 No 46): section 259(1)
+
 Family Dispute Resolution Act Commencement Order 2014
