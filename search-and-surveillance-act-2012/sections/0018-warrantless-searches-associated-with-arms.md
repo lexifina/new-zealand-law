@@ -22,7 +22,7 @@
 
     - **(ii)** may kill or cause bodily injury to any person; or
 
-  - **(c)** that, under the Domestic Violence Act 1995,—
+  - **(c)** that, under the Family Violence Act 2018,—
 
     - **(i)** a protection order or a police safety order is in force against the person; or
 
@@ -33,3 +33,7 @@
   - **(a)** in respect of which a category 3 offence, a category 4 offence, or an offence against the Arms Act 1983 has been committed, or is being committed, or is about to be committed; or
 
   - **(b)** that may be evidential material in relation to a category 3 offence, a category 4 offence, or an offence against the Arms Act 1983.
+
+## History
+
+- Section 18(2)﻿(c): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).

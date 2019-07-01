@@ -25,6 +25,8 @@ Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): section 40
 
+Family Violence Act 2018 (2018 No 46): section 259(1)
+
 Maritime Powers Extension Act 2018 (2018 No 38):
 Part 2 subpart 3
 
