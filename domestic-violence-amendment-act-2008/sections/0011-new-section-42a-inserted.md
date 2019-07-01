@@ -4,7 +4,7 @@ The following section is inserted after section 42:
 
 ## 42A: Respondent or associated respondent called before Court
 
-- **(1)** Where a respondent or an associated respondent appears before the Court under section 41A(1)(a) or section 42, the Court may, after hearing the respondent or the associated respondent, confirm, vary, or discharge the direction.
+- **(1)** Where a respondent or an associated respondent appears before the Court under section 41A(1)﻿(a) or section 42, the Court may, after hearing the respondent or the associated respondent, confirm, vary, or discharge the direction.
 
 - **(2)** The Court may not vary or discharge a direction confirmed or varied under section 37 unless a variation of that direction has been requested under section 41.
 

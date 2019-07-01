@@ -8,7 +8,7 @@ Section 27 is amended by repealing subsection (2) and substituting the following
 
   - **(b)** the manner and circumstances in which the respondent or the associated respondent, or both, may make contact with any other protected person.
 
-- **(2A)** Where a condition imposed under subsection (1) relating to the matter set out in subsection (2)(a) requires the contact between a child and either the respondent or the associated respondent, or both, to be supervised contact, the Court must specify in the order whether the supervised contact is to occur—
+- **(2A)** Where a condition imposed under subsection (1) relating to the matter set out in subsection (2)﻿(a) requires the contact between a child and either the respondent or the associated respondent, or both, to be supervised contact, the Court must specify in the order whether the supervised contact is to occur—
 
   - **(a)** under the supervision of an approved provider; or
 

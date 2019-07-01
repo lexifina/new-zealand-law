@@ -10,4 +10,4 @@ The following section is inserted after section 41:
 
   - **(b)** bring the matter to the attention of a Judge so that the Judge may consider whether to exercise the power conferred by section 42 in relation to the respondent or, as the case may be, the associated respondent.
 
-- **(2)** Where the Registrar exercises the powers under section 82 in the manner allowed by subsection (1)(a) then, subject to any regulations made under this Act, section 82 applies so far as applicable and with the necessary modifications as if the respondent or, as the case may be, the associated respondent, were a witness in the proceedings.
+- **(2)** Where the Registrar exercises the powers under section 82 in the manner allowed by subsection (1)﻿(a) then, subject to any regulations made under this Act, section 82 applies so far as applicable and with the necessary modifications as if the respondent or, as the case may be, the associated respondent, were a witness in the proceedings.

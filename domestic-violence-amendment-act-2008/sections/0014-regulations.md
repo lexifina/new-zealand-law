@@ -9,5 +9,3 @@ Section 127 is amended by inserting the following paragraphs after paragraph (a)
   - **(i)** according to the number of sessions of supervised contact determined to be carried out under section 28A(2); and
 
   - **(ii)** according to whether supervised contact is to be carried out in a specified number of proceedings during a specified period:
-
-.
