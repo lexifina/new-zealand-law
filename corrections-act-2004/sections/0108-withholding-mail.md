@@ -20,7 +20,7 @@
 
     - **(v)** prejudice the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences, and the right to a fair trial); or
 
-    - **(vi)** breach an order or direction of any court or constitute contempt of court.
+    - **(vi)** breach an order or direction of any court (for example, a direction given under section 168A (no-contact conditions if family violence offence defendant remanded in custody) of the Criminal Procedure Act 2011) or constitute contempt of court.
 
 - **(2)** If mail or an unauthorised item found in any mail is withheld, the prisoner to or from whom the mail was directed must be informed that the mail or item, as the case may be, has been withheld, unless it is to be forwarded to an enforcement officer.
 
@@ -32,3 +32,4 @@
 - Section 108(1)﻿(d)﻿(iv): amended, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 108(1)﻿(d)﻿(v): inserted, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 108(1)﻿(d)﻿(vi): inserted, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)﻿(d)﻿(vi): amended, on 1 July 2019, by section 52 of the Family Violence (Amendments) Act 2018 (2018 No 47).
