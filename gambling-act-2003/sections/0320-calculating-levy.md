@@ -24,9 +24,9 @@
 
   - **(a)** **player expenditure**,—
 
-    - **(i)** for the New Zealand Racing Board, has the same meaning as betting profits in section 4(2) and (3) of the Gaming Duties Act 1971; and
+    - **(i)** for the Racing Industry Transition Agency, has the same meaning as betting profits in section 17A(3) of the Racing Act 2003; and
 
-    - **(ii)** for a gaming machine operator (including the New Zealand Racing Board), has the same meaning as gaming machine profits in section 104(5); and
+    - **(ii)** for a gaming machine operator (including the Racing Industry Transition Agency), has the same meaning as gaming machine profits in section 104(5); and
 
     - **(iii)** for a casino operator, has the same meaning as casino win in section 12M of the Gaming Duties Act 1971; and
 
@@ -34,7 +34,7 @@
 
   - **(b)** the proposed amounts of A and B, and the periods to which they apply, must take into account the latest, most reliable, and most appropriate sources of information from—
 
-    - **(i)** the Inland Revenue Department or the department responsible for the administration of this Act on expenditure; and
+    - **(i)** the Inland Revenue Department, the Racing Industry Transition Agency (or its successor organisation), or the department responsible for the administration of this Act on expenditure; and
 
     - **(ii)** the department responsible for the integrated problem gambling strategy on customer presentations to problem gambling services:
 
@@ -42,7 +42,7 @@
 
   - **(d)** the proposed amount of D must take into account—
 
-    - **(i)** the latest, most reliable, and most appropriate sources of information on past expenditure available from the Inland Revenue Department or the department responsible for the administration of this Act; and
+    - **(i)** the latest, most reliable, and most appropriate sources of information on past expenditure available from the Inland Revenue Department, the Racing Industry Transition Agency (or its successor organisation), or the department responsible for the administration of this Act; and
 
     - **(ii)** advice from the Secretary on an appropriate forecasting method:
 
@@ -58,11 +58,16 @@
 
 ## History
 
+- Section 320(2) formula: W1 has the value of 0.3, and W2 has the value of 0.7, on 1 July 2019, by regulation 5 of the Gambling (Problem Gambling Levy) Regulations 2019 (LI 2019/134).
 - Section 320(2) formula: amended, on 3 March 2015, by section 107(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 320(2) formula item R: inserted, on 3 March 2015, by section 107(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 320(3): amended, on 3 March 2015, by section 107(3) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 320(3)﻿(a): amended, on 3 March 2015, by section 107(4) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3)﻿(a)﻿(i): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 320(3)﻿(a)﻿(ii): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
 - Section 320(3)﻿(a)﻿(ii): amended, on 3 March 2015, by section 107(5) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3)﻿(b)﻿(i): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
 - Section 320(3)﻿(b)﻿(i): amended, on 3 March 2015, by section 107(6) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 320(3)﻿(c): replaced, on 3 March 2015, by section 107(7) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 320(3)﻿(d)﻿(i): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
 - Section 320(3)﻿(d)﻿(i): amended, on 3 March 2015, by section 107(8) of the Gambling Amendment Act 2015 (2015 No 3).

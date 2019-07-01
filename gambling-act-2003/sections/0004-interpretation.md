@@ -58,7 +58,7 @@
 
   - **(b)** does not include—
 
-    - **(i)** the activities of the New Zealand Racing Board or a racing club under the Racing Act 2003; or
+    - **(i)** the activities of the Racing Industry Transition Agency or a racing club under the Racing Act 2003; or
 
     - **(ii)** private gambling; or
 
@@ -604,6 +604,7 @@
 - Section 4(1) *allocation*: repealed, on 3 March 2015, by section 5(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *apply*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *approved evidence of age document*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(1) *bookmaking* paragraph (b)﻿(i): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
 - Section 4(1) *class 4 venue*: amended, on 3 March 2015, by section 5(3) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *distribute*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *EFTPOS device*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).

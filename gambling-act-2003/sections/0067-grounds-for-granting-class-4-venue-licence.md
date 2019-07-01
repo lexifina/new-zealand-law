@@ -36,9 +36,9 @@
 
   - **(m)** for an application that is required under section 65(3) to be accompanied by a class 4 venue agreement, no person will be both a key person in relation to the relevant class 4 operator’s licence and a key person in relation to the class 4 venue licence; and
 
-  - **(n)** if the New Zealand Racing Board is the applicant, the class 4 venue is either—
+  - **(n)** if the Racing Industry Transition Agency is the applicant, the class 4 venue is either—
 
-    - **(i)** owned or leased by the New Zealand Racing Board and used mainly for racing betting or sports betting; or
+    - **(i)** owned or leased by the Racing Industry Transition Agency and used mainly for racing betting or sports betting; or
 
     - **(ii)** a racecourse; and
 
@@ -65,4 +65,6 @@
 - Section 67(1)﻿(b): amended, on 3 March 2015, by section 38(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 67(1)﻿(l): amended, on 3 March 2015, by section 38(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 67(1)﻿(m): amended, on 3 March 2015, by section 38(3) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 67(1)﻿(n): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 67(1)﻿(n)﻿(i): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
 - Section 67(1)﻿(s): replaced, on 3 March 2015, by section 38(4) of the Gambling Amendment Act 2015 (2015 No 3).

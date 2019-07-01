@@ -67,7 +67,7 @@
 - [Section 30: Meaning of class 4 gambling](sections/0030-meaning-of-class-4-gambling.md)
 - [Section 31: Requirements for class 4 gambling](sections/0031-requirements-for-class-4-gambling.md)
 - [Section 32: Existing gaming machine licences and site approvals](sections/0032-existing-gaming-machine-licences-and-site-approvals.md)
-- [Section 33: Status of New Zealand Racing Board and racing clubs](sections/0033-status-of-new-zealand-racing-board-and-racing-clubs.md)
+- [Section 33: Status of Racing Industry Transition Agency and racing clubs](sections/0033-status-of-racing-industry-transition-agency-and-racing-clubs.md)
 - [Section 34: Meaning of casino gambling](sections/0034-meaning-of-casino-gambling.md)
 
 #### Subpart 3: Licensing of class 3 gambling
