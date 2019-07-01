@@ -12,4 +12,8 @@
 
   - **(e)** there is some other compelling circumstance for the beneficiary’s failure or refusal to do any of the things referred to in section 192(2) and in any event there is no real likelihood of child support being collected in the foreseeable future from the other parent or the other parent’s estate.
 
-- **(2)** In subsection (1)﻿(c), **violence** has the same meaning as in section 3 of the Domestic Violence Act 1995.
+- **(2)** In subsection (1)﻿(c), **violence** has the same meaning as in sections 9(2), 10, and 11 of the Family Violence Act 2018.
+
+## History
+
+- Section 193(2): replaced, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
