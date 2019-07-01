@@ -80,7 +80,7 @@ The Commission may decline (or meet part only of) a claim made under any insuran
 
   - **(a)** any natural disaster damage has occurred to—
 
-    - **(i)** any residential building, residential land, or personal property as the direct result of a natural landslip; or
+    - **(i)** any residential building or residential land as the direct result of a natural landslip; or
 
     - **(ii)** any residential land as the direct result of a storm or flood; and
 
@@ -107,6 +107,8 @@ The Commission may decline (or meet part only of) a claim made under any insuran
   - **(a)** it receives written application for removal of the limitation by any person affected by the limitation; and
 
   - **(b)** it considers that the limitation should no longer apply.
+
+> Schedule 3 clause 5(2)﻿(a)﻿(i): amended, on 1 July 2019, by section 12 of the Earthquake Commission Amendment Act 2019 (2019 No 1).
 
 ## 6: Reinstatement of insurance on payment of claim
 

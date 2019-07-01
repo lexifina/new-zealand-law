@@ -48,27 +48,17 @@
 
   **person** includes any individual person, a corporation sole, a corporate aggregate, an unincorporated body of persons, and any association or combination of individual persons or corporate or unincorporate bodies
 
-  **personal property** means property that is located in or on a residential building; and includes property that is usually so located but is temporarily removed from the building for any reason; but does not include any property used solely or principally for commercial purposes
-
   **physical loss or damage**, in relation to property, includes any physical loss or damage to the property that (in the opinion of the Commission) is imminent as the direct result of a natural disaster which has occurred
 
-  **replacement value** means—
+  **replacement value**, in relation to a residential building, means any costs which would be reasonably incurred in respect of—
 
-  - **(a)** in relation to a residential building, any costs which would be reasonably incurred in respect of—
+  - **(a)** demolition and removal of debris, to the extent that is essential to enable the building to be replaced or reinstated; and
 
-    - **(i)** demolition and removal of debris, to the extent that is essential to enable the building to be replaced or reinstated; and
+  - **(b)** replacing or reinstating the building to a condition substantially the same as but not better or more extensive than its condition when new, modified as necessary to comply with any applicable laws; and
 
-    - **(ii)** replacing or reinstating the building to a condition substantially the same as but not better or more extensive than its condition when new, modified as necessary to comply with any applicable laws; and
+  - **(c)** complying with any applicable laws in relation to the replacement or reinstatement of the building; and
 
-    - **(iii)** complying with any applicable laws in relation to the replacement or reinstatement of the building; and
-
-    - **(iv)** other fees or costs payable in the course of replacing or reinstating the building, including architects' fees, surveyors' fees, and fees payable to local authorities; and
-
-  - **(b)** in relation to any personal property, the lesser of—
-
-    - **(i)** the cost of replacing the property with similar property, in a condition equal to but not better or more extensive than its condition when new:
-
-    - **(ii)** the cost of reinstating the property to a condition substantially the same as but not better or more extensive than its condition when new
+  - **(d)** other fees or costs payable in the course of replacing or reinstating the building, including architects' fees, surveyors' fees, and fees payable to local authorities
 
   **residential building** means—
 
@@ -107,3 +97,5 @@
 ## History
 
 - Section 2(1) *board*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) *personal property*: repealed, on 1 July 2019, by section 12 of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 2(1) *replacement value*: replaced, on 1 July 2019, by section 12 of the Earthquake Commission Amendment Act 2019 (2019 No 1).

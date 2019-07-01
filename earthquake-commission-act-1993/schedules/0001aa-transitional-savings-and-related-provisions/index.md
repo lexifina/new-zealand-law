@@ -9,6 +9,7 @@
 
 - [Clause 1: Collection and disclosure of information](0001-collection-and-disclosure-of-information.md)
 - [Clause 2: Reporting of claims](0002-reporting-of-claims.md)
+- [Clause 3: New regime phased in over 12 months](0003-new-regime-phased-in-over-12-months.md)
 
 ## History
 

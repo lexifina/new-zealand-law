@@ -35,7 +35,7 @@
 
 - [Section 18: Residential buildings](sections/0018-residential-buildings.md)
 - [Section 19: Residential land](sections/0019-residential-land.md)
-- [Section 20: Personal property](sections/0020-personal-property.md)
+- [Section 20: Personal property](sections/0020-personal-property.md) *(repealed)*
 - [Section 21: Property not insured under this Act](sections/0021-property-not-insured-under-this-act.md)
 - [Section 22: Voluntary insurance against natural disaster damage](sections/0022-voluntary-insurance-against-natural-disaster-damage.md)
 
