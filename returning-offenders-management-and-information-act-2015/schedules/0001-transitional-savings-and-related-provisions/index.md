@@ -15,3 +15,10 @@
 
 - [Clause 2: Interpretation](0002-interpretation.md)
 - [Clause 3: Testing and monitoring of returning offender subject to pre-commencement drug or alcohol condition](0003-testing-and-monitoring-of-returning-offender-subject-to-pre-commenceme.md)
+
+### Part 3: Provisions relating to Oranga Tamariki Legislation Act 2019
+
+> Schedule 1 Part 3: inserted, on 1 July 2019, by section 52 of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+- [Clause 4: Commencement](0004-commencement.md)
+- [Clause 5: Application of Part 1 of Schedule 1AA of Criminal Investigations (Bodily Samples) Act 1995 to certain returning offenders](0005-application-of-part-1-of-schedule-1aa-of-criminal-investigations-bodil.md)
