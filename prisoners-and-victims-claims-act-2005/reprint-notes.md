@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Oranga Tamariki Legislation Act 2019 (2019 No 30):
+Part 2 subpart 6
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 14
 

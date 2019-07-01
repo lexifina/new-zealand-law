@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 **action** means any proceeding in a court or tribunal other than a criminal proceeding
 
-**child** means a boy or girl under the age of 14 years
+**child** means a person under the age of 14 years
 
 **civil custody** has the same meaning as in section 2(1) of the Armed Forces Discipline Act 1971
 
@@ -192,10 +192,11 @@ In this Act, unless the context otherwise requires,—
 
 **victim’s claim** has the meaning given to it in section 9
 
-**young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
+**young person** means a person of or over the age of 14 years but under 18 years.
 
 ## History
 
+- Section 4 *child*: amended, on 1 July 2019, by section 50(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 4 *Court Martial*: inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 4 *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 *parent*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -203,3 +204,4 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *person under control or supervision* paragraph (h): inserted, on 1 July 2013, by section 6 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 4 *service detainee* paragraph (a): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 4 *service prisoner* paragraph (a): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 4 *young person*: replaced, on 1 July 2019, by section 50(2) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
