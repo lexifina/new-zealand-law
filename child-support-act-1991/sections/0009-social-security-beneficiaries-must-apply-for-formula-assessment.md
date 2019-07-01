@@ -58,7 +58,7 @@
 
   **sole parent** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
-  **violence** has the same meaning as in section 3 of the Domestic Violence Act 1995.
+  **violence** has the same meaning as in section 9 of the Family Violence Act 2018.
 
 ## History
 
@@ -76,3 +76,4 @@
 - Section 9(7): amended, on 2 June 2016, by section 220(5) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(8): inserted, on 2 June 2016, by section 220(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(8) *sole parent*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 9(8) *violence*: amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).

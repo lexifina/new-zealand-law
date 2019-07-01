@@ -23,6 +23,8 @@ Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Re
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): sections 323–326
 
+Family Violence Act 2018 (2018 No 46): section 259(1)
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Statutes Amendment Act 2018 (2018 No 27):
