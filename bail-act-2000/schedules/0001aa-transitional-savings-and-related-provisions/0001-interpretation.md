@@ -1,6 +1,6 @@
 # Clause 1: Interpretation
 
-In this schedule,—
+In this Part,—
 
 **commencement date** means the date on which the Bail (Drug and Alcohol Testing) Amendment Act 2016 comes into force
 
@@ -19,3 +19,4 @@ In this schedule,—
 ## History
 
 - Schedule 1AA clause 1: inserted, on 15 May 2017, by section 12 of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+- Schedule 1AA clause 1: amended, on 1 July 2019, by section 27(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).

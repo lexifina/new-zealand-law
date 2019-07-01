@@ -7,7 +7,7 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
-- [Section 3AA: References to Family Violence Act 2018](sections/0003aa-references-to-family-violence-act-2018.md)
+- [Section 3AA: References to Family Violence Act 2018](sections/0003aa-references-to-family-violence-act-2018.md) *(repealed)*
 - [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Act binds the Crown](sections/0004-act-binds-the-crown.md)
 - [Section 5: Purpose](sections/0005-purpose.md)
@@ -29,7 +29,7 @@
 
 *Special provision as to bail of young persons remanded*
 
-- [Section 15: Granting of bail to defendant who is 17 years of age](sections/0015-granting-of-bail-to-defendant-who-is-17-years-of-age.md)
+- [Section 15: Granting of bail to defendant who is 18 years of age or younger](sections/0015-granting-of-bail-to-defendant-who-is-18-years-of-age-or-younger.md)
 
 *Special provisions in respect of bail for drug dealing offences*
 

@@ -20,9 +20,18 @@
 
 - **(6)** Nothing in this section prevents a constable from seeking a warrant to arrest a defendant under section 37.
 
+- **(7)** Sections 215 to 232 of the Oranga Tamariki Act 1989 apply to a defendant aged 17 years who—
+
+  - **(a)** has been charged with, or convicted of, any offence (except a drug dealing offence) in the District Court or the High Court; and
+
+  - **(b)** has been released on bail for the offence, or the alleged offence, by a court, a Registrar, or a Police employee; and
+
+  - **(c)** is arrested without warrant under subsection (1).
+
 ## History
 
 - Section 35: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 35(1): amended, on 4 September 2013, by section 25(1) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 35(2): replaced, on 4 September 2013, by section 25(2) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 35(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 35(7): inserted, on 1 July 2019, by section 25 of the Oranga Tamariki Legislation Act 2019 (2019 No 30).

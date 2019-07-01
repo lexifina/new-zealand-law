@@ -1,6 +1,8 @@
 # Section 10: Restriction on bail if defendant with previous conviction for specified offence charged with further specified offence
 
-- **(1)** This section applies to a defendant of or over the age of 17 years who is charged with a specified offence (as defined in subsection (2)), and who has 1 or more previous convictions for a specified offence (whether those convictions were for the same specified offence or for different specified offences).
+- **(1)** This section applies to a defendant of or over the age of 18 years who is charged with a specified offence (as defined in subsection (2)), and who has 1 or more previous convictions for a specified offence (whether those convictions were for the same specified offence or for different specified offences).
+
+- **(1A)** This section also applies to a defendant aged 17 years who is charged in the District Court or the High Court with a specified offence and who has 1 or more previous convictions for a specified offence (whether those convictions were for the same specified offence or for different specified offences).
 
 - **(2)** In this section, **specified offence** means any offence against any of the following provisions of the Crimes Act 1961:
 
@@ -50,4 +52,6 @@
 
 ## History
 
+- Section 10(1): amended, on 1 July 2019, by section 19(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 10(1A): inserted, on 1 July 2019, by section 19(2) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 10(2): replaced, on 4 September 2013, by section 8 of the Bail Amendment Act 2013 (2013 No 66).

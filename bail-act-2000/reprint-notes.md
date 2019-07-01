@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Oranga Tamariki Legislation Act 2019 (2019 No 30):
+Part 2 subpart 1
+
 Courts Matters Act 2018 (2018 No 50):
 Part 4 subpart 1
 

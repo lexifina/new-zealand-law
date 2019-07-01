@@ -1,6 +1,10 @@
 # Section 17A: Restriction on bail if defendant charged with serious Class A drug offence
 
-- **(1)** This section applies to a defendant of or over the age of 17 years who is charged with a serious Class A drug offence.
+- **(1)** This section applies to a defendant who is charged with a serious Class A drug offence and who is—
+
+  - **(a)** of or over the age of 18 years; or
+
+  - **(b)** aged 17 years and is charged with the offence in the District Court or the High Court.
 
 - **(2)** No defendant to whom this section applies may be granted bail or allowed to go at large unless the defendant satisfies the Judge that bail or remand at large should be granted.
 
@@ -15,3 +19,4 @@
 ## History
 
 - Section 17A: inserted, on 4 September 2013, by section 12 of the Bail Amendment Act 2013 (2013 No 66).
+- Section 17A(1): replaced, on 1 July 2019, by section 23 of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
