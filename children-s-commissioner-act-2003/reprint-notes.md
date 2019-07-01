@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Oranga Tamariki Legislation Act 2019 (2019 No 30):
+Part 2 subpart 3
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Intelligence and Security Act 2017 (2017 No 10): section 335

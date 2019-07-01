@@ -16,7 +16,7 @@
 
 ### Health and Disability Commissioner Act 1994 (1994 No 88)
 
-*Amendment(s) incorporated in the *Act(s)*.*
+*Amendment(s) incorporated in the Act(s).*
 
 ### Ombudsmen Act 1975 (1975 No 9)
 
