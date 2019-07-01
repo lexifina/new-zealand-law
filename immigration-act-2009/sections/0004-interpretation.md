@@ -104,6 +104,8 @@ In this Act, unless the context otherwise requires,—
 
 **conditions** include conditions precedent as well as conditions subsequent (whether imposed by an immigration officer, the Minister, or the Tribunal)
 
+**conservation** has the meaning given to it in section 2(1) of the Conservation Act 1987
+
 **contact address** has the meaning given to it by section 387A
 
 **Convention Against Torture** means the Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment done at New York on 10 December 1984
@@ -228,13 +230,15 @@ In this Act, unless the context otherwise requires,—
 
 **infringement offence** has the meaning given to it by section 359
 
+**international visitor conservation and tourism levy** means a levy imposed by regulations under section 400 for the purposes of section 399A
+
 **invitation to apply** means an invitation to apply for a visa, as described in section 94
 
 **leave New Zealand** means, except in the circumstances specified in section 121, leave New Zealand for a destination in another country
 
 **mass arrival group** has the meaning given to it by section 9A
 
-**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+**Minister**, in relation to a provision of, or made under, this Act (or to such a provision for particular purposes), means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the provision (or for its administration for those purposes)
 
 **New Zealand** means any land territory within the territorial limits of New Zealand; and includes—
 
@@ -461,6 +465,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *chief executive* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *compulsory education* paragraph (a): amended, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
 - Section 4 *compulsory education* paragraph (a): amended, on 13 June 2013, by section 45(2) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 *conservation*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *contact address*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *course of study* paragraph (a)﻿(i): amended, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
 - Section 4 *course of study* paragraph (a)﻿(i): amended, on 13 June 2013, by section 45(3) of the Education Amendment Act 2013 (2013 No 34).
@@ -469,7 +474,10 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *deportation liability notice*: amended, on 7 May 2015, by section 4(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *deportation order* paragraph (ab): inserted, on 7 May 2015, by section 4(3) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *government agency* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4 *international visitor conservation and tourism levy*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 4 *Minister*: amended, on 1 July 2019, by section 5(2)﻿(a) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
+- Section 4 *Minister*: amended, on 1 July 2019, by section 5(2)﻿(b) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *New Zealand* paragraph (c): amended, on 7 May 2015, by section 4(4) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *New Zealand address*: repealed, on 7 May 2015, by section 4(7) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *review proceedings* paragraph (a): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).

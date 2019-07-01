@@ -32,8 +32,11 @@
 
   - **(f)** establishes a specialist tribunal to consider appeals against decisions made under this Act and to consider humanitarian appeals; and
 
-  - **(g)** supports the settlement of migrants, refugees, and protected persons.
+  - **(g)** supports the settlement of migrants, refugees, and protected persons; and
+
+  - **(h)** enables a levy to be charged to fund, or contribute to the funding of, costs associated with conservation or tourism.
 
 ## History
 
 - Section 3(2)﻿(c): replaced, on 28 September 2017, by section 266 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(2)﻿(h): inserted, on 1 July 2019, by section 4 of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
