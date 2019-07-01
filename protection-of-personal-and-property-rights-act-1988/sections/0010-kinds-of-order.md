@@ -1,6 +1,6 @@
 # Section 10: Kinds of order
 
-- **(1)** On an application for the exercise of a court's jurisdiction under this Part in respect of any person, the court may, subject to subsection (2), make any 1 or more of the following orders:
+- **(1)** On an application for the exercise of a court's jurisdiction under this Part in respect of any person, the court may make any 1 or more of the following orders:
 
   - **(a)**
 
@@ -18,13 +18,19 @@
 
   - **(h)** an order that the person shall not leave New Zealand without the permission of the court, or shall leave New Zealand only on conditions specified in the order:
 
-  - **(i)** an order appointing a person named in the order as next friend or guardian *ad litem* for the person for the purposes of any proceedings in the District Court:
+  - **(i)** an order appointing a person named in the order as next friend or guardian *ad litem* for the person for the purposes of any proceedings in the District Court or the Family Court:
 
   - **(j)** an order under section 11 that a person named in the order administer any item of property specified in the order:
 
   - **(k)** an order under section 12 appointing a welfare guardian for the person.
 
+- **(1A)** Subsection (1) is subject to subsections (2) and (2B).
+
 - **(2)** No person (other than the person in respect of whom the application is made) shall be bound by a personal order unless that person is a party to the proceedings in which the order is made.
+
+- **(2A)** No order under section 10(1)﻿(i) may be applied for by any person, or made by the court, solely for the purpose of the commencement of proceedings under the Family Violence Act 2018.
+
+- **(2B)** Subsection (2A) overrides any contrary provisions of this Act.
 
 - **(3)** In any order made under any of paragraphs (a) to (i) of subsection (1), the court may specify a date by which the order is to be reviewed by the court; and, if it does so, the court shall also specify in the order the person or persons who is or are to be responsible for applying to the court for a review of the order before the specified date.
 
@@ -32,5 +38,10 @@
 
 ## History
 
+- Section 10(1): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 10(1)﻿(a): repealed, on 28 March 2007, by section 11 of the Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11).
+- Section 10(1)﻿(i): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 10(1)﻿(i): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 10(1A): inserted, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
+- Section 10(2A): inserted, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
+- Section 10(2B): inserted, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).

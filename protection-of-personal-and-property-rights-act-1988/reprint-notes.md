@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Courts Matters Act 2018 (2018 No 50):
 Part 4 subpart 10
 
+Family Violence Act 2018 (2018 No 46): section 259(1)
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 25
 
