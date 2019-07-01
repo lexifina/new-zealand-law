@@ -30,8 +30,6 @@ Parental Leave and Employment Protection Amendment Act 2016
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
-Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109): regulations 3, 4
-
 Parental Leave and Employment Protection Amendment Act 2014
 
 Companies Amendment Act 2013 (2013 No 111): section 14
