@@ -58,6 +58,8 @@
 
   - **(kb)** a payment of a foster care allowance under section 363 of the Oranga Tamariki Act 1989:
 
+  - **(kc)** a payment under section 386AAG or 386B of the Oranga Tamariki Act 1989:
+
   - **(l)** a monetary benefit under the Social Security Act 2018 that is exempt income:
 
   - **(m)** a pension or allowance under the Veterans’ Support Act 2014 that is exempt income:
@@ -94,6 +96,7 @@
 - Section MB 13(2)﻿(g): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)﻿(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by section 123 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)﻿(kb): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section MB 13(2)﻿(kc): inserted, on 1 July 2019, by section 70 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section MB 13(2)﻿(l): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section MB 13(2)﻿(m): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section MB 13(2)﻿(o): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

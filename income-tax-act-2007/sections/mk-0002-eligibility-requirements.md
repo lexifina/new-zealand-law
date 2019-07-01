@@ -8,7 +8,7 @@
 
   - **(b)** they must have a creditable membership of a complying superannuation fund or a KiwiSaver scheme; and
 
-  - **(c)** they must not be entitled under schedule 1, clause 4(3) of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
+  - **(c)** they must not be entitled under schedule 1, clause 4 of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
 
   - **(d)** they must reside mainly in New Zealand, or otherwise they must—
 
@@ -28,5 +28,6 @@
 - Section MK 2(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 367 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MK 2(1): amended, on 1 April 2008, by section 127(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 2(1)﻿(b): substituted, on 1 April 2008, by section 127(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 2(1)﻿(c): amended, on 1 July 2019, by section 242 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MK 2(1)﻿(d)﻿(ii): replaced, on 14 May 2016, by section 45 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section MK 2 list of defined terms *creditable membership*: inserted, on 1 April 2008, by section 127(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

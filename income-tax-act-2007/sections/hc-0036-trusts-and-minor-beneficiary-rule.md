@@ -12,7 +12,7 @@
 
     - **(ii)** the settlor is required by a court order to pay damages or compensation to the minor:
 
-    - **(iii)** the minor is a protected person, as defined in section 2 of the Domestic Violence Act 1995, in relation to a protection order, and the settlement, whether made jointly with another person or not, is made before the protection order is made or during the time the order is in force.
+    - **(iii)** the minor is a protected person, as defined in section 8 of the Family Violence Act 2018, in relation to a protection order, and the settlement, whether made jointly with another person or not, is made before the protection order is made or during the time the order is in force.
 
 ### When some settlements do not meet requirements
 
@@ -60,6 +60,7 @@
 ## History
 
 - Section HC 36(1): amended, on 18 March 2019, by section 213 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 36(1)﻿(b)﻿(iii): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section HC 36(5) *associated person* or *person associated*: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 36(5) *guardian* paragraph (a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section HC 36(5) *relative*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

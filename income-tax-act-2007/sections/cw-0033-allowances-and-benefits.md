@@ -18,7 +18,7 @@
 
     - **(v)** a childcare payment:
 
-  - **(ba)** a payment under section 363 of the Oranga Tamariki Act 1989:
+  - **(ba)** a payment under section 363, 386AAG, or 386B of the Oranga Tamariki Act 1989:
 
   - **(c)** a participation allowance under regulations made under section 429 of the Social Security Act 2018:
 
@@ -38,5 +38,5 @@
 
 - Section CW 33(1)﻿(a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section CW 33(1)﻿(b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section CW 33(1)﻿(ba): inserted, on 14 July 2017, by section 146 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section CW 33(1)﻿(ba): replaced, on 1 July 2019, by section 47 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CW 33(1)﻿(c): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

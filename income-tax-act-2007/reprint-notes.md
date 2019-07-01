@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): sections 43 to 80
 
+Racing Reform Act 2019 (2019 No 32): section 25(2)
+
 Income Tax (New Zealand Green Investment Finance Limited) Order 2019
 
 Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): sections 4–22
@@ -31,6 +33,8 @@ Part 3
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): section 65
 
 Income Tax (Minimum Family Tax Credit) Order 2018
+
+Family Violence Act 2018 (2018 No 46): section 259(1)
 
 Education Amendment Act 2018 (2018 No 40): section 24
 

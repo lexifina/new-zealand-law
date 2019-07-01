@@ -8,7 +8,7 @@
 
   - **(a)** sections 101G and 127 of the KiwiSaver Act 2006; and
 
-  - **(b)** schedule 1, clauses 2, 4(1) to (4), 4(6), 7, 9, and 17 of that Act.
+  - **(b)** schedule 1, clauses 2, 4(1), (2), (4), (5), and (6), 7, 9, and 17 of that Act.
 
 ### Withdrawals
 
@@ -60,7 +60,7 @@
 
 ### Age restriction
 
-- **(6)** The fifth requirement is that the rules prevent a person over the qualification age for New Zealand superannuation from joining.
+- **(6)**
 
 ### Minimum contributions
 
@@ -73,6 +73,10 @@
 ### Continuation as member
 
 - **(9)** The eighth requirement is that the rules commit an employee to continue to be a member unless otherwise provided by clauses 1 to 8.
+
+> Schedule 28: amended, on 1 July 2019, by section 289(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 28: amended, on 1 July 2019, by section 289(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 > Schedule 28: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
