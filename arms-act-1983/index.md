@@ -54,7 +54,7 @@
 - [Section 25: Duration of firearms licence](sections/0025-duration-of-firearms-licence.md)
 - [Section 26: Production of firearms licence](sections/0026-production-of-firearms-licence.md)
 - [Section 27: Revocation and surrender of firearms licence](sections/0027-revocation-and-surrender-of-firearms-licence.md)
-- [Section 27A: Domestic violence and firearms licences](sections/0027a-domestic-violence-and-firearms-licences.md)
+- [Section 27A: Family violence and firearms licences](sections/0027a-family-violence-and-firearms-licences.md)
 - [Section 28: Effect of revocation or surrender of firearms licence](sections/0028-effect-of-revocation-or-surrender-of-firearms-licence.md)
 - [Section 29: Application for endorsements in respect of pistol or restricted weapon](sections/0029-application-for-endorsements-in-respect-of-pistol-or-restricted-weapon.md)
 - [Section 30: Power to make endorsement in respect of pistols or restricted weapons](sections/0030-power-to-make-endorsement-in-respect-of-pistols-or-restricted-weapons.md)
