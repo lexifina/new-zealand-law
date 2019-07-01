@@ -1,8 +1,8 @@
-# Section 18: Application for order authorising taking of bodily sample from person under 17
+# Section 18: Application for order authorising taking of bodily sample from person under 18
 
-- **(1)** An application may be made in accordance with this section to a District Court Judge for an order requiring a suspect who is under the age of 17 years to give a bodily sample in any case where—
+- **(1)** An application may be made in accordance with this section to a District Court Judge for an order requiring a suspect who is under the age of 18 years to give a bodily sample in any case where—
 
-  - **(a)** there is good cause to suspect that the suspect has committed an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule; and
+  - **(a)** there is good cause to suspect that the suspect has committed an imprisonable offence or offence against any of the provisions listed in Part 3 of Schedule 1; and
 
   - **(b)** the suspect may lawfully be prosecuted for that offence (being, in the case of a suspect who is a child or was a child at the time the offence is alleged to have been committed,—
 
@@ -28,7 +28,7 @@
 
 - **(2)** Every application under subsection (1) shall be made by a constable who is of or above the level of position of inspector, in writing and on oath, and shall set out the following particulars:
 
-  - **(a)** the facts relied on to show that there is good cause to suspect that the respondent has committed an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule:
+  - **(a)** the facts relied on to show that there is good cause to suspect that the respondent has committed an imprisonable offence or offence against any of the provisions listed in Part 3 of Schedule 1:
 
   - **(b)** the reasons why it is considered necessary to obtain a juvenile compulsion order in relation to the respondent, including the facts relied on to show that there are reasonable grounds to believe that analysis of a bodily sample taken from the respondent would tend to confirm or disprove the respondent’s involvement in the commission of the offence:
 
@@ -64,15 +64,19 @@
 
 ## History
 
+- Section 18 heading: amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 18 heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 18(1): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 18(1): amended, on 5 December 2011, by section 40(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 18(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 18(1)﻿(a): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 18(1)﻿(a): amended, on 5 December 2011, by section 40(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 18(1)﻿(b): substituted, on 1 October 2010, by section 55(3) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 18(1)﻿(b)﻿(iii)﻿(A): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(1)﻿(c): amended, on 15 April 2004, by section 15(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(1)﻿(c)﻿(ii): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(2): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 18(2)﻿(a): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 18(2)﻿(a): amended, on 5 December 2011, by section 40(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 18(2)﻿(b): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(2)﻿(c): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

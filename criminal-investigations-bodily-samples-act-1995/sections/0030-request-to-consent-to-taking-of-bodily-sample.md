@@ -1,6 +1,6 @@
 # Section 30: Request to consent to taking of bodily sample
 
-- **(1)** For the purposes of obtaining a DNA profile for storage on a DNA profile databank, a constable may request any person who is of or over the age of 17 years to give a bodily sample.
+- **(1)** For the purposes of obtaining a DNA profile for storage on a DNA profile databank, a constable may request any person who is of or over the age of 18 years to give a bodily sample.
 
 - **(2)** On making a request under subsection (1), the constable shall—
 
@@ -23,6 +23,7 @@
 ## History
 
 - Section 30 heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 30(1): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 30(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 30(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 30(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

@@ -1,4 +1,4 @@
-# Schedule : Relevant offences
+# Schedule 1: Relevant offences
 
 *Made under s 2*
 
@@ -167,4 +167,5 @@
 
 ## History
 
-- Schedule: substituted, on 15 April 2004, by section 52 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Schedule 1: substituted, on 15 April 2004, by section 52 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Schedule 1 heading: replaced, on 1 July 2019, by section 42 of the Oranga Tamariki Legislation Act 2019 (2019 No 30).

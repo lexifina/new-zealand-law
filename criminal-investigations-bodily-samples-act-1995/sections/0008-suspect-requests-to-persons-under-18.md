@@ -1,4 +1,4 @@
-# Section 8: Suspect requests to persons under 17
+# Section 8: Suspect requests to persons under 18
 
 - **(1)** Nothing in section 6—
 
@@ -8,7 +8,7 @@
 
 - **(1A)** However, a suspect who is a child, or was a child at the time the offence is alleged to have been committed, may consent to the taking of a buccal sample as a result of a Part 2A request if, in accordance with section 272 of the Oranga Tamariki Act 1989, he or she may not be lawfully prosecuted under the Criminal Procedure Act 2011 for that offence.
 
-- **(2)** Where a suspect request is made under section 6 to a suspect who is of or over the age of 14 years but under 17 years, that section and section 7 shall apply subject to the following modifications:
+- **(2)** Where a suspect request is made under section 6 to a suspect who is of or over the age of 14 years but under 18 years, that section and section 7 shall apply subject to the following modifications:
 
   - **(a)** the constable who makes the suspect request shall take all reasonable steps to ensure that a copy of the notice required by section 6(2)﻿(a) to be handed to the suspect is also given to a parent of the suspect; and
 
@@ -37,8 +37,10 @@
 ## History
 
 - Section 8(1): substituted, on 15 April 2004, by section 11(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 8 heading: amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 8(1A): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 8(1A): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 8(2): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 8(2)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 8(2)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 8(2)﻿(b)﻿(i): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

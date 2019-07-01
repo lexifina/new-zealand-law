@@ -10,6 +10,7 @@
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of independent adult](sections/0002a-meaning-of-independent-adult.md)
+- [Section 2B: Transitional, savings, and related provisions](sections/0002b-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Application](sections/0004-application.md)
 - [Section 4A: Detained under sentence of imprisonment](sections/0004a-detained-under-sentence-of-imprisonment.md)
@@ -23,7 +24,11 @@
 
 > Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
+> Heading: amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
 > Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+
+> Heading: amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 > Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
@@ -37,13 +42,13 @@
 
 - [Section 6: Request to consent to taking of bodily sample](sections/0006-request-to-consent-to-taking-of-bodily-sample.md)
 - [Section 7: Form and content of notice](sections/0007-form-and-content-of-notice.md)
-- [Section 8: Suspect requests to persons under 17](sections/0008-suspect-requests-to-persons-under-17.md)
+- [Section 8: Suspect requests to persons under 18](sections/0008-suspect-requests-to-persons-under-18.md)
 - [Section 9: Consent to taking of bodily sample](sections/0009-consent-to-taking-of-bodily-sample.md)
 - [Section 10: Withdrawal of consent](sections/0010-withdrawal-of-consent.md)
 - [Section 11: Consent deemed to have been refused](sections/0011-consent-deemed-to-have-been-refused.md)
 - [Section 12: Right of suspect in custody to consult lawyer](sections/0012-right-of-suspect-in-custody-to-consult-lawyer.md)
 
-*Obtaining bodily sample by court order from persons 17 and over*
+*Obtaining bodily sample by court order from persons 18 and over*
 
 - [Section 13: Application for order authorising taking of bodily sample](sections/0013-application-for-order-authorising-taking-of-bodily-sample.md)
 - [Section 14: Prohibition against publication of name of respondent](sections/0014-prohibition-against-publication-of-name-of-respondent.md)
@@ -52,10 +57,10 @@
 - [Section 17: Further applications for suspect compulsion order](sections/0017-further-applications-for-suspect-compulsion-order.md)
 - [Section 17A: Judge to specify method of taking sample if further suspect compulsion order made](sections/0017a-judge-to-specify-method-of-taking-sample-if-further-suspect-compulsion.md)
 
-*Obtaining bodily sample by court order from persons under 17*
+*Obtaining bodily sample by court order from persons under 18*
 
-- [Section 18: Application for order authorising taking of bodily sample from person under 17](sections/0018-application-for-order-authorising-taking-of-bodily-sample-from-person.md)
-- [Section 19: Prohibition against publication of name of respondent under 17](sections/0019-prohibition-against-publication-of-name-of-respondent-under-17.md)
+- [Section 18: Application for order authorising taking of bodily sample from person under 18](sections/0018-application-for-order-authorising-taking-of-bodily-sample-from-person.md)
+- [Section 19: Prohibition against publication of name of respondent under 18](sections/0019-prohibition-against-publication-of-name-of-respondent-under-18.md)
 - [Section 20: Sections 15, 17, and 17A to apply](sections/0020-sections-15-17-and-17a-to-apply.md)
 - [Section 21: Appointment of lawyer to represent respondent](sections/0021-appointment-of-lawyer-to-represent-respondent.md)
 - [Section 22: Further provisions relating to appointment of lawyer for respondent](sections/0022-further-provisions-relating-to-appointment-of-lawyer-for-respondent.md)
@@ -89,13 +94,15 @@
 - [Section 24H: Withdrawal of consent](sections/0024h-withdrawal-of-consent.md)
 - [Section 24I: Buccal sample to be forwarded to approved agency as soon as practicable](sections/0024i-buccal-sample-to-be-forwarded-to-approved-agency-as-soon-as-practicabl.md)
 
-### Part 2B: Taking bodily sample from person arrested or intended to be charged with imprisonable offence or offence listed in Part 3 of Schedule
+### Part 2B: Taking bodily sample from person arrested or intended to be charged with imprisonable offence or offence listed in Part 3 of Schedule 1
 
 > Part 2B: inserted, on 6 September 2010, by section 7 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
+> Part 2B heading: amended, on 1 July 2019, by section 43(2) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
 > Part 2B heading: amended, on 5 December 2011, by section 43 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
-- [Section 24J: Authority to take bodily sample from person of or over 17 years arrested or intended to be charged with imprisonable offence or offence listed in Part 3 of Schedule](sections/0024j-authority-to-take-bodily-sample-from-person-of-or-over-17-years-arrest.md)
+- [Section 24J: Authority to take bodily sample from person of or over 18 years arrested or intended to be charged with imprisonable offence or offence listed in Part 3 of Schedule 1](sections/0024j-authority-to-take-bodily-sample-from-person-of-or-over-18-years-arrest.md)
 - [Section 24K: Authority to take bodily sample from young person arrested or intended to be charged with relevant offence](sections/0024k-authority-to-take-bodily-sample-from-young-person-arrested-or-intended.md)
 - [Section 24L: Relationship to Part 2](sections/0024l-relationship-to-part-2.md)
 - [Section 24M: Information to be given to person](sections/0024m-information-to-be-given-to-person.md)
@@ -138,7 +145,7 @@
 
 - [Section 30: Request to consent to taking of bodily sample](sections/0030-request-to-consent-to-taking-of-bodily-sample.md)
 - [Section 31: Form and content of notice](sections/0031-form-and-content-of-notice.md)
-- [Section 32: Section 30 not to apply to persons under 17](sections/0032-section-30-not-to-apply-to-persons-under-17.md)
+- [Section 32: Section 30 not to apply to persons under 18](sections/0032-section-30-not-to-apply-to-persons-under-18.md)
 - [Section 33: Dual requests](sections/0033-dual-requests.md)
 - [Section 34: Consent to taking of bodily sample](sections/0034-consent-to-taking-of-bodily-sample.md)
 - [Section 35: Right of person in custody to consult lawyer](sections/0035-right-of-person-in-custody-to-consult-lawyer.md)
@@ -150,9 +157,9 @@
 
 - [Section 39: Issue and service of databank compulsion notice](sections/0039-issue-and-service-of-databank-compulsion-notice.md)
 - [Section 39A: Form and content of databank compulsion notice](sections/0039a-form-and-content-of-databank-compulsion-notice.md)
-- [Section 39B: Form and content of databank compulsion notice issued in relation to person under age of 17 years](sections/0039b-form-and-content-of-databank-compulsion-notice-issued-in-relation-to-p.md)
+- [Section 39B: Form and content of databank compulsion notice issued in relation to person under age of 18 years](sections/0039b-form-and-content-of-databank-compulsion-notice-issued-in-relation-to-p.md)
 - [Section 39C: Date and place for taking of sample to be specified in databank compulsion notice](sections/0039c-date-and-place-for-taking-of-sample-to-be-specified-in-databank-compul.md)
-- [Section 39D: Parent or other person having care to be notified if Police suggest variation of databank compulsion notice issued in relation to person under age of 17 years](sections/0039d-parent-or-other-person-having-care-to-be-notified-if-police-suggest-va.md)
+- [Section 39D: Parent or other person having care to be notified if Police suggest variation of databank compulsion notice issued in relation to person under age of 18 years](sections/0039d-parent-or-other-person-having-care-to-be-notified-if-police-suggest-va.md)
 - [Section 40: Databank compulsion notice of no effect if conviction quashed](sections/0040-databank-compulsion-notice-of-no-effect-if-conviction-quashed.md)
 
 *Databank compulsion notice hearing*
@@ -212,7 +219,7 @@
 - [Section 50D: Form and effect of warrant issued under section 50C](sections/0050d-form-and-effect-of-warrant-issued-under-section-50c.md)
 - [Section 51: Suitably qualified persons and certain other persons, not compelled to take sample or be present](sections/0051-suitably-qualified-persons-and-certain-other-persons-not-compelled-to.md)
 - [Section 52: Who may be present when bodily sample taken](sections/0052-who-may-be-present-when-bodily-sample-taken.md)
-- [Section 52A: Who must be present when suspect under age of 17 years takes own buccal sample for suspect request or Part 2A request](sections/0052a-who-must-be-present-when-suspect-under-age-of-17-years-takes-own-bucca.md)
+- [Section 52A: Who must be present when suspect under age of 18 years takes own buccal sample for suspect request or Part 2A request](sections/0052a-who-must-be-present-when-suspect-under-age-of-18-years-takes-own-bucca.md)
 - [Section 53: Reasonable privacy to be afforded](sections/0053-reasonable-privacy-to-be-afforded.md)
 - [Section 54: Procedure for taking bodily sample pursuant to compulsion order or databank compulsion notice](sections/0054-procedure-for-taking-bodily-sample-pursuant-to-compulsion-order-or-dat.md)
 - [Section 54A: Procedure for taking bodily sample under Part 2B](sections/0054a-procedure-for-taking-bodily-sample-under-part-2b.md)
@@ -268,4 +275,5 @@
 
 ### Schedules
 
-- [Schedule : Relevant offences](schedules/9999-relevant-offences.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1: Relevant offences](schedules/0001-relevant-offences.md)

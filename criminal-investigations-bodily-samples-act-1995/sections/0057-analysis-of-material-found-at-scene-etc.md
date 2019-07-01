@@ -20,7 +20,7 @@
 
   then, if practicable, a part of that material sufficient for analysis shall, at the request of the person so charged, be made available to him or her or to any other person nominated by him or her.
 
-- **(2)** Subsection (1) applies with all necessary modifications to a buccal sample taken as a result of a Part 2A request if an application is made for a declaration that the suspect from whom the buccal sample is taken is in need of care or protection on the ground set out in section 14(1)﻿(e) of the Oranga Tamariki Act 1989.
+- **(2)** Subsection (1) applies with all necessary modifications to a buccal sample taken as a result of a Part 2A request if an application is made for a care or protection order for the suspect from whom the buccal sample is taken on the ground set out in section 14(1)﻿(e) of the Oranga Tamariki Act 1989.
 
 ## History
 
@@ -28,4 +28,5 @@
 - Section 57(1)﻿(b): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 57(1)﻿(c): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 57(2): added, on 15 April 2004, by section 36(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 57(2): amended, on 1 July 2019, by section 43(4) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 57(2): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

@@ -78,7 +78,7 @@
 
   **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
-  **parent**, in relation to a person who is under the age of 17 years,—
+  **parent**, in relation to a person who is under the age of 18 years,—
 
   - **(a)** means a parent or guardian of that person; and
 
@@ -96,15 +96,15 @@
 
   **relevant offence** means—
 
-  - **(a)** an offence against any of the provisions listed in Part 1 of the Schedule; or
+  - **(a)** an offence against any of the provisions listed in Part 1 of Schedule 1; or
 
-  - **(b)** an offence against any of the provisions listed in Part 2 of the Schedule; or
+  - **(b)** an offence against any of the provisions listed in Part 2 of Schedule 1; or
 
-  - **(ba)** an offence against any of the provisions listed in Part 3 of the Schedule; or
+  - **(ba)** an offence against any of the provisions listed in Part 3 of Schedule 1; or
 
-  - **(c)** an attempt to commit an offence against any of the provisions listed in Part 1, 2, or 3 of the Schedule if the offence is not itself specified as an attempt; or
+  - **(c)** an attempt to commit an offence against any of the provisions listed in Part 1, 2, or 3 of Schedule 1 if the offence is not itself specified as an attempt; or
 
-  - **(d)** conspiring with any person to commit an offence against any of the provisions listed in Part 1, 2, or 3 of the Schedule if the offence is not itself specified as a conspiracy; or
+  - **(d)** conspiring with any person to commit an offence against any of the provisions listed in Part 1, 2, or 3 of Schedule 1 if the offence is not itself specified as a conspiracy; or
 
   - **(e)** an offence punishable by a term of imprisonment of 7 years or more; or
 
@@ -156,7 +156,7 @@
 
   **video record** has the same meaning as in section 4 of the Evidence Act 2006
 
-  **young person** means a person of or over 14 years of age but under 17 years of age.
+  **young person** means a person of or over 14 years of age but under 18 years of age.
 
 - **(2)** For the purposes of this Act, 2 offences are related to one another if the elements of the 2 offences comprise substantially the same act or omission.
 
@@ -188,6 +188,7 @@
 - Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *parent*: amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) *parent* paragraph (b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *parent* paragraph (c): amended, on 15 April 2004, by section 5(8) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *Part 2A request*: inserted, on 15 April 2004, by section 5(9) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -195,11 +196,17 @@
 - Section 2(1) *Part 3 order*: inserted, on 15 April 2004, by section 5(9) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *prison officer*: substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) *relevant offence*: substituted, on 15 April 2004, by section 5(10) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) *relevant offence* paragraph (a): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 2(1) *relevant offence* paragraph (b): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) *relevant offence* paragraph (ba): inserted, on 6 September 2010, by section 4(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) *relevant offence* paragraph (ba): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 2(1) *relevant offence* paragraph (c): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) *relevant offence* paragraph (c): amended, on 6 September 2010, by section 4(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) *relevant offence* paragraph (d): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) *relevant offence* paragraph (d): amended, on 6 September 2010, by section 4(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *suitably qualified person*: inserted, on 15 April 2004, by section 5(11) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *suitably qualified person* paragraph (a)﻿(ii): amended, on 15 December 2005, by section 3 of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
 - Section 2(1) *triggering offence*: inserted, on 6 September 2010, by section 4(6) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *video record*: added, on 27 March 2008, by section 4 of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
 - Section 2(1) *young person*: added, on 6 September 2010, by section 4(6) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) *young person*: amended, on 1 July 2019, by section 39 of the Oranga Tamariki Legislation Act 2019 (2019 No 30).

@@ -24,7 +24,7 @@ If a constable makes a Part 2A request, the Police must—
 
   - **(viii)** that the suspect or any parent of the suspect is able to consult with any person (not being a constable) that he or she wishes before deciding whether or not to consent to the buccal sample being taken; and
 
-  - **(ix)** that the sample will be analysed and may, if it tends to confirm the suspect’s involvement in the offence, be used to make an application for a declaration that the suspect is in need of care or protection on the ground set out in section 14(1)﻿(e) of the Oranga Tamariki Act 1989, but may not be used to prosecute the suspect for any offence.
+  - **(ix)** that the sample will be analysed and may, if it tends to confirm the suspect’s involvement in the offence, be used to make an application for a care or protection order for the suspect on the ground set out in section 14(1)﻿(e) of the Oranga Tamariki Act 1989, but may not be used to prosecute the suspect for any offence.
 
 ## History
 
@@ -32,4 +32,5 @@ If a constable makes a Part 2A request, the Police must—
 - Section 24E: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 24E(c)﻿(ii): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 24E(c)﻿(viii): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 24E(c)﻿(ix): amended, on 1 July 2019, by section 43(4) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 24E(c)﻿(ix): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

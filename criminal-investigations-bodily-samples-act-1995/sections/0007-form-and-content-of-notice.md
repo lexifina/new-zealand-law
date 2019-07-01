@@ -6,7 +6,7 @@ Subject to section 8, every notice given pursuant to section 6(2)﻿(a)—
 
 - **(b)** shall contain the following particulars:
 
-  - **(i)** a statement that it is believed that the suspect has or may have committed an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule and is being requested to consent to the taking of a bodily sample:
+  - **(i)** a statement that it is believed that the suspect has or may have committed an imprisonable offence or offence against any of the provisions listed in Part 3 of Schedule 1 and is being requested to consent to the taking of a bodily sample:
 
   - **(ii)** a statement that there are reasonable grounds to believe that analysis of the sample would tend to confirm or disprove the suspect’s involvement in the commission of that offence:
 
@@ -38,6 +38,7 @@ Subject to section 8, every notice given pursuant to section 6(2)﻿(a)—
 
 ## History
 
+- Section 7(b)﻿(i): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 7(b)﻿(i): amended, on 5 December 2011, by section 35(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 7(b)﻿(i): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 7(b)﻿(viii): amended, on 5 December 2011, by section 35(2)﻿(a) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

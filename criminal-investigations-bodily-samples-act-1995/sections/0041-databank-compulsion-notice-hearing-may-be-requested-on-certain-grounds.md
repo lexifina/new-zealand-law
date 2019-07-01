@@ -6,7 +6,7 @@
 
   - **(a)** that—
 
-    - **(i)** the offence in relation to which the databank compulsion notice has been issued is not an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule; or
+    - **(i)** the offence in relation to which the databank compulsion notice has been issued is not an imprisonable offence or offence against any of the provisions listed in Part 3 of Schedule 1; or
 
     - **(ii)** the conviction for the offence in relation to which the databank compulsion notice has been issued is not a conviction to which this Part applies:
 
@@ -32,13 +32,13 @@
 
   - **(f)** that the person to whom the databank compulsion notice relates was not served with the notice:
 
-  - **(g)** if the person in relation to whom the databank compulsion notice has been issued is under the age of 17 years,—
+  - **(g)** if the person in relation to whom the databank compulsion notice has been issued is under the age of 18 years,—
 
     - **(i)** that person was not served with the notice; or
 
     - **(ii)** that all reasonable steps have not been taken to serve the parent or other person having the care of the person with a copy of the notice.
 
-- **(3)** If a databank compulsion notice is issued in relation to a person who is under the age of 17 years, that person’s parent or other person having the care of that person may request a hearing under any of the grounds set out in subsection (2).
+- **(3)** If a databank compulsion notice is issued in relation to a person who is under the age of 18 years, that person’s parent or other person having the care of that person may request a hearing under any of the grounds set out in subsection (2).
 
 - **(4)** In this section and section 41B, the **appropriate court** is the court before which the person to whom the databank compulsion notice relates was sentenced for the offence, or is due to appear for sentence for the offence, in relation to which the notice has been issued.
 
@@ -46,6 +46,7 @@
 
 - Section 41: substituted, on 15 April 2004, by section 23 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 41(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 41(2)﻿(a)﻿(i): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 41(2)﻿(a)﻿(i): amended, on 5 December 2013, by section 9(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 41(2)﻿(a)﻿(ii): amended, on 5 December 2013, by section 9(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 41(2)﻿(b): amended, on 5 December 2013, by section 9(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
@@ -53,4 +54,6 @@
 - Section 41(2)﻿(e)﻿(ii): amended, on 5 December 2013, by section 9(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 41(2)﻿(e)﻿(ii)﻿(A): amended, on 5 December 2013, by section 9(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 41(2)﻿(e)﻿(ii)﻿(B): amended, on 5 December 2013, by section 9(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)﻿(g): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 41(3): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 41(4): amended, on 5 December 2013, by section 9(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).

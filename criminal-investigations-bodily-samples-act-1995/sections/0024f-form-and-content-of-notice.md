@@ -22,7 +22,7 @@ A notice given under section 24E(a) must—
 
   - **(viii)** a statement that, if the suspect or a parent of the suspect consents to the taking of the sample, he or she may, at any time before the buccal sample is taken, withdraw his or her consent to it being taken:
 
-  - **(ix)** a statement that the sample will be analysed and may, if it tends to confirm the suspect’s involvement in the offence, be used to make an application for a declaration that the suspect is in need of care or protection on the ground set out in section 14(1)﻿(e) of the Oranga Tamariki Act 1989, but may not be used to prosecute the suspect for any offence:
+  - **(ix)** a statement that the sample will be analysed and may, if it tends to confirm the suspect’s involvement in the offence, be used to make an application for a care or protection order for the suspect on the ground set out in section 14(1)﻿(e) of the Oranga Tamariki Act 1989, but may not be used to prosecute the suspect for any offence:
 
   - **(x)** a summary of section 49A relating to who may take the buccal sample:
 
@@ -43,4 +43,5 @@ A notice given under section 24E(a) must—
 - Section 24F: inserted, on 15 April 2004, by section 19 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 24F(b)﻿(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 24F(b)﻿(vii): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 24F(b)﻿(ix): amended, on 1 July 2019, by section 43(4) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 24F(b)﻿(ix): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

@@ -2,7 +2,7 @@
 
 - **(1)** On the hearing of an application for a juvenile compulsion order, a Judge may make an order requiring the respondent to give a bodily sample if the Judge is satisfied that—
 
-  - **(a)** there is good cause to suspect that the respondent (being a person who is under the age of 17 years) has committed the offence to which the application relates; and
+  - **(a)** there is good cause to suspect that the respondent (being a person who is under the age of 18 years) has committed the offence to which the application relates; and
 
   - **(b)** the respondent may lawfully be prosecuted for that offence (being, in the case of a suspect who is a child or was a child at the time the offence is alleged to have been committed,—
 
@@ -74,6 +74,7 @@
 
 - Section 23 heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 23(1)﻿(a): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 23(1)﻿(a): amended, on 5 December 2011, by section 41 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 23(1)﻿(b): substituted, on 1 October 2010, by section 55(4) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 23(1)﻿(b)﻿(iii)﻿(A): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

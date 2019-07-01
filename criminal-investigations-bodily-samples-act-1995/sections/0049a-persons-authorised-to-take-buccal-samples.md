@@ -1,14 +1,14 @@
 # Section 49A: Persons authorised to take buccal samples
 
-- **(1)** If a buccal sample is being taken pursuant to a compulsion order or databank compulsion notice or under Part 2B from a person of or over the age of 17 years, he or she may elect to—
+- **(1)** If a buccal sample is being taken pursuant to a compulsion order or databank compulsion notice or under Part 2B from a person of or over the age of 18 years, he or she may elect to—
 
   - **(a)** take the buccal sample himself or herself under the supervision of a constable; or
 
   - **(b)** have the buccal sample taken by a suitably qualified person.
 
-- **(2)** If a buccal sample is being taken pursuant to a suspect request or a databank request from a person of or over the age of 17 years, the buccal sample must be taken by the person from whom the buccal sample is to be taken himself or herself under the supervision of a constable.
+- **(2)** If a buccal sample is being taken pursuant to a suspect request or a databank request from a person of or over the age of 18 years, the buccal sample must be taken by the person from whom the buccal sample is to be taken himself or herself under the supervision of a constable.
 
-- **(3)** If a buccal sample is being taken under this Act from a person of or over the age of 14 years but under the age of 17 years, he or she may elect to—
+- **(3)** If a buccal sample is being taken under this Act from a person of or over the age of 14 years but under the age of 18 years, he or she may elect to—
 
   - **(a)** take the buccal sample himself or herself under the supervision of a constable; or
 
@@ -41,9 +41,12 @@
 ## History
 
 - Section 49A: inserted, on 15 April 2004, by section 27 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 49A(1): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 49A(1): amended, on 6 September 2010, by section 13(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 49A(1)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 49A(2): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 49A(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 49A(3): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 49A(3)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 49A(3)﻿(b): amended, on 6 September 2010, by section 13(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 49A(3)﻿(c): added, on 6 September 2010, by section 13(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

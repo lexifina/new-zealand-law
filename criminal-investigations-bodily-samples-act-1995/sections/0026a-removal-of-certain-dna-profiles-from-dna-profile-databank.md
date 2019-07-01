@@ -45,7 +45,7 @@
 >
 > During a 4-year retention period for a section 282 order, 2 further section 282 orders are made against the person.
 
-  - **(c)** in any other case (whether the person is a young person or of or over the age of 17 years), no fixed retention period is specified by this Act.
+  - **(c)** in any other case (whether the person is a young person or of or over the age of 18 years), no fixed retention period is specified by this Act.
 
 - **(6)** The profile must be removed from the databank no later than 10 years after the date on which the person ceases to be subject to a sentence of imprisonment in respect of the offence, or, in any other case, no later than 10 years after the date of conviction, if—
 
@@ -53,11 +53,11 @@
 
     - **(i)** the person to whom the profile relates was a young person on the date of the offence referred to in section 26(a) or, as the case may be, section 26(ab), and a court imposed a community-based sentence in respect of the offence; or
 
-    - **(ii)** the person to whom the profile relates was of or over 17 years of age on the date of the offence referred to in section 26(a) or, as the case may be, section 26(ab); and
+    - **(ii)** the person to whom the profile relates was of or over 18 years of age on the date of the offence referred to in section 26(a) or, as the case may be, section 26(ab); and
 
   - **(b)** the conviction was for an offence that was not a relevant offence at the time of the conviction; and
 
-  - **(c)** the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule since the date of the conviction.
+  - **(c)** the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of Schedule 1 since the date of the conviction.
 
 ## History
 
@@ -72,4 +72,7 @@
 - Section 26A(3)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 26A(4): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 26A(5)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 26A(5)﻿(c): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 26A(6): added, on 5 December 2011, by section 46 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26A(6)﻿(a)﻿(ii): amended, on 1 July 2019, by section 43(1) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 26A(6)﻿(c): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
