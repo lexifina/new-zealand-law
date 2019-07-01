@@ -3,5 +3,3 @@
 Replace the cross-heading above section 133 with:
 
 ### Transitional provisions on enactment of this Act
-
-.

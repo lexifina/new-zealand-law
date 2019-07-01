@@ -4,6 +4,4 @@
 
   **contact** has the meaning given to it by section 8 of the Care of Children Act 2004
 
-  .
-
 - **(2)** In section 2, repeal the definitions of **approved agency**, **programme**, and **programme provider**.

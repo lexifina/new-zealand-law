@@ -52,9 +52,9 @@ In this Part, unless the context otherwise requires,—
 
 - **(1)** The Secretary may decide to grant, suspend, or cancel an approval of a person or an organisation as a service provider.
 
-- **(2)** A person or an organisation seeking an approval under subsection (1) must follow the process (if any) prescribed by regulations made under section 127(a)(i).
+- **(2)** A person or an organisation seeking an approval under subsection (1) must follow the process (if any) prescribed by regulations made under section 127(a)﻿(i).
 
-- **(3)** In deciding whether to grant, suspend, or cancel an approval under subsection (1), the Secretary must apply the criteria (if any) prescribed by regulations made under section 127(a)(ii).
+- **(3)** In deciding whether to grant, suspend, or cancel an approval under subsection (1), the Secretary must apply the criteria (if any) prescribed by regulations made under section 127(a)﻿(ii).
 
 - **(4)** The Secretary must publish on an Internet site maintained by or on behalf of the Ministry of Justice a list of service providers.
 
@@ -72,7 +72,7 @@ In this Part, unless the context otherwise requires,—
 
     - **(iii)** a specified person; and
 
-  - **(b)** a specified person (other than a child) may request the Registrar to authorise the provision of a safety programme to that specified person if no request has been made under paragraph (a)(iii).
+  - **(b)** a specified person (other than a child) may request the Registrar to authorise the provision of a safety programme to that specified person if no request has been made under paragraph (a)﻿(iii).
 
 - **(2)** Where, at the time the protection order is made, the applicant has not made a request pursuant to this section, and the applicant is not legally represented, the Judge or the Registrar must cause the applicant to be informed of the applicant's right to make such a request.
 
@@ -114,7 +114,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(b)** the respondent may, within those 10 working days, notify the court that he or she objects to the direction.
 
-- **(3)** Where the respondent notifies the court, in accordance with subsection (2)(b), that he or she objects to the direction,—
+- **(3)** Where the respondent notifies the court, in accordance with subsection (2)﻿(b), that he or she objects to the direction,—
 
   - **(a)** the Registrar must, if the respondent wishes to be heard, assign a hearing date, which must be—
 
@@ -174,7 +174,7 @@ As soon as possible after receiving a notification under section 51G, the servic
 
   - **(b)** arrange for the protected person to be advised of the service provider's concerns.
 
-- **(4)** On receiving a copy of a notification under subsection (3)(a), the Judge may make such orders or directions as the Judge thinks fit in the circumstances.
+- **(4)** On receiving a copy of a notification under subsection (3)﻿(a), the Judge may make such orders or directions as the Judge thinks fit in the circumstances.
 
 ## 51J: Referral to different service provider
 
@@ -194,7 +194,7 @@ As soon as possible after receiving a notification under section 51G, the servic
 
     - **(ii)** any other information relating to the respondent that is held by the service provider.
 
-- **(3)** After receiving a notification under subsection (2)(a) and the information referred to in subsection (2)(b), the Registrar must make a new referral under section 51G to a service provider that is able to provide an appropriate programme to the respondent.
+- **(3)** After receiving a notification under subsection (2)﻿(a) and the information referred to in subsection (2)﻿(b), the Registrar must make a new referral under section 51G to a service provider that is able to provide an appropriate programme to the respondent.
 
 ## 51K: Judge may discharge direction to attend non-violence programme in certain cases
 
@@ -212,7 +212,7 @@ As soon as possible after receiving a notification under section 51G, the servic
 
 - **(3)** When a matter is brought to the attention of a Judge under subsection (2), the Judge must—
 
-  - **(a)** discharge the direction made under section 51D(1)(b); and
+  - **(a)** discharge the direction made under section 51D(1)﻿(b); and
 
   - **(b)** make such other orders or directions as the Judge thinks fit in the circumstances.
 
@@ -234,7 +234,7 @@ As soon as possible after receiving a notification under section 51G, the servic
 
   - **(b)** bring the matter to the attention of a Judge.
 
-- **(5)** When a matter is brought to the attention of a Judge under subsection (4)(b), the Judge may make such further directions as the Judge thinks fit in the circumstances.
+- **(5)** When a matter is brought to the attention of a Judge under subsection (4)﻿(b), the Judge may make such further directions as the Judge thinks fit in the circumstances.
 
 ## 51M: Notice to be given to court if continued provision of non-violence programme inappropriate
 
@@ -250,13 +250,13 @@ As soon as possible after receiving a notification under section 51G, the servic
 
   - **(b)** send to the Registrar all information relating to the respondent that is held by the service provider.
 
-- **(3)** After receiving a notification under subsection (2)(a) and the information referred to in subsection (2)(b), the Registrar must—
+- **(3)** After receiving a notification under subsection (2)﻿(a) and the information referred to in subsection (2)﻿(b), the Registrar must—
 
   - **(a)** make a new referral under section 51G to a different service provider; or
 
   - **(b)** bring the matter to the attention of a Judge.
 
-- **(4)** When a matter is brought to the attention of a Judge under subsection (3)(b), the Judge may make such other orders or directions as the Judge thinks fit in the circumstances.
+- **(4)** When a matter is brought to the attention of a Judge under subsection (3)﻿(b), the Judge may make such other orders or directions as the Judge thinks fit in the circumstances.
 
 ### Non-compliance with direction to attend assessment and non-violence programme
 
@@ -280,11 +280,11 @@ As soon as possible after receiving a notification under section 51G, the servic
 
   - **(b)** bring the matter to the attention of a Judge so that the Judge may consider whether to exercise the power conferred by section 51P in relation to the respondent.
 
-- **(2)** If the Registrar exercises the powers under section 82 in the manner allowed by subsection (1)(a), then, subject to any regulations made under this Act, section 82 applies so far as applicable and with the necessary modifications as if the respondent were a witness in proceedings.
+- **(2)** If the Registrar exercises the powers under section 82 in the manner allowed by subsection (1)﻿(a), then, subject to any regulations made under this Act, section 82 applies so far as applicable and with the necessary modifications as if the respondent were a witness in proceedings.
 
 ## 51P: Judge may call respondent before court
 
-- **(1)** If, under section 51O(1)(b), a Registrar brings a matter to the attention of a Judge, subsection (2) applies.
+- **(1)** If, under section 51O(1)﻿(b), a Registrar brings a matter to the attention of a Judge, subsection (2) applies.
 
 - **(2)** A Judge may exercise the powers under section 82 to call the respondent before the court.
 
@@ -292,7 +292,7 @@ As soon as possible after receiving a notification under section 51G, the servic
 
 ## 51Q: Respondent called before court
 
-- **(1)** If a respondent appears before the court under section 51O(1)(a) or 51P(2), the court may, after hearing from the respondent, confirm, vary, or discharge the direction or change the terms of attendance.
+- **(1)** If a respondent appears before the court under section 51O(1)﻿(a) or 51P(2), the court may, after hearing from the respondent, confirm, vary, or discharge the direction or change the terms of attendance.
 
 - **(2)** If the court confirms or varies a direction under subsection (1), the Judge must warn the respondent that non-compliance with the direction is an offence punishable by imprisonment.
 
@@ -320,7 +320,7 @@ As soon as possible after receiving a notification under section 51G, the servic
 
     - **(iii)** of any concerns that the service provider has about the safety of the protected person advised in that report.
 
-- **(3)** On receiving a copy of a report under subsection (2)(a), the Judge may make such orders or directions as the Judge thinks fit in the circumstances.
+- **(3)** On receiving a copy of a report under subsection (2)﻿(a), the Judge may make such orders or directions as the Judge thinks fit in the circumstances.
 
 ### Confidentiality of information
 
@@ -352,7 +352,7 @@ As soon as possible after receiving a notification under section 51G, the servic
 
     - **(i)** section 51J(3):
 
-    - **(ii)** section 51M(3)(a):
+    - **(ii)** section 51M(3)﻿(a):
 
   - **(c)** for the purpose of any proceedings under—
 

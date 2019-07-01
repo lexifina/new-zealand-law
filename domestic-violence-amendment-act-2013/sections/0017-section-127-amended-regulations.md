@@ -10,8 +10,6 @@
 
   - **(b)** prescribing the amount of fees and expenses, or a method for calculating the amount of fees and expenses, payable for the provision of assessments and programmes under Part 2A:
 
-  .
-
-- **(2)** In section 127(f), replace section 81 with section 81(1)(c).
+- **(2)** In section 127(f), replace section 81 with section 81(1)﻿(c).
 
 - **(3)** In section 127(g), replace section 42 with section 51O or 51P.
