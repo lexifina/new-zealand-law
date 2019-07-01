@@ -5,5 +5,3 @@
 - **(2)** In Schedule 1, insert in its appropriate alphabetical order:
 
   West Coast Wind-blown Timber (Conservation Lands) Act 2014
-
-  .
