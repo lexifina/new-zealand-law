@@ -538,7 +538,7 @@
 
     - **(iv)** a high-value dealer:
 
-    - **(v)** the New Zealand Racing Board; and
+    - **(v)** the Racing Industry Transition Agency; and
 
   - **(b)** includes—
 
@@ -682,6 +682,7 @@
 - Section 5(1) *real estate agent*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *regulator*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *reporting entity* paragraph (a): replaced, on 11 August 2017, by section 5(8) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *reporting entity* paragraph (a)﻿(v): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
 - Section 5(1) *search warrant*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *security*: repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 5(1) *superannuation scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

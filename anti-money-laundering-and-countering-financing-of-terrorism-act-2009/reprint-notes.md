@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Racing Reform Act 2019 (2019 No 32): section 25(2)
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 2
 
