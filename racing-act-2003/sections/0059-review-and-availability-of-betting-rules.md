@@ -1,12 +1,12 @@
 # Section 59: Review and availability of betting rules
 
-- **(1)** As soon as practicable after making or altering any rules under section 52 or section 54, the Board must send a copy of the rules or amended rules to the Minister.
+- **(1)** As soon as practicable after making or altering any rules under section 52 or section 54, the Agency must send a copy of the rules or amended rules to the Minister.
 
 - **(2)** Rules made under section 52 or 54 are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(3)** Rules made under section 52 or section 54 must be notified in the *Gazette*, and come into force on the date specified for the purpose in the rules (which must not be earlier than the date of their notification) or, if no date is specified, on the date of notification.
 
-- **(4)** The Board must make copies of any rules made under section 52 or section 54 available—
+- **(4)** The Agency must make copies of any rules made under section 52 or section 54 available—
 
   - **(a)** for inspection free of charge at each of its offices; and
 
@@ -14,4 +14,6 @@
 
 ## History
 
+- Section 59(1): amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
 - Section 59(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 59(4): amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).

@@ -1,27 +1,23 @@
 # Section 11: Membership of governing body
 
-- **(1)** The governing body consists of 7 members, acceptable to the Minister, as follows:
+- **(1)** The governing body may consist of up to 7 members appointed by the Minister.
 
-  - **(a)** an independent chairperson appointed by the Minister after consultation with the racing industry; and
+- **(2)** An appointment must be made by written notice to the person concerned.
 
-  - **(b)** 1 person appointed by the Minister on the nomination of New Zealand Thoroughbred Racing Incorporated; and
+- **(3)** The Minister must appoint a chairperson from among the members.
 
-  - **(c)** 1 person appointed by the Minister on the nomination of Harness Racing New Zealand Incorporated; and
+- **(4)** In appointing members, the Minister must have regard to the need for the governing body to have available to it, collectively, from its members,—
 
-  - **(d)** 1 person appointed by the Minister on the nomination of the New Zealand Greyhound Racing Association (Incorporated); and
+  - **(a)** knowledge of, or experience in, the racing industry and sport administration at a national level; and
 
-  - **(e)** 3 persons appointed by the Minister on the advice of the nomination advisory panel referred to in section 12, and following the nomination and consultation process described in that section.
+  - **(b)** expertise in organisational change and governance, including relevant commercial or legal expertise to manage organisational change; and
 
-- **(2)** A person who is a chairperson of a racing code may not be appointed or hold office as a member of the governing body under subsection (1)﻿(b) to (e) unless the person resigns from that position before taking up the appointment, but any other person (including any member of the governing body of a code) may be appointed and hold office as such.
+  - **(c)** expertise in business, marketing, or economics.
 
-- **(3)** An appointment under subsection (1) is for a period not exceeding 3 years, but—
+- **(5)** The Minister must notify an appointment in the *Gazette* as soon as practicable after making the appointment.
 
-  - **(a)** a member continues to hold office until the member is reappointed or the member's successor is appointed; and
+- **(6)** An appointed person holds office during the transition period and, if a vacancy occurs during that period, an appointment may be made by the Minister to fill that vacancy for the remainder of the period.
 
-  - **(b)** if a vacancy occurs during the period, an appointment may be made by the Minister to fill that vacancy for the remainder of the period.
+## History
 
-- **(4)** The Minister may appoint a person to be a member of the Board under subsection (1) only if the Minister is satisfied that the person is qualified to be a member by virtue of the person's—
-
-  - **(a)** knowledge of, or experience in, the racing industry; or
-
-  - **(b)** expertise in business, marketing, or economics.
+- Section 11: replaced, on 1 July 2019, by section 11 of the Racing Reform Act 2019 (2019 No 32).

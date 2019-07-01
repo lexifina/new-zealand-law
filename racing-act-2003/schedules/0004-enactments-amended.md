@@ -1,6 +1,6 @@
 # Schedule 4: Enactments amended
 
-*Made under s 69*
+*Made under s 69*
 
 ### Financial Transactions Reporting Act 1996 (1996 No 9)
 

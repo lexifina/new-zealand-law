@@ -50,13 +50,17 @@
 
 ## 5: Remuneration and allowances
 
-There may be paid, out of the funds of the Authority, to the members of the Authority the remuneration by way of fees, salary, or allowances and travelling allowances and expenses that may be approved by the Board after consultation with the racing codes to which this schedule applies.
+There may be paid, out of the funds of the Authority, to the members of the Authority the remuneration by way of fees, salary, or allowances and travelling allowances and expenses that may be approved by the Agency after consultation with the racing codes to which this schedule applies.
+
+> Schedule 3 clause 5: amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
 
 ## 6: Employees of Authority
 
-- **(1)** The Authority may, with the written consent of the Board, employ those persons that it thinks necessary for the efficient performance and exercise of its functions and powers under this Act.
+- **(1)** The Authority may, with the written consent of the Agency, employ those persons that it thinks necessary for the efficient performance and exercise of its functions and powers under this Act.
 
 - **(2)** Persons employed under subclause (1) must be employed on the terms and conditions of employment and paid the salaries and allowances that the Authority may determine.
+
+> Schedule 3 clause 6(1): amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
 
 ## 7: Superannuation or retiring allowances
 
@@ -78,11 +82,11 @@ There may be paid, out of the funds of the Authority, to the members of the Auth
 
 ## 9: Funds of Authority
 
-- **(1)** The Board must ensure that the Authority receives those sums of money that are required for the effective carrying out and exercise of the functions, powers, and duties of the Authority, the judicial committees, and the appeals tribunals.
+- **(1)** The Agency must ensure that the Authority receives those sums of money that are required for the effective carrying out and exercise of the functions, powers, and duties of the Authority, the judicial committees, and the appeals tribunals.
 
 - **(2)** The funds of the Authority consist of—
 
-  - **(a)** all money paid to the Authority by the Board under subclause (1):
+  - **(a)** all money paid to the Authority by the Agency under subclause (1):
 
   - **(b)** any money that may be paid to the Authority by a recognised industry organisation:
 
@@ -93,6 +97,10 @@ There may be paid, out of the funds of the Authority, to the members of the Auth
   - **(e)** all money received by the Authority from the sale or other disposal of any of its real or personal property:
 
   - **(f)** all accumulations of income derived from the money.
+
+> Schedule 3 clause 9(1): amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
+
+> Schedule 3 clause 9(2)﻿(a): amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
 
 ## 10: Bank accounts
 
@@ -110,11 +118,15 @@ Without limiting the terms of any trust or endowment, any money held by, or on b
 
 - **(a)** in accordance with the provisions of the Trustee Act 1956 that relate to the investment of trust funds; or
 
-- **(b)** in any other manner that the Authority, with the prior approval of the Board, may determine.
+- **(b)** in any other manner that the Authority, with the prior approval of the Agency, may determine.
+
+> Schedule 3 clause 11(b): amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
 
 ## 12: Borrowing powers
 
-The Authority may, with the prior written approval of the Board, borrow money by way of overdraft, mortgage, debentures, bonds, or otherwise, and may mortgage or charge any of its real or personal property, whether present or future, in the manner it thinks fit.
+The Authority may, with the prior written approval of the Agency, borrow money by way of overdraft, mortgage, debentures, bonds, or otherwise, and may mortgage or charge any of its real or personal property, whether present or future, in the manner it thinks fit.
+
+> Schedule 3 clause 12: amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
 
 ## 13: Accounts and audit
 
@@ -130,7 +142,9 @@ The Authority may, with the prior written approval of the Board, borrow money by
 
 ## 14: Annual report
 
-As soon as practicable after 31 July in each year, the Authority must deliver to the Minister, to each of the racing codes, and to the Board a report of its proceedings and operations for the previous racing year, and must attach to the report a copy of its audited accounts.
+As soon as practicable after 31 July in each year, the Authority must deliver to the Minister, to each of the racing codes, and to the Agency a report of its proceedings and operations for the previous racing year, and must attach to the report a copy of its audited accounts.
+
+> Schedule 3 clause 14: amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
 
 ### Judicial committees
 

@@ -1,3 +1,7 @@
 # Section 78: Final reports and accounts
 
-The Board must perform the duties of NZRIB and TAB under sections 21, 22, 77, and 78 of the Racing Act 1971 for the racing year or part of the racing year ending on the day before the commencement of this Act.
+*[repealed]*
+
+## History
+
+- Section 78: repealed, on 1 July 2019, by section 23 of the Racing Reform Act 2019 (2019 No 32).

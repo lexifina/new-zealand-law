@@ -6,7 +6,7 @@
 
   - **(b)** makes a bet on behalf of any person under 18 years.
 
-- **(2)** Every member, officer, agent or employee of a racing club, or of the Board, or of an agent of the Board, commits an offence who—
+- **(2)** Every member, officer, agent or employee of a racing club, or of the Agency, or of an agent of the Agency, commits an offence who—
 
   - **(a)** receives, registers, or takes into account a bet by a person under 18 years, whether the bet is made by that person on his or her own behalf or on behalf of any other person; or
 
@@ -32,11 +32,13 @@
 
   **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
 
-  **bet** means a bet made with the Board (whether directly or through a racing club or other agent) or a racing club conducting equalisator betting.
+  **bet** means a bet made with the Agency (whether directly or through a racing club or other agent) or a racing club conducting equalisator betting.
 
 ## History
 
 - Section 63: replaced, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 63(2): amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
 - Section 63(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 63(6) *approved evidence of age document*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 63(6) *bet*: amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
 - Section 63(6) *evidence of age document*: repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).

@@ -1,6 +1,6 @@
 # Schedule 6: Enactments repealed
 
-*Made under s 70*
+*Made under s 70*
 
 ### Finance Act 1977 (1977 No 75)
 

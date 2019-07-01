@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Racing Reform Act 2019
+
 District Court Act 2016 (2016 No 49): section 261
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
@@ -32,8 +34,6 @@ Legislation Act 2012 (2012 No 119): section 77(3)
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
-
-Racing Amendment Act 2007
 
 Racing Amendment Act 2006
 

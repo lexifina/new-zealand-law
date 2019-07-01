@@ -22,4 +22,8 @@
 
   - **(i)** any other matters relating to the conduct of races and racing that the racing code thinks fit.
 
-- **(3)** As soon as practicable after the date of commencement of this Act, each racing code must send to the Board a copy of its racing rules that were in force immediately before that date, and those rules must be regarded as having been made for the purposes of subsection (1).
+- **(3)** As soon as practicable after the date of commencement of this Act, each racing code must send to the Agency a copy of its racing rules that were in force immediately before that date, and those rules must be regarded as having been made for the purposes of subsection (1).
+
+## History
+
+- Section 29(3): amended, on 1 July 2019, by section 25(1) of the Racing Reform Act 2019 (2019 No 32).
