@@ -40,4 +40,5 @@
 ## History
 
 - Section 142AB: inserted, on 1 April 2018, by section 359 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 142AB: so far as it relates to income tax (within the meaning of section YA 1 of the Income Tax Act 2007), brought into force, on 18 July 2019, by clause 2 of the Taxation (New Due Date for New and Increased Assessments) Commencement Order 2019 (LI 2019/21).
 - Section 142AB: so far as it relates to goods and services tax, brought into force, on 18 June 2018, by clause 2 of the Taxation (New Due Date for New and Increased Assessments) Commencement Order 2018 (LI 2018/73).
