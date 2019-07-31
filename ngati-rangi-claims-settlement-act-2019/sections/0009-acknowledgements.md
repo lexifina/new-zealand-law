@@ -14,7 +14,7 @@
 
 ### Te Tiriti o Waitangi
 
-- **(2)** E whakaae ana te Karauna i te wā i waitohutia e ngā rangatira o Ngāti Rangi te Tiriti o Waitangi he whakaū tērā i tō rātou mana motuhake me te tino rangatiranga.
+- **(2)** E whakaae ana te Karauna i te wā i waitohutia e ngā rangatira o Ngāti Rangi te Tiriti o Waitangi he whakaū tērā i tō rātou mana motuhake me te tino rangatiratanga.
   E whakaae ana te Karauna e whai ana a Ngāti Rangi ki te whakaū i tōna mana motuhake me te whiri i ngā taura here ki te Karauna, engari, kāore te Karauna i ū ki te whakahōnore i taua whanaungatanga, nā konei, i takahia ngā mōtika o Ngāti Rangi i raro i te Tiriti o Waitangi.
 
 ### Ngā Ture Hoia

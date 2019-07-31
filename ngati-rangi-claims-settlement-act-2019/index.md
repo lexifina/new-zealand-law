@@ -244,7 +244,7 @@
 #### Subpart 3: Ngā Wai Tōtā o Te Waiū
 
 - [Section 114: Establishment of Ngā Wai Tōtā o Te Waiū](sections/0114-establishment-of-nga-wai-tota-o-te-waiu.md)
-- [Section 115: Purpose of Ngā Wai Tōtā](sections/0115-purpose-of-nga-wai-tota.md)
+- [Section 115: Purposes of Ngā Wai Tōtā](sections/0115-purposes-of-nga-wai-tota.md)
 - [Section 116: Functions of Ngā Wai Tōtā](sections/0116-functions-of-nga-wai-tota.md)
 - [Section 117: Capacity](sections/0117-capacity.md)
 - [Section 118: Members of Ngā Wai Tōtā](sections/0118-members-of-nga-wai-tota.md)

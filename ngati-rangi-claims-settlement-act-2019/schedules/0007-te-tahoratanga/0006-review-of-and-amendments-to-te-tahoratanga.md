@@ -10,8 +10,8 @@
 
 - **(3)** If Ngā Wai Tōtā considers, as a result of the review, that Te Tāhoratanga should be amended in a material way, the amendment must be prepared and approved in accordance with clauses 2 and 3, with all necessary modifications, as if the review of the document were the preparation of the draft Te Tāhoratanga.
 
-- **(4)** If Ngā Wai Tōtā considers that Te Tāhoratanga should be amended in a way that is not material, Ngā Wai Tōtā—
+- **(4)** If Ngā Wai Tōtā considers that Te Tāhoratanga should be amended in a way that is not material, Ngā Wai Tōtā may—
 
-  - **(a)** may approve the amendment; and
+  - **(a)** approve the amendment; and
 
-  - **(b)** give public notice of the amendment in accordance with clause 4(1).
+  - **(b)** give public notice of the amendment in accordance with clause 4.

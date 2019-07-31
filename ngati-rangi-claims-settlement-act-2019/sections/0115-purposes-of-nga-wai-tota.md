@@ -1,4 +1,4 @@
-# Section 115: Purpose of Ngā Wai Tōtā
+# Section 115: Purposes of Ngā Wai Tōtā
 
 The purposes of Ngā Wai Tōtā are to—
 

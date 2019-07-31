@@ -2,9 +2,9 @@
 
 - **(1)** Two members of Te Pae Ao must be appointed by the trustees and 2 members must be appointed by the Director-General.
 
-- **(2)** A member is not appointed unless the appointer gives written notice to the other appointer—
+- **(2)** A member is not appointed unless the appointer gives written notice to the other appointer of—
 
-  - **(a)** of the members proposed for the committee, with the full name, address, and other contact details of each person proposed; and
+  - **(a)** the members proposed for the committee, with the full name, address, and other contact details of each person proposed; and
 
   - **(b)** the date on which the appointment takes effect, which must not be earlier than the date of the notice.
 
