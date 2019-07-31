@@ -37,3 +37,5 @@ Customs and Excise Act 1996 (1996 No 27): sections 289(1), 290(1)
 Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131)
 
 Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43)
+
+Trade (Anti-dumping and Countervailing Duties) Act 1988 (1988 No 158): section 14AA(6)
