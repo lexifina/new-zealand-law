@@ -1,0 +1,25 @@
+# Clause 1: Acts to which section 109(2) refers
+
+Section 109(2) applies to the following Acts:
+
+- **(a)** Biosecurity Act 1993 (in relation to functions performed by local authorities):
+
+- **(b)** Conservation Act 1987 (in relation to functions performed by the Minister of Conservation and the Director-General of Conservation, and in relation to freshwater management and freshwater fisheries management functions performed by the New Zealand Fish and Game Council):
+
+- **(c)** Local Government Act 1974:
+
+- **(d)** Local Government Act 2002:
+
+- **(e)** Marine Mammals Protection Act 1978 (in relation to the declaration of a marine mammal sanctuary, and in relation to the approval of a population management plan):
+
+- **(f)** Marine Reserves Act 1971 (in relation to decisions establishing a marine reserve):
+
+- **(g)** National Parks Act 1980:
+
+- **(h)** New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008:
+
+- **(i)** Reserves Act 1977:
+
+- **(j)** Resource Management Act 1991 (in relation to preparing, varying, changing, or approving a regional policy statement, regional plan, or district plan):
+
+- **(k)** Walking Access Act 2008 (in relation to functions performed by the New Zealand Walking Access Commission).
