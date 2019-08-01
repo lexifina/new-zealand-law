@@ -34,15 +34,13 @@ In this Part, unless the context otherwise requires,—
 
   - **(iii)** a bulk supplier to a networked supplier; or
 
-  - **(iv)** a networked supplier to any other networked supplier; or
+  - **(iv)** a networked supplier to any other networked supplier
 
-  - **(v)** a networked supplier to a designated port or airport; or
+  - **(v)**
 
-  - **(vi)** any designated port or airport to any networked supplier or to any water carrier
+  - **(vi)**
 
 **designated officer** means a person designated under section 7A as a medical officer of health, or as a health protection officer
-
-**designated port or airport** means a port or airport for the time being approved under section 37(1) of the Biosecurity Act 1993 or treated as designated under section 184 of that Act, as a place of first arrival for all craft or craft of specified kinds or descriptions
 
 **determinand** means—
 
@@ -84,7 +82,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** to avoid doubt, does not include any water used by animals or for irrigation purposes that does not enter a dwellinghouse or other building in which water is drunk by people or in which other domestic and food preparation use occurs
 
-**drinking-water assessor** means a drinking-water assessor appointed under section 69ZK; and includes, in the case of a drinking-water assessor that is an agency, an employee or a contractor of that agency engaged in carrying out the functions of a drinking-water assessor
+**drinking-water assessor** means an individual appointed under section 69ZK as a drinking-water assessor
 
 **drinking-water emergency declaration** means a declaration under section 69ZZA
 
@@ -106,7 +104,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(ii)** a water carrier; and
 
-  - **(iii)** every person who operates a designated port or airport; and
+  - **(iii)**
 
   - **(iv)** a bulk supplier; and
 
@@ -129,8 +127,6 @@ In this Part, unless the context otherwise requires,—
 **large drinking-water supply** means a drinking-water supply that is used to supply drinking water to more than 10 000 people for at least 60 days per year
 
 **maximum acceptable value**, in relation to a determinand, means a value stated in the drinking-water standards as the maximum extent to which drinking water may contain or exhibit that determinand without being likely to present a significant risk to an average person consuming that water over a lifetime
-
-**medical officer of health** includes any medical officer of health whose health district includes any place to which any intended action or other thing relates (whether or not the action or thing also has effect in another health district)
 
 **medium drinking-water supply** means a drinking-water supply that is used to supply drinking water to between 5 001 and 10 000 people (inclusive) for at least 60 days per year
 
@@ -208,11 +204,11 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** a large, medium, minor, small, or neighbourhood drinking-water supply from which 75% or more of the water supplied—
 
-  - **(i)** is used for the purposes of commercial agriculture; and
+  - **(i)** is used for the purposes of agriculture; and
 
   - **(ii)** does not enter a dwellinghouse or other building in which water is drunk by people or other domestic and food preparation use occurs; but
 
-- **(b)** does not include a drinking-water supply using a single connection to provide water to—
+- **(b)** does not include that part of a drinking-water supply that uses a single connection to provide water to—
 
   - **(i)** a town; or
 
@@ -283,6 +279,14 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 69G: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69G *critical points* paragraph (b)﻿(v): repealed, on 1 August 2019, by section 18(1) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69G *critical points* paragraph (b)﻿(vi): repealed, on 1 August 2019, by section 18(1) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69G *designated port or airport*: repealed, on 1 August 2019, by section 18(2) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69G *drinking water* paragraph (b): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 69G *drinking-water assessor*: replaced, on 1 August 2019, by section 18(3) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69G *drinking-water supplier* paragraph (b)﻿(iii): repealed, on 1 August 2019, by section 18(4) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69G *medical officer of health*: repealed, on 1 August 2019, by section 18(2) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69G *public health risk management plan*: repealed, on 5 December 2013, by section 4(1) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69G *rural agricultural drinking-water supply* paragraph (a)﻿(i): amended, on 1 August 2019, by section 18(5) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69G *rural agricultural drinking-water supply* paragraph (b): amended, on 1 August 2019, by section 18(6) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69G *water safety plan*: inserted, on 5 December 2013, by section 4(2) of the Health Amendment Act 2013 (2013 No 119).

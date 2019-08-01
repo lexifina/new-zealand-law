@@ -10,7 +10,7 @@
 
     - **(ii)** a duplicate sample is given to that representative or left at the premises; and
 
-  - **(c)** must not, in the case of a drinking-water assessor or designated officer who is not a medical officer of health, exercise any power conferred by section 69ZP(1)﻿(a), unless that assessor or officer has obtained, in respect of the particular exercise of the power, the written approval of a medical officer of health; and
+  - **(c)** must not, in the case of a drinking-water assessor, exercise any power conferred by section 69ZP(1)﻿(a), unless that assessor has obtained, in respect of the particular exercise of the power, the written approval of a medical officer of health; and
 
   - **(d)** must, if a large drinking-water supplier considers that a proposed exercise of any power under section 69ZP will place its water supply at risk and advises the assessor or officer of that opinion in writing, consult with an expert nominated for the purpose by the Director-General, before exercising the power; and
 
@@ -27,3 +27,5 @@
 ## History
 
 - Section 69ZR: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZR(1)﻿(c): amended, on 1 August 2019, by section 22(a) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69ZR(1)﻿(c): amended, on 1 August 2019, by section 22(b) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).

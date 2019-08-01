@@ -2,7 +2,7 @@
 
 - **(1)** The Director-General must maintain a register of persons who are—
 
-  - **(a)** networked suppliers, bulk suppliers, water carriers, operators of designated ports or airports, or prescribed suppliers (*specified drinking-water suppliers*); or
+  - **(a)** networked suppliers, bulk suppliers, water carriers, or prescribed suppliers (*specified drinking-water suppliers*); or
 
   - **(b)** self-suppliers who supply water to community-purpose buildings owned by them (*specified self-suppliers*).
 
@@ -24,7 +24,7 @@
 
   - **(d)** the source or sources of water used for drinking-water purposes:
 
-  - **(e)** in the case of a drinking-water supplier, whether that person is a networked supplier, bulk supplier, the operator of a designated port or airport, or a prescribed supplier:
+  - **(e)** in the case of a drinking-water supplier, whether that person is a networked supplier, bulk supplier, or a prescribed supplier:
 
   - **(f)** any other particulars that may be required by or under this Part or regulations made under section 69ZZY.
 
@@ -45,3 +45,5 @@
 ## History
 
 - Section 69J: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69J(1)﻿(a): amended, on 1 August 2019, by section 19(1) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69J(3)﻿(e): amended, on 1 August 2019, by section 19(2) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).

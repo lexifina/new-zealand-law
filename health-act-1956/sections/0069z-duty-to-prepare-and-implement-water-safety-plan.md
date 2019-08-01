@@ -66,7 +66,13 @@
 
   - **(a)** take all practicable steps to ensure that the supplier's water safety plan is approved under subsection (5) within a 12-month period after the date on which this section begins to apply to the supplier (excluding any specified period referred to in subsection (5)﻿(a)﻿(ii) or (iii)):
 
-  - **(b)** start to implement a water safety plan within 1 month after the date on which that risk management plan is approved under subsection (5).
+  - **(b)** start to implement a water safety plan within 1 month after the date on which that plan is approved under subsection (5):
+
+  - **(c)** take all reasonable steps to—
+
+    - **(i)** comply with the timetable set out in the supplier’s water safety plan in accordance with subsection (2)﻿(a)﻿(v) and (b)﻿(iv); and
+
+    - **(ii)** manage and control the critical points identified in the supplier’s water safety plan.
 
 - **(9)** This section does not apply to a drinking-water supplier who supplies drinking water from a small drinking-water supply or a neighbourhood drinking-water supply.
 
@@ -85,4 +91,6 @@
 - Section 69Z(5)﻿(b): amended, on 5 December 2013, by section 6(2) of the Health Amendment Act 2013 (2013 No 119).
 - Section 69Z(7): amended, on 5 December 2013, by section 6(2) of the Health Amendment Act 2013 (2013 No 119).
 - Section 69Z(8)﻿(a): amended, on 5 December 2013, by section 6(2) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(8)﻿(b): amended, on 1 August 2019, by section 11(1) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69Z(8)﻿(b): amended, on 5 December 2013, by section 6(2) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(8)﻿(c): inserted, on 1 August 2019, by section 11(2) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).

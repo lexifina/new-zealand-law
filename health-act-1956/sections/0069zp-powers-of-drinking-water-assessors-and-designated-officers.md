@@ -2,7 +2,7 @@
 
 - **(1)** For the purpose of performing any function as a drinking-water assessor or designated officer, a drinking-water assessor or designated officer may—
 
-  - **(a)** enter any land, building, vehicle, vessel, or rail wagon that is owned, occupied, or used by any drinking-water supplier, or any land that is a catchment for a source of water used by a drinking-water supplier, at any reasonable time, for the purpose of exercising any of the powers set out in this section; and
+  - **(a)** exercise the powers in sections 128 and 128A for that purpose in their own right (whether or not they hold any office or authorisation referred to in section 128), as long as they comply with sections 69ZR (which restricts the exercise of their powers) and 69ZS (which requires a warrant to enter a dwellinghouse); and
 
   - **(b)** inspect, at all reasonable times, all records and documents of every description in the possession or control of a drinking-water supplier that are required to be kept under section 69ZD, and make copies of, or take extracts from, those records and documents; and
 
@@ -41,4 +41,5 @@
 ## History
 
 - Section 69ZP: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZP(1)﻿(a): replaced, on 1 August 2019, by section 14 of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69ZP(1)﻿(c)﻿(iii): amended, on 5 December 2013, by section 12 of the Health Amendment Act 2013 (2013 No 119).

@@ -1,6 +1,6 @@
 # Section 69S: Duty of suppliers in relation to provision of drinking water
 
-- **(1)** Every networked supplier, bulk supplier, and water carrier must take all practicable steps to ensure that an adequate supply of drinking water is provided to each point of supply to which that supplier supplies drinking water.
+- **(1)** Every networked supplier, bulk supplier, and water carrier must ensure that an adequate supply of drinking water is provided to each point of supply to which that supplier supplies drinking water.
 
 - **(2)** Subsection (1) does not—
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 69S: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69S(1): amended, on 1 August 2019, by section 8 of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).

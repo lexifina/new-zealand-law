@@ -14,7 +14,7 @@
 
     - **(ii)** a water carrier; or
 
-    - **(iii)** a designated port or airport; or
+    - **(iii)**
 
     - **(iv)** a bulk supplier; or
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 69K: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69K(4)﻿(a)﻿(iii): repealed, on 1 August 2019, by section 20 of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).

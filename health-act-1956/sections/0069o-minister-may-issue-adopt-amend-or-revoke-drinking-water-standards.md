@@ -34,7 +34,7 @@
 
   - **(a)** may include guideline values for aesthetic determinands for avoiding adverse aesthetic effects in drinking water; and
 
-  - **(b)** may contain different provisions for different categories of bulk supplier, networked supplier, designated port or airport, or water carrier, or different provisions for each class of drinking-water supplier; but
+  - **(b)** may contain different provisions for different categories of bulk supplier, networked supplier, or water carrier, or different provisions for each class of drinking-water supplier; but
 
   - **(c)** must not include any requirement that fluoride be added to drinking water.
 
@@ -45,4 +45,5 @@
 ## History
 
 - Section 69O: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69O(3)﻿(b): amended, on 1 August 2019, by section 21 of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69O(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

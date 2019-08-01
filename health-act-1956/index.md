@@ -200,7 +200,7 @@
 - [Section 69C: Application of sections 69S to 69ZC generally](sections/0069c-application-of-sections-69s-to-69zc-generally.md)
 - [Section 69D: Application of sections 69S to 69ZC to bulk suppliers](sections/0069d-application-of-sections-69s-to-69zc-to-bulk-suppliers.md)
 - [Section 69E: Application of sections 69S to 69ZC to water carriers](sections/0069e-application-of-sections-69s-to-69zc-to-water-carriers.md)
-- [Section 69F: Bulk suppliers, networked suppliers, water carriers, and designated ports or airports may elect earlier compliance](sections/0069f-bulk-suppliers-networked-suppliers-water-carriers-and-designated-ports.md)
+- [Section 69F: Bulk suppliers, networked suppliers, and water carriers may elect earlier compliance](sections/0069f-bulk-suppliers-networked-suppliers-and-water-carriers-may-elect-earlie.md)
 
 *Interpretation*
 
@@ -228,7 +228,7 @@
 - [Section 69S: Duty of suppliers in relation to provision of drinking water](sections/0069s-duty-of-suppliers-in-relation-to-provision-of-drinking-water.md)
 - [Section 69T: Duties where risk to water is actual or foreseeable](sections/0069t-duties-where-risk-to-water-is-actual-or-foreseeable.md)
 - [Section 69U: Duty to take reasonable steps to contribute to protection of source of drinking water](sections/0069u-duty-to-take-reasonable-steps-to-contribute-to-protection-of-source-of.md)
-- [Section 69V: Duty to take all practicable steps to comply with drinking-water standards](sections/0069v-duty-to-take-all-practicable-steps-to-comply-with-drinking-water-stand.md)
+- [Section 69V: Duty to comply with drinking-water standards](sections/0069v-duty-to-comply-with-drinking-water-standards.md)
 - [Section 69W: Duty to take reasonable steps to supply wholesome drinking water](sections/0069w-duty-to-take-reasonable-steps-to-supply-wholesome-drinking-water.md)
 - [Section 69X: Duties in relation to new water sources](sections/0069x-duties-in-relation-to-new-water-sources.md)
 - [Section 69Y: Duty to monitor drinking water](sections/0069y-duty-to-monitor-drinking-water.md)

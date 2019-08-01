@@ -1,6 +1,6 @@
 # Section 69ZZZB: Director-General must publish annual report
 
-- **(1)** The Director-General must prepare and publish a report on drinking water before 1 July in each year.
+- **(1)** The Director-General must ensure that a report on drinking water is prepared and published, by or on behalf of the Director-General, before 1 July in each year.
 
 - **(2)** A report under subsection (1) must include information about—
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 69ZZZB: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZZB(1): replaced, on 1 August 2019, by section 15 of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
