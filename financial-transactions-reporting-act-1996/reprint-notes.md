@@ -19,11 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Racing Reform Act 2019 (2019 No 32): section 25(2)
-
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
-Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35): section 72
+Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35): sections 72, 73
 
 Financial Transactions Reporting Amendment Act 2015
 
@@ -50,8 +48,6 @@ Lawyers and Conveyancers Act 2006 (2006 No 1): sections 348, 349
 Gambling Act 2003 (2003 No 51): section 374
 
 Crimes Amendment Act 2003 (2003 No 39): section 34
-
-Racing Act 2003 (2003 No 3): section 69(1)
 
 Terrorism Suppression Act 2002 (2002 No 34): section 77
 
