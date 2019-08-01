@@ -56,6 +56,8 @@ Ngati Porou Claims Settlement Act 2012, section 13(4) and (5)
 
 Ngāti Pūkenga Claims Settlement Act 2017, section 15(4) and (5)
 
+Ngāti Rangi Claims Settlement Act 2019, section 15(4) and (5)
+
 Ngāti Rangiteaorere Claims Settlement Act 2014, section 16(4) and (5)
 
 Ngāti Rangiwewehi Claims Settlement Act 2014, section 16(4) and (5)
@@ -121,6 +123,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 1 August 2019, by section 16(2) of the Ngāti Rangi Claims Settlement Act 2019 (2019 No 40).
 
 > Schedule 3: amended, on 19 December 2018, by section 16(2) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
 
