@@ -14,6 +14,8 @@
 
   - **(b)** a precursor substance specified or described in Schedule 4 of the Misuse of Drugs Act 1975:
 
+  - **(ba)** a substance, preparation, mixture, or article specified by an order made under section 4C of the Misuse of Drugs Act 1975 as a temporary class drug:
+
   - **(c)** a medicine within the meaning of section 3 of the Medicines Act 1981 or a related product within the meaning of section 94 of that Act:
 
   - **(d)** a herbal remedy (within the meaning of section 2(1) of the Medicines Act 1981):
@@ -30,4 +32,5 @@
 
 ## History
 
+- Section 9(3)﻿(ba): inserted, on 13 August 2019, by section 8(2) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 9(3)﻿(f): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

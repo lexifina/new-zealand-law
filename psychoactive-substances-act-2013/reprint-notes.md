@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Misuse of Drugs Amendment Act 2019 (2019 No 42):
+Part 2
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): section 55
