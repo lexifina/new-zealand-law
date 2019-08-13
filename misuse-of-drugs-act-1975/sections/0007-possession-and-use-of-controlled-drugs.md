@@ -24,9 +24,15 @@
 
 - **(4)** Nothing in subsection (3) or (3A) shall prejudice any defence which it is open to a person charged with an offence against this section to raise apart from that subsection.
 
+- **(5)** To avoid doubt, it is affirmed that there is a discretion to prosecute for an offence against subsection (1)﻿(a), and a prosecution should not be brought unless it is required in the public interest.
+
+- **(6)** When considering whether a prosecution is required in the public interest, in addition to any other relevant matters, consideration should be given to whether a health-centred or therapeutic approach would be more beneficial to the public interest.
+
 ## History
 
 - Section 7(2) proviso: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 7(2) proviso: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(3A): inserted, on 18 December 2018, by section 6(1) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 7(4): amended, on 18 December 2018, by section 6(2) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Section 7(5): inserted, on 13 August 2019, by section 6 of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+- Section 7(6): inserted, on 13 August 2019, by section 6 of the Misuse of Drugs Amendment Act 2019 (2019 No 42).

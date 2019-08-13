@@ -12,9 +12,9 @@
 
   **Class B controlled drug** means the controlled drugs specified or described in Schedule 2
 
-  **Class C controlled drug** means the controlled drugs specified or described in Schedule 3; and includes any controlled drug analogue
+  **Class C controlled drug** means the controlled drugs specified or described in Schedule 3; and includes any temporary class drug and any controlled drug analogue
 
-  **controlled drug** means any substance, preparation, mixture, or article specified or described in Schedule 1, Schedule 2, or Schedule 3; and includes any controlled drug analogue
+  **controlled drug** means any substance, preparation, mixture, or article specified or described in Schedule 1, Schedule 2, or Schedule 3; and includes any temporary class drug and any controlled drug analogue
 
   **controlled drug analogue** means any substance, such as the substances specified or described in Part 7 of Schedule 3, that has a structure substantially similar to that of any controlled drug; but does not include—
 
@@ -106,6 +106,8 @@
 
   **supply** includes distribute, give, and sell
 
+  **temporary class drug** means any substance, preparation, mixture, or article specified as a temporary class drug by an order made under section 4C
+
   **veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005
 
   **Vienna Convention** means the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances adopted in Vienna on 19 December 1988.
@@ -130,7 +132,9 @@
 - Section 2(1) *Class A controlled drug*: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) *Class B controlled drug*: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) *Class C controlled drug*: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Section 2(1) *Class C controlled drug*: amended, on 13 August 2019, by section 4(1) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 2(1) *controlled drug*: replaced, on 2 September 1996, by section 2(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Section 2(1) *controlled drug*: amended, on 13 August 2019, by section 4(2) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 2(1) *controlled drug analogue*: inserted, on 13 January 1988, by section 2(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 2(1) *controlled drug analogue* paragraph (b): amended, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) *controlled drug analogue* paragraph (c): inserted, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
@@ -152,6 +156,7 @@
 - Section 2(1) *registered midwife*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *registered nurse*: inserted, on 31 January 2018, by section 4(1) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 2(1) *standing order*: inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) *temporary class drug*: inserted, on 13 August 2019, by section 4(3) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 2(1) *temporary class drug*: repealed, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) *temporary class drug notice*: repealed, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) *veterinarian*: inserted, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).

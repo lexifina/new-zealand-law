@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Misuse of Drugs Amendment Act 2019
+
 Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018
 
 Maritime Powers Extension Act 2018 (2018 No 38):

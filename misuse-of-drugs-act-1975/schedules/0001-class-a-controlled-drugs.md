@@ -6,6 +6,10 @@
 
 **Acetorphine** (*0*3-acetyl-7,8-dihydro-7 α-[1 (*R*)-hydroxy-1-methylbutyl]-*0*6-methyl-6,14-*endo*ethenomorphine)
 
+**5F-ADB** Methyl (2S)-2-{[1-(5-fluoropentyl)-1H-indazole-3-carbonyl]amino}-3,3-dimethylbutanoate
+
+**AMB-FUBINACA** Methyl (2S)-2-({1-[(4-fluorophenyl)methyl]-1H-indazole-3-carbonyl}amino)-3-methylbutanoate
+
 **Bufotenine** (3-(2-dimethylaminoethyl)-5-hydroxyindole)
 
 **Cantharidin** (hexahydro-3a,7a-dimethyl-4,7-epoxyisobenzofuran-1,3-dione)
@@ -75,6 +79,10 @@
 **TCP** (1-[1-(2-thienyl)cyclohexyl]piperidine)
 
 **TMA** (2-amino-1-(3,4,5-trimethoxyphenyl)propane).
+
+> Schedule 1 clause 1 *5F-ADB*: inserted, on 13 August 2019, by section 7 of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+
+> Schedule 1 clause 1 *AMB-FUBINACA*: inserted, on 13 August 2019, by section 7 of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 
 > Schedule 1 clause 1 *4-bromo-2,5-dimethoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)﻿(a) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
