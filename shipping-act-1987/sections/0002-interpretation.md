@@ -12,8 +12,6 @@ In this Act, unless the context otherwise requires,—
 
 **carrier** means a person, whether an operator of vessels or not, who contracts with any shipper to carry or arrange for the carriage of goods wholly or partly by sea, whether or not as an incidence of the carriage of passengers
 
-**direction** means a direction given by the Minister under section 7, and, where a direction has been amended, means the direction as so amended
-
 **foreign government** means the government of a country other than New Zealand
 
 **Minister** means the Minister of Transport
@@ -22,10 +20,10 @@ In this Act, unless the context otherwise requires,—
 
 **registered New Zealand ship** means a ship that is registered in New Zealand under the Ship Registration Act 1992
 
-**shipper** means a person who is both the consignor and owner of goods by whom or in whose name goods are consigned or to be consigned wholly or partly by sea from a place in New Zealand to a place outside New Zealand; and includes any class, group, or association of shippers
-
-**unfair practice** has the meaning assigned to it in section 4(1).
+**shipper** means a person who is both the consignor and owner of goods by whom or in whose name goods are consigned or to be consigned wholly or partly by sea from a place in New Zealand to a place outside New Zealand; and includes any class, group, or association of shippers.
 
 ## History
 
-- Section 2 *registered New Zealand ship*: amended, on 29 October 1992, by section 88(2) of the Ship Registration Act 1992 (1992 No 89).
+- Section 2 *direction*: repealed, on 14 August 2019, by section 33(2) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 2 *registered New Zealand ship*: amended, on 29 October 1992, by section 88(2) of the Ship Registration Act 1992 (1992 No 89).
+- Section 2 *unfair practice*: repealed, on 14 August 2019, by section 33(2) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).

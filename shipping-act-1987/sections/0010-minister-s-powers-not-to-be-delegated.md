@@ -1,7 +1,7 @@
 # Section 10: Minister's powers not to be delegated
 
-Notwithstanding section 8 of the Ministry of Transport Act 1968, the Minister shall not delegate to any other person—
+*[repealed]*
 
-- **(a)** the power conferred on the Minister by section 5(1) to initiate an investigation:
+## History
 
-- **(b)** any of the powers conferred on the Minister by section 7.
+- Section 10: repealed, on 14 August 2019, by section 33(3) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).

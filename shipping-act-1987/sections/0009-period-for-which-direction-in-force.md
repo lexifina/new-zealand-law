@@ -1,9 +1,7 @@
 # Section 9: Period for which direction in force
 
-Every direction issued under section 7 shall remain in force until—
+*[repealed]*
 
-- **(a)** it is cancelled by the Minister; or
+## History
 
-- **(b)** the date 2 years after the date before which the carrier is entitled to make representations under section 6(2)(b),—
-
-whichever is the sooner, and shall then lapse.
+- Section 9: repealed, on 14 August 2019, by section 33(3) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
