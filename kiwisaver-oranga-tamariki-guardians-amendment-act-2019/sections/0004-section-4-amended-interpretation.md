@@ -6,7 +6,7 @@
 
 - **(3)** In section 4(1), insert in its appropriate alphabetical order:
 
-  **Oranga Tamariki guardian**, of a person (*B*), means any person—
+  **Oranga Tamariki guardian**, of a person (**B**), means any person—
 
   - **(a)** appointed by an order under section 110 of the Oranga Tamariki Act 1989 as the sole guardian of B or as a guardian of B in addition to any other guardians of B; or
 

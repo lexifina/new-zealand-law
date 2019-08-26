@@ -1,8 +1,8 @@
-# Section 7: New section 241 inserted (Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019)
+# Section 7: New section 242 inserted (Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019)
 
-After section 240, insert:
+After section 241, insert:
 
-## 241: Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019
+## 242: Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019
 
 Non-compliance with financial markets legislation, as defined in section 6(1) of the Financial Markets Conduct Act 2013, or the Fair Trading Act 1986 is ignored if the non-compliance results from the enactment of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 and—
 
