@@ -42,6 +42,9 @@
 
 - **(9)** If the person does not opt out under subsection (3), the relevant provider does not pay the member’s accumulation for the person to the Commissioner.
 
+- **(10)** References in this section to a guardian include an Oranga Tamariki guardian.
+
 ## History
 
 - Section 59CB: inserted, on 2 June 2016, by section 215 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59CB(10): inserted, on 27 August 2019, by section 6 of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).

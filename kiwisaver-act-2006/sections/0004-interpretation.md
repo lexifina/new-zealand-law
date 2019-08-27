@@ -34,12 +34,6 @@
 
   - **(b)** the amount of tax credit under section MK 1 of the Income Tax Act 2007 that is treated as a Crown contribution for a member under section MK 5 of that Act
 
-  **CYPFA guardian**, of a person, means any other person—
-
-  - **(a)** appointed by an order under section 110(1)﻿(a) to (d) of the Oranga Tamariki Act 1989 as the sole guardian, or as a guardian of the person in addition to any other guardians (whether or not guardians by virtue of that Act), of the person; or
-
-  - **(b)** whose sole guardianship of the person arises under section 119 of that Act (about the death of a guardian appointed under section 110(1)﻿(e) of that Act who, on his or her death, was the person's sole guardian)
-
   **deduction rate** means the rate at which deductions must be made under section 66 or 66A, as the case may be
 
   **default investment product**, in relation to a default KiwiSaver scheme, means the investment product specified as the default investment product of the scheme under an instrument of appointment to which section 132 applies
@@ -134,7 +128,7 @@
 
   **gross salary or wages** means salary or wages before the deduction of tax (as tax is defined in section 3(1) of the Tax Administration Act 1994)
 
-  **guardian** has the same meaning as in the Care of Children Act 2004, but excludes a CYPFA guardian
+  **guardian** has the same meaning as in the Care of Children Act 2004, but excludes a Oranga Tamariki guardian
 
   **holding account** means the Inland Revenue KiwiSaver Holding Account established by the Commissioner under section 72
 
@@ -213,6 +207,14 @@
   **opt out** means to opt out of the overall KiwiSaver scheme as provided in sections 16 to 21
 
   **opt-out notice** means a notice given under section 17
+
+  **Oranga Tamariki guardian**, of a person (*B*), means any person—
+
+  - **(a)** appointed by an order under section 110 of the Oranga Tamariki Act 1989 as the sole guardian of B or as a guardian of B in addition to any other guardians of B; or
+
+  - **(b)** appointed by an order under section 113A of that Act as a special guardian of B; or
+
+  - **(c)** whose sole guardianship of B arises under section 119 of that Act (about the death of a guardian appointed under section 110(1)﻿(e) of that Act who, on his or her death, was B’s sole guardian)
 
   **participation agreement** means an agreement or any instrument in writing related to an arrangement between an employer and a provider of a scheme that determines some of the conditions on which the employer’s employees may be members of the scheme as amended from time to time
 
@@ -304,8 +306,7 @@
 - Section 4(1) *Crown contribution*: substituted, on 1 July 2007, by section 58 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4(1) *CYPFA guardian*: inserted, on 1 July 2014, by section 4(2) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
-- Section 4(1) *CYPFA guardian* paragraph (a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 4(1) *CYPFA guardian*: repealed, on 27 August 2019, by section 4(1) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *default investment product*: amended, on 1 December 2014, by section 75(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *default KiwiSaver provider*: amended, on 1 December 2014, by section 75(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -333,6 +334,7 @@
 - Section 4(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) *guardian*: inserted, on 7 September 2010, by section 176(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 4(1) *guardian*: amended, on 27 August 2019, by section 4(2) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 4(1) *guardian*: amended, on 1 July 2014, by section 4(1) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 4(1) *independent trustee*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *investment manager*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -351,6 +353,7 @@
 - Section 4(1) *nominated person*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *nominee*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *non-deduction notice*: inserted (with effect on 1 July 2012), on 2 November 2012, by section 228 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 4(1) *Oranga Tamariki guardian*: inserted, on 27 August 2019, by section 4(3) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *PAYE period*: substituted (with effect on 1 April 2009), on 6 October 2009, by section 715(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

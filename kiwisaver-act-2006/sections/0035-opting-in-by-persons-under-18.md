@@ -11,7 +11,7 @@
 
   - **(c)** opting in under section 34(1)﻿(a).
 
-- **(3)** A person who is 16 or 17 years old with a guardian or a CYPFA guardian may opt in if the person and 1 of their guardians or CYPFA guardians jointly contract directly with a provider, in the name of the person.
+- **(3)** A person who is 16 or 17 years old with a guardian or an Oranga Tamariki guardian may opt in if the person and 1 of their guardians or Oranga Tamariki guardians jointly contract directly with a provider, in the name of the person.
   If the provider accepts the person, then the person is treated as—
 
   - **(a)** contracting directly with the provider; and
@@ -27,7 +27,7 @@
 
   - **(b)** opting in under section 34(1)﻿(a).
 
-- **(5)** A person who is less than 16 years with a CYPFA guardian may opt in if the CYPFA guardian (independently from the person, and from all other, if any, CYPFA guardians, guardians, or both, of the person) contracts directly with a provider, in the name of the person.
+- **(5)** A person who is less than 16 years with an Oranga Tamariki guardian may opt in if 1 of the person’s Oranga Tamariki guardians (independently from the person, and from all other, if any, Oranga Tamariki guardians, guardians, or both, of the person) contracts directly with a provider, in the name of the person.
   If the provider accepts the person, then the person is treated as—
 
   - **(a)** contracting directly with the provider; and
@@ -36,20 +36,17 @@
 
   - **(c)** opting in under section 34(1)﻿(a).
 
-- **(6)** If a person who is less than 16 years with a CYPFA guardian is a member of a KiwiSaver scheme (whether opted into before or while the CYPFA guardian's guardianship has effect), the CYPFA guardian has for the purposes of this Act authority (instead of all guardians, if any, of the person, and independently from the person, and from all other, if any, CYPFA guardians of the person) to make decisions (for example, voluntary transfer decisions), or to take other steps, in respect of the person's membership of the scheme.
+- **(6)** If a person who is less than 16 years with a Oranga Tamariki guardian is a member of a KiwiSaver scheme (whether opted into before or while the Oranga Tamariki guardian's guardianship has effect), the Oranga Tamariki guardian has for the purposes of this Act authority (instead of all guardians, if any, of the person, and independently from the person, and from all other, if any, Oranga Tamariki guardians of the person) to make decisions (for example, voluntary transfer decisions), or to take other steps, in respect of the person's membership of the scheme.
 
 ## History
 
 - Section 35(1): substituted, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(2): substituted, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(2)﻿(b): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
-- Section 35(3): added, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 35(3): amended, on 1 July 2014, by section 5(1)﻿(a) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
-- Section 35(3): amended, on 1 July 2014, by section 5(1)﻿(b) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
-- Section 35(3)﻿(b): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 35(3): replaced, on 27 August 2019, by section 5(1) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 35(4): added, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(4)﻿(a): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
-- Section 35(5): inserted, on 1 July 2014, by section 5(2) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
-- Section 35(5)﻿(b): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 35(5): replaced, on 27 August 2019, by section 5(2) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 35(6): inserted, on 1 July 2014, by section 5(2) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 35(6): amended, on 27 August 2019, by section 5(3) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 35 compare note: repealed, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

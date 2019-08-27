@@ -511,6 +511,7 @@
 - [Section 239: Protection from non-compliance: Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015](sections/0239-protection-from-non-compliance-taxation-kiwisaver-homestart-and-remedi.md)
 - [Section 240: Protection from non-compliance: KiwiSaver Budget Measures Act 2015](sections/0240-protection-from-non-compliance-kiwisaver-budget-measures-act-2015.md)
 - [Section 241: Protection from non-compliance: Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](sections/0241-protection-from-non-compliance-taxation-annual-rates-for-201819-modern.md)
+- [Section 242: Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019](sections/0242-protection-from-non-compliance-kiwisaver-oranga-tamariki-guardians-ame.md)
 
 ### Schedules
 
