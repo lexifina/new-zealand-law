@@ -98,7 +98,7 @@ The purpose of sections 45B to 45G is to facilitate extended trading hours (and 
 >
 > The last period of permitted trading hours for the premises ends at 22.00 NZDT.
 >
-> The premises can open 1 hour before the game (at 12.15 NZDT).
+> The premises can open 1 hour before the game (at 22.15 NZDT).
 >
 > However, as the game is to start no more than 2 hours after 22.00 NZDT, the premises can stay open after 22.00 NZDT until the game starts at or about 23.15 NZDT.
 >
