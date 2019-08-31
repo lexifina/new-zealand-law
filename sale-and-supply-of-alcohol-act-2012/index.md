@@ -21,6 +21,8 @@
 
 #### Subpart 1: Licensing generally, requirements on licensees, and conditions
 
+> Heading: inserted, on 31 August 2019, by section 4 of the Sale and Supply of Alcohol (Rugby World Cup 2019 Extended Trading Hours) Amendment Act 2019 (2019 No 47).
+
 > Heading: repealed, on 2 November 2016, by section 6 of the Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendment Act 2015 (2015 No 69).
 
 
@@ -83,15 +85,25 @@
 - [Section 44: Permitted trading hours for premises without relevant local alcohol policy](sections/0044-permitted-trading-hours-for-premises-without-relevant-local-alcohol-po.md)
 - [Section 45: Permitted trading hours for premises with relevant local alcohol policy](sections/0045-permitted-trading-hours-for-premises-with-relevant-local-alcohol-polic.md)
 
+*Rugby World Cup 2019 extended trading hours*
+
+- [Section 45A: Purpose](sections/0045a-purpose.md)
+- [Section 45B: Game, and other terms, defined](sections/0045b-game-and-other-terms-defined.md)
+- [Section 45C: Eligible premises](sections/0045c-eligible-premises.md)
+- [Section 45D: Trading hours extended](sections/0045d-trading-hours-extended.md)
+- [Section 45E: Effect of extensions (on one-way door restrictions, etc)](sections/0045e-effect-of-extensions-on-one-way-door-restrictions-etc.md)
+- [Section 45F: Display of information about extensions](sections/0045f-display-of-information-about-extensions.md)
+- [Section 45G: Special licences unaffected, and not limiting, but do not apply if notice given](sections/0045g-special-licences-unaffected-and-not-limiting-but-do-not-apply-if-notic.md)
+
 *Rugby World Cup 2015 extended trading hours*
 
-- [Section 45A: Purpose](sections/0045a-purpose.md) *(repealed)*
-- [Section 45B: Game, and other terms, defined](sections/0045b-game-and-other-terms-defined.md) *(repealed)*
-- [Section 45C: Eligible premises](sections/0045c-eligible-premises.md) *(repealed)*
-- [Section 45D: Trading hours extended](sections/0045d-trading-hours-extended.md) *(repealed)*
-- [Section 45E: Effect of extensions (on one-way door restrictions, etc)](sections/0045e-effect-of-extensions-on-one-way-door-restrictions-etc.md) *(repealed)*
-- [Section 45F: Display of information about extensions](sections/0045f-display-of-information-about-extensions.md) *(repealed)*
-- [Section 45G: Special licences unaffected, and not limiting, but do not apply if notice given](sections/0045g-special-licences-unaffected-and-not-limiting-but-do-not-apply-if-notic.md) *(repealed)*
+- [Section 45A: Purpose](sections/0045a-purpose-part-0002.md) *(repealed)*
+- [Section 45B: Game, and other terms, defined](sections/0045b-game-and-other-terms-defined-part-0002.md) *(repealed)*
+- [Section 45C: Eligible premises](sections/0045c-eligible-premises-part-0002.md) *(repealed)*
+- [Section 45D: Trading hours extended](sections/0045d-trading-hours-extended-part-0002.md) *(repealed)*
+- [Section 45E: Effect of extensions (on one-way door restrictions, etc)](sections/0045e-effect-of-extensions-on-one-way-door-restrictions-etc-part-0002.md) *(repealed)*
+- [Section 45F: Display of information about extensions](sections/0045f-display-of-information-about-extensions-part-0002.md) *(repealed)*
+- [Section 45G: Special licences unaffected, and not limiting, but do not apply if notice given](sections/0045g-special-licences-unaffected-and-not-limiting-but-do-not-apply-if-notic-part-0002.md) *(repealed)*
 
 *Restrictions relating to trading hours*
 
@@ -698,4 +710,5 @@
 - [Schedule 1: Existing licensing and community trusts](schedules/0001-existing-licensing-and-community-trusts.md)
 - [Schedule 2: Consequential amendments to other enactments](schedules/0002-consequential-amendments-to-other-enactments.md)
 - [Schedule 3: Consequential amendments to regulations](schedules/0003-consequential-amendments-to-regulations.md)
+- [Schedule 4: Rugby World Cup 2019 extended trading hours: game details](schedules/0004-rugby-world-cup-2019-extended-trading-hours-game-details.md)
 - [Schedule 4: Rugby World Cup 2015 extended trading hours: game details](schedules/0004-rugby-world-cup-2015-extended-trading-hours-game-details.md) *(repealed)*
