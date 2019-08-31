@@ -1,6 +1,6 @@
 # Schedule 2: Regulations amended
 
-*Made under s 191(2)*
+*Made under s 191(2)*
 
 ### Domestic Violence (Public Registers) Regulations 1998 (SR 1998/342)
 

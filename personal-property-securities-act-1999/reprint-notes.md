@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46):
+Part 1 subpart 4
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 District Court Act 2016 (2016 No 49): section 261

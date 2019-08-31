@@ -39,6 +39,7 @@
 
 *Application*
 
+- [Section 21A: Transitional, savings, and related provisions](sections/0021a-transitional-savings-and-related-provisions.md)
 - [Section 22: Act to bind the Crown](sections/0022-act-to-bind-the-crown.md)
 - [Section 23: When Act does not apply](sections/0023-when-act-does-not-apply.md)
 - [Section 23A: Act subject to application of Cape Town Convention and Aircraft Protocol](sections/0023a-act-subject-to-application-of-cape-town-convention-and-aircraft-protoc.md)
@@ -185,6 +186,8 @@
 
 > Heading: added, on 24 November 2009, by section 22 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
+> Heading: inserted, on 31 August 2019, by section 21 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
 
 *Priority of liens*
 
@@ -212,6 +215,10 @@
 *Priority of interests of certain operators of designated settlement system*
 
 - [Section 103A: Priority of interests of certain operators of designated settlement system](sections/0103a-priority-of-interests-of-certain-operators-of-designated-settlement-sy.md)
+
+*Priority of interests under qualifying derivatives*
+
+- [Section 103B: Priority of interests under qualifying derivatives](sections/0103b-priority-of-interests-under-qualifying-derivatives.md)
 
 ### Part 9: Enforcement of security interests
 
@@ -410,6 +417,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Acts amended](schedules/0001-acts-amended.md)
 - [Schedule 2: Regulations amended](schedules/0002-regulations-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)

@@ -1,6 +1,6 @@
 # Schedule 3: Enactments repealed
 
-*Made under s 192(1)*
+*Made under s 192(1)*
 
 ### Chattels Transfer Act 1924 (1924 No 49) (RS Vol 15, p 33)
 

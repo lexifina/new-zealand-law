@@ -1,6 +1,6 @@
 # Schedule 1: Acts amended
 
-*Made under s 191(1)*
+*Made under s 191(1)*
 
 ### Administration Act 1969 (1969 No 52)
 

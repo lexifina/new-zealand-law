@@ -1,6 +1,6 @@
 # Schedule 4: Regulations and orders revoked
 
-*Made under s 192(2)*
+*Made under s 192(2)*
 
 ### Chattels Transfer Act Amendment Order 1953 (*Gazette* 1953 Vol I, p 126)
 
