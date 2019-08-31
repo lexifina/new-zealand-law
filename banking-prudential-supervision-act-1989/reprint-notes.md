@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46):
+Part 1 subpart 1
+
 Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018
 
 Land Transfer Act 2017 (2017 No 30): section 250

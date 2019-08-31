@@ -52,6 +52,24 @@
 
 - **(9)** For the purpose of subsection (8), **netted balance** and **netting** have the meanings set out in section 156L.
 
+- **(9A)** Nothing in subsection (1) limits or prevents the exercise of any rights to enforce a security interest over collateral to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative if—
+
+  - **(a)** the counterparties to the derivative are—
+
+    - **(i)** 2 qualifying counterparties; or
+
+    - **(ii)** a qualifying counterparty and an overseas person; and
+
+  - **(b)** before the exercise of the rights, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+
+    - **(i)** the enforcing counterparty; or
+
+    - **(ii)** another person (who is not the grantor) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing; and
+
+  - **(c)** the rights are exercised after the specified time.
+
+- **(9B)** *See* sections 122A to 122E for definitions and other matters relating to subsection (9A).
+
 - **(10)** Subsection (1) is subject to section 139J(1) to (3).
 
 ## History
@@ -69,4 +87,6 @@
 - Section 122(8): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(8)﻿(b)﻿(i): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(9): inserted, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(9A): inserted, on 31 August 2019, by section 4 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 122(9B): inserted, on 31 August 2019, by section 4 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 122(10): inserted, on 10 December 2013, by section 5 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).

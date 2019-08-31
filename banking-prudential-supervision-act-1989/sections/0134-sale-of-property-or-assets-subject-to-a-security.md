@@ -24,9 +24,29 @@
 
   - **(b)** is not a purchase money security interest that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999; and
 
-  - **(c)** is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the registered bank was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+  - **(c)** is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the registered bank was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+
+  - **(d)** is not a security interest referred to in subsection (8).
 
 - **(7)** In this section, **account receivable**, **inventory**, **new value**, **purchase money security interest**, **proceeds**, and *security interest* have the same meanings as in the Personal Property Securities Act 1999.
+
+- **(8)** For the purposes of subsection (6)﻿(d), the security interest is a security interest over accounts receivable, inventory, or both to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative and—
+
+  - **(a)** the counterparties to the derivative are—
+
+    - **(i)** 2 qualifying counterparties; or
+
+    - **(ii)** a qualifying counterparty and an overseas person; and
+
+  - **(b)** before the exercise of rights to enforce the security interest, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+
+    - **(i)** the enforcing counterparty; or
+
+    - **(ii)** another person (who is not the grantor) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
+
+- **(9)** Terms and expressions defined in section 122A and used in subsection (8) have in that subsection the same meanings as in that section.
+
+- **(10)** Section 122B applies with all necessary modifications for the purposes of subsection (8)﻿(b) (and those modifications include treating references to section 122(9A)﻿(b) as references to subsection (8)﻿(b) of this section).
 
 ## History
 
@@ -36,4 +56,8 @@
 - Section 134(6): inserted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 134(6)﻿(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 134(6)﻿(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 134(6)﻿(d): inserted, on 31 August 2019, by section 6(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 134(7): inserted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 134(8): inserted, on 31 August 2019, by section 6(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 134(9): inserted, on 31 August 2019, by section 6(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 134(10): inserted, on 31 August 2019, by section 6(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

@@ -20,6 +20,12 @@
 - [Clause 11: Minimum number of meetings of MPC](0011-minimum-number-of-meetings-of-mpc.md)
 - [Clause 12: Transitional provisions for office holders](0012-transitional-provisions-for-office-holders.md)
 
+### Part 2: Provision relating to Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019
+
+> Schedule 1 Part 2: inserted, on 31 August 2019, by section 8 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+- [Clause 13: Provision relating to enforcing security interest over collateral for qualifying derivative](0013-provision-relating-to-enforcing-security-interest-over-collateral-for.md)
+
 ## History
 
 - Schedule 1: replaced, on 21 December 2018, by section 36 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
