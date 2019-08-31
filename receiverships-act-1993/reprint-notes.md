@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): sections 28–30
+
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): section 61
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17

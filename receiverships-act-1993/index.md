@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Public notice](sections/0003-public-notice.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Application](sections/0004-application.md)
 - [Section 5: Qualifications of receivers](sections/0005-qualifications-of-receivers.md)
 - [Section 6: Appointment of receivers under deeds and agreements](sections/0006-appointment-of-receivers-under-deeds-and-agreements.md)
@@ -61,4 +62,5 @@
 
 ### Schedules
 
-- [Schedule : Modifications and exceptions that apply in relation to receivers of assets of local authorities](schedules/9999-modifications-and-exceptions-that-apply-in-relation-to-receivers-of-as.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1: Modifications and exceptions that apply in relation to receivers of assets of local authorities](schedules/0001-modifications-and-exceptions-that-apply-in-relation-to-receivers-of-as.md)

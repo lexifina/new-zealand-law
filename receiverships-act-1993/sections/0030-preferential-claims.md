@@ -6,7 +6,9 @@
 
   - **(b)** is not a purchase money security interest that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999; and
 
-  - **(c)** is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time of the receiver's appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+  - **(c)** is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time of the receiver's appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+
+  - **(d)** is not a security interest referred to in subsection (6).
 
 - **(2)** A receiver to whom this section applies must apply accounts receivable and inventory that are subject to the security interest or their proceeds—
 
@@ -17,6 +19,8 @@
     - **(i)** a purchase money security interest over all or any of those assets, that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999:
 
     - **(ii)** a security interest over all or any of those assets, that has been perfected under the Personal Property Securities Act 1999 at the time of the receiver's appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+
+    - **(iii)** a security interest referred to in subsection (6) that is over all or any of those assets; and
 
   - **(c)** thirdly, to pay preferential claims to the extent and in the order of priority specified in Schedule 7 (except clauses 1(1) and 2(1)﻿(b)) of the Companies Act 1993.
 
@@ -56,15 +60,38 @@
 
 - **(5)** The provisions of this section, as in force immediately before the commencement of the Personal Property Securities Act 1999, continue to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
 
+- **(6)** For the purposes of subsections (1)﻿(d) and (2)﻿(b)﻿(iii), the security interest is a security interest over accounts receivable, inventory, or both to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative and—
+
+  - **(a)** the counterparties to the derivative are—
+
+    - **(i)** 2 qualifying counterparties; or
+
+    - **(ii)** a qualifying counterparty and an overseas person; and
+
+  - **(b)** before enforcement of the security interest, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+
+    - **(i)** the enforcing counterparty; or
+
+    - **(ii)** another person (who is not the company that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
+
+- **(7)** Terms and expressions defined in section 122A of the Reserve Bank of New Zealand Act 1989 and used in subsection (6) have in that subsection the same meanings as in that section.
+
+- **(8)** Section 122B of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (6)﻿(b) (and those modifications include treating references to section 122(9A)﻿(b) of that Act as references to subsection (6)﻿(b) of this section and treating references to the grantor as references to the company that granted the security interest).
+
 ## History
 
 - Section 30(1): substituted, on 1 May 2002, by section 5(1) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 30(1)﻿(b): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(1)﻿(c): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(1)﻿(d): inserted, on 31 August 2019, by section 29(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 30(2): substituted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(2)﻿(b)﻿(iii): inserted, on 31 August 2019, by section 29(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 30(2A): inserted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(2B): inserted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 30(3)﻿(d): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(3)﻿(e): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(4): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 30(5): added, on 1 May 2002, by section 5(3) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 30(6): inserted, on 31 August 2019, by section 29(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 30(7): inserted, on 31 August 2019, by section 29(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 30(8): inserted, on 31 August 2019, by section 29(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

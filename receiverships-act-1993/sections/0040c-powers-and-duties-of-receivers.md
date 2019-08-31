@@ -2,7 +2,7 @@
 
 - **(1)** A receiver of any asset of a local authority is, as the circumstances and the context permit, affected by the restrictions and responsibilities which by law affect a receiver of a company or of an asset or property or rights of a company as if the local authority were a company.
 
-- **(2)** The provisions of this Act are, in their application to a receiver of an asset of a local authority, subject to the modifications and exceptions set out in the Schedule.
+- **(2)** The provisions of this Act are, in their application to a receiver of an asset of a local authority, subject to the modifications and exceptions set out in Schedule 1.
 
 - **(3)** If the assets subject to a charge to which this section applies comprise rates or other revenues, then, for the purposes of this section, from the date of the appointment of the receiver and until such time as the appointment terminates,—
 
