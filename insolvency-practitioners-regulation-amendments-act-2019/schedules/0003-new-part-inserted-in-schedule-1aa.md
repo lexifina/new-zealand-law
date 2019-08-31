@@ -1,10 +1,6 @@
-# Schedule 3: New Schedule 1AA inserted
+# Schedule 3: New Part inserted in Schedule 1AA
 
 *Made under s 76*
-
-### 1AA: Transitional, savings, and related provisions
-
-*Made under s 3A*
 
 ### 1: Provisions relating to Part 2 of Insolvency Practitioners Regulation (Amendments) Act 2019
 
@@ -35,3 +31,8 @@ The new provisions do not apply (and the old provisions continue to apply) in re
 - **(2)** Until the court order ceases to be in force, the order must be treated as if it were made under the new provision that replaces the old provision under which the court order is made.
 
 - **(3)** However, the person is not eligible to be appointed as a receiver if the person is ineligible under any new provision for a reason that is not covered by the court order.
+
+## History
+
+- Schedule 3 heading: replaced, on 31 August 2019, by section 31(6) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Schedule 3: amended, on 31 August 2019, by section 31(7) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

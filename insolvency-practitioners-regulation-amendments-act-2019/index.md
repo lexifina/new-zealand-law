@@ -87,14 +87,14 @@
 
 #### Subpart 2: Consequential amendments and transitional provisions
 
-- [Section 57: New Part 2 added to Schedule 1AA](sections/0057-new-part-2-added-to-schedule-1aa.md)
+- [Section 57: New Part added to Schedule 1AA](sections/0057-new-part-added-to-schedule-1aa.md)
 - [Section 58: Consequential amendments](sections/0058-consequential-amendments.md)
 
 ### Part 2: Amendments to Receiverships Act 1993
 
 - [Section 59: Principal Act amended](sections/0059-principal-act-amended.md)
 - [Section 60: Interpretation](sections/0060-interpretation.md)
-- [Section 61: New sections 3A and 3B inserted](sections/0061-new-sections-3a-and-3b-inserted.md)
+- [Section 61: New section 3B inserted](sections/0061-new-section-3b-inserted.md)
 - [Section 62: New section 5 substituted](sections/0062-new-section-5-substituted.md)
 - [Section 63: New section 6A inserted](sections/0063-new-section-6a-inserted.md)
 - [Section 64: Notice of appointment](sections/0064-notice-of-appointment.md)
@@ -109,11 +109,11 @@
 - [Section 73: New section 36 substituted](sections/0073-new-section-36-substituted.md)
 - [Section 74: Orders to enforce receiver's duties](sections/0074-orders-to-enforce-receiver-s-duties.md)
 - [Section 75: Powers and duties of receivers](sections/0075-powers-and-duties-of-receivers.md)
-- [Section 76: New Schedule 1AA inserted](sections/0076-new-schedule-1aa-inserted.md)
+- [Section 76: New Part inserted in Schedule 1AA](sections/0076-new-part-inserted-in-schedule-1aa.md)
 - [Section 77: Schedule amended](sections/0077-schedule-amended.md)
 
 ### Schedules
 
 - [Schedule 1: New Part 2 of Schedule 1AA added](schedules/0001-new-part-2-of-schedule-1aa-added.md)
 - [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)
-- [Schedule 3: New Schedule 1AA inserted](schedules/0003-new-schedule-1aa-inserted.md)
+- [Schedule 3: New Part inserted in Schedule 1AA](schedules/0003-new-part-inserted-in-schedule-1aa.md)
