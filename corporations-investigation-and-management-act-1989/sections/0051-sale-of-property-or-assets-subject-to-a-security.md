@@ -20,9 +20,15 @@
 
       - **(A)** is not a purchase money security interest that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999; and
 
+      - **(AB)** is not a security interest referred to in subsection (8); and
+
       - **(B)** is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the corporation was declared to be subject to statutory management and that arises from the transfer of the account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); or
 
-    - **(ii)** proceeds of inventory that are subject to a security interest that is not a purchase money security interest that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999.
+    - **(ii)** proceeds of inventory that are subject to a security interest that—
+
+      - **(A)** is not a purchase money security interest that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999; and
+
+      - **(B)** is not a security interest referred to in subsection (8).
 
 - **(3)** Where a statutory manager of a corporation sells or otherwise disposes of any property or assets of that corporation to any body corporate formed and registered pursuant to section 50(2)﻿(a), being property or assets subject to a security in favour of any other person, the property or those assets shall continue to be subject to that security.
 
@@ -36,19 +42,44 @@
 
   - **(b)** is not a purchase money security interest that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999; and
 
-  - **(c)** is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the corporation was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+  - **(c)** is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the corporation was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+
+  - **(d)** is not a security interest referred to in subsection (8).
 
 - **(7)** In this section, **account receivable**, **inventory**, **new value**, **non-purchase money security interest**, **proceeds**, **purchase money security interest**, and **security interest** have the same meanings as in the Personal Property Securities Act 1999.
+
+- **(8)** For the purposes of subsections (2)﻿(b)﻿(i)﻿(AB) and (ii)﻿(B) and (6)﻿(d), the security interest is a security interest over accounts receivable, inventory, or both to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative and—
+
+  - **(a)** the counterparties to the derivative are—
+
+    - **(i)** 2 qualifying counterparties; or
+
+    - **(ii)** a qualifying counterparty and an overseas person; and
+
+  - **(b)** before the exercise of rights to enforce the security interest, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+
+    - **(i)** the enforcing counterparty; or
+
+    - **(ii)** another person (who is not the corporation that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
+
+- **(9)** Terms and expressions defined in section 122A of the Reserve Bank of New Zealand Act 1989 and used in subsection (8) have in that subsection the same meanings as in that section.
+
+- **(10)** Section 122B of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (8)﻿(b) (and those modifications include treating references to section 122(9A)﻿(b) of that Act as references to subsection (8)﻿(b) of this section and treating references to the grantor as references to the corporation that granted the security interest).
 
 ## History
 
 - Section 51(2): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(2)﻿(b)﻿(i): substituted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 51(2)﻿(b)﻿(ii): substituted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 51(2)﻿(b)﻿(i)﻿(AB): inserted, on 31 August 2019, by section 17(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 51(2)﻿(b)﻿(ii): replaced, on 31 August 2019, by section 17(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 51(4): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(5): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(6): added, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(6): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 51(6)﻿(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 51(6)﻿(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 51(6)﻿(d): inserted, on 31 August 2019, by section 17(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 51(7): added, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 51(8): inserted, on 31 August 2019, by section 17(4) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 51(9): inserted, on 31 August 2019, by section 17(4) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 51(10): inserted, on 31 August 2019, by section 17(4) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

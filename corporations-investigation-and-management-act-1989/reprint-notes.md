@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46):
+Part 1 subpart 3
+
 Electronic Interactions Reform Act 2017 (2017 No 50):
 Part 3 subpart 4
 
