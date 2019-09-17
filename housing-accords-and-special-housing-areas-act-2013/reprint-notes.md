@@ -33,3 +33,5 @@ Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014
 Housing Accords and Special Housing Areas (Schedule 1) Order 2014
 
 Housing Accords and Special Housing Areas (Schedule 1) Order 2013
+
+Housing Accords and Special Housing Areas Act 2013 (2013 No 72): section 3(1)

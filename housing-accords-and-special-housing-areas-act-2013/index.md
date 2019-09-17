@@ -37,8 +37,8 @@
 
 *Special housing areas*
 
-- [Section 16: Process for establishing special housing areas](sections/0016-process-for-establishing-special-housing-areas.md)
-- [Section 17: Establishing special housing areas in district covered by housing accord](sections/0017-establishing-special-housing-areas-in-district-covered-by-housing-acco.md)
+- [Section 16: Process for establishing special housing areas](sections/0016-process-for-establishing-special-housing-areas.md) *(repealed)*
+- [Section 17: Establishing special housing areas in district covered by housing accord](sections/0017-establishing-special-housing-areas-in-district-covered-by-housing-acco.md) *(repealed)*
 - [Section 18: Disestablishing special housing areas](sections/0018-disestablishing-special-housing-areas.md)
 - [Section 18A: Amending special housing areas to excise land if no development progress](sections/0018a-amending-special-housing-areas-to-excise-land-if-no-development-progre.md)
 
