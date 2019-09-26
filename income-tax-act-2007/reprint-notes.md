@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2018–19 Income Year) Order 2019
+
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): sections 43 to 80
 
 Racing Reform Act 2019 (2019 No 32): section 25(2)
@@ -44,8 +46,6 @@ Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 201
 
 Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16):
 Part 1
-
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100): clause 2
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5):
 Part 2
