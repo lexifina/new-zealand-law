@@ -444,6 +444,8 @@ New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
 
 New Zealand Horticulture Export Authority
 
+New Zealand Infrastructure Commission/Te Waihanga
+
 New Zealand Lotteries Commission
 
 New Zealand Maori Arts and Crafts Institute
@@ -919,6 +921,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 > Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by section 64(4) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
+
+> Schedule 1 Part 2 New Zealand Infrastructure Commission/Te Waihanga: inserted, on 26 September 2019, by section 27 of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51).
 
 > Schedule 1 Part 2 New Zealand Liquid Fuels Investment Limited: repealed, on 20 July 1990, by section 4(1) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
 

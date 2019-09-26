@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): section 27
+
 Education Amendment Act 2018 (2018 No 40): section 24
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12
@@ -231,7 +233,7 @@ Education (Tertiary Reform) Amendment Act 2002 (2002 No 50): section 59
 
 Sport and Recreation New Zealand Act 2002 (2002 No 38): section 62
 
-Ombudsmen (Schedule 1) Order 2002
+Ombudsmen (First Schedule) Order 2002
 
 Civil Defence Emergency Management Act 2002 (2002 No 33): section 117
 
@@ -345,7 +347,7 @@ Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19): section 34(1)
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
-Ombudsmen Act Schedule 1 Order 1993
+Ombudsmen Act First Schedule Order 1993
 
 Retirement Income Act 1993 (1993 No 148): section 20
 
@@ -435,7 +437,7 @@ Finance Act 1990 (1990 No 20): section 6
 
 Tower Corporation Act 1990 (1990 No 2 (P)): section 31(3)
 
-Ombudsmen Act Schedule 1 Order 1989
+Ombudsmen Act First Schedule Order 1989
 
 Acts and Regulations Publication Act 1989 (1989 No 142): section 30
 
