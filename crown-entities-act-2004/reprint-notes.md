@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): section 27
+
 State Sector and Crown Entities Reform Act 2018 (2018 No 31):
 Part 1
 

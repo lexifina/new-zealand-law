@@ -98,6 +98,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Museum of New Zealand Te Papa Tongarewa Board |  |  |  |  |  |  |  |
 | New Zealand Artificial Limb Service |  |  |  |  |  |  |  |
 | New Zealand Film Commission |  |  |  |  |  |  | ✓ |
+| New Zealand Infrastructure Commission/Te Waihanga |  |  |  |  |  |  |  |
 | New Zealand Lotteries Commission |  | ✓ |  |  |  |  | ✓ |
 | New Zealand Symphony Orchestra |  |  |  |  |  |  |  |
 | Public Trust |  | ✓ | ✓ | ✓ | ✓ |  |  |
@@ -124,6 +125,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by section 26 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 > Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+> Schedule 1 Part 2 New Zealand Infrastructure Commission/Te Waihanga: inserted, on 26 September 2019, by section 27 of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51).
 
 > Schedule 1 Part 2 New Zealand Teachers Council: repealed, on 1 July 2015, by section 42(2) of the Education Amendment Act 2015 (2015 No 1).
 
