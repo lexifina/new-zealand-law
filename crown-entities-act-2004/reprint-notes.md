@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): section 27
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 State Sector and Crown Entities Reform Act 2018 (2018 No 31):
 Part 1
 

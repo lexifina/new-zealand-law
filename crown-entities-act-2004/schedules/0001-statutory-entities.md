@@ -22,7 +22,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Health Promotion Agency |  |  |  |  |  |  |  |
 | Health Quality and Safety Commission |  |  |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |  |  |
-| Housing New Zealand Corporation |  |  |  |  |  |  |  |
+| Kāinga Ora–Homes and Communities |  |  |  |  |  |  |  |
 | Maritime New Zealand |  |  |  |  |  |  | ✓ |
 | New Zealand Antarctic Institute |  |  |  |  |  |  |  |
 | New Zealand Blood Service |  |  |  |  |  |  |  |
@@ -63,6 +63,10 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 1 Health Quality and Safety Commission: inserted, on 9 November 2010, by section 28 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 > Schedule 1 Part 1 Health Sponsorship Council: repealed, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+> Schedule 1 Part 1 Housing New Zealand Corporation: repealed, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+> Schedule 1 Part 1 Kāinga Ora–Homes and Communities: inserted, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 > Schedule 1 Part 1 Land Transport New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
