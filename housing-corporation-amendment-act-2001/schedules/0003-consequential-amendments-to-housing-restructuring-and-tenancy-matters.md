@@ -6,7 +6,7 @@ Repeal section 64(1) and substitute the following:
 
 - **(1)** The Corporation—
 
-  - **(a)** cannot delegate a power under section 57(2)(b), any of subsections (2)(b), (3), or (4) of section 58, or section 60, except to a person who is an employee of the Corporation; and
+  - **(a)** cannot delegate a power under section 57(2)﻿(b), any of subsections (2)﻿(b), (3), or (4) of section 58, or section 60, except to a person who is an employee of the Corporation; and
 
   - **(b)** cannot delegate any other power under this Part, the calculation mechanism, or Schedule 3, except to a person who is—
 
@@ -24,4 +24,4 @@ Omit from sections 42, 47, 52, 57, and 58, and clause 7 of Schedule 2 the word c
 
 ## History
 
-- The heading to Schedule 3 was amended, as from 1 July 2006, by section 5(2)(c) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
+- The heading to Schedule 3 was amended, as from 1 July 2006, by section 5(2)﻿(c) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.

@@ -88,7 +88,7 @@ The principal Act is amended by repealing section 20, and substituting the follo
 
 - **(2)** If, because its statement of intent requires it to do so, the Corporation provides services that it cannot provide on normal business terms, the Crown may wholly or partly recompense it for doing so.
 
-- **(3)** In subsection (1)(b), **income-related rents** and **market rents** have the meanings given to those terms by section 42(1) of the Housing Restructuring Act 1992.
+- **(3)** In subsection (1)﻿(b), **income-related rents** and **market rents** have the meanings given to those terms by section 42(1) of the Housing Restructuring Act 1992.
 
 - **(4)** After the vesting day in relation to HNZ, every agreement between the Crown and HNZ entered into by virtue of a requirement under section 7 of the Housing Restructuring Act 1992 (or under that section as applied by section 65 of that Act) has effect as if it were an agreement entered into under a requirement under section 20(1).
 

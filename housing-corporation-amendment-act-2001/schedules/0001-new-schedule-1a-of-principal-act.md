@@ -171,7 +171,7 @@ The following persons are disqualified from being appointed or from holding offi
 
   - **(c)** consistently with a spirit of service to the public; and
 
-  - **(d)** in a financially responsible manner in accordance with paragraphs (a)(iv) and (b) of subclause (2).
+  - **(d)** in a financially responsible manner in accordance with paragraphs (a)﻿(iv) and (b) of subclause (2).
 
 ### Liability of members
 
@@ -531,7 +531,7 @@ All resolutions of the Corporation must be decided by a majority of the votes ca
 
 ## 39: Attorneys
 
-- **(1)** The Corporation may, by an instrument in writing executed in accordance with clause 38(2)(a), appoint a person as its attorney either generally or in relation to a specified matter.
+- **(1)** The Corporation may, by an instrument in writing executed in accordance with clause 38(2)﻿(a), appoint a person as its attorney either generally or in relation to a specified matter.
 
 - **(2)** An act of the attorney in accordance with the instrument binds the Corporation.
 
@@ -561,7 +561,7 @@ All resolutions of the Corporation must be decided by a majority of the votes ca
 
   - **(d)** the holders for the time being of offices or appointments of a stated class.
 
-- **(3)** Subclause (1)(a) is subject to clause 24(2).
+- **(3)** Subclause (1)﻿(a) is subject to clause 24(2).
 
 ## 41: Certain powers must not be delegated
 

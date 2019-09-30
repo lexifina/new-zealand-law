@@ -22,6 +22,6 @@
 
 ## History
 
-- Subsection (3) was amended, as from 1 July 2006, by section 5(2)(c) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
-- Subsection (5)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (5)(d) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsection (3) was amended, as from 1 July 2006, by section 5(2)﻿(c) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
+- Subsection (5)﻿(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Subsection (5)﻿(d) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

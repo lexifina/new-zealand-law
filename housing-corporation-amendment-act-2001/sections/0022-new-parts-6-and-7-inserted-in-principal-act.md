@@ -70,7 +70,7 @@ On and after the vesting day,—
 
 ## 55: Records and registers
 
-- **(1)** Except as provided in section 53(1)(c), neither the Registrar-General of Land nor any other person charged with the keeping of any records or registers is obliged solely by reason of any provision of this Part to change any name in those records or registers or in any document.
+- **(1)** Except as provided in section 53(1)﻿(c), neither the Registrar-General of Land nor any other person charged with the keeping of any records or registers is obliged solely by reason of any provision of this Part to change any name in those records or registers or in any document.
 
 - **(2)** An order under section 53 is sufficient notice to all persons of its effect (and of any effect of section 54); and no specific notice needs to be given to any person or authority.
 
@@ -96,7 +96,7 @@ On and after the vesting day,—
 
 - **(2)** If the assets and liabilities of an existing company vest in the Corporation under section 53,—
 
-  - **(a)** subparagraphs (v) and (vi) of section FE 6(5)(a) and subparagraphs (iv) and (v) of section FE 7(1)(a) of the Income Tax Act 1994 must be treated as having been satisfied; and
+  - **(a)** subparagraphs (v) and (vi) of section FE 6(5)﻿(a) and subparagraphs (iv) and (v) of section FE 7(1)﻿(a) of the Income Tax Act 1994 must be treated as having been satisfied; and
 
   - **(b)** for the purposes of section FE 10 of that Act, the company must be treated as having been solvent immediately before the vesting day.
 

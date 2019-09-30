@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 July 2006, by section 5(2)(c) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
+- Subsection (2) was amended, as from 1 July 2006, by section 5(2)﻿(c) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.

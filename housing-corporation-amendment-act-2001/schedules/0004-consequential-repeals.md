@@ -1,6 +1,6 @@
 # Schedule 4: Consequential repeals
 
-*Made under s 25(1)(c)*
+*Made under s 25(1)﻿(c)*
 
 ### Housing Corporation Amendment Act 1989 (1989 No 54)
 
