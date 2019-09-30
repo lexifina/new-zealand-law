@@ -2,7 +2,7 @@
 
 - **(1)** This clause applies to an affected tenant who, immediately before the appointed day, was receiving, and was entitled to receive, the protection of the 55+ rent protection programme.
 
-- **(2)** The income-related rent for any HNZ housing occupied immediately before the appointed day by an affected tenant to whom subclause (1) applies must be calculated by deducting from the rent otherwise payable under the calculation mechanism (capped at the market rent for the housing) the appropriate rebate (if any)—
+- **(2)** The income-related rent for any Kāinga Ora housing occupied immediately before the appointed day by an affected tenant to whom subclause (1) applies must be calculated by deducting from the rent otherwise payable under the calculation mechanism (capped at the market rent for the housing) the appropriate rebate (if any)—
 
   - **(a)** calculated under subclause (3); and
 
@@ -24,6 +24,7 @@
 
 ## History
 
+- Schedule 3 clause 3(2): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 clause 3(2): amended, on 14 April 2014, by section 24(4) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 3(3)﻿(a): amended, on 14 April 2014, by section 24(4) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 3(4): amended, on 14 April 2014, by section 24(5) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

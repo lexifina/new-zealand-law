@@ -1,6 +1,6 @@
-# Section 1: Short Title and commencement
+# Section 1: Title and commencement
 
-- **(1)** This Act may be cited as the Housing Restructuring and Tenancy Matters Act 1992.
+- **(1)** This Act is the Public and Community Housing Management Act 1992.
 
 - **(2)** Except as provided in subsections (3) and (4), this Act shall come into force on the date on which it receives the Royal assent.
 
@@ -10,5 +10,6 @@
 
 ## History
 
+- Section 1 heading: amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 1(1): replaced, on 1 October 2019, by section 31 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 1(4): section 41 brought into force, on 4 June 1999, by clause 2 of the Housing Restructuring Act Commencement Order 1999 (SR 1999/161).
-- Section 1(1): amended, on 1 July 2006, by section 5(2) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).

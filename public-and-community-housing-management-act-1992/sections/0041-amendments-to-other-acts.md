@@ -1,7 +1,7 @@
 # Section 41: Amendments to other Acts
 
-The enactments specified in Schedule 1 are hereby amended in the manner indicated in that schedule.
+*[repealed]*
 
 ## History
 
-- Section 41: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 41: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

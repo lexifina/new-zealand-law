@@ -28,7 +28,7 @@
 
     - **(i)** suspend the process of determining whether the tenant is eligible to be allocated social housing; or
 
-    - **(ii)** suspend the process of determining whether the tenant is eligible to be referred or allocated to HNZ or any registered community housing provider; or
+    - **(ii)** suspend the process of determining whether the tenant is eligible to be referred or allocated to Kāinga Ora–Homes and Communities or any registered community housing provider; or
 
     - **(iii)** decline the tenant's application to become a tenant of social housing:
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 123: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 123(2)﻿(b)﻿(ii): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

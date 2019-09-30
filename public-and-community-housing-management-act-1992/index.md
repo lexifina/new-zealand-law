@@ -1,10 +1,10 @@
-# Housing Restructuring and Tenancy Matters Act 1992
+# Public and Community Housing Management Act 1992
 
 - Act 1992 No 76
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 3A: Transitional and savings provisions](sections/0003a-transitional-and-savings-provisions.md)
@@ -14,7 +14,7 @@
 - [Section 4: Principal objective of company](sections/0004-principal-objective-of-company.md) *(repealed)*
 - [Section 5: Responsibility of Ministers](sections/0005-responsibility-of-ministers.md) *(repealed)*
 - [Section 6: Directors and their role](sections/0006-directors-and-their-role.md) *(repealed)*
-- [Section 7: Contracts for provision of services](sections/0007-contracts-for-provision-of-services.md)
+- [Section 7: Contracts for provision of services](sections/0007-contracts-for-provision-of-services.md) *(repealed)*
 - [Section 8: Collective agreements](sections/0008-collective-agreements.md) *(repealed)*
 
 ### Part 2: Acquisition by the Crown of shares in company
@@ -42,26 +42,28 @@
 
 ### Part 4: Vesting of State housing assets and liabilities and Corporation assets and liabilities in company
 
-- [Section 22: Agreements in relation to vesting of State housing assets and liabilities and Corporation assets and liabilities](sections/0022-agreements-in-relation-to-vesting-of-state-housing-assets-and-liabilit.md)
-- [Section 23: Assets relating to land and interests in land may be dealt with separately](sections/0023-assets-relating-to-land-and-interests-in-land-may-be-dealt-with-separa.md)
-- [Section 24: Vesting of State housing assets and liabilities and Corporation assets and liabilities in company](sections/0024-vesting-of-state-housing-assets-and-liabilities-and-corporation-assets.md)
-- [Section 25: Additional provisions relating to vesting](sections/0025-additional-provisions-relating-to-vesting.md)
-- [Section 26: Vesting of assets where certain terms and conditions prescribed by statute](sections/0026-vesting-of-assets-where-certain-terms-and-conditions-prescribed-by-sta.md)
-- [Section 27: Provisions relating to vesting of land](sections/0027-provisions-relating-to-vesting-of-land.md)
-- [Section 28: Title to land vested in company](sections/0028-title-to-land-vested-in-company.md)
-- [Section 29: Land certification](sections/0029-land-certification.md)
-- [Section 30: Certification of easements](sections/0030-certification-of-easements.md)
-- [Section 31: Orders in Council relating to vesting of State housing assets and liabilities and Corporation assets and liabilities](sections/0031-orders-in-council-relating-to-vesting-of-state-housing-assets-and-liab.md)
-- [Section 32: Books and documents to remain evidence](sections/0032-books-and-documents-to-remain-evidence.md)
-- [Section 33: Application of Housing Act 1955 to company](sections/0033-application-of-housing-act-1955-to-company.md)
-- [Section 34: Acquisition of land under Public Works Act 1981](sections/0034-acquisition-of-land-under-public-works-act-1981.md)
-- [Section 35: Return of assets or liabilities by company to the Crown](sections/0035-return-of-assets-or-liabilities-by-company-to-the-crown.md)
-- [Section 36: Title to land vested in the Crown](sections/0036-title-to-land-vested-in-the-crown.md)
-- [Section 37: Application of Housing Act 1955](sections/0037-application-of-housing-act-1955.md)
-- [Section 38: Amendment to section 34 of Housing Act 1955](sections/0038-amendment-to-section-34-of-housing-act-1955.md)
-- [Section 39: Amendment to Maori Housing Act 1935](sections/0039-amendment-to-maori-housing-act-1935.md)
-- [Section 40: Application of Government Superannuation Fund Act 1956](sections/0040-application-of-government-superannuation-fund-act-1956.md)
-- [Section 41: Amendments to other Acts](sections/0041-amendments-to-other-acts.md)
+> Part 4: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+- [Section 22: Agreements in relation to vesting of State housing assets and liabilities and Corporation assets and liabilities](sections/0022-agreements-in-relation-to-vesting-of-state-housing-assets-and-liabilit.md) *(repealed)*
+- [Section 23: Assets relating to land and interests in land may be dealt with separately](sections/0023-assets-relating-to-land-and-interests-in-land-may-be-dealt-with-separa.md) *(repealed)*
+- [Section 24: Vesting of State housing assets and liabilities and Corporation assets and liabilities in company](sections/0024-vesting-of-state-housing-assets-and-liabilities-and-corporation-assets.md) *(repealed)*
+- [Section 25: Additional provisions relating to vesting](sections/0025-additional-provisions-relating-to-vesting.md) *(repealed)*
+- [Section 26: Vesting of assets where certain terms and conditions prescribed by statute](sections/0026-vesting-of-assets-where-certain-terms-and-conditions-prescribed-by-sta.md) *(repealed)*
+- [Section 27: Provisions relating to vesting of land](sections/0027-provisions-relating-to-vesting-of-land.md) *(repealed)*
+- [Section 28: Title to land vested in company](sections/0028-title-to-land-vested-in-company.md) *(repealed)*
+- [Section 29: Land certification](sections/0029-land-certification.md) *(repealed)*
+- [Section 30: Certification of easements](sections/0030-certification-of-easements.md) *(repealed)*
+- [Section 31: Orders in Council relating to vesting of State housing assets and liabilities and Corporation assets and liabilities](sections/0031-orders-in-council-relating-to-vesting-of-state-housing-assets-and-liab.md) *(repealed)*
+- [Section 32: Books and documents to remain evidence](sections/0032-books-and-documents-to-remain-evidence.md) *(repealed)*
+- [Section 33: Application of Housing Act 1955 to company](sections/0033-application-of-housing-act-1955-to-company.md) *(repealed)*
+- [Section 34: Acquisition of land under Public Works Act 1981](sections/0034-acquisition-of-land-under-public-works-act-1981.md) *(repealed)*
+- [Section 35: Return of assets or liabilities by company to the Crown](sections/0035-return-of-assets-or-liabilities-by-company-to-the-crown.md) *(repealed)*
+- [Section 36: Title to land vested in the Crown](sections/0036-title-to-land-vested-in-the-crown.md) *(repealed)*
+- [Section 37: Application of Housing Act 1955](sections/0037-application-of-housing-act-1955.md) *(repealed)*
+- [Section 38: Amendment to section 34 of Housing Act 1955](sections/0038-amendment-to-section-34-of-housing-act-1955.md) *(repealed)*
+- [Section 39: Amendment to Maori Housing Act 1935](sections/0039-amendment-to-maori-housing-act-1935.md) *(repealed)*
+- [Section 40: Application of Government Superannuation Fund Act 1956](sections/0040-application-of-government-superannuation-fund-act-1956.md) *(repealed)*
+- [Section 41: Amendments to other Acts](sections/0041-amendments-to-other-acts.md) *(repealed)*
 
 ### Part 5: Income-related rents, housing eligibility, and other matters
 
@@ -118,7 +120,7 @@
 
 *Administrative matters and review*
 
-- [Section 56: Tenant’s duty to advise change of circumstances](sections/0056-tenants-duty-to-advise-change-of-circumstances.md)
+- [Section 56: Tenant’s duty to advise change of circumstances](sections/0056-tenants-duty-to-advise-change-of-circumstances.md) *(repealed)*
 - [Section 57: Reviews of income-related rents](sections/0057-reviews-of-income-related-rents.md) *(repealed)*
 - [Section 57A: HNZ may review housing eligibility](sections/0057a-hnz-may-review-housing-eligibility.md) *(repealed)*
 
@@ -184,13 +186,17 @@
 - [Section 68: Disclosure of tenancy information for benefit purposes](sections/0068-disclosure-of-tenancy-information-for-benefit-purposes.md)
 - [Section 69: Information and details to be disclosed](sections/0069-information-and-details-to-be-disclosed.md)
 
-### Part 7: HNZ housing
+### Part 7: Kāinga Ora housing
 
 > Part 7: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+> Part 7 heading: replaced, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+> Heading: replaced, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 > Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 > Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
@@ -205,24 +211,24 @@
 - [Section 72: Income-related rent](sections/0072-income-related-rent.md)
 - [Section 73: Changes in rent](sections/0073-changes-in-rent.md)
 - [Section 74: Increase in rent due to change in tenant's circumstances](sections/0074-increase-in-rent-due-to-change-in-tenant-s-circumstances.md)
-- [Section 75: HNZ may review placement](sections/0075-hnz-may-review-placement.md)
-- [Section 76: Limits on obligations of HNZ](sections/0076-limits-on-obligations-of-hnz.md)
+- [Section 75: Kāinga Ora–Homes and Communities may review placement](sections/0075-kainga-orahomes-and-communities-may-review-placement.md)
+- [Section 76: Limits on obligations of Kāinga Ora–Homes and Communities](sections/0076-limits-on-obligations-of-kainga-orahomes-and-communities.md)
 
-*Financial products*
+*Information*
 
-- [Section 77: HNZ may investigate circumstances of applicant for financial product](sections/0077-hnz-may-investigate-circumstances-of-applicant-for-financial-product.md)
-- [Section 78: HNZ may ask questions, take actions, etc](sections/0078-hnz-may-ask-questions-take-actions-etc.md)
-- [Section 79: HNZ may seek information](sections/0079-hnz-may-seek-information.md)
-- [Section 80: HNZ may require information for certain purposes](sections/0080-hnz-may-require-information-for-certain-purposes.md)
+- [Section 77: HNZ may investigate circumstances of applicant for financial product](sections/0077-hnz-may-investigate-circumstances-of-applicant-for-financial-product.md) *(repealed)*
+- [Section 78: HNZ may ask questions, take actions, etc](sections/0078-hnz-may-ask-questions-take-actions-etc.md) *(repealed)*
+- [Section 79: Kāinga Ora–Homes and Communities may seek information](sections/0079-kainga-orahomes-and-communities-may-seek-information.md)
+- [Section 80: Kāinga Ora–Homes and Communities may require information for certain purposes](sections/0080-kainga-orahomes-and-communities-may-require-information-for-certain-pu.md)
 
-*Placement in HNZ housing*
+*Placement in Kāinga Ora housing*
 
-- [Section 81: Placement in HNZ housing](sections/0081-placement-in-hnz-housing.md)
+- [Section 81: Placement in Kāinga Ora housing](sections/0081-placement-in-kainga-ora-housing.md)
 
 *Offences*
 
 - [Section 82: Offence not to provide information or to provide false or misleading information](sections/0082-offence-not-to-provide-information-or-to-provide-false-or-misleading-i.md)
-- [Section 83: Offence to mislead HNZ for certain purposes or results](sections/0083-offence-to-mislead-hnz-for-certain-purposes-or-results.md)
+- [Section 83: Offence to mislead Kāinga Ora–Homes and Communities for certain purposes or results](sections/0083-offence-to-mislead-kainga-orahomes-and-communities-for-certain-purpose.md)
 
 *Delegations*
 
@@ -230,7 +236,7 @@
 
 *Reimbursement*
 
-- [Section 85: Reimbursement agreements with HNZ](sections/0085-reimbursement-agreements-with-hnz.md)
+- [Section 85: Reimbursement agreement with Kāinga Ora–Homes and Communities](sections/0085-reimbursement-agreement-with-kainga-orahomes-and-communities.md)
 
 *Code of conduct*
 
@@ -497,5 +503,5 @@
 
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
 - [Schedule 2: Prescribed elements of calculation mechanism](schedules/0002-prescribed-elements-of-calculation-mechanism/index.md)
-- [Schedule 3: Transitional matters relating to certain HNZ tenants](schedules/0003-transitional-matters-relating-to-certain-hnz-tenants/index.md)
-- [Schedule 4: Transitional and savings provisions relating to Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013](schedules/0004-transitional-and-savings-provisions-relating-to-social-housing-reform/index.md)
+- [Schedule 3: Transitional matters relating to certain Kāinga Ora–Homes and Communities tenants](schedules/0003-transitional-matters-relating-to-certain-kainga-orahomes-and-communiti/index.md)
+- [Schedule 4: Transitional, savings, and related provisions](schedules/0004-transitional-savings-and-related-provisions/index.md)

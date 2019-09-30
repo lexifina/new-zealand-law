@@ -1,24 +1,24 @@
-# Section 80: HNZ may require information for certain purposes
+# Section 80: Kāinga Ora–Homes and Communities may require information for certain purposes
 
-- **(1)** HNZ may by written notice require information from any person for any 1 or more of the following purposes:
+- **(1)** Kāinga Ora–Homes and Communities may by written notice require information from any person for any 1 or more of the following purposes:
 
-  - **(a)** for the purpose of any investigation under section 77:
+  - **(a)** for the purpose of any investigation under section 16 of the Kāinga Ora–Homes and Communities Act 2019:
 
   - **(b)** for the purpose of detecting whether a person has committed or is committing an offence under section 82 or 83:
 
   - **(c)** for the purpose of determining and detecting the cost of fraud under section 82 or 83:
 
-  - **(d)** for the purpose of ascertaining whether a person has failed or refused to answer fully, or has deliberately given a false or misleading answer, to any question asked under section 78(1)﻿(a).
+  - **(d)** for the purpose of ascertaining whether a person has failed or refused to answer fully, or has deliberately given a false or misleading answer, to any question asked under section 17(1)﻿(a) of the Kāinga Ora–Homes and Communities Act 2019.
 
-- **(2)** HNZ when requiring any information under subsection (1) must do so in accordance with the code of conduct.
+- **(2)** Kāinga Ora–Homes and Communities when requiring any information under subsection (1) must do so in accordance with the code of conduct.
 
-- **(3)** HNZ may in writing require any person to advise whether any information provided under subsection (1) is accurate.
+- **(3)** Kāinga Ora–Homes and Communities may in writing require any person to advise whether any information provided under subsection (1) is accurate.
 
 - **(4)** A person from whom information is required under subsection (1) or advice is required under subsection (3) must comply with the requirement—
 
   - **(a)** no later than 5 working days after the notice was given; and
 
-  - **(b)** in the manner specified in the notice, without charge to HNZ.
+  - **(b)** in the manner specified in the notice, without charge to Kāinga Ora–Homes and Communities.
 
 - **(5)** This subsection authorises (for the purposes of section 7(1) of the Privacy Act 1993) any person who is required to provide information under subsection (1) or advice under subsection (3) to make personal information available in response to the requirement.
 
@@ -40,7 +40,7 @@
 
 - **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)﻿(a) or (b),—
 
-  - **(a)** HNZ or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and
+  - **(a)** Kāinga Ora–Homes and Communities or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and
 
   - **(b)** for the purposes of determining that application, the Judge may require the information or document to be produced to the court.
 
@@ -53,3 +53,11 @@
 ## History
 
 - Section 80: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 80 heading: amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(1): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(1)﻿(a): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(1)﻿(d): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(2): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(3): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(4)﻿(b): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(8)﻿(a): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

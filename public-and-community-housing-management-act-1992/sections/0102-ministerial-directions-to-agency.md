@@ -1,6 +1,6 @@
 # Section 102: Ministerial directions to agency
 
-- **(1)** The joint Ministers and, if applicable, any other Minister responsible for the agency may give to the agency directions setting out the terms and conditions on which the funding by way of payments under reimbursement agreements and tailored agreements must be made available to registered community housing providers and HNZ, including—
+- **(1)** The joint Ministers and, if applicable, any other Minister responsible for the agency may give to the agency directions setting out the terms and conditions on which the funding by way of payments under reimbursement agreements and tailored agreements must be made available to registered community housing providers and Kāinga Ora–Homes and Communities, including—
 
   - **(a)** the type of housing units that may be funded during any specified period of time; or
 
@@ -51,6 +51,7 @@
 ## History
 
 - Section 102: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 102(1): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 102(1): amended, on 28 May 2015, by section 8(1)﻿(a) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 102(1)﻿(a): amended, on 28 May 2015, by section 8(1)﻿(b) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 102(1)﻿(b): amended, on 28 May 2015, by section 8(1)﻿(b) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).

@@ -22,7 +22,7 @@
 
   - **(d)** operating a waiting list of tenants who have been assessed as being eligible for social housing, but who have yet to be allocated, assigned, or let social housing or particular social housing:
 
-  - **(e)** providing the results of its assessments of eligibility and housing needs to HNZ or registered community housing providers:
+  - **(e)** providing the results of its assessments of eligibility and housing needs to Kāinga Ora–Homes and Communities or registered community housing providers:
 
   - **(f)** referring or allocating prospective tenants to social housing providers.
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 129: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 129(2)﻿(e): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

@@ -1,6 +1,6 @@
 # Section 67: Purpose of section 68
 
-The purpose of section 68 is to facilitate the disclosure of information by the Corporation to the department for the purpose of helping the department to—
+The purpose of section 68 is to facilitate the disclosure of information by Kāinga Ora–Homes and Communities to the department for the purpose of helping the department to—
 
 - **(a)** verify the entitlement or eligibility of any person to or for any benefit; and
 
@@ -11,3 +11,4 @@ The purpose of section 68 is to facilitate the disclosure of information by the 
 ## History
 
 - Section 67: added, on 1 July 2006, by section 6 of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 67: amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

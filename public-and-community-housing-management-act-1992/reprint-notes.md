@@ -1,10 +1,10 @@
-# Housing Restructuring and Tenancy Matters Act 1992: reprint notes
+# Public and Community Housing Management Act 1992: reprint notes
 
 ### Reprints notes
 
 ### 1: General
 
-This is a reprint of the Housing Restructuring and Tenancy Matters Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Public and Community Housing Management Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): sections 31, 32
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): section 259
@@ -31,8 +33,6 @@ Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 District Court Act 2016 (2016 No 49): section 261
 
-Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2016
-
 Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015
 
 Veterans' Support Act 2014 (2014 No 56): section 278
@@ -42,8 +42,6 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
-
-Legislation Act 2012 (2012 No 119): section 77(3)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
@@ -56,8 +54,6 @@ Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
-
-Income Tax Act 2004 (2004 No 35): section YA 2
 
 War Pensions Amendment Act 2003 (2003 No 18): section 12(1)
 

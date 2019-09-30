@@ -1,13 +1,7 @@
 # Section 31: Orders in Council relating to vesting of State housing assets and liabilities and Corporation assets and liabilities
 
-For the purpose of facilitating the vesting of State housing assets or liabilities and Corporation assets or liabilities in the company pursuant to this Part, the Governor-General may, from time to time, by Order in Council, do any one or more of the following:
+*[repealed]*
 
-- **(a)** declare that a reference to the Crown or a Minister, officer, employee, department, or instrument of the Crown or to the Corporation or an officer or employee of the Corporation, as the case may be, in any or all regulations, orders, notices, or documents shall be deemed to be or to include a reference to the company:
+## History
 
-- **(b)** declare that the company shall assume or continue to have the rights and obligations of the Crown or a Minister, officer, employee, department, or instrument of the Crown or of the Corporation or an officer or employee of the Corporation, as the case may be, in respect of applications for rights, objections, or proceedings before any court, authority, or other person, being rights and obligations that have been vested in the company pursuant to this Part:
-
-- **(c)** declare, in respect of any State housing assets or liabilities or Corporation assets or liabilities vested in the company pursuant to this Part, that the company shall be deemed to have specified rights or obligations in respect of those assets or liabilities, being rights or obligations that are required in respect of those assets or liabilities as a result of the change of ownership or responsibility from the Crown or the Corporation, as the case may be, to the company:
-
-- **(d)** declare that any Order in Council made under this section shall be deemed to be notice to all persons, and that specific notice need not be given to any authority or other person:
-
-- **(e)** direct any authority or other person to register or record any such vesting or declaration.
+- Section 31: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

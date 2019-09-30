@@ -1,11 +1,13 @@
-# Schedule 4: Transitional and savings provisions relating to Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
+# Schedule 4: Transitional, savings, and related provisions
 
 *Made under s 3A*
 
 ## Contents
 
 
-### Part 1: Transitional and savings provisions
+### Part 1: Transitional and savings provisions relating to Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
+
+> Schedule 4 Part 1 heading: replaced, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 - [Clause 1: Interpretation of this Part](0001-interpretation-of-this-part.md)
 - [Clause 2: Continuation of review process under section 62](0002-continuation-of-review-process-under-section-62.md)
@@ -23,17 +25,28 @@
 - [Clause 14: Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000 modified and continued](0014-housing-restructuring-and-tenancy-matters-appeals-regulations-2000-mod.md)
 - [Clause 15: Continuation of prosecutions started before transfer date](0015-continuation-of-prosecutions-started-before-transfer-date.md)
 
-### Part 2: Transitional provisions relating to transfer of employees of Corporation to agency
+### Part 2: Transitional provisions relating to transfer of employees of Corporation to agency: Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
+
+> Schedule 4 Part 2 heading: replaced, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 - [Clause 16: Transfer of employees of Corporation to agency](0016-transfer-of-employees-of-corporation-to-agency.md)
 - [Clause 17: No compensation for technical redundancy of employees of Corporation](0017-no-compensation-for-technical-redundancy-of-employees-of-corporation.md)
 - [Clause 18: Consequences of transfer of functions to agency](0018-consequences-of-transfer-of-functions-to-agency.md)
 - [Clause 19: No claims for breach of contract](0019-no-claims-for-breach-of-contract.md)
 
-### Part 3: Transitional and savings regulations
+### Part 3: Transitional and savings regulations relating to Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
+
+> Schedule 4 Part 3 heading: replaced, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 - [Clause 20: Transitional and savings regulations](0020-transitional-and-savings-regulations.md)
+
+### Part 4: Transitional, savings, and related provision relating to Kāinga Ora–Homes and Communities Act 2019
+
+> Schedule 4 Part 4: inserted, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+- [Clause 21: References to Housing Restructuring and Tenancy Matters Act 1992](0021-references-to-housing-restructuring-and-tenancy-matters-act-1992.md)
 
 ## History
 
 - Schedule 4: inserted, on 28 November 2013, by section 26 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 4 heading: replaced, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

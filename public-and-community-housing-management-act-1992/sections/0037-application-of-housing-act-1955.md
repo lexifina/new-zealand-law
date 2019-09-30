@@ -1,3 +1,7 @@
 # Section 37: Application of Housing Act 1955
 
-Where land is vested in the Crown pursuant to an Order in Council made under section 35, the Housing Act 1955 shall apply in relation to the land in the same way as it applied before it was vested in the company.
+*[repealed]*
+
+## History
+
+- Section 37: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

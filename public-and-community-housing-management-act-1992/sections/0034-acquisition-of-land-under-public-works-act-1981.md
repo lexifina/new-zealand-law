@@ -1,3 +1,7 @@
 # Section 34: Acquisition of land under Public Works Act 1981
 
-Where, before the vesting of any land in the company pursuant to this Part, any negotiations or action had been commenced by the Crown or the Corporation in respect of the taking or acquisition or setting apart of the land under the Public Works Act 1981, the taking or acquisition or setting apart may be continued and concluded as if the land were required for a public work.
+*[repealed]*
+
+## History
+
+- Section 34: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

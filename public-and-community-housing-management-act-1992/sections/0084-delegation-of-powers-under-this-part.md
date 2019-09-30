@@ -1,26 +1,20 @@
 # Section 84: Delegation of powers under this Part
 
-- **(1)** HNZ—
+- **(1)** Kāinga Ora–Homes and Communities may not delegate any power under this Part except to—
 
-  - **(a)** may not delegate a power under section 78(1)﻿(b), (2), or (3), except to the Corporation, the agency, the chief executive of the agency, or to an employee of HNZ or the Corporation; and
+  - **(a)** an employee of Kāinga Ora–Homes and Communities; or
 
-  - **(b)** may not delegate any other power under this Part except to—
+  - **(b)** a person engaged by Kāinga Ora–Homes and Communities under a contract for services providing for the person to exercise that power; or
 
-    - **(i)** the Corporation; or
+  - **(c)** the agency or chief executive of the agency.
 
-    - **(ii)** an employee of HNZ or the Corporation; or
+- **(2)**
 
-    - **(iii)** a person engaged by HNZ or the Corporation under a contract for services providing for the person to exercise that power; or
+- **(3)** An employee to whom a power has been delegated by Kāinga Ora–Homes and Communities in accordance with subsection (1) may, with the consent of Kāinga Ora–Homes and Communities, subdelegate that power to another employee of Kāinga Ora–Homes and Communities.
 
-    - **(iv)** the agency or chief executive of the agency.
+- **(4)** The agency or the chief executive of the agency to whom a power has been delegated by Kāinga Ora–Homes and Communities in accordance with subsection (1) may subdelegate that power to an employee of the agency.
 
-- **(2)** If a power has been delegated to the Corporation under subsection (1), the Corporation may, with the consent of HNZ, subdelegate that power to an employee of the Corporation or of HNZ.
-
-- **(3)** An employee to whom a power has been delegated by HNZ in accordance with subsection (1) may, with the consent of HNZ, subdelegate that power to another employee of the Corporation or of HNZ.
-
-- **(4)** The agency or the chief executive of the agency to whom a power has been delegated by HNZ in accordance with subsection (1), may with the consent of HNZ, subdelegate that power to an employee of the agency.
-
-- **(5)** If HNZ delegates a power under this Part (not being a power referred to in subsection (1)﻿(a)) to a body corporate engaged by HNZ or the Corporation under a contract for services,—
+- **(5)** If Kāinga Ora–Homes and Communities delegates a power under this Part to a body corporate engaged by Kāinga Ora–Homes and Communities under a contract for services,—
 
   - **(a)** the body corporate cannot subdelegate the power except to a person who is an employee of the body corporate; and
 
@@ -31,3 +25,8 @@
 ## History
 
 - Section 84: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 84(1): replaced, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 84(2): repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 84(3): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 84(4): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 84(5): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

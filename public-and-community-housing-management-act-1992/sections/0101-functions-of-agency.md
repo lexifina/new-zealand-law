@@ -16,10 +16,11 @@ The functions of the agency include the following:
 
   - **(v)** referring or allocating prospective tenants to social housing providers:
 
-  - **(vi)** providing the results of its assessments of eligibility and housing needs to HNZ or registered community housing providers; and
+  - **(vi)** providing the results of its assessments of eligibility and housing needs to Kāinga Ora–Homes and Communities or registered community housing providers; and
 
 - **(c)** any other functions of the agency set out in this Act and any other functions under Part 7 that are delegated to the agency.
 
 ## History
 
 - Section 101: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 101(b)﻿(vi): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

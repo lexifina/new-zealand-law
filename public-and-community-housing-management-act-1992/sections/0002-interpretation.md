@@ -30,8 +30,6 @@
 
   **authority** means the authority appointed under section 159 to perform the functions and exercise the powers of the regulatory authority under Part 10
 
-  **board** means the board of directors of the company
-
   **calculate** includes ascertain
 
   **calculation mechanism**,—
@@ -48,21 +46,11 @@
 
   **community housing** means any premises that are let or to be let by or on behalf of a registered community housing provider for occupation by any person as a place of residence (whether or not the premises are owned by the provider or any other person)
 
-  **community housing provider** means a housing provider (other than HNZ or the Corporation) that has, as 1 of its objects, the provision of one or both of the following types of housing:
+  **community housing provider** means a housing provider (other than Kāinga Ora–Homes and Communities) that has, as 1 of its objects, the provision of one or both of the following types of housing:
 
   - **(a)** social rental housing:
 
   - **(b)** affordable rental housing
-
-  **company**,—
-
-  - **(a)** before the day on which the order under section 53 of the Housing Corporation Act 1974 relating to it comes into force, means the company the shares in which—
-
-    - **(i)** on 30 June 2001 were owned by the responsible Minister (as that term was then defined by this section) and the Minister of Finance, having been acquired under the former section 9; and
-
-    - **(ii)** on 1 July 2001 vested in the Corporation under section 52(1) of the Housing Corporation Act 1974; but
-
-  - **(b)** on and after that day, must be read as a reference to the Corporation as that company's successor
 
   **contributions**, in relation to an additional resident of any social housing, means all payments made by the resident, and the value of all goods or services provided or paid for by the resident,—
 
@@ -74,37 +62,15 @@
 
   - **(d)** for 2 or all of those reasons
 
-  **Corporation** means the Housing New Zealand Corporation established under section 3 of the Housing Corporation Act 1974
-
-  **Corporation assets** means any real or personal property of any kind belonging to the Corporation, whether or not subject to rights; and, without limiting the generality of the foregoing, includes—
-
-  - **(a)** any estate or interest in any land belonging to the Corporation, including all rights of occupation of land or buildings:
-
-  - **(b)** all buildings, vehicles, plant, equipment, and machinery belonging to the Corporation, and any rights therein:
-
-  - **(c)** all financial products within the meaning of the Financial Markets Conduct Act 2013 belonging to the Corporation:
-
-  - **(d)** all rights of any kind belonging to the Corporation, including rights under Acts, deeds, agreements, or licences, and all applications, objections, submissions, and appeals in respect of such rights:
-
-  - **(e)** all patents, trade marks, designs, copyright, plant variety rights, and other intellectual property rights whether enforceable by Act or rule of law belonging to the Corporation:
-
-  - **(f)** goodwill and any business undertaking of the Corporation
-
-  **Corporation liabilities** means liabilities of the Corporation
-
-  **HNZ** means the company
-
-  **HNZ housing** means premises (whether owned by the Crown, HNZ, or any other person) let or to be let by or on behalf of HNZ for occupation by any person as a place of residence
-
   **income-related purpose** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
   **income-related rent**,—
 
-  - **(a)** in relation to a tenant of HNZ housing, means a rent that the agency has—
+  - **(a)** in relation to a tenant of Kāinga Ora housing, means a rent that the agency has—
 
     - **(i)** calculated for the tenant under the calculation mechanism or Schedule 3; and
 
-    - **(ii)** notified to HNZ; or
+    - **(ii)** notified to Kāinga Ora–Homes and Communities; or
 
   - **(b)** in relation to a tenant of a registered community housing provider, means a rent that the agency has—
 
@@ -113,6 +79,10 @@
     - **(ii)** notified to the provider
 
   **joint Ministers** means the Minister of Finance, the Minister of Housing, and the Minister for Social Development
+
+  **Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established under the Kāinga Ora–Homes and Communities Act 2019, and includes any subsidiary of Kāinga Ora–Homes and Communities
+
+  **Kāinga Ora housing** means premises (whether owned by the Crown, Kāinga Ora–Homes and Communities, or any other person) let or to be let by or on behalf of Kāinga Ora–Homes and Communities for occupation by any person as a place of residence
 
   **liabilities** includes—
 
@@ -124,7 +94,7 @@
 
   **market rent**,—
 
-  - **(a)** in relation to HNZ housing, means the rent for the time being determined by HNZ or the Tenancy Tribunal (under the Residential Tenancies Act 1986) as the market rent for that housing; or
+  - **(a)** in relation to Kāinga Ora housing, means the rent for the time being determined by Kāinga Ora–Homes and Communities or the Tenancy Tribunal (under the Residential Tenancies Act 1986) as the market rent for that housing; or
 
   - **(b)** in relation to housing provided by a registered community housing provider, means the rent for the time being determined by that provider or the Tenancy Tribunal (under the Residential Tenancies Act 1986) as the market rent for that housing
 
@@ -158,27 +128,11 @@
 
   **rights** includes powers, privileges, interests, licences, approvals, consents, benefits, and equities of any kind, whether actual, contingent, or prospective
 
-  **security** means a mortgage, submortgage, charge (whether legal or equitable), bond, stock, debenture, bill of exchange, promissory note, guarantee, indemnity, defeasance, hypothecation, instrument by way of security, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability, and in any case whether upon demand or otherwise, whether present or future and whether actual or contingent, and includes an acknowledgment of debt (whether or not otherwise secured) and an agreement or undertaking to give or execute whether upon demand or otherwise any of the foregoing
+  **social housing** means Kāinga Ora housing or community housing
 
-  **sitting day** means a sitting day of the House of Representatives
-
-  **social housing** means HNZ housing or community housing
-
-  **social housing provider** means HNZ or a registered community housing provider
+  **social housing provider** means Kāinga Ora–Homes and Communities or a registered community housing provider
 
   **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with tax code M specified in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994
-
-  **State housing assets** means State housing land within the meaning of section 2(1) of the Housing Act 1955; and includes—
-
-  - **(a)** all buildings, vehicles, plant, equipment, machinery, and chattels belonging to the Crown and relating to State housing land (as so defined) and any rights therein:
-
-  - **(b)** all rights of the Crown of any kind relating to State housing land (as so defined) including rights under Acts, deeds, agreements, or licences, and all applications, objections, submissions, and appeals in respect of such rights; and
-
-  - **(c)** all securities belonging to the Crown and relating to State housing land (as so defined)
-
-  **State housing liabilities** means all liabilities of the Crown relating to State housing land within the meaning of section 2(1) of the Housing Act 1955
-
-  **statement of corporate intent** means the current statement of corporate intent for the company prepared pursuant to section 15
 
   **study grant** means a basic grant or independent circumstances grant under regulations under section 303 of the Education Act 1989 (or an allowance, award, bursary, grant, or scholarship that the agency considers to have been established under that section in place of a basic grant or independent circumstances grant)
 
@@ -196,7 +150,7 @@
 
 - **(2)** In this Act, a reference to **transfer**, **authorise**, or **grant** includes entering into an agreement to transfer, authorise, or grant, as the case may be.
 
-- **(3)** References in this Act to State housing land within the meaning of subsection (1) of section 2 of the Housing Act 1955 shall be construed as references to State housing land within the meaning of that subsection and nothing in subsection (2) of that section shall apply.
+- **(3)**
 
 - **(4)** References in this Act to **person** include an agency and any person who is an officer or employee in the service of the Crown in a government department or public body (other than as an officer of a court, in his or her official capacity).
 
@@ -210,24 +164,32 @@
 - Section 2(1) ***assessable assets***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***assessable income***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***authority***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *board*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) ***calculate***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***calculation mechanism***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***code of conduct***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***community housing***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***community housing provider***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 2(1) *company*: substituted, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) *community housing provider*: amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) *company*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) ***contributions***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 2(1) *Corporation*: amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2(1) *Corporation assets* paragraph (c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) *Corporation*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) *Corporation assets*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) *Corporation liabilities*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) *District Land Registrar*: repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
-- Section 2(1) *HNZ*: inserted, on 28 November 2013, by section 4(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 2(1) *HNZ housing*: inserted, on 28 November 2013, by section 4(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *HNZ*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) *HNZ housing*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) ***income-related purpose***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *income-related purpose*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) ***income-related rent***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *income-related rent* paragraph (a): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) *income-related rent* paragraph (a)﻿(ii): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) ***joint Ministers***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *Kāinga Ora–Homes and Communities*: inserted, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) *Kāinga Ora housing*: inserted, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) ***market rent***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *market rent* paragraph (a): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) ***notification***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***partner***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***prospective tenant***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -236,13 +198,21 @@
 - Section 2(1) ***rent period***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *responsible Minister*: repealed, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) *rules*: repealed, on 28 November 2013, by section 4(2) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *security*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) *shareholding Ministers*: repealed, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) *sitting day*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) ***social housing***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *social housing*: amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) ***social housing provider***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *social housing provider*: amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) ***standard tax***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *standard tax*: amended, on 1 April 2019, by section 259 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 2(1) *State housing assets*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) *State housing liabilities*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2(1) *statement of corporate intent*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) ***study grant***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *subsidiary*: repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *tailored agreement*: inserted, on 28 May 2015, by section 4 of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 2(1) ***tenant***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(3): repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(4): inserted, on 28 November 2013, by section 4(3) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

@@ -8,7 +8,7 @@
 
     - **(ii)** immediately before becoming a tenant of a registered community housing provider—
 
-      - **(A)** was a tenant or prospective tenant of HNZ housing; and
+      - **(A)** was a tenant or prospective tenant of Kāinga Ora housing; and
 
       - **(B)** had not been assessed by the agency as being no longer eligible for social housing; and
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 92: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 92(1)﻿(a)﻿(ii)﻿(A): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

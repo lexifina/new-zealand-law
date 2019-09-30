@@ -1,11 +1,7 @@
 # Section 77: HNZ may investigate circumstances of applicant for financial product
 
-HNZ may investigate the circumstances of—
-
-- **(a)** an applicant for, or a recipient of, a financial product; or
-
-- **(b)** any person who, at the time of application, is the spouse or partner of the applicant.
+*[repealed]*
 
 ## History
 
-- Section 77: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 77: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

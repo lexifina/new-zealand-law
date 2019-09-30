@@ -6,7 +6,7 @@ For the purposes of section 156 and Schedule 3,—
 
   - **(i)** those persons' assessable incomes and the components of those incomes, and their cash assets, as supplied—
 
-    - **(A)** to the company under section 43(1); or
+    - **(A)**
 
     - **(B)** to the agency for the purpose of section 104(1); and
 
@@ -26,3 +26,4 @@ For the purposes of section 156 and Schedule 3,—
 
 - Section 157: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 157(a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 157(a)﻿(i)﻿(A): repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

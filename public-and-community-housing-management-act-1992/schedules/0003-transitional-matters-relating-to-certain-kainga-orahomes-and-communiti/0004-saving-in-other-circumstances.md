@@ -6,7 +6,7 @@
 
     - **(i)** not all the applicable persons have consented for the purposes of section 157; or
 
-    - **(ii)** the company is satisfied that the tenant is an affected tenant because of receiving more than the amount of accommodation assistance to which the tenant was entitled:
+    - **(ii)** Kāinga Ora–Homes and Communities is satisfied that the tenant is an affected tenant because of receiving more than the amount of accommodation assistance to which the tenant was entitled:
 
   - **(b)** in any other case, the income-related rent for the housing must be calculated by deducting from the rent otherwise payable under the calculation mechanism (capped at the market rent for the housing) the appropriate rebate (if any)—
 
@@ -32,6 +32,7 @@
 
 - Schedule 3 clause 4(1)﻿(a): amended, on 14 April 2014, by section 24(7) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 4(1)﻿(a)﻿(i): amended, on 14 April 2014, by section 24(8) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 4(1)﻿(a)﻿(ii): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 3 clause 4(1)﻿(b): amended, on 14 April 2014, by section 24(7) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 4(2)﻿(a): amended, on 14 April 2014, by section 24(7) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 4(3): amended, on 14 April 2014, by section 24(9) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

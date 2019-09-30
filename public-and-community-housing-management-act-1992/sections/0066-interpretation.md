@@ -12,20 +12,19 @@ In this Part, unless the context otherwise requires,—
 
 - **(d)** an allowance established by regulations made under section 303 of the Education Act 1989
 
-**Corporation**, despite section 2(1), includes the company
-
-**Corporation housing** means premises (whether owned by the Crown, the Corporation, or any other person) let or to be let by or on behalf of the Corporation for occupation by any person as a place of residence
-
 **department** means the department for the time being responsible for the administration of the Social Security Act 2018
 
 **partner**, in the phrase spouse or partner and in related contexts, means, in relation to any person (*A*), a person—
 
 - **(a)** who is A's civil union partner or de facto partner; and
 
-- **(b)** who is not, in the Corporation's opinion, living apart from A.
+- **(b)** who is not, in the opinion of Kāinga Ora–Homes and Communities, living apart from A.
 
 ## History
 
 - Section 66: added, on 1 July 2006, by section 6 of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 66 *benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 66 *Corporation*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 66 *Corporation housing*: repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 66 *department*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 66 *partner* paragraph (b): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

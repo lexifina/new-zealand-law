@@ -1,6 +1,6 @@
 # Section 88: Regulations authorising information to be obtained
 
-- **(1)** The Governor-General may, on the advice of the joint Ministers given after consultation with the Privacy Commissioner, by Order in Council, make regulations authorising HNZ to obtain pursuant to a requirement under section 80—
+- **(1)** The Governor-General may, on the advice of the joint Ministers given after consultation with the Privacy Commissioner, by Order in Council, make regulations authorising Kāinga Ora–Homes and Communities to obtain pursuant to a requirement under section 80—
 
   - **(a)** any specified class of information; or
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 88: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 88(1): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
