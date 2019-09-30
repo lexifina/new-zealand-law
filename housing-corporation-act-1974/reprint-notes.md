@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 30
+
 Statutes Amendment Act 2018 (2018 No 27): section 59
 
 Land Transfer Act 2017 (2017 No 30): section 250
