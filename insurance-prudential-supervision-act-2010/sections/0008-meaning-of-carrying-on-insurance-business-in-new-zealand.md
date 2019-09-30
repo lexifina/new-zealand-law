@@ -18,7 +18,7 @@
 
 - **(2)** A person does not carry on insurance business in New Zealand for the purposes of this Act if the person is—
 
-  - **(a)** a Crown entity within the meaning of section 7(1) of the Crown Entities Act 2004 (for example, the Accident Compensation Corporation, the Earthquake Commission, or the Housing New Zealand Corporation); or
+  - **(a)** a Crown entity within the meaning of section 7(1) of the Crown Entities Act 2004 (for example, the Accident Compensation Corporation or the Earthquake Commission); or
 
   - **(b)** an entity named in Part 1 of Schedule 1 of the Ombudsmen Act 1975; or
 
@@ -69,3 +69,7 @@
   **specified place of accommodation** means a hotel, motel, boarding house, or lodging house used for the provision of temporary or transient accommodation.
 
 - **(6)** Subsection (1) is subject to subsections (2) to (4) and section 9.
+
+## History
+
+- Section 8(2)﻿(a): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
