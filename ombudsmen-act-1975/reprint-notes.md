@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): section 27
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Education Amendment Act 2018 (2018 No 40): section 24
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12
@@ -384,8 +386,6 @@ Defamation Act 1992 (1992 No 105): section 56(1)
 Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102): section 12
 
 Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)): section 20(2), (5)
-
-Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76): section 41
 
 Civil Aviation Amendment Act 1992 (1992 No 75): section 39
 

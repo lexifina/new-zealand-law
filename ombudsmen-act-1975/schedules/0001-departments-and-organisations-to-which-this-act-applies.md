@@ -372,13 +372,11 @@ Health Research Council of New Zealand
 
 Heritage New Zealand Pouhere Taonga
 
-Housing New Zealand Corporation
-
-Housing New Zealand Limited
-
 Human Rights Commission
 
 Institutions established under Part 14 of the Education Act 1989
+
+Kāinga Ora–Homes and Communities
 
 KiwiRail Holdings Limited
 
@@ -782,9 +780,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Hospital and health services: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
-> Schedule 1 Part 2 Housing New Zealand Corporation: inserted, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+> Schedule 1 Part 2 Housing New Zealand Corporation: repealed, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
-> Schedule 1 Part 2 Housing New Zealand Limited: inserted, on 4 June 1999, by section 41 of the Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76).
+> Schedule 1 Part 2 Housing New Zealand Limited: repealed, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 > Schedule 1 Part 2 Human Rights Commission: inserted, on 1 February 1994, by section 145 of the Human Rights Act 1993 (1993 No 82).
 
@@ -793,6 +791,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 
 > Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: inserted, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+
+> Schedule 1 Part 2 Kāinga Ora–Homes and Communities: inserted, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 > Schedule 1 Part 2 KiwiRail Holdings Limited: inserted, on 31 December 2012, by clause 4 of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 
