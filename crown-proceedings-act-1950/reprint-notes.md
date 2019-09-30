@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Statutes Amendment Act 2018 (2018 No 27):
@@ -83,8 +85,6 @@ Judicature Amendment Act 1979 (1979 No 124): section 12
 Nurses Act 1977 (1977 No 53): section 61(1)﻿(b)
 
 Crown Proceedings Amendment Act 1974 (1974 No 81)
-
-Housing Corporation Act 1974 (1974 No 19): section 50(2), (3)﻿(a)
 
 Judicature Amendment Act 1972 (1972 No 130): sections 14(1), 18(3)
 
