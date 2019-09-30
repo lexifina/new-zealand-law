@@ -4,11 +4,11 @@
 
   **acquisition** or **acquire**, in relation to any land, includes the taking or setting apart of the land under the Public Works Act 1981, and its vesting pursuant to any Act, and its purchase, leasing, or acquisition in any other manner whatsoever
 
-  **Corporation** means Housing New Zealand Corporation
-
   **district** means a district of a local authority
 
   **dwelling** means any building or part of a building that is suitable for residential accommodation of any kind; and includes every garage, shed, and other building used in connection therewith; but does not include the land appurtenant to a dwelling
+
+  **Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the Kāinga Ora–Homes and Communities Act 2019
 
   **local authority** means a territorial authority within the meaning of the Local Government Act 2002
 
@@ -39,8 +39,8 @@
 
 - Section 2(1) *acquisition* or *acquire*: amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 2(1) *Board*: repealed, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 2(1) *Corporation*: replaced, on 14 October 1974, by section 50(1) of the Housing Corporation Act 1974 (1974 No 19).
-- Section 2(1) *Corporation*: amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) *Corporation*: repealed, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) *district*: inserted, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) *Kāinga Ora–Homes and Communities*: inserted, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *Ministry*: inserted, on 25 February 2016, by section 4 of the Housing Amendment Act 2016 (2016 No 3).

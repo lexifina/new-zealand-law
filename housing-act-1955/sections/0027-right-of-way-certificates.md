@@ -1,14 +1,14 @@
 # Section 27: Right of way certificates
 
-- **(1)** The Corporation may at any time issue a right of way certificate in any case where,—
+- **(1)** Kāinga Ora–Homes and Communities may at any time issue a right of way certificate in any case where,—
 
-  - **(a)** in the opinion of the Corporation, any right of way for the use of pedestrians or vehicles from any legally created road or street or from any land used as a road or street to any parcel or parcels of land which was State housing land when the right of way came into existence passes over other land which was State housing land when the right of way came into existence; and
+  - **(a)** in the opinion of Kāinga Ora–Homes and Communities, any right of way for the use of pedestrians or vehicles from any legally created road or street or from any land used as a road or street to any parcel or parcels of land which was State housing land when the right of way came into existence passes over other land which was State housing land when the right of way came into existence; and
 
   - **(b)** after the right of way came into existence, 1 or more of the parcels of land has been disposed of by way of sale under this Part or under the provisions of any corresponding former enactment.
 
 - **(2)** Every such right of way certificate shall—
 
-  - **(a)** be executed by the Corporation:
+  - **(a)** be executed by Kāinga Ora–Homes and Communities:
 
   - **(b)** specify the several parcels of land served by the right of way and the land over which the right of way exists:
 
@@ -24,4 +24,6 @@
 
 ## History
 
-- Section 27(1)﻿(a): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 27(1): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 27(1)﻿(a): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 27(2)﻿(a): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

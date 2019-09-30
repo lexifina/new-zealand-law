@@ -1,6 +1,6 @@
 # Section 15: Disposal of State housing land by sale or lease
 
-- **(1)** Subject as hereafter provided in this Act, any State housing land and any buildings or chattels held for State housing purposes may be disposed of by way of sale, lease, or tenancy by the Corporation.
+- **(1)** Subject as hereafter provided in this Act, any State housing land and any buildings or chattels held for State housing purposes may be disposed of by way of sale, lease, or tenancy by Kāinga Ora–Homes and Communities.
 
 - **(2)** To avoid doubt, sections 40 to 42 of the Public Works Act 1981 do not apply (and have never applied) to the disposal of State housing land if the land is disposed of as 1 or more of the following:
 
@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 15(1): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 15(1): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 15(2): inserted, on 15 September 2016, by section 10 of the Housing Legislation Amendment Act 2016 (2016 No 41).
 - Section 15(3): inserted, on 15 September 2016, by section 10 of the Housing Legislation Amendment Act 2016 (2016 No 41).
 - Section 15(4): inserted, on 15 September 2016, by section 10 of the Housing Legislation Amendment Act 2016 (2016 No 41).

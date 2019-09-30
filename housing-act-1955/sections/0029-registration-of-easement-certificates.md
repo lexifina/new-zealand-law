@@ -1,13 +1,13 @@
 # Section 29: Registration of easement certificates
 
-- **(1)** Any easement certificate issued by the Corporation as aforesaid shall upon presentation for registration be registered by the Registrar-General of Land or Registrar of Deeds against the title to all land indicated in the certificate as affected thereby.
+- **(1)** Any easement certificate issued by Kāinga Ora–Homes and Communities as aforesaid shall upon presentation for registration be registered by the Registrar-General of Land or Registrar of Deeds against the title to all land indicated in the certificate as affected thereby.
   An easement certificate shall not be registered as aforesaid unless there is a registered title to all land indicated in the certificate as affected thereby.
 
 - **(2)** Any easement certificate may be registered as aforesaid notwithstanding that Her Majesty the Queen is the sole registered owner of all land indicated in the certificate as affected thereby.
 
 - **(3)** Any easement certificate may be varied, or may be cancelled in respect of all or any of the land indicated in the certificate as affected thereby,—
 
-  - **(a)** by the issue by the Corporation of a further similar certificate specifying the manner in which the easement certificate is to be varied or the extent to which the certificate is to be cancelled:
+  - **(a)** by the issue by Kāinga Ora–Homes and Communities of a further similar certificate specifying the manner in which the easement certificate is to be varied or the extent to which the certificate is to be cancelled:
 
     provided that an easement certificate shall not be varied under this paragraph so as to make it more onerous in respect of any land which is not for the time being State housing land:
 
@@ -23,17 +23,20 @@
 
 - **(7)**
 
-- **(8)** The Registrar-General of Land shall not be concerned to inquire as to the truth of any statement contained in any certificate presented for registration under this section, and no action shall lie against the Crown or the Registrar-General of Land or any other person (other than the Corporation) on behalf of the Crown in respect of any such registration.
+- **(8)** The Registrar-General of Land shall not be concerned to inquire as to the truth of any statement contained in any certificate presented for registration under this section, and no action shall lie against the Crown or the Registrar-General of Land or any other person (other than Kāinga Ora–Homes and Communities) on behalf of the Crown in respect of any such registration.
 
 - **(9)** No person shall have any claim against the Crown under subpart 3 of Part 2 of the Land Transfer Act 2017 by reason of any omission, mistake, or misfeasance of any person other than the Registrar-General of Land or his officers or clerks in relation to the registration of a certificate under this section.
 
 ## History
 
+- Section 29(1): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(3)﻿(a): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(3)﻿(c): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 29(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(6): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 29(7): repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(8): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(8): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(9): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

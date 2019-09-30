@@ -1,14 +1,14 @@
 # Section 26: Pipeline certificates
 
-- **(1)** The Corporation may at any time issue a pipeline certificate in any case where,—
+- **(1)** Kāinga Ora–Homes and Communities may at any time issue a pipeline certificate in any case where,—
 
   - **(a)** any pipeline has been constructed by the Crown over or through land all or part of which, at the time of the construction, was State housing land; and
 
-  - **(b)** the pipeline passes over or through more than 1 parcel of land or land which (in the opinion of the Corporation) is intended for subdivision into more than 1 parcel; and
+  - **(b)** the pipeline passes over or through more than 1 parcel of land or land which (in the opinion of Kāinga Ora–Homes and Communities) is intended for subdivision into more than 1 parcel; and
 
   - **(c)** 1 or more of the parcels of land has been or is intended to be disposed of by way of sale under this Part or under the provisions of any corresponding former enactment.
 
-- **(2)** In addition to its powers under subsection (1), the Corporation may at any time issue a pipeline certificate in any case where a section of the pipeline referred to in the certificate has been or is to be constructed over or through land that at the time of the registration of the certificate was not State housing land, if—
+- **(2)** In addition to its powers under subsection (1), Kāinga Ora–Homes and Communities may at any time issue a pipeline certificate in any case where a section of the pipeline referred to in the certificate has been or is to be constructed over or through land that at the time of the registration of the certificate was not State housing land, if—
 
   - **(a)** the consent of the owner of that land and of every person having a registered interest therein is endorsed on the certificate in a manner satisfactory to the Registrar-General of Land or the Registrar of Deeds; or
 
@@ -18,13 +18,13 @@
 
 - **(3)** Every such pipeline certificate shall—
 
-  - **(a)** be executed by the Corporation:
+  - **(a)** be executed by Kāinga Ora–Homes and Communities:
 
-  - **(b)** specify the land over or through which the pipeline passes and the several parcels of land which are served or (in the opinion of the Corporation) are intended to be served by the pipeline:
+  - **(b)** specify the land over or through which the pipeline passes and the several parcels of land which are served or (in the opinion of Kāinga Ora–Homes and Communities) are intended to be served by the pipeline:
 
   - **(c)** specify the nature of the pipeline:
 
-  - **(d)** have endorsed thereon or refer to a diagram showing the several parcels of land served or (in the opinion of the Corporation) intended to be served by the pipeline, and the land over or through which the pipeline has been constructed.
+  - **(d)** have endorsed thereon or refer to a diagram showing the several parcels of land served or (in the opinion of Kāinga Ora–Homes and Communities) intended to be served by the pipeline, and the land over or through which the pipeline has been constructed.
 
 - **(4)** While any pipeline certificate remains registered in accordance with section 29 against the titles to the land to which the certificate relates, unless the certificate otherwise provides, the following provisions shall apply:
 
@@ -41,8 +41,11 @@
 
 ## History
 
-- Section 26(1)﻿(b): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(1): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 26(1)﻿(b): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 26(2): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 26(2)﻿(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
-- Section 26(3)﻿(b): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 26(3)﻿(d): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(3)﻿(a): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 26(3)﻿(b): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 26(3)﻿(d): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 26(5): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
