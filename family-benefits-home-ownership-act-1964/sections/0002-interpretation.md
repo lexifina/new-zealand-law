@@ -22,6 +22,8 @@
 
   **family benefit** means the benefit of that name that was, until 31 March 1991, payable under the Social Security Act 1964 in respect of a child under 16 years of age
 
+  **Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the Kāinga Ora–Homes and Communities Act 2019
+
   **land** includes any estate or interest, whether freehold or chattel, in real property
 
   **Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
@@ -40,6 +42,7 @@
 - Section 2(1) *department*: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) *department*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *family benefit*: substituted, on 1 April 1991, by section 2(2) of the Family Benefits (Home Ownership) Amendment Act 1991 (1991 No 3).
+- Section 2(1) *Kāinga Ora–Homes and Communities*: inserted, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 2(1) *Minister*: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) *pay period*: amended, on 1 April 1991, by section 2(1) of the Family Benefits (Home Ownership) Amendment Act 1991 (1991 No 3).
 - Section 2(1) *pay period*: amended, on 1 April 1965, pursuant to section 135(1) of the Social Security Act 1964 (1964 No 136).

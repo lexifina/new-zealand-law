@@ -19,13 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Property Law Act 2007 (2007 No 91): section 364(1)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): section 24(1)
 
 Department of Child, Youth and Family Services Act 1999 (1999 No 82): section 13
 
@@ -54,8 +54,6 @@ Social Security Amendment Act (No 2) 1977 (1977 No 133): section 3(2)
 Public Finance Act 1977 (1977 No 65): section 126(a), (c)
 
 Maori Affairs Amendment Act 1974 (1974 No 73): section 5(2)
-
-Housing Corporation Act 1974 (1974 No 19): section 50(1)
 
 Stamp and Cheque Duties Act 1971 (1971 No 51): section 101(1)
 
