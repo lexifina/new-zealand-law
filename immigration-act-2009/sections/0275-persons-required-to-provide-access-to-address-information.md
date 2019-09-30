@@ -16,7 +16,7 @@ The persons and bodies who may be required by certificate under section 274 to p
 
   - **(vi)** Department of Building and Housing:
 
-  - **(vii)** Housing New Zealand Corporation:
+  - **(vii)** Kāinga Ora–Homes and Communities:
 
   - **(viii)** Department of Corrections:
 
@@ -43,3 +43,7 @@ The persons and bodies who may be required by certificate under section 274 to p
 - **(k)** real estate agents:
 
 - **(l)** in relation to a person whose location is being sought, the person’s employer or former employer.
+
+## History
+
+- Section 275(a)﻿(vii): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
