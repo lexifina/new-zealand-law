@@ -174,7 +174,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** Public Trust:
 
-- **(b)** Housing New Zealand Corporation:
+- **(b)** Kāinga Ora–Homes and Communities:
 
 - **(c)** the Māori Trustee
 
@@ -227,7 +227,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *Registrar*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 *specified not-for-profit entity*: repealed, on 12 May 2017, by section 19(3) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 *State Loan Department* paragraph (a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 4 *State Loan Department* paragraph (b): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 4 *State Loan Department* paragraph (b): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 4 *State Loan Department* paragraph (c): amended, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *tikanga Maori*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

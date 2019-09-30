@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Māori Purposes Act 2017 (2017 No 18):
@@ -105,8 +107,6 @@ Te Ture Whenua Maori Amendment Act 2002
 Public Trust Act 2001 (2001 No 100): section 170(1)
 
 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): section 337(1)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): section 24(1)
 
 Te Ture Whenua Maori Amendment Act 2001
 
