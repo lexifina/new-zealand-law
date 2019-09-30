@@ -13,13 +13,15 @@
 | Education Act 1989 |  | Sections 128A, 226A, 238B, and 307D |
 | Electoral Act 1993 |  | Sections 263A and 263B |
 | Electronic Identity Verification Act 2012 |  | Section 39 |
-| Housing Restructuring and Tenancy Matters Act 1992 |  | Section 68 |
+| Public and Community Housing Management Act 1992 |  | Section 68 |
 | Immigration Act 2009 |  | Sections 294, 295, 298, 299, and 300 |
 | Motor Vehicle Sales Act 2003 |  | Sections 120 to 123 |
 | Social Security Act 2018 |  | Clauses 13 to 15 of Schedule 6 |
 | Social Welfare (Transitional Provisions) Act 1990 |  | Section 19D(3)﻿(b) |
 | Student Loan Scheme Act 2011 |  | Section 208 |
 | Tax Administration Act 1994 |  | Sections 46A, 82, 85A, 85B, 85E, and 85H |
+
+> Schedule 3: amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 > Schedule 3: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 

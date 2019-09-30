@@ -48,7 +48,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** the Electoral Commission established by section 4B of the Electoral Act 1993:
 
-- **(ba)** the company within the meaning of section 2(1) of the Housing Restructuring and Tenancy Matters Act 1992:
+- **(ba)**
 
 - **(bb)** the Board of the Government Superannuation Fund Authority:
 
@@ -64,7 +64,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(f)** the department for the time being responsible for the administration of the Social Security Act 2018:
 
-- **(fa)** the Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by section 3(1) of the Housing Corporation Act 1974:
+- **(fa)** Kāinga Ora–Homes and Communities established by the Kāinga Ora–Homes and Communities Act 2019:
 
 - **(g)** the Inland Revenue Department:
 
@@ -90,7 +90,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(l)** the Teaching Council of Aotearoa New Zealand continued under Part 32 of the Education Act 1989:
 
-- **(m)** the agency or agencies appointed under section 100 of the Housing Restructuring and Tenancy Matters Act 1992.
+- **(m)** the agency or agencies appointed under section 100 of the Public and Community Housing Management Act 1992.
 
 ## History
 
@@ -103,14 +103,14 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (aa): inserted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97 *specified agency* paragraph (aa): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 97 *specified agency* paragraph (b): amended, on 1 July 2012, by section 59(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 97 *specified agency* paragraph (ba): inserted, on 1 July 2006, by section 8(1) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 97 *specified agency* paragraph (ba): repealed, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 97 *specified agency* paragraph (bb): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (bc): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (bd): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (c): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 97 *specified agency* paragraph (e): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97 *specified agency* paragraph (f): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
-- Section 97 *specified agency* paragraph (fa): inserted, on 1 July 2006, by section 8(2) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 97 *specified agency* paragraph (fa): replaced, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 97 *specified agency* paragraph (ga): inserted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 97 *specified agency* paragraph (gb): replaced, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97 *specified agency* paragraph (gc): inserted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -123,3 +123,4 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (l): inserted, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 97 *specified agency* paragraph (l): amended, on 29 September 2018, by section 12(1) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 97 *specified agency* paragraph (m): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 97 *specified agency* paragraph (m): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

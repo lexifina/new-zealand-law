@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Privacy (Information Sharing Agreement between Ministry of Social Development and New Zealand Customs Service) Order 2019 (LI 2019/75): clause 16
 
 Privacy (Information Sharing Agreement between Department of Internal Affairs and Registrar-General) Order 2018 (LI 2018/275): clause 16
@@ -196,7 +198,7 @@ Climate Change Response Amendment Act 2006 (2006 No 59): section 33
 
 Insolvency Act 2006 (2006 No 55): section 445
 
-Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): sections 8, 9
+Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): section 9
 
 Education Amendment Act 2006 (2006 No 19): section 52(2)
 
