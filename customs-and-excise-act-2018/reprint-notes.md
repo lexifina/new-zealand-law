@@ -28,6 +28,9 @@ Part 2 subpart 1
 
 Social Security Act 2018 (2018 No 32): section 459
 
+Statutes Amendment Act 2018 (2018 No 27): section 42
+
 Customs and Excise Act 2018 Commencement Order 2018
 
-Statutes Amendment Act 2018 (2018 No 27): section 42
+Customs and Excise Act 2018 (2018 No 4):
+Schedule 1 clause 8(3)

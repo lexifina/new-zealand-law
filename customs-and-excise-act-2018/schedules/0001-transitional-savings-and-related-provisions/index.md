@@ -14,7 +14,7 @@
 - [Clause 5: Licensing of Customs-controlled areas and CASEs](0005-licensing-of-customs-controlled-areas-and-cases.md)
 - [Clause 6: Annual limit on manufacture of tobacco for personal use](0006-annual-limit-on-manufacture-of-tobacco-for-personal-use.md)
 - [Clause 7: Prohibition orders](0007-prohibition-orders.md)
-- [Clause 8: Prohibited imports: goods prohibited under Schedule 1 of 1996 Act](0008-prohibited-imports-goods-prohibited-under-schedule-1-of-1996-act.md)
+- [Clause 8: Prohibited imports: goods prohibited under Schedule 1 of 1996 Act](0008-prohibited-imports-goods-prohibited-under-schedule-1-of-1996-act.md) *(repealed)*
 - [Clause 9: Duty in respect of goods imported or manufactured in New Zealand before specified date](0009-duty-in-respect-of-goods-imported-or-manufactured-in-new-zealand-befor.md)
 - [Clause 10: Entries made before specified date for goods imported on or after specified date](0010-entries-made-before-specified-date-for-goods-imported-on-or-after-spec.md)
 - [Clause 11: Deferred period for payment of duty in respect of imported goods](0011-deferred-period-for-payment-of-duty-in-respect-of-imported-goods.md)
