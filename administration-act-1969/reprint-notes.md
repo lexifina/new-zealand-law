@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): section 55
@@ -60,8 +62,6 @@ Public Trust Act 2001 (2001 No 100): section 170(1)
 Accident Compensation Act 2001 (2001 No 49): section 337(1)
 
 Government Superannuation Fund Amendment Act 2001 (2001 No 47): section 40
-
-Housing Corporation Amendment Act 2001 (2001 No 37): section 24(1)
 
 Administration Amendment Act 2001
 
