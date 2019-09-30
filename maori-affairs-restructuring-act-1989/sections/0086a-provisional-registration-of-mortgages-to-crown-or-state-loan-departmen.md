@@ -36,7 +36,7 @@
 
   - **(a)** Public Trust:
 
-  - **(b)** Housing New Zealand Corporation:
+  - **(b)** Kāinga Ora–Homes and Communities:
 
   - **(c)** the Māori Trustee.
 
@@ -51,5 +51,5 @@
 - Section 86A(6)﻿(c): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(7): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(8)﻿(a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 86A(8)﻿(b): substituted, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 86A(8)﻿(b): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 86A(8)﻿(c): amended, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).

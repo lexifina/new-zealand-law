@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
@@ -32,8 +34,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 Cadastral Survey Act 2002 (2002 No 12): section 68(1)
 
 Public Trust Act 2001 (2001 No 100): section 170(1)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): section 24(1)
 
 State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23): clause 4
 
