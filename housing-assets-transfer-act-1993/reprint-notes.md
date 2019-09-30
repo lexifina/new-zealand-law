@@ -19,12 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Local Government Act 2002 (2002 No 84): section 262
 
 Local Government (Rating) Act 2002 (2002 No 6): section 137(1)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): section 24(1)
 
 Survey Amendment Act 1996 (1996 No 55): section 5

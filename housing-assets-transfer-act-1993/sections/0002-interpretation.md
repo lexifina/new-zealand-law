@@ -2,8 +2,6 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Corporation** means Housing New Zealand Corporation
-
 **housing assets** means—
 
 - **(a)** mortgages and other securities under the Maori Housing Act 1935 or the Maori Housing Amendment Act 1938 that secure the repayment of money lent, including charges under section 21 of the Maori Housing Amendment Act 1938:
@@ -14,7 +12,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** land that is subject to an agreement for sale under section 16 of the Housing Act 1955 or a licence to occupy under section 17 of that Act:
 
-- **(e)** mortgages, debentures, and other securities that secure the payment of money lent by or on behalf of the Crown pursuant to the Housing Act 1955 or the Housing Corporation Act 1974
+- **(e)** mortgages, debentures, and other securities that secure the payment of money lent by or on behalf of the Crown pursuant to the Housing Act 1955, the Housing Corporation Act 1974, or the Kāinga Ora–Homes and Communities Act 2019
+
+**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the Kāinga Ora–Homes and Communities Act 2019
 
 **Ministers** means the responsible Minister and the Minister of Finance
 
@@ -24,4 +24,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2 *Corporation*: amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *Corporation*: repealed, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2 *housing assets* paragraph (e): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2 *Kāinga Ora–Homes and Communities*: inserted, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
