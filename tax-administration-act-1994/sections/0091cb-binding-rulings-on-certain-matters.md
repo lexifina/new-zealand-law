@@ -1,6 +1,6 @@
 # Section 91CB: Binding rulings on certain matters
 
-- **(1)** The Commissioner may make a private ruling on whether a person meets the requirements of the Income Tax Act 2007 or the Goods and Services Tax Act 1985 that affect or define the status of a person for the purposes of either or both those Acts.
+- **(1)** The Commissioner may make a private ruling or a short-process ruling on whether a person meets the requirements of the Income Tax Act 2007 or the Goods and Services Tax Act 1985 that affect or define the status of a person for the purposes of either or both those Acts.
   Examples include—
 
   - **(a)** whether a person carries on business through a permanent establishment or a fixed establishment:
@@ -34,6 +34,7 @@
 ## History
 
 - Section 91CB: inserted, on 18 March 2019, by section 55 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91CB(1): amended, on 1 October 2019, by section 56 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91CB(2)﻿(a): amended (with effect on 18 March 2019), on 26 June 2019, by section 100(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 91CB(3)﻿(a): amended (with effect on 18 March 2019), on 26 June 2019, by section 100(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 91CB(3)﻿(c): repealed (with effect on 18 March 2019), on 26 June 2019, by section 100(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

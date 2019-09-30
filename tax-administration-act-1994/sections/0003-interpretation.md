@@ -108,6 +108,8 @@
 
   - **(b)** private ruling made under section 91E:
 
+  - **(bb)** short-process ruling made under section 91EK:
+
   - **(c)** product ruling made under section 91F:
 
   - **(d)** status ruling made under section 91GA
@@ -696,7 +698,7 @@
 
   - **(a)** whether a fact is correct or exists:
 
-  - **(b)** what is a person’s purpose or intention, for the purpose of any provision of the Income Tax Act 2007 that expressly refers to a person's purpose or intention:
+  - **(b)** what is a person’s purpose or intention, for the purpose of any provision of the Income Tax Act 2007 that expressly refers to a person’s purpose or intention, other than in relation to the test of principal purpose of making taxable supplies as described in section 91CB(3)﻿(c):
 
   - **(c)** what is the value of a thing:
 
@@ -821,6 +823,8 @@
   **serious threat** is defined in section 18J(2) for the purposes of that section
 
   **sex offence** is defined in schedule 7, part C, subpart 2, clause 44(6) for the purposes of that clause
+
+  **short-process ruling** means a short-process ruling under sections 91EK to 91ET
 
   **shortfall penalty** means a penalty imposed under any of sections 141AA to 141K for taking an incorrect tax position or for doing or failing to do anything specified or described in those sections
 
@@ -1189,6 +1193,7 @@
 - Section 3(1) *benefit*: amended, on 31 August 2017, by section 299(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *bill of exchange*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(4) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *binding ruling*: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 3(1) *binding ruling* paragraph (bb): inserted, on 1 October 2019, by section 5(10) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *binding ruling* paragraph (d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(a) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *book and document* and *book or document*: repealed, on 29 August 2011, by section 142(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *business*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(5) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1433,6 +1438,7 @@
 - Section 3(1) *property or documents*: inserted, on 18 March 2019, by section 5(46) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *proposed adjustment*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *proscribed question*: inserted, on 7 September 2010, by section 126(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 3(1) *proscribed question* paragraph (b): amended, on 1 October 2019, by section 5(47) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *proscribed question* paragraph (e): inserted, on 1 April 2019, by section 24(4) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 3(1) *provider of digital services*: inserted, on 18 March 2019, by section 5(48) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *provisional tax associate*: inserted, on 1 April 2017, by section 101(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -1489,6 +1495,7 @@
 - Section 3(1) *separated person*: repealed, on 17 October 2002 (applying on 1 December 2002), by section 73(6) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *settlement*: repealed, on 21 February 2017, by section 9(9) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *settlor*: repealed, on 21 February 2017, by section 9(10) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *short-process ruling*: inserted, on 1 October 2019, by section 5(59) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *shortfall penalty*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(56) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *shortfall penalty*: amended (with effect on 1 April 2005), on 21 June 2005, by section 120(4) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *social security agreement*: inserted, on 18 March 2019, by section 5(60) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

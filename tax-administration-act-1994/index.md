@@ -729,6 +729,8 @@
 
 > Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
+> Heading: inserted, on 1 October 2019, by section 63 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
 > Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 > Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
@@ -761,6 +763,19 @@
 - [Section 91EH: Content and notification of a private ruling](sections/0091eh-content-and-notification-of-a-private-ruling.md)
 - [Section 91EI: Withdrawal of a private ruling](sections/0091ei-withdrawal-of-a-private-ruling.md)
 - [Section 91EJ: Treatment of information](sections/0091ej-treatment-of-information.md)
+
+*Short-process rulings*
+
+- [Section 91EK: Commissioner may make short-process rulings](sections/0091ek-commissioner-may-make-short-process-rulings.md)
+- [Section 91EL: Applying for short-process ruling](sections/0091el-applying-for-short-process-ruling.md)
+- [Section 91EM: Effect of short-process ruling](sections/0091em-effect-of-short-process-ruling.md)
+- [Section 91EN: Application of short-process ruling](sections/0091en-application-of-short-process-ruling.md)
+- [Section 91EO: Disclosure requirements](sections/0091eo-disclosure-requirements.md)
+- [Section 91EP: Commissioner may request further information](sections/0091ep-commissioner-may-request-further-information.md)
+- [Section 91EQ: Conditions on which short-process ruling based](sections/0091eq-conditions-on-which-short-process-ruling-based.md)
+- [Section 91ER: Right to consultation](sections/0091er-right-to-consultation.md)
+- [Section 91ES: Content and notification of short-process ruling](sections/0091es-content-and-notification-of-short-process-ruling.md)
+- [Section 91ET: Treatment of information](sections/0091et-treatment-of-information.md)
 
 *Product rulings*
 
