@@ -56,7 +56,7 @@
 
 - **(17)** Agreements may be made under this section in respect of any undertaking that has been completed or partially completed as well as in respect of any undertaking not commenced.
 
-- **(18)** Housing New Zealand Corporation or the New Zealand Transport Agency may be a party to an agreement with any local authority under this section in relation to any undertaking which, in the opinion of the Minister of Finance and any other Minister, is of both national and local importance in the same manner and to the same effect as if the Corporation or the Agency were a Minister of the Crown.
+- **(18)** Kāinga Ora–Homes and Communities or the New Zealand Transport Agency may be a party to an agreement with any local authority under this section in relation to any undertaking which, in the opinion of the Minister of Finance and any other Minister, is of both national and local importance in the same manner and to the same effect as if Kāinga Ora–Homes and Communities or the Agency were a Minister of the Crown.
 
 - **(19)** Notwithstanding anything to the contrary in this Act, any land taken, acquired, or used for any undertaking in respect of which an agreement has been made under this section may be transferred or leased to any party to the agreement, or sold or otherwise disposed of, and the proceeds thereof shared or distributed, in accordance with the provisions of the agreement.
 
@@ -77,6 +77,6 @@
 - Section 224(13): repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 224(16): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 224(18): substituted, on 1 April 1988, by section 70(5) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 224(18): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 224(18): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 224(18): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 224(20): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

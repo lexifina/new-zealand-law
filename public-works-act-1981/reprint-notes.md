@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Statutes Repeal Act 2017 (2017 No 23): section 4(1)
@@ -75,8 +77,6 @@ Local Government (Rating) Act 2002 (2002 No 6): section 138(1)
 Telecommunications Act 2001 (2001 No 103): section 158
 
 Public Trust Act 2001 (2001 No 100): section 170(1)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): section 24(1)
 
 Local Electoral Act 2001 (2001 No 35): section 151
 
