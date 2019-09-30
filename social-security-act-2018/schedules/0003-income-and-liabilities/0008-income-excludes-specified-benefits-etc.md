@@ -22,7 +22,7 @@ A person’s income excludes the following payments:
 
 - **(j)** any money received by the person under the Oranga Tamariki Act 1989 in respect of the care of a child or young person (as those terms are defined in that Act), including financial assistance received by a young person (including a young adult), a caregiver, or other person under section 386AAG or 386B of that Act:
 
-- **(k)** any income-related rent (within the meaning of the Housing Restructuring and Tenancy Matters Act 1992):
+- **(k)** any income-related rent (within the meaning of the Public and Community Housing Management Act 1992):
 
 - **(l)** any tax credit or amount received by the person under—
 
@@ -41,3 +41,7 @@ A person’s income excludes the following payments:
 - **(o)** any amount of output tax charged in respect of a supply of goods and services made by that person:
 
 - **(p)** any amount of goods and services tax payable by the Commissioner of Inland Revenue to that person.
+
+## History
+
+- Schedule 3 clause 8(k): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

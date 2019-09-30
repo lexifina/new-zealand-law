@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23):
 Part 1
 
