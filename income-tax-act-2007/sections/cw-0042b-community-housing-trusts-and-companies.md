@@ -8,7 +8,7 @@
 
 - **(2)** In this section and section LD 3 (Meaning of charitable or other public benefit gift), **community housing entity** means a trustee or company (the *entity*) whose activities involve the provision of housing or housing assistance (the *activities*), and—
 
-  - **(aa)** the entity is a registered community housing provider under the Housing Restructuring and Tenancy Matters Act 1992; and
+  - **(aa)** the entity is a registered community housing provider under the Public and Community Housing Management Act 1992; and
 
   - **(a)** the activities are not carried on for the private pecuniary profit of any individual; and
 
@@ -55,6 +55,7 @@
 - Section CW 42B: inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 42B(2): amended (with effect on 14 April 2014), on 24 February 2016, by section 85(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CW 42B(2)﻿(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39) (as amended by the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016).
+- Section CW 42B(2)﻿(aa): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section CW 42B(2)﻿(c): replaced (with effect on 14 April 2014), on 24 February 2016, by section 85(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CW 42B(3): amended (with effect on 14 April 2014), on 24 February 2016, by section 85(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CW 42B(3)﻿(a): replaced (with effect on 14 April 2014), on 24 February 2016, by section 85(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
