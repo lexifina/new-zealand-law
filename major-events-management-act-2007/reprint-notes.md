@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2019
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24

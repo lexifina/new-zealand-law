@@ -4,9 +4,13 @@
 | --- |
 | (as depicted below, or in black) |
 
-| THE FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF |
+| NEW ZEALAND OLYMPIC COMMITTEE OLYMPIC LOGO WITH FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF |
 | --- |
-| (as depicted below, or in black, with or without the words New Zealand or New Zealand Olympic Committee or any abbreviation or combination of those words) |
+| (as depicted below, or in black, with or without the words New Zealand Olympic Committee or any abbreviation or combination of those words) |
+
+| NZ TEAM OLYMPIC LOGO WITH FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF |
+| --- |
+| (as depicted below, or in black, with or without the words NZ Team or any abbreviation or combination of those words) |
 
 | GOLDIE THE OFFICIAL NEW ZEALAND OLYMPIC MASCOT |
 | --- |
@@ -32,41 +36,46 @@
 | --- |
 | (as depicted below, or in any colours) |
 
-- **(1)** The expressions Rio de Janeiro 2016, Rio 2016, Buenos Aires 2018, Gold Coast 2018, PyeongChang 2018, and Tokyo 2020.
+> Schedule Part 1: amended, on 1 October 2019, by clause 3(a) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2019 (LI 2019/199).
+
+- **(1)** The expressions Tokyo 2020, Lausanne 2020, Beijing 2022, Dakar 2022, Birmingham 2022, Paris 2024, Los Angeles 2028, and LA 2028.
 
 - **(2)** Any word or words in column A when used in connection with any word or words in column B.
 
-| *Column A* | *Column B* |
-| --- | --- |
-| Commonwealth | Rio de Janeiro |
-| Games | Rio |
-| Olympiad | Buenos Aires |
-| Olympian | Gold Coast |
-| Olympic | PyeongChang |
-| Olympics | Tokyo |
-| Winter Olympics | 2016 |
-|  | 2018 |
-|  | 2020 |
-|  | II |
-|  | 2nd |
-|  | Second |
-|  | III |
-|  | 3rd |
-|  | Third |
-|  | XXI |
-|  | 21st |
-|  | Twenty-first |
-|  | XXIII |
-|  | 23rd |
-|  | Twenty-third |
-|  | XXXI |
-|  | 31st |
-|  | Thirty-first |
-|  | XXXII |
-|  | 32nd |
-|  | Thirty-second |
+| *Column A* |  | *Column B* |
+| --- | --- | --- |
+| Commonwealth |  | Beijing |
+| Games |  | Dakar |
+| Olympiad |  | Lausanne |
+| Olympian |  | Birmingham |
+| Olympic |  | Paris |
+| Olympics |  | Los Angeles |
+| Winter Olympics |  | LA |
+|  |  | Tokyo |
+|  |  | 2020 |
+|  |  | 2022 |
+|  |  | 2024 |
+|  |  | 2028 |
+|  |  | III |
+|  |  | 3rd |
+|  |  | Third |
+|  |  | IV |
+|  |  | 4th |
+|  |  | Fourth |
+|  |  | XXIV |
+|  |  | 24th |
+|  |  | Twenty-fourth |
+|  |  | XXXII |
+|  |  | 32nd |
+|  |  | Thirty-second |
+|  |  | XXXIII |
+|  |  | 33rd |
+|  |  | Thirty-third |
+|  |  | XXXIV |
+|  |  | 34th |
+|  |  | Thirty-fourth |
 
-- **(3)** The expressions Games City, Gold Games, Citius Altius Fortius, and Faster Higher Stronger.
+- **(3)** The expressions Games City, Gold Games, Citius Altius Fortius, Faster Higher Stronger, and Earn the Fern.
 
 - **(4)** Any abbreviation, extension, or derivation of a word or words in clause 1, 2, or 3.
 
@@ -90,4 +99,4 @@
 
 ### Part 3: Words relating to Olympic and Commonwealth Games
 
-> Schedule Part 3: replaced, on 1 April 2016, by clause 3(c) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016 (LI 2016/24).
+> Schedule Part 3: replaced, on 1 October 2019, by clause 3(c) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2019 (LI 2019/199).
