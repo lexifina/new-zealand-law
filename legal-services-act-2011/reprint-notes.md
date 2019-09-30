@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21): section 69
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):

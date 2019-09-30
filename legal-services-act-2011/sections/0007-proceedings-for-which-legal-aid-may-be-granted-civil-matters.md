@@ -32,9 +32,9 @@
 
   - **(h)** proceedings before the Tenancy Tribunal:
 
-  - **(i)** proceedings before a body established under section 63(1)﻿(a)﻿(i) of the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under section 62 of that Act:
+  - **(i)** proceedings before a body established under section 63(1)﻿(a)﻿(i) of the Public and Community Housing Management Act 1992 to hear appeals under section 62 of that Act:
 
-  - **(ia)** proceedings before any body established under the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under sections 132 to 135 of that Act or proceedings before any body established under that Act to hear appeals under sections 183 to 188 of that Act:
+  - **(ia)** proceedings before any body established under the Public and Community Housing Management Act 1992 to hear appeals under sections 132 to 135 of that Act or proceedings before any body established under that Act to hear appeals under sections 183 to 188 of that Act:
 
   - **(j)** proceedings before the Immigration and Protection Tribunal, as established by the Immigration Act 2009, in respect of appeals against decisions to decline to grant recognition as a refugee or a protected person, or decisions to cease to recognise a person as a refugee or a protected person, as provided in sections 194(1) and 195 of that Act, or against liability for deportation arising under section 162 of that Act:
 
@@ -127,7 +127,9 @@
 - Section 7(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 7(1)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(1)﻿(d): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 7(1)﻿(i): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(1)﻿(ia): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 7(1)﻿(ia): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(1)﻿(pa): inserted, on 10 June 2019, by section 69 of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 7(3A): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 - Section 7(3A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
