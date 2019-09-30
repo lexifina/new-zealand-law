@@ -10,7 +10,6 @@
 | Gambling Act 2003: section 267 |  | New Zealand Lotteries Commission |
 | Gambling Act 2003: section 268 |  | Golden Kiwi |
 | Geneva Conventions Act 1958: section 8 |  | Red Cross or Geneva CrossRed CrescentRed CrystalRed Lion and Sun |
-| Housing Corporation Act 1974: section 43 |  | Housing New Zealand Corporation and Housing Corporation of New Zealand |
 | Local Government Act 1974: section 696 |  | Coats of arms of city, borough, county, district, town, regional, and united councils |
 | Museum of New Zealand Te Papa Tongarewa Act 1992: section 23 |  | Museum of New Zealand, Te Papa Tongarewa, National Art Gallery, National Museum |
 | National War Memorial Act 1992: section 15 |  | National War Memorial, War Memorial, Carillon, and Hall of Memories |
@@ -48,7 +47,7 @@
 
 > Schedule 3 Geneva Conventions Act 1958: section 8: amended, on 23 April 2014, by section 14 of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 
-> Schedule 3 Housing Corporation Act 1974: section 43: amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+> Schedule 3 Housing Corporation Act 1974: section 43: repealed, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 > Schedule 3 Industrial Design Act 1966: section 30: repealed, on 10 December 1988, by section 14 of the Testing Laboratory Registration Amendment Act 1988 (1988 No 167).
 

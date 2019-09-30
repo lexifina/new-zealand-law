@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Racing Reform Act 2019 (2019 No 32): section 25(2)
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
@@ -57,8 +59,6 @@ Racing Act 2003 (2003 No 3): section 69(1)
 Trade Marks Act 2002 (2002 No 49): section 201
 
 Sport and Recreation New Zealand Act 2002 (2002 No 38): section 62
-
-Housing Corporation Amendment Act 2001 (2001 No 37): section 24(1)
 
 Children’s Health Camps Board Dissolution Act 1999 (1999 No 141): section 8
 
