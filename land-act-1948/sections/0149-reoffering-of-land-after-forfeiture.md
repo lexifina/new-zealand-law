@@ -7,8 +7,8 @@
 - **(3)** Where the Board is of opinion that the disposal of any land is being hindered by reason of the value of the improvements as provided in the last preceding subsection being excessive, the Board may in its discretion from time to time reduce the value of the improvements and again offer the land for acquisition.
   No claim shall lie against Her Majesty, or the Board, or any Land Settlement Committee, or the Commissioner by reason of any such reduction of valuation.
 
-- **(4)** The provisions of subsections (1) and (3) shall be read subject to the provisions of subsection (5) of section 27 of the Housing Corporation Act 1974 in every case where the lease or licence forfeited is subject to a mortgage to which that section applies.
+- **(4)**
 
 ## History
 
-- Section 149(4): amended, on 14 October 1972, pursuant to section 50(2) of the Housing Corporation Act 1974 (1974 No 19).
+- Section 149(4): repealed, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

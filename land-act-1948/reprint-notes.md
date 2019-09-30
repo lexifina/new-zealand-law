@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 District Court Act 2016 (2016 No 49): section 261
@@ -120,8 +122,6 @@ Land Valuation Proceedings Amendment Act 1977 (1977 No 15): section 6(3), (7A)
 Land Amendment Act 1975 (1975 No 82)
 
 Maori Affairs Amendment Act 1974 (1974 No 73): section 11(2)
-
-Housing Corporation Act 1974 (1974 No 19): section 50(2)
 
 Coal Mines Amendment Act 1972 (1972 No 8): section 49(3)
 
