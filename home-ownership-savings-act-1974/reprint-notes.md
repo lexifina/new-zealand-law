@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
