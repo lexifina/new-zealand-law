@@ -11,3 +11,7 @@
   - **(b)** section 33(1) and the Schedule, in so far as they relate to the amendments to clause 25 of Schedule 1 of the principal Act.
 
 - **(4)** The rest of this Act comes into force on 1 August 2008.
+
+## History
+
+- Section 2(1): section 4(4) brought into force, on 1 October 2019, by clause 2 of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 Commencement Order 2019 (LI 2019/196).
