@@ -17,8 +17,8 @@
 ## History
 
 - Section 4(1): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 4(1)(a): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 4(1)(b): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 4(1)(c): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 4(1)(e): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 4(1)﻿(a): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
+- Section 4(1)﻿(b): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
+- Section 4(1)﻿(c): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
+- Section 4(1)﻿(e): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 4(2): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).

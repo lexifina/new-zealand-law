@@ -78,7 +78,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-### 5: List of amendments incorporated in this reprint(most recent first)
+### 5: List of amendments incorporated in this reprint (most recent first)
+
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
@@ -87,8 +89,6 @@ Property Law Act 2007 (2007 No 91): section 364(1)
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Public Trust Act 2001 (2001 No 100): section 170(1)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): section 24(1)
 
 Stamp Duty Abolition Act 1999 (1999 No 61): section 7
 
@@ -116,7 +116,7 @@ Maori Purposes Act 1977 (1977 No 103): section 7
 
 Public Finance Act 1977 (1977 No 65): section 114(6)
 
-Maori Purposes Act 1976 (1976 No 148): section 25(4)(a)
+Maori Purposes Act 1976 (1976 No 148): section 25(4)﻿(a)
 
 Maori Purposes Act 1975 (1975 No 135): section 16(2)
 
@@ -134,7 +134,7 @@ Maori Purposes Act 1969 (1969 No 127): section 9(1)
 
 Maori Purposes Act 1967 (1967 No 145): sections 6(1), 7
 
-Maori Purposes Act 1965 (1965 No 121): sections 9, 10(1)(a)
+Maori Purposes Act 1965 (1965 No 121): sections 9, 10(1)﻿(a)
 
 Maori Purposes Act 1961 (1961 No 129): section 14
 
@@ -154,7 +154,7 @@ Maori Land Amendment Act 1952 (1952 No 9): section 5
 
 Land Act 1948 (1948 No 64): section 185(1)
 
-Maori Purposes Act 1947 (1947 No 59): sections 2, 4(1), 8, 9(1)(a), (2)(a)
+Maori Purposes Act 1947 (1947 No 59): sections 2, 4(1), 8, 9(1)﻿(a), (2)﻿(a)
 
 Maori Purposes Act 1945 (1945 No 42): section 6
 
