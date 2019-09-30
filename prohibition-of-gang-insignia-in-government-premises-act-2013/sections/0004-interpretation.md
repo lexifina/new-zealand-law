@@ -104,7 +104,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** any public swimming pool or aquatic centre that is owned by, or is under the control of, a local authority; but
 
-- **(d)** excludes any residential dwelling that is owned by, or is under the control of, Housing New Zealand Corporation or a local authority
+- **(d)** excludes any residential dwelling that is owned by, or is under the control of, Kāinga Ora–Homes and Communities or a local authority
 
 **integrated school** has the same meaning as in section 145(1) of the Education Act 1989
 
@@ -131,3 +131,7 @@ In this Act, unless the context otherwise requires,—
 **State school** has the same meaning as in section 145(1) of the Education Act 1989
 
 **structure** includes a temporary structure, a movable structure, a structure for the storage of machinery or chattels, and a structure for the containment of animals.
+
+## History
+
+- Section 4 *Government premises* paragraph (d): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
