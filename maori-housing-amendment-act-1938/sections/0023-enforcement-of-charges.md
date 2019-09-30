@@ -17,7 +17,7 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 22 October 1959, by section 33(1)(b) Maori Purposes Act 1959 (1959 No 90).
+- Subsection (1) was repealed, as from 22 October 1959, by section 33(1)﻿(b) Maori Purposes Act 1959 (1959 No 90).
 - Subsection (2) was amended, as from 1 October 1989, by section 13(1) Maori Affairs Restructuring Act 1989 (1989 No 68) by substituting the words General Manager for the word Board.
 - Subsection (2) was further amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words chief executive for the words General Manager.
 - Subsection (5) was amended, as from 17 October 1941, by section 39(9) Statutes Amendment Act 1941 (1941 No 26) by substituting the words Land Settlement Board for the words Dominion Land Purchase Board.

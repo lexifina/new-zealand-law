@@ -10,7 +10,7 @@
 
 ## History
 
-- In subsection (1) the former words Board of Maori Affairs was substituted, as from 27 November 1947, pursuant to section 9(2)(a) Maori Purposes Act 1947 (1947 No 59).
+- In subsection (1) the former words Board of Maori Affairs was substituted, as from 27 November 1947, pursuant to section 9(2)﻿(a) Maori Purposes Act 1947 (1947 No 59).
 - Subsection (1) was amended, as from 1 April 1975, by section 11(1) Maori Affairs Amendment Act 1974 (1974 No 73) by omitting the words of Maori Affairs. *See* regulation 2 Maori Affairs Amendment Act Commencement Order 1975 (SR 1975/39).
 - Subsection (1) was further amended, as from 1 October 1989, by section 13(1) Maori Affairs Restructuring Act 1989 (1989 No 68) by substituting the words General Manager for the word Board.
 - Subsection (1) was further amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words chief executive for the words General Manager.

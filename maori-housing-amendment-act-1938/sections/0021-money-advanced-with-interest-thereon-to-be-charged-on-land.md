@@ -35,7 +35,7 @@
 - Subsection (1) was further amended, as from 1 October 1989, by section 13(1) Maori Affairs Restructuring Act 1989 (1989 No 68) by substituting the words the General Manager for the word it.
 - Subsection (1) was further amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words chief executive for the words General Manager.
 - Subsection (1) was further amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words the chief executive for the words the General Manager.
-- Subsections (2) and (3) were substituted, and subsections (4) to (11) were inserted, as from 22 October 1959, by section 33(1)(a) Maori Purposes Act 1959 (1959 No 90).
+- Subsections (2) and (3) were substituted, and subsections (4) to (11) were inserted, as from 22 October 1959, by section 33(1)﻿(a) Maori Purposes Act 1959 (1959 No 90).
 - Subsections (2), (3), (5), (7), (10) and (11) were amended, as from 1 October 1989, by section 13(1) Maori Affairs Restructuring Act 1989 (1989 No 68) by substituting the words General Manager for the word Board.
 - Subsections (2), (3), (5), (7), (10) and (11) were further amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words chief executive for the words General Manager.
 - Section 21(8): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

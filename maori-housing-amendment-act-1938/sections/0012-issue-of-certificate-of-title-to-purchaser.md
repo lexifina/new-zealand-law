@@ -11,11 +11,11 @@
 ## History
 
 - Subsection (3) was repealed, as from 1 December 1961, by section 14(6) Maori Purposes Act 1961 (1961 No 129)
-- Subsection (1) was amended, as from 7 December 1945, by section 6(1)(a) Maori Purposes Act 1945 (1945 No 42) by omitting the words and the Governor-General may, by warrant under his hand, authorise the issue of a certificate of title accordingly.
+- Subsection (1) was amended, as from 7 December 1945, by section 6(1)﻿(a) Maori Purposes Act 1945 (1945 No 42) by omitting the words and the Governor-General may, by warrant under his hand, authorise the issue of a certificate of title accordingly.
 - In subsection (1) the reference to the Land Transfer Act 1952 was substituted, as from 1 January 1953, for a reference to the Land Transfer Act 1915 by section 245(1) Land Transfer Act 1952 (1952 No 52).
 - Subsection (1) was amended, as from 1 October 1989, by section 13(1) Maori Affairs Restructuring Act 1989 (1989 No 68) by substituting the words General Manager for the word Board.
 - Subsection (1) was further amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words chief executive for the words General Manager.
-- Subsection (1A) was inserted, as from 7 December 1945, by section 6(1)(b) Maori Purposes Act 1945 (1945 No 42).
+- Subsection (1A) was inserted, as from 7 December 1945, by section 6(1)﻿(b) Maori Purposes Act 1945 (1945 No 42).
 - Subsection (1A) was amended, as from 1 October 1989, by section 13(1) Maori Affairs Restructuring Act 1989 (1989 No 68) by substituting the words General Manager for the word Board.
 - Subsection (1A) was further amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words chief executive for the words General Manager.
 - Subsection (2) was substituted, as from 1 December 1961, by section 14(6) Maori Purposes Act 1961 (1961 No 129).

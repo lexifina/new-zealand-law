@@ -16,5 +16,5 @@
 
 ## History
 
-- Subsection (1)(d) was amended, as from 30 July 1985, by section 3(2) Maori Housing Amendment Act 1985 (1985 No 115) by inserting the words (not being fees in respect of advances).
-- Subsection (1)(e) was amended, as from 30 July 1985, by section 3(2) Maori Housing Amendment Act 1985 (1985 No 115) by inserting the words (not being fees in respect of advances).
+- Subsection (1)﻿(d) was amended, as from 30 July 1985, by section 3(2) Maori Housing Amendment Act 1985 (1985 No 115) by inserting the words (not being fees in respect of advances).
+- Subsection (1)﻿(e) was amended, as from 30 July 1985, by section 3(2) Maori Housing Amendment Act 1985 (1985 No 115) by inserting the words (not being fees in respect of advances).
