@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Income Tax (Provincial Growth Fund Limited) Order 2019
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2018–19 Income Year) Order 2019
