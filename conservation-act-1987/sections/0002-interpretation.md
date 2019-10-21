@@ -80,6 +80,8 @@
 
   **day** means a period of 24 hours beginning at midnight and ending with the following midnight
 
+  **declared spawning area** means an area declared under section 26ZJA
+
   **Department** means the Department of Conservation
 
   **Deputy Director-General** means a Deputy Director-General of Conservation
@@ -124,7 +126,21 @@
 
   - **(d)** all waters in the mouth of every river or stream, and the mouth of every river and stream shall be deemed to include every outlet thereof and the seashore between those outlets and the waters of the sea or lying within a distance of 500 metres from any place where at low tide the waters of a river or stream meet the waters of the sea
 
-  **freshwater fish** includes all species of finfish of the Classes Agnatha and Osteichthyes, and all shellfish of the Classes Mollusca and Crustacea, that must, at any time in the life history of the species, inhabit fresh water; and includes any part thereof and such finfish and shellfish that seasonally migrate into or out of freshwater
+  **freshwater fish** means—
+
+  - **(a)** all species of Anguillidae *Anguilla*, Cyprinidae, Eleotridae *Gobiomorphus*, Galaxiidae, Ictaluridae, Percidae, Poeciliidae, Retropinnidae, and Salmonidae:
+
+  - **(b)** all species of *Echyridella*:
+
+  - **(c)** all species of *Paranephrops*:
+
+  - **(d)** Cheimarrichthyidae *Cheimarrichthys fosteri*:
+
+  - **(e)** Geotridae *Geotria australis*:
+
+  - **(f)** Gobiidae *Acentrogobius pflaumii*:
+
+  - **(g)** Microdesmidae *Parioglossus marginalis*
 
   **freshwater fisheries management plan** means a freshwater fisheries management plan approved under section 17K
 
@@ -140,7 +156,7 @@
 
   **hunting weapon** means a weapon within the meaning of the Trespass Act 1980
 
-  **indigenous fish** means any freshwater fish that is indigenous to New Zealand
+  **indigenous freshwater fish** means any freshwater fish that is indigenous to New Zealand
 
   **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
 
@@ -201,6 +217,8 @@
   **marginal strip** means any strip of land reserved or deemed to be reserved by section 24 or section 24E(3) or section 24G for the purposes specified in section 24C; and includes any part of any such strip
 
   **Minister** means the Minister of Conservation
+
+  **national park** means a national park constituted under the National Parks Act 1980
 
   **natural resources** means—
 
@@ -330,6 +348,8 @@
 
   **Taupo Fishery** means the fishery to which section 14 of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 relates
 
+  **Treaty settlement legislation** means an Act that settles the historical claims of iwi or other Māori groups under the Treaty of Waitangi and includes any regulations, bylaws, or other legislative instruments made under that Act
+
   **vehicle** has the same meaning as in the Land Transport Act 1998; but includes any vehicle from which any wheels have been removed
 
   **warranted officer** means a person—
@@ -381,6 +401,7 @@
 - Section 2(1) *controlled dog area*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *customary marine title area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *day*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *declared spawning area*: inserted, on 22 October 2019, by section 4(3) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 2(1) *Director*: inserted, on 25 November 1994, by section 2(1) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) *District Anglers Notice*: repealed, on 13 March 1996, by section 2(1) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *effect*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -391,7 +412,7 @@
 - Section 2(1) *fishing*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *foreshore*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *freshwater*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *freshwater fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *freshwater fish*: replaced, on 22 October 2019, by section 4(1) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 2(1) *freshwater fisheries management plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *game*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *game bird habitat stamp*: inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
@@ -399,7 +420,8 @@
 - Section 2(1) *guide dog*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *guide dog*: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Section 2(1) *historic resource*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Section 2(1) *indigenous fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *indigenous fish*: repealed, on 22 October 2019, by section 4(2) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 2(1) *indigenous freshwater fish*: inserted, on 22 October 2019, by section 4(3) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 2(1) *infringement fee*: inserted, on 21 December 2018, by section 4 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *infringement offence*: inserted, on 21 December 2018, by section 4 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) *lake*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -411,6 +433,7 @@
 - Section 2(1) *Maori*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) *Maori land*: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
 - Section 2(1) *marginal strip*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *national park*: inserted, on 22 October 2019, by section 4(3) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 2(1) *nature conservation*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *New Zealand Conservation Authority* or *Conservation Authority* or *Authority*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *New Zealand Fish and Game Council*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -435,6 +458,7 @@
 - Section 2(1) *sports fishing guide*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *taking*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Taupo Fishery*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *Treaty settlement legislation*: inserted, on 22 October 2019, by section 4(3) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 2(1) *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) *walkway*: repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Section 2(1) *warranted officer*: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).

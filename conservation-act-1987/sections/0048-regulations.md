@@ -2,9 +2,9 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-  - **(a)** prescribing forms of application and the conditions and mode of applying for leases, licences, or permits to be issued under this Act:
+  - **(a)** prescribing forms of application and the conditions and mode of applying for leases, licences, or permits to be issued or authorisations to be given under this Act:
 
-  - **(b)** providing for any proceedings, forms of leases, licences, or permits and other instruments, and for the execution of any other matter or thing arising under and not inconsistent with this Act, and not expressly provided for in it:
+  - **(b)** providing for any proceedings, forms of leases, licences, permits, or authorisations and other instruments, and for the execution of any other matter or thing arising under and not inconsistent with this Act, and not expressly provided for in it:
 
   - **(c)** regulating the protection of natural or historic resources or conservation areas, or conservation areas of any class or description, and the prevention of fires in them:
 
@@ -42,13 +42,16 @@
 
   - **(d)** provide for the refund or waiver of any fee or levy by the Minister or the Director-General, in whole or in part, in any specified case or class of cases.
 
-- **(3)** Regulations made under this section may apply to all conservation areas, conservation areas of a specified class or description, or any specified conservation area or conservation areas or any specified part of any conservation area.
+- **(3)** Regulations made under this section that relate to a conservation area may apply to all conservation areas, conservation areas of a specified class or description, or any specified conservation area or conservation areas or any specified part of any conservation area.
 
 - **(4)** For the purposes of this section, the term **conservation organisation** includes the New Zealand Conservation Authority, any Conservation Board, the New Zealand Fish and Game Council, and any Fish and Game Council.
 
 ## History
 
 - Section 48: substituted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 48(1)﻿(a): amended, on 22 October 2019, by section 14(1) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48(1)﻿(b): amended, on 22 October 2019, by section 14(2) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48(1)﻿(m): amended, on 15 November 2000, by section 5 of the Conservation Amendment Act 2000 (2000 No 56).
 - Section 48(1)﻿(n): amended, on 25 October 2013, by section 8 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 48(2): amended, on 25 November 1994, by section 22 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 48(3): amended, on 22 October 2019, by section 14(3) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).

@@ -2,7 +2,7 @@
 
 - **(1)** The Director-General, by a notice published on at least 2 consecutive Saturdays in 1 or more daily newspapers circulating in the area concerned, for such period as may be specified in the notice, may, notwithstanding that it is otherwise lawful under this Act,—
 
-  - **(a)** declare any specified waters to be spawning grounds for freshwater fish, and prohibit or impose restrictions and conditions on entry into any such waters or on to any land within a specified distance of any such waters:
+  - **(a)**
 
   - **(b)** prohibit or impose restrictions and conditions on entry into any waters within a specified distance of any device erected in those waters for the purpose of preventing or controlling the movement of fish upstream or downstream or on entry to any land within a specified distance of any such device:
 
@@ -20,6 +20,7 @@
 
 - Section 26ZL: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZL(1): amended, on 3 June 1998, by section 3(1) of the Conservation Amendment Act 1998 (1998 No 33).
+- Section 26ZL(1)﻿(a): repealed, on 22 October 2019, by section 10 of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 26ZL(2): amended, on 15 November 2000, by section 3 of the Conservation Amendment Act 2000 (2000 No 56).
 - Section 26ZL(2A): inserted, on 3 June 1998, by section 3(2) of the Conservation Amendment Act 1998 (1998 No 33).
 - Section 26ZL(3): amended, on 13 March 1996, by section 25 of the Conservation Amendment Act 1996 (1996 No 1).

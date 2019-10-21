@@ -236,7 +236,13 @@
 
 > Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 
+> Heading: inserted, on 22 October 2019, by section 7 of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
 > Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 22 October 2019, by section 8 of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+
+> Heading: inserted, on 22 October 2019, by section 9 of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 
 > Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -246,10 +252,24 @@
 
 - [Section 26ZH: Maori fishing rights unaffected by this Part](sections/0026zh-maori-fishing-rights-unaffected-by-this-part.md)
 
+*Indigenous freshwater fish*
+
+- [Section 26ZHA: Approval under specified Acts to access public land is not approval for recreational fishing of indigenous freshwater fish](sections/0026zha-approval-under-specified-acts-to-access-public-land-is-not-approval-fo.md)
+- [Section 26ZHB: Prohibitions and restrictions on taking of indigenous freshwater fish](sections/0026zhb-prohibitions-and-restrictions-on-taking-of-indigenous-freshwater-fish.md)
+- [Section 26ZHC: Director-General may authorise taking of indigenous fish on application](sections/0026zhc-director-general-may-authorise-taking-of-indigenous-fish-on-applicatio.md)
+- [Section 26ZHD: Director-General may authorise taking of indigenous fish by *Gazette* notice](sections/0026zhd-director-general-may-authorise-taking-of-indigenous-fish-by-gazette-no.md)
+
 *Sports fisheries*
 
 - [Section 26ZI: Taking sports fish without licence prohibited](sections/0026zi-taking-sports-fish-without-licence-prohibited.md)
+
+*Spawning fish*
+
 - [Section 26ZJ: Offences relating to spawning fish](sections/0026zj-offences-relating-to-spawning-fish.md)
+- [Section 26ZJA: Director-General may declare spawning area](sections/0026zja-director-general-may-declare-spawning-area.md)
+
+*Various restrictions relating to fishing and aquatic life*
+
 - [Section 26ZK: Fishing competitions relating to sports fish](sections/0026zk-fishing-competitions-relating-to-sports-fish.md)
 - [Section 26ZL: Restrictions on fishing](sections/0026zl-restrictions-on-fishing.md)
 - [Section 26ZM: Transfer or release of live aquatic life](sections/0026zm-transfer-or-release-of-live-aquatic-life.md)

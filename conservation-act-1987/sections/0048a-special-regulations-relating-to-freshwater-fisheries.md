@@ -1,6 +1,6 @@
 # Section 48A: Special regulations relating to freshwater fisheries
 
-- **(1)** Without limiting section 48, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+- **(1)** Without limiting section 48, the Governor-General may from time to time, by Order in Council, on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
   - **(a)** providing for the establishment of an advisory user group for the Taupo Fishery, and prescribing its functions, powers, proceedings, and other necessary matters:
 
@@ -12,7 +12,11 @@
 
   - **(e)** prescribing the scope and effect of licences to fish for freshwater fish or sports fish and licences to operate as a sports fishing guide or any specified class of licences, and providing for licences issued in respect of any region to be available in any other region or regions or in all regions:
 
-  - **(f)** regulating or prohibiting the taking or use or possession or sale of any specified freshwater fish:
+  - **(f)** regulating or prohibiting—
+
+    - **(i)** the taking of any specified freshwater fish, including any method of taking that fish; and
+
+    - **(ii)** the use, possession, or sale of any specified freshwater fish:
 
   - **(g)** providing for the issue, refusal, renewal, suspension, revocation, modification, and imposition by the regulations or the Director-General of conditions on licences for persons who wish to acquire or be in possession in prescribed circumstances of fish taken for the purposes of sale:
 
@@ -44,11 +48,31 @@
 
   - **(n)** requiring and authorising the provision of devices and facilities to permit or control the passage of freshwater fish or sports fish through or around any dam or other structure impeding the natural movement of fish upstream or downstream:
 
+  - **(na)** prohibiting, restricting, or regulating any structure or alteration to a water body that could impede or affect the passage of freshwater fish or specified freshwater fish (*see* clause 6 of Schedule 1AA):
+
   - **(o)** authorising the establishment of fish hatcheries by Fish and Game Councils, or the Department, and regulating the management and operation of such establishments:
 
   - **(p)** to prohibit or impose conditions and restrictions on the possession, or the retention in captivity, or the transfer to or release into any waters, of any live aquatic life:
 
-  - **(q)** prescribing conditions and rentals payable in respect of fishing competitions generally; and authorising the Director-General to prescribe such conditions and rentals in respect of the Taupo Fishery; and authorising Fish and Game Councils to prescribe such conditions and rentals in respect of waters under their respective jurisdictions.
+  - **(q)** prescribing conditions and rentals payable in respect of fishing competitions generally; and authorising the Director-General to prescribe such conditions and rentals in respect of the Taupo Fishery; and authorising Fish and Game Councils to prescribe such conditions and rentals in respect of waters under their respective jurisdictions:
+
+  - **(r)** in relation to indigenous freshwater fish,—
+
+    - **(i)** specifying activities that are reasonably likely to injure or kill specified indigenous freshwater fish; and
+
+    - **(ii)** regulating, restricting, or imposing conditions on those specified activities that are reasonably necessary to prevent the killing or injuring of those fish; and
+
+    - **(iii)** specifying indigenous freshwater fish that are endangered and restricting or prohibiting the taking of those fish:
+
+  - **(s)** specifying any requirements that must be met by a person seeking an authorisation under section 26ZHD, 26ZJA(5), or 26ZP(6):
+
+  - **(t)** imposing conditions or restrictions that apply to an authorisation under section 26ZP:
+
+  - **(u)** specifying freshwater fish that are noxious fish and providing for their control, regulation, or prohibition:
+
+  - **(v)** imposing reporting requirements relating to the taking, injuring, killing, use, possession, or sale of specified freshwater fish.
+
+- **(1A)** Before making any recommendation under subsection (1), the Minister must consult any person or organisation that the Minister considers is likely to be substantially affected by, or will be representative of the interests of people likely to be substantially affected by, the regulations.
 
 - **(2)** Any such regulations—
 
@@ -72,16 +96,34 @@
 
 - **(4)** Before entering any premises pursuant to subsection (3), a person referred to in that section shall produce evidence of his or her appointment, if requested to do so by the person appearing to be in charge of those premises.
 
+- **(5)** Subsection (6) applies if there is inconsistency between—
+
+  - **(a)** a provision relating to indigenous freshwater fish in regulations made under subsection (1)﻿(b), (f), or (i); and
+
+  - **(b)** a provision in Treaty settlement legislation, or a provision in regulations relating to Māori fishing rights made under the Fisheries Act 1996.
+
+- **(6)** If this subsection applies, a provision described in subsection (5)﻿(b) prevails over a provision described in subsection (5)﻿(a).
+
 ## History
 
 - Section 48A: inserted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 48A(1): amended, on 22 October 2019, by section 15(1) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(1)﻿(c): amended, on 13 March 1996, by section 36(1)﻿(a) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)﻿(d): amended, on 13 March 1996, by section 36(1)﻿(b) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)﻿(e): amended, on 13 March 1996, by section 36(1)﻿(c) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)﻿(f): amended, on 13 March 1996, by section 36(1)﻿(d) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)﻿(f): replaced, on 22 October 2019, by section 15(2) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(1)﻿(i): amended, on 13 March 1996, by section 36(1)﻿(e) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(1)﻿(l): substituted, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 - Section 48A(1)﻿(l)﻿(iv): substituted, on 25 November 1994, by section 23 of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 48A(1)﻿(q): substituted, on 13 March 1996, by section 36(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)﻿(na): inserted, on 22 October 2019, by section 15(3) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)﻿(r): inserted, on 22 October 2019, by section 15(4) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)﻿(s): inserted, on 22 October 2019, by section 15(4) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)﻿(t): inserted, on 22 October 2019, by section 15(4) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)﻿(u): inserted, on 22 October 2019, by section 15(4) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1)﻿(v): inserted, on 22 October 2019, by section 15(4) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(1A): inserted, on 22 October 2019, by section 15(5) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
 - Section 48A(2A): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
 - Section 48A(2B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 48A(5): inserted, on 22 October 2019, by section 15(6) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
+- Section 48A(6): inserted, on 22 October 2019, by section 15(6) of the Conservation (Indigenous Freshwater Fish) Amendment Act 2019 (2019 No 55).
