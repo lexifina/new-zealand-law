@@ -10,4 +10,4 @@ Freedom camping is permitted on any conservation land unless freedom camping is 
 
 ## History
 
-- Section 15(a): repealed, on 1 April 2012, by section 8.
+- Section 15(a): repealed, on 1 April 2012, by section 8.

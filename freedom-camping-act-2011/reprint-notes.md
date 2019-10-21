@@ -19,8 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): section 43
+
 District Court Act 2016 (2016 No 49): section 261
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Freedom Camping Act 2011 (2011 No 61): sections 8, 9
+Freedom Camping Act 2011 (2011 No 61): sections 8, 9

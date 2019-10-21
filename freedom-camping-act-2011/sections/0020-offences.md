@@ -62,5 +62,5 @@
 
 ## History
 
-- Section 20(1)﻿(f): repealed, on 1 April 2012, by section 8.
-- Section 20(1)﻿(i): repealed, on 1 April 2012, by section 8.
+- Section 20(1)﻿(f): repealed, on 1 April 2012, by section 8.
+- Section 20(1)﻿(i): repealed, on 1 April 2012, by section 8.

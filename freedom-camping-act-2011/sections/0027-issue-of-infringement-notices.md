@@ -48,4 +48,4 @@
 
   - **(i)** any other particulars that are prescribed.
 
-- **(6)** If there is no prescribed form for the purposes of subsection (5), an infringement notice must be in the form set out in Schedule 2.
+- **(6)** If there is no prescribed form for the purposes of subsection (5), an infringement notice must be in the form set out in Schedule 2.
