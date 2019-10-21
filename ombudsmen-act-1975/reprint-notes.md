@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): section 43
+
 New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): section 27
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33

@@ -388,6 +388,8 @@ Law Commission
 
 Learning Media Limited
 
+Local Government Commission
+
 Management agencies under the Biosecurity Act 1993, if they are corporate bodies, in their role under pest management plans or pathway management plans
 
 Maori Heritage Council
@@ -817,6 +819,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 
 > Schedule 1 Part 2 Legal Services Board: repealed, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
+
+> Schedule 1 Part 2 Local Government Commission: inserted, on 22 October 2019, by section 43 of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 
 > Schedule 1 Part 2 Management agencies under the Biosecurity Act 1993: inserted, on 18 September 2012, by section 89 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
