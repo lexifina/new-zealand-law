@@ -687,6 +687,7 @@
 - [Section 209AA: Expiry and repeal of section 209(2A) to (2C)](sections/0209aa-expiry-and-repeal-of-section-209-2a-to-2c.md)
 - [Section 209A: Analysing blood specimens for statistical or research purposes related to use of drugs or alcohol](sections/0209a-analysing-blood-specimens-for-statistical-or-research-purposes-related.md)
 - [Section 210: Service of notices](sections/0210-service-of-notices.md)
+- [Section 210A: Transfer of responsibilities between regional councils and territorial authorities](sections/0210a-transfer-of-responsibilities-between-regional-councils-and-territorial.md)
 - [Section 211: Commissioner to provide traffic accident reports](sections/0211-commissioner-to-provide-traffic-accident-reports.md)
 - [Section 211A: Payment of fees](sections/0211a-payment-of-fees.md)
 - [Section 212: Agency to pay sum to assessment centres](sections/0212-agency-to-pay-sum-to-assessment-centres.md)

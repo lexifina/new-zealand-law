@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): section 38
+
 Courts Matters Act 2018 (2018 No 50):
 Part 4 subpart 9
 
