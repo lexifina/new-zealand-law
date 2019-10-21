@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): sections 42, 43
+
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
 Part 3
 

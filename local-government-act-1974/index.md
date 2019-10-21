@@ -1332,7 +1332,8 @@
 - [Section 315: Interpretation](sections/0315-interpretation.md)
 - [Section 316: Property in roads](sections/0316-property-in-roads.md)
 - [Section 317: Control of roads](sections/0317-control-of-roads.md)
-- [Section 318: Control and maintenance of boundary roads](sections/0318-control-and-maintenance-of-boundary-roads.md)
+- [Section 318: Control and maintenance of boundary roads](sections/0318-control-and-maintenance-of-boundary-roads.md) *(repealed)*
+- [Section 318A: Transfer of responsibilities between regional councils and territorial authorities](sections/0318a-transfer-of-responsibilities-between-regional-councils-and-territorial.md)
 
 *Formation, alteration, stopping, and closing of roads*
 
@@ -2474,7 +2475,7 @@
 - [Section 699: Time for filing charging document](sections/0699-time-for-filing-charging-document.md)
 - [Section 699A: Infringement offences relating to navigation bylaws](sections/0699a-infringement-offences-relating-to-navigation-bylaws.md) *(repealed)*
 - [Section 699B: Commission of infringement offence](sections/0699b-commission-of-infringement-offence.md) *(repealed)*
-- [Section 699C: Infringement notices](sections/0699c-infringement-notices.md)
+- [Section 699C: Infringement notices](sections/0699c-infringement-notices.md) *(repealed)*
 - [Section 699D: Entitlement to infringement fees](sections/0699d-entitlement-to-infringement-fees.md) *(repealed)*
 
 *Legal proceedings*
