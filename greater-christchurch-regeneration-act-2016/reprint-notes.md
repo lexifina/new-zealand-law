@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Act 2002 Amendment Act 2019 (2019 No 54): section 43
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)

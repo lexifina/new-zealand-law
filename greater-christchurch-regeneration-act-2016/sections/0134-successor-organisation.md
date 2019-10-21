@@ -8,4 +8,8 @@
 
   - **(b)** be nominated for the purpose by Christchurch City Council.
 
-- **(3)** Section 56 of the Local Government Act 2002 does not apply to the establishment of the successor organisation.
+- **(3)** Section 58 of the Local Government Act 2002 does not apply to the establishment of the successor organisation.
+
+## History
+
+- Section 134(3): amended, on 22 October 2019, by section 43 of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
