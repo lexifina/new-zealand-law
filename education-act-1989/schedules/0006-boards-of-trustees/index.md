@@ -13,7 +13,7 @@
 - [Clause 1C: Some natural person acts protected](0001c-some-natural-person-acts-protected.md) *(repealed)*
 - [Clause 1D: Acts that are not in best interests of board](0001d-acts-that-are-not-in-best-interests-of-board.md) *(repealed)*
 - [Clause 1E: Dealings between boards and other persons](0001e-dealings-between-boards-and-other-persons.md) *(repealed)*
-- [Clause 1F: Interpretation](0001f-interpretation.md)
+- [Clause 1F: Interpretation](0001f-interpretation.md) *(repealed)*
 
 *Directions under section 107 of Crown Entities Act 2004*
 

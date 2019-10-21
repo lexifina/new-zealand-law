@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (School Donations) Amendment Act 2019
+
 Education Amendment Act 2019 (2019 No 18):
 Part 1
 

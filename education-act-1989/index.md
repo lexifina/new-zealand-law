@@ -362,7 +362,11 @@
 
 > Part 8 heading: amended, on 19 May 2017, by section 66 of the Education (Update) Amendment Act 2017 (2017 No 20).
 
-- [Section 79: Grants for boards](sections/0079-grants-for-boards.md)
+- [Section 79: Grants and supplementary grants for boards](sections/0079-grants-and-supplementary-grants-for-boards.md)
+- [Section 79A: Discretionary grants for boards](sections/0079a-discretionary-grants-for-boards.md)
+- [Section 79B: Minister may prescribe exemptions to mandatory condition](sections/0079b-minister-may-prescribe-exemptions-to-mandatory-condition.md)
+- [Section 79C: Application of Legislation Act 2012](sections/0079c-application-of-legislation-act-2012.md)
+- [Section 79D: Effect of non-compliance with earlier discretionary grants](sections/0079d-effect-of-non-compliance-with-earlier-discretionary-grants.md)
 - [Section 80: No transfer between grants](sections/0080-no-transfer-between-grants.md) *(repealed)*
 - [Section 81: Payment of teacher salaries from sources other than grants](sections/0081-payment-of-teacher-salaries-from-sources-other-than-grants.md) *(repealed)*
 - [Section 81A: Grants for correspondence schools](sections/0081a-grants-for-correspondence-schools.md)
