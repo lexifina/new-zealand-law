@@ -250,7 +250,13 @@
 
     - **(ii)** Part 3, includes a unitary authority:
 
-    - **(iii)** Part 5, includes Auckland Transport, a unitary authority except the Auckland Council, and any territorial authority to which the regional council has transferred the functions, powers, and duties of a regional council under that Part
+    - **(iii)** Part 5, includes—
+
+      - **(A)** Auckland Transport:
+
+      - **(B)** a unitary authority except the Auckland Council:
+
+      - **(C)** any territorial authority to which the regional council has transferred the functions, powers, and duties of a regional council under that Part
 
   **regional land transport plan** means a regional land transport plan prepared under Part 2, as from time to time amended or varied
 
@@ -423,6 +429,7 @@
 - Section 5(1) *rail vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *railway line access provider*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *regional council*: replaced, on 13 June 2013, by section 6(6) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *regional council* paragraph (b)﻿(iii): replaced, on 22 October 2019, by section 43 of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 5(1) *regional land transport committee*: repealed, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *regional land transport plan*: inserted, on 13 June 2013, by section 6(7) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *regional land transport programme*: repealed, on 13 June 2013, by section 6(7) of the Land Transport Management Amendment Act 2013 (2013 No 35).

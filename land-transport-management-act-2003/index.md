@@ -16,6 +16,7 @@
 - [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
 - [Section 7: Act binds the Crown](sections/0007-act-binds-the-crown.md)
 - [Section 7A: Application of Act to Chatham Islands](sections/0007a-application-of-act-to-chatham-islands.md)
+- [Section 7B: Transfer of responsibilities between regional councils and territorial authorities](sections/0007b-transfer-of-responsibilities-between-regional-councils-and-territorial.md)
 
 ### Part 2: Planning and funding of land transport system
 
