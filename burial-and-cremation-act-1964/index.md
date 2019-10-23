@@ -43,7 +43,7 @@
 - [Section 28: Finance](sections/0028-finance.md)
 - [Section 29: Accounting records must be kept](sections/0029-accounting-records-must-be-kept.md)
 - [Section 29A: Financial statements](sections/0029a-financial-statements.md)
-- [Section 29B: Financial statements must be audited](sections/0029b-financial-statements-must-be-audited.md)
+- [Section 29B: Audits](sections/0029b-audits.md)
 - [Section 30: Bylaws made by trustees](sections/0030-bylaws-made-by-trustees.md)
 
 ### Part 4: Burial grounds
