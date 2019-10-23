@@ -4,7 +4,7 @@
 
   - **(a)** first, pay out of that money any sum necessary to satisfy fully any relevant charge—
 
-    - **(i)** in favour of the Secretary for Justice; and
+    - **(i)** in favour of the Legal Services Commissioner; and
 
     - **(ii)** on proceeds of proceedings relating to the specified claim, and to which a grant of legal aid relates; and
 
@@ -52,7 +52,7 @@
 
 ## History
 
-- Section 18(1)﻿(a)﻿(i): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 18(1)﻿(a)﻿(i): amended, on 24 October 2019, by section 112 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 18(1)﻿(a)﻿(iii): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 18(2) *order of reparation* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(2) *order of reparation* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
