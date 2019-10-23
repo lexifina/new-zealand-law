@@ -22,10 +22,11 @@
 
     - **(v)** is on terms that treat service within the State services as if it were continuous service.
 
-- **(2)** Sections 60, 61, and 65 do not apply in relation to the offer of an alternative position.
+- **(2)** Sections 60, 61, and 65 do not apply in relation to either position described in subsection (1).
 
 - **(3)** This section overrides Part 6A of the Employment Relations Act 2000.
 
 ## History
 
 - Section 61A: replaced, on 18 July 2013, by section 51 of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 61A(2): amended, on 24 October 2019, by section 150 of the Statutes Amendment Act 2019 (2019 No 56).
