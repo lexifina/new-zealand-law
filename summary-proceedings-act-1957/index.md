@@ -76,6 +76,7 @@
 - [Section 20A: Summary procedure for minor offences](sections/0020a-summary-procedure-for-minor-offences.md) *(repealed)*
 - [Section 21: Procedure for infringement offences](sections/0021-procedure-for-infringement-offences.md)
 - [Section 21A: Evidence of particulars of reminder notice deemed to have been filed in court by electronic means](sections/0021a-evidence-of-particulars-of-reminder-notice-deemed-to-have-been-filed-i.md)
+- [Section 21B: Requirements for infringement notices regarding payment method](sections/0021b-requirements-for-infringement-notices-regarding-payment-method.md)
 - [Section 22: To whom warrant to be directed and power of person executing warrant to enter premises](sections/0022-to-whom-warrant-to-be-directed-and-power-of-person-executing-warrant-t.md) *(repealed)*
 - [Section 23: Withdrawal of warrant](sections/0023-withdrawal-of-warrant.md) *(repealed)*
 
@@ -368,7 +369,7 @@
 - [Section 118: Setting down appeal for hearing](sections/0118-setting-down-appeal-for-hearing.md) *(repealed)*
 - [Section 119: Procedure on appeal](sections/0119-procedure-on-appeal.md) *(repealed)*
 - [Section 120: Defects in notice of appeal](sections/0120-defects-in-notice-of-appeal.md) *(repealed)*
-- [Section 121: High Court to hear and determine appeal](sections/0121-high-court-to-hear-and-determine-appeal.md)
+- [Section 121: High Court to hear and determine appeal](sections/0121-high-court-to-hear-and-determine-appeal.md) *(repealed)*
 - [Section 122: Power to clear court and forbid report of proceedings](sections/0122-power-to-clear-court-and-forbid-report-of-proceedings.md) *(repealed)*
 
 *Provisions relating to all appeals*
@@ -384,7 +385,7 @@
 - [Section 131: Power of High Court to direct rehearing of information or complaint](sections/0131-power-of-high-court-to-direct-rehearing-of-information-or-complaint.md) *(repealed)*
 - [Section 132: Amendment of conviction by substituting one offence for another](sections/0132-amendment-of-conviction-by-substituting-one-offence-for-another.md) *(repealed)*
 - [Section 133: Dismissal of appeal for non-prosecution](sections/0133-dismissal-of-appeal-for-non-prosecution.md) *(repealed)*
-- [Section 134: Registrar to certify decision on appeal](sections/0134-registrar-to-certify-decision-on-appeal.md)
+- [Section 134: Registrar to certify decision on appeal](sections/0134-registrar-to-certify-decision-on-appeal.md) *(repealed)*
 - [Section 135: Execution of decision of High Court](sections/0135-execution-of-decision-of-high-court.md) *(repealed)*
 - [Section 136: Custody of person after determination of appeal](sections/0136-custody-of-person-after-determination-of-appeal.md) *(repealed)*
 - [Section 137: Resumption of sentence or order on determination of appeal](sections/0137-resumption-of-sentence-or-order-on-determination-of-appeal.md) *(repealed)*
@@ -538,7 +539,7 @@
 - [Section 184: Application of provisions of Part 2](sections/0184-application-of-provisions-of-part-2.md) *(repealed)*
 - [Section 184A: Procedure at committal hearing](sections/0184a-procedure-at-committal-hearing.md) *(repealed)*
 - [Section 184B: No oral evidence without order](sections/0184b-no-oral-evidence-without-order.md) *(repealed)*
-- [Section 184C: Court may direct that formal written statements be read aloud](sections/0184c-court-may-direct-that-formal-written-statements-be-read-aloud.md)
+- [Section 184C: Court may direct that formal written statements be read aloud](sections/0184c-court-may-direct-that-formal-written-statements-be-read-aloud.md) *(repealed)*
 - [Section 184D: Oral evidence must be recorded in writing](sections/0184d-oral-evidence-must-be-recorded-in-writing.md) *(repealed)*
 - [Section 184E: Committal hearing may be completed despite witness's failure to appear or give evidence](sections/0184e-committal-hearing-may-be-completed-despite-witness-s-failure-to-appear.md) *(repealed)*
 

@@ -12,9 +12,9 @@
 
   - **(b)** on the expiration of 28 days from the date of service of the notice, or a copy of the notice,—
 
-    - **(i)** the infringement fee for the offence has not been paid to the informant at the address specified in the notice; and
+    - **(i)** the infringement fee for the offence has not been paid to the informant by a payment method specified in the notice; and
 
-    - **(ii)** the informant has not received at that address a notice requesting a hearing in respect of the offence,—
+    - **(ii)** the informant has not received, at the address specified in the infringement notice, a notice requesting a hearing in respect of the offence,—
 
   the informant may serve on the person or one of the persons served with the infringement notice, or a copy of the infringement notice, a reminder notice that contains the same or substantially the same particulars as the infringement notice.
 
@@ -32,9 +32,9 @@
 
   - **(b)** on the expiration of 28 days from the date of service of that notice,—
 
-    - **(i)** the infringement fee for the offence has not been paid to the informant at the address specified in the notice; and
+    - **(i)** the infringement fee for the offence has not been paid to the informant by a payment method specified in the notice; and
 
-    - **(ii)** the informant has not received at that address a notice requesting a hearing in respect of the offence.
+    - **(ii)** the informant has not received, at the address specified in the infringement notice, a notice requesting a hearing in respect of the offence.
 
 - **(3A)** If—
 
@@ -60,7 +60,7 @@
 
   - **(a)** a reminder notice has been served under subsection (3C)﻿(b); and
 
-  - **(b)** on the expiration of 28 days from the date of service of that notice, the infringement fee for the infringement offence has not been paid to the informant at the address specified in the notice.
+  - **(b)** on the expiration of 28 days from the date of service of that notice, the infringement fee for the infringement offence has not been paid to the informant by a payment method specified in the notice.
 
 - **(4)** For the purposes of subsections (1), (3), and (3D) and subsections (4A) to (5A), the **particulars of a reminder notice** are—
 
@@ -128,17 +128,21 @@
 
     - **(iii)** a copy of the notice served on the defendant under paragraph (b) is to be treated as if it were a summons to the defendant:
 
-    - **(iv)** a notice of the defendant filed in the court under paragraph (c) is to be treated as if it were a notice of the defendant pleading guilty to the offence under section 38 of the Criminal Procedure Act 2011.
+    - **(iv)** a notice of the defendant filed in the court under paragraph (c) is to be treated as if it were a notice of the defendant pleading guilty to the offence under section 38(1) of the Criminal Procedure Act 2011, but—
+
+      - **(A)** section 38(2) of the Criminal Procedure Act 2011 does not apply; and
+
+      - **(B)** despite sections 117 and 118 of the Criminal Procedure Act 2011, the defendant is not required or entitled to appear before the court hearing the proceedings.
 
 - **(9)** Where a defendant is found guilty of, or pleads guilty to, an infringement offence for which an infringement notice has been issued, the court shall order the defendant to pay costs of the prescribed amount in addition to the fine (if any) and other costs (if any) ordered by the court.
 
 - **(10)** In any proceedings for an infringement offence for which an infringement notice has been issued—
 
-  - **(a)** it shall be a defence if the defendant proves that the infringement fee for the offence has been paid to the informant at the address specified in the notice before or within 28 days after service on the defendant of a reminder notice in respect of the offence:
+  - **(a)** it shall be a defence if the defendant proves that the infringement fee for the offence has been paid to the informant by a payment method specified in the notice before or within 28 days after service on the defendant of a reminder notice in respect of the offence:
 
   - **(b)** it shall not be a defence that the infringement fee for the offence has been paid otherwise than as referred to in paragraph (a).
 
-- **(11)** Where an infringement fee is paid to the informant at the address specified in the infringement notice but not within the time referred to in subsection (10)﻿(a), the amount paid may be held and applied towards any fine or costs that the defendant may become liable to pay in respect of the offence.
+- **(11)** Where an infringement fee is paid to the informant by a payment method specified in the infringement notice but not within the time referred to in subsection (10)﻿(a), the amount paid may be held and applied towards any fine or costs that the defendant may become liable to pay in respect of the offence.
 
 - **(12)** In any proceedings for an infringement offence for which an infringement notice has been issued it shall be presumed, unless the contrary is proved, that—
 
@@ -157,10 +161,14 @@
 - Section 21(1)﻿(a): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(1)﻿(b): amended, on 1 March 2007, by section 6(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2): amended, on 9 October 2006, by section 5(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(2)﻿(b)﻿(i): amended, on 24 October 2019, by section 153(1) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 21(2)﻿(b)﻿(ii): amended, on 24 October 2019, by section 153(2) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 21(2AA): inserted, on 9 October 2006, by section 5(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2A): inserted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 21(2A): amended, on 9 October 2006, by section 5(3) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(3): replaced, on 1 March 2007, by section 6(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3)﻿(b)﻿(i): amended, on 24 October 2019, by section 153(3) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 21(3)﻿(b)﻿(ii): amended, on 24 October 2019, by section 153(4) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 21(3A): inserted, on 1 November 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 21(3A): amended, on 1 August 2012, by section 5(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 21(3A)﻿(a): amended, on 1 March 2007, by section 6(3) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -169,6 +177,7 @@
 - Section 21(3C): inserted, on 1 November 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 21(3C)﻿(a): amended, on 1 August 2012, by section 5(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 21(3D): replaced, on 1 March 2007, by section 6(4) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3D)﻿(b): amended, on 24 October 2019, by section 153(5) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 21(4): replaced, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(4A): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(4B): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -180,4 +189,7 @@
 - Section 21(5AB): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(5B): inserted, on 1 November 1998, by section 3(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 21(8)﻿(d): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 21(8)﻿(d)﻿(iv): replaced, on 24 October 2019, by section 153(6) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 21(10)﻿(a): amended, on 24 October 2019, by section 153(7) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 21(11): amended, on 24 October 2019, by section 153(8) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 21(13): inserted, on 1 November 1998, by section 3(3) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

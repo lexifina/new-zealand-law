@@ -28,7 +28,7 @@
 
       - **(D)** was not provided with the information before action was taken under section 21(3); or
 
-    - **(viii)** the defendant paid the infringement fee to the informant at the address specified in the infringement notice before or within 28 days after service on the defendant of a reminder notice in respect of the offence to which the notice relates; or
+    - **(viii)** the defendant paid the infringement fee to the informant by a payment method specified in the infringement notice before or within 28 days after service on the defendant of a reminder notice in respect of the offence to which the notice relates; or
 
   - **(b)** the informant applies to a District Court Judge or Registrar to withdraw the reminder notice filed or deemed to have been filed under section 21.
 
@@ -109,6 +109,7 @@
 - Section 78B(1)﻿(a)﻿(ii): replaced, on 1 August 2012, by section 8(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1)﻿(a)﻿(iia): inserted, on 1 August 2012, by section 8(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1)﻿(a)﻿(viii): inserted, on 1 August 2012, by section 8(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1)﻿(a)﻿(viii): amended, on 24 October 2019, by section 155 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 78B(1A): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1B): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1C): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
