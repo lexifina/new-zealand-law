@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56): section 171
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Maritime Crimes Amendment Act 2017 (2017 No 49): section 24
