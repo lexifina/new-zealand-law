@@ -80,8 +80,6 @@
 
   - **(b)** does not include any midshipman or officer cadet or chaplain
 
-  **Commonwealth force** means a naval, military, or air force raised in any part of the Commonwealth
-
   **competent service authority**—
 
   - **(a)** means every superior commander; and
@@ -196,13 +194,21 @@
 
   **private** includes a gunner, trooper, sapper, signalman, driver, or craftsman
 
-  **provost officer**—
+  **provost officer** means an officer who—
 
-  - **(a)** means a provost marshal, assistant provost marshal, or other officer of the Navy, the Army, or the Air Force duly appointed to exercise the functions conferred by this Act on a provost officer; and
+  - **(a)** is not a midshipman, an officer cadet, or a chaplain; and
 
-  - **(b)** includes a person duly attached or lent as a provost officer to, or seconded for service or appointed for duty as a provost officer with, any part of the Armed Forces; but
+  - **(b)** is any of the following:
 
-  - **(c)** does not include any midshipman or officer cadet or chaplain
+    - **(i)** a provost marshal appointed in writing by or on behalf of the Chief of Defence Force:
+
+    - **(ii)** an assistant provost marshal appointed in writing by or on behalf of the Chief of Defence Force or by a provost marshal:
+
+    - **(iii)** any other officer of the Navy, the Army, or the Air Force appointed in writing as a provost officer by or on behalf of the Chief of Defence Force or by a provost marshal or an assistant provost marshal:
+
+    - **(iv)** a person attached or lent as a provost officer, with approval in writing by or on behalf of the Chief of Defence Force or by a provost marshal or an assistant provost marshal, to any part of the Armed Forces:
+
+    - **(v)** a person seconded for service or appointed for duty as a provost officer, with approval in writing by or on behalf of the Chief of Defence Force or by a provost marshal or an assistant provost marshal, with any part of the Armed Forces
 
   **rank**, in relation to any member of the Armed Forces, means the rank held by him for the time being, whether substantive, temporary, acting, or honorary
 
@@ -337,6 +343,7 @@
 - Section 2(1) *claim of right*: inserted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *colour of right*: repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *commanding officer*: substituted, on 1 July 2009, by section 4(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *Commonwealth force*: repealed, on 24 October 2019, by section 7(1) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 2(1) *competent service authority*: substituted, on 1 July 2009, by section 4(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) *competent service authority* paragraph (ab): inserted, on 7 July 2010, by section 4 of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 - Section 2(1) *constable*: repealed, on 27 May 1988, by section 2(1) of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
@@ -381,7 +388,7 @@
 - Section 2(1) *president*: substituted, on 1 July 2009, by section 4(8) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) *prison*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) *private*: amended, on 1 January 1986, by section 2(7) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
-- Section 2(1) *provost officer*: substituted, on 1 July 2009, by section 4(9) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *provost officer*: replaced, on 24 October 2019, by section 7(2) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 2(1) *rank*: amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) *rating*: amended, on 1 April 1990, pursuant to section 105(2) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) *Registrar*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

@@ -2,14 +2,16 @@
 
 The record of proceedings of a court of inquiry must not be disclosed to—
 
-- **(a)** persons not subject to this Act without authority from a superior commander of the service concerned; and
+- **(a)** people who are not members of the Defence Force (within the meaning of section 2(1) of the Defence Act 1990), unless the disclosure is authorised by a superior commander of the service concerned; or
 
-- **(b)** persons subject to this Act, unless those persons—
+- **(b)** members of the Defence Force unless—
 
-  - **(i)** need to be aware of the contents to enable them to perform their service duties; or
+  - **(i)** the members need to be aware of the contents of the record to enable them to perform their service or employment duties; or
 
-  - **(ii)** are entitled to a copy under the rules of procedure.
+  - **(ii)** the members are entitled to a copy of the record under the rules of procedure; or
+
+  - **(iii)** the disclosure is authorised by a superior commander of the service concerned.
 
 ## History
 
-- Section 200T: inserted, on 1 July 2009, by section 68 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 200T: replaced, on 24 October 2019, by section 8 of the Statutes Amendment Act 2019 (2019 No 56).
