@@ -10,7 +10,7 @@
 
   - **(c)** where an agreed settlement has been approved by the Tribunal under section 18(3) and, after the hearing, a party to the settlement discovers facts directly relevant to the dispute that could not, with reasonable diligence, have been obtained before the hearing and that, if known at the time, would have had a bearing on whether that party agreed to the settlement.
 
-- **(3)** Every application for a rehearing shall be made within 28 days after the Tribunal's order (or, in the case of an agreed settlement, the Tribunal's approval of the settlement or the variation of a term of that settlement under section 47(3)﻿(a), as the case may require) or within such further time as the Tribunal may, on application, allow, and shall be served upon the other parties to the proceedings.
+- **(3)** Every application for a rehearing shall be made within 20 working days after the Tribunal's order (or, in the case of an agreed settlement, the Tribunal's approval of the settlement or the variation of a term of that settlement under section 47(3)﻿(a), as the case may require) or within such further time as the Tribunal may, on application, allow, and shall be served upon the other parties to the proceedings.
 
 - **(4)** Upon a rehearing being granted,—
 
@@ -26,4 +26,5 @@
 
 - Section 49(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 49(2)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 49(3): amended, on 24 October 2019, by section 45 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 49(4)﻿(a): amended, on 14 November 2018, by section 63 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
