@@ -88,17 +88,11 @@
 
   - **(r)** prescribing any act or thing necessary to supplement or render more effectual the provisions of this Act in relation to the operation of the Tribunal, such as its administration and the procedure for reviews conducted by the Tribunal:
 
-  - **(s)** prescribing the types of offences that are prescribed offences for the purposes of section 9:
+  - **(s)**
 
-  - **(t)** prescribing definitions of capital, income, and disposable capital to be applied for prescribed offences:
+  - **(t)**
 
-  - **(u)** in relation to a prescribed offence,—
-
-    - **(i)** setting out the manner in which the Commissioner must determine whether the applicant has sufficient means for the purposes of section 9(1):
-
-    - **(ii)** prescribing the maximum amount of legal aid that may be granted:
-
-    - **(iii)** prescribing the circumstances in which the Commissioner must, under section 9(2), determine or redetermine an applicant's means in accordance with section 8(3):
+  - **(u)**
 
   - **(v)** prescribing transitional or savings provisions relating to the coming into force of this Act:
 
@@ -158,6 +152,9 @@
 - Section 114(1)﻿(ia): inserted, on 2 September 2013, by section 24(3) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(1)﻿(k): replaced, on 2 September 2013, by section 24(4) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(1)﻿(o)﻿(ii): amended, on 2 September 2013, by section 24(5) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(s): repealed, on 24 October 2019, by section 79 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 114(1)﻿(t): repealed, on 24 October 2019, by section 79 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 114(1)﻿(u): repealed, on 24 October 2019, by section 79 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 114(1)﻿(w): replaced, on 2 September 2013, by section 24(6) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(2): amended, on 2 September 2013, by section 24(7) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(5): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).

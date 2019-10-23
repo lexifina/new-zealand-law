@@ -24,11 +24,12 @@
 
   - **(c)** applications for legal aid in respect of a proceeding of a class specified in regulations as exempted from the application of this section; or
 
-  - **(d)** a grant made in the manner authorised by section 16A(1); or
+  - **(d)** a grant made in the manner authorised by section 16A(1).
 
-  - **(e)** applications for legal aid by a person who is charged with or convicted of a prescribed offence and to whom section 9(2) does not apply.
+  - **(e)**
 
 ## History
 
 - Section 18(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(7): replaced, on 2 September 2013, by section 9 of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 18(7)﻿(e): repealed, on 24 October 2019, by section 77 of the Statutes Amendment Act 2019 (2019 No 56).

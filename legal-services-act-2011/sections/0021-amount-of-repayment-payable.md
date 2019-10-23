@@ -34,4 +34,8 @@
 
 - **(6)** Subsection (4) does not apply to victims' claims proceedings.
 
-- **(7)** If an aided person was granted legal aid for a prescribed offence and the Commissioner is required by section 9(2) to redetermine the person's means, the cost of services for the purposes of calculating a repayment under subsection (4) includes the cost of services calculated under the grant before the aided person's means were redetermined.
+- **(7)**
+
+## History
+
+- Section 21(7): repealed, on 24 October 2019, by section 78 of the Statutes Amendment Act 2019 (2019 No 56).

@@ -16,9 +16,9 @@
 
   **capital**, in relation to a person, means that person's capital—
 
-  - **(a)** as defined in Schedule 1; or
+  - **(a)** as defined in Schedule 1
 
-  - **(b)** as defined in regulations if the person is charged with or convicted of a prescribed offence
+  - **(b)**
 
   **civil proceedings** includes—
 
@@ -56,9 +56,9 @@
 
   **disposable capital**, in relation to a person, means that person's disposable capital—
 
-  - **(a)** as defined in Schedule 1; or
+  - **(a)** as defined in Schedule 1
 
-  - **(b)** as defined in regulations if the person is charged with or convicted of a prescribed offence
+  - **(b)**
 
   **former Act** means the Legal Services Act 2000
 
@@ -66,9 +66,9 @@
 
   **income**, in relation to a person, means that person's income—
 
-  - **(a)** as defined in Schedule 1; or
+  - **(a)** as defined in Schedule 1
 
-  - **(b)** as defined in regulations if the person is charged with or convicted of a prescribed offence
+  - **(b)**
 
   **interim repayment** means the amount that an aided person is required to pay to the Commissioner under section 18(1) as a condition of a grant of legal aid
 
@@ -111,8 +111,6 @@
   **practice standards** means standards approved by the Secretary that relate to the delivery and provision of legal aid services and specified legal services
 
   **prescribed manner** means the manner prescribed by the Secretary
-
-  **prescribed offence** means an offence prescribed in regulations for the purposes of section 9
 
   **prescribed repayment amount** is the amount, based on income and capital, set by regulations for the purposes of sections 20(1) and 21
 
@@ -204,12 +202,16 @@
 
 ## History
 
+- Section 4(1) *capital* paragraph (b): repealed, on 24 October 2019, by section 75(1) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4(1) *civil proceedings* paragraph (a): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) *civil proceedings* paragraph (a): amended, on 10 June 2019, by section 69 of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 4(1) *civil proceedings* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) *civil proceedings* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) *criminal proceedings* paragraph (b): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 4(1) *criminal proceedings* paragraph (c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 4(1) *disposable capital* paragraph (b): repealed, on 24 October 2019, by section 75(2) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 4(1) *income* paragraph (b): repealed, on 24 October 2019, by section 75(3) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 4(1) *prescribed offence*: repealed, on 24 October 2019, by section 75(4) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4(1) *prescribed repayment amount*: amended, on 2 September 2013, by section 4(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application* paragraph (ca): inserted, on 12 December 2014, by section 142(2) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).

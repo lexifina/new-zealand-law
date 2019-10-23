@@ -21,7 +21,7 @@
 - [Section 6: Proceedings for which legal aid may be granted: criminal matters](sections/0006-proceedings-for-which-legal-aid-may-be-granted-criminal-matters.md)
 - [Section 7: Proceedings for which legal aid may be granted: civil matters](sections/0007-proceedings-for-which-legal-aid-may-be-granted-civil-matters.md)
 - [Section 8: When legal aid may be granted: criminal matters](sections/0008-when-legal-aid-may-be-granted-criminal-matters.md)
-- [Section 9: Prescribed offences](sections/0009-prescribed-offences.md)
+- [Section 9: Prescribed offences](sections/0009-prescribed-offences.md) *(repealed)*
 - [Section 10: When legal aid may be granted: civil matters](sections/0010-when-legal-aid-may-be-granted-civil-matters.md)
 - [Section 11: When legal aid may be granted: civil matters continued](sections/0011-when-legal-aid-may-be-granted-civil-matters-continued.md)
 - [Section 12: Other situations where legal aid refused or limited: civil matters](sections/0012-other-situations-where-legal-aid-refused-or-limited-civil-matters.md)
