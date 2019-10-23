@@ -18,6 +18,8 @@ The Chief of Defence Force
 
 The Chief of the Employment Relations Authority and other members of the Employment Relations Authority (being the members who hold office under section 166 of the Employment Relations Act 2000)
 
+The Chief Executive of the Parliamentary Service
+
 The Chief of Navy
 
 The Chief Parliamentary Counsel
@@ -31,8 +33,6 @@ The Commissioner of Police and the Deputy Commissioner of Police
 The Commissioners of Intelligence Warrants
 
 The Controller and Auditor-General and the Deputy Controller and Auditor-General
-
-General Manager of the Parliamentary Service
 
 The Health and Disability Commissioner
 
@@ -87,6 +87,8 @@ The Solicitor-General
 The State Services Commissioner and other Commissioners of the State Services Commission
 
 > Schedule 4 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+
+> Schedule 4: amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 4: amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 
