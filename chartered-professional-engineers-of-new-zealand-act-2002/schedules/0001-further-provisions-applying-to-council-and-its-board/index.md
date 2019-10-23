@@ -1,6 +1,6 @@
 # Schedule 1: Further provisions applying to Council and its board
 
-*Made under s 51*
+*Made under s 51*
 
 ## Contents
 

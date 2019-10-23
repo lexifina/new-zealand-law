@@ -12,6 +12,10 @@
 
     - **(ii)** the member's successor is appointed; or
 
-    - **(iii)** the Governor-General informs the member by written notice (with a copy to the Council) that the member is not to be reappointed and no successor is to be appointed.
+    - **(iii)** the Minister informs the member by written notice (with a copy to the Council) that the member is not to be reappointed and no successor is to be appointed.
 
 - **(2)** This section is subject to clause 8.
+
+## History
+
+- Schedule 1 clause 3(1)﻿(c)﻿(iii): amended, on 24 October 2019, by section 19(3) of the Statutes Amendment Act 2019 (2019 No 56).
