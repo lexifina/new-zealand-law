@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56):
+Part 9
+
 Military Justice Legislation Amendment Act 2018 (2018 No 36):
 Part 2
 

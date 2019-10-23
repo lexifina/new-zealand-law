@@ -16,7 +16,7 @@
 
 - **(4)** In determining whether to grant bail under this section, the Judge—
 
-  - **(a)** must take into account the considerations set out in section 8(1) and (3) of the Bail Act 2000 and all of the following considerations:
+  - **(a)** must take into account the considerations set out in section 8(1) and (4) of the Bail Act 2000 and all of the following considerations:
 
     - **(i)** the seriousness of the offence:
 
@@ -34,4 +34,5 @@
 
 ## History
 
+- Section 49(4)﻿(a): amended, on 24 October 2019, by section 28 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 49(4)﻿(aa): inserted, on 30 November 2018, by section 30 of the Military Justice Legislation Amendment Act 2018 (2018 No 36).

@@ -28,4 +28,8 @@
 
 - **(11)** A certificate purporting to be signed by the commanding officer of any accused, or signed by any other officer authorised by that commanding officer to give the certificate, and stating the contents of any part of any Defence Manual, is, in the proceedings against the accused, evidence of the matters stated in the certificate.
 
-- **(12)** If the issue or one of the issues in the proceedings relates to the navigation of one of Her Majesty's New Zealand ships, a navigation report prepared by a competent officer or officers appointed in accordance with the rules of procedure is evidence of the matters stated in the report.
+- **(12)** If the issue or one of the issues in the proceedings relates to the navigation of one of His Majesty's New Zealand ships, a navigation report prepared by a competent officer or officers appointed in accordance with the rules of procedure is evidence of the matters stated in the report.
+
+## History
+
+- Section 72(12): editorial change made by the PCO, on 31 October 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).

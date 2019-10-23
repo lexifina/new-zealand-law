@@ -46,7 +46,7 @@ Section 14(2)﻿(a): repeal and substitute:
 
 Section 58D(4)﻿(c): omit Courts in each place where it appears and substitute in each case Court.
 
-### Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38)
+### Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38)
 
 Definition of *Head of Bench* in section 5: insert after paragraph (d):
 
@@ -58,13 +58,13 @@ Paragraph (a) of the definition of *Judge* in section 5: insert the following su
 
 - **(iva)** a Judge of the Court Martial; or
 
-### Lawyers and Conveyancers Act 2006 (2006 No 1)
+### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 Section 47(b): repeal and substitute:
 
 - **(b)** section 68 of the Court Martial Act 2007; or
 
-### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
+### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
 Definition of *Court* in section 2(1): repeal and substitute:
 
@@ -74,7 +74,7 @@ Definition of *Court* in section 2(1): repeal and substitute:
 
 - **(b)** as the case may be, the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007 when acting under Part 10 of the Armed Forces Discipline Act 1971
 
-### Oaths and Declarations Act 1957 (1957 No 88)
+### Oaths and Declarations Act 1957 (1957 No 88)
 
 Section 22(2): insert after paragraph (a):
 
@@ -84,7 +84,7 @@ Schedule 2: insert after the item relating to the Judges of the High Court:
 
 The Judges of the Court Martial.
 
-### Prisoners' and Victims' Claims Act 2005 (2005 No 74)
+### Prisoners' and Victims' Claims Act 2005 (2005 No 74)
 
 Section 4: insert in its appropriate alphabetical order:
 
@@ -112,7 +112,7 @@ Heading to section 36: omit *court-martial* and substitute *Court Martial*.
 
 Heading to section 37: omit *court-martial* and substitute *Court Martial*.
 
-### Remuneration Authority Act 1977 (1977 No 110)
+### Remuneration Authority Act 1977 (1977 No 110)
 
 Section 12B(1): insert after paragraph (b):
 
@@ -122,7 +122,7 @@ Schedule 4: add the following item:
 
 The Registrar of the Court Martial
 
-### Supreme Court Act 2003 (2003 No 53)
+### Supreme Court Act 2003 (2003 No 53)
 
 Definition of *New Zealand court* in section 4: omit a court-martial constituted under Part 6 of the Armed Forces Discipline Act 1971, the Courts Martial Appeal Court constituted by the Courts Martial Appeals Act 1953 and substitute the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007, the Court Martial Appeal Court constituted by the Court Martial Appeals Act 1953.
 
