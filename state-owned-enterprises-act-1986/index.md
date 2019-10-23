@@ -55,9 +55,9 @@
 - [Section 29A: Further provision relating to transfer of Crown assets and liabilities](sections/0029a-further-provision-relating-to-transfer-of-crown-assets-and-liabilities.md)
 - [Section 30: Application of Companies Acts to new State enterprises](sections/0030-application-of-companies-acts-to-new-state-enterprises.md)
 - [Section 30A: Changes of name](sections/0030a-changes-of-name.md)
-- [Section 31: Review of Ombudsmen Act 1975 and Official Information Act 1982 in relation to State enterprises](sections/0031-review-of-ombudsmen-act-1975-and-official-information-act-1982-in-rela.md)
+- [Section 31: Review of Ombudsmen Act 1975 and Official Information Act 1982 in relation to State enterprises](sections/0031-review-of-ombudsmen-act-1975-and-official-information-act-1982-in-rela.md) *(repealed)*
 - [Section 32: Amendments and transitional provisions relating to new State enterprises](sections/0032-amendments-and-transitional-provisions-relating-to-new-state-enterpris.md)
-- [Section 33: Repeals](sections/0033-repeals.md)
+- [Section 33: Repeals](sections/0033-repeals.md) *(repealed)*
 
 ### Schedules
 
@@ -67,4 +67,4 @@
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
 - [Schedule 4: Transitional provisions](schedules/0004-transitional-provisions.md)
 - [Schedule 5: Amendments to Coal Mines Act 1979](schedules/0005-amendments-to-coal-mines-act-1979.md) *(repealed)*
-- [Schedule 6: Enactments repealed](schedules/0006-enactments-repealed.md)
+- [Schedule 6: Enactments repealed](schedules/0006-enactments-repealed.md) *(repealed)*
