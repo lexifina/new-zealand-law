@@ -382,9 +382,9 @@
 
 *Transitional and savings provisions*
 
-- [Section 182: Existing members exempt from qualification requirements](sections/0182-existing-members-exempt-from-qualification-requirements.md)
-- [Section 183: Term of office of existing members other than ex officio members](sections/0183-term-of-office-of-existing-members-other-than-ex-officio-members.md)
-- [Section 184: Term of office of existing ex officio members](sections/0184-term-of-office-of-existing-ex-officio-members.md)
+- [Section 182: Existing members exempt from qualification requirements](sections/0182-existing-members-exempt-from-qualification-requirements.md) *(repealed)*
+- [Section 183: Term of office of existing members other than ex officio members](sections/0183-term-of-office-of-existing-members-other-than-ex-officio-members.md) *(repealed)*
+- [Section 184: Term of office of existing ex officio members](sections/0184-term-of-office-of-existing-ex-officio-members.md) *(repealed)*
 - [Section 185: Term of office of existing chairpersons and deputy chairpersons](sections/0185-term-of-office-of-existing-chairpersons-and-deputy-chairpersons.md)
 - [Section 186: Continuation of existing board committees](sections/0186-continuation-of-existing-board-committees.md)
 - [Section 187: Continuation of existing employment](sections/0187-continuation-of-existing-employment.md)
@@ -395,8 +395,8 @@
 - [Section 192: Existing delegations and directions to continue](sections/0192-existing-delegations-and-directions-to-continue.md)
 - [Section 193: Other existing things protected](sections/0193-other-existing-things-protected.md)
 - [Section 194: Existing shareholdings in Crown entity subsidiaries](sections/0194-existing-shareholdings-in-crown-entity-subsidiaries.md)
-- [Section 195: Existing bank accounts](sections/0195-existing-bank-accounts.md)
-- [Section 196: Existing law on securities, borrowing, guarantees, indemnities, and derivative transactions continues to apply until 1 April 2005](sections/0196-existing-law-on-securities-borrowing-guarantees-indemnities-and-deriva.md)
+- [Section 195: Existing bank accounts](sections/0195-existing-bank-accounts.md) *(repealed)*
+- [Section 196: Existing law on securities, borrowing, guarantees, indemnities, and derivative transactions continues to apply until 1 April 2005](sections/0196-existing-law-on-securities-borrowing-guarantees-indemnities-and-deriva.md) *(repealed)*
 - [Section 197: Continuation of pre-1 April 2005 securities, borrowing, guarantees, indemnities, and derivative transactions](sections/0197-continuation-of-pre-1-april-2005-securities-borrowing-guarantees-indem.md)
 - [Section 198: Reporting obligations in respect of financial years ending before 1 July 2006](sections/0198-reporting-obligations-in-respect-of-financial-years-ending-before-1-ju.md)
 - [Section 199: Regulations for transitional, savings, and general purposes](sections/0199-regulations-for-transitional-savings-and-general-purposes.md)
