@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 2(2): the remainder of this Act brought into force, on 1 March 2016, by the Standards and Accreditation Act Commencement Order 2015 (LI 2015/312).
+- Section 2(2): the remainder of this Act brought into force, on 1 March 2016, by clause 2 of the Standards and Accreditation Act Commencement Order 2015 (LI 2015/312).

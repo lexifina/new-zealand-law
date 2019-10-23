@@ -4,4 +4,8 @@
 
 - **(2)** The resignation is effective on receipt by the Minister of the notice or at any later time specified in the notice.
 
-- **(3)** The Minister must notify the resignation in the *Gazette* as soon as practicable after receiving the notice.
+- **(3)**
+
+## History
+
+- Schedule 1 clause 8(3): repealed, on 24 October 2019, by section 144(2) of the Statutes Amendment Act 2019 (2019 No 56).

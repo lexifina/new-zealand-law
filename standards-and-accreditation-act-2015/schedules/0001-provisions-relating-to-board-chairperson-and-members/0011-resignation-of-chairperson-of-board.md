@@ -4,4 +4,8 @@
 
 - **(2)** The notice of resignation must state the date on which the resignation takes effect.
 
-- **(3)** The Minister must notify the resignation in the *Gazette* as soon as practicable after receiving the notice.
+- **(3)**
+
+## History
+
+- Schedule 1 clause 11(3): repealed, on 24 October 2019, by section 144(2) of the Statutes Amendment Act 2019 (2019 No 56).

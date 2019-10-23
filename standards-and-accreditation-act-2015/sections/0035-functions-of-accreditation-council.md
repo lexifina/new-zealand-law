@@ -14,4 +14,4 @@ The functions of the Accreditation Council are—
 
 - **(f)** if the Council chooses, to provide certification services; and
 
-- **(g)** to perform any other functions that the Minister directs the Council to perform in accordance with section 112 of the Crown Entities Act 2004.
+- **(g)** to perform any other functions that the Minister directs the Council to perform in accordance with section 112 of the Crown Entities Act 2004.

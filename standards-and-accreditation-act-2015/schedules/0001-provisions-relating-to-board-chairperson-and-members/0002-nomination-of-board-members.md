@@ -10,8 +10,8 @@
 
   - **(c)** stating a date after which the Minister may decline to accept nominations, being a date not less than 28 days after the date of the first publication of the notice.
 
-- **(3)** A notice under subclause (2)—
+- **(3)** A notice under subclause (2) may be published on an Internet site or in print media and for the period or with the frequency that the Minister thinks appropriate.
 
-  - **(a)** must be published at least twice in a daily newspaper circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
+## History
 
-  - **(b)** may be published in any other media, and on any other occasions, that the Minister thinks appropriate.
+- Schedule 1 clause 2(3): replaced, on 24 October 2019, by section 144(1) of the Statutes Amendment Act 2019 (2019 No 56).
