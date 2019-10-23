@@ -47,7 +47,7 @@
 - [Section 24: General penalty](sections/0024-general-penalty.md)
 - [Section 25: Consent of Attorney-General required to certain prosecutions](sections/0025-consent-of-attorney-general-required-to-certain-prosecutions.md)
 - [Section 26: Liability of officers of associations](sections/0026-liability-of-officers-of-associations.md)
-- [Section 26A: Power to amend Schedule 2A](sections/0026a-power-to-amend-schedule-2a.md)
+- [Section 26A: Power to amend Schedule 2A](sections/0026a-power-to-amend-schedule-2a.md) *(repealed)*
 - [Section 27: Amendments and repeals](sections/0027-amendments-and-repeals.md)
 
 ### Schedules

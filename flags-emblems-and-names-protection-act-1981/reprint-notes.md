@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56): section 59
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Racing Reform Act 2019 (2019 No 32): section 25(2)

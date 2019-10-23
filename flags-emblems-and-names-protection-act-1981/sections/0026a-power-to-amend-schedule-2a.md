@@ -1,11 +1,7 @@
 # Section 26A: Power to amend Schedule 2A
 
-The Governor-General may, from time to time, by Order in Council,—
-
-- **(a)** amend Schedule 2A by adding, omitting, or amending the specification or description of any emblem, word, or name:
-
-- **(b)** revoke Schedule 2A or a Part of Schedule 2A and substitute a new Schedule 2A or a new Part of Schedule 2A.
+*[repealed]*
 
 ## History
 
-- Section 26A: inserted, on 19 December 1998, by section 4 of the Flags, Emblems, and Names Protection Amendment Act 1998 (1998 No 121).
+- Section 26A: repealed, on 24 October 2019, by section 59 of the Statutes Amendment Act 2019 (2019 No 56).
