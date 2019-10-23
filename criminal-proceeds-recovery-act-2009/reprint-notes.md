@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56):
+Part 11
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
@@ -34,7 +37,5 @@ Criminal Proceeds (Recovery) Amendment Act 2012
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Criminal Proceeds (Recovery) Amendment Act 2011
-
-Legal Services Act 2011 (2011 No 4): section 144
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): section 161(2)

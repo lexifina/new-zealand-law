@@ -4,7 +4,7 @@
 
   - **(a)** first, by paying the costs recoverable by the Official Assignee under section 87:
 
-  - **(b)** secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
+  - **(b)** secondly, by paying to the Legal Services Commissioner the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
 
   - **(c)** thirdly, by paying, in the order of priority set out in section 86E of the Summary Proceedings Act 1957, any of the following amounts imposed on the former interest holder:
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 82(1)﻿(b): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 82(1)﻿(b): amended, on 24 October 2019, by section 34 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 82(1)﻿(c): replaced, on 1 August 2012, by section 4 of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
