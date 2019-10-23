@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56):
+Part 37
+
 Sale and Supply of Alcohol (Rugby World Cup 2019 Extended Trading Hours) Amendment Act 2019
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
