@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56):
+Part 47
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150

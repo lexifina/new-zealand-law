@@ -1,3 +1,5 @@
 # Winston Churchill Memorial Trust Act 1965: long title
 
-An Act to establish the Winston Churchill Memorial Trust Fund, to constitute a Board to administer the Fund, and to make provision with respect to the Fund
+Title
+
+> Title: repealed, on 24 October 2019, by section 178 of the Statutes Amendment Act 2019 (2019 No 56).

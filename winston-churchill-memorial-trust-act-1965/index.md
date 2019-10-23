@@ -5,6 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
 *The Winston Churchill Memorial Trust Board*
