@@ -20,7 +20,7 @@
 
 - **(3)**
 
-- **(4)** This section shall expire with the close of such date as may be appointed by the Governor-General by Order in Council.
+- **(4)**
 
 ## History
 
@@ -32,4 +32,4 @@
 - Section 95(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 95(2): amended, on 1 October 1995, by section 30 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 95(3): repealed, on 1 October 1995, by section 30 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 95(4): replaced, on 30 June 1991, by section 3 of the Government Superannuation Fund Amendment Act (No 2) 1991 (1991 No 59).
+- Section 95(4): repealed, on 24 October 2019, by section 63 of the Statutes Amendment Act 2019 (2019 No 56).
