@@ -34,7 +34,7 @@
 
   - **(c)** with the consent of the Minister of Finance, establish endowments or create trusts, on such terms and conditions and for such objects within the purposes of this Act as the Commission thinks fit, and appoint trustees in respect of any such trusts.
 
-- **(3)** Notwithstanding subsection (1) or subsection (2), in giving a guarantee or indemnity the Commission shall not undertake any liability that, by itself or in the aggregate with its liability under all other guarantees and indemnities for the time being given by it, exceeds an amount that is for the time being approved by the Minister of Finance.
+- **(3)**
 
 - **(4)** Any trustees appointed in respect of a trust established under subsection (1) shall keep the accounts of the trust in such manner as may be directed by the Commission and approved by the Auditor-General.
 
@@ -47,5 +47,6 @@
 - Section 19(1)﻿(i): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 19(1)﻿(j): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 19(1)﻿(l): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(3): repealed, on 24 October 2019, by section 91 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 19(4): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 19(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

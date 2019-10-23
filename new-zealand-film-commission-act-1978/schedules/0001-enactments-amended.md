@@ -1,4 +1,4 @@
-# Schedule: Enactments amended
+# Schedule 1: Enactments amended
 
 *Made under s 35*
 
@@ -13,3 +13,7 @@
 ### Public Bodies Contracts Act 1959 (1959 No 98) (Reprinted 1975, Vol 3, p 2251)
 
 *Amendment(s) incorporated in the Act(s).*
+
+## History
+
+- Schedule 1 schedule number: replaced, on 24 October 2019, by section 94 of the Statutes Amendment Act 2019 (2019 No 56).
