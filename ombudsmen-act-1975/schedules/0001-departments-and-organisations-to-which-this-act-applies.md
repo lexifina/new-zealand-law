@@ -20,8 +20,6 @@ Inland Revenue Department
 
 Land Information New Zealand
 
-Māori Trustee
-
 Ministry for Culture and Heritage
 
 Ministry for the Environment
@@ -46,25 +44,23 @@ Ministry of Housing and Urban Development
 
 Ministry of Justice
 
-Ministry of Maori Development
+Ministry of Māori Development
 
 Ministry of Social Development
 
 Ministry of Transport
 
-National Provident Fund Department
-
 New Zealand Customs Service
 
 New Zealand Defence Force
-
-Office of the State Services Commission
 
 Oranga Tamariki—Ministry for Children
 
 Parliamentary Counsel Office
 
 Serious Fraud Office
+
+State Services Commission
 
 Statistics New Zealand
 
@@ -144,7 +140,7 @@ Treasury
 
 > Schedule 1 Part 1 The Maori Trust Office: repealed, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
-> Schedule 1 Part 1 Māori Trustee: inserted, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+> Schedule 1 Part 1 Māori Trustee: repealed, on 24 October 2019, by section 102(1)﻿(a) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 1 Mines Department: repealed, on 1 April 1978, by section 26 of the Ministry of Energy Act 1977 (1977 No 33).
 
@@ -202,7 +198,9 @@ Treasury
 
 > Schedule 1 Part 1 Ministry of Maori Affairs: repealed, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
-> Schedule 1 Part 1 Ministry of Maori Development: inserted, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
+> Schedule 1 Part 1 Ministry of Māori Development: inserted, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
+
+> Schedule 1 Part 1 Ministry of Māori Development: amended, on 24 October 2019, by section 102(1)﻿(b) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 1 Ministry of Pacific Island Affairs: repealed, on 1 December 2015, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 
@@ -222,7 +220,7 @@ Treasury
 
 > Schedule 1 Part 1 National Library Department: repealed, on 1 February 2011, by section 18 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 
-> Schedule 1 Part 1 National Provident Fund Department: inserted, on 21 December 1989, by clause 2(5) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
+> Schedule 1 Part 1 National Provident Fund Department: repealed, on 24 October 2019, by section 102(1)﻿(c) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 1 New Zealand Customs Service: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 
@@ -237,6 +235,8 @@ Treasury
 > Schedule 1 Part 1 New Zealand Government Railways Department: repealed, on 1 April 1982, by section 120(3)﻿(a) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 
 > Schedule 1 Part 1 New Zealand Tourism Department: repealed, on 8 August 1990, by section 3(2) of the New Zealand Tourism Department Amendment Act 1990 (1990 No 87).
+
+> Schedule 1 Part 1 Office of the State Services Commission: repealed, on 24 October 2019, by section 102(1)﻿(d) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 1 Office of Youth Affairs: repealed, on 7 May 1999, by section 2(b) of the Ombudsmen Amendment Act 1999 (1999 No 44).
 
@@ -256,6 +256,8 @@ Treasury
 
 > Schedule 1 Part 1 State Insurance Office: repealed, on 28 June 1990, by section 21(2)﻿(a) of the State Insurance Act 1990 (1990 No 36).
 
+> Schedule 1 Part 1 State Services Commission: inserted, on 24 October 2019, by section 102(1)﻿(e) of the Statutes Amendment Act 2019 (2019 No 56).
+
 > Schedule 1 Part 1 Statistics New Zealand: inserted, on 15 December 1994, by section 2(5) of the Statistics Amendment Act 1994 (1994 No 159).
 
 > Schedule 1 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: inserted, on 31 January 2018, by clause 3 of the Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017 (LI 2017/293).
@@ -269,8 +271,6 @@ Treasury
 Accident Compensation Corporation
 
 Accreditation Council
-
-Agricultural Pests Destruction Council
 
 Airways Corporation of New Zealand Limited
 
@@ -290,7 +290,7 @@ Aviation Security Service
 
 Board established by section 8 of the Charities Act 2005
 
-Board of Maori Affairs
+Board of Māori Affairs
 
 Board of Trustees of the National Provident Fund
 
@@ -392,9 +392,9 @@ Local Government Commission
 
 Management agencies under the Biosecurity Act 1993, if they are corporate bodies, in their role under pest management plans or pathway management plans
 
-Maori Heritage Council
+Māori Heritage Council
 
-Maori Purposes Fund Board
+Māori Purposes Fund Board
 
 Māori Television Service and every subsidiary of the Māori Television Service (if any)
 
@@ -448,7 +448,7 @@ New Zealand Infrastructure Commission/Te Waihanga
 
 New Zealand Lotteries Commission
 
-New Zealand Maori Arts and Crafts Institute
+New Zealand Māori Arts and Crafts Institute
 
 New Zealand Post Limited
 
@@ -512,11 +512,7 @@ Social Workers Registration Board
 
 Solid Energy New Zealand Limited
 
-South Pacific Arts Committee
-
 Sport and Recreation New Zealand
-
-State Services Commission
 
 Takeovers Panel
 
@@ -562,7 +558,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Agricultural Chemicals Board: repealed, on 1 April 1987, by section 24(3)﻿(a) of the Official Information Amendment Act 1987 (1987 No 8).
 
-> Schedule 1 Part 2 Agricultural Pests Destruction Council: inserted, on 1 July 1983, by section 7(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
+> Schedule 1 Part 2 Agricultural Pests Destruction Council: repealed, on 24 October 2019, by section 102(2)﻿(a) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 2 AgriQuality Limited: repealed, on 29 November 2007, by clause 4 of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 
@@ -593,6 +589,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Blood transfusion trust established under section 92J of the Health Act 1956: repealed, on 4 July 1998, by section 10 of the Health Amendment Act 1998 (1998 No 86).
 
 > Schedule 1 Part 2 Board established by section 8 of the Charities Act 2005: inserted, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+> Schedule 1 Part 2 Board of Māori Affairs: amended, on 24 October 2019, by section 102(2)﻿(b) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 2 Board of Trustees of the National Art Gallery, the National Museum, and the National War Memorial: repealed, on 1 July 1992, by section 36 of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
 
@@ -828,7 +826,11 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Maori Education Foundation: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
-> Schedule 1 Part 2 Maori Heritage Council: inserted, on 1 July 1993, by section 118(2) of the Historic Places Act 1993 (1993 No 38).
+> Schedule 1 Part 2 Māori Heritage Council: inserted, on 1 July 1993, by section 118(2) of the Historic Places Act 1993 (1993 No 38).
+
+> Schedule 1 Part 2 Māori Heritage Council: amended, on 24 October 2019, by section 102(2)﻿(c) of the Statutes Amendment Act 2019 (2019 No 56).
+
+> Schedule 1 Part 2 Māori Purposes Fund Board: amended, on 24 October 2019, by section 102(2)﻿(d) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 2 Māori Television Service and every subsidiary of the Māori Television Service (if any): inserted, on 8 May 2003, by section 57 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
 
@@ -931,6 +933,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 New Zealand Liquid Fuels Investment Limited: repealed, on 20 July 1990, by section 4(1) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
 
 > Schedule 1 Part 2 New Zealand Lotteries Commission: inserted, on 1 June 1987, by section 12 of the Gaming and Lotteries Amendment Act 1987 (1987 No 76).
+
+> Schedule 1 Part 2 New Zealand Māori Arts and Crafts Institute: amended, on 24 October 2019, by section 102(2)﻿(e) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 2 New Zealand Naval Board: repealed, on 1 July 1993, by section 5(2)﻿(c) of the Ombudsmen Amendment Act 1993 (1993 No 34).
 
@@ -1068,7 +1072,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by clause 3 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 
-> Schedule 1 Part 2 South Pacific Arts Committee: inserted, on 1 July 1994, by section 34(1) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+> Schedule 1 Part 2 South Pacific Arts Committee: repealed, on 24 October 2019, by section 102(2)﻿(f) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 2 Southern Response Earthquake Services Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
@@ -1083,6 +1087,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Standards Council: repealed, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 State Insurance Investment Board: repealed, on 28 June 1990, by section 21(2)﻿(b) of the State Insurance Act 1990 (1990 No 36).
+
+> Schedule 1 Part 2 State Services Commission: repealed, on 24 October 2019, by section 102(2)﻿(g) of the Statutes Amendment Act 2019 (2019 No 56).
 
 > Schedule 1 Part 2 Takeovers Panel: inserted, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
 
