@@ -22,7 +22,7 @@
 
   - **(f)** the amount of money advanced on the goods:
 
-  - **(g)** the interest to be charged:
+  - **(g)** the redemption fee to be charged:
 
   - **(h)** the total redemption price payable at the redemption date, and whether any lesser amount is payable if the goods are redeemed before that date:
 
@@ -50,4 +50,5 @@
 
 ## History
 
+- Section 51(2)﻿(g): amended, on 24 October 2019, by section 136 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 51(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
