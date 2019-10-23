@@ -18,6 +18,14 @@
 - [Section 9: Remuneration and travelling expenses](sections/0009-remuneration-and-travelling-expenses.md)
 - [Section 10: Extraordinary vacancies on Board and Committee](sections/0010-extraordinary-vacancies-on-board-and-committee.md)
 
+*Reporting by Board*
+
+- [Section 10A: Board to prepare annual report](sections/0010a-board-to-prepare-annual-report.md)
+- [Section 10B: Form and content of annual report](sections/0010b-form-and-content-of-annual-report.md)
+- [Section 10C: Board to give annual report to Minister](sections/0010c-board-to-give-annual-report-to-minister.md)
+- [Section 10D: Board to publish reports](sections/0010d-board-to-publish-reports.md)
+- [Section 10E: Annual reports to be presented to House of Representatives](sections/0010e-annual-reports-to-be-presented-to-house-of-representatives.md)
+
 *Registration*
 
 - [Section 11: Registration](sections/0011-registration.md)

@@ -1,0 +1,7 @@
+# Section 10D: Board to publish reports
+
+As soon as practicable after giving a report to the Minister, the Board must make the report publicly available on an Internet site maintained by or on behalf of the Board.
+
+## History
+
+- Section 10D: inserted, on 24 October 2019, by section 57 of the Statutes Amendment Act 2019 (2019 No 56).

@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56):
+Part 16
+
 District Court Act 2016 (2016 No 49): section 261
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
@@ -27,18 +30,18 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Engineering Associates Amendment Act 2007
 
-Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
+Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 
-Engineering Associates Amendment Act 1996 (1996 No 120)
+Engineering Associates Amendment Act 1996 (1996 No 120)
 
-Regulations (Disallowance) Act 1989 (1989 No 143): section 11
+Regulations (Disallowance) Act 1989 (1989 No 143): section 11
 
-Trade and Industry Act Repeal Act 1988 (1988 No 156): section 4(1)
+Trade and Industry Act Repeal Act 1988 (1988 No 156): section 4(1)
 
-District Courts Amendment Act 1979 (1979 No 125): section 18(2)
+District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 
-Engineering Associates Amendment Act 1976 (1976 No 88)
+Engineering Associates Amendment Act 1976 (1976 No 88)
 
-Engineering Associates Amendment Act 1968 (1968 No 81)
+Engineering Associates Amendment Act 1968 (1968 No 81)
 
-Engineering Associates Amendment Act 1964 (1964 No 52)
+Engineering Associates Amendment Act 1964 (1964 No 52)
