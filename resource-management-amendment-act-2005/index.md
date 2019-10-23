@@ -111,7 +111,7 @@
 - [Section 105: Reference of questions of law to High Court](sections/0105-reference-of-questions-of-law-to-high-court.md)
 - [Section 106: New section 290A inserted](sections/0106-new-section-290a-inserted.md)
 - [Section 107: New section 293 substituted](sections/0107-new-section-293-substituted.md)
-- [Section 108: No review of decisions unless right of appeal or reference to inquiry exercised](sections/0108-no-review-of-decisions-unless-right-of-appeal-or-reference-to-inquiry.md)
+- [Section 108: No review of decisions unless right of appeal or reference to inquiry exercised](sections/0108-no-review-of-decisions-unless-right-of-appeal-or-reference-to-inquiry.md) *(repealed)*
 - [Section 109: Notice of appeal](sections/0109-notice-of-appeal.md)
 - [Section 110: Right to appear and be heard on appeal](sections/0110-right-to-appear-and-be-heard-on-appeal.md)
 - [Section 111: Parties to the appeal before the High Court](sections/0111-parties-to-the-appeal-before-the-high-court.md)
