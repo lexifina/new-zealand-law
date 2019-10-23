@@ -254,7 +254,7 @@
 - [Section 119: Assistance with searches](sections/0119-assistance-with-searches.md) *(repealed)*
 - [Section 120: Enforcement officers to show identity card on request](sections/0120-enforcement-officers-to-show-identity-card-on-request.md) *(repealed)*
 - [Section 121: Announcement before entry](sections/0121-announcement-before-entry.md) *(repealed)*
-- [Section 122: Details of warrant to be given to occupier](sections/0122-details-of-warrant-to-be-given-to-occupier.md)
+- [Section 122: Details of warrant to be given to occupier](sections/0122-details-of-warrant-to-be-given-to-occupier.md) *(repealed)*
 - [Section 123: Occupier entitled to be present during search](sections/0123-occupier-entitled-to-be-present-during-search.md)
 - [Section 124: Use of electronic equipment](sections/0124-use-of-electronic-equipment.md)
 - [Section 125: Copies of documents seized to be provided](sections/0125-copies-of-documents-seized-to-be-provided.md) *(repealed)*

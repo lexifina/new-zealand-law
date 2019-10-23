@@ -10,8 +10,9 @@
 
   - **(a)** that has a number or other identifier allocated to it and the customer and any person who is authorised to act on behalf of the customer in respect of the facility has had their identity verified in accordance with the relevant customer due diligence requirements; or
 
-  - **(b)** that has been set up for the Commissioner or for the New Zealand Security Intelligence Service for law enforcement purposes.
+  - **(b)** that has been set up for the Commissioner or for the New Zealand Security Intelligence Service or for the Government Communications Security Bureau for law enforcement purposes.
 
 ## History
 
 - Section 38(2)﻿(a): amended, on 12 December 2012, by section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 38(2)﻿(b): amended, on 24 October 2019, by section 4 of the Statutes Amendment Act 2019 (2019 No 56).

@@ -20,6 +20,8 @@
 
   - **(h)** Parts 1 to 7 of the Intelligence and Security Act 2017:
 
+  - **(ha)** the Financial Service Providers (Registration and Dispute Resolution) Act 2008:
+
   - **(i)** the Financial Transactions Reporting Act 1996:
 
   - **(j)** the Gambling Act 2003:
@@ -58,3 +60,4 @@
 - Section 140(2): replaced, on 11 August 2017, by section 52(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2)﻿(c): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 140(2)﻿(h): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 140(2)﻿(ha): inserted, on 24 October 2019, by section 5 of the Statutes Amendment Act 2019 (2019 No 56).
