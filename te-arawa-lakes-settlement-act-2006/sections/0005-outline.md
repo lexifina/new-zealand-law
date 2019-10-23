@@ -18,7 +18,7 @@
 
     - **(iii)** miscellaneous matters relating to the settlement, namely, the exclusion of the law against perpetuities and the timing of actions or matters provided for in this Act.
 
-- **(4)** Part 2 provides cultural redress for Te Arawa by vesting 13 Te Arawa lakebeds in the Trustees, and includes provisions relating to—
+- **(4)** Part 2 provides cultural redress for Te Arawa by vesting 14 Te Arawa lakebeds in the Trustees, and includes provisions relating to—
 
   - **(a)** the revocation of the statutory status of areas of the Te Arawa lakebeds and of a statutory appointment; and
 
@@ -63,3 +63,7 @@
   - **(c)** the reserve sites affected by the vesting of the Te Arawa lakebeds in the Trustees of the Te Arawa Lakes Trust; and
 
   - **(d)** the place names associated with the Rotorua lakes that are to be changed, assigned, or restored by the Act.
+
+## History
+
+- Section 5(4): amended, on 24 October 2019, by section 157 of the Statutes Amendment Act 2019 (2019 No 56).

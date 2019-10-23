@@ -122,6 +122,8 @@ In this Act, unless the context otherwise requires,—
 
 **included species** has the meaning set out in section 72(1)
 
+**inclusion date** means the date that is 20 business days after the date on which Part 44 of the Statutes Amendment Act 2019 comes into force
+
 **initial trustees** means the members of the Arawa Māori Trust Board holding office at the date of the trust deed
 
 **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
@@ -212,7 +214,7 @@ In this Act, unless the context otherwise requires,—
 
 **statutory plan** has the meaning set out in section 59
 
-**submerged land** means land that, at the settlement date,—
+**submerged land** means land that, at the settlement date or the inclusion date (as the case may be),—
 
 - **(a)** would be covered by the waters of the relevant lake—
 
@@ -230,7 +232,7 @@ In this Act, unless the context otherwise requires,—
 
 **Te Arawa fisheries area** has the meaning set out in section 72(1)
 
-**Te Arawa lakebed** means, in respect of each Te Arawa lake except Lake Ōkaro, the stratum comprising the land defined by the legal description for that lakebed, as set out in the second column of Schedule 1, including the subsoil beneath that land and plants attached to that land, but excluding—
+**Te Arawa lakebed** means, in respect of each Te Arawa lake, the stratum comprising the land defined by the legal description for that lakebed, as set out in the second column of Schedule 1, including the subsoil beneath that land and plants attached to that land, but excluding—
 
 - **(a)** the Crown stratum; and
 
@@ -271,3 +273,6 @@ In this Act, unless the context otherwise requires,—
 - Section 11 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 11 ***Heritage New Zealand Pouhere Taonga***: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 11 ***Historic Places Trust***: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 11 *inclusion date*: inserted, on 24 October 2019, by section 158(3) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 11 *submerged land*: amended, on 24 October 2019, by section 158(1) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 11 *Te Arawa lakebed*: amended, on 24 October 2019, by section 158(2) of the Statutes Amendment Act 2019 (2019 No 56).

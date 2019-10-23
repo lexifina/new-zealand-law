@@ -1,6 +1,6 @@
 # Section 33: Existing structures on Te Arawa lakebeds
 
-- **(1)** In this section, in the definition of Te Arawa lakebed in section 11, and in sections 34, 35, 40, and 45, **existing structure** means a structure in or on a Te Arawa lakebed, to the extent that it is in or on a Te Arawa lakebed and exists on the settlement date, regardless of whether the structure, at any time before the settlement date,—
+- **(1)** In this section, in the definition of Te Arawa lakebed in section 11, and in sections 34, 35, 40, and 45, **existing structure** means a structure in or on a Te Arawa lakebed, to the extent that it is in or on a Te Arawa lakebed and exists on the settlement date or the inclusion date (as the case may be), regardless of whether the structure, at any time before the settlement date or the inclusion date (as the case may be),—
 
   - **(a)** complied with—
 
@@ -21,3 +21,7 @@
   - **(a)** without the consent of the Trustees of the Te Arawa Lakes Trust as the owners of the lakebeds; and
 
   - **(b)** without charge by the Trustees.
+
+## History
+
+- Section 33(1): amended, on 24 October 2019, by section 162 of the Statutes Amendment Act 2019 (2019 No 56).

@@ -19,3 +19,6 @@
 | Bed of Lake Ngāhewa |  | 8.8300 hectares, more or less, being Section 1 SO 338991 |  |  |
 | Bed of Lake Ngāpouri |  | 23.8700 hectares, more or less, being Section 2 SO 338993. Part *Gazette* 1988, page 2728 |  |  |
 | Bed of Lake Tutaeinanga |  | 3.9400 hectares, more or less, being Section 1 SO 338993. Part *Gazette* notice H. 641893 |  |  |
+| Bed of Lake Ōkaro |  | 31.4200 hectares, more or less, being Section 1 SO 458555. Part *Gazette* notice H. 694591 |  |  |
+
+> Schedule 1 Bed of Lake Ōkaro: inserted, on 24 October 2019, by section 168 of the Statutes Amendment Act 2019 (2019 No 56).
