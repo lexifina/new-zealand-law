@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy (Information Sharing Agreement between Registrar-General and New Zealand Police) Order 2019 (LI 2019/231): clause 15
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Privacy (Information Sharing Agreement between Ministry of Social Development and New Zealand Customs Service) Order 2019 (LI 2019/75): clause 16
