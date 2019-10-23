@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a person who is receiving any of the following entitlements:
 
-  - **(a)** first week compensation:
+  - **(a)**
 
   - **(b)** weekly compensation:
 
@@ -23,3 +23,7 @@
   - **(b)** he or she fails to advise VANZ of the matters in paragraph (a) as soon as practicable.
 
 - **(3)** A person who commits an offence against this section is liable on conviction to a fine not exceeding $5,000.
+
+## History
+
+- Section 271(1)﻿(a): repealed, on 24 October 2019, by section 175 of the Statutes Amendment Act 2019 (2019 No 56).

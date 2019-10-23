@@ -26,6 +26,8 @@
 
   - **(l)** the lump sum payment to a surviving spouse or partner of a veteran receiving the veteran’s pension (section 174):
 
+  - **(la)** the rates of annuities or allowances payable under section 29A of the War Pensions Act 1954 and Part 5A of the War Pensions Regulations 1956 (*see* clause 2 of Schedule 1 of this Act):
+
   - **(m)** the survivor’s grant (clause 53 of Schedule 2):
 
   - **(n)** child care payments for children of deceased veterans (clause 64 of Schedule 2).
@@ -45,3 +47,7 @@
   - **(a)** the prescribed formula specifies a minimum movement in the New Zealand Consumers Price Index or any group or subgroup within the Index; and
 
   - **(b)** the movement in the New Zealand Consumers Price Index, group, or subgroup is less than the minimum movement specified.
+
+## History
+
+- Section 31(1)﻿(la): inserted, on 24 October 2019, by section 174 of the Statutes Amendment Act 2019 (2019 No 56).

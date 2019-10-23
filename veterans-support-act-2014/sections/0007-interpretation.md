@@ -164,8 +164,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
+- **(ba)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
+
 - **(c)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
 
 ## History
 
 - Section 7 *medical practitioner*: replaced, on 12 April 2019, by section 50 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 7 *working day* paragraph (ba): inserted, on 24 October 2019, by section 173 of the Statutes Amendment Act 2019 (2019 No 56).
