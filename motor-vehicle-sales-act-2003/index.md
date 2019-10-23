@@ -345,6 +345,16 @@
 
 > Heading: replaced, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 
+> Heading: repealed, on 24 October 2019, by section 84 of the Statutes Amendment Act 2019 (2019 No 56).
+
+> Heading: repealed, on 24 October 2019, by section 84 of the Statutes Amendment Act 2019 (2019 No 56).
+
+> Heading: repealed, on 24 October 2019, by section 84 of the Statutes Amendment Act 2019 (2019 No 56).
+
+> Heading: repealed, on 24 October 2019, by section 84 of the Statutes Amendment Act 2019 (2019 No 56).
+
+> Heading: repealed, on 24 October 2019, by section 86 of the Statutes Amendment Act 2019 (2019 No 56).
+
 
 *Exemption for car auctioneers from registration requirement under Auctioneers Act 2013*
 
@@ -373,24 +383,24 @@
 
 *Transitional provisions for existing licence applications*
 
-- [Section 148: Existing licence applications must be treated as applications for registration under this Act in certain cases](sections/0148-existing-licence-applications-must-be-treated-as-applications-for-regi.md)
-- [Section 149: What happens if applicant does not meet requirements of section 148(2)](sections/0149-what-happens-if-applicant-does-not-meet-requirements-of-section-148-2.md)
-- [Section 150: Registrar's requirements for processing existing licence applications](sections/0150-registrar-s-requirements-for-processing-existing-licence-applications.md)
-- [Section 151: Payment of prescribed application fee under former Act sufficient for purpose of processing existing licence application](sections/0151-payment-of-prescribed-application-fee-under-former-act-sufficient-for.md)
+- [Section 148: Existing licence applications must be treated as applications for registration under this Act in certain cases](sections/0148-existing-licence-applications-must-be-treated-as-applications-for-regi.md) *(repealed)*
+- [Section 149: What happens if applicant does not meet requirements of section 148(2)](sections/0149-what-happens-if-applicant-does-not-meet-requirements-of-section-148-2.md) *(repealed)*
+- [Section 150: Registrar's requirements for processing existing licence applications](sections/0150-registrar-s-requirements-for-processing-existing-licence-applications.md) *(repealed)*
+- [Section 151: Payment of prescribed application fee under former Act sufficient for purpose of processing existing licence application](sections/0151-payment-of-prescribed-application-fee-under-former-act-sufficient-for.md) *(repealed)*
 
 *Transitional provisions for registration*
 
-- [Section 152: Certain persons to be treated as registered on commencement of Act](sections/0152-certain-persons-to-be-treated-as-registered-on-commencement-of-act.md)
-- [Section 153: When registration under section 152 ceases](sections/0153-when-registration-under-section-152-ceases.md)
+- [Section 152: Certain persons to be treated as registered on commencement of Act](sections/0152-certain-persons-to-be-treated-as-registered-on-commencement-of-act.md) *(repealed)*
+- [Section 153: When registration under section 152 ceases](sections/0153-when-registration-under-section-152-ceases.md) *(repealed)*
 
 *Transitional provisions for Board*
 
-- [Section 154: Continuation of Board](sections/0154-continuation-of-board.md)
-- [Section 155: Board must deliver certain records to Registrar](sections/0155-board-must-deliver-certain-records-to-registrar.md)
+- [Section 154: Continuation of Board](sections/0154-continuation-of-board.md) *(repealed)*
+- [Section 155: Board must deliver certain records to Registrar](sections/0155-board-must-deliver-certain-records-to-registrar.md) *(repealed)*
 
 *Transitional provisions for disciplinary proceedings under former Act*
 
-- [Section 156: Transitional provisions for disciplinary proceedings under former Act](sections/0156-transitional-provisions-for-disciplinary-proceedings-under-former-act.md)
+- [Section 156: Transitional provisions for disciplinary proceedings under former Act](sections/0156-transitional-provisions-for-disciplinary-proceedings-under-former-act.md) *(repealed)*
 
 *Transitional provisions for licensees' obligations*
 
@@ -398,15 +408,15 @@
 
 *Transitional provisions for Fund*
 
-- [Section 158: Purpose of section 159](sections/0158-purpose-of-section-159.md)
-- [Section 159: Membership of Institute to continue despite repeal of former Act](sections/0159-membership-of-institute-to-continue-despite-repeal-of-former-act.md)
-- [Section 160: Claims against Fund](sections/0160-claims-against-fund.md)
-- [Section 161: Registrar must cancel registration for non-payment of contribution to Fund](sections/0161-registrar-must-cancel-registration-for-non-payment-of-contribution-to.md)
+- [Section 158: Purpose of section 159](sections/0158-purpose-of-section-159.md) *(repealed)*
+- [Section 159: Membership of Institute to continue despite repeal of former Act](sections/0159-membership-of-institute-to-continue-despite-repeal-of-former-act.md) *(repealed)*
+- [Section 160: Claims against Fund](sections/0160-claims-against-fund.md) *(repealed)*
+- [Section 161: Registrar must cancel registration for non-payment of contribution to Fund](sections/0161-registrar-must-cancel-registration-for-non-payment-of-contribution-to.md) *(repealed)*
 - [Section 162: Winding up of Fund](sections/0162-winding-up-of-fund.md)
 
 *Review of Act*
 
-- [Section 163: Review of operation of Act](sections/0163-review-of-operation-of-act.md)
+- [Section 163: Review of operation of Act](sections/0163-review-of-operation-of-act.md) *(repealed)*
 
 ### Schedules
 

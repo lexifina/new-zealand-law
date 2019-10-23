@@ -8,17 +8,9 @@ An individual is disqualified from registration if he or she is—
 
 - **(c)** an undischarged bankrupt; or
 
-- **(d)** a person whose motor vehicle dealer's licence has been cancelled, or who has been suspended as a licensee, under the former Act within,—
+- **(d)**
 
-  - **(i)** in the case of a cancellation, the preceding 5 years; or
-
-  - **(ii)** in the case of a suspension, the preceding 12 months; or
-
-- **(e)** a person whose salesman's registration or certificate of approval has been cancelled, or who has been suspended as a salesman, under the former Act within,—
-
-  - **(i)** in the case of a cancellation, the preceding 5 years; or
-
-  - **(ii)** in the case of a suspension, the preceding 12 months; or
+- **(e)**
 
 - **(f)** a person who is an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager and—
 
@@ -26,7 +18,7 @@ An individual is disqualified from registration if he or she is—
 
   - **(ii)** who has been suspended under the former Act; or
 
-- **(g)** a person who held a motor vehicle dealer's licence under the former Act and who is also a person against whom the Institute may exercise its right of subrogation under section 42 of that Act in relation to any payment out of the Fund arising from a claim against the Fund within the preceding 5 years for any act or thing done or omitted to be done by that person; or
+- **(g)**
 
 - **(h)** a person whose registration as a motor vehicle trader has been cancelled under section 42 within the preceding 5 years; or
 
@@ -42,6 +34,9 @@ An individual is disqualified from registration if he or she is—
 
 ## History
 
+- Section 24(d): repealed, on 24 October 2019, by section 82 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 24(e): repealed, on 24 October 2019, by section 82 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 24(g): repealed, on 24 October 2019, by section 82 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 24(i): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 24(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 24(l): repealed, on 10 September 2008, by section 10(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

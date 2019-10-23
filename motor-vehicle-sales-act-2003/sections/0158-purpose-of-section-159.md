@@ -1,3 +1,7 @@
 # Section 158: Purpose of section 159
 
-The purpose of section 159 is to ensure that the Institute is able to carry out its functions and duties in relation to the Fund during the period of 12 months beginning with the date of commencement of this Act.
+*[repealed]*
+
+## History
+
+- Section 158: repealed, on 24 October 2019, by section 85 of the Statutes Amendment Act 2019 (2019 No 56).

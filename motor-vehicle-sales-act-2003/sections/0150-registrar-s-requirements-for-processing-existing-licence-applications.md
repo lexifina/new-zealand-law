@@ -1,7 +1,7 @@
 # Section 150: Registrar's requirements for processing existing licence applications
 
-As soon as practicable after the date of commencement of this Act, the Registrar must—
+*[repealed]*
 
-- **(a)** give written notice to every applicant who made an existing licence application; and
+## History
 
-- **(b)** describe the status of the applicant's application and the effect of sections 148 and 149 in that notice.
+- Section 150: repealed, on 24 October 2019, by section 84 of the Statutes Amendment Act 2019 (2019 No 56).

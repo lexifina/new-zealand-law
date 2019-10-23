@@ -58,12 +58,6 @@
 
   **Disputes Tribunal** means a Motor Vehicle Disputes Tribunal established under section 82(1)
 
-  **existing licence application** means an application for a motor vehicle dealer's licence, or an application for the renewal of a motor vehicle dealer's licence, under the former Act that—
-
-  - **(a)** had been received by the Board before the date of commencement of this Act; and
-
-  - **(b)** had not been granted, refused, or withdrawn before that date
-
   **finance company** includes any person who carries on a business (except the business of motor vehicle trading) and who, in the course of that person's ordinary business,—
 
   - **(a)** buys, exchanges, or takes by way of assignment any motor vehicle for any of the following purposes:
@@ -200,12 +194,6 @@
 
   - **(b)** includes a sidecar for a motor cycle
 
-  **transitional period** means a period that expires at—
-
-  - **(a)** the end of 3 months after the date of commencement of this Act; or
-
-  - **(b)** a later date fixed by Order in Council
-
   **used motor vehicle**—
 
   - **(a)** means a motor vehicle that has, at any time before being offered or displayed for sale,—
@@ -277,6 +265,7 @@
 ## History
 
 - Section 6(1) *auction*: inserted, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
+- Section 6(1) *existing licence application*: repealed, on 24 October 2019, by section 81 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 6(1) *hire purchase agreement*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) *invalid carriage*: repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *licensed car wrecker*: inserted, on 1 October 2010, by section 4 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
@@ -289,6 +278,7 @@
 - Section 6(1) *motor vehicle* paragraph (b)﻿(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *sales by auction*: repealed, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 - Section 6(1) *specified offence* paragraph (a)﻿(iii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 6(1) *transitional period*: repealed, on 24 October 2019, by section 81 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 6(1) *used motor vehicle* paragraph (a): amended, on 17 May 2005, by section 3(1) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) *used motor vehicle* paragraph (a)﻿(i)﻿(B): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)﻿(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).

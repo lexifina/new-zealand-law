@@ -4,13 +4,9 @@ A company is disqualified from registration if—
 
 - **(a)** the company is a banned person; or
 
-- **(b)** the company's motor vehicle dealer's licence has been cancelled, or the company has been suspended as a licensee, under the former Act within,—
+- **(b)**
 
-  - **(i)** in the case of a cancellation, the preceding 5 years; or
-
-  - **(ii)** in the case of a suspension, the preceding 12 months; or
-
-- **(c)** the company is a licensee under the former Act and is also a person against whom the Institute may exercise its right of subrogation under section 42 of that Act in relation to any payment out of the Fund arising from a claim against the Fund within the preceding 5 years for any act or thing done or omitted to be done by that person; or
+- **(c)**
 
 - **(d)** the company is in liquidation; or
 
@@ -19,3 +15,8 @@ A company is disqualified from registration if—
 - **(f)** a person concerned in the management of the company is disqualified from registration in his or her own right under section 24; or
 
 - **(g)** the company's registration as a motor vehicle trader has been cancelled under section 42 within the preceding 5 years.
+
+## History
+
+- Section 25(b): repealed, on 24 October 2019, by section 83 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 25(c): repealed, on 24 October 2019, by section 83 of the Statutes Amendment Act 2019 (2019 No 56).
