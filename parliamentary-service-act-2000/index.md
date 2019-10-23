@@ -9,9 +9,9 @@
 
 ### Part 1: Preliminary provisions
 
-> Heading: inserted, on 1 January 2011, by section 4 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+> Heading: inserted, on 1 January 2011, by section 4 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 
-> Heading: inserted, on 1 January 2011, by section 7 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+> Heading: inserted, on 1 January 2011, by section 7 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 
 
 *Interpretation*
@@ -30,6 +30,8 @@
 
 ### Part 2: Delivery of services and funding entitlements for House of Representatives and its members
 
+> Heading: amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
+
 
 *Parliamentary Service*
 
@@ -42,10 +44,10 @@
 - [Section 9C: Provision of services and funding for parliamentary purposes in relation to certain electoral candidates](sections/0009c-provision-of-services-and-funding-for-parliamentary-purposes-in-relati.md) *(repealed)*
 - [Section 9D: Speaker to take into account advice and recommendations of Commission](sections/0009d-speaker-to-take-into-account-advice-and-recommendations-of-commission.md) *(repealed)*
 
-*General Manager of Parliamentary Service*
+*Chief Executive of Parliamentary Service*
 
-- [Section 10: General Manager of Parliamentary Service](sections/0010-general-manager-of-parliamentary-service.md)
-- [Section 11: Principal responsibilities of General Manager](sections/0011-principal-responsibilities-of-general-manager.md)
+- [Section 10: Chief Executive of Parliamentary Service](sections/0010-chief-executive-of-parliamentary-service.md)
+- [Section 11: Principal responsibilities of Chief Executive](sections/0011-principal-responsibilities-of-chief-executive.md)
 
 *Further provisions relating to Parliamentary Service*
 
@@ -91,7 +93,7 @@
 
 ### Part 5: Miscellaneous provisions
 
-> Heading: inserted, on 1 January 2011, by section 8 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+> Heading: inserted, on 1 January 2011, by section 8 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 
 
 *Exercise of Speaker's powers*

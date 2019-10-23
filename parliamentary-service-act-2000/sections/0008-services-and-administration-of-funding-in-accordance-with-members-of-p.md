@@ -10,7 +10,7 @@
 
 - **(3)** The Speaker must, in each financial year, issue directions to the Parliamentary Service as to the nature of the administrative and support services to be provided to the House of Representatives and the objectives to be achieved by the Service in providing those services.
 
-- **(4)** The Speaker must take into account any relevant advice and any relevant recommendation of the Parliamentary Service Commission given under section 14(1) before issuing directions under subsection (3).
+- **(4)** The Speaker must take into account any relevant advice and any relevant recommendation of the Parliamentary Service Commission given under section 14(1) before issuing directions under subsection (3).
 
 ## History
 

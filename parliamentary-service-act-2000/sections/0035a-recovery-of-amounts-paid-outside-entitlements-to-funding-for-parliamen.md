@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 35A: inserted, on 1 January 2011, by section 8 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 35A: inserted, on 1 January 2011, by section 8 of the Parliamentary Service Amendment Act 2010 (2010 No 138).

@@ -1,6 +1,6 @@
-# Clause 1: Appointment of General Manager
+# Clause 1: Appointment of Chief Executive
 
-- **(1)** The General Manager of the Parliamentary Service is appointed by the Governor-General on the recommendation of a committee consisting of—
+- **(1)** The Chief Executive of the Parliamentary Service is appointed by the Governor-General on the recommendation of a committee consisting of—
 
   - **(a)** the Speaker, who chairs the committee constituted under this clause:
 
@@ -25,3 +25,8 @@
   - **(a)** may from time to time invite any person it thinks fit to assist it in its deliberations; and
 
   - **(b)** may, except as otherwise specified in this clause, regulate its own procedure.
+
+## History
+
+- Schedule 1 clause 1 heading: amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 1(1): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).

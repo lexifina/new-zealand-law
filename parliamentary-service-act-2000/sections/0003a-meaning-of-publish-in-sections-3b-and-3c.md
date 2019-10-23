@@ -30,4 +30,4 @@ In sections 3B and 3C, **publish**, in relation to an election advertisement or 
 
 ## History
 
-- Section 3A: inserted, on 1 January 2011, by section 6 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3A: inserted, on 1 January 2011, by section 6 of the Parliamentary Service Amendment Act 2010 (2010 No 138).

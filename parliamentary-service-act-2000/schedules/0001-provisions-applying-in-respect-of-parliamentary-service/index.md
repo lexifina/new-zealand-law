@@ -5,19 +5,19 @@
 ## Contents
 
 
-*General Manager and Acting General Manager*
+*Chief Executive and Acting Chief Executive*
 
-- [Clause 1: Appointment of General Manager](0001-appointment-of-general-manager.md)
+- [Clause 1: Appointment of Chief Executive](0001-appointment-of-chief-executive.md)
 - [Clause 2: Obligation to advertise vacancies](0002-obligation-to-advertise-vacancies.md)
 - [Clause 3: Remuneration and conditions of employment](0003-remuneration-and-conditions-of-employment.md)
 - [Clause 4: Term of office](0004-term-of-office.md)
-- [Clause 5: Removal of General Manager from office](0005-removal-of-general-manager-from-office.md)
-- [Clause 6: Acting General Manager of Parliamentary Service](0006-acting-general-manager-of-parliamentary-service.md)
+- [Clause 5: Removal of Chief Executive from office](0005-removal-of-chief-executive-from-office.md)
+- [Clause 6: Acting Chief Executive of Parliamentary Service](0006-acting-chief-executive-of-parliamentary-service.md)
 
 *Employment in Parliamentary Service*
 
 - [Clause 7: Application of State Sector Act 1988](0007-application-of-state-sector-act-1988.md)
-- [Clause 8: Delegation of powers by General Manager](0008-delegation-of-powers-by-general-manager.md)
+- [Clause 8: Delegation of powers by Chief Executive](0008-delegation-of-powers-by-chief-executive.md)
 - [Clause 9: Status of delegations](0009-status-of-delegations.md)
 - [Clause 10: Superannuation](0010-superannuation.md)
 

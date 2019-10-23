@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 3B: inserted, on 1 January 2011, by section 6 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3B: inserted, on 1 January 2011, by section 6 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3B(1)﻿(c): replaced, on 16 December 2013, by section 49(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 3B(1)﻿(d): replaced, on 16 December 2013, by section 49(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 3B(1)﻿(e): replaced, on 16 December 2013, by section 49(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).

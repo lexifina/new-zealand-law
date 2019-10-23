@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 3C: inserted, on 1 January 2011, by section 6 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3C: inserted, on 1 January 2011, by section 6 of the Parliamentary Service Amendment Act 2010 (2010 No 138).

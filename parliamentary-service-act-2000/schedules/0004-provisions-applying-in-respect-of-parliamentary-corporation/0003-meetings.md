@@ -6,6 +6,10 @@
 
   - **(a)** the chairperson or a deputy appointed, under clause 5, by the chairperson; and
 
-  - **(b)** the General Manager or a deputy appointed, under clause 5, by the General Manager; and
+  - **(b)** the Chief Executive or a deputy appointed, under clause 5, by the Chief Executive; and
 
   - **(c)** 1 member appointed under section 29(1)﻿(c) or a deputy appointed, under clause 5, by such a member.
+
+## History
+
+- Schedule 4 clause 3(2)﻿(b): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).

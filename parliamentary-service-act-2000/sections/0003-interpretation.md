@@ -8,6 +8,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any land adjoining that building
 
+**Chief Executive** means the Chief Executive of the Parliamentary Service
+
 **department** has the same meaning as in section 2 of the State Sector Act 1988
 
 **Deputy Speaker** means—
@@ -27,8 +29,6 @@ In this Act, unless the context otherwise requires,—
 - **(c)** an advertisement of the kind described in section 3B(2)﻿(c)
 
 **funding entitlements for parliamentary purposes** has the meaning given to it by section 3B
-
-**General Manager** means the General Manager of the Parliamentary Service
 
 **government initiated referendum** means a binding or indicative referendum initiated by the Government
 
@@ -74,12 +74,14 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 3 *election advertisement*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
-- Section 3 *electioneering*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
-- Section 3 *funding entitlements for parliamentary purposes*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
-- Section 3 *government initiated referendum*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *Chief Executive*: inserted, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 3 *election advertisement*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *electioneering*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *funding entitlements for parliamentary purposes*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *General Manager*: repealed, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 3 *government initiated referendum*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 *qualifying electoral candidate*: inserted, on 16 December 2013, by section 48 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
-- Section 3 *referendum advertisement*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
-- Section 3 *regulated period* (in relation to a general election): inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
-- Section 3 *regulated period* (in relation to a government initiated referendum): inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *referendum advertisement*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *regulated period* (in relation to a general election): inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *regulated period* (in relation to a government initiated referendum): inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 *Remuneration Authority*: inserted, on 16 December 2013, by section 48 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).

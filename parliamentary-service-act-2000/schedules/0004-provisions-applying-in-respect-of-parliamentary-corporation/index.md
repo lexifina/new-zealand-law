@@ -5,7 +5,7 @@
 ## Contents
 
 - [Clause 1: Chairperson of Corporation](0001-chairperson-of-corporation.md)
-- [Clause 2: Chief executive and Secretary](0002-chief-executive-and-secretary.md)
+- [Clause 2: Chief executive and Secretary of Corporation](0002-chief-executive-and-secretary-of-corporation.md)
 - [Clause 3: Meetings](0003-meetings.md)
 - [Clause 4: Person presiding](0004-person-presiding.md)
 - [Clause 5: Deputies](0005-deputies.md)

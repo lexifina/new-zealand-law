@@ -8,8 +8,9 @@
 
   - **(a)** the Service were a department; and
 
-  - **(b)** the General Manager of the Service were the chief executive of that department.
+  - **(b)** the Chief Executive of the Service were the chief executive of that department.
 
 ## History
 
 - Schedule 1 clause 15(1A): inserted, on 18 July 2013, by section 64(2) of the State Sector Amendment Act 2013 (2013 No 49).
+- Schedule 1 clause 15(2)﻿(b): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
