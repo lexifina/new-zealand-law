@@ -6,6 +6,11 @@
 
 - **(3)** If the person’s liability for deportation is cancelled under section 172 or 174(2), the Tribunal may dispense with its consideration of any aspects of the appeal that have not been determined at that point.
 
-- **(4)** If the person is served with a deportation liability notice under section 172(3), the Tribunal must then continue to determine any aspects of the person’s appeal that have not yet been determined.
+- **(4)** If the person is served with a reactivation notice under section 172(3), the Tribunal must then continue to determine any aspects of the person’s appeal that have not yet been determined.
 
-- **(5)** To avoid doubt, a suspension of liability for deportation does not affect any time limit by which an appeal must be lodged under this Act.
+- **(5)**
+
+## History
+
+- Section 214(4): amended, on 24 October 2019, by section 68(1) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 214(5): repealed, on 24 October 2019, by section 68(2) of the Statutes Amendment Act 2019 (2019 No 56).

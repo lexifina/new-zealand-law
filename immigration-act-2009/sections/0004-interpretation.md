@@ -144,13 +144,13 @@ In this Act, unless the context otherwise requires,—
 
 **deportation liability notice** means a notice that states the matters referred to in section 171, and, for the purposes of serving a notice, includes a copy of the notice
 
-**deportation order**—
+**deportation order** means—
 
-- **(a)** means an order containing the information described in section 176 that, when served on a person in accordance with section 175, authorises the person's deportation to be executed; and
+- **(a)** an order that contains the information described in section 176 and that, when served on a person in accordance with section 175, authorises the person’s deportation to be executed:
 
-- **(ab)** for the purposes of serving or executing an order described in paragraph (a), includes a copy of the order; and
+- **(b)** an Order in Council made under section 163:
 
-- **(b)** includes an Order in Council made under section 163
+- **(c)** a copy of the order specified in paragraph (a) or (b)
 
 **designated agency** means the agency designated by the Prime Minister under section 264(1) for the purpose of recognising lawyers as special advocates
 
@@ -472,7 +472,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 *departure hall*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 *deportation liability notice*: amended, on 7 May 2015, by section 4(2) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 4 *deportation order* paragraph (ab): inserted, on 7 May 2015, by section 4(3) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *deportation order*: replaced, on 24 October 2019, by section 65 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4 *government agency* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *international visitor conservation and tourism levy*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).

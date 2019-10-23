@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56):
+Part 20
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019

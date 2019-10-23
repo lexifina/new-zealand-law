@@ -303,6 +303,7 @@
 
 - [Section 172: Minister may cancel or suspend liability for deportation](sections/0172-minister-may-cancel-or-suspend-liability-for-deportation.md)
 - [Section 173: Right of victims to make submissions on suspension or cancellation of liability for deportation](sections/0173-right-of-victims-to-make-submissions-on-suspension-or-cancellation-of.md)
+- [Section 173A: Person may defer lodging appeal against liability for deportation](sections/0173a-person-may-defer-lodging-appeal-against-liability-for-deportation.md)
 - [Section 174: Effect of suspension](sections/0174-effect-of-suspension.md)
 
 *Deportation*
