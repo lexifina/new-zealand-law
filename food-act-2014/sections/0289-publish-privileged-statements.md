@@ -20,10 +20,14 @@
 
 - **(3)** The statement is protected by qualified privilege.
 
-- **(4)** The chief executive must not delegate the power in this section.
+- **(4)**
 
 - **(5)** This section does not limit—
 
   - **(a)** any other enactment or rule of law; or
 
   - **(b)** the functions of the chief executive or of any other person or body.
+
+## History
+
+- Section 289(4): repealed, on 24 October 2019, by section 61 of the Statutes Amendment Act 2019 (2019 No 56).
