@@ -10,8 +10,9 @@
 
 - **(5)** An extraordinary vacancy may be filled by the appointment of a person by the Minister.
 
-- **(6)** Every person appointed to fill an extraordinary vacancy shall be appointed for the residue of the term for which the vacating member was appointed.
+- **(6)** Every person appointed to fill an extraordinary vacancy shall be appointed for a term determined by the Minister, not exceeding 3 years.
 
 ## History
 
 - Schedule 2 clause 4(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Schedule 2 clause 4(6): amended, on 24 October 2019, by section 53(1) of the Statutes Amendment Act 2019 (2019 No 56).

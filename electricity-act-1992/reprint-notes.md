@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56): section 53
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
