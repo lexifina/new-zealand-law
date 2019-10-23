@@ -2,7 +2,7 @@
 
 - **(1)** The Speaker must prescribe procedures for resolving issues that arise about how any provision of the directions issued under section 23 is to be interpreted or applied or is to operate, including—
 
-  - **(a)** procedures that provide for the participation of the General Manager; and
+  - **(a)** procedures that provide for the participation of the Chief Executive; and
 
   - **(b)** procedures that are required to be followed before an issue may be referred to the Speaker for final determination under subsection (3).
 
@@ -14,6 +14,11 @@
 
   - **(b)** make a final determination on the issue about how the provision of the directions is to be interpreted or applied or is to operate; and
 
-  - **(c)** as soon as practicable, communicate that determination to the General Manager.
+  - **(c)** as soon as practicable, communicate that determination to the Chief Executive.
 
 - **(4)** This section is subject to section 3E of the Parliamentary Service Act 2000.
+
+## History
+
+- Section 26(1)﻿(a): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 26(3)﻿(c): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).

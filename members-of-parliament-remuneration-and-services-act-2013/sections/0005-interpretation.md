@@ -16,6 +16,8 @@ In this Act, unless the context otherwise requires,—
 
 **authorised person** has the meaning set out in section 46
 
+**Chief Executive** means the Chief Executive of the Parliamentary Service
+
 **corrupt practice** has the meaning set out in section 40
 
 **declaration day** has the meaning set out in section 40
@@ -43,8 +45,6 @@ In this Act, unless the context otherwise requires,—
 - **(b)** a child or stepchild of the person, if that child or stepchild is under 18 years of age:
 
 - **(c)** a dependent child of the person
-
-**General Manager** means the General Manager of the Parliamentary Service
 
 **Minister** includes every member of the Executive Council
 
@@ -75,3 +75,8 @@ In this Act, unless the context otherwise requires,—
 - **(b)** any other means of meeting the travel needs or obligations of the person; and
 
 - **(c)** additional costs that are associated with, or incidental to, travel by the person that are not provided for as part of any other entitlement of the person (whether under Part 2 or 3 or any determination or directions issued under one of those Parts).
+
+## History
+
+- Section 5 *Chief Executive*: inserted, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 5 *General Manager*: repealed, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).

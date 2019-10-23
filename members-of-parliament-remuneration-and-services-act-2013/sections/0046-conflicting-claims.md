@@ -10,7 +10,7 @@
 
   - **(a)** in relation to an annuity under section 43(1)﻿(b), a person who has been authorised to make decisions under this section by the Minister Responsible for Ministerial Services; and
 
-  - **(b)** in relation to a payment made under section 45(2) or (3), the General Manager.
+  - **(b)** in relation to a payment made under section 45(2) or (3), the Chief Executive.
 
 - **(3)** An authorised person must pay, or arrange for the payment of, an annuity or payment referred to in this section in accordance with any decision made by the authorised person under subsection (1).
 
@@ -24,5 +24,6 @@
 
 ## History
 
+- Section 46(2)﻿(b): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 46(6): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 46(7): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).

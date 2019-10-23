@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56): section 106
+
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37):
 Part 2
 

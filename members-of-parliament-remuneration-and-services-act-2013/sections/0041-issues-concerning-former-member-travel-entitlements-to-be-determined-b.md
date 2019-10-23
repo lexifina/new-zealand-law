@@ -2,7 +2,7 @@
 
 - **(1)** The Remuneration Authority must prescribe procedures for resolving issues that arise about a person's eligibility for travel entitlements under section 39 or how any provision of Schedule 2 is to be interpreted or applied or is to operate, including—
 
-  - **(a)** procedures that provide for the participation of the General Manager; and
+  - **(a)** procedures that provide for the participation of the Chief Executive; and
 
   - **(b)** procedures that are required to be followed before any issue may be referred to the Authority for final determination under subsection (3).
 
@@ -14,4 +14,9 @@
 
   - **(b)** make a final determination on the issue about the person's eligibility for travel entitlements or how the provision of Schedule 2 is to be interpreted or applied or is to operate; and
 
-  - **(c)** as soon as practicable, communicate that determination to the General Manager.
+  - **(c)** as soon as practicable, communicate that determination to the Chief Executive.
+
+## History
+
+- Section 41(1)﻿(a): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 41(3)﻿(c): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
