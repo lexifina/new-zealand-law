@@ -28,6 +28,10 @@
 
 - **(3)** If the Tribunal decides to suspend the licence, the Tribunal must—
 
-  - **(a)** include in the notice under subsection (1)﻿(d) the grounds for the decision, the date on which the suspension takes effect, and the period or duration of the suspension; and
+  - **(a)** include in the notice under subsection (2)﻿(d) the grounds for the decision, the date on which the suspension takes effect, and the period or duration of the suspension; and
 
   - **(b)** specify in the notice the right of the licensee to appeal to the District Court under section 81.
+
+## History
+
+- Section 53(3)﻿(a): amended, on 24 October 2019, by section 71 of the Statutes Amendment Act 2019 (2019 No 56).

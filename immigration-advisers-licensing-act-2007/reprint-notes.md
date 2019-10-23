@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56):
+Part 21
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 9
 
