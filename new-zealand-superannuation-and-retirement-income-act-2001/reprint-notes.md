@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56):
+Part 27
+
 Accident Compensation Amendment Act 2019 (2019 No 10):
 Part 2 subpart 1
 
