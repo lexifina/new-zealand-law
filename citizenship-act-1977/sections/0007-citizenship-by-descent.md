@@ -8,7 +8,7 @@
 
 - **(2)** A person who is a New Zealand citizen by virtue of subsection (1) may apply for his or her citizenship status to be registered in accordance with regulations made under this Act.
 
-- **(3)** For the purposes of this section, the Secretary may issue a certificate stating a person's status under this section and, in the absence of evidence to the contrary, a certificate to such effect signed by the Secretary, or by a person authorised for the purpose by the Secretary, shall be sufficient evidence of the matters stated in the certificate.
+- **(3)** For the purposes of this section, the Secretary may issue a certificate stating a person's status under this section and, in the absence of evidence to the contrary, a certificate to such effect shall be sufficient evidence of the matters stated in the certificate.
 
 - **(4)** The citizenship of any New Zealand citizen by descent that has lapsed before the commencement of the Citizenship Amendment Act 2000 is reinstated with effect from the time it lapsed.
 
@@ -17,4 +17,5 @@
 - Section 7(1): replaced, on 21 April 2005, by section 6 of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 7(2): replaced, on 10 December 2001, by section 5 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 - Section 7(3): inserted, on 18 November 1992, by section 5 of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 7(3): amended, on 24 October 2019, by section 21 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 7(4): inserted, on 8 April 2000, by section 3(2) of the Citizenship Amendment Act 2000 (2000 No 9).

@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2019 (2019 No 56):
+Part 6
+
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): sections 27–29
 
 Identity Information Confirmation Act 2012 (2012 No 124): section 22

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsection (2), a person is a New Zealand citizen by birth if—
 
-  - **(a)** the person was born in New Zealand on or after l January 1949 and before 1 January 2006; or
+  - **(a)** the person was born in New Zealand on or after 1 January 1949 and before 1 January 2006; or
 
   - **(b)** the person was born in New Zealand on or after 1 January 2006, and, at the time of the person's birth, at least one of the person's parents was—
 
