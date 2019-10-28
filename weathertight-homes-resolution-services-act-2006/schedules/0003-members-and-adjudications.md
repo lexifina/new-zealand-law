@@ -94,11 +94,13 @@ Any party to an adjudication may give and call evidence.
 
 - **(2)** No summons under subclause (1) may be issued to a member.
 
-- **(3)** The summons must be in a form (if any) approved for the purpose by the chair, and may require the person to produce before the tribunal any books, papers, documents, records, or things in that person's possession or under that person's control in any way relating to the adjudication.
+- **(3)** The summons must be in a form (if any) approved for the purpose by the chief executive of the Ministry of Justice after consultation with the chair, and may require the person to produce before the tribunal any books, papers, documents, records, or things in that person's possession or under that person's control in any way relating to the adjudication.
 
 > Schedule 3 clause 9(1): replaced, on 14 November 2018, by section 337(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 > Schedule 3 clause 9(1A): inserted, on 14 November 2018, by section 337(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+> Schedule 3 clause 9(3): amended, on 29 October 2019, by section 337(4) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 ## 10: Witnesses' expenses
 

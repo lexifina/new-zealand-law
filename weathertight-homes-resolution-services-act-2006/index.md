@@ -200,6 +200,8 @@
 - [Section 112: Removal of party from proceedings](sections/0112-removal-of-party-from-proceedings.md)
 - [Section 113: Questions of law may be referred to High Court](sections/0113-questions-of-law-may-be-referred-to-high-court.md)
 - [Section 114: Practice directions](sections/0114-practice-directions.md)
+- [Section 114A: Online publication of information about procedures, time frames, and progress of decisions](sections/0114a-online-publication-of-information-about-procedures-time-frames-and-pro.md)
+- [Section 114B: Online publication of final written decisions](sections/0114b-online-publication-of-final-written-decisions.md)
 
 *Offences, and contempt of tribunal*
 

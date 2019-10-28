@@ -1,6 +1,6 @@
 # Section 62: How to initiate adjudication
 
-- **(1)** A claimant initiates the adjudication of a claim by applying to the tribunal, in writing and in a form (if any) approved for the purpose by the chair, to have the claim adjudicated, and serving a copy of the application for adjudication on—
+- **(1)** A claimant initiates the adjudication of a claim by applying to the tribunal, in writing and in a form (if any) approved for the purpose by the chief executive of the Ministry after consultation with the chair, to have the claim adjudicated, and serving a copy of the application for adjudication on—
 
   - **(a)** the other party or parties to the adjudication; and
 
@@ -30,5 +30,6 @@
 
 ## History
 
+- Section 62(1): amended, on 29 October 2019, by section 325 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 62(3)﻿(c): amended, on 29 August 2007, by section 8(a) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 62(3)﻿(c): amended, on 29 August 2007, by section 8(b) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).

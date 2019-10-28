@@ -12,7 +12,7 @@
 
 - **(2)** To add the owner of a dwellinghouse in a multi-unit complex or stand-alone complex to a claim in respect of the complex under section 26(2), the representative must—
 
-  - **(a)** apply to the tribunal, in writing, and in a form (if any) approved for the purpose by the chair, for its consent under section 26(2); and
+  - **(a)** apply to the tribunal, in writing, and in a form (if any) approved for the purpose by the chief executive of the Ministry after consultation with the chair, for its consent under section 26(2); and
 
   - **(b)** give the tribunal a copy of a written notice from the owner—
 
@@ -21,3 +21,7 @@
     - **(ii)** authorising invasive testing by an assessor relating to the owner's dwellinghouse; and
 
   - **(c)** obtain the tribunal's consent under section 26(2).
+
+## History
+
+- Section 27(2)﻿(a): amended, on 29 October 2019, by section 324 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
