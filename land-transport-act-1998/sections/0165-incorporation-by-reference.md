@@ -40,7 +40,9 @@
 
 - **(6)** All material incorporated by reference under subsection (1) or (2) must be made available at the Agency for inspection by the public free of charge.
 
-- **(7)** The Legislation Act 2012 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+- **(7)** Part 2 of the Legislation Act 2012 does not apply to material incorporated by reference in a rule, or to an amendment to, or a replacement of, that material.
+
+- **(8)** Nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
 - **(8)**
 
@@ -51,6 +53,7 @@
 - Section 165: substituted, on 10 May 2011, by section 86 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 165(1)﻿(b): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 165(1)﻿(d): amended, on 17 December 2016, by section 62 of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 165(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 165(7): replaced, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 165(8): inserted, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 165(8): repealed, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 165(9): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
