@@ -29,6 +29,7 @@
 - [Clause 9A: Hearing on papers](0009a-hearing-on-papers.md)
 - [Clause 9B: Disputes Tribunal may strike out, determine, or adjourn proceeding](0009b-disputes-tribunal-may-strike-out-determine-or-adjourn-proceeding.md)
 - [Clause 9C: Evidence](0009c-evidence.md)
+- [Clause 9D: Summons to witness](0009d-summons-to-witness.md)
 - [Clause 9E: Service of summons](0009e-service-of-summons.md)
 - [Clause 9F: Obligation on witness to attend extends to adjourned proceedings](0009f-obligation-on-witness-to-attend-extends-to-adjourned-proceedings.md)
 - [Clause 9G: Witnesses’ expenses](0009g-witnesses-expenses.md)
@@ -54,3 +55,4 @@
 *Practice notes, procedural information, and publication of decisions*
 
 - [Clause 17: Practice notes](0017-practice-notes.md)
+- [Clause 18: Online publication of information about procedures, time frames, and progress of decisions](0018-online-publication-of-information-about-procedures-time-frames-and-pro.md)
