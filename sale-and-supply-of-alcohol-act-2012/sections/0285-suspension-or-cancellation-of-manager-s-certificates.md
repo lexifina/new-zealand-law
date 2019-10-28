@@ -8,7 +8,7 @@
 
 - **(2)** Every application for an order under this section must—
 
-  - **(a)** be made in the prescribed form and manner; and
+  - **(a)** be in a form approved by the chief executive after consultation with the chairperson of the licensing authority and be made in the prescribed manner; and
 
   - **(b)** contain the prescribed particulars; and
 
@@ -35,3 +35,7 @@
   - **(b)** cancel the certificate.
 
 - **(6)** Instead of making an order under subsection (5), the licensing authority may adjourn the application for any period it thinks fit to give the manager an opportunity to remedy any matters that the licensing authority may require to be remedied within that period.
+
+## History
+
+- Section 285(2)﻿(a): replaced, on 29 October 2019, by section 273 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
