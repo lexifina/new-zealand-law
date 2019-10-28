@@ -90,6 +90,7 @@
 - [Section 59: Evidence](sections/0059-evidence.md)
 - [Section 60: Decisions to be given in writing](sections/0060-decisions-to-be-given-in-writing.md)
 - [Section 60A: Practice notes](sections/0060a-practice-notes.md)
+- [Section 60B: Online publication of information about procedures, time frames, and progress of decisions](sections/0060b-online-publication-of-information-about-procedures-time-frames-and-pro.md)
 - [Section 61: Proceedings of Tribunal not invalid for want of form](sections/0061-proceedings-of-tribunal-not-invalid-for-want-of-form.md)
 - [Section 62: Services for Tribunal](sections/0062-services-for-tribunal.md)
 
