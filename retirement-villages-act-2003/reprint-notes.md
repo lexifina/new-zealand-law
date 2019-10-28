@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): section 340(2)
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
@@ -40,8 +42,6 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): sections 64–66
 
 Unit Titles Act 2010 (2010 No 22): section 233(1)
-
-Disputes Tribunals Amendment Act 2009 (2009 No 22): section 8
 
 Retirement Villages Amendment Act 2007
 
