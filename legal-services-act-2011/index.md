@@ -114,9 +114,12 @@
 - [Section 53: Application for review](sections/0053-application-for-review.md)
 - [Section 54: Powers and duties of chairperson of Tribunal on receipt of application for review](sections/0054-powers-and-duties-of-chairperson-of-tribunal-on-receipt-of-application.md)
 - [Section 55: Review of decision by Tribunal](sections/0055-review-of-decision-by-tribunal.md)
+- [Section 55A: Procedure](sections/0055a-procedure.md)
+- [Section 55B: Tribunal may strike out application for review](sections/0055b-tribunal-may-strike-out-application-for-review.md)
 - [Section 56: Determination of review](sections/0056-determination-of-review.md)
 - [Section 57: Tribunal may direct Commissioner to reconsider](sections/0057-tribunal-may-direct-commissioner-to-reconsider.md)
 - [Section 57A: Suppression orders](sections/0057a-suppression-orders.md)
+- [Section 57B: Online publication of information about procedures, time frames, and progress of decisions](sections/0057b-online-publication-of-information-about-procedures-time-frames-and-pro.md)
 - [Section 58: Chairperson may direct publication of Tribunal decisions](sections/0058-chairperson-may-direct-publication-of-tribunal-decisions.md)
 
 *Appeals and references on question of law*
@@ -186,6 +189,8 @@
 *Practice notes, procedural information, and publication of decisions*
 
 - [Section 87D: Practice notes](sections/0087d-practice-notes.md)
+- [Section 87E: Online publication of information about procedures, time frames, and progress of decisions](sections/0087e-online-publication-of-information-about-procedures-time-frames-and-pro.md)
+- [Section 87F: Online publication of final written decisions](sections/0087f-online-publication-of-final-written-decisions.md)
 
 *Quality assurance checks*
 
