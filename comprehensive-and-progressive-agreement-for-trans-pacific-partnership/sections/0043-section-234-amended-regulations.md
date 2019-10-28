@@ -45,3 +45,15 @@
     - **(b)** they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 
     - **(c)** the stated time is the applicable deadline under section 47C(1)﻿(a) or (b) of that Act.
+
+- **(3)** Subsection (4) consequentially amends the Legislation Act 2019.
+
+- **(4)** In Schedule 4, Part 1, insert in its appropriate alphabetical order:
+
+| Copyright Act 1994 | 234(qa) and (qb) |
+| --- | --- |
+
+## History
+
+- Section 43(3): inserted, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 43(4): inserted, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
