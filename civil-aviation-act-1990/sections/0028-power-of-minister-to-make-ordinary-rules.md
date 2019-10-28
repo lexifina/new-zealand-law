@@ -54,7 +54,11 @@
 
 - **(6)** No breach of any ordinary rule shall constitute an offence against this Act unless that offence is prescribed in regulations made under this Act.
 
-- **(7)** An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** An ordinary rule (except for an ordinary rule made by an Order in Council under section 34A(1))—
+
+  - **(a)** is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; but
+
+  - **(b)** is not a legislative instrument for the purposes of the Legislation Act 2012 (*see* section 34(2) and (3) of this Act).
 
 - **(8)** So far as the bylaws of any local authority are inconsistent with or repugnant to any ordinary rule made under this Act in force in the same locality, the bylaws shall be construed subject to the rules.
 
@@ -71,4 +75,4 @@
 - Section 28(1)﻿(ce): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 28(5): substituted, on 1 August 2010, by section 5 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 28(5A): inserted, on 1 August 2010, by section 5 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 28(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 28(7): replaced, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
