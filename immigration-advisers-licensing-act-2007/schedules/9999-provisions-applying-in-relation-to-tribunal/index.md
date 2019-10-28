@@ -19,3 +19,5 @@
 - [Clause 10: Tribunal and members, etc, not personally liable](0010-tribunal-and-members-etc-not-personally-liable.md)
 - [Clause 11: Tribunal to have seal](0011-tribunal-to-have-seal.md)
 - [Clause 12: Practice notes](0012-practice-notes.md)
+- [Clause 13: Online publication of information about procedures, time frames, and progress of decisions](0013-online-publication-of-information-about-procedures-time-frames-and-pro.md)
+- [Clause 14: Online publication of final written decisions](0014-online-publication-of-final-written-decisions.md)

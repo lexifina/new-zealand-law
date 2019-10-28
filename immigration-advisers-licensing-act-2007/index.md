@@ -67,6 +67,7 @@
 - [Section 40: Immigration Advisers Complaints and Disciplinary Tribunal established](sections/0040-immigration-advisers-complaints-and-disciplinary-tribunal-established.md)
 - [Section 41: Functions of Tribunal](sections/0041-functions-of-tribunal.md)
 - [Section 41A: Orderly and efficient operation](sections/0041a-orderly-and-efficient-operation.md)
+- [Section 41B: Delegation by chair of Tribunal](sections/0041b-delegation-by-chair-of-tribunal.md)
 - [Section 42: Services for Tribunal](sections/0042-services-for-tribunal.md)
 - [Section 43: Further provisions in relation to Tribunal and its proceedings](sections/0043-further-provisions-in-relation-to-tribunal-and-its-proceedings.md)
 
