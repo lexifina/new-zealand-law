@@ -22,7 +22,17 @@
 
 - **(4)** For the purpose of checking whether or not a company is disqualified from holding a licence, a Licensing Authority may seek information about the company’s criminal convictions.
 
+- **(5)** Despite subsection (3)﻿(a), if the relevant conviction is for a minor offence, a Licensing Authority may waive the company’s disqualification and issue a licence to the company if the Authority is satisfied, on the basis of written material before him or her, that there are special reasons why the company should not be disqualified taking into account—
+
+  - **(a)** the character, circumstances, and background of every person concerned in the management of the company; and
+
+  - **(b)** the nature of the offence.
+
+- **(6)** In this section, **minor offence** means an offence that is, or the consequences of which are, minor in nature.
+
 ## History
 
 - Section 10(1): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 10(4): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 10(5): inserted, on 29 October 2019, by section 277 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 10(6): inserted, on 29 October 2019, by section 277 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

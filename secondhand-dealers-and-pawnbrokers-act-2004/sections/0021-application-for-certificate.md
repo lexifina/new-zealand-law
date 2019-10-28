@@ -2,15 +2,15 @@
 
 - **(1)** An application for a certificate must—
 
-  - **(a)** be made to the Licensing Authority on a form approved by the Licensing Authority; and
+  - **(a)** be made to a Licensing Authority on a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
 
-  - **(b)** be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner; and
+  - **(b)** be accompanied by a photograph of the applicant, authenticated in the prescribed manner; and
 
-  - **(c)** be accompanied by a statutory declaration by the applicant as to the truth of the information supplied in the application; and
+  - **(c)**
 
-  - **(d)** be accompanied by the prescribed fee.
+  - **(d)** be accompanied by any prescribed fee.
 
-- **(2)** The form approved by the Licensing Authority must, without limitation, require the following information to be supplied:
+- **(2)** The approved form must, without limitation, require the following information to be supplied:
 
   - **(a)** the applicant’s full name and date of birth:
 
@@ -22,4 +22,9 @@
 
 ## History
 
+- Section 21(1)﻿(a): replaced, on 29 October 2019, by section 281(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 21(1)﻿(b): amended, on 29 October 2019, by section 281(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 21(1)﻿(c): repealed, on 29 October 2019, by section 281(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 21(1)﻿(d): amended, on 29 October 2019, by section 281(4) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 21(2): amended, on 29 October 2019, by section 281(5) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 21(3): amended, on 14 November 2018, by section 304 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

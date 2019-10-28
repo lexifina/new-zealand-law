@@ -31,7 +31,7 @@
 - [Section 13: Effect of licence](sections/0013-effect-of-licence.md)
 - [Section 14: Individual licence holder regarded as holding certificate](sections/0014-individual-licence-holder-regarded-as-holding-certificate.md)
 - [Section 15: Expiry and renewal of licences](sections/0015-expiry-and-renewal-of-licences.md)
-- [Section 16: Cancellation of licences](sections/0016-cancellation-of-licences.md)
+- [Section 16: Cancellation or suspension of licences](sections/0016-cancellation-or-suspension-of-licences.md)
 - [Section 17: Updating licence information](sections/0017-updating-licence-information.md)
 - [Section 18: Licences not transferable, except to temporary licence holder](sections/0018-licences-not-transferable-except-to-temporary-licence-holder.md)
 
@@ -157,6 +157,8 @@
 - [Section 76C: Suppression orders](sections/0076c-suppression-orders.md)
 - [Section 77: Annual report](sections/0077-annual-report.md)
 - [Section 77A: Practice notes](sections/0077a-practice-notes.md)
+- [Section 77B: Online publication of information about procedures, time frames, and progress of decisions](sections/0077b-online-publication-of-information-about-procedures-time-frames-and-pro.md)
+- [Section 77C: Online publication of final written decisions](sections/0077c-online-publication-of-final-written-decisions.md)
 
 *Registers*
 

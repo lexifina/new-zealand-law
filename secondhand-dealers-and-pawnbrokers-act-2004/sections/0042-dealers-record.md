@@ -44,6 +44,20 @@
 
   - **(e)** any other prescribed information.
 
+- **(3A)** The dealers record must show the following information with respect to any functioning motor vehicle acquired by a licensed secondhand dealer in the course of business as a secondhand dealer:
+
+  - **(a)** the identity of the person from whom the vehicle is acquired, which must include the matters set out in subsection (2)﻿(a):
+
+  - **(b)** the name and signature of the person who conducted the transaction on behalf of the licensed secondhand dealer:
+
+  - **(c)** the date of the transaction:
+
+  - **(d)** the vehicle’s vehicle identification number (VIN) or chassis number:
+
+  - **(e)** the vehicle’s registration number, if available:
+
+  - **(f)** any other prescribed information.
+
 - **(4)** The information required to be shown in the dealers record must be added to the record as soon as practicable after the information is available.
 
 - **(5)** A licensed secondhand dealer commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she—
@@ -58,6 +72,14 @@
 
   - **(b)** makes a false entry in his or her dealers record.
 
+- **(6)** In this section, **functioning motor vehicle** includes—
+
+  - **(a)** a motor vehicle that will function if minor repairs are made to it, including the replacement or addition of a part:
+
+  - **(b)** a motor vehicle that does not comply with any legal requirement that must be met for it to operate on the road.
+
 ## History
 
+- Section 42(3A): inserted, on 29 October 2019, by section 288(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 42(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 42(6): inserted, on 29 October 2019, by section 288(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

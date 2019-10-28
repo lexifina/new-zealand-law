@@ -4,13 +4,13 @@
 
 - **(2)** Every application must be—
 
-  - **(a)** in a form approved by the Licensing Authority; and
+  - **(a)** in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
 
   - **(b)**
 
   - **(c)** accompanied by any prescribed fee.
 
-- **(3)** An application by an individual must be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner, and must include the following information:
+- **(3)** An application by an individual must be accompanied by a photograph of the applicant, authenticated in the prescribed manner, and must include the following information:
 
   - **(a)** the applicant’s full name, residential address, and date of birth:
 
@@ -38,5 +38,7 @@
 
 ## History
 
+- Section 8(2)﻿(a): amended, on 29 October 2019, by section 276(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 8(2)﻿(b): repealed, on 14 November 2018, by section 276(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 8(2)﻿(c): amended, on 14 November 2018, by section 276(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 8(3): amended, on 29 October 2019, by section 276(4) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
