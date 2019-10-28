@@ -332,6 +332,7 @@
 *Practice notes, procedural information, and publication of decisions*
 
 - [Section 215A: Practice notes](sections/0215a-practice-notes.md)
+- [Section 215B: Online publication of information about procedures, time frames, and progress of decisions](sections/0215b-online-publication-of-information-about-procedures-time-frames-and-pro.md)
 
 *Cost recovery*
 
@@ -370,6 +371,8 @@
 - [Section 238: Hearings to be in public](sections/0238-hearings-to-be-in-public.md)
 - [Section 238A: Hearing on papers](sections/0238a-hearing-on-papers.md)
 - [Section 239: Evidence](sections/0239-evidence.md)
+- [Section 239A: Online publication of information about procedures, time frames, and progress of decisions](sections/0239a-online-publication-of-information-about-procedures-time-frames-and-pro.md)
+- [Section 239B: Online publication of final written decisions](sections/0239b-online-publication-of-final-written-decisions.md)
 - [Section 240: Restrictions on publication](sections/0240-restrictions-on-publication.md)
 - [Section 240A: Disciplinary Tribunal may strike out, determine, or adjourn proceeding](sections/0240a-disciplinary-tribunal-may-strike-out-determine-or-adjourn-proceeding.md)
 - [Section 241: Charges that may be brought before Disciplinary Tribunal](sections/0241-charges-that-may-be-brought-before-disciplinary-tribunal.md)

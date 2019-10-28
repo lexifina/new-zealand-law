@@ -10,6 +10,8 @@
 
 - **(3)** The power to issue a witness summons may be exercised by the Tribunal, the chairperson, the deputy chairperson, the chairperson of a division, or any officer of the Tribunal purporting to act at the direction or with the authority of the Tribunal or any of those persons.
 
+- **(3A)** A witness summons must be in a form approved by the chief executive of the Ministry of Justice after consulting the Tribunal.
+
 - **(4)** The Tribunal may—
 
   - **(a)** require a copy of anything that is produced to be provided to any person appearing at the hearing; and
@@ -27,3 +29,4 @@
 ## History
 
 - Schedule 4 clause 6: replaced, on 14 November 2018, by section 135(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 4 clause 6(3A): inserted, on 29 October 2019, by section 135(4) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

@@ -36,6 +36,8 @@
 
 - **(5)** Subject to this Act, any rules made under this Act, and any practice notes issued under section 215A, the Legal Complaints Review Officer may regulate his or her procedure in such manner as he or she thinks fit.
 
+- **(6)** Forms for use by the Legal Complaints Review Officer may be approved by the chief executive of the Ministry of Justice after consulting the Legal Complaints Review Officer.
+
 ## History
 
 - Section 206(2): replaced, on 14 November 2018, by section 121(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
@@ -45,3 +47,4 @@
 - Section 206(3B): inserted, on 14 November 2018, by section 121(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 206(4): amended, on 14 November 2018, by section 121(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 206(5): amended, on 14 November 2018, by section 121(4) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 206(6): inserted, on 29 October 2019, by section 121(5) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
