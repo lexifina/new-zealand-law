@@ -198,6 +198,7 @@
 - [Section 114: Enforcement of order](sections/0114-enforcement-of-order.md)
 - [Section 115: Suspension of licence pending outcome of hearing](sections/0115-suspension-of-licence-pending-outcome-of-hearing.md)
 - [Section 115A: Practice notes](sections/0115a-practice-notes.md)
+- [Section 115B: Online publication of information about procedures, time frames, and progress of decisions](sections/0115b-online-publication-of-information-about-procedures-time-frames-and-pro.md)
 
 *Appeals against decisions of Tribunal*
 

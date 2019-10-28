@@ -22,6 +22,8 @@
 
   - **(h)** order the licensee, or the agent for whom the person complained about works, to make his or her or its business (including any records, accounts, and assets) available for inspection or take advice in relation to management from persons specified in the order:
 
+  - **(ha)** if the Committee is satisfied that the unsatisfactory conduct involves more than a minor or technical breach of this Act or of any regulations or rules made under this Act, make an order referring the matter to the Disciplinary Tribunal for the Tribunal to consider whether to make a compensation order under section 110(5):
+
   - **(i)** order the licensee to pay the complainant any costs or expenses incurred in respect of the inquiry, investigation, or hearing by the Committee.
 
 - **(2)** An order under this section may be made on and subject to any terms and conditions that the Committee thinks fit.
@@ -30,3 +32,4 @@
 
 - Section 93(1)﻿(h): amended, on 24 October 2019, by section 119 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 93(1)﻿(h): amended, on 14 November 2018, by section 233(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 93(1)﻿(ha): inserted, on 29 October 2019, by section 233(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
