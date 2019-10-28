@@ -2,11 +2,13 @@
 
 - **(1)** The Governor-General may, from time to time, by warrant under the Governor-General's hand, appoint qualified persons to be Referees for the purposes of this Act.
 
-- **(2)** A person is qualified to be appointed or reappointed as a Referee only if—
+- **(2)** A person is qualified to be appointed as a Referee only if that person—
 
-  - **(a)** that person is capable, by reason of that person's personal attributes, knowledge, and experience, of performing the functions of a Referee; and
+  - **(a)** holds a relevant qualification (for example, a qualification in law, mediation, or arbitration) or has had relevant training; and
 
-  - **(b)** that person has been recommended for appointment or reappointment, as the case may require, in accordance with section 8.
+  - **(b)** has the personal attributes, knowledge, and experience so as to be capable of performing the functions of a Referee; and
+
+  - **(c)** has been recommended for appointment under section 8.
 
 - **(3)** Subject to subsection (4), every person appointed as a Referee shall hold office for a term not exceeding 5 years and, subject to subsection (2), may, from time to time, be reappointed.
 
@@ -36,6 +38,7 @@
 
 ## History
 
+- Section 7(2): replaced, on 29 October 2019, by section 33(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 7(3): amended, on 5 December 2013, by section 4 of the Disputes Tribunals Amendment Act 2013 (2013 No 113).
 - Section 7(4): amended, on 3 July 1998, by section 4 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
 - Section 7(6)﻿(b): amended, on 14 November 2018, by section 33(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

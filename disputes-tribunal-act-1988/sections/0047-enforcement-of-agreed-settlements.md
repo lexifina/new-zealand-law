@@ -8,7 +8,7 @@
 
   - **(b)** a party who would benefit by the enforcement of that term considers that the term has not been complied with by the other party,—
 
-  the party who would benefit by the enforcement of the term may lodge in the Tribunal a request in the prescribed form for that term to be enforced.
+  the party who would benefit by the enforcement of the term may lodge in the Tribunal a request in a form approved by the chief executive after consultation with the Principal Disputes Referee for that term to be enforced.
 
 - **(3)** Subsequent proceedings shall be taken on a request for enforcement under subsection (2) as if such request were a claim lodged under section 24; and upon the hearing of the matter the Tribunal may—
 
@@ -19,4 +19,5 @@
 ## History
 
 - Section 47(1): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 47(2): amended, on 29 October 2019, by section 54 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 47(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

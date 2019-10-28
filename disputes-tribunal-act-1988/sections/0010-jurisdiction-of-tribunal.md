@@ -1,6 +1,6 @@
 # Section 10: Jurisdiction of Tribunal
 
-- **(1)** Subject to this section and to sections 11 and 12, the Tribunal shall have jurisdiction in respect of—
+- **(1)** Subject to this section and to section 11, the Tribunal shall have jurisdiction in respect of—
 
   - **(a)** a claim founded on contract or quasi-contract; and
 
@@ -18,11 +18,11 @@
 
   - **(a)** the occasion for the exercise of the power arises in the course of proceedings properly before the Tribunal; and
 
-  - **(b)** subject to section 13, the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000.
+  - **(b)** the total amount sought in the proceedings does not exceed $30,000.
 
 - **(2)** The Tribunal shall have such other jurisdiction as is conferred upon it by any of the enactments specified in Part 2 of Schedule 1.
 
-- **(3)** Subject to section 13, for the purposes of subsection (1), a claim is within the jurisdiction of the Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000, including,—
+- **(3)** For the purposes of subsection (1), a claim is within the jurisdiction of the Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $30,000, including,—
 
   - **(a)** where a claim is made for the recovery of property, the value of that property; and
 
@@ -35,12 +35,14 @@
 ## History
 
 - Section 10 heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 10(1): amended, on 29 October 2019, by section 35(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 10(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(1A): inserted, on 19 December 2002, by section 3(1) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
 - Section 10(1A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 10(1A)﻿(b): amended, on 1 August 2009, by section 4 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 10(1A)﻿(b): replaced, on 29 October 2019, by section 35(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 10(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(2): amended, on 19 December 2002, by section 3(2) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 10(3): amended, on 29 October 2019, by section 35(3)﻿(a) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 10(3): amended, on 29 October 2019, by section 35(3)﻿(b) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 10(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 10(3): amended, on 1 August 2009, by section 4 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 10(5): substituted, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).

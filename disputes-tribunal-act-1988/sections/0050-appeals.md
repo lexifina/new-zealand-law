@@ -14,7 +14,7 @@
 
   - **(b)** as a result of that failure, the result of the proceedings is unfair to the appellant.
 
-- **(3)** An appeal shall be brought by a party by the filing of a notice of appeal, in the prescribed form, in the District Court within 28 days of the making or giving of the order or approval or variation appealed against, or within such further time as a District Court Judge may, on application, allow.
+- **(3)** An appeal shall be brought by a party by the filing of a notice of appeal, in a form approved by the chief executive after consultation with the Principal Disputes Referee, in the District Court within 20 working days of the making or giving of the order or approval or variation appealed against, or within such further time as a District Court Judge may, on application, allow.
 
 - **(4)** As soon as practicable after such notice of appeal has been filed, a Registrar shall lodge a copy of the notice in the Tribunal's records relating to the proceedings.
 
@@ -27,7 +27,7 @@
 ## History
 
 - Section 50(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 50(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 50(3): amended, on 29 October 2019, by section 57 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 50(4): amended, on 14 November 2018, by section 63 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 50(5): amended, on 14 November 2018, by section 63 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 50(6): amended, on 14 November 2018, by section 63 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

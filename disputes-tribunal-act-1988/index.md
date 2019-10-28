@@ -7,6 +7,7 @@
 - [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
 - [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
 ### Part 1: Establishment of Tribunal
@@ -21,6 +22,7 @@
 - [Section 6A: Appointment of Principal Disputes Referee](sections/0006a-appointment-of-principal-disputes-referee.md)
 - [Section 6B: Acting Principal Disputes Referee](sections/0006b-acting-principal-disputes-referee.md)
 - [Section 6C: Functions and powers of Principal Disputes Referee](sections/0006c-functions-and-powers-of-principal-disputes-referee.md)
+- [Section 6D: Delegation by Principal Disputes Referee](sections/0006d-delegation-by-principal-disputes-referee.md)
 - [Section 7: Appointment of Referees](sections/0007-appointment-of-referees.md)
 - [Section 8: Selection of candidates for appointment or reappointment as Referees](sections/0008-selection-of-candidates-for-appointment-or-reappointment-as-referees.md)
 - [Section 8A: Salary and allowances of Principal Disputes Referee](sections/0008a-salary-and-allowances-of-principal-disputes-referee.md)
@@ -32,8 +34,8 @@
 
 - [Section 10: Jurisdiction of Tribunal](sections/0010-jurisdiction-of-tribunal.md)
 - [Section 11: Further limitations on jurisdiction](sections/0011-further-limitations-on-jurisdiction.md)
-- [Section 12: Recovery of consequential loss](sections/0012-recovery-of-consequential-loss.md)
-- [Section 13: Extension of jurisdiction by agreement between the parties](sections/0013-extension-of-jurisdiction-by-agreement-between-the-parties.md)
+- [Section 12: Recovery of consequential loss](sections/0012-recovery-of-consequential-loss.md) *(repealed)*
+- [Section 13: Extension of jurisdiction by agreement between the parties](sections/0013-extension-of-jurisdiction-by-agreement-between-the-parties.md) *(repealed)*
 - [Section 14: Abandonment to bring claim within jurisdiction](sections/0014-abandonment-to-bring-claim-within-jurisdiction.md)
 - [Section 15: Cause of action not to be divided](sections/0015-cause-of-action-not-to-be-divided.md)
 - [Section 16: Contracting out prohibited](sections/0016-contracting-out-prohibited.md)
@@ -90,7 +92,7 @@
 - [Section 45: Enforcement of orders except work orders](sections/0045-enforcement-of-orders-except-work-orders.md)
 - [Section 46: Enforcement of work orders](sections/0046-enforcement-of-work-orders.md)
 - [Section 47: Enforcement of agreed settlements](sections/0047-enforcement-of-agreed-settlements.md)
-- [Section 48: No filing fee payable](sections/0048-no-filing-fee-payable.md)
+- [Section 48: No filing fee payable](sections/0048-no-filing-fee-payable.md) *(repealed)*
 
 ### Part 4: Rehearings and appeals
 
@@ -177,5 +179,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Powers and jurisdiction of Disputes Tribunal](schedules/0001-powers-and-jurisdiction-of-disputes-tribunal.md)
 - [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)

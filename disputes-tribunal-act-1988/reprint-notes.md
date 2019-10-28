@@ -42,8 +42,6 @@ Disputes Tribunals Amendment Act 2011
 
 Limitation Act 2010 (2010 No 110): section 58
 
-Disputes Tribunals Amendment Act 2009
-
 Arbitration Amendment Act 2007 (2007 No 94): section 11
 
 Credit Contracts and Consumer Finance Act 2003 (2003 No 52): section 139
@@ -69,5 +67,3 @@ Disputes Tribunals Amendment Act 1998
 Disputes Tribunals Amendment Act 1995 (1995 No 8)
 
 Copyright Act 1994 (1994 No 143): section 236(1)
-
-Public Finance Act 1989 (1989 No 44): section 65R(3)

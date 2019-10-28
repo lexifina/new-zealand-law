@@ -1,6 +1,8 @@
 # Section 49: Rehearings
 
-- **(1)** Subject to subsection (2), the Tribunal may, upon the application of a party to any proceedings, order the rehearing of a claim, to be had upon such terms as it thinks fit.
+- **(1)** The Tribunal may order the rehearing of a claim following an application by a party, and may grant the application on any terms it thinks fit.
+
+- **(1A)** In any case, the Tribunal may order only 1 rehearing unless the Tribunal considers that the interests of justice require more than 1 rehearing.
 
 - **(2)** A rehearing may be ordered under subsection (1) only—
 
@@ -22,9 +24,14 @@
 
 - **(6)** This Act shall apply to a rehearing in all respects as it applies to an original hearing.
 
+- **(7)** On receipt of an application for a rehearing, the Tribunal may stay the implementation of the order, approval, or variation until the application is decided.
+
 ## History
 
-- Section 49(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 49(1): replaced, on 29 October 2019, by section 56(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 49(1A): inserted, on 29 October 2019, by section 56(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 49(2)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 49(3): amended, on 24 October 2019, by section 45 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 49(4)﻿(a): amended, on 14 November 2018, by section 63 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 49(7): inserted, on 29 October 2019, by section 56(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 49 compare note: amended, on 29 October 2019, by section 56(3) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

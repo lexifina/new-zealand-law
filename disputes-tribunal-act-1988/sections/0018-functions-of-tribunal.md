@@ -6,7 +6,7 @@
 
 - **(3)** Where the parties reach an agreed settlement, the Tribunal may approve the settlement, and the settlement shall then take effect as if it were an order of the Tribunal made under subsection (8), and shall be enforceable in accordance with section 47.
 
-- **(4)** In approving an agreed settlement pursuant to subsection (3), the Tribunal shall not be bound by the monetary restrictions provided for by subsections (4) to (7) of section 19.
+- **(4)** In approving an agreed settlement pursuant to subsection (3), the Tribunal is not bound by the monetary restrictions in section 19(4) to (6).
 
 - **(4A)** An agreed settlement approved by the Tribunal under subsection (3) may include the terms of any agreement between the parties for payment of any amount specified in the agreed settlement to be enforced by way of an attachment order made under the District Court Act 2016.
 
@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 18(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 18(4): amended, on 29 October 2019, by section 39 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 18(4A): inserted, on 14 April 2014, by section 4 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
 - Section 18(4A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 18(4B): inserted, on 14 April 2014, by section 4 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
