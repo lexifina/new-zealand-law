@@ -4,6 +4,8 @@
 
   - **(a)** a person specified in subsection (2) has breached a condition of the licence imposed under section 33(7):
 
+  - **(aa)** the Licensing Authority determines that a person specified in subsection (2) is no longer suitable to carry on the class of business to which the licence relates because of the person’s character, circumstances, or background:
+
   - **(b)** a person specified in subsection (2) has been convicted of an offence under any of the provisions specified in Schedule 1:
 
   - **(c)** a person specified in subsection (2) in the course of carrying on the business to which the licence relates uses any dog and, in respect of that dog, is convicted of an offence against any of the provisions of the Dog Control Act 1996:
@@ -35,3 +37,4 @@
 ## History
 
 - Section 80(1): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 80(1)﻿(aa): inserted, on 29 October 2019, by section 206 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

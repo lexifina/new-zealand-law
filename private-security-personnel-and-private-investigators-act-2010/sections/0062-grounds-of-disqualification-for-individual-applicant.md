@@ -32,6 +32,8 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
   - **(viii)** offence under this Act of working while not holding a licence or relevant certificate of approval or employing or engaging a person without a relevant certificate of approval, or an offence under section 16, 34, or 52 of the Private Investigators and Security Guards Act 1974; or
 
+- **(fa)** is adjudged bankrupt, makes any assignment for the benefit of his or her creditors, or makes any composition with his or her creditors; or
+
 - **(g)** holds a licence or certificate of approval that has been suspended; or
 
 - **(h)** has, within the preceding 7 years, had a licence or certificate of approval cancelled under this Act or the Private Investigators and Security Guards Act 1974; or
@@ -44,3 +46,4 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 - Section 62(f)﻿(iii): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 62(f)﻿(iiia): inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 62(fa): inserted, on 29 October 2019, by section 197 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

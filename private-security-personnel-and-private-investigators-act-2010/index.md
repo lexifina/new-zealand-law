@@ -214,6 +214,8 @@
 - [Section 95: Administrative and secretarial services](sections/0095-administrative-and-secretarial-services.md)
 - [Section 96: Delegations](sections/0096-delegations.md)
 - [Section 96A: Practice notes](sections/0096a-practice-notes.md)
+- [Section 96B: Online publication of information about procedures, time frames, and progress of decisions](sections/0096b-online-publication-of-information-about-procedures-time-frames-and-pro.md)
+- [Section 96C: Online publication of final written decisions](sections/0096c-online-publication-of-final-written-decisions.md)
 
 *Registers*
 

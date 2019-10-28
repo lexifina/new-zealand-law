@@ -22,6 +22,24 @@
 
     - **(vii)** reprimand the certificate holder.
 
+- **(1A)** If unsatisfactory conduct is proved, a Licensing Authority—
+
+  - **(a)** must not take action under subsection (1) in relation to that conduct; but
+
+  - **(b)** may take action under subsection (1B).
+
+- **(1B)** If, after a hearing in accordance with section 77, a Licensing Authority is satisfied that unsatisfactory conduct has been proved on the complaint or under section 77(1)﻿(b), as the case may be, the Authority may do all or any of the following things that may be appropriate:
+
+  - **(a)** order that the certificate holder undergo training:
+
+  - **(b)** order that the certificate holder work under supervision for a period that the Authority specifies in the order:
+
+  - **(c)** order that the certificate holder work subject to conditions and for a period that the Authority specifies in the order:
+
+  - **(d)** reprimand the certificate holder:
+
+  - **(e)** order that the certificate holder apologise to the complainant.
+
 - **(2)** If, after a hearing, a Licensing Authority is not satisfied that the grounds for disciplinary action have been proved, the Authority must dismiss the matter.
 
 - **(3)** A cancellation must be in writing, with reasons, and state the date on which the cancellation takes effect.
@@ -49,6 +67,8 @@
 ## History
 
 - Section 81(1): amended, on 14 November 2018, by section 207(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 81(1A): inserted, on 29 October 2019, by section 207(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 81(1B): inserted, on 29 October 2019, by section 207(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 81(2): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 81(5): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 81(6): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

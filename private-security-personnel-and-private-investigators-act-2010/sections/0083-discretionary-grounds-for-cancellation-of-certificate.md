@@ -4,6 +4,8 @@ This section applies (and, under section 81, an Authority may cancel the certifi
 
 - **(a)** the certificate holder has breached a condition of the certificate of approval imposed under section 53(7):
 
+- **(ab)** the Licensing Authority determines that the certificate holder is no longer suitable to carry on the class of business to which the certificate relates because of the person’s character, circumstances, or background:
+
 - **(b)** the certificate holder has been convicted of an offence under any of the provisions specified in Schedule 1:
 
 - **(c)** the certificate holder, in the course of carrying on the business to which the certificate relates, uses any dog and, in respect of that dog, is convicted of an offence against any of the provisions of the Dog Control Act 1996:
@@ -26,3 +28,4 @@ This section applies (and, under section 81, an Authority may cancel the certifi
 
 - Section 83: amended, on 14 November 2018, by section 209(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 83: amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 83(ab): inserted, on 29 October 2019, by section 209(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).

@@ -24,6 +24,24 @@
 
     - **(viii)** if the Licensing Authority is satisfied in the case of a licensee that is a company that the grounds for disciplinary action relate to any conduct or omission by a particular officer of the company, make an order directing the licensee to terminate the employment of that officer within the time the Licensing Authority specifies in the order.
 
+- **(1A)** If unsatisfactory conduct is proved, a Licensing Authority—
+
+  - **(a)** must not take action under subsection (1) in relation to that conduct; but
+
+  - **(b)** may take action under subsection (1B).
+
+- **(1B)** If, after a hearing in accordance with section 77, a Licensing Authority is satisfied that unsatisfactory conduct has been proved on the complaint or under section 77(1)﻿(b), as the case may be, the Authority may do all or any of the following things that may be appropriate:
+
+  - **(a)** order that the licensee undergo training:
+
+  - **(b)** order that the licensee work under supervision for a period that the Authority specifies in the order:
+
+  - **(c)** order that the licensee work subject to conditions and for a period that the Authority specifies in the order:
+
+  - **(d)** reprimand the licensee:
+
+  - **(e)** order that the licensee apologise to the complainant.
+
 - **(2)** If, after the hearing, a Licensing Authority is not satisfied that the grounds for disciplinary action have been proved, the Authority must dismiss the matter.
 
 - **(3)** A cancellation must be in writing, with reasons, and state the date on which the cancellation takes effect.
@@ -51,6 +69,8 @@
 ## History
 
 - Section 78(1): amended, on 14 November 2018, by section 204(1) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 78(1A): inserted, on 29 October 2019, by section 204(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 78(1B): inserted, on 29 October 2019, by section 204(2) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 78(2): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 78(5): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 78(6): amended, on 14 November 2018, by section 228 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
