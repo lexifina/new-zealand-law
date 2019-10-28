@@ -1,6 +1,6 @@
-# Section 100P: Sale or disposal of property seized
+# Section 100P: Sale or disposal of property
 
-- **(1)** If any fine in respect of which property has been seized under a warrant to seize property remains unpaid, a District Court Judge or the Registrar may, after the expiry of the relevant period specified in subsection (2), order—
+- **(1)** If any fine in respect of which property has been seized under a warrant to seize property or may be sold under a sale order remains unpaid, a District Court Judge or the Registrar may, after the expiry of the relevant period specified in subsection (2), order—
 
   - **(a)** that the property be sold at public auction or in any other manner that the Judge or Registrar directs; or
 
@@ -8,7 +8,7 @@
 
   - **(c)** in the case of money, that the Registrar apply the money in accordance with section 100R.
 
-- **(2)** The relevant period referred to in subsection (1) is 7 days after the day on which the property was seized or, if the property is a motor vehicle that was seized while impounded under section 96 or 96A of the Land Transport Act 1998, the later of—
+- **(2)** The relevant period referred to in subsection (1) is 7 days after the day on which the property was seized or a sale order was issued or, if the property is a motor vehicle that was seized while impounded under section 96 or 96A of the Land Transport Act 1998, the later of—
 
   - **(a)** the day after the close of the 28-day period for which the motor vehicle would otherwise be required to be impounded under that Act; or
 
@@ -34,6 +34,8 @@
 
   - **(b)** any longer period specified by the Registrar in writing.
 
+- **(7A)** If real property is sold under this section, a District Court Judge or Community Magistrate must issue an order vesting the property in the person who bought it.
+
 - **(8)** The sale of property by the Registrar is deferred by a pending claim in respect of the property only if the costs of storage have been paid under section 100Q or a deposit has been paid, or security has been provided, under section 100F.
 
 - **(9)** However, the property may be sold and the proceeds of the sale must be held until the pending claim is determined if—
@@ -42,8 +44,17 @@
 
   - **(b)** a deposit has not been paid, or security has not been provided, under section 100F.
 
-- **(10)** The purchaser or assignee of property sold or disposed of under this section obtains, by virtue of this section, good title to the property free of all ownership interests and other proprietary interests held in the property before that sale or disposition.
+- **(10)** The purchaser or assignee of property sold, or disposed of, under this section obtains as a consequence of this section,—
+
+  - **(a)** in the case of personal property, good title to the property free of all ownership and other proprietary interests held in the property before that sale or disposition:
+
+  - **(b)** in the case of real property, on registration, the estate or interests of the previous registered owner, freed of any registered mortgage, or charge.
 
 ## History
 
 - Section 100P: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100P heading: amended, on 29 October 2019, by section 81(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(1): amended, on 29 October 2019, by section 81(2) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(2): amended, on 29 October 2019, by section 81(3) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(7A): inserted, on 29 October 2019, by section 81(4) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(10): replaced, on 29 October 2019, by section 81(5) of the Courts Matters Act 2018 (2018 No 50).

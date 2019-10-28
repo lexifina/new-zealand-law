@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** the property seized is subject to a lease; and
+  - **(a)** the property seized (whether real property or personal property) is subject to a lease; and
 
   - **(b)** the lessor is not the defendant; and
 
@@ -21,5 +21,6 @@
 ## History
 
 - Section 100H: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100H(1)﻿(a): amended, on 29 October 2019, by section 75(1) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100H(1)﻿(c): replaced, on 14 November 2018, by section 75(2) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100H(5): amended, on 14 November 2018, by section 75(3) of the Courts Matters Act 2018 (2018 No 50).

@@ -1,6 +1,6 @@
 # Section 100E: Release of property if fine and other costs paid or if certain appeals successful
 
-- **(1)** Any property that has been seized and is retained by the Registrar may be returned to the person from whom it was seized or to the person apparently lawfully entitled to it if the following are paid:
+- **(1)** Any property (whether real property or personal property) that has been seized and is retained by the Registrar may be returned to the person from whom it was seized or to the person apparently lawfully entitled to it if the following are paid:
 
   - **(a)** the fine:
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 100E: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100E(1): amended, on 29 October 2019, by section 73 of the Courts Matters Act 2018 (2018 No 50).

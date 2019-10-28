@@ -2,7 +2,9 @@
 
 - **(1)** After considering the report of the Registrar prepared under section 88(2)﻿(b) or 88AD(2)﻿(c) and the defendant's financial position (whether determined from a declaration of financial capacity prepared by the defendant or from other sources), a District Court Judge or Community Magistrate may—
 
-  - **(a)** refer the matter to the Registrar with a direction that 1 or more of the enforcement actions referred to in section 87(2), as specified in the direction, be invoked; or
+  - **(a)** refer the matter to the Registrar with a direction that 1 or more of the enforcement actions referred to in section 87(2) or (2A), as specified in the direction, be invoked; or
+
+  - **(ab)** if the total amount of any fine or fines owed by the defendant is $50,000 or more and the District Court Judge or Community Magistrate is satisfied that a sale order will not cause undue hardship to the defendant or the dependants of the defendant, make a sale order in a form approved under section 209A authorising the District Court Judge, Community Magistrate, or Registrar, as the case requires, to sell some or all of the defendant’s property (including land under the Land Transfer Act 1952), and the proceeds of sale must be dealt with under section 100RA; or
 
   - **(b)** subject to section 106E, direct that a warrant of commitment in the prescribed form be issued; or
 
@@ -45,5 +47,7 @@
 - Section 88AE: inserted, on 13 February 2012, by section 25 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 88AE heading: amended, on 26 March 2015, by section 7(1) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 88AE(1): amended, on 26 March 2015, by section 7(2) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 88AE(1)﻿(a): amended, on 29 October 2019, by section 68(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 88AE(1)﻿(ab): inserted, on 29 October 2019, by section 68(2) of the Courts Matters Act 2018 (2018 No 50).
 - Section 88AE(3): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 88AE(4)﻿(a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

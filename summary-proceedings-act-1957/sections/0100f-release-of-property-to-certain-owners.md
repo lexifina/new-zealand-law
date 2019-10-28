@@ -1,6 +1,6 @@
 # Section 100F: Release of property to certain owners
 
-- **(1)** If satisfied that the defendant does not own the seized property, the Registrar or a District Court Judge must release the property to a person who satisfies the Registrar or the Judge that—
+- **(1)** If satisfied that the defendant does not own the seized property (whether real property or personal property), the Registrar or a District Court Judge must release the property to a person who satisfies the Registrar or the Judge that—
 
   - **(a)** the person is the owner of the property; and
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 100F: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100F(1): amended, on 29 October 2019, by section 74 of the Courts Matters Act 2018 (2018 No 50).

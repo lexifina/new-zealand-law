@@ -1,6 +1,6 @@
 # Section 100L: Sale of secured property by secured party or by court
 
-- **(1)** When the applicability of a default balance has been ascertained under section 100K, a District Court Judge or the Registrar may, if the property has not yet been sold,—
+- **(1)** When the applicability of a default balance has been ascertained under section 100K, a District Court Judge or the Registrar may, if the property (whether real property or personal property) has not yet been sold,—
 
   - **(a)** release the property to a secured party, at the request of the secured party, and direct the secured party to sell the property and account for the proceeds of sale in accordance with section 100N; or
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 100L: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100L(1): amended, on 29 October 2019, by section 78 of the Courts Matters Act 2018 (2018 No 50).

@@ -1,6 +1,6 @@
-# Section 100R: Application of proceeds of sale
+# Section 100R: Application of proceeds of sale of personal property
 
-- **(1)** When property is sold under section 100P, the proceeds of the sale must be applied in the following manner and order of priority:
+- **(1)** When personal property is sold under section 100P, the proceeds of the sale must be applied in the following manner and order of priority:
 
   - **(a)** if the property is a motor vehicle that has been impounded under section 96 or 96A of the Land Transport Act 1998, in payment of any impoundment costs:
 
@@ -33,3 +33,5 @@
 ## History
 
 - Section 100R: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100R heading: amended, on 29 October 2019, by section 82(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100R(1): amended, on 29 October 2019, by section 82(2) of the Courts Matters Act 2018 (2018 No 50).

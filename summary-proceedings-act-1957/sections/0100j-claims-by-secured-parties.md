@@ -1,6 +1,6 @@
 # Section 100J: Claims by secured parties
 
-- **(1)** The Registrar or a District Court Judge must, on application or on his or her own initiative, recognise a security agreement in respect of seized property if satisfied that a person has rights over that property as a secured party.
+- **(1)** The Registrar, a Community Magistrate, or a District Court Judge must, on application or on his or her own initiative, recognise a security agreement in respect of property to be sold (whether real property or personal property) if satisfied that a person has rights over that property as a secured party.
 
 - **(2)** The rights of a secured party may not be recognised under subsection (1) if the secured party is—
 
@@ -29,3 +29,5 @@
 ## History
 
 - Section 100J: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100J(1): amended, on 29 October 2019, by section 77(1) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100J(1): amended, on 29 October 2019, by section 77(2) of the Courts Matters Act 2018 (2018 No 50).
