@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 3
 

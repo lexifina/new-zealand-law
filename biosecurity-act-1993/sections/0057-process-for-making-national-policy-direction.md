@@ -28,7 +28,7 @@
 
 - **(8)** As soon as practicable after the Governor-General in Council has approved the national policy direction, the Minister must—
 
-  - **(a)** publish a notice in the *Gazette* stating that the Governor-General has approved the direction and the date on which the Governor-General approved it; and
+  - **(a)** publish in the *Gazette* the Order in Council approving the direction; and
 
   - **(b)** publicly notify the direction in whatever form he or she thinks appropriate; and
 
@@ -39,4 +39,5 @@
 ## History
 
 - Section 57: replaced, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 57(8)﻿(a): replaced, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 57(9): replaced, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
