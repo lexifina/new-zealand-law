@@ -9,3 +9,4 @@
 ## History
 
 - Section 2(2): sections 7, 10, and 12 to 24 brought into force, on 8 April 2019, by clause 2 of the Courts Matters Act 2018 (Amendments to Courts Security Act 1999) Commencement Order 2019 (LI 2019/60).
+- Section 2(2): sections 28, 31, 32, 35, 36, 39, 48, 64, 68, 72 to 74, 75(1), 76 to 78, 80 to 83 and Schedule 3 brought into force, on 29 October 2019, by clause 2 of the Courts Matters Act Commencement Order 2019 (LI 2019/225).

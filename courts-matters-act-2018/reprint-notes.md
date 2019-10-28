@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Courts Matters Act Commencement Order 2019
+
 Courts Matters Act 2018 (Amendments to Courts Security Act 1999) Commencement Order 2019
