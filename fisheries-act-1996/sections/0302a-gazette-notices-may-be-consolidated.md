@@ -18,6 +18,8 @@
 
 - **(5)** A revoked notice continues to have effect, as if it had not been revoked, on any matter in a period to which the revoked notice applied.
 
+- **(5A)** A new notice is a disallowable instrument for the purposes of the Legislation Act 2012 (and must be presented to the House of Representatives under section 41 of that Act) only if the revoked notice is a disallowable instrument for the purposes of the Legislation Act 2012 under section 303 of this Act.
+
 - **(6)** In this section, in any particular case,—
 
   **new notice** means—
@@ -35,3 +37,4 @@
 ## History
 
 - Section 302A: inserted, on 31 August 2012, by section 5 of the Fisheries Amendment Act 2012 (2012 No 63).
+- Section 302A(5A): inserted, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

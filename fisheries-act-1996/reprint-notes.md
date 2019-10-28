@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
+
 Overseas Investment Amendment Act 2018 (2018 No 25): section 50
 
 Fisheries (Schedule 8) Order 2018
