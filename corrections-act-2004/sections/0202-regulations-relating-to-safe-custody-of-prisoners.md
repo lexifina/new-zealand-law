@@ -32,7 +32,7 @@ Regulations made under section 200(1)﻿(c) may include (without limitation) pro
 
 - **(f)** regulating the security classification of prisoners:
 
-- **(g)** regulating the conditions of prisoners whose opportunity to associate with other prisoners is restricted or denied under section 58 or section 59 or section 60:
+- **(g)** regulating the conditions of prisoners whose opportunity to associate with other prisoners is restricted or denied:
 
 - **(h)** regulating the transfer of prisoners:
 
@@ -40,7 +40,7 @@ Regulations made under section 200(1)﻿(c) may include (without limitation) pro
 
 - **(j)** regulating the use and reporting of the use of force, authorising and regulating the use and reporting of the use of specified kinds of mechanical restraints in particular circumstances, and authorising and regulating the use of and reporting of the use of specified kinds of non-lethal weapons:
 
-- **(k)** regulating x-ray searches:
+- **(k)** regulating imaging technology searches:
 
 - **(l)** prescribing 1 or more types of procedure to which a prisoner may be required to submit, under section 124, for the purpose of detecting whether or not the prisoner has used drugs, consumed alcohol, or both:
 
@@ -72,4 +72,6 @@ Regulations made under section 200(1)﻿(c) may include (without limitation) pro
 
 - Section 202(c): replaced, on 22 August 2017, by section 18 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 202(ca): inserted, on 22 August 2017, by section 18 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 202(g): amended, on 29 October 2019, by section 34(1) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 202(k): amended, on 29 October 2019, by section 34(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 202(ma): inserted, on 5 March 2013, by section 46 of the Corrections Amendment Act 2013 (2013 No 5).

@@ -12,6 +12,8 @@
 
   - **(b)** if the person is already inside the prison or visiting the prisoner, may be required to leave the prison or the other place where the prisoner is.
 
+- **(4A)** Any person may be refused admission to a prison or part of the prison, refused access to a prisoner, or required to leave the prison or place where the prisoner is (as the case may be) if the person refuses to remove an item of outer clothing (on the grounds that the person has no other clothing, or only underclothing, under that outer clothing) for the purpose of a scanner search or a rub-down search.
+
 - **(5)** A person who is in a prison or visiting a prisoner and who refuses to consent to a rub-down search in accordance with subsection (3) may be required to undergo a rub-down search, and reasonable force may be used for the purposes of carrying out that search.
 
 - **(6)** A person may not be required to undergo a rub-down search under subsection (5) unless,—
@@ -29,3 +31,7 @@
   - **(b)** a security officer:
 
   - **(c)** a person entering a prison in the course of the person's employment.
+
+## History
+
+- Section 99(4A): inserted, on 29 October 2019, by section 26 of the Corrections Amendment Act 2019 (2019 No 57).

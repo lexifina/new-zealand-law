@@ -28,15 +28,11 @@
 
 - **(6)** An authorised person may allow any eligible employee to read a transcript of a prisoner call for the purpose of providing a written translation.
 
-- **(7)** In this section, **intelligence and security agency** means—
-
-  - **(a)** the New Zealand Security Intelligence Service:
-
-  - **(b)** the Government Communications Security Bureau.
+- **(7)**
 
 ## History
 
 - Section 117(1AAA): inserted, on 28 September 2017, by section 252(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 117(2)﻿(c): replaced, on 28 September 2017, by section 252(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 117(2A): inserted, on 28 September 2017, by section 252(3) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 117(7): inserted, on 28 September 2017, by section 252(4) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 117(7): repealed, on 29 October 2019, by section 29 of the Corrections Amendment Act 2019 (2019 No 57).

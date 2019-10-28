@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Corrections Amendment Act 2019
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): section 73

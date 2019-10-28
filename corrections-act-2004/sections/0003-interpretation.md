@@ -2,6 +2,14 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **at-risk assessment** means, in relation to a prisoner, an assessment of the prisoner’s risk of self-harm made under section 49(2) or 61A
+
+  **at-risk cell** means a cell that has been designated as an at-risk cell under section 61H
+
+  **at-risk management plan**, in relation to a prisoner, means the plan established for that prisoner under section 61D
+
+  **at-risk prisoner** means a prisoner who has received an at-risk assessment indicating that the prisoner is at risk of self-harm and the at-risk assessment has not been reversed or revoked
+
   **attendance for judicial purposes**, in relation to any person, includes the attendance of that person, whether as a party or as a witness, before any of the following tribunals:
 
   - **(a)** any court of justice:
@@ -65,6 +73,8 @@
   **courtroom custodial services** means the provision of persons to undertake courtroom custodial duties
 
   **department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
+
+  **Director-General of an intelligence and security agency** has the same meaning as in section 4 of the Intelligence and Security Act 2017
 
   **disciplinary offence** means an offence against discipline under subpart 5 of Part 2
 
@@ -160,9 +170,13 @@
 
   **hearing adjudicator** means a person designated as a hearing adjudicator under section 15
 
+  **imaging technology search** has the meaning given to that term in section 92B
+
   **Independent Police Conduct Authority** includes any employee of the Authority
 
   **inspector of corrections** or **inspector** means a person appointed as an inspector of corrections under section 28
+
+  **intelligence and security agency** has the same meaning as in section 4 of the Intelligence and Security Act 2017
 
   **investigating officer** means an officer (within the meaning of section 2(1) of the Defence Act 1990) or other duly authorised person investigating a complaint under section 49 of that Act
 
@@ -312,6 +326,12 @@
 
   - **(b)** includes any medical, psychological, social, therapeutic, cultural, educational, employment-related, rehabilitative, or reintegrative programme
 
+  **rub-down search** has the meaning given to that term in section 89
+
+  **scanner search** has the meaning given to that term in section 92A
+
+  **scope of practice** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003
+
   **security contract** means a contract entered into with the chief executive under section 166
 
   **security contractor** means a person who is a party to a security contract under which that person is to provide escort services or courtroom custodial services, or both
@@ -320,11 +340,15 @@
 
   **security officer** means any person appointed or engaged under section 17
 
+  **self-care unit** means accommodation of a residential style
+
   **self-harm**, in relation to a prisoner, means harm inflicted by the prisoner on himself or herself
 
   **sentence of imprisonment** has the same meaning as in section 4 of the Sentencing Act 2002
 
   **service prisoner** means a service prisoner as defined in section 2(1) of the Armed Forces Discipline Act 1971
+
+  **shared cell** means a cell shared by a prisoner with 1 or more other prisoners
 
   **specified visitor** means—
 
@@ -375,6 +399,8 @@
   - **(m)** a consular representative; or
 
   - **(n)** an investigating officer
+
+  **strip search** has the meaning given to that term in section 90
 
   **trust account** means a trust account operated under section 46
 
@@ -427,6 +453,10 @@
 ## History
 
 - Section 3(1): amended, on 15 December 2005, by section 3 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 3(1) *at-risk assessment*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) *at-risk cell*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) *at-risk management plan*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) *at-risk prisoner*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *attendance for judicial purposes* paragraph (f): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) *attendance for judicial purposes* paragraph (g): repealed, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *authorised property*: replaced, on 4 June 2013, by section 4(1) of the Corrections Amendment Act 2013 (2013 No 5).
@@ -434,12 +464,15 @@
 - Section 3(1) *biometric information*: inserted, on 22 August 2017, by section 15 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 3(1) *contract prison*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *contractor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) *Director-General of an intelligence and security agency*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 3(1) *escort duty* paragraph (a)﻿(iii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) *family* paragraph (b): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) *health centre manager*: inserted, on 4 June 2013, by section 4(5) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 3(1) *imaging technology search*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) *intelligence and security agency*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *legal adviser* paragraph (a): replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) *legal adviser* paragraph (b): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *monitor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
@@ -456,8 +489,14 @@
 - Section 3(1) *person under control or supervision* paragraph (d): repealed, on 17 December 2016, by section 28(2) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 3(1) *Police Complaints Authority*: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *prison management contract*: inserted, on 8 December 2009, by section 4 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) *rub-down search*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) *scanner search*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) *scope of practice*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) *self-care unit*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) *shared cell*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (a)﻿(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (b)﻿(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *strip search*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *unauthorised item* paragraph (ba): inserted, on 5 March 2013, by section 4(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (bb): inserted, on 5 March 2013, by section 4(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (c): replaced, on 3 April 2009, by section 4(6) of the Corrections Amendment Act 2009 (2009 No 3).

@@ -43,6 +43,7 @@
 - [Section 18: Powers and functions of security officers](sections/0018-powers-and-functions-of-security-officers.md)
 - [Section 19: Visiting Justices](sections/0019-visiting-justices.md)
 - [Section 19A: Health centre managers](sections/0019a-health-centre-managers.md)
+- [Section 19B: Delegation of powers and functions of health centre managers](sections/0019b-delegation-of-powers-and-functions-of-health-centre-managers.md)
 - [Section 20: Medical officers](sections/0020-medical-officers.md)
 - [Section 21: Protection of officers in discharge of functions](sections/0021-protection-of-officers-in-discharge-of-functions.md)
 - [Section 22: Protection of members of Armed Forces](sections/0022-protection-of-members-of-armed-forces.md)
@@ -182,12 +183,15 @@
 - [Section 80: Needs relating to particular cultures](sections/0080-needs-relating-to-particular-cultures.md)
 - [Section 81: Working conditions](sections/0081-working-conditions.md)
 - [Section 81A: Request and approval for placement of child with mother](sections/0081a-request-and-approval-for-placement-of-child-with-mother.md)
+- [Section 81AB: Reconsideration of decision relating to child’s placement](sections/0081ab-reconsideration-of-decision-relating-to-childs-placement.md)
 - [Section 81B: Parenting agreements](sections/0081b-parenting-agreements.md)
 - [Section 81C: Accommodation and feeding of children placed with their mothers](sections/0081c-accommodation-and-feeding-of-children-placed-with-their-mothers.md)
 
 *Living conditions*
 
 - [Section 82: Accommodation generally](sections/0082-accommodation-generally.md)
+- [Section 82A: Types of permitted accommodation](sections/0082a-types-of-permitted-accommodation.md)
+- [Section 82B: No legitimate expectation as to conditions, etc](sections/0082b-no-legitimate-expectation-as-to-conditions-etc.md)
 
 #### Subpart 4: Coercive powers
 
@@ -205,8 +209,12 @@
 
 - [Section 89: Definition of rub-down search](sections/0089-definition-of-rub-down-search.md)
 - [Section 90: Definition of strip search](sections/0090-definition-of-strip-search.md)
-- [Section 91: Definition of scanner search](sections/0091-definition-of-scanner-search.md)
-- [Section 92: Definition of x-ray search](sections/0092-definition-of-x-ray-search.md)
+- [Section 91: Definition of scanner search for purposes of Public Safety (Public Protection Orders) Act 2014](sections/0091-definition-of-scanner-search-for-purposes-of-public-safety-public-prot.md)
+- [Section 92: Definition of x-ray search for purposes of Public Safety (Public Protection Orders) Act 2014](sections/0092-definition-of-x-ray-search-for-purposes-of-public-safety-public-protec.md)
+- [Section 92A: Meaning of scanner search for purposes of this Act](sections/0092a-meaning-of-scanner-search-for-purposes-of-this-act.md)
+- [Section 92B: Meaning of imaging technology search](sections/0092b-meaning-of-imaging-technology-search.md)
+- [Section 92C: Particular matters relating to imaging technology searches](sections/0092c-particular-matters-relating-to-imaging-technology-searches.md)
+- [Section 92D: Particular restrictions when imaging technology search used as alternative to strip search](sections/0092d-particular-restrictions-when-imaging-technology-search-used-as-alterna.md)
 - [Section 93: Restrictions on internal examinations](sections/0093-restrictions-on-internal-examinations.md)
 - [Section 94: Restrictions on searches](sections/0094-restrictions-on-searches.md)
 - [Section 95: Authority to detain for purposes of search](sections/0095-authority-to-detain-for-purposes-of-search.md)
@@ -283,7 +291,7 @@
 - [Section 143: Restricted communications with, or deliveries to, prisoner outside prison](sections/0143-restricted-communications-with-or-deliveries-to-prisoner-outside-priso.md)
 - [Section 144: Pretending to be security officer or employee of department](sections/0144-pretending-to-be-security-officer-or-employee-of-department.md)
 - [Section 145: Failure to comply with direction or requirement under section 101(2)](sections/0145-failure-to-comply-with-direction-or-requirement-under-section-101-2.md)
-- [Section 146: Contravention of section 110A or 118](sections/0146-contravention-of-section-110a-or-118.md)
+- [Section 146: Offences in relation to mail, information, and images](sections/0146-offences-in-relation-to-mail-information-and-images.md)
 - [Section 147: Injuring, interfering with, or obstructing dog used for searching](sections/0147-injuring-interfering-with-or-obstructing-dog-used-for-searching.md)
 - [Section 148: Offences in relation to requisitioning](sections/0148-offences-in-relation-to-requisitioning.md)
 - [Section 149: Power of arrest](sections/0149-power-of-arrest.md)

@@ -10,6 +10,8 @@
 
 - **(3)** Each plan must be prepared, and revised at regular intervals, in accordance with any prescribed requirements and any relevant instructions issued under section 196.
 
+- **(3A)** A plan may comprise more than 1 document, and those documents may be kept in different physical or electronic locations.
+
 - **(4)** Each plan must—
 
   - **(a)** be based on an assessment of the needs, capacities, and disposition of the prisoner; and
@@ -23,3 +25,7 @@
   - **(e)** include any prescribed matter or other matter required to be included in the plan by instructions issued under section 196; and
 
   - **(f)** be consistent with the resources available to the chief executive to manage the prisoner.
+
+## History
+
+- Section 51(3A): inserted, on 29 October 2019, by section 9 of the Corrections Amendment Act 2019 (2019 No 57).

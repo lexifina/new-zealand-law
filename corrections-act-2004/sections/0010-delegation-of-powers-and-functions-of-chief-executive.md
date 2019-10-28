@@ -18,6 +18,8 @@ Despite anything in sections 41 and 42 of the State Sector Act 1988 or in any ot
 
 - **(g)** the power to grant approvals under sections 66(5)﻿(a) and 66A(2) (which relate to the types and conditions of work in which prisoners will be employed); or
 
+- **(gaa)** the power under section 81AB to reconsider a decision refusing approval for a placement, or ending the placement, of a child; or
+
 - **(ga)** the power to approve an employee for the purposes of any regulations made under this Act; or
 
 - **(h)** the power to appoint security monitors under section 172; or
@@ -32,5 +34,6 @@ Despite anything in sections 41 and 42 of the State Sector Act 1988 or in any ot
 
 - Section 10(ea): inserted, on 4 June 2013, by section 5(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 10(g): replaced, on 4 June 2013, by section 5(2) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 10(gaa): inserted, on 29 October 2019, by section 5 of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 10(ga): inserted, on 4 June 2013, by section 5(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 10(j): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

@@ -36,9 +36,17 @@
 
   - **(b)** the mother’s responsibilities under the parenting agreement are not being met.
 
-- **(6)** In this section and sections 81B and 81C, unless the context otherwise requires, **child’s placement** or **placement** means the placement of a child with his or her mother in prison in accordance with this section.
+- **(5A)** If the chief executive refuses approval for a child’s placement under subsection (1), or ends a placement under subsection (5), the chief executive must—
+
+  - **(a)** provide reasons for the decision; and
+
+  - **(b)** notify the prisoner in writing of the decision and the process for reconsideration of the decision.
+
+- **(6)** In this section and sections 81AB to 81C, unless the context otherwise requires, **child’s placement** or **placement** means the placement of a child with his or her mother in prison in accordance with this section.
 
 ## History
 
 - Section 81A: inserted, on 19 September 2011, by section 5 of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 - Section 81A(4)﻿(a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 81A(5A): inserted, on 29 October 2019, by section 14(1) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 81A(6): amended, on 29 October 2019, by section 14(2) of the Corrections Amendment Act 2019 (2019 No 57).

@@ -16,8 +16,16 @@
 
 - **(5)** The chief executive (in the case of a corrections prison) or the Commissioner of Police (in the case of a Police jail) may impose conditions on, and maintain records of, the use of telephone facilities by prisoners.
 
-- **(6)** Every prisoner who makes an outgoing telephone call must meet the cost of that call, except where this Act, or any regulations made under this Act, provide otherwise.
+- **(6)** Every prisoner who makes an outgoing telephone call may be required to—
+
+  - **(a)** meet the cost of the call; or
+
+  - **(b)** pay a fee set by the chief executive.
+
+- **(7)** Despite subsection (6), a prisoner is not required to meet the cost of an outgoing telephone call or to pay a fee if this Act, or any regulations made under this Act, provides otherwise.
 
 ## History
 
 - Section 77(4A): inserted, on 1 July 2019, by section 51 of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 77(6): replaced, on 29 October 2019, by section 13 of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 77(7): inserted, on 29 October 2019, by section 13 of the Corrections Amendment Act 2019 (2019 No 57).

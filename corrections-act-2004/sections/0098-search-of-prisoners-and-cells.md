@@ -88,7 +88,7 @@
 
   - **(b)** a strip search is necessary to ensure that such dilution, contamination, or tampering does not occur.
 
-- **(9)** An officer may conduct an x-ray search of a prisoner in the prescribed manner if the officer has reasonable grounds to believe that the prisoner has an unauthorised item concealed in or around the prisoner's body.
+- **(9)** If a prisoner is required to undergo a strip search under this section, a scanner search may be undertaken as an alternative if the chief executive has approved the device as suitable for the purpose of replacing a strip search.
 
 ## History
 
@@ -102,3 +102,4 @@
 - Section 98(8): amended, on 3 April 2009, by section 10(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(8)﻿(a): amended, on 4 June 2013, by section 23(4) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(8)﻿(b): amended, on 4 June 2013, by section 23(5) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(9): replaced, on 29 October 2019, by section 25(4) of the Corrections Amendment Act 2019 (2019 No 57).

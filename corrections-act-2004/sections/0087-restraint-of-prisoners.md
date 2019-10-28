@@ -20,9 +20,13 @@
 
   - **(b)** must be used in a manner that minimises harm and discomfort to the prisoner.
 
-- **(5)** A prison manager may authorise the use of a mechanical restraint on a prisoner for more than 24 hours only if, in the opinion of a medical officer, continued restraint is necessary to protect the prisoner from self-harm.
+- **(5)** A mechanical restraint must not be used on a prisoner for more than 24 hours at a time unless the use of the restraint for more than 24 hours—
 
-- **(5A)** An authorisation under subsection (5) must—
+  - **(a)** is authorised by the prison manager and is, in the opinion of a medical officer, necessary to protect the prisoner from self-harm; or
+
+  - **(b)** is, in the case of a prisoner who has been temporarily removed to a hospital outside the prison for treatment, necessary to prevent the escape of the prisoner or to maintain public safety.
+
+- **(5A)** An authorisation under subsection (5)﻿(a) must—
 
   - **(a)** be in writing; and
 
@@ -32,13 +36,14 @@
 
   - **(d)** include a record of the medical officer's opinion that the restraint is necessary to protect the prisoner from self-harm.
 
-- **(6)** Despite subsections (1) to (4), chains and irons may not be fitted or attached—
+- **(6)** Despite subsections (1) to (5), chains or irons must not be fitted or attached to a prisoner in any circumstances.
 
-  - **(a)** to a prisoner's neck or torso, in any circumstances; or
-
-  - **(b)** to a prisoner's leg unless, for medical reasons, any other form of restraint would be impractical.
+- **(7)** In subsection (6), **chains or irons** does not include handcuffs.
 
 ## History
 
-- Section 87(5): replaced, on 4 June 2013, by section 21 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 87(5): replaced, on 29 October 2019, by section 17(1) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 87(5A): inserted, on 4 June 2013, by section 21 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 87(5A): amended, on 29 October 2019, by section 17(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 87(6): replaced, on 29 October 2019, by section 17(3) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 87(7): inserted, on 29 October 2019, by section 17(3) of the Corrections Amendment Act 2019 (2019 No 57).
