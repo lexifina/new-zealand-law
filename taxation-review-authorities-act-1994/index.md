@@ -49,6 +49,7 @@
 - [Section 25: Decision of an Authority](sections/0025-decision-of-an-authority.md)
 - [Section 25A: Contempt of Authority](sections/0025a-contempt-of-authority.md)
 - [Section 25B: Practice notes](sections/0025b-practice-notes.md)
+- [Section 25C: Online publication of information about procedures, time frames, and progress of decisions](sections/0025c-online-publication-of-information-about-procedures-time-frames-and-pro.md)
 
 ### Part 4: Appeals
 
