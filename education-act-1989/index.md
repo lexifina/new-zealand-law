@@ -1566,6 +1566,8 @@
 - [Section 305: Appeals](sections/0305-appeals.md)
 - [Section 306: Procedures to be prescribed](sections/0306-procedures-to-be-prescribed.md)
 - [Section 306AA: Practice notes](sections/0306aa-practice-notes.md)
+- [Section 306AB: Online publication of information about procedures, time frames, and progress of decisions](sections/0306ab-online-publication-of-information-about-procedures-time-frames-and-pro.md)
+- [Section 306AC: Online publication of written decisions](sections/0306ac-online-publication-of-written-decisions.md)
 - [Section 306A: Disclosure of enrolment information by secondary schools](sections/0306a-disclosure-of-enrolment-information-by-secondary-schools.md)
 - [Section 307: Recipients of allowances or student loans, and other persons, may be required to provide information](sections/0307-recipients-of-allowances-or-student-loans-and-other-persons-may-be-req.md)
 - [Section 307AAA: Suspension or refusal for not providing information](sections/0307aaa-suspension-or-refusal-for-not-providing-information.md)
