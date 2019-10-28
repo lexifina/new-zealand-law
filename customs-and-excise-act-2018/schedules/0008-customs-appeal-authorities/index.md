@@ -46,6 +46,7 @@
 - [Clause 29: Witnesses’ allowances](0029-witnesses-allowances.md)
 - [Clause 30: Payment of witnesses’ allowances](0030-payment-of-witnesses-allowances.md)
 - [Clause 30A: Practice notes](0030a-practice-notes.md)
+- [Clause 30B: Online publication of information about procedures, time frames, and progress of decisions](0030b-online-publication-of-information-about-procedures-time-frames-and-pro.md)
 
 *Appeals to High Court*
 
