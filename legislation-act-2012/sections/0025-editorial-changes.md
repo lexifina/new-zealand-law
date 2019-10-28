@@ -63,6 +63,13 @@
 >
 > A reference in a form to this [blank] day of [blank] 19… may be changed to [*Date*].
 
+  - **(ka)** a reference to a method of setting or determining a date or time (for example, a commencement that is calculated on a specified number of months after Royal assent) may be replaced with an exact reference to that date or time (once it is set or determined):
+
+> Example
+>
+> A commencement clause states that the Act commences 6 months after Royal assent.
+> If Royal assent is on 1 March 2020, this statement can be replaced with a statement that the Act commences on 1 September 2020.
+
   - **(l)** a provision in the nature of a savings, transitional, validation, or other similar provision that is contained in an amending enactment may be incorporated as a provision of the enactment it amends, and all necessary consequential amendments may be made:
 
   - **(m)** changes may be made to show the effect of any amendment or repeal, and changes may be made that are purely consequential on any amendment made, by another enactment, to the legislation reprinted:
@@ -80,3 +87,7 @@
   - **(b)** reprint any other specified legislation, in the manner indicated by the order, so as to update any references in that legislation to provisions that are numbered or renumbered under paragraph (a).
 
 - **(3)** Alternative text that is inserted in a reprint to indicate the effect of an element (for example, a graphical image such as a crest, map, or medal) does not form part of an official version of the reprinted enactment.
+
+## History
+
+- Section 25(1)﻿(ka): inserted, on 29 October 2019, by section 3 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

@@ -14,6 +14,8 @@
 
 - **(4)** The Attorney-General must present a revision programme to the House of Representatives as soon as practicable after it is approved by the Government.
 
+- **(4A)** The Attorney-General may amend, or replace, the 3-yearly revision programme if the Attorney-General complies with subsections (3) and (4) (applied as if the amendment or replacement were the draft or programme).
+
 - **(5)** The PCO's annual report under section 43 of the Public Finance Act 1989 may (without limitation) make—
 
   - **(a)** recommendations for the repeal of obsolete or redundant enactments or provisions of enactments, if their repeal is not suitable for inclusion in a revision; and
@@ -25,3 +27,7 @@
     - **(ii)** the reprint powers under subpart 2:
 
     - **(iii)** the procedure for the certification of revision Bills.
+
+## History
+
+- Section 30(4A): inserted, on 29 October 2019, by section 3 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

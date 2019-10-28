@@ -26,8 +26,12 @@
 
   - **(b)** may also arrange for the reprint to be published in printed form.
 
-- **(6)** All copies and reprints of legislation published under this section must include a statement that they are published under the authority of the New Zealand Government.
+- **(6)**
 
 - **(7)** The Chief Parliamentary Counsel performs functions under this section subject to any directions given by the Attorney-General.
 
 - **(8)** An Order in Council made under subsection (4) is a legislative instrument and a disallowable instrument for the purposes of this Act and must be presented to the House of Representatives under section 41.
+
+## History
+
+- Section 6(6): repealed, on 29 October 2019, by section 3 (see also section 5) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

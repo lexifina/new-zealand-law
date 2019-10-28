@@ -26,8 +26,8 @@
 
 *Availability*
 
-- [Section 7: Designation of places where printed copies of legislation may be purchased](sections/0007-designation-of-places-where-printed-copies-of-legislation-may-be-purch.md)
-- [Section 8: Sale of copies of legislation](sections/0008-sale-of-copies-of-legislation.md)
+- [Section 7: Designation of places where printed copies of legislation may be purchased](sections/0007-designation-of-places-where-printed-copies-of-legislation-may-be-purch.md) *(repealed)*
+- [Section 8: Sale of copies of legislation](sections/0008-sale-of-copies-of-legislation.md) *(repealed)*
 - [Section 9: Availability of electronic versions of legislation](sections/0009-availability-of-electronic-versions-of-legislation.md)
 
 *Forwarding to Chief Parliamentary Counsel*
@@ -227,6 +227,7 @@
 - [Section 73: Employment principles](sections/0073-employment-principles.md)
 - [Section 74: Appointments on merit](sections/0074-appointments-on-merit.md)
 - [Section 75: Chief Parliamentary Counsel to establish procedure for notifying vacancies and appointments, and reviewing appointments](sections/0075-chief-parliamentary-counsel-to-establish-procedure-for-notifying-vacan.md)
+- [Section 75A: Secondments from elsewhere in State services for developing senior leadership and management capability](sections/0075a-secondments-from-elsewhere-in-state-services-for-developing-senior-lea.md)
 - [Section 76: Protection from liability](sections/0076-protection-from-liability.md)
 
 *Repeals, consequential amendments, and savings*

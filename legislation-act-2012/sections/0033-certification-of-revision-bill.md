@@ -8,8 +8,12 @@
 
   - **(a)** the revision powers set out in section 31 have been exercised appropriately in the preparation of the revision; and
 
-  - **(b)** the revision Bill does not change the effect of the law, except as authorised by section 31(2)﻿(i) or (j).
+  - **(b)** the revision Bill does not change the effect of the law, except as authorised by section 31(2A).
 
 - **(4)** Before certifying a revision Bill, the certifiers may require the Chief Parliamentary Counsel to make whatever changes they consider necessary.
 
 - **(5)** When a revision Bill has been certified, the Chief Parliamentary Counsel must give the revision Bill and certificate to the Attorney-General.
+
+## History
+
+- Section 33(3)﻿(b): amended, on 29 October 2019, by section 3 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

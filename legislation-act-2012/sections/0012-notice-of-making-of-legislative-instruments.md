@@ -12,6 +12,10 @@
 
   - **(d)** the number allocated to the legislative instrument under section 11:
 
-  - **(e)** the places at which copies of the legislative instrument may be purchased:
+  - **(e)** information about ways that copies of the legislative instrument may be accessed or purchased:
 
   - **(f)** any other information the Chief Parliamentary Counsel considers appropriate.
+
+## History
+
+- Section 12(2)﻿(e): replaced, on 29 October 2019, by section 3 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
