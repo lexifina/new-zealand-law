@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act Commencement Order (No 2) 2019
+
 Tribunals Powers and Procedures Legislation Act Commencement Order 2019
