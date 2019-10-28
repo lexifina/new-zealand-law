@@ -22,9 +22,13 @@
 
 - **(5)** No breach of any rule made under this Act shall constitute an offence against this Act unless that offence is prescribed in regulations made under this Act or is expressly specified by this Act to be an offence against this Act.
 
-- **(5A)** A rule made by the Governor-General under this Act is a legislative instrument for the purposes of the Legislation Act 2012.
+- **(5A)**
 
-- **(6)** Any other rule made under this Act is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(6)** A rule made under this Act (except for a rule made by an Order in Council under section 36A(1) or 390A(1))—
+
+  - **(a)** is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; but
+
+  - **(b)** is not a legislative instrument for the purposes of the Legislation Act 2012 (*see* sections 448(2) and 449 of this Act).
 
 - **(7)** So far as the bylaws of any local authority are inconsistent with or repugnant to any rule in force in the same locality, the bylaws shall be construed subject to the rule.
 
@@ -37,6 +41,5 @@
 - Section 451(2A): inserted, on 23 October 2013, by section 81(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(4): replaced, on 23 October 2013, by section 81(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(5): amended, on 9 June 1999, by section 36(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 451(5A): inserted, on 23 October 2013, by section 81(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 451(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 451(6): amended, on 23 October 2013, by section 81(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 451(5A): repealed, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 451(6): replaced, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

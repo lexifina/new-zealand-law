@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 12
 
@@ -49,8 +51,6 @@ Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment 
 Maritime Transport Amendment Act 2013
 
 Crown Entities Amendment Act 2013 (2013 No 51): section 72
-
-Legislation Act 2012 (2012 No 119): section 77(3)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): section 86
 
