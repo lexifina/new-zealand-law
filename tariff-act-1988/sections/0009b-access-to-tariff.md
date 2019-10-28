@@ -4,7 +4,7 @@
 
   - **(a)** ensure that copies of the documents referred to in subsection (2) are published on an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** ensure that copies of the documents referred to in subsection (2) are available for purchase at a reasonable price at the places designated under section 7 of the Legislation Act 2012.
+  - **(b)** ensure that copies of the documents referred to in subsection (2) are available for purchase at a reasonable price at the places specified in a notice given under subsection (5).
 
 - **(2)** The documents are—
 
@@ -32,8 +32,11 @@
 >
 > tables explaining the correlation between former and current Tariff items.
 
+- **(5)** The chief executive must give notice in the *Gazette* stating that copies of the documents referred to in subsection (2) can (in accordance with subsection (1)﻿(b)) be purchased at specified places.
+
 ## History
 
 - Section 9B: inserted, on 1 January 2010, by section 8 of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 9B(1)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 9B(1)﻿(b): amended, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 9B(4) example: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 9B(5): inserted, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

@@ -16,11 +16,11 @@
 - [Section 7: Application of Tariff](sections/0007-application-of-tariff.md)
 - [Section 7A: Orders in Council about preferential countries](sections/0007a-orders-in-council-about-preferential-countries.md)
 - [Section 7B: Evidence of whether South Pacific Regional Trade and Economic Co-operation Agreement is in force in relation to country](sections/0007b-evidence-of-whether-south-pacific-regional-trade-and-economic-co-opera.md)
-- [Section 7C: Incorporation of provisions by reference in regulations](sections/0007c-incorporation-of-provisions-by-reference-in-regulations.md)
+- [Section 7C: Incorporation of provisions by reference in Orders in Council](sections/0007c-incorporation-of-provisions-by-reference-in-orders-in-council.md)
 - [Section 7D: Effect of amendments to, or replacement of, provisions incorporated by reference](sections/0007d-effect-of-amendments-to-or-replacement-of-provisions-incorporated-by-r.md)
 - [Section 7E: Proof of provisions incorporated by reference](sections/0007e-proof-of-provisions-incorporated-by-reference.md)
 - [Section 7F: Access to provisions incorporated by reference](sections/0007f-access-to-provisions-incorporated-by-reference.md)
-- [Section 7G: Application of Legislation Act 2012](sections/0007g-application-of-legislation-act-2012.md)
+- [Section 7G: Application of Legislation Act 2012 to provisions incorporated by reference: publication and disallowance](sections/0007g-application-of-legislation-act-2012-to-provisions-incorporated-by-refe.md)
 - [Section 7H: Application of Regulations (Disallowance) Act 1989 to provisions incorporated by reference](sections/0007h-application-of-regulations-disallowance-act-1989-to-provisions-incorpo.md) *(repealed)*
 - [Section 8: Concessions](sections/0008-concessions.md)
 - [Section 9: Alterations and modifications of Tariff](sections/0009-alterations-and-modifications-of-tariff.md)

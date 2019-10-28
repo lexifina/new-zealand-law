@@ -1,4 +1,4 @@
-# Section 7C: Incorporation of provisions by reference in regulations
+# Section 7C: Incorporation of provisions by reference in Orders in Council
 
 - **(1)** An Order in Council made under section 9 or 10 may incorporate by reference any provisions set out in—
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 7C: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by section 4 of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7C heading: amended, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

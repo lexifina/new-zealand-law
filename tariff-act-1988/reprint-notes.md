@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90):
@@ -31,8 +33,6 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section
 Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015
 
 Tariff Amendment Act 2015
-
-Tariff Amendment Act 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
