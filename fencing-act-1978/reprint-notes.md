@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): section 340(2)
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 District Court Act 2016 (2016 No 49): section 261
@@ -26,8 +28,6 @@ District Court Act 2016 (2016 No 49): section 261
 Building (Pools) Amendment Act 2016 (2016 No 71): section 20
 
 Te Urewera Act 2014 (2014 No 51): section 138
-
-Disputes Tribunals Amendment Act 2009 (2009 No 22): section 8
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
