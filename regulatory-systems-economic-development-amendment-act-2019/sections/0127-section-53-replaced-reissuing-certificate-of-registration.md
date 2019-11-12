@@ -1,0 +1,11 @@
+# Section 127: Section 53 replaced (Reissuing certificate of registration)
+
+Replace section 53 with:
+
+## 53: Replacement of certificate of registration
+
+The Commissioner must issue a new certificate of registration to replace an existing certificate if—
+
+- **(a)** an application for a new certificate of registration has been made in the prescribed manner; and
+
+- **(b)** the prescribed fee, if any, has been paid.
