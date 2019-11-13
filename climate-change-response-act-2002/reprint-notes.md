@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Climate Change Response (Zero Carbon) Amendment Act 2019
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Land Transfer Act 2017 (2017 No 30): section 250

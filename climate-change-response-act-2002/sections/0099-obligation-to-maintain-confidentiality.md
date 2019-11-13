@@ -10,7 +10,7 @@
 
   - **(a)** must keep confidential all information that comes into the person’s knowledge when performing any function or exercising any power under this Part and Part 5; and
 
-  - **(b)** may not disclose any information specified in paragraph (a), except—
+  - **(b)** must not disclose any information specified in paragraph (a), except—
 
     - **(i)** with the consent of the person to whom the information relates or of the person to whom the information is confidential; or
 
@@ -19,6 +19,8 @@
     - **(iii)** for the purposes of, or in connection with, the exercise of powers conferred by this Part or for the administration of this Act; or
 
     - **(iiia)** for the purposes of, or in connection with, reporting requirements of the Public Finance Act 1989; or
+
+    - **(iiib)** to the Climate Change Commission for the purpose of assisting the Commission to perform its functions and duties and exercise its powers under this Act; or
 
     - **(iv)** as provided under this Act or any other Act; or
 
@@ -40,8 +42,10 @@
 
 - Section 99: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 99(1)﻿(a): substituted, on 5 December 2011, by section 16(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 99(2)﻿(b): amended, on 14 November 2019, by section 10(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 99(2)﻿(b)﻿(iii): amended, on 5 December 2011, by section 16(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 99(2)﻿(b)﻿(iiia): inserted, on 5 December 2011, by section 16(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 99(2)﻿(b)﻿(iiib): inserted, on 14 November 2019, by section 10(2) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 99(2)﻿(b)﻿(vi): amended, on 1 January 2013, by section 42(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 99(4): amended, on 5 December 2011, by section 16(4) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 99(4)﻿(c): amended, on 1 January 2013, by section 42(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

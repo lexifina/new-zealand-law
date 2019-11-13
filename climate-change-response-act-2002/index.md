@@ -15,7 +15,143 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 3A: Treaty of Waitangi (Te Tiriti o Waitangi)](sections/0003a-treaty-of-waitangi-te-tiriti-o-waitangi.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
+
+### Part 1A: Climate Change Commission
+
+> Part 1A: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+
+#### Subpart 1: Establishment and appointments
+
+> Subpart 1: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+- [Section 5A: Climate Change Commission established](sections/0005a-climate-change-commission-established.md)
+- [Section 5B: Purposes of Commission](sections/0005b-purposes-of-commission.md)
+- [Section 5C: Commission is Crown entity](sections/0005c-commission-is-crown-entity.md)
+- [Section 5D: Membership of Commission](sections/0005d-membership-of-commission.md)
+- [Section 5E: Process for appointment of members of Commission](sections/0005e-process-for-appointment-of-members-of-commission.md)
+- [Section 5F: Establishment and membership of nominating committee](sections/0005f-establishment-and-membership-of-nominating-committee.md)
+- [Section 5G: Role of nominating committee](sections/0005g-role-of-nominating-committee.md)
+- [Section 5H: Matters Minister must have regard to before recommending appointment of member of Commission](sections/0005h-matters-minister-must-have-regard-to-before-recommending-appointment-o.md)
+- [Section 5I: Members’ term of office](sections/0005i-members-term-of-office.md)
+
+#### Subpart 2: Commission’s functions, duties, and powers
+
+> Subpart 2: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+- [Section 5J: Commission’s functions](sections/0005j-commissions-functions.md)
+- [Section 5K: Reports to Government](sections/0005k-reports-to-government.md)
+- [Section 5L: Tabling and publication of Commission’s reports](sections/0005l-tabling-and-publication-of-commissions-reports.md)
+- [Section 5M: Matters Commission must consider](sections/0005m-matters-commission-must-consider.md)
+- [Section 5N: Consultation](sections/0005n-consultation.md)
+- [Section 5O: Commission must act independently](sections/0005o-commission-must-act-independently.md)
+- [Section 5P: Obligation to maintain confidentiality](sections/0005p-obligation-to-maintain-confidentiality.md)
+
+### Part 1B: Emission reduction
+
+> Part 1B: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+
+#### Subpart 1: 2050 target
+
+> Subpart 1: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+- [Section 5Q: Target for 2050](sections/0005q-target-for-2050.md)
+- [Section 5R: Review of inclusion of emissions from international shipping and aviation in 2050 target](sections/0005r-review-of-inclusion-of-emissions-from-international-shipping-and-aviat.md)
+- [Section 5S: Other 2050 target reviews](sections/0005s-other-2050-target-reviews.md)
+- [Section 5T: Recommendations to amend 2050 target](sections/0005t-recommendations-to-amend-2050-target.md)
+- [Section 5U: Government response to target review recommendations](sections/0005u-government-response-to-target-review-recommendations.md)
+
+#### Subpart 2: Setting emissions budgets
+
+> Subpart 2: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+- [Section 5V: Interpretation](sections/0005v-interpretation.md)
+- [Section 5W: Purpose of this subpart](sections/0005w-purpose-of-this-subpart.md)
+- [Section 5X: Duty of Minister to set emissions budgets and ensure they are met](sections/0005x-duty-of-minister-to-set-emissions-budgets-and-ensure-they-are-met.md)
+- [Section 5Y: Contents of emissions budgets](sections/0005y-contents-of-emissions-budgets.md)
+- [Section 5Z: How emissions budgets are to be met](sections/0005z-how-emissions-budgets-are-to-be-met.md)
+
+#### Subpart 3: Role of Commission to advise on emissions budgets
+
+> Subpart 3: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+> Heading: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+> Heading: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+> Heading: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+- [Section 5ZA: Commission to advise Minister](sections/0005za-commission-to-advise-minister.md)
+- [Section 5ZB: Minister’s response to Commission](sections/0005zb-ministers-response-to-commission.md)
+- [Section 5ZC: Matters relevant to advising on, and setting, emissions budgets](sections/0005zc-matters-relevant-to-advising-on-and-setting-emissions-budgets.md)
+- [Section 5ZD: Publication of emissions budgets](sections/0005zd-publication-of-emissions-budgets.md)
+
+*Revision of emissions budgets*
+
+- [Section 5ZE: When emissions budgets may be revised](sections/0005ze-when-emissions-budgets-may-be-revised.md)
+
+*Banking and borrowing*
+
+- [Section 5ZF: Power to bank or borrow](sections/0005zf-power-to-bank-or-borrow.md)
+
+*Emissions reduction plan to be prepared*
+
+- [Section 5ZG: Requirement for emissions reduction plan](sections/0005zg-requirement-for-emissions-reduction-plan.md)
+- [Section 5ZH: Commission to advise on emissions reduction plans](sections/0005zh-commission-to-advise-on-emissions-reduction-plans.md)
+- [Section 5ZI: Minister to prepare and make emissions reduction plan publicly available](sections/0005zi-minister-to-prepare-and-make-emissions-reduction-plan-publicly-availab.md)
+
+#### Subpart 4: Monitoring
+
+> Subpart 4: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+- [Section 5ZJ: Commission to monitor progress towards meeting emissions budgets](sections/0005zj-commission-to-monitor-progress-towards-meeting-emissions-budgets.md)
+- [Section 5ZK: Commission to report annually on results of monitoring](sections/0005zk-commission-to-report-annually-on-results-of-monitoring.md)
+- [Section 5ZL: Commission to report at end of emissions budget period](sections/0005zl-commission-to-report-at-end-of-emissions-budget-period.md)
+
+#### Subpart 5: Effect of 2050 target and emissions budgets
+
+> Subpart 5: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+- [Section 5ZM: Effect of failure to meet 2050 target and emissions budgets](sections/0005zm-effect-of-failure-to-meet-2050-target-and-emissions-budgets.md)
+- [Section 5ZN: 2050 target and emissions budget are permissive considerations](sections/0005zn-2050-target-and-emissions-budget-are-permissive-considerations.md)
+- [Section 5ZO: Guidance for departments](sections/0005zo-guidance-for-departments.md)
+
+### Part 1C: Adaptation
+
+> Part 1C: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+> Heading: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+> Heading: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+> Heading: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+> Heading: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+
+*National climate change risk assessment*
+
+- [Section 5ZP: National climate change risk assessment](sections/0005zp-national-climate-change-risk-assessment.md)
+- [Section 5ZQ: Preparation of national climate change risk assessment](sections/0005zq-preparation-of-national-climate-change-risk-assessment.md)
+- [Section 5ZR: Minister must prepare first national climate change risk assessment](sections/0005zr-minister-must-prepare-first-national-climate-change-risk-assessment.md)
+
+*National adaptation plan*
+
+- [Section 5ZS: National adaptation plan](sections/0005zs-national-adaptation-plan.md)
+- [Section 5ZT: National adaptation plan must be presented to Parliament and made publicly available](sections/0005zt-national-adaptation-plan-must-be-presented-to-parliament-and-made-publ.md)
+
+*Progress reports*
+
+- [Section 5ZU: Progress reports on national adaptation plan](sections/0005zu-progress-reports-on-national-adaptation-plan.md)
+- [Section 5ZV: Minister must respond to progress report](sections/0005zv-minister-must-respond-to-progress-report.md)
+
+*Power to request provision of information*
+
+- [Section 5ZW: Minister or Commission may request certain organisations to provide information on climate change adaptation](sections/0005zw-minister-or-commission-may-request-certain-organisations-to-provide-in.md)
+- [Section 5ZX: Regulations relating to requiring provision of information](sections/0005zx-regulations-relating-to-requiring-provision-of-information.md)
 
 ### Part 2: Institutional arrangements
 
@@ -503,8 +639,8 @@
 > Part 6 heading: replaced, on 1 January 2013, by section 98 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 - [Section 223: Establishment of Household Fund](sections/0223-establishment-of-household-fund.md) *(repealed)*
-- [Section 224: Gazetting of targets](sections/0224-gazetting-of-targets.md)
-- [Section 225: Regulations relating to targets](sections/0225-regulations-relating-to-targets.md)
+- [Section 224: Gazetting of targets](sections/0224-gazetting-of-targets.md) *(repealed)*
+- [Section 225: Regulations relating to targets](sections/0225-regulations-relating-to-targets.md) *(repealed)*
 
 ### Part 7: Synthetic greenhouse gas levy
 
@@ -623,6 +759,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: United Nations Framework Convention on Climate Change](schedules/0001-united-nations-framework-convention-on-climate-change.md)
 - [Schedule 2: Kyoto Protocol to the United Nations Framework Convention on Climate Change](schedules/0002-kyoto-protocol-to-the-united-nations-framework-convention-on-climate-c.md)
 - [Schedule 3: Activities with respect to which persons must be participants](schedules/0003-activities-with-respect-to-which-persons-must-be-participants.md)

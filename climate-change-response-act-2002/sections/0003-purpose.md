@@ -2,6 +2,12 @@
 
 - **(1)** The purpose of this Act is to—
 
+  - **(aa)** provide a framework by which New Zealand can develop and implement clear and stable climate change policies that—
+
+    - **(i)** contribute to the global effort under the Paris Agreement to limit the global average temperature increase to 1.5° Celsius above pre-industrial levels; and
+
+    - **(ii)** allow New Zealand to prepare for, and adapt to, the effects of climate change:
+
   - **(a)** enable New Zealand to meet its international obligations under the Convention and the Protocol, including (but not limited to)—
 
     - **(i)** its obligation under Article 3.1 of the Protocol to retire Kyoto units equal to the number of tonnes of carbon dioxide equivalent of human-induced greenhouse gases emitted from the sources listed in Annex A of the Protocol in New Zealand in the first commitment period; and
@@ -29,6 +35,7 @@
 ## History
 
 - Section 3(1): substituted, on 26 September 2008, by section 5 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 3(1)﻿(aa): inserted, on 14 November 2019, by section 4 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3(1)﻿(b): replaced, on 1 January 2013, by section 5 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 3(1)﻿(c): inserted, on 1 January 2013, by section 5 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 3 first subsection (2): repealed, on 8 December 2009, by section 6(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

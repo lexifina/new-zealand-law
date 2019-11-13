@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **2050 target** means the emissions reduction target set in section 5Q
+
   **account number** means a unique account number assigned to a holding account by the Registrar under section 15(1)﻿(a)
 
   **agency** means,—
@@ -42,6 +44,8 @@
 
   **Australian eligible industrial activity** means an activity that is, or is likely to be, specified as an emissions-intensive trade-exposed activity in respect of which a person may be allocated emissions units under Australian law
 
+  **biogenic methane** means all methane greenhouse gases produced from the agriculture and waste sectors (as reported in the New Zealand Greenhouse Gas Inventory)
+
   **cancel**, in relation to a unit, means the transfer of the unit to a cancellation account in the Registry with the effect specified in section 18CA(1)
 
   **carbon accounting area** means an area of post-1989 forest land that—
@@ -75,6 +79,8 @@
     - **(ii)** felling, burning, killing, uprooting, or destroying by a natural cause or event; but
 
   - **(b)** does not include pruning or thinning
+
+  **Climate Change Commission** and **Commission** mean the Climate Change Commission established under section 5A
 
   **coal** has the same meaning as in section 2(1) of the Crown Minerals Act 1991
 
@@ -188,7 +194,17 @@
 
   - **(b)** an overseas registry of a Party listed in Annex B of the Protocol
 
-  **emissions**, in relation to an activity listed in Schedule 3 or 4, means carbon dioxide equivalent emissions of greenhouse gases from the activity
+  **emissions**,—
+
+  - **(a)** in relation to Parts 1A and 1B, means emissions of greenhouse gases; but
+
+  - **(b)** in relation to an activity listed in Schedule 3 or 4, means carbon dioxide equivalent emissions of greenhouse gases from the activity
+
+  **emissions budget** means the quantity of emissions that will be permitted in each emissions budget period as a net amount of carbon dioxide equivalent
+
+  **emissions budget period** means a 5-year period for the years 2022 to 2050, as specified in section 5X(3) (except that the period 2022 to 2025 is a 4-year period)
+
+  **emissions reduction plan** means a plan for achieving an emissions budget prepared in accordance with sections 5ZG to 5ZI
 
   **emissions return**—
 
@@ -263,6 +279,8 @@
   **goods levy** means the synthetic greenhouse gas levy imposed by section 227(1)﻿(b)
 
   **greenhouse gas** means a gas listed in Annex A of the Protocol
+
+  **gross emissions** means New Zealand’s total emissions from the agriculture, energy, industrial processes and product use, and waste sectors (as reported in the New Zealand Greenhouse Gas Inventory)
 
   **group** has the same meaning as in section 5 of the Financial Reporting Act 2013
 
@@ -360,6 +378,14 @@
 
   - **(c)** coal seam gas
 
+  **net accounting emissions** means the total of gross emissions and emissions from land use, land-use change, and forestry (as reported in the New Zealand Greenhouse Gas Inventory), less—
+
+  - **(a)** removals, including from land use, land-use change, and forestry (as reported in the New Zealand Greenhouse Gas Inventory); and
+
+  - **(b)** offshore mitigation
+
+  **New Zealand Greenhouse Gas Inventory** means the annual inventory report under Articles 4 and 12 of the Convention and Article 7.1 of the Protocol, prepared in accordance with section 32(1)
+
   **New Zealand unit** means a unit issued by the Registrar and designated as a New Zealand unit
 
   **nominated entity**, in relation to a consolidated group, means an entity appointed under section 150(4)﻿(b) or 152(3)﻿(b) as the nominated entity of a consolidated group
@@ -372,6 +398,20 @@
 
   **offsetting forest land** means land that the EPA has approved as offsetting forest land under section 186B
 
+  **offshore mitigation** means emissions reductions and removals, or allowances from emissions trading schemes,—
+
+  - **(a)** that originate from outside New Zealand; and
+
+  - **(b)** that are expressed as a quantity of carbon dioxide equivalent; and
+
+  - **(c)** that are robustly accounted for to ensure that, among other things, double counting is avoided; and
+
+  - **(d)** that either—
+
+    - **(i)** represent an actual additional, measurable, and verifiable reduction or removal of an amount of carbon dioxide equivalent; or
+
+    - **(ii)** are an emissions trading scheme allowance that triggers the reduction of carbon dioxide equivalent
+
   **operating**, in relation to a disposal facility, means being in control of the facility
 
   **ordinary hours of business** means the hours of 8 am to 6 pm from Monday to Friday
@@ -383,6 +423,8 @@
   - **(b)** the CDM registry
 
   - **(c)** any other prescribed registry
+
+  **Paris Agreement** means the agreement adopted in Paris on 12 December 2015, and includes any amendments that are, or will become, binding on New Zealand from time to time
 
   **participant** means a person who is a participant under section 54
 
@@ -452,6 +494,8 @@
 
   **public notice** means a notice published in a daily newspaper in each of the cities of Auckland, Wellington, Christchurch, and Dunedin, and made accessible via the Internet
 
+  **publicly available**, in relation to a document or information, means that the document or information is available at all reasonable times, free of charge, on an Internet site
+
   **recover**, in relation to dispose,—
 
   - **(a)** means the extraction of materials or energy from waste for further use or processing; and
@@ -498,17 +542,21 @@
 
     - **(ii)** an overseas registry of a Party listed in Annex B of the Protocol
 
-  **removals**, in relation to a removal activity, means carbon dioxide equivalent greenhouse gases that are, as a result of the removal activity,—
+  **removals**,—
 
-  - **(a)** removed from the atmosphere; or
+  - **(a)** in relation to a removal activity, means carbon dioxide equivalent greenhouse gases that are, as a result of the removal activity,—
 
-  - **(b)** not released into the atmosphere; or
+    - **(i)** removed from the atmosphere; or
 
-  - **(c)** a reduction from emissions reported in—
+    - **(ii)** not released into the atmosphere; or
 
-    - **(i)** New Zealand's annual inventory report under section 32 as required under the Convention or Protocol for any year; or
+    - **(iii)** a reduction from emissions reported in—
 
-    - **(ii)** any emissions report from New Zealand under a successor international agreement
+      - **(A)** New Zealand’s annual inventory report under section 32 as required under the Convention or Protocol for any year; or
+
+      - **(B)** any emissions report from New Zealand under a successor international agreement; and
+
+  - **(b)** in Part 1B and the definitions of net accounting emissions and offshore mitigation, means greenhouse gases that are removed from the atmosphere
 
   **retire**, in relation to a Kyoto unit, means the transfer of that Kyoto unit to a retirement account in the Registry with the effect specified in section 18CA(2)
 
@@ -654,6 +702,7 @@
 
 ## History
 
+- Section 4(1) *2050 target*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *account number*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *agency*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *allocate*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -667,6 +716,7 @@
 - Section 4(1) *assigned amount unit*: amended, on 26 September 2008, by section 6(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *associated person*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Australian eligible industrial activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *biogenic methane*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *cancel*: substituted, on 26 September 2008, by section 6(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carbon accounting area*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carbon accounting area* paragraph (b): amended, on 8 December 2009, by section 8(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -682,6 +732,7 @@
 - Section 4(1) *chief executive responsible for the administration of this Act*: repealed, on 5 December 2011, by section 4(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *clean development mechanism project*: amended, on 1 August 2003, by section 5(1)﻿(b) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *clear*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Climate Change Commission* and *Commission*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *coal*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *commitment period*: repealed, on 1 August 2003, by section 5(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *commitment period reserve*: amended, on 26 September 2008, by section 6(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -707,7 +758,10 @@
 - Section 4(1) *eligible land*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *eligible person*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *emission reduction unit*: amended, on 26 September 2008, by section 6(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *emissions*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *emissions*: replaced, on 14 November 2019, by section 6(2) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 4(1) *emissions budget*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 4(1) *emissions budget period*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 4(1) *emissions reduction plan*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *emissions return*: replaced, on 1 January 2013, by section 7(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) ***entity***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4(1) *Environmental Protection Authority* or *EPA*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -731,6 +785,7 @@
 - Section 4(1) *fugitive coal seam gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *goods*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *goods levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *gross emissions*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) ***group***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4(1) *holding account*: amended, on 26 September 2008, by section 6(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *holding account*: amended, on 1 August 2003, by section 5(1)﻿(c) of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -764,14 +819,18 @@
 - Section 4(1) *motor vehicle*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *motor vehicle levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *natural gas*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *net accounting emissions*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *New Zealand Customs Service* and *the Customs*: repealed, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4(1) *New Zealand Greenhouse Gas Inventory*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *New Zealand unit*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *nominated entity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *obligation fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *obligation jet fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *offsetting forest land*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *offshore mitigation*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *operating*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *overseas registry* paragraph (c): added, on 26 September 2008, by section 6(16) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Paris Agreement*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *participant*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *post-1989 forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *post-1989 forest land* paragraph (b): amended, on 8 December 2009, by section 8(11) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -785,6 +844,7 @@
 - Section 4(1) *Protocol*: substituted, on 8 December 2009, by section 8(12) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *provisional allocation*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *public notice*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *publicly available*: inserted, on 14 November 2019, by section 6(1) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *recover*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *recycle*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *registered*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
@@ -796,7 +856,7 @@
 - Section 4(1) *relevant commitment period* paragraph (b): amended, on 26 September 2008, by section 6(17) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *removal activity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *removal unit* paragraph (b): amended, on 26 September 2008, by section 6(18) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *removals*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *removals*: replaced, on 14 November 2019, by section 6(3) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 4(1) *representative identifier*: repealed, on 26 September 2008, by section 6(19) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *retire*: substituted, on 26 September 2008, by section 6(20) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *retirement account*: amended, on 26 September 2008, by section 6(21) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
