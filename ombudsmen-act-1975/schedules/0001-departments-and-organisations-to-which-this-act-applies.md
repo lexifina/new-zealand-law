@@ -310,6 +310,8 @@ Children's Commissioner
 
 Civil Aviation Authority of New Zealand
 
+Climate Change Commission
+
 Commerce Commission
 
 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994 or the Arts Council of New Zealand Toi Aotearoa Act 2014
@@ -635,6 +637,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Children's Health Camps Board: repealed, on 1 April 2000, by section 7 of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 
 > Schedule 1 Part 2 Civil Aviation Authority of New Zealand: inserted, on 10 August 1992, by section 39 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+
+> Schedule 1 Part 2 Climate Change Commission: inserted, on 14 November 2019, by section 12 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 
 > Schedule 1 Part 2 Coal Corporation of New Zealand Limited: repealed, on 24 October 1997, by clause 3 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 
