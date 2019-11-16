@@ -4,7 +4,7 @@
 
   - **(a)** the end date set by the Director-General; and
 
-  - **(b)** the date that the donor returns to his or her employment.
+  - **(b)** the date that the donor returns to employment, or, if the donor returns to employment on reduced hours, the date that the donor resumes employment on usual hours.
 
 - **(2)** The Director-General—
 
@@ -19,3 +19,19 @@
   - **(a)** set or extend an end date at any time before the end of 12 weeks after the date of the donor surgery (but *see* section 20(2)﻿(b)﻿(i)); and
 
   - **(b)** rely on the certificate of a medical practitioner when setting or extending an end date.
+
+- **(5)** Subsection (6) applies if, within the 12 weeks after the date of the donor surgery, the donor—
+
+  - **(a)** returns to employment on usual hours; and
+
+  - **(b)** is subsequently unable to continue working those hours because of the effects of the surgery; and
+
+  - **(c)** continues to work, but on reduced hours.
+
+- **(6)** If this subsection applies, the Director-General must pay a qualifying donor earnings compensation for the period that the donor worked reduced hours within the 12 weeks after the date of the donor surgery.
+
+## History
+
+- Section 10(1)﻿(b): amended, on 17 November 2019, by section 6(1) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 10(5): inserted, on 17 November 2019, by section 6(2) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 10(6): inserted, on 17 November 2019, by section 6(2) of the Organ Donors and Related Matters Act 2019 (2019 No 65).

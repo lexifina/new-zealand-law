@@ -10,6 +10,7 @@
 
 - [Clause 2: How Director-General must set rate of earnings compensation](0002-how-director-general-must-set-rate-of-earnings-compensation.md)
 - [Clause 3: Discretion to increase amount calculated](0003-discretion-to-increase-amount-calculated.md)
+- [Clause 3A: Discretion to decrease amount calculated](0003a-discretion-to-decrease-amount-calculated.md)
 
 ### Part 2: Calculation of weekly earnings for use as rate of earnings compensation
 

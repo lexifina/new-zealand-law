@@ -8,6 +8,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** for the purposes of Schedule 2, includes a more recent date determined by the Director-General under section 18(2)
 
+**approved overseas organ exchange programme** means an overseas organ exchange programme listed in Schedule 5
+
 **collect**, in relation to a qualifying organ, means to remove or take that organ from a person
 
 **Director-General** means the Director-General of Health
@@ -50,4 +52,18 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** liver:
 
-- **(c)** any other type of human organ declared by regulations to be a qualifying organ.
+- **(c)** any other type of human organ declared by regulations to be a qualifying organ
+
+**reduced hours**, in relation to a qualifying donor, means the total hours of employment that the donor works over a week that are less than the donor’s usual hours
+
+**usual hours**, in relation to a qualifying donor, means—
+
+- **(a)** the donor’s hours of employment per week as specified in the donor’s employment agreement; or
+
+- **(b)** if paragraph (a) does not apply to the donor, or the donor is a shareholder employee or is self-employed, the most common number of hours that the donor works each week as assessed over the 12-week period immediately before the application date.
+
+## History
+
+- Section 4 *approved overseas organ exchange programme*: inserted, on 17 November 2019, by section 4 of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 4 *reduced hours*: inserted, on 17 November 2019, by section 4 of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 4 *usual hours*: inserted, on 17 November 2019, by section 4 of the Organ Donors and Related Matters Act 2019 (2019 No 65).

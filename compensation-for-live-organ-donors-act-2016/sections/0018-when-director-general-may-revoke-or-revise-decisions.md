@@ -4,7 +4,7 @@
 
   - **(a)** revoke a decision to approve an application if,—
 
-    - **(i)** for an application to be a qualifying donor, the Director-General considers that 1 or more of the conditions set out in section 9(1) are no longer satisfied due to a change in the applicant’s circumstances since the application date; or
+    - **(i)** for an application to be a qualifying donor, the Director-General considers that 1 or more of the applicable criteria in section 9 are no longer satisfied due to a change in the applicant’s circumstances since the application date; or
 
     - **(ii)** for an application for discretionary earnings compensation, the Director-General considers that 1 or more of the conditions set out in section 12(1) are no longer satisfied due to a change in the applicant’s circumstances since the application date:
 
@@ -25,3 +25,7 @@
 - **(3)** Before revoking or revising a decision, the Director-General must notify the applicant in writing of the proposed revocation or revision.
 
 - **(4)** A revocation or a revision is a fresh decision.
+
+## History
+
+- Section 18(1)﻿(a)﻿(i): amended, on 17 November 2019, by section 8 of the Organ Donors and Related Matters Act 2019 (2019 No 65).

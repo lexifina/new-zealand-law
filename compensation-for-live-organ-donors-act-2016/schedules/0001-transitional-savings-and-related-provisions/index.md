@@ -24,3 +24,11 @@
 *References to District Court*
 
 - [Clause 5: References to District Court](0005-references-to-district-court.md)
+
+### Part 2: Provisions relating to Act as amended by Organ Donors and Related Matters Act 2019
+
+> Schedule 1 Part 2: inserted, on 17 November 2019, by section 10 of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+- [Clause 6: Interpretation](0006-interpretation.md)
+- [Clause 7: Application of new section 10 to previous qualifying donors](0007-application-of-new-section-10-to-previous-qualifying-donors.md)
+- [Clause 8: Compensation for donor who had surgery as part of Australian and New Zealand Paired Kidney Exchange Program before commencement date](0008-compensation-for-donor-who-had-surgery-as-part-of-australian-and-new-z.md)

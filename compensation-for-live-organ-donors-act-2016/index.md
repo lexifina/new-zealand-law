@@ -76,3 +76,4 @@
 - [Schedule 2: Setting rate of earnings compensation](schedules/0002-setting-rate-of-earnings-compensation/index.md)
 - [Schedule 3: Dispute resolution](schedules/0003-dispute-resolution/index.md)
 - [Schedule 4: Amendments to other Acts](schedules/0004-amendments-to-other-acts.md)
+- [Schedule 5: Approved overseas organ exchange programmes](schedules/0005-approved-overseas-organ-exchange-programmes.md)

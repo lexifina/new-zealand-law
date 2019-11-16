@@ -6,7 +6,7 @@
 
   - **(b)** decline the application if,—
 
-    - **(i)** for an application to be a qualifying donor, the Director-General is not satisfied that all of the conditions set out in section 9(1) are met; or
+    - **(i)** for an application to be a qualifying donor, the Director-General is not satisfied that all of the applicable criteria in section 9 are met; or
 
     - **(ii)** for an application for discretionary earnings compensation, the Director-General is not satisfied that all of the conditions set out in section 12(1) are met; or
 
@@ -21,3 +21,7 @@
   - **(a)** 3 months after the date on which the applicant receives notice of the decision; or
 
   - **(b)** on a later date notified in writing to the applicant by the Director-General.
+
+## History
+
+- Section 17(1)﻿(b)﻿(i): amended, on 17 November 2019, by section 7 of the Organ Donors and Related Matters Act 2019 (2019 No 65).
