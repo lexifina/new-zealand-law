@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parliamentary Agencies Delegations Legislation Act 2019 (2019 No 69):
+Part 2
+
 Statutes Amendment Act 2019 (2019 No 56):
 Part 30
 
