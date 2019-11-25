@@ -233,5 +233,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Consequential amendment](schedules/0001-consequential-amendment.md)
 - [Schedule 2: Licensing authorities and licensed providers](schedules/0002-licensing-authorities-and-licensed-providers.md)
