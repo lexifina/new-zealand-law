@@ -7,3 +7,7 @@
 - **(3)** To the extent that it is not previously brought into force under subsection (1) or (2), the rest of this Act comes into force on 1 May 2021.
 
 - **(4)** In this section, **provision** includes any item, or any part of an item, in any of the schedules.
+
+## History
+
+- Section 2(2): section 95 and Schedule 3 (except clause 3(1)﻿(b) and (c) of new Schedule 1AA) brought into force, on 26 November 2019, by clause 2 of the Financial Services Legislation Amendment Act Commencement Order (No 2) 2019 (LI 2019/283).

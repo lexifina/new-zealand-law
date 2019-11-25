@@ -19,5 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Services Legislation Amendment Act Commencement Order (No 2) 2019
+
 Trusts Act 2019 (2019 No 38):
 Part 9 subpart 5
