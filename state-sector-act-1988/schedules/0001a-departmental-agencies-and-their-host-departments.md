@@ -4,8 +4,14 @@
 
 | *Departmental agency* |  | *Host department* |
 | --- | --- | --- |
+| Cancer Control Agency |  | Ministry of Health |
+| National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |
 | Social Investment Agency |  | State Services Commission |
+
+> Schedule 1A: amended, on 1 December 2019, by clause 3 of the State Sector (Cancer Control Agency) Order 2019 (LI 2019/287).
+
+> Schedule 1A: amended, on 1 December 2019, by clause 3 (and see clause 4 for application) of the State Sector (National Emergency Management Agency) Order 2019 (LI 2019/274).
 
 > Schedule 1A: amended, on 1 January 2019, by clause 3 of the State Sector (Office for Māori Crown Relations—Te Arawhiti) Order 2018 (LI 2018/246).
 
