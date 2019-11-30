@@ -8,7 +8,7 @@
 
   - **(a)** is resident in New Zealand; and
 
-  - **(b)** makes supplies of remote services to a person resident in New Zealand for and on behalf of a non-resident principal.
+  - **(b)** makes supplies of distantly taxable goods or remote services to a person resident in New Zealand for and on behalf of a non-resident principal.
 
 - **(1AB)** The principal and the agent may agree that the agent, and not the principal, is treated as making the supply in the course and furtherance of a taxable activity carried on by them.
 
@@ -18,11 +18,11 @@
 
   - **(b)** a supply of those goods and services from the agent to the recipient, treating the agent as if they were the principal for the purpose of the supply.
 
-- **(1C)** For the purposes of sections 60C and 60D, an operator of a marketplace and a resident supplier who makes supplies of services to recipients through the marketplace may treat a supply as 2 separate supplies, being—
+- **(1C)** For the purposes of sections 60C and 60D, an operator of a marketplace or a supplier who makes supplies of goods or services to recipients through the marketplace may treat a supply as 2 separate supplies, being—
 
-  - **(a)** a supply of services from the underlying supplier to the operator of the marketplace; and
+  - **(a)** a supply of goods and services from the underlying supplier to the operator of the marketplace; and
 
-  - **(b)** a supply of those services from the operator of the marketplace to the recipient, treating the operator as if they were the underlying supplier of the services.
+  - **(b)** a supply of those goods and services from the operator of the marketplace to the recipient, treating the operator as if they were the underlying supplier of the goods and services.
 
 - **(2)** Subject to this section, for the purposes of this Act, where any registered person makes a taxable supply of goods and services to an agent who is acting on behalf of another person who is the principal for the purposes of that supply, that supply shall be deemed to be made to that principal and not to that agent:
 
@@ -70,10 +70,14 @@
 
 - Section 60(1): substituted (with effect on 3 December 1985), on 8 August 1986, by section 31(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(1A): inserted, on 1 October 2016, by section 71(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 60(1A)﻿(b): amended, on 1 December 2019, by section 36(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60(1AB): inserted, on 1 October 2016, by section 71(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 60(1B): inserted, on 17 July 2013, by section 143 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 60(1B): amended, on 2 June 2016, by section 199 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 60(1C): inserted, on 1 October 2016, by section 71(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 60(1C): amended, on 1 December 2019, by section 36(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 60(1C)﻿(a): amended, on 1 December 2019, by section 36(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 60(1C)﻿(b): amended, on 1 December 2019, by section 36(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60(2) proviso: amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(2B): inserted, on 30 March 2017, by section 370 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 60(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

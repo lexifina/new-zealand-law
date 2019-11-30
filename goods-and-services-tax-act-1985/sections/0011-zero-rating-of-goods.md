@@ -56,7 +56,9 @@
 
     - **(i)** the goods are not situated in New Zealand at the time of delivery to the recipient:
 
-    - **(ii)** the recipient pays tax under section 12 on the importation of the goods into New Zealand; or
+    - **(ii)** the goods are not distantly taxable goods and the recipient pays tax under section 12 on the importation of the goods into New Zealand; or
+
+  - **(jb)** the supply is of distantly taxable goods to which section 60(1C)﻿(a) applies, being a supply from an underlying supplier to an operator of a marketplace; or
 
   - **(k)** the goods have been supplied in the course of repairing, renovating, modifying or treating goods to which paragraph (i) or section 11A(1)﻿(h) or (i) applies and the goods supplied—
 
@@ -229,6 +231,8 @@
 - Section 11(1)﻿(h)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(h)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)﻿(j): substituted, on 3 April 2006 (applying for supplies made on or after 19 May 2005), by section 288(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 11(1)﻿(j)﻿(ii): amended, on 1 December 2019, by section 15(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 11(1)﻿(jb): inserted, on 1 December 2019, by section 15(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 11(1)﻿(k): amended, on 30 March 2017, by section 352(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(1)﻿(ka): inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(1)﻿(ka): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

@@ -30,7 +30,9 @@
 
 - **(3)** Despite subsection (2), goods and services are treated as being supplied in New Zealand if the supplier is a non-resident and—
 
-  - **(a)** the goods are in New Zealand at the time of the supply; or
+  - **(a)** the goods are in New Zealand at the time of the supply and are not distantly taxable goods to which paragraph (ab) applies; or
+
+  - **(ab)** the goods are distantly taxable goods to which subsection (4E) does not apply; or
 
   - **(b)** the services are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed; or
 
@@ -38,21 +40,31 @@
 
 - **(4)** Despite subsection (3), if a supplier who is a non-resident supplies goods and services, to which subsection (3)﻿(a) or (b) would apply but for this subsection, to a registered person for the purposes of carrying on the registered person's taxable activity, the goods and services are treated as being supplied outside New Zealand unless the supplier and the recipient of the supply agree that this subsection will not apply to the supply.
 
-- **(4B)** Despite subsection (2), a supply of services that is treated as not being made in New Zealand by subsections (4) or (4D) is treated as being made in New Zealand if—
+- **(4B)** Despite subsection (2), a supply of goods or services that is treated as not being made in New Zealand by subsections (4), (4D), or (4E) is treated as being made in New Zealand if—
 
-  - **(a)** the services are supplied by a non-resident to a resident; and
+  - **(a)** the goods or services are supplied by a non-resident to a resident; and
 
   - **(b)** the recipient of the supply—
 
-    - **(i)** estimates at the time of acquisition that the percentage intended use of the services is less than 95%; or
+    - **(i)** estimates at the time of acquisition that the percentage intended use of the goods or services is less than 95%; or
 
-    - **(ii)** determines at the end of an adjustment period that the percentage actual use of the services is less than 95%; and
+    - **(ii)** determines at the end of an adjustment period that the percentage actual use of the goods or services is less than 95%; and
 
   - **(c)** the supply would be a taxable supply if made in New Zealand by a registered person in the course or furtherance of a taxable activity carried on by the registered person.
 
 - **(4C)** An allocation of costs by a non-resident to a resident is treated as being a supply of services that satisfies section 8(4B)﻿(a) and (c), and the amount provided to the non-resident by the resident under the allocation is treated as being the consideration for the supply.
 
 - **(4D)** Despite subsection (3), if a non-resident supplier supplies remote services to which subsection (3)﻿(c) would apply but for this subsection to a registered person for the purposes of carrying on the registered person’s taxable activity, the services are treated as being supplied outside New Zealand unless the supplier chooses to treat the supply as made in New Zealand.
+
+- **(4E)** Despite subsection (3), if a non-resident is the supplier of distantly taxable goods, to which subsection (3)﻿(ab) would apply but for this subsection, to a registered person for the purposes of carrying on the registered person’s taxable activity, the goods are treated as being supplied outside New Zealand, except if subsection (4F) applies to the supply.
+
+- **(4F)** Subsection (4E) does not apply to treat goods as being supplied outside New Zealand if—
+
+  - **(a)** the non-resident supplier chooses that this subsection apply to the supply of the goods; and
+
+  - **(b)** at the time of the election, the non-resident supplier reasonably expects that more than 50% of the value of the supplies made by the non-resident supplier to persons in New Zealand during the period of 12 months from the election will be made to persons who are not registered persons; and
+
+  - **(c)** the value of the supply is less than or equal to $1,000.
 
 - **(5)** Subsections (3), (4), (4B), and (4D) do not apply to supplies of telecommunications services.
 
@@ -89,17 +101,26 @@
 - Section 8(3): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(3): amended, on 1 October 2016, by section 54(1)﻿(a) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(3): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(3)﻿(a): replaced, on 1 December 2019, by section 10(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 8(3)﻿(ab): inserted, on 1 December 2019, by section 10(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(3)﻿(b): amended, on 1 October 2016, by section 54(1)﻿(b) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(3)﻿(c): inserted, on 1 October 2016, by section 54(1)﻿(c) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(4): amended, on 1 October 2016, by section 54(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(4B): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(4B): amended, on 1 December 2019, by section 10(2)﻿(a) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 8(4B): amended, on 1 December 2019, by section 10(2)﻿(b) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(4B): amended, on 1 October 2016, by section 54(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 8(4B)﻿(a): amended, on 1 December 2019, by section 10(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(4B)﻿(b): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 7(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 8(4B)﻿(b)﻿(i): amended, on 1 December 2019, by section 10(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 8(4B)﻿(b)﻿(ii): amended, on 1 December 2019, by section 10(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(4B)﻿(b)﻿(ii): amended (with effect on 1 April 2011), on 2 November 2012, by section 210 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 8(4C): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(4D): inserted, on 1 October 2016, by section 54(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 8(4E): inserted, on 1 December 2019, by section 10(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 8(4F): inserted, on 1 December 2019, by section 10(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(5): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(5): amended, on 1 October 2016, by section 54(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(5): amended, on 1 January 2005, by section 146(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

@@ -16,6 +16,14 @@
 
   - **(b)** the goods are intended solely for the use of a person temporarily resident in New Zealand for the purpose of serving as a member of any approved organisation, visiting force, expedition, or other body.
 
+- **(1B)** For the purposes of subsection (1), the value of distantly taxable goods does not include the amounts referred to in subsection (2)﻿(a), (c), and (d) if a registered person before the importation includes tax under section 8 at a rate of more than zero in the price of a supply of the goods.
+
+- **(1C)** For the purposes of determining whether an item of goods in a consignment is goods to which subsection (1B) applies, the price, before the importation, of the supply of the item is treated as not including tax under section 8 at a rate of more than zero unless the information available to the New Zealand Customs Service at the time of the importation of the item—
+
+  - **(a)** sufficiently identifies the item and the registered person who includes the tax in the price of the supply of the item:
+
+  - **(b)** is information relating to the item that is acceptable to the Commissioner for the purposes of this subsection.
+
 - **(2)** For the purposes of subsection (1), the value of goods imported into New Zealand shall be the sum of the following amounts (excluding any tax charged under this Act):
 
   - **(a)** the amount of the value of the goods determined in accordance with Schedule 4 of the Customs and Excise Act 2018 (whether or not duty is payable under that Act); and
@@ -85,6 +93,8 @@
 - Section 12(1)﻿(c): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(1A): inserted, on 27 September 2001, by section 3 of the Goods and Services Tax Amendment Act 2001 (2001 No 68).
 - Section 12(1A): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 12(1B): inserted, on 1 December 2019, by section 17 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 12(1C): inserted, on 1 December 2019, by section 17 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 12(2)﻿(a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(2)﻿(b): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(2)﻿(c): amended, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

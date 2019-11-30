@@ -1,6 +1,6 @@
-# Section 25A: Commissioner may approve use of symbols, etc, on electronically transmitted invoices and credit and debit notes
+# Section 25A: Commissioner may approve use of symbols, etc, on electronically transmitted invoices, receipts, and credit and debit notes
 
-- **(1)** The Commissioner may, for the purpose of facilitating the electronic transfer of tax invoices and credit or debit notes, approve the use in any such electronic transfer of symbols, abbreviations, or other notations to represent any particulars required by section 24 or 25 to be contained in a tax invoice or a credit or debit note.
+- **(1)** The Commissioner may, for the purpose of facilitating the electronic transfer of tax invoices, receipts, and credit or debit notes, approve the use in any such electronic transfer of symbols, abbreviations, or other notations to represent any particulars required by section 24, 24BAB, or 25 to be contained in a tax invoice, a receipt, or a credit or debit note.
 
 - **(2)** Any such approval—
 
@@ -13,3 +13,7 @@
 ## History
 
 - Section 25A: inserted, on 13 March 1992, by section 7 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 25A heading: amended, on 1 December 2019, by section 30(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 25A(1): amended, on 1 December 2019, by section 30(2)﻿(a) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 25A(1): amended, on 1 December 2019, by section 30(2)﻿(b) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 25A(1): amended, on 1 December 2019, by section 30(2)﻿(c) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

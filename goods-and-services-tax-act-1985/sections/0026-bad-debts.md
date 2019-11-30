@@ -32,6 +32,8 @@
 
 - **(4)** This section does not apply when the taxable supply is made by an agent to a principal as described in section 60(2B)﻿(b).
 
+- **(5)** This section does not apply when the taxable supply is made by a marketplace operator and section 26AA applies to the bad debt.
+
 ## History
 
 - Section 26(1): amended (with effect on 3 December 1985), on 8 August 1986, by section 21(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -43,3 +45,4 @@
 - Section 26(1A)﻿(a): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 26(3): inserted, on 17 July 2013, by section 135 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 26(4): inserted, on 30 March 2017, by section 364 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 26(5): inserted, on 1 December 2019, by section 31 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

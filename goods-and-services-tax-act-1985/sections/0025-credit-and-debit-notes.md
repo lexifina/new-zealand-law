@@ -6,9 +6,9 @@
 
   - **(aa)** the nature of that supply of goods and services has been fundamentally varied or altered; or
 
-  - **(aab)** section 8(4D) was incorrectly applied to the treatment of the supply, so that the services were treated as having been supplied in New Zealand when they should have been treated as being supplied outside New Zealand, for a supply—
+  - **(aab)** section 8(4D) or (4E) was incorrectly applied to the treatment of the supply, so that the goods or services were treated as having been supplied in New Zealand when they should have been treated as being supplied outside New Zealand, for a supply—
 
-    - **(i)** made by a non-resident supplier of services to which section 8(3)﻿(c) applies; and
+    - **(i)** made by a non-resident supplier of goods to which section 8(3)﻿(ab) applies or of services to which section 8(3)﻿(c) applies; and
 
     - **(ii)** for which no election was subsequently made under section 24(5B); or
 
@@ -17,6 +17,12 @@
   - **(abb)** section 11A(1)﻿(x) was incorrectly applied to the treatment of the supply, so that the supply was not zero-rated when it should have been, and the supplier did not subsequently make an election under section 24(5B); or
 
   - **(b)** the previously agreed consideration for that supply of goods and services has been altered (except as provided in subsection (1B)), whether due to the offer of a discount or otherwise; or
+
+  - **(bb)** the supply of goods is treated as being a supply of distantly taxable goods that is made in New Zealand and charged with tax at a rate of more than zero, and—
+
+    - **(i)** the supplier receives a declaration from the recipient, or other confirmation, that the amount of tax charged under section 12 on the importation into New Zealand of the goods was paid when the goods were imported; and
+
+    - **(ii)** the supplier reimburses the recipient for the amount of tax included in the consideration for the supply; or
 
   - **(c)** the goods and services or part of those goods and services supplied have been returned to the supplier,—
 
@@ -136,12 +142,16 @@
 
 - Section 25(1)﻿(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(1)﻿(aab): inserted, on 1 October 2016, by section 64(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 25(1)﻿(aab): amended, on 1 December 2019, by section 28(2)﻿(a) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 25(1)﻿(aab): amended, on 1 December 2019, by section 28(2)﻿(b) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 25(1)﻿(aab): amended (with effect on 1 October 2016), on 26 June 2019, by section 28(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 25(1)﻿(aab)﻿(i): amended, on 1 December 2019, by section 28(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 25(1)﻿(ab): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 25(1)﻿(abb): inserted, on 1 October 2016, by section 64(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 25(2)﻿(a): amended, on 21 June 2005, by section 157 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 25(1)﻿(b): amended, on 1 July 2018, by section 400(1) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25(1)﻿(bb): inserted, on 1 December 2019, by section 28(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 25(1B): inserted, on 1 July 2018, by section 400(2) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25(2)﻿(a): amended, on 21 June 2005, by section 157 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 25(2)﻿(b): amended, on 25 November 2003, by section 159(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 25(3)﻿(a)﻿(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 25(3)﻿(a)﻿(v): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

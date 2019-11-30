@@ -10,7 +10,7 @@
 
   - **(c)** sufficient records are maintained as required pursuant to section 24(7) where the supply is a supply of secondhand goods to which that section relates; or
 
-  - **(d)** the supply is a supply of services that is treated by section 5B as being made by the recipient and the recipient has accounted for the output tax charged in respect of the supply; or
+  - **(d)** the supply is a supply of goods or services that is treated by section 5B as being made by the recipient and the recipient has accounted for the output tax charged in respect of the supply; or
 
   - **(e)** the supply is a supply of goods and services that is treated as made under section 60B to a nominated person and that person maintains sufficient records as required by section 24(7B):
 
@@ -73,6 +73,8 @@
     - **(i)** physically performed in New Zealand; and
 
     - **(ii)** supplied to a non-resident person in New Zealand who is not a registered person; and
+
+  - **(dd)** an amount of output tax charged on a supply of distantly taxable goods to the extent that the supplier has, in relation to the supply, incurred liability for, returned, and paid, a consumption tax in another country or territory when the goods are supplied to a person in New Zealand who is not a registered person; and
 
   - **(e)** any amount calculated under sections 21D(1) and (3)﻿(a), 21F, and 21FB(2); and
 
@@ -233,9 +235,9 @@
 
     - **(ii)** each amount arising from the asset, which may be estimated using a method acceptable to the Commissioner if adequate records are not available, that affects under subsection (3K) the calculation of the registered person’s input tax before the election date and is included in the operating costs of the asset in the period of 7 years before the election date.
 
-- **(3L)** For the purposes of subsection (3), for a non-resident person who is registered under section 54B, input tax may be deducted only to the extent to which the goods or services are used for, or are available for use in, making taxable supplies, treating all the supplies made by the person as if they were made and received in New Zealand.
+- **(3L)** For the purposes of subsection (3), for a non-resident person who is registered under section 54B or is a supplier of distantly taxable goods or remote services to which section 8(3)﻿(ab) or (c) applies, input tax may be deducted only to the extent to which the goods or services are used for, or are available for use in, making taxable supplies, treating all the supplies made by the person as if they were made and received in New Zealand.
 
-- **(3LB)** Subsection (3LC) applies for the purposes of subsection (3) and despite subsection (3L), when a non-resident person who is registered under section 54B has paid tax under section 12(1) in relation to the importation of goods.
+- **(3LB)** Subsection (3LC) applies for the purposes of subsection (3) and despite subsection (3L), when a non-resident person who is registered under section 54B, or is a supplier of distantly taxable goods or remote services to which section 8(3)﻿(ab) or (c) applies, has paid tax under section 12(1) in relation to the importation of goods.
   However, subsection (3LC) does not apply if the non-resident person—
 
   - **(a)** is the person in New Zealand who receives the goods; and
@@ -263,9 +265,9 @@
 - **(4B)** A person who is treated under section 5(23) as a supplier of goods under section 11(1)﻿(mb) is denied a deduction under subsection (3) in relation to the supply.
   However, this subsection does not apply to a person required to account for tax under section 5(23) who is either a registered person or later becomes a registered person and uses the relevant goods for making taxable supplies.
 
-- **(4C)** For a supply of remote services to which section 8(3)﻿(c) applies, a recipient of the supply is denied a deduction of input tax in relation to the supply unless the recipient has obtained a tax invoice under section 24(5B).
+- **(4C)** For a supply of distantly taxable goods by a non-resident to which section 8(3)﻿(ab) applies or a supply of remote services to which section 8(3)﻿(c) applies, a recipient of the supply is denied a deduction of input tax in relation to the supply unless the recipient has obtained a tax invoice under section 24(5B) or (5BB).
 
-- **(4D)** Subsection (4C) does not apply to a supply of remote services that is treated by section 5B as being made by the recipient and the recipient has accounted for the output tax charged on the supply.
+- **(4D)** Subsection (4C) does not apply to a supply of distantly taxable goods to which section 8(3)﻿(ab) applies or of remote services, that is treated by section 5B as being made by the recipient, if the recipient has accounted for the output tax charged on the supply.
 
 - **(5)** If, in relation to any taxable period and any registered person, the total amount that may be deducted under subsection (3) exceeds the aggregate amount of the output tax of that registered person attributable to that taxable period, the amount of the excess shall, subject to this Act, be refunded to that registered person by the Commissioner pursuant to section 46.
 
@@ -278,6 +280,7 @@
 - Section 20(2)﻿(c): added (with effect on 3 December 1985), on 8 August 1986, by section 17(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 20(2)﻿(c): amended, on 1 January 2005, by section 154(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(2)﻿(d): added, on 1 January 2005, by section 154(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(2)﻿(d): amended, on 1 December 2019, by section 21(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 20(2)﻿(d): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(2)﻿(e): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3)﻿(a): amended, on 25 November 2003, by section 154(3)﻿(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -322,6 +325,7 @@
 - Section 20(3)﻿(da): repealed, on 1 August 1990, by section 8(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 20(3)﻿(db): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3)﻿(dc): inserted, on 1 October 2016, by section 60(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 20(3)﻿(dd): inserted, on 1 December 2019, by section 21(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 20(3)﻿(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3)﻿(e): amended, on 30 March 2017, by section 356(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3)﻿(ea): repealed, on 10 October 2000 (applying on 10 October 2000), by section 99(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -359,7 +363,9 @@
 - Section 20(3KB): inserted (with effect on 15 May 2018), on 18 March 2019, by section 301(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(3KC): inserted (with effect on 15 May 2018), on 18 March 2019, by section 301(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(3L): inserted, on 1 April 2014, by section 130(6) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20(3L): amended, on 1 December 2019, by section 21(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 20(3LB): inserted (with effect on 1 April 2014), on 30 June 2014, by section 190(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 20(3LB): amended, on 1 December 2019, by section 21(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 20(3LC): inserted (with effect on 1 April 2014), on 30 June 2014, by section 190(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 20(3M): inserted, on 1 April 2014, by section 130(6) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(4): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -372,5 +378,9 @@
 - Section 20(4B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4B): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 190(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 20(4C): inserted, on 1 October 2016, by section 60(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 20(4C): amended, on 1 December 2019, by section 21(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 20(4C): amended, on 1 December 2019, by section 21(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 20(4D): inserted, on 1 October 2016, by section 60(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 20(4D): amended, on 1 December 2019, by section 21(7)﻿(a) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 20(4D): amended, on 1 December 2019, by section 21(7)﻿(b) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 20(5): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

@@ -78,7 +78,7 @@
 
     - **(ii)** the branch or division had given any consideration for the supply.
 
-- **(3E)** The value of a supply of services that is treated by section 8(4B) as being made in New Zealand is the amount that, before the addition of the tax charged, is equal to the amount of the consideration for the supply.
+- **(3E)** The value of a supply of goods or services that is treated by section 8(4B) as being made in New Zealand is the amount that, before the addition of the tax charged, is equal to the amount of the consideration for the supply.
 
 - **(4)** Where any supply of goods is a supply which would, but for section 11(3) or (3C), be charged with tax at the rate of 0%, the consideration in money for that supply shall be deemed to be an amount equal to the purchase price of those goods to the supplier:
 
@@ -112,6 +112,22 @@
   A supply of common property by a unit title body corporate has a zero value.
 
 - **(7B)** If goods and services are treated as supplied by a person under section 5(23), the value of the supply is an amount equal to the consideration for the supply first made to the recipient.
+
+- **(7C)** Where a redeliverer makes a supply of distantly taxable goods to a recipient under section 60E, the value of the supply is an amount equal to the consideration paid for the goods by the recipient.
+
+- **(7D)** Where an operator of a marketplace makes a supply of remote services or distantly taxable goods under section 60C or 60D to a recipient who accepts an offer by the operator of a reduction in the price of the supply to the recipient, the supply is made for the reduced price.
+
+- **(7E)** Where a person makes a supply of services to the recipient of a supply of goods that include distantly taxable goods, and the supply of services includes services (the *related services*) that relate to the distantly taxable goods, the consideration for the related services is part of the consideration for the supply of the distantly taxable goods if—
+
+  - **(a)** the consideration for the supply of the related services is determined by reference to the items included in the supply of distantly taxable goods; and
+
+  - **(b)** the supply of services is made or arranged or facilitated by the supplier or underlying supplier of the distantly taxable goods; and
+
+  - **(c)** the supply of related services is directly in connection with the distantly taxable goods or is of insurance of the goods; and
+
+  - **(d)** the supply of related services would be chargeable with tax at the rate of 0% in the absence of this subsection; and
+
+  - **(e)** the supply of related services and the supply of distantly taxable goods do not form a single supply.
 
 - **(8)** Where goods and services are deemed to be supplied by a person under section 5(3) and the goods and services were acquired before 1 October 1986, the consideration in money for either supply shall be deemed to be the lesser of—
 
@@ -226,6 +242,7 @@
 - Section 10(3D)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3D)﻿(b)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3E): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3E): amended, on 1 December 2019, by section 13(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 10(4): substituted (with effect on 3 December 1985), on 8 August 1986, by section 8(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 10(4): amended, on 6 October 2009, by section 708 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 10(4) first proviso: amended, on 1 April 1993, by section 4 of the Goods and Services Tax Amendment Act 1993 (1993 No 10).
@@ -247,6 +264,9 @@
 - Section 10(7A): amended (with effect on 26 February 2015), on 24 February 2016, by section 275(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 10(7A): amended, on 1 April 2014, by section 124 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 10(7B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 9(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 10(7C): inserted, on 1 December 2019, by section 13(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 10(7D): inserted, on 1 December 2019, by section 13(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 10(7E): inserted, on 1 December 2019, by section 13(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 10(8): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 9(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 10(8): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 89(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(8)﻿(a): amended, on 12 December 1995, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).

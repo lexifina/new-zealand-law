@@ -142,6 +142,8 @@
 
 - **(1C)** For the purposes of subsection (1)﻿(jb), the services that are the arranging of the underlying services may include more than 1 supply if the supplies are made to facilitate the supply of the underlying services.
 
+- **(1D)** Subsection (1)﻿(a), (c), (cb), (d), and (f) do not apply to a supply, by a registered person who is a redeliverer and supplier under section 60E, of services in relation to a supply of distantly taxable goods that is charged with tax under section 8 at a rate of more than zero.
+
 - **(2)** Subsection (1)﻿(k) and (1)﻿(l) do not apply to a supply of services under an agreement that is entered into, whether directly or indirectly, with a person (person A) who is a non-resident if—
 
   - **(a)** the performance of the services is, or it is reasonably foreseeable at the time the agreement is entered into that the performance of the services will be, received in New Zealand by another person (person B), including—
@@ -207,6 +209,7 @@
 - Section 11A(1)﻿(x): inserted, on 1 October 2016, by section 58(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 11A(1B): substituted, on 1 January 2005, by section 145(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 11A(1C): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1D): inserted, on 1 December 2019, by section 16(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 11A(2): amended, on 25 November 2003, by section 149(7) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(3): amended, on 17 October 2002 (applying on and after 1 August 2002), by section 100(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 11A(3B): inserted, on 30 June 2014, by section 189(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

@@ -1,6 +1,6 @@
 # Section 51B: Persons treated as registered
 
-- **(1)** For the purposes of Parts 3 and 6, and of Part 9 of the Tax Administration Act 1994, the following are treated as registered persons:
+- **(1)** For the purposes of Parts 3 and 6, and of Part 9 of the Tax Administration Act 1994, the following are treated as registered persons making supplies in the course or furtherance of a taxable activity:
 
   - **(a)** a person who is not otherwise a registered person but who supplies goods or services, representing that tax is charged on the supply:
 
@@ -32,14 +32,22 @@
 
   - **(b)** the Commissioner so determines, on application by the person.
 
-- **(7)** For the purposes of this Act, in relation to a supply of remote services to which section 8(3)﻿(c) applies, a recipient who is treated as a supplier under section 5(27) is treated as registered from the date on which the services are physically performed.
+- **(7)** For the purposes of this Act, if a recipient is treated as a supplier under section 5(27) of—
+
+  - **(a)** a supply of distantly taxable goods to which section 8(3)﻿(ab) applies, or that is supplied by a resident, the recipient is treated as registered from the date on which the supply of the goods is made:
+
+  - **(b)** a supply of remote services to which section 8(3)﻿(c) applies, or that is supplied by an agent under section 60(1AB) or by an operator of a marketplace under section 60C or 60D, the recipient is treated as registered from the date on which the services are physically performed.
+
+- **(8)** For the purposes of this Act, in relation to a supply of goods by a non-resident through a marketplace, a person who is treated as a supplier under section 5(28) is treated as registered from the date on which the supply is made.
 
 ## History
 
 - Section 51B: inserted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 158(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 51B(1): amended, on 1 December 2019, by section 34(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 51B(1)﻿(b): replaced, on 30 March 2017, by section 366 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 51B(1)﻿(d): inserted, on 1 April 2014, by section 138 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 51B(4): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(6): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 51B(7): inserted, on 1 October 2016, by section 67 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 51B(7): replaced, on 1 December 2019, by section 34(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 51B(8): inserted, on 1 December 2019, by section 34(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

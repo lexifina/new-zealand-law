@@ -100,13 +100,17 @@
 
   **electronic marketplace**—
 
-  - **(a)** means a marketplace that is operated by electronic means through which a person (the underlying supplier) makes a supply of remote services by electronic means through another person (the operator of the marketplace) to a third person (the recipient); and
+  - **(a)** means a marketplace that is operated by electronic means through which a person (the underlying supplier) makes a supply of goods, or of remote services by electronic means, through another person (the operator of the marketplace) to a third person (the recipient); and
 
   - **(b)** includes a website, internet portal, gateway, store, distribution platform, or other similar marketplace; and
 
   - **(c)** does not include a marketplace that solely processes payments
 
   **emissions unit** means a unit as defined in section 4(1) of the Climate Change Response Act 2002
+
+  **entry value threshold** means $1,000
+
+  **estimated customs value**, for an item of goods, means the value of the item determined by the supplier under section 10B for comparison with the entry value threshold
 
   **exempt supply** means a supply that is exempt from tax pursuant to section 14
 
@@ -208,7 +212,7 @@
 
   - **(a)** an electronic marketplace:
 
-  - **(b)** a marketplace approved under section 60D as a supplier of remote services
+  - **(b)** a marketplace approved under section 60D as a supplier of distantly taxable goods or remote services
 
   **member** includes a partner, a joint venturer, a trustee, or a member of an unincorporated body
 
@@ -302,11 +306,23 @@
 
   **public purpose Crown-controlled company** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
+  **quarter** means a quarter as defined in section YA 1 of the Income Tax Act 2007
+
   **Railways assets and liabilities, Railways assets**, and **Railways liabilities** have the same meaning as in section EZ 68 of the Income Tax Act 2007
 
   **Railways vesting** has the same meaning as in section EZ 68 of the Income Tax Act 2007
 
   **recipient**, in relation to any supply of goods and services, means the person receiving the supply
+
+  **redeliverer**, for a supply of goods and a recipient of the supply, means a person who, under an arrangement with the recipient, delivers the goods from outside New Zealand at a place in New Zealand or arranges or assists the delivery of the goods from outside New Zealand at a place in New Zealand and—
+
+  - **(a)** provides the use of an address outside New Zealand to which the goods are delivered:
+
+  - **(b)** arranges or assists the use of an address outside New Zealand to which the goods are delivered:
+
+  - **(c)** purchases the goods outside New Zealand as an agent of the recipient:
+
+  - **(d)** arranges or assists the purchase of the goods outside New Zealand
 
   **refiner of fine metal** means any person who satisfies the Commissioner that, in the regular course of business, that person converts or refines any fine metal
 
@@ -410,6 +426,8 @@
 
   **unconditional gift** means a payment voluntarily made to any non-profit body for the carrying on or carrying out of the purposes of that non-profit body and in respect of which no identifiable direct valuable benefit arises or may arise in the form of a supply of goods and services to the person making that payment, or any other person where that person and that other person are associated persons; but does not include any payment made by the Crown or a public authority
 
+  **underlying supplier**, for a supply of goods or services that is supplied by the operator of a marketplace under section 60C or 60D, means the person who would be the supplier of the goods and services in the absence of sections 60C and 60D
+
   **unincorporated body** means an unincorporated body of persons, including a partnership, a joint venture, and the trustees of a trust
 
   **unit title body corporate** means a body corporate under the Unit Titles Act 2010, other than a body corporate of a retirement village registered under the Retirement Villages Act 2003
@@ -458,7 +476,10 @@
 - Section 2(1) *dwelling* paragraph (b)﻿(ii): amended (with effect on 1 April 2011), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *dwelling* paragraph (b)﻿(iii): inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *electronic marketplace*: inserted, on 1 October 2016, by section 52(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 2(1) *electronic marketplace* paragraph (a): amended, on 1 December 2019, by section 5(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *emissions unit*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 704(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) *entry value threshold*: inserted, on 1 December 2019, by section 5(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 2(1) *estimated customs value*: inserted, on 1 December 2019, by section 5(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *going concern*: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) *goods*: amended, on 1 October 2016, by section 52(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -483,6 +504,7 @@
 - Section 2(1) *local authority* paragraph (b)﻿(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *loyalty programme*: inserted, on 6 October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *marketplace*: inserted, on 1 October 2016, by section 52(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 2(1) *marketplace* paragraph (b): amended, on 1 December 2019, by section 5(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *member*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *name*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 2(1) *new fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -517,8 +539,10 @@
 - Section 2(1) *public authority*: amended (with effect in relation to the Parliamentary Service on 1 October 1986 and in relation to the Office of the Clerk of the House of Representatives on 1 August 1988), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *public authority*: amended, on 10 April 1995, by section 2(2)﻿(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) *public purpose Crown-controlled company*: inserted, on 18 March 2019, by section 295(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 2(1) *quarter*: inserted, on 1 December 2019, by section 5(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *Railways assets and liabilities, Railways assets*, and *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *Railways vesting*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 2(1) *redeliverer*: inserted, on 1 December 2019, by section 5(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *refiner of fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *regional fuel tax*: inserted, on 27 June 2018, by section 7(2) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 2(1) *remote services*: inserted, on 1 October 2016, by section 52(9) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -559,6 +583,7 @@
 - Section 2(1) *trustee*: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) *unconditional gift*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *unconditional gift*: amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Section 2(1) *underlying supplier*: inserted, on 1 December 2019, by section 5(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) *unincorporated body*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *unit title body corporate*: inserted (with effect on 1 October 1986), on 24 February 2016, by section 273(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *unit title body corporate*: replaced (with effect on 20 June 2011), on 24 February 2016, by section 273(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
