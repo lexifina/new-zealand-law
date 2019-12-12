@@ -1,0 +1,21 @@
+# Section 15: Schedule 3 amended
+
+In Schedule 3, replace clause 39 with:
+
+## 39: Additional persons to whom delegations can be made
+
+- **(1)** The board may, in relation to the Fund, delegate any of the functions or powers of the board or the entity to all or any of the following, despite section 73(1)﻿(d) of the Crown Entities Act 2004:
+
+  - **(a)** a person appointed to undertake the investment of any part of the Fund under section 62:
+
+  - **(b)** a custodian:
+
+  - **(c)** a Fund investment vehicle that is formed or controlled under section 59A.
+
+- **(2)** The board may, in relation to the VCF, delegate any of the functions or powers of the board or the entity to all or any of the following, despite section 73(1)﻿(d) of the Crown Entities Act 2004:
+
+  - **(a)** a person appointed to undertake the investment of any part of the VCF under section 29 of the Venture Capital Fund Act 2019:
+
+  - **(b)** a person appointed under section 30 of the Venture Capital Fund Act 2019 to act as custodian of the VCF, or any part of the VCF:
+
+  - **(c)** a VCF investment vehicle that is formed or controlled under section 25 of the Venture Capital Fund Act 2019.
