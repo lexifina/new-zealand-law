@@ -26,8 +26,14 @@
 
   - **(d)** a body corporate that is incorporated outside New Zealand but that has a place of business in New Zealand:
 
-  - **(e)** a department or other Crown agency.
+  - **(e)** a department or other Crown agency:
+
+  - **(f)** a public sector organisation.
 
 - **(6)** The application is an application for confirmation that the person specified by the applicant is the registered PICA for a NAIT animal.
 
 - **(7)** The administrator must determine the application by confirming or denying that the person is the registered PICA for the animal.
+
+## History
+
+- Section 45(5)﻿(f): inserted, on 14 December 2019, by section 18 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).

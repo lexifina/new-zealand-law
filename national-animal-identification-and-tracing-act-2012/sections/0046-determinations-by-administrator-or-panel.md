@@ -40,7 +40,7 @@
 
 ### Core data: personal information or not personal information
 
-- **(8)** A department or other Crown agency may make the application described in subsection (9).
+- **(8)** A department or other Crown agency or a public sector organisation may make the application described in subsection (9).
 
 - **(9)** The application is an application for access to core data, whether or not it is personal information.
 
@@ -58,7 +58,9 @@
 
   - **(d)** a body corporate that is incorporated outside New Zealand but that has a place of business in New Zealand:
 
-  - **(e)** a department or other Crown agency.
+  - **(e)** a department or other Crown agency:
+
+  - **(f)** a public sector organisation.
 
 - **(12)** The application is an application for access to non-core data, whether or not it is personal information.
 
@@ -93,3 +95,8 @@
   - **(b)** the linking and access do not compromise the operation of the NAIT information system.
 
 - **(20)** The administrator or the panel must decline the application if not satisfied as described in this section.
+
+## History
+
+- Section 46(8): amended, on 14 December 2019, by section 19(1) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 46(11)﻿(f): inserted, on 14 December 2019, by section 19(2) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).

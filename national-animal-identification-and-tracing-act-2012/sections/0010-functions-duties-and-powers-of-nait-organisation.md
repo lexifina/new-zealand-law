@@ -30,6 +30,10 @@
 
       - **(C)** identifies the expectations of those persons who have an interest in the NAIT scheme; and
 
+      - **(D)** specify the measures by which the NAIT organisation’s performance of its functions and duties under this Act (including any function or duty specified under subsection (2)) will be assessed; and
+
+      - **(E)** specify how the NAIT organisation’s activities will be independently audited against those measures; and
+
   - **(b)** modify its constitution or rules to—
 
     - **(i)** indicate that it is the NAIT organisation designated under this Act; and
@@ -40,9 +44,21 @@
 
     - **(iv)** enable it to meet its obligations under this Act or any regulations made under this Act; and
 
-  - **(c)** perform any function or duty that the Minister directs under subsection (2).
+  - **(c)** in the event that an appointment is made under section 9(1)﻿(a) or (b), ensure that there is continuity of access to the NAIT information system (before and after the appointment) by persons entitled to access it under Part 4; and
 
-- **(2)** The Minister may, after consulting the NAIT organisation and any other persons that the Minister considers appropriate, direct the NAIT organisation in writing to perform a function or duty, other than a function or duty specified in subsection (1), provided the function or duty is consistent with the NAIT organisation's obligations under this Act or any regulations made under this Act.
+  - **(d)** arrange for its activities to be independently audited each year against the measures specified in the national operations plan; and
+
+  - **(e)** perform any function or duty that the Minister directs under subsection (2).
+
+- **(2)** The Minister may, after consulting the NAIT organisation and any other persons that the Minister considers appropriate, direct the NAIT organisation in writing to perform a function or duty, including a function or duty specified in subsection (1), provided the function or duty is consistent with the NAIT organisation's obligations under this Act or any regulations made under this Act.
+
+- **(2A)** The Minister must present a direction made under subsection (2) to Parliament.
+
+- **(2B)** The NAIT organisation must perform its function under subsection (1)﻿(c)—
+
+  - **(a)** in accordance with the terms of any agreement entered into by the NAIT organisation and the Crown; or
+
+  - **(b)** if there is no agreement, in accordance with any direction of the Minister given under subsection (2).
 
 - **(3)** The NAIT organisation—
 
@@ -64,7 +80,9 @@
 
   - **(a)** must, on an annual basis, review any national operations plan that is implemented under subsection (1)﻿(a)﻿(x); and
 
-  - **(b)** must amend the plan if the NAIT organisation considers an amendment necessary or desirable in the light of the purpose of this Act.
+  - **(b)** must amend the plan if the NAIT organisation considers an amendment necessary or desirable in the light of the purpose of this Act; and
+
+  - **(c)** must, as soon as practicable after the review is completed, provide the Minister with the findings of the review.
 
 - **(6)** Despite subsection (1)﻿(a)﻿(x) or (5), the Minister—
 
@@ -74,6 +92,8 @@
 
 - **(7)** The NAIT organisation must, when performing its functions or duties or exercising its powers,—
 
+  - **(aaa)** have regard to the Government’s priorities and expectations notified under section 9B; and
+
   - **(a)** have regard to any policies that the Minister issues under section 12; and
 
   - **(b)** comply with any standards that the Minister issues under section 12.
@@ -82,6 +102,16 @@
 
 ## History
 
+- Section 10(1)﻿(a)﻿(x)﻿(D): inserted, on 14 December 2019, by section 8(1) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 10(1)﻿(a)﻿(x)﻿(E): inserted, on 14 December 2019, by section 8(1) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 10(1)﻿(c): replaced, on 14 December 2019, by section 8(2) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 10(1)﻿(d): inserted, on 14 December 2019, by section 8(2) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 10(1)﻿(e): inserted, on 14 December 2019, by section 8(2) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 10(2): amended, on 14 December 2019, by section 8(3) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 10(2A): inserted, on 14 December 2019, by section 8(4) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 10(2B): inserted, on 14 December 2019, by section 8(4) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Section 10(3)﻿(b): replaced, on 26 March 2015, by section 4(1) of the National Animal Identification and Tracing Amendment Act 2015 (2015 No 26).
 - Section 10(3A): inserted, on 26 March 2015, by section 4(2) of the National Animal Identification and Tracing Amendment Act 2015 (2015 No 26).
 - Section 10(3B): inserted, on 26 March 2015, by section 4(2) of the National Animal Identification and Tracing Amendment Act 2015 (2015 No 26).
+- Section 10(5)﻿(c): inserted, on 14 December 2019, by section 8(5) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 10(7)﻿(aaa): inserted, on 14 December 2019, by section 8(6) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).

@@ -84,7 +84,7 @@ In this Act, unless the context otherwise requires,—
 
 **personal information** has the same meaning as in section 2(1) of the Privacy Act 1993
 
-**PICA** means a natural person in day-to-day charge of a NAIT animal
+**PICA** means a natural person or body corporate in day-to-day charge of a NAIT animal
 
 **PICA delegate** means a natural person—
 
@@ -94,7 +94,19 @@ In this Act, unless the context otherwise requires,—
 
 **place** includes any land, building, conveyance, craft, or structure
 
+**public sector organisation** means—
+
+- **(a)** an organisation named or specified in Schedule 1 of the Ombudsmen Act 1975:
+
+- **(b)** an organisation named in Schedule 1 of the Official Information Act 1982:
+
+- **(c)** a local authority or public body named or specified in Schedule 1 of the Local Government Official Information and Meetings Act 1987:
+
+- **(d)** a council-controlled organisation within the meaning of section 6 of the Local Government Act 2002
+
 **rating unit** has the same meaning as in section 2 of the Rating Valuations Act 1998
+
+**registered location** means, in relation to a NAIT device, the location that is registered with the NAIT organisation for that device
 
 **saleyard** means any place where the core business is the sale of animals, including NAIT animals, by public sale
 
@@ -112,3 +124,6 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *animal movement*: replaced, on 23 August 2018, by section 4(1) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
 - Section 4 *other location*: inserted, on 23 August 2018, by section 4(2) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+- Section 4 *PICA*: replaced, on 14 December 2019, by section 5(2) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 4 *public sector organisation*: inserted, on 14 December 2019, by section 5(1) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 4 *registered location*: inserted, on 14 December 2019, by section 5(1) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).

@@ -14,9 +14,11 @@
 
   - **(b)** be in the prescribed form; and
 
-  - **(c)** be accompanied by the prescribed fee (if any).
+  - **(c)** be accompanied by the fee required by regulations (if any).
 
 - **(4)** For the purpose of assessing an application, the NAIT organisation may require the applicant to supply information additional to that contained in the application.
+
+- **(4A)** The NAIT organisation may, if it thinks fit, waive the fee payable for an application, in whole or in part, or in any particular case or class of cases.
 
 - **(5)** The NAIT organisation must, within 20 working days of the date on which the application was submitted,—
 
@@ -63,3 +65,8 @@
   - **(a)** the accreditation standards for an entity that is an individual and the accreditation standards for an entity that is an organisation may differ:
 
   - **(b)** the conditions, restrictions, or other requirements for an accredited entity that is an individual and the conditions, restrictions, or other requirements for an accredited entity that is an organisation may differ.
+
+## History
+
+- Section 20(3)﻿(c): amended, on 14 December 2019, by section 10(1) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Section 20(4A): inserted, on 14 December 2019, by section 10(2) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).

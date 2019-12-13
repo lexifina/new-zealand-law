@@ -22,4 +22,10 @@
 
   - **(b)** the persons described in section 41(4)﻿(c) have access by the means provided for in the agreement:
 
+  - **(ba)** a person authorised under section 48A has access to core data for a purpose specified in section 40:
+
   - **(c)** other persons must apply for access under section 43.
+
+## History
+
+- Section 42(7)﻿(ba): inserted, on 14 December 2019, by section 17 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).

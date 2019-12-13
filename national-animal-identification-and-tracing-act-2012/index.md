@@ -10,6 +10,7 @@
 ### Part 1: Preliminary provisions
 
 - [Section 3: Purpose](sections/0003-purpose.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Meaning of NAIT location](sections/0005-meaning-of-nait-location.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
@@ -19,7 +20,10 @@
 - [Section 7: NAIT Limited or other entity to act as NAIT organisation for specified period](sections/0007-nait-limited-or-other-entity-to-act-as-nait-organisation-for-specified.md)
 - [Section 8: Process for designating NAIT organisation](sections/0008-process-for-designating-nait-organisation.md)
 - [Section 9: Minister may appoint 1 or more persons to perform functions or duties, or exercise powers, of NAIT organisation](sections/0009-minister-may-appoint-1-or-more-persons-to-perform-functions-or-duties.md)
+- [Section 9A: Minister may appoint person to attend meetings of board](sections/0009a-minister-may-appoint-person-to-attend-meetings-of-board.md)
+- [Section 9B: Minister may notify Government priorities and expectations](sections/0009b-minister-may-notify-government-priorities-and-expectations.md)
 - [Section 10: Functions, duties, and powers of NAIT organisation](sections/0010-functions-duties-and-powers-of-nait-organisation.md)
+- [Section 10A: Additional reporting obligations](sections/0010a-additional-reporting-obligations.md)
 - [Section 11: Board or governing body of NAIT organisation may delegate functions, duties, and powers](sections/0011-board-or-governing-body-of-nait-organisation-may-delegate-functions-du.md)
 - [Section 12: Minister may issue, amend, or revoke policies and standards](sections/0012-minister-may-issue-amend-or-revoke-policies-and-standards.md)
 - [Section 13: NAIT organisation must provide Minister with requested information](sections/0013-nait-organisation-must-provide-minister-with-requested-information.md)
@@ -33,6 +37,7 @@
 - [Section 21: NAIT organisation may suspend or revoke accreditation of information providers or entities dealing with NAIT animals](sections/0021-nait-organisation-may-suspend-or-revoke-accreditation-of-information-p.md)
 - [Section 22: NAIT organisation must keep register of information providers and accredited entities dealing with NAIT animals](sections/0022-nait-organisation-must-keep-register-of-information-providers-and-accr.md)
 - [Section 23: NAIT organisation to assess performance of information providers and accredited entities dealing with NAIT animals](sections/0023-nait-organisation-to-assess-performance-of-information-providers-and-a.md)
+- [Section 23A: NAIT organisation must provide copy of core data at Minister’s request](sections/0023a-nait-organisation-must-provide-copy-of-core-data-at-ministers-request.md)
 
 ### Part 3: Obligations of persons participating in NAIT scheme
 
@@ -62,13 +67,20 @@
 *Movement and compliance*
 
 - [Section 31: Obligation to declare movement of NAIT animals](sections/0031-obligation-to-declare-movement-of-nait-animals.md)
+- [Section 31A: Obligation on person who moves NAIT animals](sections/0031a-obligation-on-person-who-moves-nait-animals.md)
 
 #### Subpart 2: Other obligations
+
+> Heading: inserted, on 14 December 2019, by section 15 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 
 
 *Death, loss, or export of animals*
 
 - [Section 32: Obligation to declare death, loss, or export](sections/0032-obligation-to-declare-death-loss-or-export.md)
+
+*Certain livestock that are not NAIT animals*
+
+- [Section 32A: Obligation to declare certain livestock that are not NAIT animals](sections/0032a-obligation-to-declare-certain-livestock-that-are-not-nait-animals.md)
 
 *Provision of information*
 
@@ -94,6 +106,7 @@
 - [Section 46: Determinations by administrator or panel](sections/0046-determinations-by-administrator-or-panel.md)
 - [Section 47: Method of, and conditions on, access](sections/0047-method-of-and-conditions-on-access.md)
 - [Section 48: Notification of determinations](sections/0048-notification-of-determinations.md)
+- [Section 48A: Authorised Ministry officers may access core data](sections/0048a-authorised-ministry-officers-may-access-core-data.md)
 - [Section 49: Publication of statistics](sections/0049-publication-of-statistics.md)
 - [Section 50: Complaints procedure](sections/0050-complaints-procedure.md)
 - [Section 51: Relationship with other laws](sections/0051-relationship-with-other-laws.md)
@@ -145,9 +158,11 @@
 
 - [Section 74: Repeal of Animal Identification Act 1993](sections/0074-repeal-of-animal-identification-act-1993.md)
 - [Section 75: Amendments to other enactments](sections/0075-amendments-to-other-enactments.md)
+- [Section 76: Exemption from Act for local authorities and rangers acting under Impounding Act 1955](sections/0076-exemption-from-act-for-local-authorities-and-rangers-acting-under-impo.md)
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: NAIT animals](schedules/0001-nait-animals.md)
 - [Schedule 2: Compliance and enforcement](schedules/0002-compliance-and-enforcement/index.md)
 - [Schedule 3: Provisions applying where material is incorporated by reference in regulations made under section 70](schedules/0003-provisions-applying-where-material-is-incorporated-by-reference-in-reg/index.md)

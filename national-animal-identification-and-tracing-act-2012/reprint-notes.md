@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): section 40
+National Animal Identification and Tracing Amendment Act 2019
 
 National Animal Identification and Tracing Amendment Act 2018
 
@@ -28,12 +28,6 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
 National Animal Identification and Tracing Amendment Act 2015
-
-Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
-
-Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
-
-Public Finance Amendment Act 2013 (2013 No 50): section 104
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 

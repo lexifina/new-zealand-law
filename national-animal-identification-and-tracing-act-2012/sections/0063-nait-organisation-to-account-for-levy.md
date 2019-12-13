@@ -15,3 +15,13 @@
     - **(ii)** the financial results of all of the organisation's activities involving the use of the money paid as levy in the year or the use of assets the organisation has at the end of the year as a result of money paid as levy in the year.
 
 - **(2)** The NAIT organisation must ensure that the statements are audited within 5 months after the end of the year.
+
+- **(3)** The NAIT organisation must provide the Minister with—
+
+  - **(a)** a copy of the statements as soon as practicable after they have been prepared; and
+
+  - **(b)** the findings of the audit as soon as practicable after the audit is completed.
+
+## History
+
+- Section 63(3): inserted, on 14 December 2019, by section 23 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
