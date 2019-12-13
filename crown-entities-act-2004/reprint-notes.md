@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): section 17
+
 Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): section 12
 
 Statutes Amendment Act 2019 (2019 No 56):
