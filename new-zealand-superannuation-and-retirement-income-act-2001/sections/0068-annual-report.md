@@ -14,10 +14,11 @@ The annual report of the Guardians prepared each financial year under Part 4 of 
 
 - **(f)** a statement signed by the chairperson of the board and the chief executive of the Guardians (if any) certifying whether or not the investment policies, standards, and procedures for the Fund have been complied with throughout that financial year; and
 
-- **(g)** a schedule of the investment managers and custodians used by the Guardians during that financial year and the classes of investments for which each was responsible.
+- **(g)** a schedule of the investment managers and custodians used by the Guardians in relation to the Fund during that financial year and the classes of investments for which each was responsible.
 
 ## History
 
 - Section 68: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(d): amended, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 68(g): amended, on 14 December 2019, by section 11 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).

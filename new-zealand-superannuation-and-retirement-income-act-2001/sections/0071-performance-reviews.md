@@ -1,6 +1,6 @@
 # Section 71: Performance reviews
 
-- **(1)** From time to time, there must be conducted a review of how effectively and efficiently the Guardians are performing their functions.
+- **(1)** From time to time, there must be conducted a review of how effectively and efficiently the Guardians are performing their functions in relation to the Fund.
 
 - **(2)** The first performance review must be conducted as soon as practicable after 1 July 2003.
 
@@ -8,9 +8,9 @@
 
 - **(4)** The Minister must set the terms of reference for the review, which must include (without limitation) requirements that the reviewer form an opinion about—
 
-  - **(a)** whether or not the investment policies, standards, and procedures, established by the Guardians are appropriate to the Fund; and
+  - **(a)** whether or not the investment policies, standards, and procedures, established by the Guardians in relation to the Fund are appropriate to the Fund; and
 
-  - **(b)** whether or not the investment policies, standards, and procedures, established by the Guardians have been complied with in all material respects; and
+  - **(b)** whether or not the investment policies, standards, and procedures, established by the Guardians in relation to the Fund have been complied with in all material respects; and
 
   - **(c)** the investment performance of the Fund.
 
@@ -25,3 +25,9 @@
 - **(7)** The Minister must present a copy of the report to the House of Representatives as soon as practicable after receiving it.
 
 - **(8)** The costs of conducting a performance review must be met out of money appropriated by Parliament for the purpose.
+
+## History
+
+- Section 71(1): amended, on 14 December 2019, by section 12(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section 71(4)﻿(a): amended, on 14 December 2019, by section 12(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section 71(4)﻿(b): amended, on 14 December 2019, by section 12(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).

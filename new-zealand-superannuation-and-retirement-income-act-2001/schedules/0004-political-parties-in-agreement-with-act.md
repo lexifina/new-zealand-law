@@ -20,7 +20,9 @@ New Zealand National Party
 
 > Schedule 4 Part 1 United Future New Zealand: repealed, on 22 March 2018, by clause 3 of the New Zealand Superannuation (Political Commitment) Order 2018 (LI 2018/13).
 
-### Part 2: Political parties that are in agreement with Part 2 of Act
+### Part 2: Political parties that are in agreement with Part 2 of Act (to extent that it relates to Fund)
+
+> Schedule 4 Part 2 heading: amended, on 14 December 2019, by section 16 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 New Zealand Labour Party
 

@@ -38,7 +38,9 @@
 
   - **(a)** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and
 
-  - **(b)** includes an entity that is classified as a subsidiary in any relevant financial reporting standard (within the meaning of section 5 of the Financial Reporting Act 2013).
+  - **(b)** includes an entity that is classified as a subsidiary in any relevant financial reporting standard (within the meaning of section 5 of the Financial Reporting Act 2013)
+
+  **VCF** means the Venture Capital Fund established under section 8 of the Venture Capital Fund Act 2019.
 
 - **(2)** In this Act, unless the context otherwise requires, the terms **Crown**, **Crown Bank Account**, **expenses**, **financial year**, **Government**, **public money**, and **Treasury** have the meanings given to them by section 2(1) of the Public Finance Act 1989.
 
@@ -49,4 +51,5 @@
 - Section 5(1) *New Zealand superannuation* paragraph (b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 5(1) *subsidiary* paragraph (b): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) *subsidiary* paragraph (b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 5(1) *VCF*: inserted, on 14 December 2019, by section 5 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section 5(2): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

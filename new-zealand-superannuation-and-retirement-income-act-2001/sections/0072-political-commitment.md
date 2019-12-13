@@ -11,3 +11,9 @@
 - **(3)** The Minister must also make a recommendation to the Governor-General for an Order in Council to omit the name of a political party from Schedule 4 if the party is no longer represented in Parliament.
 
 - **(4)** The Governor-General may, by Order in Council made on the recommendation of the Minister under subsection (2) or subsection (3), add names to, and omit names from, Schedule 4 in accordance with this section.
+
+- **(5)** In this section, a reference to Part 2 is a reference to Part 2 to the extent that it relates to the Fund (rather than to the VCF).
+
+## History
+
+- Section 72(5): inserted, on 14 December 2019, by section 13 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).

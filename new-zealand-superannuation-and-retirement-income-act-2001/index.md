@@ -67,7 +67,9 @@
 - [Section 34: Effect on other benefits](sections/0034-effect-on-other-benefits.md)
 - [Section 35: Application of this Act and Social Security Act 2018](sections/0035-application-of-this-act-and-social-security-act-2018.md)
 
-### Part 2: New Zealand Superannuation Fund
+### Part 2: New Zealand Superannuation Fund and Guardians of New Zealand Superannuation
+
+> Part 2 heading: amended, on 14 December 2019, by section 6 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 - [Section 36: Outline of Part](sections/0036-outline-of-part.md)
 
@@ -78,6 +80,7 @@
 - [Section 39: Crown Bank Account](sections/0039-crown-bank-account.md)
 - [Section 40: Ownership of Fund](sections/0040-ownership-of-fund.md)
 - [Section 41: Payments out of Fund](sections/0041-payments-out-of-fund.md)
+- [Section 41A: Guardians may apportion obligations](sections/0041a-guardians-may-apportion-obligations.md)
 
 *Required capital contributions to Fund*
 
