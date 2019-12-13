@@ -7206,6 +7206,8 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(b)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
 
+**VCF** means the Venture Capital Fund established under section 8 of the Venture Capital Fund Act 2019
+
 **venture investment agreement** is defined in section CW 13(6) (Proceeds from share or option acquired under venture investment agreement)
 
 **Venture Investment Fund** means the company called New Zealand Venture Investment Fund Limited that is listed in Schedule 2 of the Crown Entities Act 2004
@@ -8551,6 +8553,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *unwind*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(217) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *unwind*: amended, on 18 March 2019, by section 278(41) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *valuation premiums*: inserted, on 1 July 2010, by section 557(218) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *VCF*: inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section YA 1 *venture investment agreement*: amended, on 1 April 2008, by section 550(67) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *Venture Investment Fund*: amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section YA 1 *veteran's pension*: replaced, on 17 July 2013, by section 98(41) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

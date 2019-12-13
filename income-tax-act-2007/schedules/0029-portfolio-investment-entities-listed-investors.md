@@ -12,7 +12,11 @@
 
 - **(4)** The Crown as owner of the New Zealand Superannuation Fund.
 
+- **(4BA)** The Crown as owner of the VCF.
+
 - **(4B)** A Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under section HR 4B.
+
+- **(4BB)** A VCF investment vehicle, as referred to in section 25 of the Venture Capital Fund Act 2019, that is treated as being wholly owned by the Crown under section HR 4B.
 
 - **(4C)** A company that is treated as being wholly owned by the Crown under section HR 4B.
 
@@ -36,7 +40,11 @@
 
 > Schedule 29 part A item 4: replaced, on 23 October 2015, by section 7 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 
+> Schedule 29 part A item 4BA: inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
 > Schedule 29 part A item 4B: inserted, on 23 October 2015, by section 7 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+
+> Schedule 29 part A item 4BB: inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 > Schedule 29 part A item 4C: inserted, on 23 October 2015, by section 7 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 

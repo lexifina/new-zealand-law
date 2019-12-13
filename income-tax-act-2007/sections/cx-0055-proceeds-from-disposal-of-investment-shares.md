@@ -12,6 +12,10 @@
 
   - **(bc)** a company that is treated as being wholly owned by the Crown under section HR 4B:
 
+  - **(bd)** the Crown as owner of the VCF:
+
+  - **(be)** a VCF investment vehicle, as referred to in section 25 of the Venture Capital Fund Act 2019, that is treated as being wholly owned by the Crown under section HR 4B:
+
   - **(c)** a life insurer.
 
 ### Excluded income
@@ -44,7 +48,7 @@
 
   - **(b)** a share for which the amount payable on cancellation is no more than the available subscribed capital per share calculated under the slice rule.
 
-*Defined in this Act: actuarially determined, amount, arrangement, available subscribed capital, company, double tax agreement, excluded income, fixed-rate share, income, income year, life fund PIE, life insurer, pay, policyholder base income, portfolio investment entity, resident in Australia, resident in New Zealand, share, slice rule*
+*Defined in this Act: actuarially determined, amount, arrangement, available subscribed capital, company, double tax agreement, excluded income, fixed-rate share, income, income year, life fund PIE, life insurer, pay, policyholder base income, portfolio investment entity, resident in Australia, resident in New Zealand, share, slice rule, VCF*
 
 ## History
 
@@ -52,6 +56,8 @@
 - Section CX 55(1)﻿(b): replaced, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(1)﻿(bb): inserted, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(1)﻿(bc): inserted, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(1)﻿(bd): inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section CX 55(1)﻿(be): inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CX 55(2)﻿(a): amended, on 23 October 2015, by section 5(2) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(3)﻿(b)﻿(ii): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 9(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CX 55(4): replaced, on 2 November 2012, by section 17(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -60,3 +66,4 @@
 - Section CX 55 list of defined terms *non-participating redeemable share*: repealed, on 2 November 2012, by section 17(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms *pay*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms *slice rule*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CX 55 list of defined terms *VCF*: inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
