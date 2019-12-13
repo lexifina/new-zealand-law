@@ -135,6 +135,10 @@
 - [Section 65: Infringement offences](sections/0065-infringement-offences.md)
 - [Section 66: Infringement notices](sections/0066-infringement-notices.md)
 
+*Category 1 offences*
+
+- [Section 66A: Jurisdiction for category 1 offences](sections/0066a-jurisdiction-for-category-1-offences.md)
+
 *Custody of dogs*
 
 - [Section 67: Provision of pound facilities](sections/0067-provision-of-pound-facilities.md)

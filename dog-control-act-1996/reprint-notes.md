@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Dog Control (Category 1 Offences) Amendment Act 2019
+
 Dog Control (Schedule 5) Order 2019
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
@@ -46,7 +48,7 @@ Dog Control Amendment Act 2010
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
-Dog Control Amendment Act 2006
+Dog Control Amendment Act 2006 (2006 No 23)
 
 Dog Control Amendment Act 2004
 
