@@ -25,6 +25,9 @@
 |  |  | 111(1) |  | Inspector or authorised person may obtain, and inspector, authorised person, or constable may execute, search warrant to search for evidence of offence against Biosecurity Act 1993 |  | All (except sections 118 and 119) |
 |  |  | 118(1) |  | Person exercising power of search conferred by section 111 of Biosecurity Act 1993 may seize things |  | Subparts 1, 5, 6, 7, 9, and 10 |
 | Boxing and Wrestling Act 1981 |  | 9 |  | Constable may obtain and execute search warrant to obtain evidence of offence against Boxing and Wrestling Act 1981 |  | Subparts 1, 3, 4, 7, 9, and 10 |
+| Building Act 2004 |  | 133BQ |  | Responsible person may obtain and execute a warrant to enter a building to inspect the building and prepare a post-event assessment of risks posed by the building |  | Subpart 3 |
+|  |  | 207I |  | Chief executive may obtain and execute a warrant to enter a household unit and exercise powers of investigation when investigating a building failure |  | Subpart 3 |
+|  |  | 207J |  | Chief executive may take samples or other evidence from the investigation site when investigating a building failure |  | Sections 152, 154, 155, and 159 |
 | Chemical Weapons (Prohibition) Act 1996 |  | 23 |  | Constable or appointed person may apply for search warrant |  | Subparts 3 and 4 |
 | Civil Aviation Act 1990 |  | 24(4) |  | Authorised person may obtain and execute warrant to enter dwellinghouse or marae for purposes of exercising powers of inspection conferred on Director of Civil Aviation by Civil Aviation Act 1990 |  | Subparts 1, 3, 4, 5, 7, 9, and 10 (except that sections 118 and 119 apply to constables only) |
 | Commerce Act 1986 |  | 98A(2) |  | Authorised employee of Commerce Commission may obtain and execute warrant to search for evidence of offence against most provisions of Commerce Act 1986 |  | All (except sections 118 and 119) |
@@ -215,6 +218,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 17 December 2019, by section 34 of the Building Amendment Act 2019 (2019 No 27).
 
 > Schedule: amended, on 14 December 2019, by section 27 of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 
