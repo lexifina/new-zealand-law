@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Building Amendment Act 2019 (2019 No 27):
+Part 2 subpart 1
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Civil Defence Emergency Management Amendment Act 2017
