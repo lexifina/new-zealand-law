@@ -16,7 +16,7 @@ Before Part 5, insert:
 
 - **(3)** *See* section 106, which provides a defence to a claim for statutory damages under section 88.
 
-- **(4)** *See* also section 107A(1)﻿(v) (civil pecuniary penalties).
+- **(4)** *See* also section 107A(1)﻿(a)﻿(vi) (civil pecuniary penalties).
 
 - **(5)** The liability of the director or manager is a joint and several liability with that of the creditor or any other person against whom an order under section 90 or 94 is made.
 

@@ -224,7 +224,7 @@ A person may appeal to the District Court against a decision of the Commission u
 
 - **(d)** suspend or cancel the person’s certification.
 
-## 131T: Fees, changes, and costs in connection with this subpart
+## 131T: Fees, charges, and costs in connection with this subpart
 
 - **(1)** The Commission may refuse to perform or exercise a function, power, or duty until any fee, charge, or cost prescribed under section 138(1)(hb) is paid.
 

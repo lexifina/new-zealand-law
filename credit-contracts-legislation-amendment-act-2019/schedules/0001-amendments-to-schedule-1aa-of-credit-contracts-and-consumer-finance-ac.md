@@ -113,7 +113,7 @@ Except as provided for in clauses 8 to 10,—
 
 - **(5)** The amendments made by sections 36 to 42 of the 2019 Act apply in respect of existing agreements for breaches that occur after commencement.
 
-- **(6)** The amendments made by section 48 (directors and senior managers may also be liable for statutory damages or compensation) apply, in respect of existing agreements, for breaches that occur after commencement of duties or obligations of the creditor that arise for performance after commencement or that continue to require performance after commencement.
+- **(6)** The amendments made by section 48 of the 2019 Act (directors and senior managers may also be liable for statutory damages or compensation) apply, in respect of existing agreements, for breaches that occur after commencement of duties or obligations of the creditor that arise for performance after commencement or that continue to require performance after commencement.
 
 - **(7)** Section 131B (when person needs to be certified) of the principal Act (as inserted by section 50 of the 2019 Act) applies in respect of creditors or mobile traders who enter into a new credit contract, or agree a variation to an existing credit contract, after commencement.
 

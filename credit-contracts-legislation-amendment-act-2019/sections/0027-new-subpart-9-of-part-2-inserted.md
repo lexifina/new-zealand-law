@@ -26,4 +26,4 @@ After section 59A, insert:
 
   - **(c)** promptly remedies any deficiencies discovered.
 
-- **(4)** In any circumstances prescribed under section 138(1)(da) (being circumstances that relate to securitisation or covered bond arrangements or similar arrangements), this section applies as stated in the regulations.
+- **(4)** In any circumstances prescribed under section 138(1)﻿(da) (being circumstances that relate to securitisation or covered bond arrangements or similar arrangements), this section applies as stated in the regulations.
