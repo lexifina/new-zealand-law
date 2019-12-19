@@ -2,42 +2,50 @@
 
 In this Part, unless the context otherwise requires,—
 
-**code** means the code of practice established under section 238F
+**code** means a code of practice issued under section 238G
 
-**code administrator** means the person or agency appointed under section 238FA(1)
+**code administrator** means the person or agency appointed under section 238H(1)
 
-**DRS** means the International Student Contract Dispute Resolution Scheme established by section 238J
+**domestic tertiary student** means an individual—
 
-**DRS operator** means the person or agency appointed under section 238J(4)﻿(a)
+- **(a)** who is—
 
-**DRS rules** means the rules prescribed under section 238M
+  - **(i)** a New Zealand citizen; or
 
-**international student**—
+  - **(ii)** the holder of a residence class visa granted under the Immigration Act 2009 who satisfies the criteria (if any) prescribed by regulations made under section 2(4); or
 
-- **(a)** has the meaning given by section 2(1); and
+  - **(iii)** a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not international students; and
 
-- **(b)** in relation to a provider, means an international student enrolled by the provider
+- **(b)** who is a tertiary student enrolled at an institution or a registered establishment
 
-**provider** means a person or body that is—
+**DRS operator** means a person or an agency appointed under section 238M(4)﻿(a)
 
-- **(a)** a registered school; or
+**DRS rules** means the rules made under section 238P
 
-- **(b)** an institution within the meaning of section 159; or
+**international student** means an individual who is not a domestic student
 
-- **(c)** a registered private training establishment registered under section 233; or
+**provider** means a person or body that is,—
 
-- **(d)** an organisation that provides adult and community education that receives funding under section 159YA or 159ZC
+- **(a)** in respect of international students, a registered school, an institution, or a registered establishment; or
 
-**signatory provider** means a provider that is a signatory to the code
+- **(b)** in respect of domestic tertiary students, an institution or a registered establishment
 
-**student claimant**, in relation to a provider, means a person who—
+**serious harm**, in relation to a domestic tertiary student or an international student, means an event or circumstances that seriously and detrimentally affect the ongoing welfare of the student, including (but not limited to) physical injury, physical illness, or mental illness
 
-- **(a)** is an international student enrolled by the provider; or
+**signatory provider** means a provider that is a signatory to a code issued under section 238G(1)﻿(b) or (c)
 
-- **(b)** is a former international student enrolled by the provider; or
+**student accommodation** means premises that are exempt under section 5B of the Residential Tenancies Act 1986
 
-- **(c)** intends to be, or is in the process of being, enrolled by the provider as an international student.
+**student claimant**, in relation to a provider or signatory provider, means a person who—
+
+- **(a)** is a domestic tertiary student or an international student enrolled by the provider or signatory provider; or
+
+- **(b)** is a former domestic tertiary student or international student enrolled by the provider or signatory provider; or
+
+- **(c)** intends to be, or is in the process of being, enrolled by the provider or signatory provider as a domestic tertiary student or an international student
+
+**student contract dispute resolution scheme** or **DRS** means the student contract dispute resolution scheme established by section 238M.
 
 ## History
 
-- Section 238D: replaced, on 1 July 2016, by section 24 of the Education Amendment Act 2015 (2015 No 1).
+- Section 238D: replaced, on 20 December 2019, by section 4 of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).

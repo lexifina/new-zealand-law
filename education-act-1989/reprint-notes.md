@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Pastoral Care) Amendment Act 2019
+
 Education (School Donations) Amendment Act 2019
 
 Education Amendment Act 2019 (2019 No 18):
@@ -139,8 +141,6 @@ State-Owned Enterprises Amendment Act 2004 (2004 No 116): section 5
 Crown Entities Act 2004 (2004 No 115): section 200
 
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
-
-Education (Export Education Levy) Amendment Act 2004
 
 Building Act 2004 (2004 No 72): section 414
 

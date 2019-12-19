@@ -1285,26 +1285,62 @@
 - [Section 238B: Disclosure of enrolment information by private training establishments](sections/0238b-disclosure-of-enrolment-information-by-private-training-establishments.md) *(repealed)*
 - [Section 238C: Offences concerning information requests](sections/0238c-offences-concerning-information-requests.md) *(repealed)*
 
-### Part 18A: International students
+### Part 18A: Pastoral care of students
 
-> Part 18A: inserted, on 25 October 2001, by section 48 of the Education Standards Act 2001 (2001 No 88).
+> Part 18A: replaced, on 20 December 2019, by section 4 of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
-> Part 18A heading: amended, on 12 December 2002, by section 27 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: inserted, on 20 December 2019, by section 4 of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+> Heading: inserted, on 20 December 2019, by section 4 of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+> Heading: inserted, on 20 December 2019, by section 4 of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+> Heading: inserted, on 20 December 2019, by section 4 of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+> Heading: inserted, on 20 December 2019, by section 4 of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+> Heading: inserted, on 20 December 2019, by section 4 of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
 
 - [Section 238D: Interpretation](sections/0238d-interpretation.md)
-- [Section 238E: Signatories to code may enrol persons as international students](sections/0238e-signatories-to-code-may-enrol-persons-as-international-students.md)
-- [Section 238EA: Obligation on provider to enrol person as international student](sections/0238ea-obligation-on-provider-to-enrol-person-as-international-student.md)
-- [Section 238F: Code](sections/0238f-code.md)
-- [Section 238FA: Appointment of code administrator](sections/0238fa-appointment-of-code-administrator.md)
-- [Section 238FB: Code administrator may issue compliance notices](sections/0238fb-code-administrator-may-issue-compliance-notices.md)
-- [Section 238FC: Signatory providers to comply with compliance notices](sections/0238fc-signatory-providers-to-comply-with-compliance-notices.md)
-- [Section 238G: Sanctions](sections/0238g-sanctions.md)
-- [Section 238H: Export education levy](sections/0238h-export-education-levy.md)
-- [Section 238I: Purpose and administration of export education levy](sections/0238i-purpose-and-administration-of-export-education-levy.md)
-- [Section 238J: International Student Contract Dispute Resolution Scheme](sections/0238j-international-student-contract-dispute-resolution-scheme.md)
-- [Section 238K: Cap of $200,000 on amount that can be required to be paid](sections/0238k-cap-of-200-000-on-amount-that-can-be-required-to-be-paid.md)
-- [Section 238L: District Court to enforce DRS](sections/0238l-district-court-to-enforce-drs.md)
-- [Section 238M: Rules of International Student Contract Dispute Resolution Scheme](sections/0238m-rules-of-international-student-contract-dispute-resolution-scheme.md)
+
+*Enrolment of international students*
+
+- [Section 238E: Signatory providers may enrol persons as international students](sections/0238e-signatory-providers-may-enrol-persons-as-international-students.md)
+- [Section 238EA: Obligation on provider to enrol person as international student](sections/0238ea-obligation-on-provider-to-enrol-person-as-international-student.md) *(repealed)*
+- [Section 238F: Providers must enrol persons as international students in certain circumstances](sections/0238f-providers-must-enrol-persons-as-international-students-in-certain-circ.md)
+- [Section 238FA: Appointment of code administrator](sections/0238fa-appointment-of-code-administrator.md) *(repealed)*
+- [Section 238FB: Code administrator may issue compliance notices](sections/0238fb-code-administrator-may-issue-compliance-notices.md) *(repealed)*
+- [Section 238FC: Signatory providers to comply with compliance notices](sections/0238fc-signatory-providers-to-comply-with-compliance-notices.md) *(repealed)*
+
+*Pastoral care of domestic and international students*
+
+- [Section 238G: Pastoral care codes of practice](sections/0238g-pastoral-care-codes-of-practice.md)
+- [Section 238H: Code administrators](sections/0238h-code-administrators.md)
+
+*Compliance*
+
+- [Section 238I: Quality improvement notices](sections/0238i-quality-improvement-notices.md)
+- [Section 238J: Compliance notices](sections/0238j-compliance-notices.md)
+- [Section 238K: Providers and signatory providers to comply with notices](sections/0238k-providers-and-signatory-providers-to-comply-with-notices.md)
+- [Section 238L: Sanctions for breach of code](sections/0238l-sanctions-for-breach-of-code.md)
+
+*Dispute resolution*
+
+- [Section 238M: Student contract dispute resolution scheme established](sections/0238m-student-contract-dispute-resolution-scheme-established.md)
+- [Section 238N: Cap on amount to be paid](sections/0238n-cap-on-amount-to-be-paid.md)
+- [Section 238O: District Court to enforce DRS](sections/0238o-district-court-to-enforce-drs.md)
+- [Section 238P: Rules of student contract dispute resolution scheme](sections/0238p-rules-of-student-contract-dispute-resolution-scheme.md)
+
+*Export education levy*
+
+- [Section 238Q: Export education levy](sections/0238q-export-education-levy.md)
+- [Section 238R: How export education levy may be applied](sections/0238r-how-export-education-levy-may-be-applied.md)
+
+*Offences and penalties*
+
+- [Section 238S: Offence relating to breach of code resulting in serious harm to or death of students](sections/0238s-offence-relating-to-breach-of-code-resulting-in-serious-harm-to-or-dea.md)
+- [Section 238T: Pecuniary penalty relating to breach of code](sections/0238t-pecuniary-penalty-relating-to-breach-of-code.md)
+- [Section 238U: Relationship between offences and penalties](sections/0238u-relationship-between-offences-and-penalties.md)
 
 ### Part 19: Vice-Chancellors Committee
 

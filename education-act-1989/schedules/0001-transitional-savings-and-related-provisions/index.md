@@ -84,6 +84,13 @@
 - [Clause 24B: Transitional provision in relation to criteria for registration as private school](0024b-transitional-provision-in-relation-to-criteria-for-registration-as-pri.md)
 - [Clause 25: Transitional provision in relation to suspension of private school](0025-transitional-provision-in-relation-to-suspension-of-private-school.md)
 
+### Part 9: Provisions relating to Education (Pastoral Care) Amendment Act 2019
+
+> Schedule 1 Part 9: inserted, on 20 December 2019, by section 5 of the Education (Pastoral Care) Amendment Act 2019 (2019 No 78).
+
+- [Clause 26: Transitional provision relating to code for domestic tertiary students](0026-transitional-provision-relating-to-code-for-domestic-tertiary-students.md)
+- [Clause 27: Transitional provision relating to code in respect of international students](0027-transitional-provision-relating-to-code-in-respect-of-international-st.md)
+
 ## History
 
 - Schedule 1: replaced, on 19 May 2017, by section 156(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
