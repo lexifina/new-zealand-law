@@ -24,8 +24,6 @@ New Zealand Railways Corporation
 
 Quotable Value Limited
 
-Solid Energy New Zealand Limited
-
 Transpower New Zealand Limited
 
 > Schedule 1 AgriQuality Limited: repealed, on 29 November 2007, by clause 3(1) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
@@ -98,7 +96,7 @@ Transpower New Zealand Limited
 
 > Schedule 1 Shipping Corporation of New Zealand Limited: repealed, on 4 April 1989, by section 4 of the Shipping Corporation of New Zealand Act Repeal Act 1988 (1988 No 154).
 
-> Schedule 1 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by clause 2 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+> Schedule 1 Solid Energy New Zealand Limited: repealed, on 20 December 2019, by section 4(4) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 1 Telecom Corporation of New Zealand Limited: repealed, on 12 September 1990, by section 4(1) of the Finance Act 1990 (1990 No 20).
 

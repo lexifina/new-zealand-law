@@ -22,8 +22,6 @@ New Zealand Post Limited
 
 Quotable Value Limited
 
-Solid Energy New Zealand Limited
-
 Transpower New Zealand Limited
 
 > Schedule 2 AgriQuality Limited: repealed, on 29 November 2007, by clause 3(1) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
@@ -92,7 +90,7 @@ Transpower New Zealand Limited
 
 > Schedule 2 Radio New Zealand Limited: repealed, on 1 December 1995, by section 20 of the Radio New Zealand Act 1995 (1995 No 52).
 
-> Schedule 2 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by clause 2 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+> Schedule 2 Solid Energy New Zealand Limited: repealed, on 20 December 2019, by section 5(4) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 2 Telecom Corporation of New Zealand Limited: repealed, on 14 June 1990, by section 4(3) of the Finance Act 1990 (1990 No 20).
 
