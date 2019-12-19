@@ -102,7 +102,7 @@ Biosecurity Law Reform Act 2012 (2012 No 73): section 89
 
 Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012
 
-State-Owned Enterprises Amendment Act 2012 (2012 No 44): section 6(2), (3), (4)
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): section 6
 
 Charities Amendment Act (No 2) 2012 (2012 No 43): section 16(2)
 

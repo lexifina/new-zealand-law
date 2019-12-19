@@ -512,8 +512,6 @@ Retirement Commissioner
 
 Social Workers Registration Board
 
-Solid Energy New Zealand Limited
-
 Sport and Recreation New Zealand
 
 Takeovers Panel
@@ -1074,7 +1072,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Soil Conservation and Rivers Control Council: repealed, on 1 April 1984, by section 2(3) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
-> Schedule 1 Part 2 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by clause 3 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+> Schedule 1 Part 2 Solid Energy New Zealand Limited: repealed, on 20 December 2019, by section 6(5) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 1 Part 2 South Pacific Arts Committee: repealed, on 24 October 2019, by section 102(2)﻿(f) of the Statutes Amendment Act 2019 (2019 No 56).
 
