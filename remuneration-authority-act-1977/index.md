@@ -29,7 +29,7 @@
 - [Section 17A: Obligation to consult before making determinations about Parliamentary salaries and allowances](sections/0017a-obligation-to-consult-before-making-determinations-about-parliamentary.md)
 - [Section 18: Criteria of Authority](sections/0018-criteria-of-authority.md)
 - [Section 18A: Countervailing economic conditions](sections/0018a-countervailing-economic-conditions.md)
-- [Section 18B: Fixing salaries of members of Parliament](sections/0018b-fixing-salaries-of-members-of-parliament.md)
+- [Section 18B: Fixing salaries of members of Parliament](sections/0018b-fixing-salaries-of-members-of-parliament.md) *(repealed)*
 - [Section 19: Frequency of adjustments](sections/0019-frequency-of-adjustments.md)
 - [Section 20: Interim adjustments](sections/0020-interim-adjustments.md) *(repealed)*
 - [Section 21: Submissions to Authority](sections/0021-submissions-to-authority.md)

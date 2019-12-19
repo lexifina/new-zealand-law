@@ -18,15 +18,31 @@
 
   - **(c)** if the Authority is satisfied that in all the circumstances there are particular and special reasons that justify a period of less than the term specified in the determination.
 
-- **(5)** Notwithstanding any term included in any determination, the Authority must review and issue a determination for each position that is subject to its jurisdiction,—
+- **(5)** Notwithstanding any term included in any determination, the Authority must review, and issue a determination for, each position that is subject to its jurisdiction,—
 
-  - **(a)** in the case of the salaries of members of Parliament, at intervals of not more than 12 months in respect of each period of 12 months ending on 30 June; and
+  - **(a)** in the case of the salaries and allowances of members of Parliament, as set out in subsections (6) to (8); and
 
-  - **(b)** in the case of the allowances of members of Parliament, at intervals of not more than 3 years; and
+  - **(b)** in any other case, at intervals of not more than 3 years.
 
-  - **(c)** in any other case, at intervals of not more than 3 years.
+- **(6)** The Authority must begin a review of the salaries and allowances of members of Parliament within 3 months from the return of the writ after a general election, based on the information that is available to the Authority at the time of its review.
 
-- **(6)** Despite subsection (5), no determination may be issued in respect of the salaries or allowances of members of Parliament for the period from 1 July 2018 to 30 June 2019.
+- **(7)** After the review, the Authority must issue a determination that—
+
+  - **(a)** is deemed to have come into force on the date of the day after polling day for that general election; and
+
+  - **(b)** expires on polling day for the next general election; and
+
+  - **(c)** specifies separately the salaries and allowances payable for each of the periods set out in subsection (8).
+
+- **(8)** The determination under subsection (7) must set out the salaries and allowances of members of Parliament for the following periods:
+
+  - **(a)** the period beginning on the day after polling day and ending on the next 30 June; and
+
+  - **(b)** the period beginning on 1 July after the 30 June referred to in paragraph (a) and ending on the next 30 June; and
+
+  - **(c)** the period beginning on 1 July after the 30 June referred to in paragraph (b) and ending on the next 30 June; and
+
+  - **(d)** the period beginning on 1 July after the 30 June referred to in paragraph (c) and ending on polling day for the next general election.
 
 ## History
 
@@ -35,5 +51,7 @@
 - Section 19(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4)﻿(c): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 19(5): replaced, on 20 March 2015, by section 8 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
-- Section 19(6): inserted, on 29 September 2018, by section 5 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
+- Section 19(5): replaced, on 20 December 2019, by section 8 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+- Section 19(6): replaced, on 20 December 2019, by section 8 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+- Section 19(7): inserted, on 20 December 2019, by section 8 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
+- Section 19(8): inserted, on 20 December 2019, by section 8 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).

@@ -38,12 +38,6 @@
 
 - **(2B)** For the avoidance of doubt, it is hereby declared that the Crown's liability to any retirement scheme to which a member referred to in subsection (1)﻿(ba) chooses to contribute shall be limited to payment of such subsidy as may be determined pursuant to subsection (2A).
 
-- **(2C)** The Authority may not make a determination under subsection (1)﻿(b) or (ba) on or after the commencement of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 that changes—
-
-  - **(a)** the maximum amount payable by way of superannuation subsidy in respect of a member of Parliament in the period from 1 July 2018 to 30 June 2019; or
-
-  - **(b)** the contribution that the member must make to the retirement scheme in the period from 1 July 2018 to 30 June 2019 in order to be entitled to any of the subsidy.
-
 - **(2C)**
 
 - **(3)** Except as provided in this Act, where the remuneration due to any person is fixed under this Act, no amount in excess of the remuneration so fixed for the time being shall be granted to any person on account of that remuneration.
@@ -72,5 +66,4 @@
 - Section 12(2AB): inserted, on 16 December 2013, by section 60(2) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 12(2B): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12(2B): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 12(2C): inserted, on 29 September 2018, by section 4 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
-- Section 12(2C): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 12(2C): repealed, on 20 December 2019, by section 4 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).

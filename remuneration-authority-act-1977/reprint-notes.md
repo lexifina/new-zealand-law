@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83):
+Part 1
+
 Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): section 12
 
 Statutes Amendment Act 2019 (2019 No 56): section 106

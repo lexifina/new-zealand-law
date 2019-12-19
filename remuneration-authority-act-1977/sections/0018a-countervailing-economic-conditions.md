@@ -12,13 +12,9 @@
 
 - **(4)** To avoid doubt, the provisions of any other enactment relating to the setting of remuneration by the Authority must be read together with, and subject to, this section.
 
-- **(5)** This section—
-
-  - **(a)** applies to the Authority when determining the allowances of members of Parliament under section 12(1)﻿(a)﻿(i); but
-
-  - **(b)** does not apply to the Authority when determining the salaries of members of Parliament under section 12(1)﻿(a)﻿(i).
+- **(5)**
 
 ## History
 
 - Section 18A: inserted, on 8 December 2009, by section 4 of the Remuneration Authority Amendment Act 2009 (2009 No 65).
-- Section 18A(5): inserted, on 20 March 2015, by section 6 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 18A(5): repealed, on 20 December 2019, by section 6 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).

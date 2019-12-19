@@ -18,11 +18,7 @@
 
   - **(b)** the conditions of service enjoyed by the persons whose remuneration is being determined and those enjoyed by the persons or members of the group of persons whose remuneration and conditions of employment are, in the opinion of the Authority, comparable with those of the persons or members of the group of persons whose remuneration is being determined.
 
-- **(3)** This section—
-
-  - **(a)** applies to the Authority when determining the allowances of members of Parliament under section 12(1)﻿(a)﻿(i); but
-
-  - **(b)** does not apply to the Authority when determining the salaries of members of Parliament under section 12(1)﻿(a)﻿(i).
+- **(3)**
 
 ## History
 
@@ -31,4 +27,4 @@
 - Section 18(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 18(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 18(2)﻿(b): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 18(3): inserted, on 20 March 2015, by section 5 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 18(3): repealed, on 20 December 2019, by section 5 of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83).
