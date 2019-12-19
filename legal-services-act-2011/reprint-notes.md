@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Terrorism Suppression (Control Orders) Act 2019 (2019 No 79): section 37(2)
+
 Statutes Amendment Act 2019 (2019 No 56):
 Part 23
 

@@ -146,6 +146,8 @@
 
   - **(ca)** by a person who is a respondent to an application under the Public Safety (Public Protection Orders) Act 2014, or who is subject to an order under that Act, in respect of an application under that Act; or
 
+  - **(cb)** by a person who is a respondent to an application under the Terrorism Suppression (Control Orders) Act 2019, or who is subject to an order under that Act, in respect of an application under that Act; or
+
   - **(d)** in respect of proceedings under the Protection of Personal and Property Rights Act 1988; or
 
   - **(e)** by a victim in respect of—
@@ -215,6 +217,7 @@
 - Section 4(1) *prescribed repayment amount*: amended, on 2 September 2013, by section 4(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application* paragraph (ca): inserted, on 12 December 2014, by section 142(2) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 4(1) *specified application* paragraph (cb): inserted, on 20 December 2019, by section 37(2) of the Terrorism Suppression (Control Orders) Act 2019 (2019 No 79).
 - Section 4(1) *specified application* paragraph (f)﻿(i): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) *specified application* paragraph (g): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) *user charge*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).
