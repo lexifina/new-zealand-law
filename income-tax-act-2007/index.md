@@ -1947,7 +1947,7 @@
 *Definitions*
 
 - [Section EH 61: Meaning of adverse event maximum deposit](sections/eh-0061-meaning-of-adverse-event-maximum-deposit.md) *(repealed)*
-- [Section EH 62: Other definitions](sections/eh-0062-other-definitions.md)
+- [Section EH 62: Other definitions](sections/eh-0062-other-definitions.md) *(repealed)*
 
 *Thinning operations income equalisation scheme*
 

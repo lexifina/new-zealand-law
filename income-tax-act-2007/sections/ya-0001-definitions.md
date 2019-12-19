@@ -2587,7 +2587,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** is not FIF income calculated under the fair dividend rate method
 
-**foreign PIE equivalent**is defined in section HM 3 (Foreign PIE equivalents)
+**foreign PIE equivalent** is defined in section HM 3 (Foreign PIE equivalents)
 
 **foreign public official**
 

@@ -2,7 +2,7 @@
 
 An amount derived from an exempt ESS is exempt income.
 
-*Defined in this Act: amount, exempt income*
+*Defined in this Act: amount, exempt ESS, exempt income*
 
 ## History
 

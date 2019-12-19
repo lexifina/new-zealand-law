@@ -16,7 +16,7 @@
 
   - **(b)** has a trustee who is resident in New Zealand.
 
-*Defined in this Act: amount, foreign investment zero-rate PIE, foreign- sourced amount, income, resident in New Zealand, trustee, unit trust*
+*Defined in this Act: amount, foreign investment zero-rate PIE, foreign-sourced amount, income, resident in New Zealand, trustee, unit trust*
 
 ## History
 

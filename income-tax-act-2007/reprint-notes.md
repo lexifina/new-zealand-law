@@ -152,7 +152,7 @@ Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 201
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
 
-State-Owned Enterprises Amendment Act 2012 (2012 No 44): sections 10(1), (2), (3), 11(1), (2), (3)
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): sections 10, 11
 
 Taxation (Budget Measures) Act 2012 (2012 No 38):
 Part 1

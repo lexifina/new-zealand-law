@@ -113,7 +113,7 @@
 
     - **(ii)** the market value of the shares on the date the period of restriction ends.
 
-*Defined in this Act: amount, arrangement, Commissioner, company, employee, employer, employment, group of companies, interest, loan, market value, normal retiring age, notice, pay, share, trustee, year*
+*Defined in this Act: amount, arrangement, Commissioner, company, employee, employer, employment, exempt ESS, group of companies, interest, loan, market value, normal retiring age, notice, pay, share, trustee, year*
 
 ## History
 

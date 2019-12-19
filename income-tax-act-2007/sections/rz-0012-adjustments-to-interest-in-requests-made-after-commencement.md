@@ -28,7 +28,7 @@
 
 - **(6)** The original request as amended is treated as being made on the date on which the original request was made.
 
-*Defined in this Act: Commissioner, interest, tax pooling intermediary*
+*Defined in this Act: Commissioner, interest*
 
 ## History
 

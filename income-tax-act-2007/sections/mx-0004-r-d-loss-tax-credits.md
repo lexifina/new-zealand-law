@@ -26,7 +26,7 @@
 
 - **(2)** Section 70C of the Tax Administration Act 1994 applies for an R&D loss tax credit.
 
-*Defined in this Act: basic tax rate, company, net loss, R&D expenditure, R&D labour expenditure, R&D loss tax credit, tax year*
+*Defined in this Act: basic tax rate, company, net loss, R&D expenditure, R&D loss tax credit, tax year*
 
 ## History
 
