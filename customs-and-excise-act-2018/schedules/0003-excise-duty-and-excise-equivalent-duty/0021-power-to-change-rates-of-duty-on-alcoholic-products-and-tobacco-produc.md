@@ -22,11 +22,7 @@
 
   - **(c)** is the current rate.
 
-- **(5)** If an order is made under this clause changing a rate of duty that applies to a tobacco product and the order comes into force on 1 January in 2019 or 2020, then, despite subclauses (1) and (4),—
-
-  - **(a)** the new rate of duty is calculated by adding 10% of the current rate to the result achieved by applying the formula in subclause (4); and
-
-  - **(b)** the order must be called (as the case requires) an Excise and Excise-equivalent Duties Table (Tobacco Products Indexation and Separate 10% Increase) Amendment Order 2018 or 2019.
+- **(5)**
 
 - **(6)** In this clause,—
 
@@ -41,3 +37,7 @@
   - **(a)** item 99.60 or 99.65 in Part A of the Excise and Excise-equivalent Duties Table; or
 
   - **(b)** item 24.02 or 24.03 in Part B of that table.
+
+## History
+
+- Schedule 3 clause 21(5): repealed, on 1 January 2020 (but without affecting any new rates imposed before or on that date by any Orders in Council to which it applies), by Schedule 1 clause 33(1).

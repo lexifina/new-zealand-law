@@ -35,4 +35,4 @@ Statutes Amendment Act 2018 (2018 No 27): section 42
 Customs and Excise Act 2018 Commencement Order 2018
 
 Customs and Excise Act 2018 (2018 No 4):
-Schedule 1 clause 8(3)
+Schedule 1 clauses 8(3), 33

@@ -58,7 +58,7 @@
 
 - [Clause 20: Power to suspend and modify rates of duty](0020-power-to-suspend-and-modify-rates-of-duty.md)
 - [Clause 21: Power to change rates of duty on alcoholic products and tobacco products](0021-power-to-change-rates-of-duty-on-alcoholic-products-and-tobacco-produc.md)
-- [Clause 22: Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2018 to 2020](0022-rates-of-duties-for-tobacco-products-increased-by-10-if-not-indexed-on.md)
+- [Clause 22: Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2018 to 2020](0022-rates-of-duties-for-tobacco-products-increased-by-10-if-not-indexed-on.md) *(repealed)*
 - [Clause 23: Power to change rates of duty on motor spirits](0023-power-to-change-rates-of-duty-on-motor-spirits.md)
 - [Clause 24: Orders in Council under clauses 20, 21, and 23 are confirmable instruments, etc](0024-orders-in-council-under-clauses-20-21-and-23-are-confirmable-instrumen.md)
 - [Clause 25: Powers to amend Excise and Excise-equivalent Duties Table for other limited purposes](0025-powers-to-amend-excise-and-excise-equivalent-duties-table-for-other-li.md)
