@@ -8,8 +8,6 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** oil
 
-**insurance** means public liability insurance
-
 **marine agency** means the Authority, a regional council, or the operator of a port facility
 
 **marine structure** means an offshore installation, a pipeline, or any facility, site, structure, or thing used to transfer a harmful substance to or from a ship, or an offshore installation
@@ -41,3 +39,4 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 385A: inserted, on 23 October 2013, by section 62 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 385A *insurance*: repealed, on 1 January 2020, by section 4 of the Maritime Transport (Offshore Installations) Amendment Act 2019 (2019 No 80).

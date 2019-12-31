@@ -948,7 +948,7 @@
 - [Section 385G: Proceedings against third parties in respect of pollution damage from marine structures or operations](sections/0385g-proceedings-against-third-parties-in-respect-of-pollution-damage-from.md)
 - [Section 385H: Regulated offshore installations to have certificates of insurance](sections/0385h-regulated-offshore-installations-to-have-certificates-of-insurance.md)
 - [Section 385I: Production of certificate of insurance](sections/0385i-production-of-certificate-of-insurance.md)
-- [Section 385J: Rights of third parties against insurers of regulated offshore installations](sections/0385j-rights-of-third-parties-against-insurers-of-regulated-offshore-install.md)
+- [Section 385J: Rights of third-party claimants against insurers of regulated offshore installations](sections/0385j-rights-of-third-party-claimants-against-insurers-of-regulated-offshore.md)
 - [Section 385K: Offence](sections/0385k-offence.md)
 
 ### Part 27: Making of marine protection rules and regulations and taking of other measures to protect marine environment
