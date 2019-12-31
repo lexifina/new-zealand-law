@@ -1649,6 +1649,7 @@
 - [Section EC 38: Application of sections EC 39 to EC 48](sections/ec-0038-application-of-sections-ec-39-to-ec-48.md)
 - [Section EC 39: First income year in breeding business](sections/ec-0039-first-income-year-in-breeding-business.md)
 - [Section EC 39B: Stud-founding bloodstock and related terms](sections/ec-0039b-stud-founding-bloodstock-and-related-terms.md)
+- [Section EC 39C: Setting and publication of national minimum price threshold](sections/ec-0039c-setting-and-publication-of-national-minimum-price-threshold.md)
 - [Section EC 40: Later income years in breeding business](sections/ec-0040-later-income-years-in-breeding-business.md)
 - [Section EC 41: Reduction: bloodstock not previously used for breeding in New Zealand other than as shuttle stallions](sections/ec-0041-reduction-bloodstock-not-previously-used-for-breeding-in-new-zealand-o.md)
 - [Section EC 42: Reduction: bloodstock previously used for breeding in New Zealand](sections/ec-0042-reduction-bloodstock-previously-used-for-breeding-in-new-zealand.md)

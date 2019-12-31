@@ -40,10 +40,11 @@
 
 ### Meaning of national minimum price threshold
 
-- **(5)** **National minimum price threshold**, for a class of bloodstock and for the 2019 calendar year, means the national minimum price threshold set by section EZ 6B (National minimum price threshold for 2019 calendar year) for bloodstock of the class.
+- **(5)** **National minimum price threshold**, for a class of bloodstock and for a calendar year, means the national minimum price threshold set under section EC 39C or by section EZ 6B (National minimum price threshold for 2019 calendar year), as applicable, for bloodstock of the class for the calendar year.
 
 *Defined in this Act: bloodstock, business, Commissioner, high-priced bloodstock, national minimum price threshold, New Zealand, premier yearling sale, prospective bloodstock breeder, stud-founding bloodstock*
 
 ## History
 
 - Section EC 39B: inserted (with effect on 1 January 2019), on 18 March 2019, by section 159(1) (and see section 159(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EC 39B(5): replaced, on 1 January 2020, by section 160 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
