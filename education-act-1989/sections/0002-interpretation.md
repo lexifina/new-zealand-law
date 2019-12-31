@@ -10,6 +10,8 @@
 
   **Chief Review Officer** means the chief executive of the Education Review Office
 
+  **cohort entry policy** means a policy that provides for a child who proposes to enrol in a State school or State integrated school to be assigned to a group of children and for all of the children in that group to be enrolled in the school on the same date, being a date that is determined in accordance with section 5B
+
   **composite school** has the same meaning as in section 145(1)
 
   **contract of enrolment**, in relation to an international student, means a written contract entered into between the student (or the student’s parent if the student is under the age of 18) and the board of a State school that entitles the student to receive tuition at the school
@@ -149,6 +151,7 @@
 ## History
 
 - Section 2(1) *assisted student*: repealed, on 30 August 2011, by section 4(1) of the Education Amendment Act 2011 (2011 No 66).
+- Section 2(1) *cohort entry policy*: inserted, on 1 January 2020, by section 4 of the Education Amendment Act 2019 (2019 No 18).
 - Section 2(1) *composite school*: inserted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *contract of enrolment*: inserted, on 30 March 2018, by section 4 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 2(1) *correspondence school*: replaced, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
