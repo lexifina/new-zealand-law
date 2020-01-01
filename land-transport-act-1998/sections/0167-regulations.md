@@ -82,6 +82,10 @@
 
   - **(mc)** specifying that a substance, preparation, mixture, or article is not a qualifying drug for the purposes of this Act:
 
+  - **(md)** prescribing, for the purpose of section 98D(2)﻿(a), the maximum amount that may be charged by an operator:
+
+  - **(me)** prescribing criteria for the purpose of considering whether an operator has complied with section 98D(3):
+
   - **(n)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 - **(2)** The maximum number of demerit points that may be set by regulations made under subsection (1) in respect of any offence—
@@ -113,6 +117,8 @@
 - Section 167(1)﻿(mb): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)﻿(mc): inserted, on 1 November 2009, by section 25 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(1)﻿(mc): amended, on 1 November 2009, by section 34 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 167(1)﻿(md): inserted, on 2 January 2020, by section 6 of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
+- Section 167(1)﻿(me): inserted, on 2 January 2020, by section 6 of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

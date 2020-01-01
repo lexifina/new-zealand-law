@@ -445,6 +445,14 @@
 - [Section 98A: Commissioner may prohibit sale or disposal of certain motor vehicles](sections/0098a-commissioner-may-prohibit-sale-or-disposal-of-certain-motor-vehicles.md)
 - [Section 98B: Appeal of notice to District Court](sections/0098b-appeal-of-notice-to-district-court.md)
 
+### Part 7A: Immobilising devices applied to parked motor vehicles
+
+> Part 7A: inserted, on 2 January 2020, by section 4 of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
+
+- [Section 98C: Interpretation](sections/0098c-interpretation.md)
+- [Section 98D: Immobilising devices applied to parked motor vehicles](sections/0098d-immobilising-devices-applied-to-parked-motor-vehicles.md)
+- [Section 98E: Enforcement of section 98D and related matters](sections/0098e-enforcement-of-section-98d-and-related-matters.md)
+
 ### Part 8: Mitigation of penalties and rights of appeal
 
 
