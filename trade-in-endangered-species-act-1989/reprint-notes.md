@@ -19,12 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Trade in Endangered Species Order 2019
+
 Conservation (Infringement System) Act 2018 (2018 No 61):
 Part 6
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
-
-Trade in Endangered Species Order 2017
 
 Trade in Endangered Species Amendment Act 2015
 
