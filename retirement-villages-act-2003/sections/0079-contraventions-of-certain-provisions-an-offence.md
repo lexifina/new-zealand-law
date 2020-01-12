@@ -12,7 +12,7 @@
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $50,000.
 
-- **(3)** Every person commits an offence who, without reasonable excuse, contravenes any of sections 13, 16, 26, 70(2), 92(2), 95(2), 96(4), or 98(2) and (3) and is liable on conviction,—
+- **(3)** Every person commits an offence who, without reasonable excuse, contravenes any of sections 13, 16, 70(2), 95(2), 96(4), or 98(2) and (3) and is liable on conviction,—
 
   - **(a)** in the case of a person other than a body corporate, to a fine not exceeding $5,000; or
 
@@ -30,6 +30,8 @@
 
 - Section 79(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 79(3): amended, on 13 January 2020, by section 7(1) of the Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64).
+- Section 79(3): amended, on 13 January 2020, by section 7(2) of the Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64).
 - Section 79(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

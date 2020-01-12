@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64):
+Part 2
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): section 340(2)
 
 Land Transfer Act 2017 (2017 No 30): section 250

@@ -10,6 +10,7 @@
 
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Purpose](sections/0003-purpose.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Act to bind the Crown](sections/0004-act-to-bind-the-crown.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Meaning of retirement village](sections/0006-meaning-of-retirement-village.md)
@@ -211,6 +212,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Registration and register](schedules/0001-registration-and-register.md)
 - [Schedule 2: Disclosure statements](schedules/0002-disclosure-statements/index.md)
 - [Schedule 3: Occupation right agreements](schedules/0003-occupation-right-agreements.md)
