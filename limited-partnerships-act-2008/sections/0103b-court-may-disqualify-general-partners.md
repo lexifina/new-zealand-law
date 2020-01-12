@@ -12,7 +12,7 @@
 
   - **(c)** a person who has, while a director of a company and whether convicted or not,—
 
-    - **(i)** persistently failed to comply with the Companies Act 1993, the Financial Markets Conduct Act 2013, the Takeovers Act 1993, or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
+    - **(i)** persistently failed to comply with the Companies Act 1993, the Financial Markets Conduct Act 2013, the Takeovers Act 1993, or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
 
     - **(ii)** been guilty of fraud in relation to the company or of a breach of duty to the company or a shareholder; or
 

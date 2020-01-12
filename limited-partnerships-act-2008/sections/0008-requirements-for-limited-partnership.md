@@ -12,19 +12,19 @@
 
     - **(i)** lives in New Zealand; or
 
-    - **(ii)** lives in an enforcement country and is a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country:
+    - **(ii)** lives in an enforcement country and is a director of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the Companies Act 1993:
 
   - **(b)** a general partner that is a limited partnership and that has 1 or more general partners who are natural persons who—
 
     - **(i)** live in New Zealand; or
 
-    - **(ii)** live in an enforcement country and are directors of a company that is registered (except as the equivalent of an overseas company) in that enforcement country:
+    - **(ii)** live in an enforcement country and are directors of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the Companies Act 1993:
 
   - **(c)** a general partner that is a partnership governed by the Partnership Act 1908 and that has 1 or more partners who are natural persons who—
 
     - **(i)** live in New Zealand; or
 
-    - **(ii)** live in an enforcement country and are directors of a company that is registered (except as the equivalent of an overseas company) in that enforcement country:
+    - **(ii)** live in an enforcement country and are directors of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the Companies Act 1993:
 
   - **(d)** a general partner that is a company:
 
@@ -32,7 +32,7 @@
 
     - **(i)** live in New Zealand; or
 
-    - **(ii)** live in an enforcement country and are directors of a company that is registered (except as the equivalent of an overseas company) in that enforcement country.
+    - **(ii)** live in an enforcement country and are directors of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the Companies Act 1993.
 
 - **(5)** Every natural person who is a general partner, or who is a director, partner, or general partner of a general partner, must be qualified under section 19A.
 
@@ -40,4 +40,8 @@
 
 - Section 8(3): amended, on 1 September 2014, by section 5(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 8(4): inserted, on 1 September 2014, by section 5(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 8(4)﻿(a)﻿(ii): replaced, on 13 January 2020, by section 100(1) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 8(4)﻿(b)﻿(ii): replaced, on 13 January 2020, by section 100(2) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 8(4)﻿(c)﻿(ii): replaced, on 13 January 2020, by section 100(3) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 8(4)﻿(e)﻿(ii): replaced, on 13 January 2020, by section 100(4) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 8(5): inserted, on 1 September 2014, by section 5(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).

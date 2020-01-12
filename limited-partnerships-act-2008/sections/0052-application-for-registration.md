@@ -14,7 +14,7 @@
 
     - **(ii)** his or her residential address; and
 
-    - **(iii)** if the residential address is in an enforcement country, whether the natural person is a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country and, if so, the prescribed information; and
+    - **(iii)**
 
   - **(da)** in relation to every proposed general partner who is not a natural person, state the general partner's name and address; and
 
@@ -28,9 +28,17 @@
 
 - **(2)** For the purposes of subsection (1)﻿(c), the consent of a person may be given by that person’s agent authorised to do so in writing.
 
+- **(3)** If the requirement under section 8(4) is to be met by virtue of paragraph (a)﻿(ii), (b)﻿(ii), (c)﻿(ii), or (e)﻿(ii) of that section, the application must—
+
+  - **(a)** confirm that at least 1 of the natural persons referred to in that paragraph is a director of a body corporate that is incorporated in that enforcement country under a law that is equivalent to the Companies Act 1993; and
+
+  - **(b)** include the prescribed information in relation to that directorship.
+
 ## History
 
 - Section 52(1)﻿(d): replaced, on 1 September 2014, by section 9(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 52(1)﻿(d)﻿(iii): repealed, on 13 January 2020, by section 102(1) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 52(1)﻿(da): inserted, on 1 September 2014, by section 9(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 52(1)﻿(e): replaced, on 1 September 2014, by section 9(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 52(1)﻿(ea): inserted, on 1 September 2014, by section 9(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 52(3): inserted, on 13 January 2020, by section 102(2) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).

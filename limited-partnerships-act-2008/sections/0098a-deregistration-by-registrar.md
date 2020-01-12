@@ -20,7 +20,7 @@
 
 - **(2)** The Registrar may choose not to proceed with a deregistration despite subsection (1)﻿(e) or (f) applying.
 
-- **(3)** Sections 318(4) and (4A), 319, and 321 to 323 of the Companies Act 1993 apply, with such modifications as may be necessary, to the deregistration of a limited partnership under this section as if references to—
+- **(3)** Sections 318(4) and (4A), 319, and 321 to 323 of the Companies Act 1993 apply, with such modifications as may be necessary, to the deregistration of a limited partnership under this section as if references to—
 
   - **(a)** a company were references to a limited partnership:
 
