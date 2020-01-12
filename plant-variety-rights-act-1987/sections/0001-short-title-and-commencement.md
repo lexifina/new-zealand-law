@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): this Act brought into force, on 16 June 1988, by the Plant Variety Rights (Commencement) Order 1988 (SR 1988/111).
+- Section 1(2): this Act brought into force, on 16 June 1988, by clause 2 of the Plant Variety Rights (Commencement) Order 1988 (SR 1988/111).

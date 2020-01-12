@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): sections 112, 113
+
 District Court Act 2016 (2016 No 49): section 261
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
@@ -27,7 +29,7 @@ Evidence Act 2006 (2006 No 69): section 216
 
 Civil Defence Emergency Management Act 2002 (2002 No 33): section 117
 
-Plant Variety Rights Amendment Act 1999
+Plant Variety Rights Amendment Act 1999
 
 Plant Variety Rights Amendment Act 1996 (1996 No 141)
 

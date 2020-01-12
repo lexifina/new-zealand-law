@@ -12,7 +12,7 @@
 
   - **(b)** be completed and signed by or on behalf of the applicant; and
 
-  - **(c)** nominate an address for service in relation to that application (being an address within New Zealand); and
+  - **(c)** nominate an address for service in relation to that application (being an address within New Zealand or Australia); and
 
   - **(d)** be accompanied by the prescribed application fee.
 
@@ -50,5 +50,6 @@
 
 ## History
 
-- Section 5(1): substituted, on 2 September 1996, by section 2(1) of the Plant Variety Rights Amendment Act 1996 (1996 No 141).
-- Section 5(2)﻿(a): amended, on 2 September 1996, by section 2(2) of the Plant Variety Rights Amendment Act 1996 (1996 No 141).
+- Section 5(1): substituted, on 2 September 1996, by section 2(1) of the Plant Variety Rights Amendment Act 1996 (1996 No 141).
+- Section 5(1)﻿(c): amended, on 13 January 2020, by section 112 of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 5(2)﻿(a): amended, on 2 September 1996, by section 2(2) of the Plant Variety Rights Amendment Act 1996 (1996 No 141).
