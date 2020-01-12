@@ -10,7 +10,7 @@
 
   - **(b)**
 
-  - **(c)** if the debtor is an organisation that is incorporated, the unique number assigned to it on its incorporation:
+  - **(c)** if the debtor is an organisation that is incorporated, its unique incorporation or registration number referred to in section 140(b):
 
   - **(d)** if the secured party is an individual, the secured party's name and address or, if the secured party is an organisation,—
 
@@ -30,6 +30,7 @@
 
 - Section 142(1)﻿(a): substituted, on 20 September 2007, by section 5(1) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 - Section 142(1)﻿(b): repealed, on 20 September 2007, by section 5(1) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 142(1)﻿(c): replaced, on 13 January 2020, by section 108 of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 142(1)﻿(d): substituted, on 20 September 2007, by section 5(2) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 - Section 142(1)﻿(e): amended, on 15 April 2004, by section 20(1) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 142(2): added, on 15 April 2004, by section 20(2) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
