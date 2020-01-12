@@ -16,9 +16,10 @@
 
 - **(3)** The Registrar may refuse an application for removal that in the Registrar's opinion is vexatious or frivolous.
 
-- **(4)** The Registrar must remove a registered geographical indication from the register on its expiry.
+- **(4)** The Registrar must remove a registered geographical indication from the register when required to do so under section 47C(2).
 
 ## History
 
 - Section 45(1)﻿(d): amended, on 26 November 2016, by section 26(1) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 45(4): inserted, on 26 November 2016, by section 26(2) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 45(4): amended, on 13 January 2020, by section 43 of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).

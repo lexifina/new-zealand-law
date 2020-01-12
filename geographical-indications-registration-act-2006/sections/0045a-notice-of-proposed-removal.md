@@ -1,6 +1,6 @@
 # Section 45A: Notice of proposed removal
 
-- **(1)** If the Registrar proposes on his or her own initiative to remove a registered geographical indication from the register, the Registrar must—
+- **(1)** If the Registrar proposes on his or her own initiative to remove a registered geographical indication from the register under section 45(1), the Registrar must—
 
   - **(a)** notify the registrant of the grounds of the proposed removal; and
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 45A: inserted, on 26 November 2016, by section 27 of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 45A(1): amended, on 13 January 2020, by section 44 of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).

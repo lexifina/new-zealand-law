@@ -19,7 +19,7 @@
 
 > Heading: inserted, on 26 November 2016, by section 31 of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 
-> Heading: inserted, on 26 November 2016, by section 31 of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+> Heading: repealed, on 13 January 2020, by section 47 of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 
 
 *Nature of registered geographical indication*
@@ -115,11 +115,11 @@
 
 - [Section 47A: Renewal of registration](sections/0047a-renewal-of-registration.md)
 - [Section 47B: Notice of pending expiration of registration of geographical indication](sections/0047b-notice-of-pending-expiration-of-registration-of-geographical-indicatio.md)
-- [Section 47C: Status of geographical indication or trade mark removed from respective register for non-payment of renewal fee](sections/0047c-status-of-geographical-indication-or-trade-mark-removed-from-respectiv.md)
+- [Section 47C: Procedure if registration not renewed](sections/0047c-procedure-if-registration-not-renewed.md)
 
 *Restoration to register*
 
-- [Section 47D: Registrar may restore expired geographical indication to register](sections/0047d-registrar-may-restore-expired-geographical-indication-to-register.md)
+- [Section 47D: Effect of registered-past expiry date status](sections/0047d-effect-of-registered-past-expiry-date-status.md)
 
 *Appeals*
 

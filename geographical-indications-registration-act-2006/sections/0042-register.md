@@ -20,7 +20,9 @@
 
   - **(ca)** the name and address of the registrant; and
 
-  - **(d)** the date of registration (except in the case of an enduring New Zealand geographical indication).
+  - **(d)** the date of registration (except in the case of an enduring New Zealand geographical indication); and
+
+  - **(e)** if the geographical indication’s status is registered-past expiry date (as defined in section 47D), a statement to that effect.
 
 - **(4)** The register may be kept in any manner that the Registrar thinks fit, including, either wholly or partly, by means of a device or facility—
 
@@ -36,3 +38,5 @@
 - Section 42(3)﻿(b): amended, on 26 November 2016, by section 24(2) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 42(3)﻿(ca): inserted, on 26 November 2016, by section 24(3) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 42(3)﻿(d): replaced, on 26 November 2016, by section 24(4) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 42(3)﻿(d): amended, on 13 January 2020, by section 42(1) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 42(3)﻿(e): inserted, on 13 January 2020, by section 42(2) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).

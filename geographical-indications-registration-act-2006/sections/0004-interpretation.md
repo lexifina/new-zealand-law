@@ -16,7 +16,7 @@ In this Act, unless the context requires otherwise,—
 
 **foreign registered geographical indication** has the meaning given to it in section 7(3)
 
-**geographical indication** has the meaning given to it in section 6(1)
+**geographical indication** has the meaning given to it in section 6(1)
 
 **homonymous geographical indication** has the meaning given to it in section 19(2)
 
