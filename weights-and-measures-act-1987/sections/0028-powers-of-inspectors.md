@@ -28,7 +28,7 @@
 
   - **(h)** require the production for examination by that Inspector, and take copies of, any book, record, contract, invoice, note, or other document in the possession of any person relating to—
 
-    - **(i)** any goods kept, displayed, offered, or exposed for sale; or
+    - **(i)** any goods sold, or currently kept, displayed, offered, or exposed for sale; or
 
     - **(ii)** any weights, measures, or weighing or measuring instruments used for trade:
 
@@ -66,6 +66,7 @@
 
 - Section 28(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 28(1)﻿(fa): inserted, on 1 July 1991, by section 11 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 28(1)﻿(h)﻿(i): replaced, on 13 January 2020, by section 138 of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 28(3): amended, on 1 October 2012, by section 322(2)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 28(3): amended, on 1 October 2012, by section 322(2)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 28(7): inserted, on 1 October 2012, by section 322(3) of the Search and Surveillance Act 2012 (2012 No 24).

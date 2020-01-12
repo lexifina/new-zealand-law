@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62):
+Part 14
+
 District Court Act 2016 (2016 No 49): section 261
 
 Weights and Measures Amendment Act 2013

@@ -26,15 +26,19 @@ Every person commits an offence who—
 
 - **(h)** alters or tampers with any stamped or marked weight, measure, or weighing or measuring instrument so as to cause it to weigh or measure falsely or unjustly; or
 
-- **(i)** uses, sells, or offers or exposes for sale any weight, measure, or weighing or measuring instrument that—
+- **(i)** uses, sells, leases, or offers or exposes for sale or lease any weight, measure, or weighing or measuring instrument that—
 
   - **(i)** contains any forged or unauthorised mark or stamp; or
 
   - **(ii)** has been altered or tampered with after it has been stamped or marked under this Act; or
 
-- **(j)** for the purposes of use for trade, makes or sells any weight, measure, or weighing or measuring instrument that is incorrect or that does not comply with this Act or with any regulations made under this Act; or
+- **(j)** for the purposes of use for trade, makes, sells, or leases any weight, measure, or weighing or measuring instrument that is incorrect or that does not comply with this Act or with any regulations made under this Act; or
 
-- **(k)** without lawful excuse increases or diminishes any stamped weight or measure, or uses, sells, or offers or exposes for sale any stamped weight or measure that has been increased or diminished; or
+- **(k)** without lawful excuse—
+
+  - **(i)** increases or diminishes any stamped weight or measure; or
+
+  - **(ii)** uses, sells, leases, or offers or exposes for sale or lease any stamped weight or measure that has been increased or diminished; or
 
 - **(l)** inserts in any weight, measure, or weighing or measuring instrument any stamp or mark that has been removed from any other weight, measure, or weighing or measuring instrument.
 
@@ -43,3 +47,6 @@ Every person commits an offence who—
 - Section 32(aa): inserted, on 1 July 1991, by section 14(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 32(f): amended, on 1 July 1991, by section 14(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 32(fa): inserted, on 1 July 1991, by section 14(3) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 32(i): amended, on 13 January 2020, by section 139(1) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 32(j): amended, on 13 January 2020, by section 139(2) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 32(k): replaced, on 13 January 2020, by section 139(3) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
