@@ -16,7 +16,7 @@ The Chief Community Magistrate
 
 The Chief of Defence Force
 
-The Chief of the Employment Relations Authority and other members of the Employment Relations Authority (being the members who hold office under section 166 of the Employment Relations Act 2000)
+The Chief of the Employment Relations Authority, members of the Employment Relations Authority to whom a delegation has been made under section 166B of the Employment Relations Act 2000, and other members of the Employment Relations Authority
 
 The Chief Executive of the Parliamentary Service
 
@@ -90,6 +90,8 @@ The State Services Commissioner and other Commissioners of the State Services Co
 
 > Schedule 4 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
+> Schedule 4: amended, on 13 January 2020, by section 10(2) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+
 > Schedule 4: amended, on 14 November 2019, by section 12 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 
 > Schedule 4: amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
@@ -129,8 +131,6 @@ The State Services Commissioner and other Commissioners of the State Services Co
 > Schedule 4: amended, on 26 November 2003, by section 37 of the Children's Commissioner Act 2003 (2003 No 121).
 
 > Schedule 4: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
-
-> Schedule 4: amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 
 > Schedule 4: amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 

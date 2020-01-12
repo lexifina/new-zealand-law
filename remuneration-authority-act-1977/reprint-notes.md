@@ -22,6 +22,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83):
 Part 1
 
+Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63):
+Part 1 subpart 2
+
 Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): section 12
 
 Statutes Amendment Act 2019 (2019 No 56): section 106
@@ -87,8 +90,6 @@ Remuneration Authority (Members of Parliament) Amendment Act 2002
 Human Rights Amendment Act 2001 (2001 No 96): sections 70(1), 71(1)
 
 Government Superannuation Fund Amendment Act 2001 (2001 No 47): section 40
-
-Employment Relations Act 2000 (2000 No 24): section 240
 
 Accident Insurance Act 1998 (1998 No 114): section 415(1)
 
