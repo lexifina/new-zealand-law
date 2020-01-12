@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62):
+Part 1
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):

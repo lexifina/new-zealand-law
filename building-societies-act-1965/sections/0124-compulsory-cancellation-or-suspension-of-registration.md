@@ -1,18 +1,18 @@
 # Section 124: Compulsory cancellation or suspension of registration
 
-- **(1)** Subject to the provisions of this section, the Registrar, with the approval of the Minister, may cancel or suspend the registration of a society if he or she is satisfied—
+- **(1)** Subject to the provisions of this section, the Registrar may cancel or suspend the registration of a society if he or she is satisfied—
 
   - **(a)** that a certificate of incorporation has been obtained for the society by fraud or mistake; or
 
   - **(b)** that the society exists for an illegal purpose; or
 
-  - **(c)** that the society has wilfully, and after notice from the Registrar, contravened any of the provisions of this Act; or
+  - **(c)** that the society has, after notice from the Registrar, contravened any of the provisions of this Act; or
 
   - **(d)** that the society has ceased to exist.
 
 - **(2)** Any cancellation or suspension of registration under this section shall be effected in writing signed by the Registrar.
 
-- **(3)** Where the registration of a society is suspended under this section, the period of suspension shall in the first instance be a period not exceeding 3 months, but may, with the approval of the Minister, be extended from time to time by not more than 3 months at a time.
+- **(3)** Where the registration of a society is suspended under this section, the period of suspension shall in the first instance be a period not exceeding 3 months, but may be extended from time to time by not more than 3 months at a time.
 
 - **(4)** Before cancelling or suspending the registration of a society under this section, the Registrar shall give to the society not less than 2 months' notice in writing, specifying briefly the grounds of the proposed cancellation or suspension.
 
@@ -24,5 +24,8 @@
 
 ## History
 
+- Section 124(1): amended, on 13 January 2020, by section 4(1) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 124(1)﻿(c): amended, on 13 January 2020, by section 4(2) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 124(3): amended, on 13 January 2020, by section 4(3) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 124(6): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 124(7): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
