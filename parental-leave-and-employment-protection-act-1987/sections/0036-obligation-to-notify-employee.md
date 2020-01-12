@@ -22,4 +22,10 @@
 
 - **(2)** Where an employer receives a notice that is an incomplete notice that employer shall, within 21 days after the date of the receipt by the employer of the additional information, documentation, or assurance specified in the notice given under section 34(2), give to the employee a notice complying with subsection (1) of this section.
 
+- **(2A)** In the case of an employee who is a primary carer under section 7(1)﻿(b)﻿(iii), the employer must give notice under subsections (1) and (2) within a reasonable period, but not later than within the period provided for in those subsections.
+
 - **(3)** Where any employee receives a notice given under subsection (1) or under subsection (1) (as applied by subsection (2)) and the employee disputes any statement given in that notice, that employee may invoke any procedure set out in Part 7.
+
+## History
+
+- Section 36(2A): inserted, on 13 January 2020, by section 19 of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).

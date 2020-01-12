@@ -20,6 +20,8 @@
 
     - **(ii)** a written assurance from the woman named in the medical certificate that the employee is her spouse or partner and that the employee intends to assume care of the child to be born to her.
 
+- **(4)** Despite subsection (3), in the case of an employee who is a primary carer under section 7(1)﻿(b)﻿(iii), the notice under subsection (1) must be given within a reasonable period after the employee becomes the primary carer in respect of the child.
+
 ## History
 
 - Section 31(3): amended, on 1 April 2016, by section 35 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
@@ -32,3 +34,4 @@
 - Section 31(3)﻿(c)﻿(i): amended, on 1 July 2002, by section 10 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 31(3)﻿(c)﻿(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 31(3)﻿(c)﻿(ii): amended, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(4): inserted, on 13 January 2020, by section 18 of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).

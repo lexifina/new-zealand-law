@@ -10,6 +10,14 @@
 
     - **(ii)** the biological mother has transferred all or part of her entitlement to a parental leave payment to that spouse or partner under section 71E (in which case the spouse or partner is the primary carer for the period of time in relation to which the entitlement is transferred); or
 
+    - **(iii)** neither subparagraph (i) nor (ii) applies and all of the following are true:
+
+      - **(A)** the child is under 1 year of age; and
+
+      - **(B)** the spouse or partner, because of the death of the biological mother or for any other reason, has taken permanent primary responsibility for the care, development, and upbringing of the child to the exclusion of the biological mother; and
+
+      - **(C)** at the time the spouse or partner took that permanent primary responsibility, the biological mother either had not applied for, or did not qualify to apply for, a parental leave payment:
+
   - **(c)** a person, other than the biological mother or her spouse or partner, who takes permanent primary responsibility for the care, development, and upbringing of a child who is under the age of 6 years (and if there is more than 1 such person, the person nominated in accordance with subsection (2)).
 
 > Examples
@@ -33,3 +41,4 @@
 ## History
 
 - Section 7: replaced, on 1 April 2016, by section 16 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 7(1)﻿(b)﻿(iii): inserted, on 13 January 2020, by section 14 of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).

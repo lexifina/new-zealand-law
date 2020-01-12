@@ -22,8 +22,11 @@
 
   - **(b)** the person’s spouse or partner has previously received parental leave payments in respect of that child (unless the person’s entitlement arises from a transfer under section 71E or by succession under section 72B).
 
+- **(2A)** Subsection (2) does not apply to a person who is a primary carer under section 7(1)﻿(b)﻿(iii).
+
 - **(3)** This section is subject to sections 71F to 71IA (restrictions on parental leave payments and making an application for payment).
 
 ## History
 
 - Section 71D: replaced, on 1 April 2016, by section 58 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71D(2A): inserted, on 13 January 2020, by section 20 of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).

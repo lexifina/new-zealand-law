@@ -60,7 +60,7 @@
 
   - **(d)** for a self-employed person, as much partner’s leave as the person wishes to take.
 
-- **(5)** It is also possible, in certain circumstances, for a primary carer to transfer their entitlements to their spouse or partner (*see* section 71E) or for the spouse or partner of a primary carer to succeed to a primary carer’s entitlements (*see* section 72B).
+- **(5)** It is also possible, in certain circumstances, for a primary carer to transfer their entitlements to their spouse or partner (*see* section 71E), for the spouse or partner of a primary carer to succeed to a primary carer’s entitlements (*see* section 72B), or for the spouse or partner of a primary carer to become the primary carer of a child (*see* section 7(1)﻿(b)﻿(iii)).
 
 ### Administrative matters
 
@@ -77,3 +77,5 @@
 - Section 1B(3)﻿(b)﻿(iii): amended, on 1 July 2018, by section 6 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 1B(3)﻿(c)﻿(ii): amended, on 1 July 2018, by section 6 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 1B(3)﻿(d)﻿(ii): amended, on 1 July 2018, by section 6 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(5): amended, on 13 January 2020, by section 13(a) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+- Section 1B(5): amended, on 13 January 2020, by section 13(b) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
