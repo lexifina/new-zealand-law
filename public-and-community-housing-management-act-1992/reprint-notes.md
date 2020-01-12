@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64):
+Part 1
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): sections 31, 32
 
 Social Security Act 2018 (2018 No 32): section 459
