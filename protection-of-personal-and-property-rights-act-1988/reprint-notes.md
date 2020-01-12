@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): section 97
+
 Courts Matters Act 2018 (2018 No 50):
 Part 4 subpart 10
 
