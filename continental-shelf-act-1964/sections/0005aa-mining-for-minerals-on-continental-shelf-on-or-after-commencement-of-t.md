@@ -1,6 +1,6 @@
 # Section 5AA: Mining for minerals on continental shelf on or after commencement of this section
 
-From the commencement of this section, the Crown Minerals Act 1991 (except section 10) and any regulations made under that Act, as far as they are applicable and with any necessary modifications, apply to minerals other than petroleum in the seabed or subsoil of the continental shelf as if—
+From the commencement of this section, the Crown Minerals Act 1991 (except section 10) and any regulations made under that Act, as far as they are applicable and with any necessary modifications, apply to minerals other than petroleum in the seabed or subsoil of the continental shelf as if—
 
 - **(a)** every reference in that Act or those regulations to land included a reference to the seabed (including, where necessary, the subsoil) of the continental shelf; and
 

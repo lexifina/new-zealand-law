@@ -17,5 +17,5 @@
 ## History
 
 - Section 6(1): amended, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
-- Section 6(1)(a): amended, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
-- Section 6(1)(c): repealed, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
+- Section 6(1)﻿(a): amended, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
+- Section 6(1)﻿(c): repealed, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).

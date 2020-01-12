@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 7(1)(e): amended, on 1 January 1967, pursuant to section 311(1) of the Customs Act 1966 (1966 No 19).
+- Section 7(1)﻿(e): amended, on 1 January 1967, pursuant to section 311(1) of the Customs Act 1966 (1966 No 19).

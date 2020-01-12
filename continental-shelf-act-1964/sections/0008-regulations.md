@@ -30,9 +30,9 @@
 
 ## History
 
-- Section 8(1)(a): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Section 8(1)(b): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Section 8(1)(f): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Section 8(1)(g): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Section 8(1)(i): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Section 8(1)(j): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)﻿(a): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)﻿(b): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)﻿(f): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)﻿(g): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)﻿(i): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(1)﻿(j): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
