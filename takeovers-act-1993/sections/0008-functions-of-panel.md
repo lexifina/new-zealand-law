@@ -8,7 +8,7 @@
 
   - **(c)** for the purposes of paragraph (a), to keep under review practices relating to takeovers of code companies:
 
-  - **(d)** to investigate any act or omission or practice for the purpose of exercising its powers and functions under Parts 3 and 4:
+  - **(d)** to investigate any act or omission or practice for the purpose of exercising its powers and functions under Parts 3 and 4:
 
   - **(e)** to make determinations and orders and make applications to the court in accordance with Part 3:
 
@@ -22,7 +22,7 @@
 
   - **(g)** to perform such other functions as are conferred on it by this Act.
 
-- **(2)** In the exercise of its functions and powers under Parts 3 and 4 and the takeovers code, the Panel shall comply with the principles of natural justice.
+- **(2)** In the exercise of its functions and powers under Parts 3 and 4 and the takeovers code, the Panel shall comply with the principles of natural justice.
 
 - **(3)** Except as expressly provided otherwise in this or any other Act, the Panel must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
 

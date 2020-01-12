@@ -2,7 +2,13 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **code company** has the meaning given to it in section 2A
+  **accounting period** has the same meaning as in section 5(1) of the Financial Reporting Act 2013
+
+  **code company**—
+
+  - **(a)** has the meaning given to it in section 2A; and
+
+  - **(b)** includes, for the purpose set out in section 2AB, a company for the time being treated as a code company under that section
 
   **company** has the same meaning as in section 2(1) of the Companies Act 1993
 
@@ -56,15 +62,17 @@
 
   **Panel**—
 
-  - **(a)** means the Takeovers Panel established under Part 1; or
+  - **(a)** means the Takeovers Panel established under Part 1; or
 
-  - **(b)** for the purposes of determining any matter or class of matter specified in a determination under section 7A, means the division of the Panel specified in the determination in accordance with section 7C(1)﻿(a)
+  - **(b)** for the purposes of determining any matter or class of matter specified in a determination under section 7A, means the division of the Panel specified in the determination in accordance with section 7C(1)﻿(a)
 
   **quoted**, in relation to financial products of a person, means financial products of the person that are approved for trading on a licensed market (and, to avoid doubt, financial products do not cease to be quoted merely because trading in those financial products is suspended)
 
-  **Registrar** means a person who for the time being holds the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the Companies Act 1993
+  **Registrar** means a person who for the time being holds the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the Companies Act 1993
 
-  **takeovers code** means the regulations made under section 19
+  **subsidiary** has the same meaning as in sections 5 to 8 of the Companies Act 1993
+
+  **takeovers code** means the regulations made under section 19
 
   **voting right** means a currently exercisable right to cast a vote at meetings of shareholders of a company, not being a right to vote that is exercisable only in 1 or more of the following circumstances:
 
@@ -80,7 +88,7 @@
 
   - **(f)** in respect of a special, immaterial, or remote matter that is inconsequential to control of the company.
 
-- **(2)** In sections 32, 33, and 33AA and in subpart 2 of Part 3 (which contain the enforcement powers of the Panel and the court), unless the context otherwise requires, **contravene the takeovers code** or **not act in compliance with the takeovers code** includes—
+- **(2)** In sections 32, 33, and 33AA and in subpart 2 of Part 3 (which contain the enforcement powers of the Panel and the court), unless the context otherwise requires, **contravene the takeovers code** or **not act in compliance with the takeovers code** includes—
 
   - **(a)** a contravention of the takeovers code or a term or condition of an exemption from the takeovers code; or
 
@@ -96,7 +104,8 @@
 
 ## History
 
-- Section 2(1) *code company*: replaced, on 31 August 2012, by section 4 of the Takeovers Amendment Act 2012 (2012 No 68).
+- Section 2(1) *accounting period*: inserted, on 13 January 2020, by section 116(1) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 2(1) *code company*: replaced, on 13 January 2020, by section 116(2) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2(1) *company*: replaced, on 25 October 2006, by section 4(1) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) *court*: replaced, on 1 December 2002, by section 4(1) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) *director*: replaced, on 3 July 2014, by section 31(2) of the Companies Amendment Act 2014 (2014 No 46).
@@ -120,6 +129,7 @@
 - Section 2(1) *security*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *specified company*: repealed, on 7 July 2010, by section 4(3) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) *stock exchange*: repealed, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2(1) *subsidiary*: inserted, on 13 January 2020, by section 116(1) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2(1) *takeovers code*: inserted, on 1 December 2002, by section 4(3) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) *voting right*: inserted, on 25 October 2006, by section 4(3) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) *voting right* paragraph (a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

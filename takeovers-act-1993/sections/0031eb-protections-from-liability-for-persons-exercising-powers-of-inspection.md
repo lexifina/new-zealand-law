@@ -1,6 +1,6 @@
 # Section 31EB: Protections from liability for persons exercising powers of inspection
 
-Without limiting any other statutory protection from liability, no person is liable for any act done or omitted to be done by the person in the performance or intended performance of the person's powers under section 31A, section 31C, or section 31E unless the person acts in bad faith.
+Without limiting any other statutory protection from liability, no person is liable for any act done or omitted to be done by the person in the performance or intended performance of the person's powers under section 31A, section 31C, or section 31E unless the person acts in bad faith.
 
 ## History
 

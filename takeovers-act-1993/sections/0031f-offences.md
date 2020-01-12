@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence who—
 
-  - **(a)** refuses or fails, without reasonable excuse, to produce any document for inspection, or reproduce or assist in reproducing, in usable form, information recorded in that document, when required to do so under section 31A; or
+  - **(a)** refuses or fails, without reasonable excuse, to produce any document for inspection, or reproduce or assist in reproducing, in usable form, information recorded in that document, when required to do so under section 31A; or
 
   - **(b)** wilfully resists or obstructs, or deceives or attempts to deceive, the Panel or Registrar, or any person authorised by the Panel or Registrar, in carrying out an inspection under section 31A; or
 

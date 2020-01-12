@@ -6,7 +6,7 @@
 
   - **(a)** subsection (1) does not apply, and the evidence must be received at a meeting of the Panel; and
 
-  - **(b)** the meeting must not be held by a method under clause 8(b) of Schedule 5 of the Crown Entities Act 2004 except with the consent of the person summoned.
+  - **(b)** the meeting must not be held by a method under clause 8(b) of Schedule 5 of the Crown Entities Act 2004 except with the consent of the person summoned.
 
 ## History
 

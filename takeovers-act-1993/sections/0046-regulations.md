@@ -4,7 +4,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(a)**
 
-- **(b)** prescribing an annual fee in respect of the funding of the Panel that is payable in accordance with section 17:
+- **(b)** prescribing an annual fee in respect of the funding of the Panel that is payable in accordance with section 17:
 
 - **(c)** prescribing the fees and charges payable, or the rate at which fees and charges are to be calculated, for the purposes of this Act:
 

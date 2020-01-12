@@ -1,6 +1,6 @@
 # Section 33: Temporary restraining orders
 
-For the purposes of section 32, a temporary restraining order is an order for 1 or more of the following:
+For the purposes of section 32, a temporary restraining order is an order for 1 or more of the following:
 
 - **(a)** restraining a person from acquiring financial products in the code company concerned or any interest in or rights relating to such financial products:
 

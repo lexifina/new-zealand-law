@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of code company](sections/0002a-meaning-of-code-company.md)
+- [Section 2AB: Extended meaning of code company for purpose of completing code-regulated transactions](sections/0002ab-extended-meaning-of-code-company-for-purpose-of-completing-code-regula.md)
 - [Section 2B: Transitional, savings, and related provisions](sections/0002b-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Object of this Act](sections/0004-object-of-this-act.md)
@@ -296,4 +297,4 @@
 ### Schedules
 
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
-- [Schedule 1: Provisions applying to Takeovers Panel](schedules/schedule-0001-provisions-applying-to-takeovers-panel.md)
+- [Schedule 1: Provisions applying to Takeovers Panel](schedules/0001-provisions-applying-to-takeovers-panel.md)

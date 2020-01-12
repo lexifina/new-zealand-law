@@ -4,7 +4,7 @@ If the Panel applies for a pecuniary penalty order against a person under this A
 
 - **(a)** must determine whether the person has contravened the takeovers code; and
 
-- **(b)** must make a declaration of contravention (*see* sections 33N and 33O) if satisfied that the person has contravened the takeovers code; and
+- **(b)** must make a declaration of contravention (*see* sections 33N and 33O) if satisfied that the person has contravened the takeovers code; and
 
 - **(c)** may order the person to pay a pecuniary penalty that the court considers appropriate to the Crown (*see* sections 33P and 33Q) if satisfied that the person has contravened the takeovers code, that the person knew or ought to have known of the conduct that constituted the contravention, and that the contravention—
 

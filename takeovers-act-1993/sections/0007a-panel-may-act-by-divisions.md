@@ -4,9 +4,9 @@
 
 - **(2)** However, the Panel or chairperson must not determine that a separate division of the Panel may exercise—
 
-  - **(a)** any power in connection with the performance of its functions under section 8(1)﻿(a):
+  - **(a)** any power in connection with the performance of its functions under section 8(1)﻿(a):
 
-  - **(b)** the power of the Panel to grant an exemption under section 45(1)﻿(c).
+  - **(b)** the power of the Panel to grant an exemption under section 45(1)﻿(c).
 
 - **(3)** The Panel or chairperson may revoke or amend a determination made under subsection (1).
 

@@ -1,6 +1,6 @@
 # Section 7C: Powers of division
 
-- **(1)** For the purposes of determining any matter or class of matter specified in a determination under section 7A,—
+- **(1)** For the purposes of determining any matter or class of matter specified in a determination under section 7A,—
 
   - **(a)** the Panel consists of the division of the Panel specified in the determination; and
 
