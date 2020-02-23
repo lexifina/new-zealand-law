@@ -74,7 +74,7 @@ The Minister may, by notice in the *Gazette*, specify administrative regions of 
 
 - **(6)** To avoid doubt,—
 
-  - **(a)** nothing in subsection (3) limits or affects a workforce development council performing its functions under section 482(1)﻿(b) to (e), and (g); and
+  - **(a)** nothing in subsection (3) limits or affects a workforce development council performing its functions under section 482(1)﻿(b) to (f); and
 
   - **(b)** the performance of those functions by the workforce development council does not limit or affect the academic freedom of NZIST as set out in subsection (3)﻿(a), (b), or (e).
 

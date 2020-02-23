@@ -36,7 +36,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(c)** 100 shares must be treated as having been issued to NZIST.
 
-- **(2)** The certificate of registration is conclusive evidence that the corresponding NZIST subsidiary was, on and after the commencement date, registered as a company under the Companies Act 1993.
+- **(2)** The certificate of incorporation is conclusive evidence that the corresponding NZIST subsidiary was, on and after the commencement date, registered as a company under the Companies Act 1993.
 
 - **(3)** For the purposes of subclause (1)﻿(a), the name of the corresponding NZIST subsidiary is:
 
@@ -479,7 +479,7 @@ A transitional ITO is to be treated as an approved standard-setting body for the
 
 ## 63: Commission must issue guidance on transition plans
 
-- **(1)** The Commission must issue guidance to transitional ITOs on what must be contained in a transition plan required by clause 51(1).
+- **(1)** The Commission must issue guidance to transitional ITOs on what must be contained in a transition plan required by clause 62(1).
 
 - **(2)** The Commission must consult transitional ITOs when developing guidance under subclause (1).
 
@@ -495,7 +495,7 @@ Despite section 159M(1), the Minister may direct that funding be provided to a p
 
   - **(b)** if the circumstances described in subclause (2) apply; or
 
-  - **(c)** if it has breached the requirement set out in section 11E of the 1992 Act (as applied by clause 47(2)﻿(g)); or
+  - **(c)** if it has breached the requirement set out in section 11E of the 1992 Act (as applied by clause 58(2)﻿(g)); or
 
   - **(d)** if the Minister is satisfied that—
 
