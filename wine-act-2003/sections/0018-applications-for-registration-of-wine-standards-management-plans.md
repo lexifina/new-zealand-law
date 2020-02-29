@@ -6,7 +6,7 @@
 
     - **(i)** a copy of the wine standards management plan (or such greater number of copies as may be required by the Director-General); or
 
-    - **(ii)** an outline of the contents of the wine standards management plan that complies with the requirements of the Director-General for those outlines; and
+    - **(ii)** if the regulations permit part only of the plan to be lodged, a copy of that part of the plan; and
 
   - **(b)** a copy of a report of an independent evaluation, carried out not more than 6 months before the date of the application for registration, of the validity of the wine standards management plan, in terms of sections 8 and 14; and
 
@@ -32,6 +32,7 @@
 
 ## History
 
+- Section 18(1)﻿(a)﻿(ii): replaced, on 1 March 2020, by section 187 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 18(1)﻿(c): amended, on 2 March 2018, by section 186(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 18(1)﻿(c): amended, on 2 March 2018, by section 186(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 18(1)﻿(d): amended, on 2 March 2018, by section 186(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
