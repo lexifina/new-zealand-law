@@ -1,0 +1,7 @@
+# Clause 1: Interpretation
+
+In this Part, **Amendment Act** means the Ombudsmen (Protection of Name) Amendment Act 2020.
+
+## History
+
+- Schedule 1AA clause 1: inserted, on 11 March 2020, by section 6 of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).

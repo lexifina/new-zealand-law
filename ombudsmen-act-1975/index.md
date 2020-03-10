@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 
 *Ombudsmen*
 
@@ -58,5 +59,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Departments and organisations to which this Act applies](schedules/0001-departments-and-organisations-to-which-this-act-applies.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
