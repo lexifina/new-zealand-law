@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 121A: inserted, on 1 July 1993, by section 3 of the Health Amendment Act (No 2) 1993 (1993 No 32).
+- Section 121A: inserted, on 1 July 1993, by section 3 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 121A(1)﻿(a): amended, on 7 March 2005, by section 5(1) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 - Section 121A(1)﻿(b): amended, on 7 March 2005, by section 5(2) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 - Section 121A(1)﻿(c): amended, on 7 March 2005, by section 5(3) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).

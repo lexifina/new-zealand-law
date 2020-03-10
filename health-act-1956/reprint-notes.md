@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Infectious and Notifiable Diseases Order (No 2) 2020
+
 Infectious and Notifiable Diseases Order 2020
 
 Health (Drinking Water) Amendment Act 2019

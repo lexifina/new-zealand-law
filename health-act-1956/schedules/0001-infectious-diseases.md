@@ -80,6 +80,8 @@ Arboviral diseases
 
 Brucellosis
 
+COVID-19
+
 Creutzfeldt Jakob Disease and other spongiform encephalopathies
 
 *Cronobacter* species
@@ -145,6 +147,8 @@ Verotoxin-producing or shiga toxin-producing *Escherichia coli*
 Viral haemorrhagic fevers
 
 Yellow fever
+
+> Schedule 1 Part 1 Section B: amended, on 11 March 2020, by clause 3(1) of the Infectious and Notifiable Diseases Order (No 2) 2020 (LI 2020/31).
 
 > Schedule 1 Part 1 Section B: amended, on 30 January 2020, by clause 3 of the Infectious and Notifiable Diseases Order 2020 (LI 2020/1).
 
@@ -284,15 +288,21 @@ Avian influenza (capable of being transmitted between human beings)
 
 Cholera
 
+COVID-19
+
 Middle East Respiratory Syndrome
 
 Non-seasonal influenza (capable of being transmitted between human beings)
+
+Novel coronavirus capable of causing severe respiratory illness
 
 Plague
 
 Viral haemorrhagic fevers (capable of being transmitted between human beings)
 
 Yellow fever
+
+> Schedule 1 Part 3: amended, on 11 March 2020, by clause 3(2) of the Infectious and Notifiable Diseases Order (No 2) 2020 (LI 2020/31).
 
 ## History
 
