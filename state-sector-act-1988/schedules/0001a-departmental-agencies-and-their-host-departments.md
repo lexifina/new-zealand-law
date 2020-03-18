@@ -7,7 +7,9 @@
 | Cancer Control Agency |  | Ministry of Health |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |
-| Social Investment Agency |  | State Services Commission |
+| Social Wellbeing Agency |  | State Services Commission |
+
+> Schedule 1A: amended, on 19 March 2020, by clause 3 (and see clause 4 for application) of the State Sector (Social Wellbeing Agency) Order 2020 (LI 2020/7).
 
 > Schedule 1A: amended, on 1 December 2019, by clause 3 of the State Sector (Cancer Control Agency) Order 2019 (LI 2019/287).
 

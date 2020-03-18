@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State Sector (Social Wellbeing Agency) Order 2020
+
 State Sector (Cancer Control Agency) Order 2019
 
 State Sector (National Emergency Management Agency) Order 2019
