@@ -344,7 +344,7 @@
 - [Section 329: Section 68B repealed (Distribution statement required when Maori authority makes distribution)](sections/0329-section-68b-repealed-distribution-statement-required-when-maori-author.md)
 - [Section 330: Section 70 amended (Annual ICA return to be furnished if: required by Commissioner; requirement for imputation credit account ceases; or balance retrospectively reduced to debit or to less than refund)](sections/0330-section-70-amended-annual-ica-return-to-be-furnished-if-required-by-co.md)
 - [Section 331: Section 74 amended (Annual ICA return to be furnished in respect of consolidated imputation group)](sections/0331-section-74-amended-annual-ica-return-to-be-furnished-in-respect-of-con.md)
-- [Section 332: Section 78D amended (Evidential requirements for tax credits)](sections/0332-section-78d-amended-evidential-requirements-for-tax-credits.md)
+- [Section 332: Section 78D amended (Evidential requirements for tax credits)](sections/0332-section-78d-amended-evidential-requirements-for-tax-credits.md) *(repealed)*
 - [Section 333: Section 80A amended (Application)](sections/0333-section-80a-amended-application.md)
 - [Section 334: Section 80D amended (Commissioner must issue income statement)](sections/0334-section-80d-amended-commissioner-must-issue-income-statement.md)
 - [Section 335: Section 80F amended (Taxpayer obligations and assessment on receipt of income statement)](sections/0335-section-80f-amended-taxpayer-obligations-and-assessment-on-receipt-of.md)
