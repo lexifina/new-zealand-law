@@ -1,0 +1,72 @@
+# Section 181: New section RE 10C inserted (Obligations of custodial institutions in relation to certain payments of investment income)
+
+After section RE 10B, insert:
+
+## RE 10C: Obligations of custodial institutions in relation to certain payments of investment income
+
+### When this section applies
+
+- **(1)** This section applies for the purposes of sections RE 4 and RF 4 (Non-resident passive income received by agents and others) when—
+
+  - **(a)** a person who is a custodial institution receives a payment of investment income; and
+
+  - **(b)** the institution has RWT-exempt status; and
+
+  - **(c)** the institution pays on or transfers the amount received to an end investor.
+
+### When this section does not apply
+
+- **(2)** This section does not apply to a custodial institution that is the specified operator of a designated settlement system under the Reserve Bank of New Zealand Act 1989.
+  The exclusion extends to a nominee or agent of the specified operator.
+
+### Obligation to withhold
+
+- **(3)** At the time the payment or transfer is made and to the extent to which the amount of tax has not already been withheld, the custodial institution that makes the payment to the end investor must withhold RWT for the payment and pay it to the Commissioner.
+
+### Agreements to transfer withholding obligations: outsourcing withholding
+
+- **(4)** A custodial institution that is required to withhold an amount of tax for a payment may, before the date on which the payment is received by the institution, enter into an agreement with another person (*person B*) for person B to withhold the amount of tax and pay it to the Commissioner.
+  However, if person B does not withhold the amount of tax and pay it to the Commissioner, the withholding obligation remains with the custodial institution.
+
+### Agreements to transfer withholding obligations: passing obligation to other custodial institutions
+
+- **(5)** When a payment of investment income is paid on or transferred through interposed custodial institutions before being paid to an end investor, the custodial institution that is last in the chain may enter into an agreement with another custodial institution that precedes them in the chain, for the latter institution to withhold the amount of tax for the payment and pay it to the Commissioner.
+  In this case, the withholding obligation passes to the latter institution, and the final custodial institution’s obligation is discharged.
+
+### Meaning of custodial institution
+
+- **(6)** For the purposes of this section and sections RE 4 and RF 4, a **custodial institution** means an entity—
+
+  - **(a)** that holds financial assets or financial instruments as a bare trustee on account for another person; and
+
+  - **(b)** whose activities,—
+
+    - **(i)** for a resident entity, are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Reserve Bank of New Zealand Act 1989:
+
+    - **(ii)** for a non-resident entity, other than an institution that is carrying on a business in New Zealand through a fixed establishment in New Zealand, are supervised or regulated under corresponding legislation in the relevant jurisdiction, or legislation that is substantially similar.
+
+### Meaning of end investor
+
+- **(7)** For the purposes of this section and sections RE 4 and RF 4, an **end investor**—
+
+  - **(a)** means an investor to whom a payment of investment income is made who is—
+
+    - **(i)** a direct investor, whether resident or non-resident, who is the beneficial owner of the investment:
+
+    - **(ii)** a non-resident custodial institution, other than an institution that is carrying on a business in New Zealand through a fixed establishment in New Zealand; and
+
+  - **(b)** includes a trustee, PIE, or PIE proxy if the person or entity has an obligation to provide investment income information to the Commissioner.
+
+### Meaning of investment income
+
+- **(8)** For the purposes of this section, and sections RE 4 and RF 4, **investment income** means—
+
+  - **(a)** resident passive income under section RE 2(1)﻿(a) to (c) subject to the withholding obligations set out in sections RE 3 and RE 4:
+
+  - **(b)** non-resident passive income under section RF 2(1) (Non-resident passive income) subject to the withholding obligations set out in section RF 3 (Obligation to withhold amounts of tax for non-resident passive income):
+
+  - **(c)** attributed income of investors in portfolio investment entities under sections CP 1, CX 56, and CX 56B (which relate to attributed PIE income).
+
+### Relationship with sections RE 7 and RE 8
+
+- **(9)** This section overrides sections RE 7 and RE 8 (which relate to amounts paid to trustees and nominees).
