@@ -19,7 +19,9 @@
 | Social Security Act 2018 |  | Clauses 13 to 15 of Schedule 6 |
 | Social Welfare (Transitional Provisions) Act 1990 |  | Section 19D(3)﻿(b) |
 | Student Loan Scheme Act 2011 |  | Section 208 |
-| Tax Administration Act 1994 |  | Sections 46A, 82, 85A, 85B, 85E, and 85H |
+| Tax Administration Act 1994 |  | Clauses 41 to 43 and 45 of schedule 7 |
+
+> Schedule 3: amended (with effect on 18 March 2019), on 23 March 2020, by section 278 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 > Schedule 3: amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
@@ -47,19 +49,13 @@
 
 > Schedule 3: amended, on 1 April 2007, by section 43(4) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
-> Schedule 3: amended, on 1 April 2007, by section 43(5) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-
 > Schedule 3: amended, on 28 March 2007, by section 43(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
 > Schedule 3: amended, on 1 July 2006, by section 9 of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 
 > Schedule 3: amended, on 17 May 2006, by section 52(2) of the Education Amendment Act 2006 (2006 No 19).
 
-> Schedule 3: amended, on 21 June 2005, by section 3 of the Privacy Amendment Act 2005 (2005 No 80).
-
 > Schedule 3: amended, on 1 June 2005, by section 205(2)﻿(a) of the Corrections Act 2004 (2004 No 50).
-
-> Schedule 3: amended, on 1 April 2005, by section 25(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 
 > Schedule 3: amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 
@@ -71,13 +67,9 @@
 
 > Schedule 3: amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 
-> Schedule 3: amended, on 23 November 2000, by section 7(a) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-
 > Schedule 3: amended, on 23 November 2000, by section 7(b) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 
 > Schedule 3: amended, on 15 November 2000, by section 4(1) of the Privacy Amendment Act 2000 (2000 No 76).
-
-> Schedule 3: amended, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
 > Schedule 3: amended, on 3 September 1996, by section 3 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
 

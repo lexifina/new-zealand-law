@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): section 278
+
 Privacy (Information Sharing Agreement between Department of Internal Affairs and Registrar-General) Order 2019 (LI 2019/270): clause 16
 
 Privacy (Information Sharing Agreement between Registrar-General and New Zealand Police) Order 2019 (LI 2019/231): clause 15
@@ -208,8 +210,6 @@ Privacy Amendment Act 2006
 
 Veterinarians Act 2005 (2005 No 126): section 102
 
-Privacy Amendment Act 2005
-
 Land Transport Amendment Act 2005 (2005 No 77): section 95(6)
 
 Prisoners’ and Victims’ Claims Act 2005 (2005 No 74): sections 74, 75
@@ -231,8 +231,6 @@ Land Transport Management Amendment Act 2004 (2004 No 97): section 19(1)
 Building Act 2004 (2004 No 72): section 414
 
 Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): section 89
-
-Taxation (Working for Families) Act 2004 (2004 No 52): section 25(1)
 
 Corrections Act 2004 (2004 No 50): sections 205(2)﻿(a), (3), 206
 
@@ -303,8 +301,6 @@ Sale of Liquor Amendment Act 1999 (1999 No 92): section 125
 Land Transport Act 1998 (1998 No 110): section 215(1)
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
-
-Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91): section 30
 
 Rating Valuations Act 1998 (1998 No 69): section 54(1)
 
