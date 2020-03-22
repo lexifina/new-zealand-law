@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): sections 192–240, 266
+
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): sections 82–106
 
 Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): sections 23–37

@@ -12,7 +12,7 @@
 
 - **(4)** Whether or not the person derived income in the tax year and despite the application of Part 3, subpart 3A, the person must furnish to the Commissioner a return for the tax year, in the form prescribed by the Commissioner, providing—
 
-  - **(a)** details of each family assistance credit paid to the person in the tax year; and
+  - **(a)**
 
   - **(b)** the information relevant to the calculation of the person's family scheme income for the tax year; and
 
@@ -49,6 +49,7 @@
 - Section 41(3)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 41(4): replaced, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by section 184(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 41(4): amended, on 1 April 2019, by section 38(1) (and see section 38(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 41(4)﻿(a): repealed, on 23 March 2020, by section 204 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 41(5): repealed, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by section 184(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 41(6): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 41(6): amended, on 1 July 2018, by section 27(5) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).

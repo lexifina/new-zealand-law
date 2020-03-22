@@ -660,7 +660,7 @@
 
   **policyholder net loss**, in section 112 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **pre-populated account**, for an individual and a tax year, is defined in section 22D(5) for the purposes of Part 3, subpart 3B, sections 4A, 80KM, and 106, and section CX 27 of the Income Tax Act 2007
+  **pre-populated account**, for an individual and a tax year, is defined in section 22D(5) for the purposes of Part 3, subpart 3B, sections 4A and 106, and section CX 27 of the Income Tax Act 2007
 
   **prescribed** means prescribed by regulations under this Act or the Income Tax Act 2007 or by the Commissioner
 
@@ -1426,6 +1426,7 @@
 - Section 3(1) *policyholder net loss*: inserted, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 430(e) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) *policyholder net loss*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *pre-populated account*: inserted, on 1 April 2019, by section 5(43) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) *pre-populated account*: amended, on 23 March 2020, by section 192(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 3(1) *prescribed*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *primary employment earnings*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *private domestic worker*: inserted, on 18 March 2019, by section 5(44) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -39,6 +39,7 @@
 
 - [Clause : Writing off certain amounts of tax payable](9999-writing-off-certain-amounts-of-tax-payable.md)
 - [Clause : Exclusion](9999-exclusion.md)
+- [Clause : Small amounts of tax payable](9999-small-amounts-of-tax-payable.md)
 
 ## History
 

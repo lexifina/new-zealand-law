@@ -22,7 +22,13 @@
 
   - **(e)** financial support, as defined in section 2 of the Child Support Act 1991:
 
-  - **(f)** a repayment obligation, as defined in section 4(1) of the Student Loan Scheme Act 2011, if the borrower has chosen to receive a refund under section 132 of that Act.
+  - **(f)** a repayment obligation, as defined in section 4(1) of the Student Loan Scheme Act 2011, if the borrower has chosen to receive a refund under section 132 of that Act:
+
+  - **(g)** unclaimed money under the Unclaimed Money Act 1971:
+
+  - **(h)** an amount in an income equalisation account:
+
+  - **(i)** an amount in an environmental restoration account.
 
 - **(6)** This section applies to the direct crediting of a type of tax once an Order in Council has been promulgated specifying the date from which the type of tax may be refunded by direct credit.
 
@@ -35,4 +41,7 @@
 - Section 184A(5)﻿(c): repealed, on 27 March 2001 (applying on 27 March 2001), by section 56(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 184A(5)﻿(d): repealed, on 22 July 2014, by section 5(4) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 184A(5)﻿(f): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 184A(5)﻿(g): inserted, on 23 March 2020, by section 237 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 184A(5)﻿(h): inserted, on 23 March 2020, by section 237 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 184A(5)﻿(i): inserted, on 23 March 2020, by section 237 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 184A(6): inserted, on 8 September 1999 (applying on and after 8 September 1999), by section 75(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).

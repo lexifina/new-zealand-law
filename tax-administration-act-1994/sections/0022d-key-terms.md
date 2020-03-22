@@ -42,7 +42,7 @@
 
 ### Meaning of pre-populated account
 
-- **(5)** For the purposes of this subpart, and sections 4A, 80KM, 106, and CX 27 of the Income Tax Act 2007, a **pre-populated account**, for an individual and a tax year, means the account—
+- **(5)** For the purposes of this subpart, and sections 4A, 106, and CX 27 of the Income Tax Act 2007, a **pre-populated account**, for an individual and a tax year, means the account—
 
   - **(a)** provided by the Commissioner for the tax year; and
 
@@ -59,3 +59,4 @@
 ## History
 
 - Section 22D: inserted, on 1 April 2019, by section 16(1) (and see section 16(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22D(5): amended, on 23 March 2020, by section 197(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

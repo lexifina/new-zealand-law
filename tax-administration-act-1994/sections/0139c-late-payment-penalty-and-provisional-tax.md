@@ -16,6 +16,9 @@
   - **(b)** a date set by the Commissioner that is later than the date referred to in paragraph (a).
 
 - **(1D)** Despite subsection (1), for a person that section 120KBB applies to, the only amount of unpaid tax for a failed instalment described in section 120KBB(3) is the amount of unpaid tax given by section 120KBB(3)﻿(b) for the date.
+  Subsection (1E) applies to the final instalment.
+
+- **(1E)** Despite subsection (1), for a person that section 120KBB applies to, the only amount of unpaid tax for a failed instalment that is the final instalment is the amount of unpaid tax that would be given by section 120KBB(3)﻿(b) if that section applied to the final instalment.
 
 - **(2)** In subsection (1)—
 
@@ -57,6 +60,8 @@
 - Section 139C(1B)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 139C(1C): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 247(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 139C(1D): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 122(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 139C(1D): amended (with effect on 1 April 2017), on 23 March 2020, by section 231(1) (and see section 231(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 139C(1E): inserted (with effect on 1 April 2017), on 23 March 2020, by section 231(2) (and see section 231(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 139C(2) *provisional tax paid* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 139C(2) *provisional tax paid* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 139C(2) *provisional tax payable* paragraph (a): replaced, on 10 October 2000 (applying to 1998–99 and subsequent income years), by section 73(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

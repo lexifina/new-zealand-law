@@ -26,7 +26,7 @@
 
 - **(1D)** For the purposes of the time bar in subsection (1C)﻿(b), a taxpayer who furnishes a statement referred to in subsection (1C)﻿(a)﻿(ii) is treated as having met the requirements for furnishing a tax return for non-resident withholding tax.
 
-- **(1E)** Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit if 1 year has passed from the latest date to provide a return of income for the relevant tax year.
+- **(1E)** Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit if 1 year has passed from the latest date to provide a return of income for the relevant tax year, except if the increase is to take into account a notice of proposed adjustment initiated by a taxpayer in accordance with section 113E.
 
 - **(2)** If the Commissioner is of the opinion that a tax return provided by a taxpayer—
 
@@ -68,6 +68,7 @@
 - Section 108(1C)﻿(b): amended, on 1 April 2019, by section 72(2)﻿(e) (and see section 72(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1D): inserted (with effect on 3 May 2016), on 30 March 2017, by section 335 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 108(1E): inserted, on 1 April 2019, by section 32(2) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 108(1E): amended (with effect on 1 April 2019), on 23 March 2020, by section 216(1) (and see section 216(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 108(2): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(2)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 108(2)﻿(b): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).

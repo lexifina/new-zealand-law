@@ -78,7 +78,7 @@
 
     - **(ii)** amounts derived and incurred by the person performing research and development activities on behalf of other persons; and
 
-  - **(ke)** the transfer under section 169B of an amount of an employee's payroll donation to the recipient of the donation; and
+  - **(ke)** the transfer under section 124ZG of an amount of an employee's payroll donation to the recipient of the donation; and
 
   - **(l)** every employer's superannuation cash contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer's superannuation cash contribution, the occasion of making it, and any related tax credit under section MK 1(2) of the Income Tax Act 2007; and
 
@@ -237,7 +237,7 @@
 - Section 22(2)﻿(kc): amended, on 1 April 2019, by section 26(3) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 22(2)﻿(kd): replaced, on 1 April 2019, by section 26(4) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 22(2)﻿(ke): inserted (with effect on 6 January 2010), on 6 October 2009, by section 605(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 22(2)﻿(ke): amended, on 1 April 2019, by section 15(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22(2)﻿(ke): amended (with effect on 1 April 2019), on 23 March 2020, by section 193 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22(2)﻿(l): amended (with effect on 1 April 2008), on 2 November 2012, by section 171(1)﻿(d) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2)﻿(l): amended, on 1 April 2008, by section 17 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 22(2)﻿(l): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

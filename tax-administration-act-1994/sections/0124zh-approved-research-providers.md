@@ -8,13 +8,13 @@
 
 - **(4)** The Commissioner may only approve a person if, in the opinion of the Commissioner, the person—
 
-  - **(a)** is capable of performing research and development activities on behalf of other persons; and
+  - **(a)** is capable of performing core research and development activities on behalf of other persons; and
 
-  - **(b)** has in New Zealand the facilities needed to perform research and development activities; and
+  - **(b)** has in New Zealand the facilities needed to perform core research and development activities; and
 
-  - **(c)** is available to perform research and development activities on behalf of other persons not associated with them; and
+  - **(c)** is available to perform core research and development activities on behalf of other persons not associated with them; and
 
-  - **(d)** performs or will perform research and development activities on behalf of other persons for market value consideration.
+  - **(d)** performs or will perform core research and development activities on behalf of other persons for market value consideration.
 
 - **(5)** A person may apply for approval as an approved research provider by providing information to the Commissioner in the prescribed form.
   They may also apply for a revocation of approval.
@@ -27,3 +27,7 @@
 ## History
 
 - Section 124ZH: inserted, on 1 April 2019, by section 25 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 124ZH(4)﻿(a): amended (with effect on 1 April 2019), on 23 March 2020, by section 227(1) (and see section 227(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZH(4)﻿(b): amended (with effect on 1 April 2019), on 23 March 2020, by section 227(1) (and see section 227(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZH(4)﻿(c): amended (with effect on 1 April 2019), on 23 March 2020, by section 227(1) (and see section 227(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 124ZH(4)﻿(d): amended (with effect on 1 April 2019), on 23 March 2020, by section 227(1) (and see section 227(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

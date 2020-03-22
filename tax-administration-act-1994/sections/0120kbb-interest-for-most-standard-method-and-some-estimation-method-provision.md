@@ -19,13 +19,18 @@
 
 - **(3)** If the person fails to pay the amount of any instalments for the tax year other than the last 1 on or before the relevant instalment dates for the tax year in accordance with sections RC 9 and RC 10 of the Income Tax Act 2007, then, despite section 120KB(2) and (2B) of this Act,—
 
-  - **(a)** the person’s residual income tax is not due and payable as set out in section RC 9 of the Income Tax Act 2007 for an instalment; and
+  - **(a)** the person’s residual income tax is not due and payable as set out in section RC 9 of the Income Tax Act 2007 for those instalments; and
 
-  - **(b)** the amount of unpaid tax that a person has in relation to an instalment is equal to the lesser of the following amounts, treating a negative amount as zero:
+  - **(b)** the amount of unpaid tax that a person has in relation to each of those instalments is equal to the lesser of the following amounts, treating a negative amount as zero:
 
     - **(i)** 1 divided by the number of instalment dates for the tax year, multiplied by their residual income tax, minus the amount paid in relation to the instalment:
 
-    - **(ii)** the amount they are liable to pay in accordance with sections RC 9 and RC 10 of the Income Tax Act 2007 in relation to the instalment date minus the amount paid in relation to the instalment date.
+    - **(ii)** the amount they are liable to pay in accordance with sections RC 9 and RC 10 of the Income Tax Act 2007 in relation to the instalment date minus the amount paid in relation to the instalment date; and
+
+  - **(c)** the amount of unpaid tax that a person has in relation to the final instalment is equal to the amount given by section 120KB(2) less the total amount paid for earlier instalments in the tax year.
+    A negative amount is overpaid tax on the final instalment.
+
+- **(3B)** For a person who uses the standard method, use of money interest and penalties for provisional tax under Parts 7 and 9 are calculated using the lowest of the amounts under sections RC 5(2) and (3) of the Income Tax Act 2007, for instalment dates prior to the date that the taxpayer provides a return of income for the year before the current income year.
 
 - **(4)** In this Part,—
 
@@ -33,7 +38,7 @@
 
     - **(i)** the person uses 1 of the standard methods described in section RC 5(2) or (3) of the Income Tax Act 2007 for the tax year:
 
-    - **(ii)** the person uses the estimation method described in section RC 5(5) of that Act but their payments of provisional tax on or before the instalment dates for the tax year, other than the last 1, are not under the estimation method and are equal to the amounts given by section RC 10 of that Act, using section RC 10(3)﻿(a)﻿(i) or (ii) as applicable, for those relevant instalments:
+    - **(ii)**
 
   - **(b)** **provisional tax interest avoidance arrangement** means an arrangement involving the manipulation of 1 or more amounts of residual income tax, including a zero amount of residual income tax, with the purpose or effect of defeating the intent and application of this Part:
 
@@ -50,4 +55,10 @@
 - Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 115(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KBB(2): amended (with effect on 1 April 2017), on 18 March 2019, by section 80(1) (and see section 80(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(3): amended (with effect on 1 April 2017), on 18 March 2019, by section 80(2), of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 120KBB(3)﻿(a): amended (with effect on 1 April 2017), on 23 March 2020, by section 222(1) (and see section 222(6) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 120KBB(3)﻿(b): amended (with effect on 1 April 2017), on 23 March 2020, by section 222(2) (and see section 222(6) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 120KBB(3)﻿(b)﻿(ii): amended (with effect on 1 April 2017), on 23 March 2020, by section 222(3) (and see section 222(6) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 120KBB(3)﻿(c): inserted (with effect on 1 April 2017), on 23 March 2020, by section 222(3) (and see section 222(6) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 120KBB(3B): inserted (with effect on 1 April 2018), on 23 March 2020, by section 222(4) (and see section 222(7) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- section 120KBB(4)﻿(a)﻿(ii): repealed (with effect on 1 April 2019), on 23 March 2020, by section 222(5) (and see section 222(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 120KBB(4)﻿(c)﻿(iii): amended (with effect on 1 April 2017 and applying for the 2017–18 and later income years), on 29 March 2018, by section 345(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

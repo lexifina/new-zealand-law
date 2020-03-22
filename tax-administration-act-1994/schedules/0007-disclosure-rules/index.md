@@ -11,7 +11,7 @@
 > Schedule 7 Part A: inserted, on 18 March 2019, by section 111(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 - [Clause 2: Disclosures for purpose of carrying into effect revenue laws](0002-disclosures-for-purpose-of-carrying-into-effect-revenue-laws.md)
-- [Clause 3: Tax advisors or persons acting as tax agents](0003-tax-advisors-or-persons-acting-as-tax-agents.md)
+- [Clause 3: Tax advisors, tax agents, and representatives](0003-tax-advisors-tax-agents-and-representatives.md)
 - [Clause 4: Misappropriation of money](0004-misappropriation-of-money.md)
 - [Clause 5: Offences under Crimes Act 1961](0005-offences-under-crimes-act-1961.md)
 - [Clause 6: Civil recovery action](0006-civil-recovery-action.md)
@@ -62,7 +62,7 @@
 - [Clause 36: Registrar of Companies: offences under Companies Act 1993](0036-registrar-of-companies-offences-under-companies-act-1993.md)
 - [Clause 37: KiwiSaver providers: KiwiSaver details](0037-kiwisaver-providers-kiwisaver-details.md)
 - [Clause 38: Agencies for research and development](0038-agencies-for-research-and-development.md)
-- [Clause 39: Agencies for research and development](0039-agencies-for-research-and-development.md)
+- [Clause 39: Agencies for Australian wine producer rebate](0039-agencies-for-australian-wine-producer-rebate.md)
 
 #### Subpart 2: Disclosures in provisions related to exchanges of information
 

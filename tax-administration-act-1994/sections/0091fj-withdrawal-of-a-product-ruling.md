@@ -9,13 +9,19 @@
 
 - **(3A)** A status ruling on a withdrawn product ruling does not apply on and after the date specified in the notice of withdrawal.
 
-- **(4)** If the Commissioner withdraws a product ruling—
+- **(4)** If the Commissioner withdraws a product ruling in relation to an arrangement—
 
   - **(a)** the ruling does not apply to an arrangement entered into after the date of withdrawal; but
 
   - **(b)** the ruling continues to apply, for the remainder of the period or tax year specified in the ruling, to any arrangement to which it previously applied that was entered into before the date of withdrawal; and
 
   - **(c)** a status ruling that has been made on the product ruling continues to apply, for the remainder of the period or tax year specified in the product ruling, if the arrangement to which it previously applied was entered into before the date of withdrawal.
+
+- **(4B)** If the Commissioner withdraws a product ruling on the status of an item or matter under section 91CB otherwise than in relation to an arrangement—
+
+  - **(a)** the ruling continues to apply for the remainder of the period or tax year specified in the ruling; and
+
+  - **(b)** a status ruling that has been made on the product ruling continues to apply, for the remainder of the period or tax year specified in the ruling.
 
 - **(5)** A notice of withdrawal must specify—
 
@@ -42,11 +48,13 @@
 - Section 91FJ(2): amended, on 7 September 2010, by section 167 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FJ(3): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 95(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(3A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 95(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4): amended (with effect on 18 March 2019), on 23 March 2020, by section 214(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 91FJ(4)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91FJ(4)﻿(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 95(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)﻿(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 95(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)﻿(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 95(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)﻿(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91FJ(4B): inserted (with effect on 18 March 2019), on 23 March 2020, by section 214(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 91FJ(5)﻿(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91FJ(5)﻿(c): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 95(5) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(5)﻿(ca): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 95(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

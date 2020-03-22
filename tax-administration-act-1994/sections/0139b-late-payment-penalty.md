@@ -97,7 +97,7 @@
 
   - **(b)** the unpaid tax is deemed to be the last part of any tax to pay that a taxpayer pays:
 
-  - **(bb)** for a person that section 120KBB applies to, the term *unpaid tax* includes, for a failure to pay 1 or both of the first 2 instalments of provisional tax on the relevant instalment dates for the tax year, the amount of unpaid tax given by section 120KBB(3) for the date:
+  - **(bb)** for a person that section 120KBB applies to, the term *unpaid tax* includes, for a failure to pay 1 or more of any of the instalments of provisional tax other than the final instalment on the relevant instalment dates for the tax year, the amount of unpaid tax given by section 120KBB(3) for the date:
 
   - **(c)** the term **unpaid tax** includes an amount of tax that must be withheld or deducted and paid to the Commissioner under a tax law but does not include a late payment penalty or a shortfall penalty imposed under section 141ED.
 
@@ -135,4 +135,5 @@
 - Section 139B(6): amended, on 17 October 2002 (applying on and after 1 December 2002), by section 88(7) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 139B(6)﻿(aa): inserted (with effect on 5 February 2017), on 21 February 2017, by section 119(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(6)﻿(bb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 120(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 139B(6)﻿(bb): amended (with effect on 1 April 2017), on 23 March 2020, by section 230(1) (and see section 230(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 139B(6)﻿(c): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 672(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

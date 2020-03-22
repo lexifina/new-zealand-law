@@ -25,6 +25,9 @@
 
 - **(7)** The Commissioner must notify the person of the intention to decline the application before the application is declined.
 
+- **(8)** The Commissioner’s approval under this section binds the Commissioner in accordance with the provisions of this section.
+
 ## History
 
 - Section 68CB: inserted, on 1 April 2019, by section 30 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section 68CB(8): inserted (with effect on 1 April 2019), on 23 March 2020, by section 205(1) (and see section 205(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

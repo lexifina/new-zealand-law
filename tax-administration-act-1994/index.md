@@ -542,7 +542,7 @@
 - [Section 80KK: Payment by instalment of family tax credit and Best Start tax credit (without abatement)](sections/0080kk-payment-by-instalment-of-family-tax-credit-and-best-start-tax-credit-w.md)
 - [Section 80KL: Payment of instalments into accounts](sections/0080kl-payment-of-instalments-into-accounts.md)
 - [Section 80KLB: Recovery of excess tax credits](sections/0080klb-recovery-of-excess-tax-credits.md)
-- [Section 80KM: Summary of instalments paid](sections/0080km-summary-of-instalments-paid.md)
+- [Section 80KM: Summary of instalments paid](sections/0080km-summary-of-instalments-paid.md) *(repealed)*
 
 *Payments of tax credit by chief executive*
 
@@ -775,6 +775,7 @@
 - [Section 91EQ: Conditions on which short-process ruling based](sections/0091eq-conditions-on-which-short-process-ruling-based.md)
 - [Section 91ER: Right to consultation](sections/0091er-right-to-consultation.md)
 - [Section 91ES: Content and notification of short-process ruling](sections/0091es-content-and-notification-of-short-process-ruling.md)
+- [Section 91ESB: Withdrawal of a short-process ruling](sections/0091esb-withdrawal-of-a-short-process-ruling.md)
 - [Section 91ET: Treatment of information](sections/0091et-treatment-of-information.md)
 
 *Product rulings*
@@ -857,6 +858,7 @@
 - [Section 113C: Amended assessments for attributed repatriation dividends](sections/0113c-amended-assessments-for-attributed-repatriation-dividends.md) *(repealed)*
 - [Section 113D: Amended assessments for research and development tax credits](sections/0113d-amended-assessments-for-research-and-development-tax-credits.md) *(repealed)*
 - [Section 113E: Amended assessments: research and development tax credits](sections/0113e-amended-assessments-research-and-development-tax-credits.md)
+- [Section 113F: Amended assessments: election under section HC 33 to satisfy trustee liability](sections/0113f-amended-assessments-election-under-section-hc-33-to-satisfy-trustee-li.md)
 - [Section 114: Validity of assessments](sections/0114-validity-of-assessments.md)
 - [Section 115: Determination of claims for foreign tax credits](sections/0115-determination-of-claims-for-foreign-tax-credits.md) *(repealed)*
 - [Section 116: Notice of foreign tax credit determination to taxpayer](sections/0116-notice-of-foreign-tax-credit-determination-to-taxpayer.md) *(repealed)*
@@ -899,8 +901,9 @@
 - [Section 120KC: Residual income tax of new provisional taxpayer](sections/0120kc-residual-income-tax-of-new-provisional-taxpayer.md)
 - [Section 120KD: Provisional tax instalments in transitional years](sections/0120kd-provisional-tax-instalments-in-transitional-years.md)
 - [Section 120KE: Provisional tax and rules on use of money interest](sections/0120ke-provisional-tax-and-rules-on-use-of-money-interest.md)
+- [Section 120KF: Tolerance for provisional tax instalments](sections/0120kf-tolerance-for-provisional-tax-instalments.md)
 - [Section 120L: Meaning of unpaid tax and overpaid tax for provisional tax purposes](sections/0120l-meaning-of-unpaid-tax-and-overpaid-tax-for-provisional-tax-purposes.md)
-- [Section 120LB: Meaning of unpaid tax and overpaid tax for certain transferees under AIM method](sections/0120lb-meaning-of-unpaid-tax-and-overpaid-tax-for-certain-transferees-under-a.md)
+- [Section 120LB: Meaning of unpaid tax and overpaid tax for certain transferees under AIM method](sections/0120lb-meaning-of-unpaid-tax-and-overpaid-tax-for-certain-transferees-under-a.md) *(repealed)*
 - [Section 120M: Where provisional tax paid by company does not count as overpaid tax](sections/0120m-where-provisional-tax-paid-by-company-does-not-count-as-overpaid-tax.md)
 - [Section 120N: Variation to definition of date interest starts for provisional tax](sections/0120n-variation-to-definition-of-date-interest-starts-for-provisional-tax.md)
 - [Section 120O: Variation to definition of date interest starts](sections/0120o-variation-to-definition-of-date-interest-starts.md)
@@ -1103,7 +1106,7 @@
 - [Section 141I: Reduction where temporary shortfall](sections/0141i-reduction-where-temporary-shortfall.md)
 - [Section 141J: Limitation on reduction of shortfall penalty](sections/0141j-limitation-on-reduction-of-shortfall-penalty.md)
 - [Section 141JAA: Shortfall penalty for not taking reasonable care or for taking unacceptable tax position may not be more than $50,000](sections/0141jaa-shortfall-penalty-for-not-taking-reasonable-care-or-for-taking-unaccep.md)
-- [Section 141JA: Application of Part 9 to non-filing taxpayers](sections/0141ja-application-of-part-9-to-non-filing-taxpayers.md)
+- [Section 141JA: Application of Part 9 to non-filing taxpayers](sections/0141ja-application-of-part-9-to-non-filing-taxpayers.md) *(repealed)*
 - [Section 141JB: Application of Part 9 to PAYE intermediaries](sections/0141jb-application-of-part-9-to-paye-intermediaries.md)
 - [Section 141K: Increased penalty for obstruction](sections/0141k-increased-penalty-for-obstruction.md)
 - [Section 141KB: Discretion to cancel some shortfall penalties](sections/0141kb-discretion-to-cancel-some-shortfall-penalties.md) *(repealed)*

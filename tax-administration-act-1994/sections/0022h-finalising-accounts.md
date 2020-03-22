@@ -6,7 +6,7 @@
 
 ### Pre-populated accounts: other individuals
 
-- **(2)** An individual other than a qualifying individual may, at any time before the date set out in subsection (4),—
+- **(2)** An individual other than a qualifying individual may—
 
   - **(a)** adjust their pre-populated account for the tax year by providing the income information required under section 22F(1) in relation to their other income; and
 
@@ -24,7 +24,7 @@
 
 ### Due dates
 
-- **(4)** The date referred to in subsection (2) is—
+- **(4)** The adjustment, correction, or confirmation is due to be made by—
 
   - **(a)** 7 July in the following tax year, as set out in section 37(1):
 
@@ -33,3 +33,5 @@
 ## History
 
 - Section 22H: inserted, on 1 April 2019, by section 16(1) (and see section 16(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22H(2): amended (with effect on 1 April 2019), on 23 March 2020, by section 198(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22H(4): amended (with effect on 1 April 2019), on 23 March 2020, by section 198(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

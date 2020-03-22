@@ -25,13 +25,13 @@
 
   - **(a)** when the taxpayer files their return before the due date, the earlier of—
 
-    - **(i)** the day after the date on which the return is filed:
+    - **(i)** the day on which the return is filed:
 
     - **(ii)** the day after the end of the GST return period in which the refund arose:
 
   - **(b)** when the taxpayer files their return on the due date, the day after the end of the GST period in which the refund arose:
 
-  - **(c)** when the taxpayer files their return after the due date, the day after the date on which the return is filed.
+  - **(c)** when the taxpayer files their return after the due date, the day on which the return is filed.
 
 - **(3)** Despite subsection (2)﻿(b) and (bb),—
 
@@ -49,4 +49,6 @@
 - Section 173L(2)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 173L(2)﻿(bb): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 691(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173L(2B): inserted (applying for taxable periods ending on or after 1 April 2018), on 29 March 2018, by section 362(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- section 173L(2B)﻿(a)﻿(i): amended (with effect on 29 March 2018), on 23 March 2020, by section 236(1) (and see section 236(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- section 173L(2B)﻿(c): amended (with effect on 29 March 2018), on 23 March 2020, by section 236(2) (and see section 236(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 173L(3): replaced, on 1 April 2019, by section 102 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
