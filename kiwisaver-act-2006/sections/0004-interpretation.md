@@ -268,7 +268,7 @@
 
       - **(B)** payments of weekly compensation, as defined in the Accident Compensation Act 2001, made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages; and
 
-    - **(vi)** the amount of a benefit that an employee receives under section CE 2(2) or (4) of the Income Tax Act 2007 under a share purchase agreement when the amount is treated as an amount of extra pay of the employee:
+    - **(vi)** the amount of a benefit that an employee receives under section CE 2 of the Income Tax Act 2007 under an employee share scheme when the amount is treated as an amount of extra pay of the employee:
 
   - **(b)** it includes extra pay (as defined in section YA 1 of the Income Tax Act 2007), unless—
 
@@ -377,6 +377,7 @@
 - Section 4(1) *salary or wages* paragraph (a)﻿(v)﻿(A): amended (with effect on 7 December 2014), on 31 March 2015, by section 4(b) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 4(1) *salary or wages* paragraph (a)﻿(v)﻿(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) *salary or wages* paragraph (a)﻿(vi): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 209(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 4(1) *salary or wages* paragraph (a)﻿(vi): amended (with effect on 29 September 2018), on 23 March 2020, by section 4(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *salary or wages* paragraph (b)﻿(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 147(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) *savings suspension*: inserted, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
