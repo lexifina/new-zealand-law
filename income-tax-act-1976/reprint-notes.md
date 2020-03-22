@@ -1,16 +1,18 @@
 # Income Tax Act 1976: reprint notes
 
-### Eprint notes
+### Reprint notes
 
 ### 1: General
 
-This is an eprint of the Income Tax Act 1976 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Income Tax Act 1976 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2: About this eprint
+### 2: About this reprint
 
-This eprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
+This reprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
 
-### 3: Amendments incorporated in this eprint
+### 3: Amendments incorporated in this reprint
+
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): sections 269, 270
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): sections 295, 296
 
