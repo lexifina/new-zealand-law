@@ -12,7 +12,7 @@
 
   - **(d)** a description of the goods supplied and the other goods imported:
 
-  - **(e)** the consideration for the goods, and the amount of tax included, which may be expressed in the currency of the consideration received by the supplier:
+  - **(e)** the consideration for the goods, which may be expressed in the currency of the consideration received by the supplier:
 
   - **(f)** information indicating the items for which the amount of tax included is more than zero:
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 24BAB: inserted, on 1 December 2019, by section 26 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 24BAB(2)﻿(e): amended (with effect on 1 December 2019), on 23 March 2020, by section 249 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

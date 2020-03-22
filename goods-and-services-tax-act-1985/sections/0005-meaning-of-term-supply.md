@@ -93,7 +93,7 @@
 
     - **(iii)** any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection (6D).
 
-- **(6F)** For the purposes of this Act, the amount payable by the Crown or the agency under the Public and Community Housing Management Act 1992 under a reimbursement agreement or a tailored agreement under that Act for the provision of accommodation in social housing is treated as consideration for the supply of accommodation in a dwelling by way of hire.
+- **(6F)** For the purposes of this Act, the amount payable by the Crown or the agency under the Public and Community Housing Management Act 1992 under a reimbursement agreement or a tailored agreement under that Act is treated as consideration for the supply of accommodation in a dwelling by way of hire.
 
 - **(7)** For the purposes of this Act—
 
@@ -334,6 +334,7 @@
 - Section 5(6E)﻿(b)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 5(6E)﻿(b)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 5(6F): inserted, on 28 May 2015, by section 4 of the Taxation (Social Housing Reform) Act 2015 (2015 No 51).
+- Section 5(6F): amended (with effect on 28 May 2015), on 23 March 2020, by section 242 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 5(6F): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 5(7)﻿(a): substituted (with effect on 3 December 1985), on 8 August 1986, by section 5(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 5(7)﻿(a) proviso: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

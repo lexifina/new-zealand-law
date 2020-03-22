@@ -50,6 +50,12 @@
 
     - **(ii)** determines at the end of an adjustment period that the percentage actual use of the goods or services is less than 95%; and
 
+  - **(bb)** for a supply of goods,—
+
+    - **(i)** the goods are part of a consignment of goods having a value for the purposes of schedule 4 of the Customs and Excise Act 2018 that is less than or equal to the entry value threshold; and
+
+    - **(ii)** the recipient does not pay the amount of tax levied on the goods to the New Zealand Customs Service or to the supplier; and
+
   - **(c)** the supply would be a taxable supply if made in New Zealand by a registered person in the course or furtherance of a taxable activity carried on by the registered person.
 
 - **(4C)** An allocation of costs by a non-resident to a resident is treated as being a supply of services that satisfies section 8(4B)﻿(a) and (c), and the amount provided to the non-resident by the resident under the allocation is treated as being the consideration for the supply.
@@ -117,6 +123,7 @@
 - Section 8(4B)﻿(b)﻿(i): amended, on 1 December 2019, by section 10(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(4B)﻿(b)﻿(ii): amended, on 1 December 2019, by section 10(5) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 8(4B)﻿(b)﻿(ii): amended (with effect on 1 April 2011), on 2 November 2012, by section 210 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 8(4B)﻿(bb): inserted (with effect on 1 December 2019), on 23 March 2020, by section 243(1) (and see section 243(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 8(4C): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(4D): inserted, on 1 October 2016, by section 54(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4E): inserted, on 1 December 2019, by section 10(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

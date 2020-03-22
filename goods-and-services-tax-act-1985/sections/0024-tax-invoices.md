@@ -60,7 +60,7 @@
 
   - **(f)** that is charged with tax pursuant to section 11, 11A, 11AB, or 11B:
 
-  - **(g)** for which a supplier made an election under subsection (5B).
+  - **(g)** for which a supplier made an election under subsection (5B) or (5BB).
 
 - **(5)** Notwithstanding any other provision of this Act, a supplier is not required to provide a tax invoice if—
 
@@ -90,7 +90,7 @@
 
 - **(5C)** Subsection (5B) does not apply to the supply of a contract of insurance.
 
-- **(5D)** If an election is made under subsection (5B) in circumstances where section 8(4D) or (4E) was incorrectly applied to the treatment of the supply, the supplier and the recipient are treated as agreeing that section 8(4) will not apply to the supply.
+- **(5D)** If an election is made under subsection (5B) in circumstances where section 8(4D) or (4E) was incorrectly applied to the treatment of the supply, so that the supplier treats the supply incorrectly as being made in New Zealand, the supply is treated as being made in New Zealand.
 
 - **(6)** Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
 
@@ -148,6 +148,7 @@
 - Section 24(3)﻿(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(4): amended, on 10 October 2000 (applying on and after 1 October 2000), by section 102(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 24(4) proviso: replaced, on 1 October 2016, by section 62(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(4)﻿(g): amended, on 23 March 2020, by section 248(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 24(5): replaced, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(5)﻿(c): inserted, on 1 December 2019, by section 25(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 24(5B): inserted, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -159,6 +160,7 @@
 - Section 24(5BB): inserted, on 1 December 2019, by section 25(6) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 24(5C): inserted, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(5D): inserted, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5D): amended, on 23 March 2020, by section 248(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 24(5D): amended, on 1 December 2019, by section 25(7) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 24(5D): amended (with effect on 1 October 2016), on 30 March 2017, by section 362(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 24(6): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

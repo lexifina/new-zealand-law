@@ -6,6 +6,8 @@
 
 - **(3)** A non-resident supplier which makes an election under subsection (2) must, in a return, choose to convert foreign currency amounts into New Zealand currency amounts on—
 
+  - **(aa)** the date of the supply; or
+
   - **(a)** the last day of the relevant taxable period; or
 
   - **(b)** the earlier of—
@@ -28,4 +30,5 @@
 
 - Section 77: replaced, on 1 October 2016, by section 74 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 77(2): amended, on 1 December 2019, by section 41(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 77(3)﻿(aa): inserted (with effect on 1 October 2016), on 23 March 2020, by section 253 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 77(5): inserted, on 1 December 2019, by section 41(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

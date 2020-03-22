@@ -10,7 +10,7 @@
 
     - **(ii)** for goods that are not imported into New Zealand, for the period beginning when the item leaves its place of origin and ending when the item is delivered in New Zealand:
 
-  - **(b)** tax charged on the item under section 8:
+  - **(b)** the amount of tax that would be chargeable on the supply of the item under section 8(1) if the supply were made by the supplier as a resident and for the same consideration:
 
   - **(c)** duty payable on the item under the Customs and Excise Act 2018.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 10B: inserted, on 1 December 2019, by section 14 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 10B(2)﻿(b): replaced (with effect on 1 December 2019), on 23 March 2020, by section 244 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

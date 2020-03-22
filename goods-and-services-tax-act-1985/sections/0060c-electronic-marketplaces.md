@@ -4,6 +4,8 @@
 
   - **(a)** a supply of goods or a supply of remote services is made through an electronic marketplace; and
 
+  - **(ab)** for a marketplace operated by a resident person, the underlying supplier is a non-resident person; and
+
   - **(b)**
 
   - **(c)** the supply is of services made to a person resident in New Zealand or of goods made to a person involving delivery at a place in New Zealand.
@@ -51,6 +53,7 @@
 
 - Section 60C: inserted, on 1 October 2016, by section 72 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 60C(1)﻿(a): amended, on 1 December 2019, by section 37(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 60C(1)﻿(ab): inserted (with effect on 1 December 2019), on 23 March 2020, by section 251(1) (and see section 251(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 60C(1)﻿(b): repealed, on 1 December 2019, by section 37(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60C(1)﻿(c): replaced, on 1 December 2019, by section 37(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 60C(2): replaced, on 1 December 2019, by section 37(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
