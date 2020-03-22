@@ -4,11 +4,7 @@
 
   - **(a)** the Commissioner is satisfied that the amount represents an excess over the tax properly payable by the taxpayer; and
 
-  - **(b)** either—
-
-    - **(i)** the amount has arisen on an original assessment; or
-
-    - **(ii)** the amount has arisen on an amended assessment and the 4-year period under section 108(1) of the Tax Administration Act 1994 for amendment of an assessment has not ended.
+  - **(b)** the amount has arisen on an amended assessment, and the Commissioner is satisfied, or is notified, that the person is entitled to the refund before the end of the 4-year period under section 108 of the Tax Administration Act 1994 for amendment of an assessment.
 
 - **(1A)** If, as a result of the issue of an income statement, the amount of tax paid in excess and required to be refunded is more than $50, or such greater amount as the Governor-General by Order in Council prescribes, the Commissioner must not refund the tax until the taxpayer has confirmed the income statement is correct.
 
@@ -55,7 +51,7 @@
 ## History
 
 - Subsection (1) was substituted, as from 1 October 2005, by section 225(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section MD 1(b): replaced (with effect on 1 April 2005), on 18 March 2019, by section 362 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 1(1)﻿(b): replaced (with effect on 1 April 2005), on 23 March 2020, by section 257 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Subsection (2) was substituted, as from 1 October 2005, by section 225(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (2B) was inserted, as from 1 October 2005, by section 225(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section MD 1(4)﻿(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 153(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

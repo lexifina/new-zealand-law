@@ -188,6 +188,8 @@ For the purposes of this Act, unless the context otherwise requires,—
 
 **air transport from New Zealand** is defined in section CW 45(3) (Non-resident aircraft operators) for the purposes of that section
 
+**air transport to New Zealand** is defined in section CW 45(3) (Non-resident aircraft operators) for the purposes of that section
+
 **airport** is defined in section OC 1(6) (Airport operators) for the purposes of that section
 
 **airport asset** is defined in section OC 1(6) (Airport operators) for the purposes of that section
@@ -7282,6 +7284,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - Section OB 1 *accommodation*: inserted (with effect on 1 April 2005), on 6 October 2009, by section 844(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *actuarially determined*: inserted (with effect on 1 April 2006), on 6 October 2009, by section 844(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *air transport to New Zealand*: inserted (with effect on 1 April 2005), on 23 March 2020, by section 259 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section OB 1 *allowable rebates* paragraph (a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 182(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - allowable rebates: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(2) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting of money) and excluding tax credits allowed under subpart KJ (KiwiSaver scheme and complying superannuation fund tax credits) for of money).
 - Section OB 1 *applicable basic tax rate* paragraph (b): amended, on 19 December 2007, by section 182(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

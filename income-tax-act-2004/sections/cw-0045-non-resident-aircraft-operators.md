@@ -2,7 +2,7 @@
 
 ### Exempt income
 
-- **(1)** An amount of income derived by a non-resident aircraft operator from air transport from New Zealand is exempt income to the extent to which the Commissioner determines that an aircraft operator resident in New Zealand is, in circumstances corresponding to the circumstances of the non-resident aircraft operator, exempt from, or not liable to, income tax imposed by the laws of the country or territory in which the non-resident aircraft operator is resident.
+- **(1)** An amount of income derived by a non-resident aircraft operator from air transport from New Zealand, or from air transport to New Zealand, is exempt income to the extent to which the Commissioner determines that an aircraft operator resident in New Zealand is, in circumstances corresponding to the circumstances of the non-resident aircraft operator, exempt from, or not liable to, income tax imposed by the laws of the country or territory in which the non-resident aircraft operator is resident.
 
 ### Determination
 
@@ -16,7 +16,13 @@
 
   - **(a)** means the carriage outside New Zealand by an aircraft of cargo, mail, or passengers emplaned or embarked on the aircraft at an airport in New Zealand; and
 
-  - **(b)** if the aircraft calls at another airport in New Zealand before leaving New Zealand on the flight for which the emplaning or embarking occurred, includes that New Zealand portion of the flight
+  - **(b)** includes a flight by the aircraft between the airport in New Zealand where the emplaning or embarking occurred and another airport in New Zealand at which the aircraft calls before leaving New Zealand on the international flight for which the emplaning or embarking occurred
+
+  **air transport to New Zealand**—
+
+  - **(a)** means the carriage to an airport in New Zealand by an aircraft of cargo, mail, or passengers emplaned or embarked on the aircraft at an airport in a country or territory outside New Zealand; and
+
+  - **(b)** includes a flight by the aircraft to the airport in New Zealand for carriage to which the emplaning or embarking occurred from another airport in New Zealand at which the aircraft calls en route
 
   **non-resident aircraft operator** means a person who—
 
@@ -24,4 +30,11 @@
 
   - **(b)** is resident in a country or territory outside New Zealand and is not resident in New Zealand.
 
-*Defined in this Act: air transport from New Zealand, amount, business, Commissioner, exempt income, income, income tax, New Zealand, non-resident aircraft operator, resident in New Zealand*
+*Defined in this Act: air transport from New Zealand, air transport to New Zealand, amount, business, Commissioner, exempt income, income, income tax, New Zealand, non-resident aircraft operator, resident in New Zealand*
+
+## History
+
+- Section CW 45(1): amended (with effect on 1 April 2005), on 23 March 2020, by section 256(1) (and see section 256(5) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 45(3) *air transport from New Zealand* paragraph (b): replaced (with effect on 1 April 2005), on 23 March 2020, by section 256(2) (and see section 256(5) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 45(3) *air transport to New Zealand*: inserted (with effect on 1 April 2005), on 23 March 2020, by section 256(3) (and see section 256(5) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 45 list of defined terms *air transport to New Zealand*: inserted (with effect on 1 April 2005), on 23 March 2020, by section 256(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
