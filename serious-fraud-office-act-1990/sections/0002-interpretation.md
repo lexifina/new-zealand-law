@@ -32,9 +32,9 @@ In this Act, unless the context otherwise requires,—
 
 **inland revenue offence** means—
 
-- **(a)** any offence against any Act specified in the Schedule of the Tax Administration Act 1994; and
+- **(a)** any offence against any Act specified in Schedule 1 of the Tax Administration Act 1994; and
 
-- **(b)** any offence against any Act in relation to any tax imposed or payable, or any refund made or claimed, under any of the Acts specified in the Schedule of the Tax Administration Act 1994
+- **(b)** any offence against any Act in relation to any tax imposed or payable, or any refund made or claimed, under any of the Acts specified in Schedule 1 of the Tax Administration Act 1994
 
 **Judge** means any Judge of the High Court or the District Court
 
@@ -68,6 +68,8 @@ but does not include—
 
 ## History
 
-- Section 2 *Inland Revenue offence* paragraph (a): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2 *Inland Revenue offence* paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2 *inland revenue offence* paragraph (a): amended, on 23 March 2020, by section 277 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 2 *inland revenue offence* paragraph (a): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2 *inland revenue offence* paragraph (b): amended, on 23 March 2020, by section 277 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 2 *inland revenue offence* paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2 *protected information* paragraph (b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).

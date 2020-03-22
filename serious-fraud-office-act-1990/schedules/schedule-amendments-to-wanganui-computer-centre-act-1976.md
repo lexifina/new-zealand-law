@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under s 56(2)*
+*Made under s 56(2)*
 
 ## History
 
