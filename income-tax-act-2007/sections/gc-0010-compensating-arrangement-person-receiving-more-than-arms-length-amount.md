@@ -10,9 +10,9 @@
 
     - **(i)** section GC 7 to an amount payable by the taxpayer under the transfer pricing arrangement; or
 
-    - **(ii)** section GC 8 to an amount receivable by the taxpayer under the transfer pricing arrangement:
+    - **(ii)** section GC 8 to an amount receivable by the taxpayer under the transfer pricing arrangement; and
 
-  - **(c)** an amount of consideration receivable by the taxpayer in the same tax year, or the preceding or next tax year, for a supply (the **compensating supply arrangement**) to the same person is more than an arm’s length amount:
+  - **(c)** an amount of consideration receivable by the taxpayer in the same tax year, or the preceding or next tax year, for a supply (the **compensating supply arrangement**) to the same person is more than an arm’s length amount; and
 
   - **(d)** either—
 
@@ -34,4 +34,6 @@
 
 ## History
 
+- Section GC 10(1)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 23 March 2020, by section 129(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section GC 10(1)﻿(c): amended (with effect on 1 April 2008), on 23 March 2020, by section 129(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GC 10(2)﻿(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 247(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

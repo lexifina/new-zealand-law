@@ -50,6 +50,10 @@
 - **(8)** A notified foreign investor who wishes to have their notified foreign investor status cancelled, must notify the PIE.
   The status may be cancelled at any time.
 
+### Cancelling status of trustee after election under section HC 33
+
+- **(8B)** If a trustee of a trust who meets the requirements of subsections (3) and (4) notifies the PIE that the trustee wishes to be treated as a notified foreign investor and later becomes ineligible to be a notified foreign investor because of an election under section HC 33 (Choosing to satisfy income tax liability of trustee) for the trust, the PIE must continue to calculate the tax liability or tax credit of the PIE for the income year in which the election is made and earlier income years as if the trustee continued to be a notified foreign investor until the end of the income year.
+
 ### Transitional residents
 
 - **(9)** Despite subsection (3)﻿(a), a transitional resident who is an investor in a foreign investment zero-rate PIE may choose the prescribed investor rate set out in schedule 6, table 1, row 10.
@@ -59,3 +63,5 @@
 ## History
 
 - Section HM 55D: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 79(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 55D(8B) heading: inserted, on 23 March 2020, by section 149 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HM 55D(8B): inserted, on 23 March 2020, by section 149 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

@@ -8,6 +8,10 @@
 
 - **(2)** Despite subsection (1), if the person is a company, the remaining tax credit is extinguished and must not be carried forward and credited, unless the continuity rules in subsection (3) are met.
 
+### Carry forward: another exception
+
+- **(2B)** Despite subsection (1), if a person is not a levy body researcher and the person derives exempt income for the tax year under section CW 38, CW 39, CW 40, CW 41, CW 42, or CW 55BA (which relate to exempt income), the remaining tax credit is extinguished and must not be carried forward and credited.
+
 ### Continuity rules
 
 - **(3)** For a company, the remaining tax credit is carried forward and credited if a group of persons exists that has, for the continuity period,—
@@ -42,8 +46,11 @@
 
   - **(b)** the company provides the Commissioner with adequate financial statements relating to the continuity period, calculating the amount of the person’s research and development tax credit for the relevant part of the corresponding income year.
 
-*Defined in this Act: company, continuity period, corresponding income year, group of persons, income year, market value circumstance, market value interest, minimum market value interest, minimum voting interest, research and development tax credit, tax credit, tax year, voting interest*
+*Defined in this Act: company, continuity period, corresponding income year, exempt income, group of persons, income year, market value circumstance, market value interest, minimum market value interest, minimum voting interest, research and development tax credit, tax credit, tax year, voting interest*
 
 ## History
 
 - Section LY 8: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 8(2B) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by section 164(1) (and see section 164(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 8(2B): inserted (with effect on 1 April 2019), on 23 March 2020, by section 164(1) (and see section 164(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 8 list of defined terms *exempt income*: inserted (with effect on 1 April 2019), on 23 March 2020, by section 164(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

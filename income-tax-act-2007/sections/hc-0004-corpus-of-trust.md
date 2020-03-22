@@ -1,9 +1,16 @@
 # Section HC 4: Corpus of trust
 
-### Meaning
+### Meaning of corpus
 
-- **(1)** In the trust rules, **corpus** means an amount that is equal to the market value of a settlement of property on the trust measured at the date of the settlement.
-  Subsection (2) overrides this subsection.
+- **(1)** In the trust rules, **corpus** for a trust means the settlement value under subsection (1B) of property settled on the trust that is not excluded by subsection (2).
+
+### Settlement value of settled property
+
+- **(1B)** For property meeting the requirements of subsection (1), the value under this subsection (the *settlement value*) of the property settled on a trust is—
+
+  - **(a)** the market value of the property determined at the time of the settlement of the property, for a single settlement on the trust; or
+
+  - **(b)** the total of the amounts determined under paragraph (a) for each settlement of property, if the trustee treats the settlements in the way permitted by section HC 3.
 
 ### Settlements excluded from corpus
 
@@ -31,6 +38,10 @@
 
 ## History
 
+- Section HC 4(1) heading: replaced, on 23 March 2020, by section 133 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 4(1): replaced, on 23 March 2020, by section 133 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 4(1B) heading: inserted, on 23 March 2020, by section 133 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 4(1B): inserted, on 23 March 2020, by section 133 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 4(5)﻿(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 260(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 4(5)﻿(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 260(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 4 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 260(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

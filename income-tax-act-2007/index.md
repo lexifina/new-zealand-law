@@ -75,6 +75,8 @@
 
 > Heading: inserted (with effect on 1 July 2017), on 18 March 2019, by section 121 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
+> Heading: amended (with effect on 1 October 2019), on 23 March 2020, by section 190 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
 > Heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 26(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -115,9 +117,9 @@
 
 - [Section CB 15C: Council-controlled organisations and other companies](sections/cb-0015c-council-controlled-organisations-and-other-companies.md)
 
-*Exclusions for Housing New Zealand Corporation and wholly-owned group*
+*Exclusions for Kāinga Ora–Homes and Communities and wholly-owned group*
 
-- [Section CB 15D: Housing New Zealand Corporation and wholly-owned group](sections/cb-0015d-housing-new-zealand-corporation-and-wholly-owned-group.md)
+- [Section CB 15D: Kāinga Ora–Homes and Communities and wholly-owned group](sections/cb-0015d-kainga-orahomes-and-communities-and-wholly-owned-group.md)
 
 *Exclusions for residential land*
 
@@ -240,8 +242,8 @@
 *What is a dividend?*
 
 - [Section CD 3: Meaning of dividend](sections/cd-0003-meaning-of-dividend.md)
-- [Section CD 4: Transfers of value generally](sections/cd-0004-transfers-of-value-generally.md)
-- [Section CD 5: What is a transfer of value?](sections/cd-0005-what-is-a-transfer-of-value.md)
+- [Section CD 4: Transfers of company value generally](sections/cd-0004-transfers-of-company-value-generally.md)
+- [Section CD 5: What is a transfer of company value?](sections/cd-0005-what-is-a-transfer-of-company-value.md)
 - [Section CD 6: When is a transfer caused by a shareholding relationship?](sections/cd-0006-when-is-a-transfer-caused-by-a-shareholding-relationship.md)
 - [Section CD 7: Bonus issues in lieu of dividend](sections/cd-0007-bonus-issues-in-lieu-of-dividend.md)
 - [Section CD 7B: Shares issued under profit distribution plans](sections/cd-0007b-shares-issued-under-profit-distribution-plans.md)
@@ -286,7 +288,7 @@
 
 *Calculation rules*
 
-- [Section CD 38: General calculation rule for transfers of value](sections/cd-0038-general-calculation-rule-for-transfers-of-value.md)
+- [Section CD 38: General calculation rule for transfers of company value](sections/cd-0038-general-calculation-rule-for-transfers-of-company-value.md)
 - [Section CD 39: Calculation of amount of dividend when property made available](sections/cd-0039-calculation-of-amount-of-dividend-when-property-made-available.md)
 - [Section CD 40: Adjustment if dividend recovered by company](sections/cd-0040-adjustment-if-dividend-recovered-by-company.md)
 - [Section CD 41: Adjustment if amount repaid later](sections/cd-0041-adjustment-if-amount-repaid-later.md)
@@ -334,6 +336,7 @@
 - [Section CE 7: Meaning of employee share scheme](sections/ce-0007-meaning-of-employee-share-scheme.md)
 - [Section CE 7B: Meaning of share scheme taxing date](sections/ce-0007b-meaning-of-share-scheme-taxing-date.md)
 - [Section CE 7C: Meaning of employee share scheme beneficiary](sections/ce-0007c-meaning-of-employee-share-scheme-beneficiary.md)
+- [Section CE 7CB: Meaning of market value](sections/ce-0007cb-meaning-of-market-value.md)
 - [Section CE 7D: Meaning of replacement employee share scheme](sections/ce-0007d-meaning-of-replacement-employee-share-scheme.md)
 
 *Attributed income*
@@ -659,6 +662,7 @@
 - [Section CW 26B: Exempt ESS](sections/cw-0026b-exempt-ess.md)
 - [Section CW 26C: Meaning of exempt ESS](sections/cw-0026c-meaning-of-exempt-ess.md)
 - [Section CW 26D: Meaning of employee](sections/cw-0026d-meaning-of-employee.md)
+- [Section CW 26DB: Meaning of market value](sections/cw-0026db-meaning-of-market-value.md)
 - [Section CW 26E: Meaning of normal retiring age](sections/cw-0026e-meaning-of-normal-retiring-age.md)
 - [Section CW 26F: Meaning of share](sections/cw-0026f-meaning-of-share.md)
 - [Section CW 26G: Meaning of trustee](sections/cw-0026g-meaning-of-trustee.md)
@@ -2145,7 +2149,7 @@
 - [Section EL 5: When residential portfolios sold](sections/el-0005-when-residential-portfolios-sold.md)
 - [Section EL 6: Choosing to apply rules on property-by-property basis](sections/el-0006-choosing-to-apply-rules-on-property-by-property-basis.md)
 - [Section EL 7: When property A sold](sections/el-0007-when-property-a-sold.md)
-- [Section EL 8: Treatment of previously transferred amounts on fully-taxed disposals](sections/el-0008-treatment-of-previously-transferred-amounts-on-fully-taxed-disposals.md)
+- [Section EL 8: Treatment of previously transferred amounts on fully-taxed disposals](sections/el-0008-treatment-of-previously-transferred-amounts-on-fully-taxed-disposals.md) *(repealed)*
 
 *Exclusions from rules*
 
@@ -3014,6 +3018,7 @@
 - [Section FH 3: Payments under financial instruments producing deduction without income](sections/fh-0003-payments-under-financial-instruments-producing-deduction-without-incom.md)
 - [Section FH 4: Receipts under financial instruments producing deduction without income](sections/fh-0004-receipts-under-financial-instruments-producing-deduction-without-incom.md)
 - [Section FH 5: Payments by New Zealand resident or New Zealand deducting branch producing deduction without income](sections/fh-0005-payments-by-new-zealand-resident-or-new-zealand-deducting-branch-produ.md)
+- [Section FH 5B: Exception: when payee group not allowed deductions for supplies as prerequisites for payer supplies](sections/fh-0005b-exception-when-payee-group-not-allowed-deductions-for-supplies-as-prer.md)
 - [Section FH 6: Receipts from non-resident or foreign deducting branch producing deduction without income](sections/fh-0006-receipts-from-non-resident-or-foreign-deducting-branch-producing-deduc.md)
 - [Section FH 7: Payments to person outside New Zealand producing deduction without income](sections/fh-0007-payments-to-person-outside-new-zealand-producing-deduction-without-inc.md)
 - [Section FH 8: Expenditure or loss through hybrid entity or foreign deducting branch producing double deduction without double income](sections/fh-0008-expenditure-or-loss-through-hybrid-entity-or-foreign-deducting-branch.md)
@@ -3582,6 +3587,7 @@
 *Valuation of property, trading stock, and financial arrangements*
 
 - [Section HC 31: When existing trusts come into tax base](sections/hc-0031-when-existing-trusts-come-into-tax-base.md)
+- [Section HC 31B: Value transfer by deferral, or non-exercise, of right to demand payment](sections/hc-0031b-value-transfer-by-deferral-or-non-exercise-of-right-to-demand-payment.md)
 
 *Rate and payment of income tax*
 
@@ -4048,6 +4054,7 @@
 - [Section HZ 8: Retrospective transitional provision for market valuation under section HB 4](sections/hz-0008-retrospective-transitional-provision-for-market-valuation-under-sectio.md)
 - [Section HZ 9: Elections to treat existing debt funding special purpose vehicles as transparent](sections/hz-0009-elections-to-treat-existing-debt-funding-special-purpose-vehicles-as-t.md)
 - [Section HZ 10: What happens when election is made under section HZ 9?](sections/hz-0010-what-happens-when-election-is-made-under-section-hz-9.md)
+- [Section HZ 11: Protection from non-compliance: Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020](sections/hz-0011-protection-from-non-compliance-taxation-kiwisaver-student-loans-and-re.md)
 
 ### Part I: Treatment of tax losses
 
@@ -6311,6 +6318,7 @@
 - [Section YD 1: Residence of natural persons](sections/yd-0001-residence-of-natural-persons.md)
 - [Section YD 2: Residence of companies](sections/yd-0002-residence-of-companies.md)
 - [Section YD 3: Country of residence of foreign companies](sections/yd-0003-country-of-residence-of-foreign-companies.md)
+- [Section YD 3BA: Country of residence of joint trustees](sections/yd-0003ba-country-of-residence-of-joint-trustees.md)
 - [Section YD 3B: Crown](sections/yd-0003b-crown.md)
 
 *Source*

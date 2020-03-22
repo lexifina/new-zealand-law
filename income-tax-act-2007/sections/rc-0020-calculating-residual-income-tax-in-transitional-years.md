@@ -34,4 +34,13 @@
 
   - **(c)** **days in transitional year** is the number of days in the person’s transitional year.
 
+### Truncation
+
+- **(5)** An amount of residual income tax calculated under this section is truncated to whole dollars, *for example* $10.98 equals $10.
+
 *Defined in this Act: amount, residual income tax, tax year, transitional year*
+
+## History
+
+- Section RC 20(5) heading: inserted (with effect on 1 April 2017), on 23 March 2020, by section 174(1) (and see section 174(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 20(5): inserted (with effect on 1 April 2017), on 23 March 2020, by section 174(1) (and see section 174(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

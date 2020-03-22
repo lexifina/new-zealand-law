@@ -44,7 +44,7 @@
 
 ## History
 
-- Section EX 38 heading: amended, on 29 September 2018, by section 87(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38 heading: replaced, on 29 September 2018, by section 87(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 38(1) heading: inserted, on 29 September 2018, by section 87(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 38(1)﻿(f): amended, on 29 September 2018, by section 87(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 38(1)﻿(g): substituted (with effect on 1 April 2008), on 6 October 2009, by section 172 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -44,7 +44,7 @@
 
 ### Borrowers with optional credit rating for some loans
 
-- **(5)** A borrower has for a loan the optional credit rating given by subsection (11) if the borrower chooses to use the rate given by that subsection in the first return of income that includes the loan and uses the rate for an amount of related-party debt that is less than or equal to 4 times the total value of the long-term senior unsecured debt, that is not related-party debt, for which the borrower or a member of the borrower’s New Zealand group has the credit rating.
+- **(5)** A borrower has for a loan the optional credit rating given by subsection (11) if the borrower chooses to use the rate given by that subsection in the first return of income that includes the loan and uses the rate for an amount of related-party debt that is less than or equal to 4 times the total value of the long-term senior debt, that is not related-party debt, for which the borrower or a member of the borrower’s New Zealand group has the credit rating.
 
 ### Calculation dates for loan
 
@@ -101,6 +101,7 @@
 ## History
 
 - Section GC 16: inserted, on 1 July 2018, by section 42(1) (and see section 42(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 16(5): amended (with effect on 1 July 2018), on 23 March 2020, by section 130(1) (and see section 130(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GC 16(10)﻿(a): amended (with effect on 1 July 2018), on 18 March 2019, by section 206(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section GC 16(10)﻿(ab): inserted (with effect on 1 July 2018), on 18 March 2019, by section 206(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section GC 16(11)﻿(a): amended (with effect on 1 July 2018), on 18 March 2019, by section 206(3)﻿(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

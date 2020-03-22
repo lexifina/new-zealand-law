@@ -48,19 +48,29 @@
 
 ### Treatment of certain dividends
 
-- **(4)** If a company that is required to attribute an amount to the working person under this section pays a dividend, sections HA 14 to HA 19 (which relate to qualifying companies) are treated as applying to the company and the dividend if the company—
+- **(4)** If a company that is required to attribute an amount to the working person under this section and section GB 29 pays a dividend, sections HA 14 to HA 19 (which relate to qualifying companies) are treated as applying to the company and the dividend if—
 
-  - **(a)** has no net income for the tax year in which it pays the dividend other than income attributed under this section, ignoring interest income that is incidental to the company's business; and
+  - **(a)** the dividend is paid—
 
-  - **(b)** is not a qualifying company; and
+    - **(i)** no earlier than the end of 6 months after the end of the income year referred to in subsection (1); and
 
-  - **(c)** chooses to have the dividend treated as if it were paid by a qualifying company.
+    - **(ii)** from income that has been attributed to the working person under this section and section GB 29; and
+
+  - **(b)** the company,—
+
+    - **(i)** for each tax year that corresponds to an income year in which it derived income from which it pays the dividend, has no net income other than income attributed under this section and section GB 29, ignoring interest income that is incidental to the company’s business; and
+
+    - **(ii)** is not a qualifying company; and
+
+    - **(iii)** chooses to have the dividend treated as if it were paid by a qualifying company; and
+
+    - **(iv)** keeps sufficient records to enable the Commissioner to verify the matters referred to in paragraph (a).
 
 ### Cancellation of notional imputation credits
 
-- **(5)** For the purposes of subsection (4), to the extent to which the dividend paid by the company would have had an imputation credit attached that arose under section OB 16 (ICA attribution for personal services) in the absence of the election made under subsection (4)﻿(c), the credit is treated as cancelled immediately before it would have been attached under sections HA 14 to HA 19 (which relate to dividends paid by qualifying companies).
+- **(5)** For the purposes of subsection (4), to the extent to which the dividend paid by the company would have had an imputation credit attached that arose under section OB 16 (ICA attribution for personal services) in the absence of the election made under subsection (4)﻿(b)﻿(iii), the credit is treated as cancelled immediately before it would have been attached under sections HA 14 to HA 19 (which relate to dividends paid by qualifying companies).
 
-*Defined in this Act: amount, associated person, attributable CFC amount, attributed CFC income, attributed CFC loss, business, CFC, company, dividend, imputation credit, income, income year, net income, non-resident, pay, qualifying company, relative, tax year, trustee*
+*Defined in this Act: amount, associated person, attributable CFC amount, attributed CFC income, attributed CFC loss, business, CFC, Commissioner, company, dividend, imputation credit, income, income year, net income, non-resident, pay, qualifying company, relative, tax year, trustee*
 
 ## History
 
@@ -70,15 +80,17 @@
 - Section GB 27(3)﻿(d): replaced, on 24 February 2016, by section 184 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section GB 27(3)﻿(e): replaced, on 24 February 2016, by section 184 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section GB 27(4) heading: added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section GB 27(4): added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27(4): replaced (with effect on 1 April 2008), on 23 March 2020, by section 127(1) (and see section 127(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GB 27(5) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 41(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section GB 27(5): added (with effect on 1 April 2008), on 7 December 2009, by section 41(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section GB 27(5): amended (with effect on 1 April 2008), on 23 March 2020, by section 127(2) (and see section 127(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GB 27 list of defined terms *amount*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27 list of defined terms *attributed CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27 list of defined terms *attributed CFC loss*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27 list of defined terms *business*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 238(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 23 March 2020, by section 127(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GB 27 list of defined terms *company*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms *dividend*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27 list of defined terms *imputation credit*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

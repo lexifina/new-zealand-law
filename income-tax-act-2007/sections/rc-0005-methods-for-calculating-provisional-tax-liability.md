@@ -24,7 +24,11 @@
 ### Relationships and modification of standard method
 
 - **(4)** Subsections (5) to (7) override subsection (3).
-  Sections RZ 3 (Standard method: 2010–11 to 2012–13 income years) and RZ 5D (Standard method or GST method: transition for Maori authorities) modify subsections (2) and (3).
+  Sections RC 10(5), RZ 3 (Standard method: 2010–11 to 2012–13 income years) and RZ 5D (Standard method or GST method: transition for Maori authorities) modify subsections (2) and (3).
+
+### Truncation
+
+- **(4B)** An amount calculated under subsection (2) or (3) is truncated to whole dollars, *for example* $10.98 equals $10.
 
 ### Estimation method
 
@@ -81,9 +85,12 @@
 
 ## History
 
+- Section RC 5(4): amended (with effect on 1 April 2019), on 23 March 2020, by section 169(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RC 5(4): amended (with effect on 1 October 2010), on 21 December 2010, by section 121 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 5(4): amended, on 1 October 2010, by section 25 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 5(4): amended, on 1 October 2008, by section 39 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 5(4B) heading: inserted (with effect on 1 April 2017), on 23 March 2020, by section 169(2) (and see section 169(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 5(4B): inserted (with effect on 1 April 2017), on 23 March 2020, by section 169(2) (and see section 169(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RC 5(5B) heading: inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5(5B): inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5(5B)﻿(a): replaced, on 1 April 2019, by section 248(1) (and see section 248(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

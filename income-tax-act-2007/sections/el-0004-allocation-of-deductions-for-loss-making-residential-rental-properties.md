@@ -7,6 +7,7 @@
 ### Limited allocation
 
 - **(2)** The amount of the deduction that may be allocated to the income year must be no more than the amount of the person’s residential income for the income year.
+  An amount identified as a person’s residential income may be counted only once in making an allocation under this subpart.
 
 ### Excess amounts carried forward
 
@@ -31,3 +32,4 @@
 ## History
 
 - Section EL 4: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 4(2): amended (with effect on 1 April 2019), on 23 March 2020, by section 107 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

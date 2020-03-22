@@ -1,10 +1,10 @@
 # Section CW 38B: Public purpose Crown-controlled companies
 
-### Exempt income
+### Exempt income: sinking funds
 
 - **(1)** An amount of income derived from sinking funds relating to the debt of a public purpose Crown-controlled company is exempt income.
 
-### Exempt income
+### Exempt income: other income
 
 - **(2)** Any other amount of income derived by a public purpose Crown-controlled company is exempt income.
 
@@ -43,3 +43,5 @@
 ## History
 
 - Section CW 38B: inserted, on 18 March 2019, by section 139 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CW 38B(1) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by section 98(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 38B(2) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by section 98(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

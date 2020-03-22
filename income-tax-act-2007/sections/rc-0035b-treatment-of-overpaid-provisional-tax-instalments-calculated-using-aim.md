@@ -10,9 +10,9 @@
 
 ### Overpaid amounts credited to shareholders
 
-- **(2)** The company may ask the Commissioner to credit the overpaid amount to the account of a shareholder of the company, treating the amount as—
+- **(2)** The company may ask the Commissioner to credit the overpaid amount to the account of a shareholder-employee of the company, treating the amount as—
 
-  - **(a)** an amount transferred for the purposes of Part 7 of the Tax Administration Act 1994 as provided by section 120LB of that Act:
+  - **(a)** a payment of tax for the shareholder-employee:
 
   - **(b)** a refund of income tax paid to the company for the purposes of section OB 32 (ICA refund of income tax).
 
@@ -26,8 +26,11 @@
 
   - **(c)** the amount of the company’s tax credit under section LB 2 for the relevant tax year less the amount of the company’s residual income tax for the tax year, treating a negative amount as zero.
 
-*Defined in this Act: amount, Commissioner, company, income tax, pay, provisional tax, residual income tax, shareholder, tax credit*
+*Defined in this Act: amount, Commissioner, company, income tax, pay, provisional tax, residual income tax, shareholder, shareholder-employee, tax credit*
 
 ## History
 
 - Section RC 35B: inserted, on 1 April 2018, by section 185(1) (and see section 185(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RC 35B(2): amended (with effect on 1 April 2019), on 23 March 2020, by section 177(1) (and see section 177(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 35B(2)﻿(a): replaced (with effect on 1 April 2019), on 23 March 2020, by section 177(2) (and see section 177(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 35B list of defined terms *shareholder-employee*: inserted (with effect on 1 April 2019), on 23 March 2020, by section 177(3) (and see section 177(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

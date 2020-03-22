@@ -86,7 +86,7 @@
 
   - **(bg)** weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, clause 54, 55, 58, or 59 of the Veterans’ Support Act 2014:
 
-  - **(bh)** the amount of an honorarium that is paid by the Fire and Emergency New Zealand to a volunteer as defined in section CW 62B(4):
+  - **(bh)** the amount of an honorarium that is paid by Fire and Emergency New Zealand to a volunteer as defined in section CW 62B(4) (Voluntary activities):
 
   - **(c)** a basic grant and independent circumstances grant made under regulations made under section 193 of the Education Act 1964, section 303 of the Education Act 1989, or an enactment substituted for those sections.
 
@@ -133,7 +133,7 @@
 - Section RD 5(6)﻿(be): inserted, on 31 March 2015, by section 14(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)﻿(bf): inserted, on 31 March 2015, by section 14(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)﻿(bg): inserted, on 31 March 2015, by section 14(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section RD 5(6)﻿(bh): inserted, on 1 April 2019, by section 252(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RD 5(6)﻿(bh): replaced (with effect on 1 April 2019), on 23 March 2020, by section 179 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RD 5(6)﻿(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 122(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 5(7) heading: replaced, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section RD 5(7): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

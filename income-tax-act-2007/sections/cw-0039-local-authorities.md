@@ -1,10 +1,10 @@
 # Section CW 39: Local authorities
 
-### Exempt income
+### Exempt income: sinking funds
 
 - **(1)** An amount of income derived from sinking funds relating to the debt of a local authority is exempt income.
 
-### Exempt income
+### Exempt income: other income
 
 - **(2)** Any other amount of income derived by a local authority is exempt income.
 
@@ -34,6 +34,8 @@
 
 ## History
 
+- Section CW 39(1) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by section 99(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 39(2) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by section 99(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 39(3): amended, on 30 June 2014, by section 29 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 39(4)﻿(c)﻿(i): substituted, on 1 April 2008, by section 330 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 39(4)﻿(c)﻿(i): amended, on 30 March 2017, by section 35(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

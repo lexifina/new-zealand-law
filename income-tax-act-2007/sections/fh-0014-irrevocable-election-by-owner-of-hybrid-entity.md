@@ -10,7 +10,7 @@
 
 ### Treatment of hybrid entity after election
 
-- **(2)** The result of an election by the owner is that the hybrid entity is, for all purposes of the Act for the owner, a company immediately after the sale referred to in subsection (5)﻿(a)﻿(i).
+- **(2)** The result of an election by the owner is that the hybrid entity is, for all purposes of the Act for the owner, a company immediately after the sale referred to in subsection (5)﻿(a)﻿(i) and sections FH 3 to FH 11 do not apply to expenditure incurred, or income derived, by the hybrid entity from the deemed sale.
 
 ### Notification of election
 
@@ -26,7 +26,7 @@
 
   - **(a)** at the beginning of the period,—
 
-    - **(i)** selling the undertaking of the hybrid entity at market value; and
+    - **(i)** selling the undertaking of the hybrid entity, as a hybrid entity, at market value; and
 
     - **(ii)** buying the undertaking as a company (the *new subsidiary*), in which the owner has ownership interests, that is resident in the foreign jurisdiction; and
 
@@ -45,3 +45,5 @@
 ## History
 
 - Section FH 14: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 14(2): amended (with effect on 1 July 2018), on 23 March 2020, by section 125(1) (and see section 125(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FH 14(5)﻿(a)﻿(i): amended (with effect on 1 July 2018), on 23 March 2020, by section 125(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

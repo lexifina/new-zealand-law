@@ -10,7 +10,7 @@
 
     - **(i)** a company:
 
-    - **(ii)** a superannuation scheme.
+    - **(ii)** a superannuation scheme; and
 
     - **(iii)**
 
@@ -30,7 +30,7 @@
 
 - Section HM 3: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 3(1) heading: inserted (with effect on 2 November 2012), on 2 November 2012, by section 87(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section HM 3(1)﻿(b)﻿(ii): amended, on 29 March 2018, by section 123(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 3(1)﻿(b)﻿(ii): amended (with effect on 29 March 2018), on 23 March 2020, by section 146 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HM 3(1)﻿(b)﻿(iii): repealed, on 29 March 2018, by section 123(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 3(1)﻿(e): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 85(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 3(2) heading: inserted (with effect on 2 November 2012), on 2 November 2012, by section 87(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

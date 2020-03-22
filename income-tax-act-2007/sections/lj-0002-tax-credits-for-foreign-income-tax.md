@@ -26,12 +26,29 @@
 
 - **(6)** Subsection (7) applies to a person who derives an amount from an attributing interest in a FIF when the amount is treated as not being income under section EX 59(2) (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method).
 
-### Tax credit
+### Tax credit: attributing interest in FIF
 
 - **(7)** The person has a tax credit under this subpart for foreign income tax paid on or withheld in relation to the amount.
   The calculation of the maximum amount of the tax credit is made under section LJ 5(2), modified so that the item *segment* in the formula is the amount of FIF income from the attributing interest that the person derives in the period referred to in section EX 59(2).
 
-*Defined in this Act: amount, assessable income, attributing interest, FIF, FIF income, foreign income tax, income, income tax liability, investor, multi-rate PIE, net income, New Zealand, New Zealand tax, pay, segment of foreign-sourced income, tax credit, tax year*
+### When subsections (9) and (10) apply
+
+- **(8)** Subsections (9) and (10) apply when a person (the *associated entity*) resident in New Zealand derives an amount (the *attributed amount*) that—
+
+  - **(a)** is assessable income of the associated entity that is sourced from outside New Zealand; and
+
+  - **(b)** is attributed under sections GB 27 to GB 29 (which relate to the attribution rule for income from personal services) in an income year to another person (the *working person*) who is resident in New Zealand when the associated entity derives the attributed amount.
+
+### Tax credit: attributed income from personal services
+
+- **(9)** Despite section LJ 1(2)﻿(a), the working person has a tax credit under this subpart for foreign income tax paid on the attributed amount by the associated entity or withheld in relation to the attributed amount.
+  The calculation of the maximum amount of the tax credit is made under section LJ 5(2), modified so that the item *segment* in the formula is the attributed amount for the income year.
+
+### No tax credit for associated entity
+
+- **(10)** The associated entity does not have a tax credit under this subpart for foreign income tax paid on or withheld in relation to the attributed amount.
+
+*Defined in this Act: amount, assessable income, attributing interest, FIF, FIF income, foreign income tax, income, income tax liability, income year, investor, multi-rate PIE, net income, New Zealand, New Zealand tax, pay, resident in New Zealand, segment of foreign-sourced income, tax credit, tax year*
 
 ## History
 
@@ -40,12 +57,20 @@
 - Section LJ 2(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 336(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2(6): added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LJ 2(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(7) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by section 159(1) (and see section 159(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LJ 2(7): added (with effect on 1 April 2008), on 6 October 2009, by section 336(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2(8) heading: inserted (with effect on 1 April 2008), on 23 March 2020, by section 159(2) (and see section 159(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LJ 2(8): inserted (with effect on 1 April 2008), on 23 March 2020, by section 159(2) (and see section 159(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LJ 2(9) heading: inserted (with effect on 1 April 2008), on 23 March 2020, by section 159(2) (and see section 159(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LJ 2(9): inserted (with effect on 1 April 2008), on 23 March 2020, by section 159(2) (and see section 159(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LJ 2(10) heading: inserted (with effect on 1 April 2008), on 23 March 2020, by section 159(2) (and see section 159(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LJ 2(10): inserted (with effect on 1 April 2008), on 23 March 2020, by section 159(2) (and see section 159(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LJ 2 list of defined terms *attributing interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 336(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms *FIF*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 336(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms *FIF income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 336(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms *income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 336(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms *income year*: inserted (with effect on 1 April 2008), on 23 March 2020, by section 159(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LJ 2 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 336(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 2 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 336(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 2 list of defined terms *resident in New Zealand*: inserted (with effect on 1 April 2008), on 23 March 2020, by section 159(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LJ 2 list of defined terms *tax credit*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 336(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

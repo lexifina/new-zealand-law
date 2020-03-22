@@ -103,6 +103,10 @@
 
 - **(12)** A person liable to pay provisional tax may pay an instalment under section RC 12 at any time.
 
+### Truncation
+
+- **(13)** An instalment calculated under this section is truncated to whole dollars, *for example* $10.98 equals $10.
+
 *Defined in this Act: amount, corresponding income year, final instalment, GST, GST ratio, initial provisional tax liability, instalment date, interest instalment date, pay, provisional tax, ratio instalment date, residual income tax, return of income, tax year, taxable activity, taxable period, transitional year*
 
 ## History
@@ -116,3 +120,5 @@
 - Section RC 9(7): amended, on 1 April 2008, by section 529(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 9(9): amended, on 1 April 2008, by section 529(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 9(9)﻿(b)﻿(ii): substituted, on 1 April 2008, by section 529(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 9(13) heading: inserted (with effect on 1 April 2017), on 23 March 2020, by section 170(2) (and see section 170(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 9(13): inserted (with effect on 1 April 2017), on 23 March 2020, by section 170(2) (and see section 170(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

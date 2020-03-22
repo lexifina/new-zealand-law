@@ -95,7 +95,7 @@
 
   - **(b)** the increase arises from a policy benefit that produces an increase, under a formula in the agreement, in the sum assured under the policy; and
 
-  - **(c)** the increase in the sum assured under the policy during the year does not exceed the greater of 3% and the percentage change in the consumer price index during the period consisting of the last 4 quarters preceding the year.
+  - **(c)** the increase in the sum assured under the policy during the year does not exceed the greater of 3% and the percentage change in the consumer price index during the period that is the basis for the calculation, under the formula referred to in paragraph (b), of the increase in the sum assured.
 
 ### When this section does not apply: life insurance cover increase for whole cover review period
 
@@ -185,7 +185,7 @@
 
     - **(ii)** the life insurer and the employer have entered an agreement about who pays the premium.
 
-*Defined in this Act: amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurance policy, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, premium, quarter, shareholder base allowable deduction, shareholder base income, workplace group policy, year*
+*Defined in this Act: amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurance policy, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, premium, shareholder base allowable deduction, shareholder base income, workplace group policy, year*
 
 ## History
 
@@ -219,6 +219,7 @@
 - Section EY 30(5)﻿(d): added, on 1 July 2010, by section 38(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5BA) heading: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(2) (and see section 65(4) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30(5BA): inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(2) (and see section 65(4) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EY 30(5BA)﻿(c): amended (with effect on 1 July 2010), on 23 March 2020, by section 114(1) (and see section 114(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section EY 30(5B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5B): inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5C) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -244,6 +245,6 @@
 - Section EY 30 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms *pay*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(16) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30 list of defined terms *premium*: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section EY 30 list of defined terms *quarter*: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EY 30 list of defined terms *quarter*: repealed (with effect on 1 July 2010), on 23 March 2020, by section 114(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section EY 30 list of defined terms *workplace group policy*: added, on 1 July 2010, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30 list of defined terms *year*: inserted (with effect on 1 July 2010), on 26 June 2019, by section 65(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

@@ -78,7 +78,7 @@
 
   - **(b)** the natural person's New Zealand group; and
 
-  - **(c)** all CFCs in which the natural person or a member of the natural person's New Zealand group has an income interest:
+  - **(c)** all CFCs in which the natural person or a member of the natural person's New Zealand group has an income interest; and
 
   - **(d)** all FIFs in which the natural person or a member of the natural person's New Zealand group has an interest that meets the requirements of section EX 35 (Exemption for interest in FIF resident in Australia); and
 
@@ -163,7 +163,7 @@
 - Section FE 5(1C) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5(1C): inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5(1C): amended, on 1 July 2018, by section 20(5) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section FE 5(1C)﻿(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 5(1C)﻿(c): amended (with effect on 1 July 2011), on 23 March 2020, by section 118 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 5(1C)﻿(d): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1C)﻿(e): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1D) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

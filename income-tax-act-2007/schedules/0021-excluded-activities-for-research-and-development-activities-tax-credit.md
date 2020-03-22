@@ -80,6 +80,10 @@
 
 - **(11)** Ineligible internal software development.
 
+- **(12)** If section 68CB of the Tax Administration Act 1994 applies for the person, activities that are not approved under that section.
+
+> Schedule 21 Part B item 12: inserted (with effect on 1 April 2019), on 23 March 2020, by section 187(1) (and see section 187(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
 ## History
 
 - Schedule 21: inserted, on 1 April 2019, by section 22 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).

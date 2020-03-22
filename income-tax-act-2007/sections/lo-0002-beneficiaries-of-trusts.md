@@ -14,7 +14,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **person’s distributions** is the total taxable Maori authority distributions for the tax year made to the person in their capacity as beneficiary of the trust:
+  - **(a)** **person’s distributions** is the total distributions for the tax year made to the person in their capacity as beneficiary of the trust:
 
   - **(b)** **trust distributions** is the total distributions for the tax year made to all beneficiaries of the trust in their capacity as beneficiaries, and includes all supplementary dividends paid to them:
 
@@ -23,3 +23,7 @@
   - **(d)** **person’s supplementary dividend** is the total supplementary dividends for the tax year paid to the person in their capacity as beneficiary of the trust.
 
 *Defined in this Act: amount, distribution, Maori authority credit, pay, supplementary dividend, tax credit, tax year, taxable Maori authority distribution*
+
+## History
+
+- Section LO 2(3)﻿(a): amended (with effect on 1 April 2008), on 23 March 2020, by section 160(1) (and see section 160(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

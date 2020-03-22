@@ -2,7 +2,7 @@
 
 In this subpart,—
 
-**land sales provisions** means sections CB 6A to CB 14 (which relate to amounts derived from disposals of land)
+**land sales provisions** means sections CB 6A to CB 15 (which relate to amounts derived from disposals of land)
 
 **residential income** means the following amounts that a person derives for an income year in relation to residential land:
 
@@ -12,7 +12,7 @@ In this subpart,—
 
 - **(c)** an amount of net income that the person would have for the corresponding tax year if their only income were income under the land sales provisions from a disposal of property in their residential portfolio:
 
-- **(d)** an amount of net income that the person would have for the corresponding tax year if their only income were income referred to in paragraphs (a) and (b) in relation to residential land to which section EL 4 does not apply because it is held on revenue account and falls within the exclusion set out in section EL 10
+- **(d)** an amount of net income that the person would have for the corresponding tax year if their only income were income referred to in paragraphs (a), (b), and (c) in relation to residential land to which section EL 4 does not apply because it is held on revenue account and falls within the exclusion set out in section EL 10
 
 **residential land-rich entity** means—
 
@@ -43,3 +43,5 @@ In this subpart,—
 ## History
 
 - Section EL 3: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 3 *land sales provisions*: amended (with effect on 1 April 2019), on 23 March 2020, by section 106(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 3 *residential income* paragraph (d): amended (with effect on 1 April 2019), on 23 March 2020, by section 106(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

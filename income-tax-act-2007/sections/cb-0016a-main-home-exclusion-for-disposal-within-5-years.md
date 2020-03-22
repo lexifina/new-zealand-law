@@ -2,7 +2,7 @@
 
 ### Main home exclusion
 
-- **(1)** Section CB 6A does not apply to a person who disposes of residential land, if the land has been used predominantly, for most of the time the person owns the land, for a dwelling that was the main home for—
+- **(1)** Section CB 6A does not apply to a person who disposes of residential land, if, for most of the period starting with the relevant date described in section CB 6A(1) to (4B) and ending with the bright-line date for the residential land, the land has been used predominantly for a dwelling that was the main home for—
 
   - **(a)** the person; or
 
@@ -30,5 +30,6 @@
 
 - Section CB 16A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 8(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 16A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 7(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 16A(1): amended, on 23 March 2020, by section 84 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CB 16A(2)﻿(b): amended (with effect on 1 October 2015), on 18 March 2019, by section 122(1) (and see section 122(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CB 16A(3): amended (with effect on 1 April 2019), on 26 June 2019, by section 44 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).

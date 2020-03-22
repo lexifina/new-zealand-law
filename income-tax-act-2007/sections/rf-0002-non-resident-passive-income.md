@@ -31,7 +31,9 @@
 
   - **(b)** interest arising because section EI 2 (Interest from inflation-indexed instruments) applies to an inflation-indexed instrument:
 
-  - **(c)** an amount of excluded income under sections CX 56B and CX 56C (which relate to attributed PIE income), as applicable.
+  - **(c)** an amount of excluded income under sections CX 56B and CX 56C (which relate to attributed PIE income), as applicable:
+
+  - **(d)** an amount derived by a trustee of a trust after the effective date of an election under section HC 33(1) (Choosing to satisfy income tax liability of trustee) for the trust.
 
 ### Interest exceptions
 
@@ -100,6 +102,7 @@
 - Section RF 2(2)﻿(c): added (with effect on 1 April 2008), on 6 October 2009, by section 531(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)﻿(c): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 130(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2(2)﻿(c): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 531(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 2(2)﻿(d): inserted, on 23 March 2020, by section 182 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RF 2(2B) heading: inserted, on 30 March 2017, by section 273(2) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2(2B): inserted, on 30 March 2017, by section 273(2) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2(3)﻿(e): inserted, on 30 March 2017, by section 273(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

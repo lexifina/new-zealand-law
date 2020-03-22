@@ -18,6 +18,11 @@
 
 ### Other obligations
 
-- **(5)** A person who has an obligation in relation to another ancillary tax under subpart BF (Other obligations) must satisfy it under that subpart.
+- **(5)** A person who has an obligation in relation to income tax or ancillary tax under subpart BF (Other obligations) must satisfy it under that subpart.
 
-*Defined in this Act: ancillary tax, income tax liability, non-filing taxpayer, pay, provisional tax rules, provisional tax, return of income, tax year*
+*Defined in this Act: ancillary tax, income tax, income tax liability, non-filing taxpayer, pay, provisional tax rules, provisional tax, return of income, tax year*
+
+## History
+
+- Section BB 2(5): amended, on 23 March 2020, by section 82(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section BB2 list of defined terms *income tax*: inserted, on 23 March 2020, by section 82(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

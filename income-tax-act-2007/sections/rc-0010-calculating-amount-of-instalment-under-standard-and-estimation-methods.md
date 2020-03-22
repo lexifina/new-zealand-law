@@ -40,6 +40,24 @@
 
 - **(4)** If a change occurs to the balance date or cycle of a person’s taxable periods, the calculation of the amount of an instalment is made under this section, applying the updated figures to the items in the formula.
 
+### Some standard method taxpayers
+
+- **(5)** A person who uses the standard method may, despite subsection (2), choose that the amount of their final instalment of provisional tax of a tax year is calculated using the following formula, if their expected RIT under subsection (6)﻿(a) is $60,000 or more—
+
+> expected RIT − tax.
+
+### Definition of items in formula
+
+- **(6)** In the formula,—
+
+  - **(a)** *expected RIT* is the person’s expectation of their residual income tax for the tax year:
+
+  - **(b)** *tax* is the amount of a person’s provisional tax liabilities for the tax year to date.
+
+### Truncation
+
+- **(7)** An instalment calculated under this section is truncated to whole dollars, *for example* $10.98 equals $10.
+
 *Defined in this Act: amount, balance date, initial provisional tax liability, pay, provisional tax, residual income tax, return of income, tax year, taxable period*
 
 ## History
@@ -51,3 +69,9 @@
 - Section RC 10(3)﻿(a)﻿(ii): amended (with effect on 1 October 2010), on 21 December 2010, by section 123(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 10(3)﻿(a)﻿(ii): amended, on 1 October 2010, by section 27(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 10(3)﻿(a)﻿(ii): amended, on 1 October 2008, by section 41(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 10(5) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by section 171(1) (and see section 171(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 10(5): inserted (with effect on 1 April 2019), on 23 March 2020, by section 171(1) (and see section 171(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 10(6) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by section 171(1) (and see section 171(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 10(6): inserted (with effect on 1 April 2019), on 23 March 2020, by section 171(1) (and see section 171(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 10(7) heading: inserted (with effect on 1 April 2017), on 23 March 2020, by section 171(2) (and see section 171(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 10(7): inserted (with effect on 1 April 2017), on 23 March 2020, by section 171(2) (and see section 171(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

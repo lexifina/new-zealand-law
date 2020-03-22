@@ -10,11 +10,11 @@
 
     - **(ii)** the tax obligations relating to the trustee’s income tax liability have been satisfied for every tax year; or
 
-  - **(ab)** the following requirements are met:
+  - **(ab)** the requirements of paragraph (a) are not met and—
 
-    - **(i)** a person makes an election under section HC 33; and
+    - **(i)** a person makes an election meeting the requirements of section HC 30(2) and the requirements of subsection (2) are met; or
 
-    - **(ii)** for the life of the trust up to the time of distribution, the tax obligations relating to the trustee’s income tax liability for the trustee income are satisfied for each tax year; or
+    - **(ii)** a person makes an election meeting the requirements of section HC 33(1) and for all income years beginning on or after the date on which the election applies to the trust and before the time of distribution, the trustee’s tax obligations relating to the trustee’s income tax liability for the trustee income, determined consistently with section HC 33(1C), are satisfied; or
 
   - **(b)** it is a superannuation fund.
 
@@ -32,7 +32,7 @@
 
 ### Life of trust
 
-- **(3)** The life of the trust referred to in subsection (1)﻿(a) and (ab) includes every income year from the start of the income year in which a settlement was first made on the trust up to the time of the distribution.
+- **(3)** The life of the trust referred to in subsection (1)﻿(a) includes every income year from the start of the income year in which a settlement was first made on the trust up to the time of the distribution.
 
 ### Complying trusts: meeting requirements
 
@@ -42,7 +42,7 @@
 
 ## History
 
-- Section HC 10(1)﻿(ab): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 185(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 10(1)﻿(ab): replaced, on 23 March 2020, by section 135(1) (and see section 135(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 10(2)﻿(a)﻿(ii): replaced, on 18 March 2019, by section 208 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section HC 10(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 185(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 10(3): amended, on 23 March 2020, by section 135(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 10(4): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 185(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

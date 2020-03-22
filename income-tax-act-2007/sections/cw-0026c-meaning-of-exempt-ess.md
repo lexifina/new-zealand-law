@@ -40,6 +40,14 @@
 
     - **(ii)** no more than an accumulated period that is the equivalent of 3 years full-time work, for other employees.
 
+### Trusts
+
+- **(3B)** If a trust holds the shares in trust for the employee, the arrangement must provide that—
+
+  - **(a)** the trustee pays dividends directly to the employee; and
+
+  - **(b)** the dividends are treated as being derived by the employee.
+
 ### Payments
 
 - **(4)** The arrangement must provide that—
@@ -77,25 +85,37 @@
 
 - **(7)** The arrangement must provide that,—
 
-  - **(a)** if the employee has not acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of and that period of restriction is the shorter of—
+  - **(a)** if the employee has not acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of other than as part of a takeover or similar share reorganisation, and that period of restriction is the shorter of—
 
     - **(i)** a period of 3 years starting on the date the employee acquired the shares, or the period of repayment of a loan made to them under the scheme for this purpose, whichever is longer; and
 
     - **(ii)** a period starting on the date the employer acquired the shares and ending on the date the employee ends their employment with the company that employs them, or a company in the same group of companies if the employee is transferred; or
 
-  - **(b)** if the employee has acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of and that period of restriction is no longer than the shorter of—
+  - **(b)** if the employee has acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of other than as part of a takeover or similar share reorganisation, and that period of restriction is no longer than the shorter of—
 
     - **(i)** the shortest period in paragraph (a)﻿(i) and (ii); and
 
     - **(ii)** any period of restriction provided by the arrangement, if that period finishes on or after the date on which the employee has no further repayment obligations for a loan made to them under the scheme.
 
-### End of period of restriction: general rule
+### End of period of restriction: first option
 
-- **(8)** When the period of restriction provided by subsection (7) ends, the arrangement must provide that—
+- **(8)** The arrangement may provide, when the period of restriction provided by subsection (7) ends, that the shares are transferred to the employee if they have not already been transferred or, if the employee chooses, that the shares are acquired from the employee or trustee for the lesser of—
 
-  - **(a)** the shares are transferred to the employee if the employee is still employed by the relevant company and they have not already been transferred; or
+  - **(a)** the cost of the shares to the employee:
 
-  - **(b)** if the employee chooses, the shares are purchased for the lesser of—
+  - **(b)** the market value of the shares on the date the period of restriction ends.
+
+### End of period of restriction: second option
+
+- **(8B)** If the arrangement does not provide as described in subsection (8), the arrangement must provide, when the period of restriction provided by subsection (7) ends,—
+
+  - **(a)** in the case that the employee is currently employed, that the shares are transferred to the employee if they have not already been transferred or, if the employee chooses, that the shares are acquired from the employee or trustee for the lesser of—
+
+    - **(i)** the cost of the shares to the employee:
+
+    - **(ii)** the market value of the shares on the date the period of restriction ends:
+
+  - **(b)** in the case that the employee is not currently employed, that the shares are acquired from the employee or trustee for the lesser of—
 
     - **(i)** the cost of the shares to the employee:
 
@@ -103,7 +123,7 @@
 
 ### End of period of restriction: certain cases
 
-- **(9)** Despite subsection (8), when a period of restriction ends because the employee’s employment ends through their death, accident, sickness, redundancy, or retirement at normal retiring age, the arrangement must provide that—
+- **(9)** Despite subsections (8) and (8B), when a period of restriction ends because the employee’s employment ends through their death, accident, sickness, redundancy, or retirement at normal retiring age, the arrangement must provide that—
 
   - **(a)** the shares are transferred to the former employee if they have not already been transferred, or transferred to the legal representative of the employee’s estate, as appropriate; or
 
@@ -118,3 +138,12 @@
 ## History
 
 - Section CW 26C: inserted, on 29 March 2018, by section 35 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 26C(3B) heading: inserted (with effect on 29 March 2018), on 23 March 2020, by section 95(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(3B): inserted (with effect on 29 March 2018), on 23 March 2020, by section 95(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(7)﻿(a): amended (with effect on 29 March 2018), on 23 March 2020, by section 95(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(7)﻿(b): amended (with effect on 29 March 2018), on 23 March 2020, by section 95(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(8) heading: replaced (with effect on 29 March 2018), on 23 March 2020, by section 95(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(8): replaced (with effect on 29 March 2018), on 23 March 2020, by section 95(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(8B) heading: inserted (with effect on 29 March 2018), on 23 March 2020, by section 95(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(8B): inserted (with effect on 29 March 2018), on 23 March 2020, by section 95(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(9): amended (with effect on 29 March 2018), on 23 March 2020, by section 95(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

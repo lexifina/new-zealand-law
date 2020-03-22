@@ -6,19 +6,31 @@
 
 ### Trustee treated as making election
 
-- **(1B)** A trustee is treated as making an election under subsection (1), ignoring the requirement in subsection (4), if—
+- **(1B)** A trustee is treated as making an election under subsection (1), if—
 
   - **(a)** for the period beginning at the start of the income year in which a settlement is first made on the trust and ending before the date on which the trust ceases to be a complying trust as described in paragraph (b), the trust is a complying trust under section HC 10(1)﻿(a); and
 
-  - **(b)** the trust ceases to be a complying trust under section HC 10(1)﻿(a) because the trust does not meet the requirement in section HC 10(1)﻿(a)﻿(i); and
+  - **(b)** the trust ceases to meet the requirement in section HC 10(1)﻿(a)﻿(i) in an income year (the *non-complying year*); and
 
-  - **(c)** the trustee indicates that the trust is a complying trust in the return of income for each income year ending after the trust ceases to be a complying trust, as described in paragraph (b), and before the distribution referred to in section HC 10(1).
+  - **(c)** the trustee meets the tax obligations relating to the income tax liability referred to in subsection (2), for the non-complying year and notifies the Commissioner that the trust is a complying trust for the non-complying year,—
+
+    - **(i)** for a trustee that is required to file a return of income for the non-complying year, in the return of income and by the due date for the return of income:
+
+    - **(ii)** for a trustee that is not required to file a return of income for the non-complying year, by the due date for a return, by a resident foreign trustee, required by section 59D of the Tax Administration Act 1994 for the non-complying year.
+
+### Status of person making election and settlor
+
+- **(1C)** From when an election by a person under subsection (1) applies under subsection (3), the tax obligations of the trustee of the trust arising from the trust are determined on the basis that—
+
+  - **(a)** the trustee is a New Zealand resident; and
+
+  - **(b)** the trust has a settlor who is a New Zealand resident.
 
 ### Liability of person making election
 
 - **(2)** The person making the election—
 
-  - **(a)** must satisfy the income tax liability that the trustee would have if the trust had a New Zealand resident as settlor and the trustee were a New Zealand resident; and
+  - **(a)** must satisfy the tax obligations of the trustee relating to the income tax liability of the trustee; and
 
   - **(b)** is not required to satisfy the income tax liability of the beneficiary that the trustee must satisfy as agent under section HC 32.
 
@@ -26,16 +38,62 @@
 
 - **(3)** The election under subsection (1) applies—
 
-  - **(a)** for the purposes of section HC 30(3), from the date that it is made:
+  - **(a)** for an election to which section HC 30 applies, on and after the date on which the election is made; or
 
-  - **(b)** for the purposes of sections HC 10(1)﻿(ab) and HC 29(5), for an election arising under subsection (1B), on and after the start of the income year in which the trust ceases to be a complying trust, as described in subsection (1B)﻿(b), and ending on the date of the distribution referred to in section HC 10(1).
+  - **(b)** for an election to which section HC 30 does not apply and that does not meet the requirements of subsection (1B), on and after whichever date (the *effective date*) the person making the election chooses of—
+
+    - **(i)** the date of the election (the *electing date*):
+
+    - **(ii)** the beginning of the income year (the *electing year*) that includes the electing date:
+
+    - **(iii)** the beginning of an income year that is 4 years or less before the beginning of the electing year; or
+
+  - **(c)** for an election to which section HC 30 does not apply and that meets the requirements of subsection (1B), on and after the beginning of the non-complying year referred to in subsection (1B)﻿(b).
+
+### Period of election under subsection (1B)
+
+- **(3B)** An election meeting the requirements of subsection (1B) is effective until the beginning of an income year for which the trustee does not—
+
+  - **(a)** meet the tax obligations of the trustee relating to the income tax liability of the trustee for the income year:
+
+  - **(b)** notify the Commissioner that the trust is a complying trust for the income year in the way that would be required by subsection (1B)﻿(c) for a non-complying year.
 
 ### Time of providing election
 
-- **(4)** The person must notify the Commissioner of an election under subsection (1) within the time allowed for filing a return of income for the income year.
+- **(4)** If the trustee of a trust is required to file a return of income for an income year, a person making an election under subsection (1) must notify the Commissioner of the election and provide to the Commissioner the information required by section 113F of the Tax Administration Act 1994 within the time allowed for filing a return of income for the income year.
   If section HC 30 applies, they must give notification by the election expiry date.
 
-*Defined in this Act: agent, Commissioner, complying trust, distribution, election expiry date, income tax, income tax liability, income year, New Zealand resident, notify, pay, return of income, settlor, trustee*
+### Effect on distributions
+
+- **(5)** For a trust (the *distributing trust*) and an election for which the tax treatment of the trust is not given by section HC 30(3),—
+
+  - **(a)** a distribution made before the beginning of the electing year has the taxation consequences that it would have in the absence of the election:
+
+  - **(b)** a distribution made after the beginning of the electing year from income derived by the trustee before the effective date is treated as being a distribution by a trust having the status, of foreign trust or non-complying trust or complying trust, that the distributing trust has when the income is derived:
+
+  - **(c)** a distribution made after the beginning of the electing year from income derived on or after the effective date is treated as being made by the trustee as trustee of—
+
+    - **(i)** a complying trust, if the requirements of section HC 10(1)﻿(ab) are met for the trustee income derived on or after the effective date:
+
+    - **(ii)** a non-complying trust, if subparagraph (i) does not apply:
+
+  - **(d)** for the purposes of paragraphs (b) and (c), the amount derived before the effective date by the trustee in an income year that includes, but does not begin with, the effective date is—
+
+    - **(i)** the amount derived before the effective date in the income year, if the person making the election does not choose to rely on subparagraph (ii); or
+
+    - **(ii)** a proportion of the income derived in the income year equal to the proportion of the days in the income year that are before the effective date.
+
+### No liability for penalties from increased assessments in some circumstances
+
+- **(6)** When a person makes an election for a trust under section HC 33(1) with an effective date given by subsection (3)﻿(b)﻿(iii) and the election results in an increase in the assessed income tax liability of the trustee, or in the amount of resident withholding tax payable by the trustee, for an income year before the electing year, the person and the trustee are not liable for a penalty under Part 9 of the Tax Administration Act 1994 arising from the increase if the Commissioner accepts that the trustee’s tax position for each income year beginning on or after the effective date and before the electing year is none of—
+
+  - **(a)** an unacceptable tax position under section 141B of the Tax Administration Act 1994:
+
+  - **(b)** an abusive tax position under section 141D of that Act:
+
+  - **(c)** a tax position that causes the trustee to be liable to pay a shortfall penalty for evasion or a similar act under section 141E of that Act.
+
+*Defined in this Act: agent, Commissioner, complying trust, distribution, election expiry date, foreign trust, income, income tax, income tax liability, income year, New Zealand resident, non-complying trust, notify, pay, return of income, settlor, tax position, trustee*
 
 ## History
 
@@ -43,8 +101,28 @@
 - Section HC 33(1): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 188(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 33(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 188(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 33(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 188(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 33(1B): amended, on 23 March 2020, by section 144(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(1B)﻿(b): replaced, on 23 March 2020, by section 144(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(1B)﻿(c): replaced, on 23 March 2020, by section 144(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(1C) heading: inserted, on 23 March 2020, by section 144(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(1C): inserted, on 23 March 2020, by section 144(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 188(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 33(2)﻿(a): replaced, on 23 March 2020, by section 144(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(3): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 188(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 33(3)﻿(a): replaced, on 23 March 2020, by section 144(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(3)﻿(b): replaced, on 23 March 2020, by section 144(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(3)﻿(c): inserted, on 23 March 2020, by section 144(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(3B) heading: inserted, on 23 March 2020, by section 144(6) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(3B): inserted, on 23 March 2020, by section 144(6) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(4): amended, on 23 March 2020, by section 144(7) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(5) heading: inserted, on 23 March 2020, by section 144(8) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(5): inserted, on 23 March 2020, by section 144(8) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(6) heading: inserted, on 23 March 2020, by section 144(8) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(6): inserted, on 23 March 2020, by section 144(8) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33 list of defined terms *complying trust*: inserted (with effect on 1 April 2008), on 24 February 2016, by section 188(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 33 list of defined terms *distribution*: inserted (with effect on 1 April 2008), on 24 February 2016, by section 188(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 33 list of defined terms *foreign trust*: inserted, on 23 March 2020, by section 144(9) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33 list of defined terms *income*: inserted, on 23 March 2020, by section 144(9) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33 list of defined terms *New Zealand resident*: inserted (with effect on 1 April 2008), on 24 February 2016, by section 188(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 33 list of defined terms *non-complying trust*: inserted, on 23 March 2020, by section 144(9) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33 list of defined terms *tax position*: inserted, on 23 March 2020, by section 144(9) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

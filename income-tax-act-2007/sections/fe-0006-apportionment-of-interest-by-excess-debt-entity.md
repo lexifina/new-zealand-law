@@ -31,7 +31,7 @@
 
   - **(ac)** *adjust* is—
 
-    - **(i)** zero, if the excess debt entity is not an excess debt outbound company or a natural person or trustee described in section FE 2(1)﻿(g) and is a party to a financial arrangement that is removed under section FE 18(3B) from the measurement of total group debt for the excess debt entity; or
+    - **(i)** zero, if the excess debt entity is not an excess debt outbound company or a natural person or trustee described in section FE 2(1)﻿(g) and is a party to a financial arrangement that is removed under section FE 18(3B) from the measurement of total group debt for the excess debt entity or that is related-party debt for which the lender is not a New Zealand resident and does not carry on a business through a fixed establishment in New Zealand; or
 
     - **(ii)** the amount (the *group finance cost*) that is the total amount for the New Zealand group found by calculating for each member of the New Zealand group the total amount (the *member finance cost*) of the items total deduction and FRD for the member, if the group finance cost is $1,000,000 or less and subparagraph (i) does not apply; or
 
@@ -66,7 +66,7 @@
 
 - **(5)** The amount of income for which the company may make the election under subsection (4) must not be more than the total amount of deductions that the company has for interest for the income year, having taken into account any other income that the company chooses to treat itself as deriving under subsection (4).
 
-*Defined in this Act: amount, company, deduction, excess debt entity, excess debt outbound company, financial arrangement, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, pay, total group debt, trustee, wholly owned group of companies*
+*Defined in this Act: amount, company, deduction, excess debt entity, excess debt outbound company, financial arrangement, fixed establishment, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, New Zealand resident, pay, related-party debt, total group debt, trustee, wholly owned group of companies*
 
 ## History
 
@@ -81,6 +81,7 @@
 - Section FE 6(3)﻿(ab): inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)﻿(ac): inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)﻿(ac)﻿(i): replaced, on 1 July 2018, by section 21(4) (and see section 21(7) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 6(3)﻿(ac)﻿(i): amended (with effect on 1 July 2018), on 23 March 2020, by section 119(1) (and see section 119(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 6(3)﻿(ac)﻿(ii): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)﻿(ac)﻿(iii): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)﻿(ac)﻿(iv): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -92,6 +93,9 @@
 - Section FE 6(5) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 45(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(5): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 45(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6 list of defined terms *excess debt outbound company*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 88(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section FE 6 list of defined terms *fixed establishment*: inserted (with effect on 1 July 2018), on 23 March 2020, by section 119(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 6 list of defined terms *fixed-rate foreign equity*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6 list of defined terms *fixed-rate share*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6 list of defined terms *New Zealand resident*: inserted (with effect on 1 July 2018), on 23 March 2020, by section 119(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FE 6 list of defined terms *related-party debt*: inserted (with effect on 1 July 2018), on 23 March 2020, by section 119(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FE 6 list of defined terms *wholly owned group of companies*: added (with effect on 1 April 2008), on 29 August 2011 by section 45(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

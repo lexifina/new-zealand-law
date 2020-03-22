@@ -54,15 +54,23 @@
 
 - **(5B)** For a foreign trust, profit described in subsection (5)﻿(ab) or (ac) is income of the trustee for the purposes of section HC 16.
 
+### Source of income from capital gain
+
+- **(5C)** The source of a capital gain that is included in a taxable distribution is determined for the trustee under section YD 4 (Classes of income treated as having New Zealand source) as if the capital gain were an amount of income.
+
+### Source of capital loss
+
+- **(5D)** The source of a capital loss for the trustee is given by subsection (5C), applied as if the capital loss were a capital gain included in a taxable distribution.
+
 ### Amounts not subject to ordering rule
 
-- **(6)** To the extent to which a distribution is made from a trust that is not a complying trust by disposing of property at less than market value or providing services to a beneficiary at less than market value, the distribution is a taxable distribution and is not subject to the ordering rule in section HC 16.
+- **(6)** To the extent to which a distribution is made from a trust that is not a complying trust by disposing of property at less than market value or providing financial assistance or services to a beneficiary at less than market value, the distribution is a taxable distribution and is not subject to the ordering rule in section HC 16.
 
 ### Inadequate records
 
 - **(7)** If the records of a trust that is not a complying trust do not allow an accurate determination of the elements of a distribution under section HC 16, the distribution is a taxable distribution.
 
-*Defined in this Act: amount, associated person, beneficiary income, complying trust, corpus, distribution, foreign superannuation withdrawal, foreign trust, income tax liability, income year, non-complying trust, pay, superannuation fund, taxable distribution, trustee*
+*Defined in this Act: amount, associated person, beneficiary income, complying trust, corpus, distribution, financial assistance, foreign superannuation withdrawal, foreign trust, income, income tax liability, income year, non-complying trust, pay, superannuation fund, taxable distribution, trustee*
 
 ## History
 
@@ -73,7 +81,14 @@
 - Section HC 15(5)﻿(ac): inserted, on 18 March 2019, by section 209(1) (and see section 209(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 15(5B) heading: inserted, on 18 March 2019, by section 209(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 15(5B): inserted, on 18 March 2019, by section 209(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 15(5C) heading: inserted, on 23 March 2020, by section 137(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 15(5C): inserted, on 23 March 2020, by section 137(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 15(5D) heading: inserted, on 23 March 2020, by section 137(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 15(5D): inserted, on 23 March 2020, by section 137(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 15(6): amended, on 23 March 2020, by section 137(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 15 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15 list of defined terms *financial assistance*: inserted, on 23 March 2020, by section 137(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 15 list of defined terms *foreign superannuation withdrawal*: inserted, on 1 April 2014, by section 83(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HC 15 list of defined terms *income*: inserted, on 23 March 2020, by section 137(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

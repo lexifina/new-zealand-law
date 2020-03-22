@@ -14,7 +14,11 @@
 
 ### Shareholders in controlled foreign companies
 
-- **(3)** A person is treated as a settlor of a trust if a controlled foreign company (CFC) settles an amount on a trust, and the person has a control interest of 10% or more in the CFC.
+- **(3)** A person is treated as a settlor of a trust if a controlled foreign company settles an amount on a trust and the person has a control interest of 10% or more in the CFC—
+
+  - **(a)** at the time of the settlement:
+
+  - **(b)** for the accounting period of the CFC in which the settlement occurs.
 
 ### Shareholders in companies
 
@@ -24,7 +28,11 @@
 
   - **(b)** the company would have been a CFC at the date of settlement if it had been a foreign company at the time; and
 
-  - **(c)** the person would be treated as having a control interest of 10% or more in the company, if the company had been a foreign company.
+  - **(c)** the person would be treated as having a control interest of 10% or more in the company, if the company were a foreign company,—
+
+    - **(i)** at the time of the settlement:
+
+    - **(ii)** under section EX 1(3), for the accounting period of the company in which the settlement occurs.
 
 ### Second trusts
 
@@ -42,4 +50,11 @@
 
   - **(b)** the acquisition has the purpose or effect of enabling them to require the trustee to treat them, or a nominee, as a beneficiary of the trust.
 
-*Defined in this Act: amount, business, CFC, company, control interest, distribution, foreign company, nominee, settlement, settlor, shareholder, trust rules, trustee*
+*Defined in this Act: accounting period, amount, business, CFC, company, control interest, controlled foreign company, distribution, foreign company, nominee, settlement, settlor, shareholder, trust rules, trustee*
+
+## History
+
+- Section HC 28(3): replaced, on 23 March 2020, by section 142(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 28(4)﻿(c): replaced, on 23 March 2020, by section 142(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 28 list of defined terms *accounting period*: inserted, on 23 March 2020, by section 142(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 28 list of defined terms *controlled foreign company*: inserted, on 23 March 2020, by section 142(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

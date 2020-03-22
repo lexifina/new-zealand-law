@@ -20,7 +20,7 @@
 
     - **(ii)** the remission of a financial arrangement to which the financial arrangements rules apply, if the parties were not consolidated group companies for the whole term of the arrangement; or
 
-  - **(c)** a dividend under section CD 4(1) (Transfers of value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under section FM 35 as part of the consolidated group; or
+  - **(c)** a dividend under section CD 4(1) (Transfers of company value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under section FM 35 as part of the consolidated group; or
 
   - **(d)** the amount of a dividend derived by a local authority from an entity referred to in section CW 10(3) (Dividend within New Zealand wholly-owned group).
 
@@ -29,5 +29,6 @@
 ## History
 
 - Section FM 8(3)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years, except for a tax position that is inconsistent with subsection (1) and is taken in a tax return filed before 14 September 2011), by section 72(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section FM 8(3)﻿(c): amended, on 23 March 2020, by section 126 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FM 8(3)﻿(c): amended, on 1 April 2019, by section 100(1) (and see section 100(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FM 8(3)﻿(d): inserted, on 1 April 2019, by section 100(1) (and see section 100(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

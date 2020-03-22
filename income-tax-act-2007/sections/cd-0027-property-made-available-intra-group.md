@@ -4,29 +4,29 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a transfer of value is made by a company (the **first company**) to another company (the **associated company**); and
+  - **(a)** a transfer of company value is made by a company (the **first company**) to another company (the **associated company**); and
 
   - **(b)** in the absence of this section, the transfer would be a dividend under section CD 6(1)﻿(a)﻿(ii) because the associated company is associated with a shareholder in the first company.
 
 ### Intra-group property arrangements worth $10,000 or less
 
-- **(2)** The transfer of value is not a dividend if—
+- **(2)** The transfer of company value is not a dividend if—
 
   - **(a)** the transfer consists of making property available for less than market value; and
 
   - **(b)** the transfer is not a loan; and
 
-  - **(c)** in the income year of the first company in which the transfer occurs, the total amount of transfers of value by the first company to the associated company that would be dividends for the year in the absence of this section, is $10,000 or less.
+  - **(c)** in the income year of the first company in which the transfer occurs, the total amount of transfers of company value by the first company to the associated company that would be dividends for the year in the absence of this section, is $10,000 or less.
 
-### Downward transfers of value
+### Downward transfers of company value
 
-- **(3)** The transfer of value is also not a dividend if—
+- **(3)** The transfer of company value is also not a dividend if—
 
   - **(a)** either—
 
     - **(i)** the first company has a voting interest in the associated company; or
 
-    - **(ii)** the first company is associated with a company (the *parent company*) that has a voting interest in the associated company and that could have received the transfer of value without the transfer being assessable income or non-resident passive income; and
+    - **(ii)** the first company is associated with a company (the *parent company*) that has a voting interest in the associated company and that could have received the transfer of company value without the transfer being assessable income or non-resident passive income; and
 
   - **(b)** the associated company does not have a voting interest in the first company; and
 
@@ -38,7 +38,7 @@
 
 ### Relationship with section FA 3
 
-- **(4)** Subsection (3) does not apply to a transfer of value that is subject to section FA 3 (Recharacterisation of certain dividends: recovery of cost of shares held on revenue account).
+- **(4)** Subsection (3) does not apply to a transfer of company value that is subject to section FA 3 (Recharacterisation of certain dividends: recovery of cost of shares held on revenue account).
 
 ### Rules for identifying voting interests
 
@@ -58,10 +58,19 @@
 
   - **(c)** a zero voting interest is not a voting interest and a zero market value interest is not a market value interest.
 
-*Defined in this Act: amount, assessable income, associated person, company, dividend, income year, loan, market value circumstance, market value interest, non-resident passive income, shareholder, tax year, transfer of value, trustee, voting interest*
+*Defined in this Act: amount, assessable income, associated person, company, dividend, income year, loan, market value circumstance, market value interest, non-resident passive income, shareholder, tax year, transfer of company value, trustee, voting interest*
 
 ## History
 
+- Section CD 27(1)﻿(a): amended, on 23 March 2020, by section 91(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 27(1)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 17(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 27(2): amended, on 23 March 2020, by section 91(2)﻿(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 27(2)﻿(c): amended, on 23 March 2020, by section 91(2)﻿(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 27(3) heading: amended, on 23 March 2020, by section 91(3)﻿(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 27(3): amended, on 23 March 2020, by section 91(3)﻿(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 27(3)﻿(a)﻿(ii): substituted (with effect on 30 June 2009), on 6 October 2009, by section 17(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 27(3)﻿(a)﻿(ii): amended, on 23 March 2020, by section 91(3)﻿(c) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 27(4): amended, on 23 March 2020, by section 91(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 27 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 17(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 27 list of defined terms *transfer of company value*: inserted, on 23 March 2020, by section 91(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 27 list of defined terms *transfer of value*: repealed, on 23 March 2020, by section 91(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

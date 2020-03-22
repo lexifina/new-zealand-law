@@ -48,13 +48,13 @@
 
 ### Indirect settlement
 
-- **(4)** A person may make the transfer or provision in subsection (2) directly or indirectly, or by 1 transaction or a number of transactions, whether connected or otherwise.
+- **(4)** A person may make a transfer of value, or provision of financial assistance, referred to in subsection (2) directly or indirectly and by 1 transaction or a number of connected transactions.
 
 ### Nil value of beneficiary relationship
 
 - **(5)** The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
 
-*Defined in this Act: amount, assessable income, Commissioner, distribution, employee, employer, foreign superannuation scheme, income, non-resident, pay, resident in New Zealand, settlor, share, superannuation fund, transfer of value, trust rules, trustee*
+*Defined in this Act: amount, assessable income, Commissioner, distribution, employee, employer, foreign superannuation scheme, income, non-resident, pay, prescribed rate of interest, resident in New Zealand, settlor, share, superannuation fund, transfer of value, trust rules, trustee*
 
 ## History
 
@@ -69,6 +69,7 @@
 - Section HC 27(3C): inserted, on 1 April 2014, by section 84 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 27(3D) heading: inserted, on 18 March 2019, by section 211(3) (and see section 211(6) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27(3D): inserted, on 18 March 2019, by section 211(3) (and see section 211(6) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 27(4): replaced, on 23 March 2020, by section 141(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 27 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *assessable income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -76,6 +77,7 @@
 - Section HC 27 list of defined terms *distribution*: inserted, on 18 March 2019, by section 211(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27 list of defined terms *income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *non-resident*: inserted, on 18 March 2019, by section 211(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 27 list of defined terms *prescribed rate of interest*: inserted, on 23 March 2020, by section 141(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 27 list of defined terms *share*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *share purchase agreement*: repealed, on 29 September 2018, by section 115(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 27 list of defined terms *trustee*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

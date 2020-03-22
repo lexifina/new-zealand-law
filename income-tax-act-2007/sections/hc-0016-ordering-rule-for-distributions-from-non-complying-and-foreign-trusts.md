@@ -9,13 +9,15 @@
 
 - **(2)** The distribution is treated as consisting of the following elements in the following order:
 
-  - **(a)** first, an amount of income that the trustee derives in the income year:
+  - **(aa)** first, an amount derived by the trustee that is beneficiary income of the beneficiary in the previous income year:
 
-  - **(b)** second, an amount of income, other than beneficiary income, that the trustee has derived in an earlier income year:
+  - **(a)** second, an amount of income that the trustee derives in the income year:
 
-  - **(c)** third, an amount that the trustee derives in the income year from the realisation of a capital asset of the trust or another capital gain and that is not income under section HC 15(5B) for the purposes of this section:
+  - **(b)** third, an amount of income, other than beneficiary income, that the trustee has derived in an earlier income year:
 
-  - **(d)** fourth, an amount that the trustee has derived in an earlier income year from the realisation of a capital asset of the trust or another capital gain:
+  - **(c)** fourth, an amount that the trustee derives in the income year from the realisation of a capital asset of the trust or another capital gain and that is not income under section HC 15(5B) for the purposes of this section:
+
+  - **(d)** fifth, an amount that the trustee has derived in an earlier income year from the realisation of a capital asset of the trust or another capital gain:
 
   - **(e)** last, the corpus of the trust.
 
@@ -37,11 +39,11 @@
 
 ### Transactions that are not genuine
 
-- **(5)** In the determination of the elements of a distribution to a beneficiary (**beneficiary A**), no amount of income or capital gain derived by the trustee of the trust is treated as distributed to another beneficiary of the trust (**beneficiary B**) if the effect is that some or all of the distribution to beneficiary A would be treated as not being a taxable distribution, unless the distribution to beneficiary B meets all the following requirements:
+- **(5)** In the determination of the elements of a distribution to a beneficiary (**beneficiary A**), no amount of income or capital gain derived by the trustee of the trust is treated as distributed to another beneficiary of the trust (**beneficiary B**) if the effect is that some or all of the distribution to beneficiary A would be treated as not being beneficiary income or a taxable distribution, unless the distribution to beneficiary B meets all the following requirements:
 
   - **(a)** it is a genuine transaction entered into and carried out in good faith; and
 
-  - **(b)** it places the amount beyond the possession and control of the trustee in their capacity as trustee; and
+  - **(b)**
 
   - **(c)** it does not itself constitute a settlement.
 
@@ -73,5 +75,12 @@
 
 ## History
 
+- Section HC 16(2)﻿(aa): inserted, on 23 March 2020, by section 138(1) (and see section 138(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 16(2)﻿(a): amended, on 23 March 2020, by section 138(2) (and see section 138(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 16(2)﻿(b): amended, on 23 March 2020, by section 138(3) (and see section 138(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 16(2)﻿(c): replaced, on 18 March 2019, by section 210(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 16(2)﻿(c): amended, on 23 March 2020, by section 138(4) (and see section 138(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 16(2)﻿(d): amended, on 23 March 2020, by section 138(5) (and see section 138(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 16(5): amended, on 23 March 2020, by section 138(6) (and see section 138(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 16(5)﻿(b): repealed, on 23 March 2020, by section 138(7) (and see section 138(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 16(6)﻿(c): replaced, on 18 March 2019, by section 210(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -35,7 +35,7 @@
 
 ### Tax credit: joint venturers’ apportionment
 
-- **(4)** Despite subsection (3), a person who is a member of a joint venture in relation to research and development activities has a tax credit for the tax year equal to their proportion of their interest in the income of the joint venture.
+- **(4)** Despite subsection (3), a person who is a member of a joint venture in relation to research and development activities has a tax credit for the tax year equal to their proportion of their interest in the joint venture.
 
 ### Anti-avoidance
 
@@ -50,3 +50,4 @@
 ## History
 
 - Section LY 1: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 1(4): amended (with effect on 1 April 2019), on 23 March 2020, by section 162(1) (and see section 162(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

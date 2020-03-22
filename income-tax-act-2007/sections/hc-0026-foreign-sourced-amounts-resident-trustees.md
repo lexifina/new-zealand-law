@@ -2,9 +2,11 @@
 
 ### Exempt income
 
-- **(1)** A foreign-sourced amount that a New Zealand resident trustee derives in an income year is exempt income under section CW 54 (Foreign-sourced amounts derived by trustees) if—
+- **(1)** A foreign-sourced amount that a New Zealand resident trustee derives in an income year, and is included in trustee income for the income year, is exempt income under section CW 54 (Foreign-sourced amounts derived by trustees) if—
 
-  - **(a)** no settlor of the trust is at any time in the income year a New Zealand resident who is not a transitional resident; and
+  - **(a)** no settlor of the trust is at any time in the income year a New Zealand resident who is not a transitional resident or, if no settlor exists in the income year, the last surviving settlor was a non-resident when that settlor ceased to exist; and
+
+  - **(ab)** no election under section HC 33 has been made for the trust; and
 
   - **(b)** the trust is not—
 
@@ -32,7 +34,9 @@
 
     - **(iii)** the trust is registered when the foreign-sourced amount is derived; and
 
-    - **(iv)** the trustee complies with the requirements under sections 22, 59B, 59C, and 59D of the Tax Administration Act 1994 that the trustee must meet during the income year.
+    - **(iv)** the trustee complies with the requirements under sections 22, 59B, 59C, and 59D of the Tax Administration Act 1994 that the trustee must meet during the income year; and
+
+  - **(e)** the amount is not beneficiary income derived by a minor that is treated as if it were trustee income.
 
 ### Time for compliance with requirements
 
@@ -54,13 +58,18 @@
 
 - **(4)**
 
-*Defined in this Act: Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, settlor, superannuation fund, transitional resident, trustee*
+*Defined in this Act: beneficiary income, Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, minor, New Zealand resident, non-resident, settlor, superannuation fund, transitional resident, trustee, trustee income*
 
 ## History
 
+- Section HC 26(1): amended, on 23 March 2020, by section 140(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26(1)﻿(a): amended, on 23 March 2020, by section 140(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26(1)﻿(ab): inserted, on 23 March 2020, by section 140(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1)﻿(b)﻿(ii): amended, on 21 February 2017, by section 6(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1)﻿(c): inserted, on 21 February 2017, by section 6(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1)﻿(d): inserted, on 21 February 2017, by section 6(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1)﻿(d)﻿(iv): amended, on 23 March 2020, by section 140(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26(1)﻿(e): inserted, on 23 March 2020, by section 140(5) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 26(1B) heading: inserted, on 21 February 2017, by section 6(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(1B): inserted, on 21 February 2017, by section 6(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(2) heading: repealed, on 21 February 2017, pursuant to section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -69,3 +78,7 @@
 - Section HC 26(3): repealed, on 21 February 2017, by section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(4) heading: repealed, on 21 February 2017, pursuant to section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HC 26(4): repealed, on 21 February 2017, by section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26 list of defined terms *beneficiary income*: inserted, on 23 March 2020, by section 140(6) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26 list of defined terms *minor*: inserted, on 23 March 2020, by section 140(6) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26 list of defined terms *non-resident*: inserted, on 23 March 2020, by section 140(6) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 26 list of defined terms *trustee income*: inserted, on 23 March 2020, by section 140(6) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

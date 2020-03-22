@@ -14,11 +14,7 @@
 
   - **(a)** suspended as a deduction for the income year; and
 
-  - **(b)** carried forward to a later income year in which the person derives income that is—
-
-    - **(i)** residential income:
-
-    - **(ii)** a distribution from the entity to the extent to which the distribution relates to residential land; and
+  - **(b)** carried forward to a later income year in which the entity derives residential income; and
 
   - **(c)** added to the amount of the interest expenditure referred to in subsection (1)﻿(b) for the later income year.
 
@@ -31,3 +27,4 @@
 ## History
 
 - Section EL 16: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 16(2)﻿(b): replaced (with effect on 1 April 2019), on 23 March 2020, by section 112 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

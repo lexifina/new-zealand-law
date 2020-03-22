@@ -16,7 +16,7 @@
 
     - **(i)** a trustee is resident in New Zealand; and
 
-    - **(ii)** a settlor died resident in New Zealand (whether or not they died in the income year).
+    - **(ii)** a settlor died resident in New Zealand (whether or not they died in the income year) or the last surviving settlor was resident in New Zealand when that settlor ceased to exist.
 
 ### First exception
 
@@ -62,5 +62,6 @@
 
 ## History
 
-- Section HC 25(6)﻿(c): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 75(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section HC 25(1): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 84(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HC 25(2)﻿(c)﻿(ii): amended, on 23 March 2020, by section 139 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 25(6)﻿(c): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 75(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

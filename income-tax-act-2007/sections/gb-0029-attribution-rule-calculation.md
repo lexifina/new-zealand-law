@@ -10,6 +10,10 @@
 
   - **(c)** if and to the extent to which the associated entity is a company or a trust that has a loss balance to be carried forward under section IA 4 (Using loss balances carried forward to tax year) arising from a business or a trading activity of supplying personal services, the associated entity’s net income for the corresponding tax year after subtracting the loss balance carried forward from an earlier corresponding tax year.
 
+### Associated entity’s net income calculated before attribution
+
+- **(1B)** For the purposes of calculating the associated entity’s net income for the corresponding tax year in the application of subsection (1), section DC 8 (Attribution of personal services) is ignored.
+
 ### Calculation for trustee or partnership
 
 - **(2)** For the purposes of calculating the associated entity’s net income for the corresponding tax year in the application of subsection (1),—
@@ -67,6 +71,8 @@
 ## History
 
 - Section GB 29(1)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section GB 29(1B) heading: inserted (with effect on 1 April 2008), on 23 March 2020, by section 128(1) (and see section 128(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section GB 29(1B): inserted (with effect on 1 April 2008), on 23 March 2020, by section 128(1) (and see section 128(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GB 29(2)﻿(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 69(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section GB 29(2)﻿(b): amended, on 1 April 2008, by section 16(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section GB 29(2)﻿(c): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 69(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

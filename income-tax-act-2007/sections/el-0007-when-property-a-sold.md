@@ -12,8 +12,8 @@
 
 ### Taxed disposal of property A: excess amounts released
 
-- **(2)** If the person derives income under the land sales provisions from the disposal of property A, any unused excess amount relating to property A is released from the application of the limited allocation rule in section EL 4(3) for the income year.
-  However, this subsection does not apply in relation to an unused excess amount transferred from another property, *see* section EL 8.
+- **(2)** If the person derives income under the land sales provisions from the disposal of property A, any unused excess amount relating to property A is released from the application of the limited allocation rule in section EL 4(2) for the income year.
+  However, this subsection does not apply in relation to an unused excess amount transferred from another property, *see* subsections (5) and (6).
 
 ### Non-taxed disposal of property A: excess amounts carried forward
 
@@ -27,8 +27,30 @@
 
 - **(4)** For the purposes of subsection (3)﻿(b), it does not matter whether the allocation of the transferred amount is made on a portfolio basis or on a property-by-property basis.
 
+### When subsection (6) applies
+
+- **(5)** Subsection (6) applies in relation to a disposal described in subsection (2) when—
+
+  - **(a)** an unused excess amount was transferred to property A from another of the person’s properties; and
+
+  - **(b)** the person did not derive income from the disposal of the other property.
+
+### Reduction and transfer to another residential rental property
+
+- **(6)** An unused excess amount that would otherwise be released under subsection (2) is—
+
+  - **(a)** reduced by an amount equal to the total unused excess amount transferred from the other property; and
+
+  - **(b)** to the extent of the amount transferred, is treated as a deduction referred to in section EL 4(1) that is transferred to another residential rental property for an income year in which the person derives residential income.
+
 *Defined in this Act: amount, deduction, dispose, income, income year, land sales provisions, residential income, residential rental property*
 
 ## History
 
 - Section EL 7: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 7(2): amended (with effect on 1 April 2019), on 23 March 2020, by section 109(1)﻿(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 7(2): amended (with effect on 1 April 2019), on 23 March 2020, by section 109(1)﻿(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 7(5) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by section 109(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 7(5): inserted (with effect on 1 April 2019), on 23 March 2020, by section 109(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 7(6) heading: inserted (with effect on 1 April 2019), on 23 March 2020, by section 109(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 7(6): inserted (with effect on 1 April 2019), on 23 March 2020, by section 109(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

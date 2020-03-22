@@ -22,7 +22,13 @@
 
   - **(a)** the payee is a non-resident who receives the payment other than through a New Zealand deducting branch of the payee; and
 
-  - **(b)** the payment is made under a structured arrangement or, when the expenditure is incurred, the payer is in a control group with the payee or is the same person as the payee.
+  - **(b)** the payment is made under a structured arrangement or, when the expenditure is incurred, the payer is in a control group with the payee or is the same person as the payee; and
+
+  - **(c)** the expenditure is not an amount that is—
+
+    - **(i)** consideration for a supply of goods or services by the payee to the payer meeting the requirements of section FH 5B(1); and
+
+    - **(ii)** excluded from being a mismatch amount by section FH 5B(2).
 
 ### Charge by non-resident to New Zealand deducting branch
 
@@ -55,3 +61,5 @@
 - Section FH 5: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FH 5(1)﻿(a): repealed (with effect on 1 July 2018), on 18 March 2019, by section 197(1) (and see section 197(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section FH 5(2)﻿(a): replaced (with effect on 1 July 2018), on 18 March 2019, by section 197(2) (and see section 197(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FH 5(2)﻿(b): amended (with effect on 1 July 2018), on 23 March 2020, by section 122(1) (and see section 122(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FH 5(2)﻿(c): inserted (with effect on 1 July 2018), on 23 March 2020, by section 122(2) (and see section 122(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

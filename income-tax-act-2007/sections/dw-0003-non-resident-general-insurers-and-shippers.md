@@ -26,6 +26,6 @@
 
 ## History
 
-- Section DW 3 heading: amended, on 2 November 2012, by section 26(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DW 3 heading: replaced, on 2 November 2012, by section 26(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 3(2)﻿(b): amended, on 2 November 2012, by section 26(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 3(2)﻿(c): repealed, on 2 November 2012, by section 26(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

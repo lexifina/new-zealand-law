@@ -14,7 +14,7 @@
 
   - **(c)** the payment is made under a structured arrangement or the payer is in the same control group as the payee when the expenditure is incurred; and
 
-  - **(d)** under the taxation law of the countries and territories outside New Zealand, the amount received by the payee is not subject to taxation as income and is not recognised as CFC attributed income, or the equivalent of attributed CFC income, of a person in the same control group as the payee; and
+  - **(d)** under the taxation law of New Zealand and of the countries and territories outside New Zealand, the amount received by the payee is not subject to taxation as income and is not recognised as CFC attributed income, or the equivalent of attributed CFC income, of a person in the same control group as the payee; and
 
   - **(e)** an equivalent payment by the payer would have been subject to taxation—
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section FH 7: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 7(1)﻿(d): amended (with effect on 1 July 2018), on 23 March 2020, by section 124(1) (and see section 124(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

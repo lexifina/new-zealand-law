@@ -28,6 +28,8 @@
 
   - **(c)** section FH 5 implements the primary version of the rule for recommendation 3 of the hybrid mismatch report, called the disregarded hybrid payments rule in the report, and the rule for recommendation 3 of the branch mismatch report:
 
+  - **(cb)** section FH 5B gives the requirements for an exception to section FH 5:
+
   - **(d)** section FH 6 implements the defensive version of the rule for recommendation 3 of the hybrid mismatch report, and a defensive version of the rule for recommendation 3 of the branch mismatch report:
 
   - **(e)** section FH 7 implements recommendation 4 of the hybrid mismatch report, called the reverse hybrid rule in the report, and recommendation 2 of the branch mismatch report:
@@ -71,3 +73,4 @@
 ## History
 
 - Section FH 1: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 1(4)﻿(cb): inserted (with effect on 1 July 2018), on 23 March 2020, by section 121(1) (and see section 121(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

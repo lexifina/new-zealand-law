@@ -37,12 +37,6 @@
 
   **associated person** or **person associated** does not include a person associated only under sections YB 4 and YB 5 (which relate to relatives who are treated as associated persons)
 
-  **financial assistance** may include assistance through a loan, guarantee, security, or in another way, and financial assistance is treated as having been provided to, or for the benefit of, a trust for less than market value if—
-
-  - **(a)** the assistance is provided at below market rates; or
-
-  - **(b)** an amount payable for the assistance is payable on demand and the right to demand is not exercised or is deferred
-
   **guardian** has the meaning set out in section 15 of the Care of Children Act 2004, and persons are connected by guardianship if 1 is the guardian of the other, but guardian does not include a guardian appointed under—
 
   - **(a)** section 110(1)﻿(a) to (d) of the Oranga Tamariki Act 1989; or
@@ -62,5 +56,6 @@
 - Section HC 36(1): amended, on 18 March 2019, by section 213 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 36(1)﻿(b)﻿(iii): amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).
 - Section HC 36(5) *associated person* or *person associated*: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 36(5) *financial assistance*: repealed, on 23 March 2020, by section 145 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 36(5) *guardian* paragraph (a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section HC 36(5) *relative*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -32,7 +32,7 @@
 
 ### Exception for amount from grant of easement
 
-- **(2C)** An amount is not income of the owner of a fee simple estate in land if the amount is derived as consideration for the grant, for the duration of the estate, of an easement over the land and is not a periodic payment.
+- **(2C)**
 
 ### Relationship with section GC 5
 
@@ -44,5 +44,5 @@
 
 - Section CC 1(2B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 6(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CC 1(2B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 6(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section CC 1(2C) heading: inserted, on 1 April 2015, by section 9 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CC 1(2C): inserted, on 1 April 2015, by section 9 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CC1(2C) heading: repealed (with effect on 1 April 2015), on 23 March 2020, pursuant to section 85 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CC1(2C): repealed (with effect on 1 April 2015), on 23 March 2020, by section 85 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
