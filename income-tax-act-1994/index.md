@@ -42,6 +42,14 @@
 
 > Section CB 12(1D): inserted (with effect on 1 October 2001), on 6 October 2009, by section 847(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Section CB 14(1): amended (with effect on 1 April 1997), on 23 March 2020, by section 267(2) (and see section 267(5) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+> Section CB 14(1): amended (with effect on 1 April 1995), on 23 March 2020, by section 267(1)﻿(a) (and see section 267(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+> Section CB 14(1): amended (with effect on 1 April 1995), on 23 March 2020, by section 267(1)﻿(b) (and see section 267(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+> Section CB 14(2) *Air transport to New Zealand*: inserted (with effect on 1 April 1995), on 23 March 2020, by section 267(3) (and see section 267(6) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
 > Section CB 17: inserted (with effect on 1 April 1995), on 29 August 2011, by section 219 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Section CC 4: inserted, on 1 April 2014, by section 143 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -86,7 +94,7 @@
 
 > Section KD 2AB(1)﻿(b): replaced, on 18 March 2019 (with effect on 1 July 2002), by section 369 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-> Section MD 1(b): replaced, on 18 March 2019 (with effect on 1 April 2000), by section 370 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+> Section MD 1(1)﻿(b): replaced (with effect on 1 April 2004), on 23 March 2020, by section 268 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 > Section MD 1B: inserted, on 18 March 2019 (with effect on 1 April 2000), by section 371(1) (see section 371(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
