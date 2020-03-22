@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): section 276
+
 National Animal Identification and Tracing Amendment Act 2019 (2019 No 74): section 27
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): section 129
