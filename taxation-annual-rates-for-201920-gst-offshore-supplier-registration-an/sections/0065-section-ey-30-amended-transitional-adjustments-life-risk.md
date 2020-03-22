@@ -22,4 +22,8 @@
 
 - **(3)** In section EY 30, list of defined terms, insert life insurance policy, premium, quarter, and year.
 
-- **(4)** Subsections (1) and (2) apply for a person for the income year that includes 1 July 2010 and later income years, except for an income year for which the person has, before the date of Royal assent to this Act, taken a tax position that is inconsistent with the amendments made by subsections (1) and (2).
+- **(4)** Subsections (1) and (2) apply for a person for the income year that includes 1 July 2010 and later income years, except for an income year for which the person notifies the Commissioner on or after 26 June 2019 that the person chooses to rely on a tax position that is inconsistent with the amendments made by subsections (1) and (2).
+
+## History
+
+- Section 65(4): replaced (with effect on 1 July 2010), on 23 March 2020, by section 273 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
