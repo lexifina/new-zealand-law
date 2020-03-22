@@ -799,6 +799,12 @@ Section 18 does not prevent the Commissioner disclosing such information as is r
 
 - **(2)** An amount of tax does not qualify for a write off under clause 1(b) if the amount is derived by an individual who has been assessed in the tax year as receiving an entitlement and a tax credit under the family scheme under subparts MA to MG and MZ of the Income Tax Act 2007.
 
+## 3: Small amounts of tax payable
+
+Despite clause 2, the Commissioner may write off an amount of tax under section 22J if the amount is not substantial and represents an underpayment of tax that is attributable to a function or operation of the tax collection rules.
+
+> Schedule 1: amended (with effect on 1 April 2019), on 23 March 2020, by section 266 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
 *Made under s 111*
 
 ## Contents

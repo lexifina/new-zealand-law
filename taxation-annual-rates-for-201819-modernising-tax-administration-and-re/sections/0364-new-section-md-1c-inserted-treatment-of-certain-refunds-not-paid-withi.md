@@ -16,4 +16,8 @@
 
 - **(2)** The Commissioner may pay the refund to the person.
 
-- **(2)** Subsection (1) applies for income years from the 2008–09 income year to the 2012–13 income year.
+- **(2)**
+
+## History
+
+- Section 364(2): repealed (with effect on 18 March 2019), on 23 March 2020, by section 263 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

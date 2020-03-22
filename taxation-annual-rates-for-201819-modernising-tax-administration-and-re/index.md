@@ -43,7 +43,7 @@
 - [Section 31: Section 33 amended (Returns of income)](sections/0031-section-33-amended-returns-of-income.md)
 - [Section 32: Sections 33AA, 33C, and 33D repealed](sections/0032-sections-33aa-33c-and-33d-repealed.md)
 - [Section 33: Section 34B repealed (Commissioner to list tax agents)](sections/0033-section-34b-repealed-commissioner-to-list-tax-agents.md)
-- [Section 34: Section 36BB amended (Electronic format for details required for tax pooling intermediaries)](sections/0034-section-36bb-amended-electronic-format-for-details-required-for-tax-po.md)
+- [Section 34: Section 36BB amended (Electronic format for details required for tax pooling intermediaries)](sections/0034-section-36bb-amended-electronic-format-for-details-required-for-tax-po.md) *(repealed)*
 - [Section 35: Section 36BD amended (Electronic filing requirements for registered persons)](sections/0035-section-36bd-amended-electronic-filing-requirements-for-registered-per.md)
 - [Section 36: Section 37 amended (Dates by which annual returns to be furnished)](sections/0036-section-37-amended-dates-by-which-annual-returns-to-be-furnished.md)
 - [Section 37: Section 38 amended (Returns to annual balance date)](sections/0037-section-38-amended-returns-to-annual-balance-date.md)
