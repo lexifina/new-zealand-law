@@ -96,11 +96,19 @@
 
     - **(i)** psychotherapy and counselling services:
 
-    - **(ii)** contraception services and advice:
+    - **(ii)** reproductive health services, including—
 
-    - **(iii)** fertility services:
+      - **(A)** contraception services and advice:
 
-    - **(iv)** sterilisation services
+      - **(B)** fertility services:
+
+      - **(C)** sterilisation services:
+
+      - **(D)** abortion services
+
+    - **(iii)**
+
+    - **(iv)**
 
   **health treatment**, to avoid doubt, includes treatment of a person (**A**) that is, or is related to, the taking of human tissue from A for all or any of the following purposes:
 
@@ -148,6 +156,9 @@
 - Section 2(1) *health practitioner* paragraph (b): replaced, on 28 February 2019, by section 148(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 2(1) *health professional body*: repealed, on 18 September 2004, by section 3(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) *health registration enactment*: repealed, on 18 September 2004, by section 3(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 2(1) *health services* paragraph (b)﻿(ii): replaced, on 24 March 2020, by section 17 of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 2(1) *health services* paragraph (b)﻿(iii): repealed, on 24 March 2020, by section 17 of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 2(1) *health services* paragraph (b)﻿(iv): repealed, on 24 March 2020, by section 17 of the Abortion Legislation Act 2020 (2020 No 6).
 - Section 2(1) *health treatment*: inserted, on 1 November 2008, by section 90(2) of the Human Tissue Act 2008 (2008 No 28).
 - Section 2(1) *Human Rights Review Tribunal* or *Tribunal*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) *purchaser*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

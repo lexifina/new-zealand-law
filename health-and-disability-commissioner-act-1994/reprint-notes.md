@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Abortion Legislation Act 2020 (2020 No 6):
+Part 2 subpart 3
+
 Social Workers Registration Legislation Act 2019 (2019 No 3): section 148
 
 Intelligence and Security Act 2017 (2017 No 10): section 335
