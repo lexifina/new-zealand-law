@@ -1,3 +1,7 @@
 # Section 39: Annual report
 
-Once in every year the Supervisory Committee shall prepare and submit to Parliament a report of its activities during the preceding 12 months.
+*[repealed]*
+
+## History
+
+- Section 39: repealed, on 24 March 2020, by section 8 of the Abortion Legislation Act 2020 (2020 No 6).

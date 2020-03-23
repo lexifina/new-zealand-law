@@ -1,3 +1,7 @@
 # Section 35: Counselling
 
-When the certifying consultants have made a decision in any case (whether they have decided to authorise or to refuse to authorise the performance of an abortion), they shall (in consultation, where practicable, with the woman's own doctor) advise her of her right to seek counselling from any appropriate person or agency.
+*[repealed]*
+
+## History
+
+- Section 35: repealed, on 24 March 2020, by section 8 of the Abortion Legislation Act 2020 (2020 No 6).

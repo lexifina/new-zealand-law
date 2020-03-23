@@ -1,3 +1,7 @@
 # Section 38: Crimes Act 1961 not affected
 
-Nothing in sections 11 to 37 shall limit or affect any of the provisions of the Crimes Act 1961.
+*[repealed]*
+
+## History
+
+- Section 38: repealed, on 24 March 2020, by section 8 of the Abortion Legislation Act 2020 (2020 No 6).
