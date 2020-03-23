@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Abortion Legislation Act 2020 (2020 No 6):
+Part 2 subpart 2
+
 Health Practitioners Competence Assurance Amendment Act 2019
 
 Statutes Amendment Act 2016 (2016 No 104):
