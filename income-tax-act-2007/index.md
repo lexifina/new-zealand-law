@@ -4526,6 +4526,7 @@
 - [Section LZ 10: Maximum amount for 1 special home ownership account for 1 tax year](sections/lz-0010-maximum-amount-for-1-special-home-ownership-account-for-1-tax-year.md) *(repealed)*
 - [Section LZ 11: Maximum amount for all special home ownership accounts for all tax years](sections/lz-0011-maximum-amount-for-all-special-home-ownership-accounts-for-all-tax-yea.md) *(repealed)*
 - [Section LZ 12: Meaning of increase in savings](sections/lz-0012-meaning-of-increase-in-savings.md) *(repealed)*
+- [Section LZ 14: Research and development tax credits’ refundability: option for 2019–20 income year](sections/lz-0014-research-and-development-tax-credits-refundability-option-for-201920-i.md)
 
 ### Part M: Tax credits paid in cash
 

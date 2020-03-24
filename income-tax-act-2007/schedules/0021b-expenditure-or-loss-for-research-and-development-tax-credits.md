@@ -10,9 +10,9 @@
 
 - **(2)** Expenditure or loss, including amounts deductible under sections DB 49 and DB 50, that is not for employees and is incurred in acquiring goods and services that are not depreciable property, to the extent to which—
 
-  - **(a)** the goods and services relate to performing a research and development activity; and
+  - **((a))** the goods and services relate to performing a research and development activity; and
 
-  - **(b)** the expenditure or loss is not an unexpired amount under section CH 1 or CH 2 (which relate to end of year adjustments).
+  - **((b))** the expenditure or loss is not an unexpired amount under section CH 1 or CH 2 (which relate to end of year adjustments).
 
 - **(3)** Amounts for employees, to the extent to which the employee’s employment relates to performing a research and development activity.
 

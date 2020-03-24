@@ -5725,6 +5725,8 @@ Canterbury earthquake relief) for the purposes of that section
 
 **redundancy payment**
 
+**refundability cap** is defined in section LA 5(5B) (Treatment of remaining credits) for the purposes of that section
+
 **refundable tax credit** means a tax credit under a provision that is listed in section LA 6(1)﻿(a) to (j) (Remaining refundable credits:
 PAYE, RWT, and certain other items)
 
@@ -8364,6 +8366,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *recourse property*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 154(32) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *reduced deficit debit*: repealed, on 1 April 2017, by section 288(93) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *redundancy payment*: repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by section 96(6) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 *refundability cap*: inserted (with effect on 1 April 2019), on 25 March 2020, by section 29(9) (and see section 29(11) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *refundable tax credit*: replaced, on 1 April 2018, by section 243(61) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *registered as a charitable entity*: repealed, on 1 July 2008, by section 48(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 *reimbursement payment*: inserted (with effect on 1 April 2018), on 18 March 2019, by section 278(32) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

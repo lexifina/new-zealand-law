@@ -26,7 +26,11 @@
 
   - **(a)** $200, if the item is acquired before 19 May 2005:
 
-  - **(b)** $500, if the item is acquired on or after 19 May 2005.
+  - **(b)** $500, if the item is acquired on or after 19 May 2005 and before 17 March 2020:
+
+  - **(c)** $5,000, if the item is acquired on or after 17 March 2020 and before 17 March 2021:
+
+  - **(d)** $1,000, if the item is acquired on or after 17 March 2021.
 
 ### Amount of depreciation loss
 
@@ -59,3 +63,9 @@
 - **(8)** The Governor-General may make an Order in Council increasing the sum specified in subsection (1)﻿(a) and (f).
 
 *Defined in this Act: acquire, amount, assessable income, business, deduction, depreciable property, depreciation loss, depreciation recovery income, dispose, fringe benefit tax, income year, property, return of income, trading stock*
+
+## History
+
+- Section EE 38(2)﻿(b): amended (with effect on 17 March 2020), on 25 March 2020, by section 8(1) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 38(2)﻿(c): inserted (with effect on 17 March 2020), on 25 March 2020, by section 8(2) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 38(2)﻿(d): inserted (with effect on 17 March 2020), on 25 March 2020, by section 8(2) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
