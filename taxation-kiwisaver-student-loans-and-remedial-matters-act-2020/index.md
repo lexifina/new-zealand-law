@@ -170,7 +170,7 @@
 - [Section 152: New section HM 60B inserted (Investor rates provided by Commissioner)](sections/0152-new-section-hm-60b-inserted-investor-rates-provided-by-commissioner.md)
 - [Section 153: New section HZ 11 inserted (Protection from non-compliance: Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020)](sections/0153-new-section-hz-11-inserted-protection-from-non-compliance-taxation-kiw.md)
 - [Section 154: Section IQ 4 amended (Group companies using attributed CFC net losses)](sections/0154-section-iq-4-amended-group-companies-using-attributed-cfc-net-losses.md)
-- [Section 155: Section LA 5 amended (Treatment of remaining credits)](sections/0155-section-la-5-amended-treatment-of-remaining-credits.md)
+- [Section 155: Section LA 5 amended (Treatment of remaining credits)](sections/0155-section-la-5-amended-treatment-of-remaining-credits.md) *(repealed)*
 - [Section 156: Section LA 6 amended (Remaining refundable credits: PAYE, RWT, and certain other items)](sections/0156-section-la-6-amended-remaining-refundable-credits-paye-rwt-and-certain.md)
 - [Section 157: Section LD 3 amended (Meaning of charitable or other public benefit gift)](sections/0157-section-ld-3-amended-meaning-of-charitable-or-other-public-benefit-gif.md)
 - [Section 158: Section LD 6 amended (When donation is paid to ineligible recipient)](sections/0158-section-ld-6-amended-when-donation-is-paid-to-ineligible-recipient.md)
