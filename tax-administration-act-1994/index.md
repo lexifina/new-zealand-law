@@ -1268,6 +1268,7 @@
 - [Section 183AA: Remission for GST transitional taxable periods](sections/0183aa-remission-for-gst-transitional-taxable-periods.md)
 - [Section 183A: Remission for reasonable cause](sections/0183a-remission-for-reasonable-cause.md)
 - [Section 183ABA: Remission in circumstances of emergency event](sections/0183aba-remission-in-circumstances-of-emergency-event.md)
+- [Section 183ABAB: Remission for taxpayers affected by COVID-19](sections/0183abab-remission-for-taxpayers-affected-by-covid-19.md)
 - [Section 183AB: Cancellation of late payment penalties imposed before 1 April 2002](sections/0183ab-cancellation-of-late-payment-penalties-imposed-before-1-april-2002.md)
 - [Section 183B: Cancellation of late payment penalties under instalment arrangement](sections/0183b-cancellation-of-late-payment-penalties-under-instalment-arrangement.md) *(repealed)*
 - [Section 183C: Cancellation of interest](sections/0183c-cancellation-of-interest.md)

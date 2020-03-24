@@ -398,7 +398,11 @@
 
   - **(b)** any other person issued with an RWT exemption certificate under section 32E as a result of an application made claiming the basis for exemption set out in section 32E(2)﻿(k) or (l), in relation to any tax year in which such person holds the certificate
 
-  **government agency**, in section 6, includes any department or Crown entity (as those terms are defined in the Public Finance Act 1989) and any public authority (as defined in the Income Tax Act 2007)
+  **government agency**,—
+
+  - **(a)** in section 6, includes any department or Crown entity (as those terms are defined in the Public Finance Act 1989) and any public authority (as defined in the Income Tax Act 2007):
+
+  - **(b)** is defined in schedule 7, part C, subpart 1, clause 23B(6) for the purposes of that clause
 
   **government screen production payment** means a payment that—
 
@@ -1317,8 +1321,7 @@
 - Section 3(1) *gift-exempt body* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *gift-exempt body* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *gift-exempt body* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1) *government agency*: inserted, on 10 April 1995, by section 3(5) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 3(1) *government agency*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *government agency*: replaced (with effect on 17 March 2020), on 25 March 2020, by section 32 of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section 3(1) *government screen production payment*: inserted (with effect on 1 January 2010), on 7 September 2010, by section 126(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *GST*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(24) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *GST payable*: inserted, on 1 April 2005, by section 88(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
