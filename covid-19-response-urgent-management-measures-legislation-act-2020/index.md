@@ -10,7 +10,7 @@
 ### Part 1: Amendment to Education Act 1989
 
 - [Section 3: Amendment to Education Act 1989](sections/0003-amendment-to-education-act-1989.md)
-- [Section 4: New Part 34 inserted](sections/0004-new-part-34-inserted.md)
+- [Section 4: New Part 33A inserted](sections/0004-new-part-33a-inserted.md)
 
 ### Part 2: Amendment to Epidemic Preparedness Act 2006
 
