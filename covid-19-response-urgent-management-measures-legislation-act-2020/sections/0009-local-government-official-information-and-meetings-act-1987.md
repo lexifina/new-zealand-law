@@ -1,0 +1,3 @@
+# Section 9: Local Government Official Information and Meetings Act 1987
+
+This Part amends the Local Government Official Information and Meetings Act 1987.
