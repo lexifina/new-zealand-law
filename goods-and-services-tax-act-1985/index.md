@@ -218,3 +218,4 @@
 - [Section 86: Alternative method of accounting for transitional supplies](sections/0086-alternative-method-of-accounting-for-transitional-supplies.md)
 - [Section 87: Change of accounting basis: transitional provision for certain local authorities](sections/0087-change-of-accounting-basis-transitional-provision-for-certain-local-au.md)
 - [Section 88: Valuation: non-profit body making certain supplies, deregistering, or acquiring certain assets of non-profit body](sections/0088-valuation-non-profit-body-making-certain-supplies-deregistering-or-acq.md)
+- [Section 89: COVID-19-related payments made before commencement of Goods and Services Tax (Grants and Subsidies) Amendment Order 2020](sections/0089-covid-19-related-payments-made-before-commencement-of-goods-and-servic.md)
