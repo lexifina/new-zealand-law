@@ -4,7 +4,7 @@
 
   **enactment** does not include a rule of court
 
-  **epidemic management notice** means a notice under section 8(1)
+  **epidemic management notice** means a notice under section 8(1)
 
   **epidemic notice** means a notice under section 5(1)
 

@@ -6,4 +6,4 @@
 
   - **(b)** the fact that any thing is not in, or has not been done under, this Act or an enactment stated in subsection (2).
 
-- **(2)** The enactments referred to in subsection (1) are the Health Amendment Act 2006, the Immigration Amendment Act (No 2) 2006, the Parole Amendment Act 2006, the Sentencing Amendment Act (No 2) 2006, the Social Security Amendment Act 2006, and the Summary Proceedings Amendment Act (No 2) 2006.
+- **(2)** The enactments referred to in subsection (1) are the Health Amendment Act 2006, the Immigration Amendment Act (No 2) 2006, the Parole Amendment Act 2006, the Sentencing Amendment Act (No 2) 2006, the Social Security Amendment Act 2006, and the Summary Proceedings Amendment Act (No 2) 2006.

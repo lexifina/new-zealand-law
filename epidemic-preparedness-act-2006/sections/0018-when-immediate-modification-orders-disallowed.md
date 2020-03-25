@@ -4,4 +4,4 @@ An immediate modification order is disallowed if, within 6 sitting days after t
 
 ## History
 
-- Section 18: substituted, on 7 July 2010, by section 4 of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
+- Section 18: substituted, on 7 July 2010, by section 4 of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).

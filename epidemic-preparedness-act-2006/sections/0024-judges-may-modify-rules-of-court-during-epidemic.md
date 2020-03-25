@@ -8,6 +8,8 @@
 
   - **(b)** an Associate Judge of the High Court:
 
+  - **(ba)** a District Court Judge:
+
   - **(c)** a Judge of the Employment Court:
 
   - **(d)** a Judge of the Maori Land Court.
@@ -19,3 +21,7 @@
   - **(b)** may be made by stating alternative means of complying with a requirement or restriction imposed by the rules.
 
 - **(4)** Subsection (3) does not limit subsection (1).
+
+## History
+
+- Section 24(2)﻿(ba): inserted, on 26 March 2020, by section 6 of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).

@@ -26,7 +26,7 @@
 
   - **(b)** a modification of a restriction on keeping a person in custody or detention; or
 
-  - **(c)** a modification of a requirement or restriction imposed by the Bill of Rights 1688, the Constitution Act 1986, the Electoral Act 1993, the Judicial Review Procedure Act 2016, the New Zealand Bill of Rights Act 1990, or the Parliamentary Privilege Act 2014, or by this Act.
+  - **(c)** a modification of a requirement or restriction imposed by the Bill of Rights 1688, the Constitution Act 1986, the Electoral Act 1993, the Judicial Review Procedure Act 2016, the New Zealand Bill of Rights Act 1990, or the Parliamentary Privilege Act 2014, or by this Act.
 
 - **(4)** Subsection (3) does not prevent the modification of a procedural requirement or restriction relating to a person in custody or detention, even if the effect (direct or indirect) of the modification is that the person stays in custody or detention longer than he or she otherwise would have.
 

@@ -4,4 +4,4 @@ An immediate modification order that is disallowed under section 18 is revoked a
 
 ## History
 
-- Section 19: amended, on 7 July 2010, by section 5 of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
+- Section 19: amended, on 7 July 2010, by section 5 of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).

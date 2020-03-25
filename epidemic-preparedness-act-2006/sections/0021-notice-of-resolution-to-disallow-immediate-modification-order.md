@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 21(1): amended, on 7 July 2010, by section 7 of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
+- Section 21(1): amended, on 7 July 2010, by section 7 of the Epidemic Preparedness Amendment Act 2010 (2010 No 64).
 - Section 21(4): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
