@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9):
+Part 1
+
 Education (Pastoral Care) Amendment Act 2019
 
 Education (School Donations) Amendment Act 2019

@@ -2007,6 +2007,17 @@
 - [Section 475: Relationship between this Part and other Parts and other enactments](sections/0475-relationship-between-this-part-and-other-parts-and-other-enactments.md)
 - [Section 476: Regulations relating to State integrated schools](sections/0476-regulations-relating-to-state-integrated-schools.md)
 
+### Part 33A: Directions relating to COVID-19
+
+> Part 33A: inserted, on 26 March 2020, by section 4 of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+
+- [Section 476A: Application and purpose of Part](sections/0476a-application-and-purpose-of-part.md)
+- [Section 476B: Interpretation](sections/0476b-interpretation.md)
+- [Section 476C: Power for Secretary to direct institutions in relation to COVID-19 measures](sections/0476c-power-for-secretary-to-direct-institutions-in-relation-to-covid-19-mea.md)
+- [Section 476D: Effect of directions](sections/0476d-effect-of-directions.md)
+- [Section 476E: Publication and review of directions](sections/0476e-publication-and-review-of-directions.md)
+- [Section 476F: Academic freedom unaffected](sections/0476f-academic-freedom-unaffected.md)
+
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
