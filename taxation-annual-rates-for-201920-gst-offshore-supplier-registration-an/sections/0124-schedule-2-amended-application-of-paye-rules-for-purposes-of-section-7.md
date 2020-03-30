@@ -1,5 +1,7 @@
 # Section 124: Schedule 2 amended (Application of PAYE rules for purposes of section 70)
 
-- **(1)** In Schedule 2, clause 2(a), replace RD 8 with RD 9.
+*[repealed]*
 
-- **(2)** In Schedule 2, clause 2(a), replace RD 17(2) and (3), and RD 18 to RD 20 with and RD 17(2) and (3).
+## History
+
+- Section 124: repealed, on 31 March 2020, by section 274 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

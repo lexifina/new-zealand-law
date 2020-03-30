@@ -139,16 +139,16 @@
 *Amendments to Student Loan Scheme Act 2011*
 
 - [Section 114: Student Loan Scheme Act 2011 amended](sections/0114-student-loan-scheme-act-2011-amended.md)
-- [Section 115: Section 4 amended (Interpretation)](sections/0115-section-4-amended-interpretation.md)
+- [Section 115: Section 4 amended (Interpretation)](sections/0115-section-4-amended-interpretation.md) *(repealed)*
 - [Section 116: Section 22 amended (Meaning of New Zealand-based)](sections/0116-section-22-amended-meaning-of-new-zealand-based.md)
 - [Section 117: Section 23 amended (Meaning of overseas-based)](sections/0117-section-23-amended-meaning-of-overseas-based.md)
-- [Section 118: Section 73 amended (Meaning of adjusted net income, Schedule 3 adjustments, and related terms)](sections/0118-section-73-amended-meaning-of-adjusted-net-income-schedule-3-adjustmen.md)
+- [Section 118: Section 73 amended (Meaning of adjusted net income, Schedule 3 adjustments, and related terms)](sections/0118-section-73-amended-meaning-of-adjusted-net-income-schedule-3-adjustmen.md) *(repealed)*
 - [Section 119: Cross-heading above section 134 replaced](sections/0119-cross-heading-above-section-134-replaced.md)
 - [Section 120: Section 134 amended (Loan interest charged for all borrowers)](sections/0120-section-134-amended-loan-interest-charged-for-all-borrowers.md)
 - [Section 121: Section 135 amended (Loan interest calculated daily and charged and compounded annually)](sections/0121-section-135-amended-loan-interest-calculated-daily-and-charged-and-com.md)
 - [Section 122: Section 137 repealed (Full interest write-off for New Zealand-based borrowers)](sections/0122-section-137-repealed-full-interest-write-off-for-new-zealand-based-bor.md)
-- [Section 123: New section 202A inserted (Treatment of schedular payments)](sections/0123-new-section-202a-inserted-treatment-of-schedular-payments.md)
-- [Section 124: Schedule 2 amended (Application of PAYE rules for purposes of section 70)](sections/0124-schedule-2-amended-application-of-paye-rules-for-purposes-of-section-7.md)
+- [Section 123: New section 202A inserted (Treatment of schedular payments)](sections/0123-new-section-202a-inserted-treatment-of-schedular-payments.md) *(repealed)*
+- [Section 124: Schedule 2 amended (Application of PAYE rules for purposes of section 70)](sections/0124-schedule-2-amended-application-of-paye-rules-for-purposes-of-section-7.md) *(repealed)*
 - [Section 125: Schedule 3 amended (Adjustments to net income for purposes of section 73, applying from 1 April 2014 for 2014–2015 and later tax years)](sections/0125-schedule-3-amended-adjustments-to-net-income-for-purposes-of-section-7.md)
 
 *Amendments to Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019*
