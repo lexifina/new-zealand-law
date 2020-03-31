@@ -268,6 +268,8 @@ Treasury
 
 ### Part 2: Organisations other than local organisations
 
+A workforce development council established under section 479 of the Education Act 1989
+
 Accident Compensation Corporation
 
 Accreditation Council
@@ -545,6 +547,8 @@ Veterans' Affairs New Zealand
 Vice-Chancellors Committee
 
 WorkSafe New Zealand
+
+> Schedule 1 Part 2 A workforce development council established under section 479 of the Education Act 1989: inserted, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 > Schedule 1 Part 2 Accident Compensation Commission: repealed, on 1 April 1983, pursuant to section 122(8) of the Accident Compensation Act 1982 (1982 No 181).
 
