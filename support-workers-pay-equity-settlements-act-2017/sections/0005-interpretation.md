@@ -94,19 +94,19 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a level 2 New Zealand Certificate in Health and Wellbeing issued by NZQA; or
 
-- **(b)** a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry training organisation (within the meaning of that term in section 2 of the Industry Training and Apprenticeships Act 1992) as being equivalent to the qualification described in paragraph (a)
+- **(b)** a qualification (whether from New Zealand or overseas) that is recognised by the relevant workforce development council (as that term is defined in section 477 of the Education Act 1989) as being equivalent to the qualification described in paragraph (a)
 
 **level 3 qualification** means—
 
 - **(a)** a level 3 New Zealand Certificate in Health and Wellbeing issued by NZQA; or
 
-- **(b)** a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry training organisation (within the meaning of that term in section 2 of the Industry Training and Apprenticeships Act 1992) as being equivalent to the qualification described in paragraph (a)
+- **(b)** a qualification (whether from New Zealand or overseas) that is recognised by the relevant workforce development council (as that term is defined in section 477 of the Education Act 1989) as being equivalent to the qualification described in paragraph (a)
 
 **level 4 qualification** means—
 
 - **(a)** a level 4 New Zealand Certificate in Health and Wellbeing issued by NZQA; or
 
-- **(b)** a qualification (whether from New Zealand or overseas) that is recognised by the relevant industry training organisation (within the meaning of that term in section 2 of the Industry Training and Apprenticeships Act 1992) as being equivalent to the qualification described in paragraph (a)
+- **(b)** a qualification (whether from New Zealand or overseas) that is recognised by the relevant workforce development council (as that term is defined in section 477 of the Education Act 1989) as being equivalent to the qualification described in paragraph (a)
 
 **Ministry of Health** means the department of the Public Service referred to by that name
 
@@ -121,3 +121,6 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 5 *care and support services* paragraph (a)﻿(ii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 5 *level 2 qualification* paragraph (b): amended, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 5 *level 3 qualification* paragraph (b): amended, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 5 *level 4 qualification* paragraph (b): amended, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
