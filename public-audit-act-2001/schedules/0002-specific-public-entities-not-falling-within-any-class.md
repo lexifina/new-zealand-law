@@ -2,6 +2,8 @@
 
 *Made under s 5(1)﻿(d)*
 
+A workforce development council established under section 479 of the Education Act 1989
+
 Armed Forces Canteen Council
 
 Auckland Aotea Centre Board of Management
@@ -110,13 +112,15 @@ West Coast Development Trust
 
 Winston Churchill Memorial Trust
 
+> Schedule 2 A workforce development council established under section 479 of the Education Act 1989: inserted, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
 > Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by section 85(c) of the Registered Architects Act 2005 (2005 No 38).
 
 > Schedule 2 Arts boards: repealed, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 
 > Schedule 2 Building Practitioners Board: inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 
-> Schedule 2 Carter Observatory: repealed, on 1 June 2010, by section 12 of the Carter Observatory Act Repeal Act 2010 (2010 No 34).
+> Schedule 2 Carter Observatory: repealed, on 1 June 2010, by section 12 of the Carter Observatory Act Repeal Act 2010 (2010 No 34).
 
 > Schedule 2 Chartered Professional Engineers Council: inserted, on 1 July 2002, by section 69(2) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 

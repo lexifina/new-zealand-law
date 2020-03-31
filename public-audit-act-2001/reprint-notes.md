@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
+
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 124
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
@@ -59,7 +61,7 @@ Carter Observatory Act Repeal Act 2010 (2010 No 34): section 12
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Overseas Investment Act 2005 (2005 No 82): section 75
 
