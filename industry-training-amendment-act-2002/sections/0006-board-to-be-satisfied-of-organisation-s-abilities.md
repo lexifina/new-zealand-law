@@ -1,6 +1,6 @@
 # Section 6: Board to be satisfied of organisation's abilities
 
-- **(1)** The heading to section 6 of the principal Act is amended by omitting the words Commission to, and substituting the words Minister must.
+- **(1)** The heading to section 6 is amended by omitting the words Commission to, and substituting the words Minister must.
 
 - **(2)** Section 6 of the principal Act is amended by omitting the word Commission, and substituting the word Minister.
 

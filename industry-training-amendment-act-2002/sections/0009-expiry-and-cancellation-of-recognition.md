@@ -8,7 +8,7 @@
 
 - **(3)** Section 9 of the principal Act is amended by inserting, after subsection (3), the following subsections:
 
-  - **(3A)** The circumstances referred to in subsection (3)(ab) are that—
+  - **(3A)** The circumstances referred to in subsection (3)﻿(ab) are that—
 
     - **(a)** the Commission has issued a notice to the organisation, in accordance with subsection (3B), stating that it considers that the organisation's performance is inadequate because it is not meeting 1 or more of the requirements under section 6(a) to (d); and
 
@@ -28,14 +28,14 @@
 
       - **(iii)** the period, which must be a reasonable period, within which the organisation must improve its performance; and
 
-      - **(iv)** the fact that the Commission may cancel the organisation's recognition, under subsection (3)(ab), if it fails to improve its performance within that period.
+      - **(iv)** the fact that the Commission may cancel the organisation's recognition, under subsection (3)﻿(ab), if it fails to improve its performance within that period.
 
 - **(4)** Section 9 of the principal Act is amended by repealing subsection (4), and substituting the following subsection:
 
-  - **(4)** Nothing in this section prevents an organisation whose recognition has expired under subsection (1) or subsection (2), or been cancelled under subsection (3)(a) or (ab), from seeking recognition in accordance with section 5 and being recognised in accordance with that section or section 8(1).
+  - **(4)** Nothing in this section prevents an organisation whose recognition has expired under subsection (1) or subsection (2), or been cancelled under subsection (3)﻿(a) or (ab), from seeking recognition in accordance with section 5 and being recognised in accordance with that section or section 8(1).
 
 - **(5)** Section 9(3A) of the principal Act is amended by omitting the word Commission in both places where it occurs, and substituting in each case the word Minister.
 
-- **(6)** Section 9(3A)(a) of the principal Act is amended by omitting the words it considers, and substituting the words he or she considers.
+- **(6)** Section 9(3A)﻿(a) of the principal Act is amended by omitting the words it considers, and substituting the words he or she considers.
 
 - **(7)** Section 9(3B) of the principal Act is amended by omitting the word Commission in both places where it occurs, and substituting in each case the word Minister.

@@ -12,7 +12,7 @@ The purpose of this Part is to enable the making of Orders in Council imposing a
 
 For the purposes of this Part,—
 
-**ballot** means a ballot under section 27(1)(a)
+**ballot** means a ballot under section 27(1)﻿(a)
 
 **closing date** means the date, specified in the ballot paper under section 36(b), by which ballot papers must be returned
 
@@ -90,7 +90,7 @@ Every levy order must specify the matters set out in Schedule 4.
 
   - **(c)** any matter that directly benefits 1 or more individual members of the levy group, as opposed to generally benefiting the relevant industry as a whole.
 
-- **(5)** Nothing in subsection (4)(b) prevents an industry training organisation from—
+- **(5)** Nothing in subsection (4)﻿(b) prevents an industry training organisation from—
 
   - **(a)** using any part of a levy to publish or sell any educational, informative, or promotional material (whether or not at a profit); or
 
@@ -142,7 +142,7 @@ A ballot must be conducted by an independent returning officer appointed by the 
 
 ## 34: Commission resolves coverage disputes
 
-If the returning officer is notified by a person under section 33(2)(d) that the person wishes to raise a coverage dispute, the returning officer must refer that issue to the Commission for determination in accordance with section 49.
+If the returning officer is notified by a person under section 33(2)﻿(d) that the person wishes to raise a coverage dispute, the returning officer must refer that issue to the Commission for determination in accordance with section 49.
 
 ## 35: Population to be balloted
 
