@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): sections 108–113
 
+Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): sections 14, 16
+
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): sections 323–326
 
 Family Violence Act 2018 (2018 No 46): section 259(1)
