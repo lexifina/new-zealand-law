@@ -23,5 +23,3 @@ Section 159(1) is amended by inserting the following definitions in their approp
 - **(a)** in relation to a polytechnic designated for the purposes of Part 15A by the Governor-General by Order in Council, means the day on which the order comes into force:
 
 - **(b)** in relation to any other polytechnic, means 1 May 2010
-
-.

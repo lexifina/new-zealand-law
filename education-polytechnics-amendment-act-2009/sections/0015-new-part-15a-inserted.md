@@ -98,9 +98,9 @@ The following Part is inserted after Part 15:
 
     - **(ii)** must provide the information and access, and do all other things, reasonably necessary to enable the Crown manager to perform those functions and exercise those powers.
 
-- **(7)** The Crown manager must perform any function under subsection (6)(a) (and exercise any power in order to do so) in accordance with this Act; and, in particular, have regard to sections 160 and 161.
+- **(7)** The Crown manager must perform any function under subsection (6)﻿(a) (and exercise any power in order to do so) in accordance with this Act; and, in particular, have regard to sections 160 and 161.
 
-- **(8)** Subsection (7) does not limit the generality of subsection (6)(a)(ii).
+- **(8)** Subsection (7) does not limit the generality of subsection (6)﻿(a)﻿(ii).
 
 - **(9)** The council must pay the Crown manager's reasonable fees and expenses.
 

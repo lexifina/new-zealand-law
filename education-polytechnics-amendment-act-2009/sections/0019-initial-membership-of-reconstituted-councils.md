@@ -8,15 +8,15 @@
 
   - **(b)** must be appointed within 3 months after that day.
 
-- **(3)** Every member of a reconstituted polytechnic council who is before 1 May 2011 appointed under section 222AA(1)(b) of the principal Act must be appointed for a term ending no later than the close of 30 April 2011.
+- **(3)** Every member of a reconstituted polytechnic council who is before 1 May 2011 appointed under section 222AA(1)﻿(b) of the principal Act must be appointed for a term ending no later than the close of 30 April 2011.
 
 - **(4)** A reconstituted polytechnic council must ensure that every vacancy of either of the following kinds is filled no later than 11 June 2011:
 
-  - **(a)** a vacancy that arises at the close of 30 April 2011 because a member appointed under section 222AA(1)(b) of the principal Act goes out of office at that time:
+  - **(a)** a vacancy that arises at the close of 30 April 2011 because a member appointed under section 222AA(1)﻿(b) of the principal Act goes out of office at that time:
 
   - **(b)** a vacancy that—
 
-    - **(i)** arises at a time before the close of 30 April 2011 because a member appointed under section 222AA(1)(b) of the principal Act goes out of office at that time; and
+    - **(i)** arises at a time before the close of 30 April 2011 because a member appointed under section 222AA(1)﻿(b) of the principal Act goes out of office at that time; and
 
     - **(ii)** has not been filled before the close of 30 April 2011.
 

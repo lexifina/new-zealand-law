@@ -38,7 +38,7 @@ The following headings and sections are inserted before section 222A (as inserte
 
 ## 222AB: Statutes relating to appointment of members by polytechnic councils
 
-- **(1)** Every polytechnic council must have in place statutes relating to the appointment of members under section 222AA(1)(b).
+- **(1)** Every polytechnic council must have in place statutes relating to the appointment of members under section 222AA(1)﻿(b).
 
 - **(2)** The statutes may (in respect of any of the 4 appointments it has power to make)—
 
@@ -98,7 +98,7 @@ A person who is a member of a polytechnic council may be appointed a member of a
 
 - **(4)** Notwithstanding subsection (3), if the term of office of a member of the council of a designated polytechnic expires before a successor is appointed, the member continues in office until the day on which the appointment of a successor takes effect.
 
-- **(5)** Subsection (4) does not apply to a member who was before 1 May 2011 appointed under section 222AA(1)(b).
+- **(5)** Subsection (4) does not apply to a member who was before 1 May 2011 appointed under section 222AA(1)﻿(b).
 
 ## 222AF: Reappointment and re-election
 
@@ -134,9 +134,9 @@ Any member of the council of a designated polytechnic can be reappointed for a s
 
 - **(6)** The chairperson or deputy chairperson of the council of a designated polytechnic who resigns must give a copy of the notice of resignation to the council.
 
-- **(7)** The chairperson or deputy chairperson of the council of a designated polytechnic holds office as chairperson or deputy chairperson for the term for which he or she was appointed (but may be reappointed), unless earlier he or she dies, is dismissed, resigns, or ceases to hold office by virtue of subsection (5)(b).
+- **(7)** The chairperson or deputy chairperson of the council of a designated polytechnic holds office as chairperson or deputy chairperson for the term for which he or she was appointed (but may be reappointed), unless earlier he or she dies, is dismissed, resigns, or ceases to hold office by virtue of subsection (5)﻿(b).
 
-- **(8)** Notwithstanding subsection (7), if the term of office of the chairperson or deputy chairperson of the council of a designated polytechnic expires before a successor is appointed, he or she continues in office until a successor is appointed, unless earlier he or she dies, is dismissed, resigns, or ceases to hold office by virtue of subsection (5)(b).
+- **(8)** Notwithstanding subsection (7), if the term of office of the chairperson or deputy chairperson of the council of a designated polytechnic expires before a successor is appointed, he or she continues in office until a successor is appointed, unless earlier he or she dies, is dismissed, resigns, or ceases to hold office by virtue of subsection (5)﻿(b).
 
 - **(9)** The chairperson or deputy chairperson of the council of a designated polytechnic may be referred to by any title (other than Chancellor or Pro-Chancellor) the council determines.
 
@@ -172,7 +172,7 @@ Any member of the council of a designated polytechnic can be reappointed for a s
 
     - **(iv)** in complying with requirements for members to disclose interests.
 
-- **(2)** The fact that a member of the council of a designated polytechnic was appointed by the council in accordance with a statute providing for the appointment of a member (or 2 or more members) to represent the interests of a stated institution or of people or institutions of a stated description does not displace or limit the member's duty under subsection (1)(a)(ii) to act in the interests of the polytechnic as a whole.
+- **(2)** The fact that a member of the council of a designated polytechnic was appointed by the council in accordance with a statute providing for the appointment of a member (or 2 or more members) to represent the interests of a stated institution or of people or institutions of a stated description does not displace or limit the member's duty under subsection (1)﻿(a)﻿(ii) to act in the interests of the polytechnic as a whole.
 
 - **(3)** A member of the council of a designated polytechnic may disclose, make use of, or act on information to which subsection (4) applies if—
 
@@ -270,7 +270,7 @@ The Minister may remove a member of the council of a designated polytechnic unde
 
     - **(ii)** has all the obligations and rights each of them had immediately before their combination:
 
-  - **(b)** every statute of any of them (other than a statute relating to the appointment of members under section 222AA(1)(b))—
+  - **(b)** every statute of any of them (other than a statute relating to the appointment of members under section 222AA(1)﻿(b))—
 
     - **(i)** becomes a statute of the combined council (and may be amended or repealed accordingly); but
 
@@ -282,7 +282,7 @@ The Minister may remove a member of the council of a designated polytechnic unde
 
   - **(e)** a person who immediately before their combination was the chief executive of any of the polytechnics concerned is still the chief executive of that polytechnic, but (without having been made or otherwise become redundant) becomes an employee of the combined council.
 
-- **(3)** Neither the Crown nor a combined council is liable to make a payment to, or otherwise compensate, a person in respect of the person's going out of office as a member of a polytechnic council under subsection (2)(c).
+- **(3)** Neither the Crown nor a combined council is liable to make a payment to, or otherwise compensate, a person in respect of the person's going out of office as a member of a polytechnic council under subsection (2)﻿(c).
 
 ## 222AO: Dissolution of combined council
 
@@ -306,21 +306,21 @@ The Minister may remove a member of the council of a designated polytechnic unde
 
     - **(ii)** any of the obligations and rights the combined council had immediately before the dissolution that have arisen in relation to the polytechnic:
 
-  - **(c)** every statute of the combined council that relates to all the polytechnics concerned (other than a statute relating to the appointment of members under section 222AA(1)(b)) becomes a statute of each of them:
+  - **(c)** every statute of the combined council that relates to all the polytechnics concerned (other than a statute relating to the appointment of members under section 222AA(1)﻿(b)) becomes a statute of each of them:
 
-  - **(d)** every statute of the combined council that does not relate to all the polytechnics concerned (other than a statute relating to the appointment of members under section 222AA(1)(b)) becomes a statute of the polytechnic to which it does relate (or, as the case requires, of each of the polytechnics concerned to which it does relate):
+  - **(d)** every statute of the combined council that does not relate to all the polytechnics concerned (other than a statute relating to the appointment of members under section 222AA(1)﻿(b)) becomes a statute of the polytechnic to which it does relate (or, as the case requires, of each of the polytechnics concerned to which it does relate):
 
   - **(e)** every member of the combined council goes out of office:
 
   - **(f)** a person who immediately before the dissolution was the chief executive of any of the polytechnics concerned is still the chief executive of that polytechnic, but (without having been made or otherwise become redundant) becomes an employee of the polytechnic council established or to be established for it.
 
-- **(2)** For the purposes of subsection (1)(b)(ii),—
+- **(2)** For the purposes of subsection (1)﻿(b)﻿(ii),—
 
   - **(a)** a combined council may, after the publication of the notice dissolving it, and before the day stated in the notice, determine that any of its obligations or rights have arisen in relation to a particular polytechnic; and
 
   - **(b)** the combined council's determination is binding on all the polytechnic councils established or to be established for the polytechnics concerned.
 
-- **(3)** Neither the Crown nor a polytechnic council is liable to make a payment to, or otherwise compensate, a person in respect of the person's going out of office as a member of a combined council under subsection (1)(e).
+- **(3)** Neither the Crown nor a polytechnic council is liable to make a payment to, or otherwise compensate, a person in respect of the person's going out of office as a member of a combined council under subsection (1)﻿(e).
 
 ## 222AQ: Initial membership of polytechnic councils after dissolution of combined council
 
@@ -372,12 +372,10 @@ The Minister may remove a member of the council of a designated polytechnic unde
 
 - **(7)** For the purposes of section 222,—
 
-  - **(a)** a combined academic board established under subsection (1) must, in relation to each of the polytechnic councils concerned, be treated as if it were a committee appointed by the council under section 193(2)(i):
+  - **(a)** a combined academic board established under subsection (1) must, in relation to each of the polytechnic councils concerned, be treated as if it were a committee appointed by the council under section 193(2)﻿(i):
 
-  - **(b)** a combined academic board established under subsection (2) must be treated as if it were a committee appointed by the combined council concerned under section 193(2)(i).
+  - **(b)** a combined academic board established under subsection (2) must be treated as if it were a committee appointed by the combined council concerned under section 193(2)﻿(i).
 
 - **(8)** In relation to every polytechnic council for which a combined academic board is established (and to its polytechnic), a reference to the academic board of an institution in a provision of this Act other than this section is a reference to the combined academic board.
 
 ### Interventions
-
-.

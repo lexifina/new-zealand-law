@@ -12,4 +12,4 @@
 
   - **(b)** overrides section 222AE(4) of the principal Act.
 
-- **(3)** Neither the Crown nor a polytechnic council is liable to make a payment to, or otherwise compensate, a person in respect of the person's going out of office as a member of the council under subsection (1)(a).
+- **(3)** Neither the Crown nor a polytechnic council is liable to make a payment to, or otherwise compensate, a person in respect of the person's going out of office as a member of the council under subsection (1)﻿(a).
