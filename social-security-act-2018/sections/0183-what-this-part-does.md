@@ -10,7 +10,7 @@
 
   - **(c)** entitlement to an overseas pension:
 
-  - **(d)** failure to assist child support:
+  - **(d)**
 
   - **(e)** shared care of a dependent child:
 
@@ -43,3 +43,8 @@
   - **(s)** voluntary unemployment or loss of employment through misconduct, etc:
 
   - **(t)** a non-entitlement period, stand down, or 100% suspension of benefit.
+
+## History
+
+- Section 183(2)﻿(d): repealed, on 1 April 2020, by section 5 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+-

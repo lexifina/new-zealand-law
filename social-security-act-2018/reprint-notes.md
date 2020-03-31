@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020
+
+Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): clauses 3, 4, and 6(1), (3), (4) (as amended by Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49))
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23):
@@ -26,9 +30,5 @@ Part 1
 
 Social Security (Winter Energy Payment) Amendment Act 2019
 
-Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): clauses 3, 5(1)
-
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 20
-
-Family Violence Act 2018 (2018 No 46): section 259(1)

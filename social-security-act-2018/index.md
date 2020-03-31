@@ -340,6 +340,8 @@
 
 #### Subpart 2: Factors affecting benefits
 
+> Heading: repealed, on 1 April 2020, by section 6(b) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
 
 *Factors affecting benefits: pre-benefit activities*
 
@@ -360,9 +362,9 @@
 
 *Factors reducing benefits: failure to assist child support*
 
-- [Section 192: MSD must reduce rates of benefits for sole parents for failure to assist child support](sections/0192-msd-must-reduce-rates-of-benefits-for-sole-parents-for-failure-to-assi.md)
-- [Section 193: No reduction in certain cases](sections/0193-no-reduction-in-certain-cases.md)
-- [Section 194: Additional reduction in certain cases](sections/0194-additional-reduction-in-certain-cases.md)
+- [Section 192: MSD must reduce rates of benefits for sole parents for failure to assist child support](sections/0192-msd-must-reduce-rates-of-benefits-for-sole-parents-for-failure-to-assi.md) *(repealed)*
+- [Section 193: No reduction in certain cases](sections/0193-no-reduction-in-certain-cases.md) *(repealed)*
+- [Section 194: Additional reduction in certain cases](sections/0194-additional-reduction-in-certain-cases.md) *(repealed)*
 
 *Factors affecting eligibility for benefit: shared care of dependent child*
 

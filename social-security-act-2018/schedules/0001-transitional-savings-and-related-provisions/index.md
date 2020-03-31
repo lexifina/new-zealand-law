@@ -128,3 +128,9 @@
 
 - [Clause 77: Purported winter energy payment for winter period for 2018 calendar year: payments contrary to section 61FG(2)﻿(c) and (d) of Social Security Act 1964](0077-purported-winter-energy-payment-for-winter-period-for-2018-calendar-ye.md)
 - [Clause 78: Purported winter energy payment for winter period for 2018 calendar year: payments contrary to section 61FJ(2) of Social Security Act 1964](0078-purported-winter-energy-payment-for-winter-period-for-2018-calendar-ye.md)
+
+### Part 3: Provision relating to Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019
+
+> Schedule 1 Part 3: inserted, on 1 April 2020, by section 10(3) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+- [Clause 79: Effect of repeal of MSD’s duty to reduce rates of benefits for sole parents for failure to assist child support](0079-effect-of-repeal-of-msds-duty-to-reduce-rates-of-benefits-for-sole-par.md)

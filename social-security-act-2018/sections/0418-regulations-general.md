@@ -24,9 +24,7 @@
 
   - **(h)** section 152, definition of screening drug test, paragraph (c)﻿(iii):
 
-### Part 4—Factors affecting benefits
-
-  - **(i)** sections 192(2) and 194(2) (reduction amount, and additional reduction amount):
+  - **(i)**
 
 ### Part 5—Enforcement: sanctions and offences
 
@@ -53,3 +51,7 @@
 ### Regulations for other matters contemplated, necessary for administration, or necessary for giving full effect
 
 - **(2)** The Governor-General may, by Order in Council, make regulations providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+## History
+
+- Section 418(1)﻿(i): repealed, on 1 April 2020, by section 7 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
