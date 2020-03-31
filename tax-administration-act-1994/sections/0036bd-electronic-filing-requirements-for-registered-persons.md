@@ -20,7 +20,7 @@
 
   - **(c)** the costs that the person or persons in the class would incur in complying with the requirements if those costs would be unreasonable in the circumstances.
 
-- **(5)** Subject to subsection (6), an exemption under this section remains valid until the Commissioner notifies the employer that the exemption is to be cancelled.
+- **(5)** Subject to subsection (6), an exemption under this section remains valid until the Commissioner notifies the registered person that the exemption is to be cancelled.
   The exemption expires on the date that is 6 months after that given in the Commissioner’s notice.
 
 - **(6)** In making an exemption under this section, the Commissioner may set a time limit on the exemption, stating a start date and an end date, as applicable, for the exemption and the reason for setting the limit.
@@ -30,3 +30,4 @@
 ## History
 
 - Section 36BD: inserted, on 29 March 2018, by section 306 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 36BD(5): amended, on 1 April 2020, by section 35 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

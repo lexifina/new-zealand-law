@@ -23,6 +23,7 @@
 |  | c | the amount of salary or wage deductions made under the Student Loan Scheme Act 2011 |
 |  | d | the amount of employer KiwiSaver contributions made under the KiwiSaver Act 2006, part 3, subpart 3 less ESCT |
 |  | e | the amount of employee KiwiSaver contribution deductions under the KiwiSaver Act 2006, part 3, subpart 1 |
+|  | f | the amount of salary or wages, as defined in section 4(1) of the KiwiSaver Act 2006, if required under section 63B of that Act |
 | 6 | The amount of ESCT payable |  |
 | 7 | Particulars of the following for every former employee who receives a benefit under an employee share scheme when the employer has chosen under section RD 7B of the Income Tax Act 2007 to withhold an amount of tax for the benefit: |  |
 |  | a | the name of the employee |
@@ -58,6 +59,8 @@
 | 6 | The tax file number of the employee, if supplied to the employer |
 
 > Schedule 4 table 1 row 4 item g: amended, on 1 April 2019, by section 108 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 4 table 1 row 5 item f: inserted, on 1 April 2020, by section 238 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 ## History
 

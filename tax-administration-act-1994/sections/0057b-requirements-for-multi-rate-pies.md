@@ -1,14 +1,17 @@
-# Section 57B: Return requirements for multi-rate PIEs
+# Section 57B: Requirements for multi-rate PIEs
 
-- **(1)** This section sets out the return requirements for a multi-rate PIE or a proxy for an investor in the PIE.
+- **(1)** This section sets out the responsibilities for a multi-rate PIE or a proxy for an investor in the PIE.
+  Sections 25J and 25K set out how and when investment income information on attributed PIE income must be delivered to the Commissioner.
 
 - **(2)** The responsibilities for each period are—
 
-  - **(a)** to file a return in the prescribed form showing—
+  - **(a)** to file a return in the prescribed form—
 
-    - **(i)** the amount of the tax liability of the entity for the period; and
+    - **(i)** showing the amount of the tax liability of the entity for the period; and
 
-    - **(ii)** further information that the Commissioner considers relevant; and
+    - **(ii)** providing the investment income information required under sections 25J and 25K, as applicable; and
+
+    - **(iii)** providing further information that the Commissioner considers relevant; and
 
   - **(b)** to pay an amount of tax equal to the PIE’s tax liability for the investor for the period.
 
@@ -35,36 +38,17 @@
 
   - **(b)** 15 January after the end of the period, if the period ends in November.
 
-- **(7)** For a tax year, the PIE must file a return in the prescribed form in relation to information prescribed by the Commissioner—
+- **(7)**
 
-  - **(a)** by the 15 May after the end of the tax year if—
-
-    - **(i)** the PIE has a corresponding income year that does not end after the end of the tax year; and
-
-    - **(ii)** the PIE is not a superannuation fund or retirement savings scheme; and
-
-    - **(iii)** the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
-
-  - **(ab)** by the 30 June after the end of the tax year if—
-
-    - **(i)** the PIE has a corresponding income year that does not end after the end of the tax year; and
-
-    - **(ii)** the PIE is a superannuation fund or retirement savings scheme; and
-
-    - **(iii)** the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
-
-  - **(b)** by the end of the second month after that in which the PIE’s corresponding income year ends, if—
-
-    - **(i)** the PIE has a corresponding income year that ends after the end of the tax year; and
-
-    - **(ii)** the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
-
-  - **(c)** by the end of the third month after that in which the PIE loses PIE status, if the cessation occurs in the corresponding income year.
+- **(8)** The Commissioner must prescribe 1 or more electronic forms and means of electronic communication in which or by which a return must be provided under this section.
+  The Commissioner may specify conditions relating to the format, either general or in a particular case.
 
 ## History
 
 - Section 57B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by section 626(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 57(5B): inserted, on 2 November 2012, by section 188 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 57B(7)﻿(a): replaced, on 1 April 2011, by section 149 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 57B(7)﻿(a): amended, on 1 April 2018 (applying for the 2018–19 and later tax years), by section 325(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 57B(7)﻿(ab): inserted, on 1 April 2011, by section 149 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 57B heading: amended, on 1 April 2020, by section 325(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(1): replaced, on 1 April 2020, by section 325(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(2)﻿(a): replaced, on 1 April 2020, by section 325(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(5B): inserted, on 2 November 2012, by section 188 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 57B(7): repealed, on 1 April 2020, by section 325(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(8): inserted, on 1 April 2020, by section 325(6) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

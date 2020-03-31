@@ -193,6 +193,7 @@
 - [Section 21C: Preparing financial statements: Orders in Council](sections/0021c-preparing-financial-statements-orders-in-council.md)
 - [Section 22: Keeping of business and other records](sections/0022-keeping-of-business-and-other-records.md)
 - [Section 22AA: Records to be kept by employers and PAYE intermediaries](sections/0022aa-records-to-be-kept-by-employers-and-paye-intermediaries.md)
+- [Section 22AAB: Records to be kept by payers of passive income](sections/0022aab-records-to-be-kept-by-payers-of-passive-income.md)
 - [Section 22AAC: Keeping of returns where information transmitted electronically](sections/0022aac-keeping-of-returns-where-information-transmitted-electronically.md)
 - [Section 22A: Records required under subpart EW of Income Tax Act 2007](sections/0022a-records-required-under-subpart-ew-of-income-tax-act-2007.md)
 - [Section 22B: Further records required](sections/0022b-further-records-required.md)
@@ -280,18 +281,36 @@
 - [Section 24O: Certain information required from agricultural, horticultural, or viticultural employers](sections/0024o-certain-information-required-from-agricultural-horticultural-or-viticu.md) *(repealed)*
 - [Section 24P: Variation of requirements](sections/0024p-variation-of-requirements.md) *(repealed)*
 
-#### Subpart 3E: RWT rates, certificates, and records
+#### Subpart 3E: Investment income information
 
-> Subpart 3E heading: inserted, on 1 April 2019, by section 284 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+> Subpart 3E heading: replaced, on 1 April 2020, by section 287 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 > Heading: repealed, on 1 April 2019, by section 284 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
+- [Section 25B: Investment income information: outline of provisions](sections/0025b-investment-income-information-outline-of-provisions.md)
+- [Section 25C: Investment income](sections/0025c-investment-income.md)
+- [Section 25D: Investment income information](sections/0025d-investment-income-information.md)
+- [Section 25E: Who must provide investment income information to Commissioner](sections/0025e-who-must-provide-investment-income-information-to-commissioner.md)
+- [Section 25F: Information on interest](sections/0025f-information-on-interest.md)
+- [Section 25G: Information on dividends](sections/0025g-information-on-dividends.md)
+- [Section 25H: Information on royalties paid to non-residents](sections/0025h-information-on-royalties-paid-to-non-residents.md)
+- [Section 25I: Information on Maori authority distributions](sections/0025i-information-on-maori-authority-distributions.md)
+- [Section 25J: Information on attributed PIE income: non-locked-in funds](sections/0025j-information-on-attributed-pie-income-non-locked-in-funds.md)
+- [Section 25K: Information on attributed PIE income: locked-in funds](sections/0025k-information-on-attributed-pie-income-locked-in-funds.md)
+- [Section 25L: Information from public unit trusts](sections/0025l-information-from-public-unit-trusts.md)
+- [Section 25M: Information from emigrating companies](sections/0025m-information-from-emigrating-companies.md)
+- [Section 25MB: Information from custodial institutions](sections/0025mb-information-from-custodial-institutions.md)
+- [Section 25N: Information from payers with no withholding obligation](sections/0025n-information-from-payers-with-no-withholding-obligation.md)
+- [Section 25O: Correction of errors in investment income information](sections/0025o-correction-of-errors-in-investment-income-information.md)
+- [Section 25P: Non-electronic filing of investment income information](sections/0025p-non-electronic-filing-of-investment-income-information.md)
+- [Section 25Q: Setting electronic and non-electronic filing requirements](sections/0025q-setting-electronic-and-non-electronic-filing-requirements.md)
+- [Section 25R: Investment income information: variation of requirements](sections/0025r-investment-income-information-variation-of-requirements.md)
 
 *RWT rates, certificates, and records*
 
-- [Section 25A: Use of unsuitable RWT rates](sections/0025a-use-of-unsuitable-rwt-rates.md)
-- [Section 25: RWT withholding certificates](sections/0025-rwt-withholding-certificates.md)
-- [Section 26: Records to be kept for RWT purposes](sections/0026-records-to-be-kept-for-rwt-purposes.md)
+- [Section 26: Records to be kept for RWT purposes](sections/0026-records-to-be-kept-for-rwt-purposes.md) *(repealed)*
+- [Section 26B: Use of unsuitable RWT rates](sections/0026b-use-of-unsuitable-rwt-rates.md)
+- [Section 26C: RWT withholding certificates](sections/0026c-rwt-withholding-certificates.md)
 - [Section 27: Provision of tax file numbers](sections/0027-provision-of-tax-file-numbers.md)
 - [Section 28: Recipient of resident passive income to provide tax file number when RWT not withheld](sections/0028-recipient-of-resident-passive-income-to-provide-tax-file-number-when-r.md)
 - [Section 28B: Notification of investors’ tax file numbers](sections/0028b-notification-of-investors-tax-file-numbers.md)
@@ -326,14 +345,14 @@
 
 *Resident passive income*
 
-- [Section 32E: Applications for RWT exemption certificates](sections/0032e-applications-for-rwt-exemption-certificates.md)
+- [Section 32E: Applications for RWT-exempt status](sections/0032e-applications-for-rwt-exempt-status.md)
 - [Section 32F: Calculation of annual gross income when threshold met](sections/0032f-calculation-of-annual-gross-income-when-threshold-met.md)
 - [Section 32G: Evidence of annual gross income and consequences of failure to meet threshold](sections/0032g-evidence-of-annual-gross-income-and-consequences-of-failure-to-meet-th.md)
-- [Section 32H: Providing RWT exemption certificate when person meets requirements](sections/0032h-providing-rwt-exemption-certificate-when-person-meets-requirements.md)
-- [Section 32I: Providing RWT exemption certificate to person who does not meet requirements](sections/0032i-providing-rwt-exemption-certificate-to-person-who-does-not-meet-requir.md)
-- [Section 32J: RWT exemption certificates for unincorporated bodies](sections/0032j-rwt-exemption-certificates-for-unincorporated-bodies.md)
+- [Section 32H: RWT-exempt status when persons meet requirements](sections/0032h-rwt-exempt-status-when-persons-meet-requirements.md)
+- [Section 32I: Providing RWT-exempt status to person who does not meet requirements](sections/0032i-providing-rwt-exempt-status-to-person-who-does-not-meet-requirements.md)
+- [Section 32J: RWT-exempt status for unincorporated bodies](sections/0032j-rwt-exempt-status-for-unincorporated-bodies.md)
 - [Section 32K: Failing to meet basis of exemption](sections/0032k-failing-to-meet-basis-of-exemption.md)
-- [Section 32L: Cancellation of RWT exemption certificates](sections/0032l-cancellation-of-rwt-exemption-certificates.md)
+- [Section 32L: Revocation of RWT-exempt status](sections/0032l-revocation-of-rwt-exempt-status.md)
 
 *Non-resident passive income*
 
@@ -372,7 +391,7 @@
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
 - [Section 36: Commissioner may approve furnishing of return information by electronic means](sections/0036-commissioner-may-approve-furnishing-of-return-information-by-electroni.md)
 - [Section 36A: Electronic format of employer monthly schedule and PAYE payment form](sections/0036a-electronic-format-of-employer-monthly-schedule-and-paye-payment-form.md) *(repealed)*
-- [Section 36AB: Electronic return requirements for multi-rate PIEs](sections/0036ab-electronic-return-requirements-for-multi-rate-pies.md)
+- [Section 36AB: Electronic return requirements for multi-rate PIEs](sections/0036ab-electronic-return-requirements-for-multi-rate-pies.md) *(repealed)*
 - [Section 36B: Other formats of employer monthly schedule](sections/0036b-other-formats-of-employer-monthly-schedule.md) *(repealed)*
 - [Section 36BB: Electronic format for details required for tax pooling intermediaries](sections/0036bb-electronic-format-for-details-required-for-tax-pooling-intermediaries.md)
 - [Section 36BC: Electronic format for details required under subpart EK of Income Tax Act 2007](sections/0036bc-electronic-format-for-details-required-under-subpart-ek-of-income-tax.md)
@@ -420,12 +439,12 @@
 - [Section 47B: RSCT statements provided by retirement scheme contributor or retirement savings scheme](sections/0047b-rsct-statements-provided-by-retirement-scheme-contributor-or-retiremen.md)
 - [Section 48: Special arrangements for supply of information by employer or PAYE intermediary to Commissioner](sections/0048-special-arrangements-for-supply-of-information-by-employer-or-paye-int.md) *(repealed)*
 - [Section 48B: Reconciliation statement for retirement scheme contribution withholding tax](sections/0048b-reconciliation-statement-for-retirement-scheme-contribution-withholdin.md)
-- [Section 49: NRWT withholding certificates and annual reconciliations](sections/0049-nrwt-withholding-certificates-and-annual-reconciliations.md)
-- [Section 50: Statement of payment of RWT](sections/0050-statement-of-payment-of-rwt.md)
-- [Section 51: RWT withholding reconciliation statements](sections/0051-rwt-withholding-reconciliation-statements.md)
-- [Section 52: Disclosure of interest payments when no requirement to withhold RWT](sections/0052-disclosure-of-interest-payments-when-no-requirement-to-withhold-rwt.md)
-- [Section 53: Disclosure of certain financial arrangement transactions where interest payable to exempt person, etc](sections/0053-disclosure-of-certain-financial-arrangement-transactions-where-interes.md)
-- [Section 54: Information in relation to recipients of resident passive income](sections/0054-information-in-relation-to-recipients-of-resident-passive-income.md)
+- [Section 49: NRWT withholding certificates and annual reconciliations](sections/0049-nrwt-withholding-certificates-and-annual-reconciliations.md) *(repealed)*
+- [Section 50: Statement of payment of RWT](sections/0050-statement-of-payment-of-rwt.md) *(repealed)*
+- [Section 51: RWT withholding reconciliation statements](sections/0051-rwt-withholding-reconciliation-statements.md) *(repealed)*
+- [Section 52: Disclosure of interest payments when no requirement to withhold RWT](sections/0052-disclosure-of-interest-payments-when-no-requirement-to-withhold-rwt.md) *(repealed)*
+- [Section 53: Disclosure of certain financial arrangement transactions where interest payable to exempt person, etc](sections/0053-disclosure-of-certain-financial-arrangement-transactions-where-interes.md) *(repealed)*
+- [Section 54: Information in relation to recipients of resident passive income](sections/0054-information-in-relation-to-recipients-of-resident-passive-income.md) *(repealed)*
 - [Section 54B: Return of statement for RLWT](sections/0054b-return-of-statement-for-rlwt.md)
 - [Section 54C: Information in relation to payment of RLWT](sections/0054c-information-in-relation-to-payment-of-rlwt.md)
 - [Section 54D: Information in relation to repayment of RLWT](sections/0054d-information-in-relation-to-repayment-of-rlwt.md)
@@ -435,7 +454,7 @@
 - [Section 56: Returns of special accounts](sections/0056-returns-of-special-accounts.md) *(repealed)*
 - [Section 56B: Certain information required in returns](sections/0056b-certain-information-required-in-returns.md)
 - [Section 57: Maori authority to make returns of income](sections/0057-maori-authority-to-make-returns-of-income.md)
-- [Section 57B: Return requirements for multi-rate PIEs](sections/0057b-return-requirements-for-multi-rate-pies.md)
+- [Section 57B: Requirements for multi-rate PIEs](sections/0057b-requirements-for-multi-rate-pies.md)
 - [Section 58: Returns of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0058-returns-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
 - [Section 59: Disclosure of trust particulars](sections/0059-disclosure-of-trust-particulars.md)
 - [Section 59B: Foreign trust with resident foreign trustee: registration and disclosure](sections/0059b-foreign-trust-with-resident-foreign-trustee-registration-and-disclosur.md)
@@ -451,16 +470,16 @@
 - [Section 65: Information to be furnished with return by petroleum mining entity making dispositions of shares or trust interests](sections/0065-information-to-be-furnished-with-return-by-petroleum-mining-entity-mak.md)
 - [Section 65B: Information to be furnished with return by entity apportioning interest expenditure under section FE 6B](sections/0065b-information-to-be-furnished-with-return-by-entity-apportioning-interes.md)
 - [Section 66: Annual and other returns for PCA persons](sections/0066-annual-and-other-returns-for-pca-persons.md) *(repealed)*
-- [Section 67: Company dividend statement when ICA company declares dividend](sections/0067-company-dividend-statement-when-ica-company-declares-dividend.md)
+- [Section 67: Company dividend statement when ICA company declares dividend](sections/0067-company-dividend-statement-when-ica-company-declares-dividend.md) *(repealed)*
 - [Section 68: Statement when FDP credit attached to dividend](sections/0068-statement-when-fdp-credit-attached-to-dividend.md) *(repealed)*
 - [Section 68A: Statement when CTR credit attached to dividend](sections/0068a-statement-when-ctr-credit-attached-to-dividend.md) *(repealed)*
-- [Section 68B: Distribution statement required when Maori authority makes distribution](sections/0068b-distribution-statement-required-when-maori-authority-makes-distributio.md)
+- [Section 68B: Distribution statement required when Maori authority makes distribution](sections/0068b-distribution-statement-required-when-maori-authority-makes-distributio.md) *(repealed)*
 - [Section 68C: Tax credit relating to KiwiSaver and complying superannuation fund members: member credit form](sections/0068c-tax-credit-relating-to-kiwisaver-and-complying-superannuation-fund-mem.md)
 
 *Research and development*
 
-- [Section 68CB: Research and development tax credits: general approval 2019–20 income year pilot](sections/0068cb-research-and-development-tax-credits-general-approval-201920-income-ye.md)
-- [Section 68CC: Research and development tax credits: greater than $2 million approval 2019–20 income year pilot](sections/0068cc-research-and-development-tax-credits-greater-than-2-million-approval-2.md)
+- [Section 68CB: Research and development tax credits: general approval](sections/0068cb-research-and-development-tax-credits-general-approval.md)
+- [Section 68CC: Research and development tax credits: greater than $2 million approval](sections/0068cc-research-and-development-tax-credits-greater-than-2-million-approval.md)
 - [Section 68CD: Research and development tax credits: approved research and development cap](sections/0068cd-research-and-development-tax-credits-approved-research-and-development.md)
 - [Section 68CE: Research and development tax credits: publication of details](sections/0068ce-research-and-development-tax-credits-publication-of-details.md)
 - [Section 68D: Statements in relation to research and development tax credits: single persons](sections/0068d-statements-in-relation-to-research-and-development-tax-credits-single.md) *(repealed)*
@@ -963,17 +982,17 @@
 
 *PAYE intermediaries*
 
-- [Section 124H: PAYE intermediaries and listed PAYE intermediaries](sections/0124h-paye-intermediaries-and-listed-paye-intermediaries.md)
+- [Section 124H: PAYE intermediaries](sections/0124h-paye-intermediaries.md)
 - [Section 124I: Application for approval as PAYE intermediary](sections/0124i-application-for-approval-as-paye-intermediary.md)
 - [Section 124J: Revocation of approval](sections/0124j-revocation-of-approval.md)
 - [Section 124K: Fitness of applicants](sections/0124k-fitness-of-applicants.md)
-- [Section 124L: Application for approval as listed PAYE intermediary](sections/0124l-application-for-approval-as-listed-paye-intermediary.md)
-- [Section 124M: Grounds for revocation of listing](sections/0124m-grounds-for-revocation-of-listing.md)
-- [Section 124N: Procedure for revocation of listing](sections/0124n-procedure-for-revocation-of-listing.md)
+- [Section 124L: Application for approval as listed PAYE intermediary](sections/0124l-application-for-approval-as-listed-paye-intermediary.md) *(repealed)*
+- [Section 124M: Grounds for revocation of listing](sections/0124m-grounds-for-revocation-of-listing.md) *(repealed)*
+- [Section 124N: Procedure for revocation of listing](sections/0124n-procedure-for-revocation-of-listing.md) *(repealed)*
 - [Section 124O: Employers’ arrangements with PAYE intermediaries](sections/0124o-employers-arrangements-with-paye-intermediaries.md)
 - [Section 124P: Privacy requirements](sections/0124p-privacy-requirements.md)
 - [Section 124Q: Amended employment income information](sections/0124q-amended-employment-income-information.md)
-- [Section 124R: Subsidy claim forms](sections/0124r-subsidy-claim-forms.md)
+- [Section 124R: Subsidy claim forms](sections/0124r-subsidy-claim-forms.md) *(repealed)*
 
 *Tax pooling intermediaries*
 
@@ -1007,6 +1026,7 @@
 *Research and development*
 
 - [Section 124ZH: Approved research providers](sections/0124zh-approved-research-providers.md)
+- [Section 124ZI: Certificates for research and development](sections/0124zi-certificates-for-research-and-development.md)
 
 ### Part 8: Objections
 
@@ -1114,6 +1134,7 @@
 - [Section 142: Due date for payment of late filing penalty](sections/0142-due-date-for-payment-of-late-filing-penalty.md)
 - [Section 142A: New due date for payment of tax that is not a penalty](sections/0142a-new-due-date-for-payment-of-tax-that-is-not-a-penalty.md)
 - [Section 142AB: New due date for new and increased assessments](sections/0142ab-new-due-date-for-new-and-increased-assessments.md)
+- [Section 142AC: New due date for payment of terminal tax by certain individuals](sections/0142ac-new-due-date-for-payment-of-terminal-tax-by-certain-individuals.md)
 - [Section 142B: Due date for shortfall penalties](sections/0142b-due-date-for-shortfall-penalties.md)
 - [Section 142C: Due date for payments by officers](sections/0142c-due-date-for-payments-by-officers.md)
 - [Section 142D: Due date for repayment of excess refund or credit of tax](sections/0142d-due-date-for-repayment-of-excess-refund-or-credit-of-tax.md)
@@ -1286,8 +1307,8 @@
 - [Section 184B: Tax type that may be direct credited to bank account](sections/0184b-tax-type-that-may-be-direct-credited-to-bank-account.md)
 - [Section 185: Payment out of Crown Bank Account](sections/0185-payment-out-of-crown-bank-account.md)
 - [Section 185B: Application of particular provisions in this Part to PAYE intermediaries](sections/0185b-application-of-particular-provisions-in-this-part-to-paye-intermediari.md)
-- [Section 185C: Establishment of Listed PAYE Intermediary Bank Account](sections/0185c-establishment-of-listed-paye-intermediary-bank-account.md)
-- [Section 185D: Payments into, and out of, Listed PAYE Intermediary Bank Account](sections/0185d-payments-into-and-out-of-listed-paye-intermediary-bank-account.md)
+- [Section 185C: Establishment of Listed PAYE Intermediary Bank Account](sections/0185c-establishment-of-listed-paye-intermediary-bank-account.md) *(repealed)*
+- [Section 185D: Payments into, and out of, Listed PAYE Intermediary Bank Account](sections/0185d-payments-into-and-out-of-listed-paye-intermediary-bank-account.md) *(repealed)*
 
 ### Part 11B: Foreign account information-sharing agreements
 
@@ -1428,5 +1449,6 @@
 - [Schedule 3: Record-keeping requirements](schedules/0003-record-keeping-requirements.md)
 - [Schedule 4: Reporting of employment income information](schedules/0004-reporting-of-employment-income-information.md)
 - [Schedule 5: Certain tax codes and rates](schedules/0005-certain-tax-codes-and-rates/index.md)
+- [Schedule 6: Reporting of investment income information](schedules/0006-reporting-of-investment-income-information.md)
 - [Schedule 7: Disclosure rules](schedules/0007-disclosure-rules/index.md)
 - [Schedule 8: Reporting of income information by individuals and treatment of certain amounts](schedules/0008-reporting-of-income-information-by-individuals-and-treatment-of-certai/index.md)

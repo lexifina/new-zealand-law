@@ -2,7 +2,7 @@
 
 ### What this subpart does
 
-- **(1)** This subpart provides the administrative settings that underpin an individual’s obligations under sections BB 2, BC 1 to BC 6, and BC 8 of the Income Tax Act 2007 to calculate and satisfy their income tax liability for a tax year.
+- **(1)** This subpart provides the administrative settings that underpin an individual’s obligations under sections BB 2, BC 1 to BC 8 of the Income Tax Act 2007 to calculate and satisfy their income tax liability for a tax year.
   It sets out the requirements for the provision of information about an individual’s income, including—
 
   - **(a)** the obligations of individuals to provide certain income information to the Commissioner:
@@ -52,3 +52,4 @@
 ## History
 
 - Section 22C: inserted, on 1 April 2019, by section 16(1) (and see section 16(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22C(1): amended, on 1 April 2020, by section 196 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

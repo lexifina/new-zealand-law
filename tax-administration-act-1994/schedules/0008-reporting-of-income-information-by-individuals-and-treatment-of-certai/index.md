@@ -35,11 +35,11 @@
 
 ### Part B: Treatment of certain amounts
 
-> Schedule 8 Part B: inserted, on 1 April 2019, by section 111(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+> Schedule 8 Part B: replaced, on 1 April 2020, by section 112 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-- [Clause : Writing off certain amounts of tax payable](9999-writing-off-certain-amounts-of-tax-payable.md)
-- [Clause : Exclusion](9999-exclusion.md)
-- [Clause : Small amounts of tax payable](9999-small-amounts-of-tax-payable.md)
+- [Clause 1: Writing off certain amounts of tax payable](0001-writing-off-certain-amounts-of-tax-payable.md)
+- [Clause 2: Exclusions](0002-exclusions.md)
+- [Clause 3: Small amounts of tax payable](0003-small-amounts-of-tax-payable.md)
 
 ## History
 

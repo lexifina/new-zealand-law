@@ -50,9 +50,15 @@
 
 - **(13)** A refund under subsection (1), to the extent to which it is more than the correct amount of refund, is recoverable as an excess tax credit under section 142D.
 
-- **(14)** Part 7 does not apply to a refund or an excess refund made under this section.
+- **(14)** The Commissioner must publish, from time to time, in a publication chosen by the Commissioner, a list of the names of entities that—
 
-- **(15)** Part 9 applies to applications made under this section.
+  - **(a)** have provided the information required under subsection (16):
+
+  - **(b)** the Commissioner considers appropriate to include on the list (for example, an entity registered under the Charities Act 2005).
+
+- **(15)** Despite subsection (14), the name of an entity must not be published on the list if the Commissioner determines that the entity is not described in section LD 3(2)﻿(a), (ab), (b), (c), or (d) of the Income Tax Act 2007.
+
+- **(16)** An entity may request that their name is included on the list by providing information to the Commissioner in the form prescribed by the Commissioner.
 
 ## History
 
@@ -73,3 +79,6 @@
 - Section 41A(6B): inserted, on 1 April 2019, by section 39(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 41A(10): replaced (with effect on 1 April 2009), on 6 October 2009, by section 623(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(10): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(6) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section 41A(14): replaced, on 1 April 2020, by section 39(6) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 41A(15): replaced, on 1 April 2020, by section 39(6) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 41A(16): inserted, on 1 April 2020, by section 39(6) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

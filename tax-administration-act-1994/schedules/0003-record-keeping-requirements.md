@@ -1,6 +1,6 @@
 # Schedule 3: Record-keeping requirements
 
-*Made under ss 22AA, 25, 26, 49, 51*
+*Made under ss 22AA, 22AAB*
 
 *Table 1—Record-keeping requirements for employers and PAYE intermediaries*
 
@@ -41,3 +41,4 @@
 ## History
 
 - Schedule 3: inserted, on 1 April 2019, by section 372(1)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 3 heading: amended, on 1 April 2020, by section 372(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

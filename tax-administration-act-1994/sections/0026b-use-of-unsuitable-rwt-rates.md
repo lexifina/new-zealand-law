@@ -1,4 +1,4 @@
-# Section 25A: Use of unsuitable RWT rates
+# Section 26B: Use of unsuitable RWT rates
 
 - **(1)** If the Commissioner considers that a more suitable or more accurate RWT rate could have been used in relation to a payment of resident passive income consisting of interest, the Commissioner—
 
@@ -11,4 +11,5 @@
 
 ## History
 
-- Section 25A: replaced, on 1 April 2019, by section 25 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 26B (former section 25A): renumbered, on 1 April 2020, by section 285(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 26B: replaced, on 1 April 2019, by section 25 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

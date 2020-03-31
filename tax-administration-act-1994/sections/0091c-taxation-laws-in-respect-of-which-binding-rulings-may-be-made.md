@@ -65,7 +65,7 @@
 - **(1B)** The Commissioner may make a binding ruling on how the record-keeping requirements of this Act apply.
   The provisions are—
 
-  - **(a)** section 15M:
+  - **(a)**
 
   - **(b)** section 17G:
 
@@ -79,7 +79,7 @@
 
   - **(g)** section 22B:
 
-  - **(h)** section 26:
+  - **(h)**
 
   - **(i)** section 32:
 
@@ -128,4 +128,6 @@
 - Section 91C(1)﻿(f)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 76(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91C(1B): replaced, on 1 April 2019, by section 54(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91C(1B)﻿(a): repealed, on 1 April 2020, by section 54(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91C(1B)﻿(h): repealed, on 1 April 2020, by section 54(5) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(4): inserted, on 19 December 2007 (applying for 2008–09 income year and later income years), by section 230(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

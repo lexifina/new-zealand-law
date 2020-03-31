@@ -60,7 +60,9 @@
 
     - **(i)** each instalment of provisional tax payable by the deceased person for that tax year is paid by the due date under section RC 6 for the instalment; and
 
-    - **(ii)** the terminal tax payable by the deceased person for that tax year is paid by the due date under section RA 13 for the terminal tax
+    - **(ii)** the terminal tax payable by the deceased person for that tax year is paid by the due date under section RA 13 for the terminal tax:
+
+  - **(g)** for unpaid tax, being terminal tax for which a taxpayer has a new due date for payment of the tax because section 142AC applies, means the day after the date fixed by the Commissioner under section 142AB(2) for the payment of the tax
 
   **interest paid to a taxpayer** means interest credited to, or dealt with in the interests of or on behalf of, the taxpayer; and **interest paid** and **paid** have corresponding meanings
 
@@ -129,6 +131,7 @@
 - Section 120C(1) *date interest starts* paragraph (f): replaced (with effect on 21 June 2005), on 18 December 2006, by section 195 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 120C(1) *date interest starts* paragraph (f)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *date interest starts* paragraph (f)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *date interest starts* paragraph (g): inserted, on 1 April 2020, by section 220(2) (and see section 220(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 120C(1) *interest period* paragraph (b)﻿(ii): amended, on 7 October 1998, by section 31(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 120C(1) *interest period* paragraph (b)﻿(iii): repealed, on 21 June 2005 (applying for 2004–05 and later tax years), by section 145(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 120C(1) *tax paid*: replaced, on 6 October 2009, by section 662 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
