@@ -12,7 +12,7 @@ Replace sections 5 to 8 with:
 
   - **(a)** take into account the matters set out in section 7; and
 
-  - **(b)** be satisfied that the organisation has, or will have, the skill and knowledge to be able to carry out the core activities of an industry training organisation under section 11B(1)(a); and
+  - **(b)** be satisfied that the organisation has, or will have, the skill and knowledge to be able to carry out the core activities of an industry training organisation under section 11B(1)﻿(a); and
 
   - **(c)** be satisfied, following consultation with the Qualifications Authority, that the organisation has, or will have, and is likely to maintain—
 
@@ -42,7 +42,7 @@ Replace sections 5 to 8 with:
 
 - **(1)** A body corporate may apply to the Minister for recognition as an industry training organisation.
 
-- **(2)** An application under subsection (1) must be accompanied by the fee (if any) charged by the Qualifications Authority under section 254(2)(d) of the Education Act 1989.
+- **(2)** An application under subsection (1) must be accompanied by the fee (if any) charged by the Qualifications Authority under section 254(2)﻿(d) of the Education Act 1989.
 
 - **(3)** The Minister need not consider an application if the applicant has failed to provide, within 30 days of receiving a request, any information requested in relation to the application by—
 
@@ -52,7 +52,7 @@ Replace sections 5 to 8 with:
 
 ## 7: Matters that Minister must take into account before organisation recognised
 
-The matters that the Minister must take into account under section 5(3)(a) are, without limitation,—
+The matters that the Minister must take into account under section 5(3)﻿(a) are, without limitation,—
 
 - **(a)** whether the organisation provides services to, or will provide services to, a sufficient number of employers in the specified industry; and
 
@@ -80,11 +80,11 @@ The matters that the Minister must take into account under section 5(3)(a) are, 
 
 ## 8: Provisional recognition
 
-- **(1)** The Minister may, by notice in the *Gazette*, grant provisional recognition to an industry training organisation that does not satisfy the matters described in section 5(3)(c).
+- **(1)** The Minister may, by notice in the *Gazette*, grant provisional recognition to an industry training organisation that does not satisfy the matters described in section 5(3)﻿(c).
 
 - **(2)** Before granting provisional recognition, the Minister must be satisfied that—
 
-  - **(a)** the organisation has, or will have, the skill and knowledge to be able to carry out the core activities of an industry training organisation under section 11B(1)(a); and
+  - **(a)** the organisation has, or will have, the skill and knowledge to be able to carry out the core activities of an industry training organisation under section 11B(1)﻿(a); and
 
   - **(b)** if the applicant completes the actions specified in the *Gazette*notice, the applicant will satisfy the Minister that it should be recognised under section 5(1); and
 

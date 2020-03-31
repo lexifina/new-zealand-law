@@ -20,7 +20,7 @@
 
   **apprenticeship training code** means the code of practice (if any) for the time being issued under section 13F
 
-  **condition of recognition** means a condition imposed on an industry training organisation by the Minister under section 5(2) or (5)(b)
+  **condition of recognition** means a condition imposed on an industry training organisation by the Minister under section 5(2) or (5)﻿(b)
 
   **Directory of Assessment Standards** means the Directory of Assessment Standards described in section 248A of the Education Act 1989
 
@@ -28,7 +28,7 @@
 
   **listed skill standard** means a skill standard that is listed on the Directory of Assessment Standards
 
-  **prescribed quality assurance requirements** means the quality assurance requirements prescribed by the Qualifications Authority under section 253(1)(gb) of the Education Act 1989 (which may relate to the matters in section 13B)
+  **prescribed quality assurance requirements** means the quality assurance requirements prescribed by the Qualifications Authority under section 253(1)﻿(gb) of the Education Act 1989 (which may relate to the matters in section 13B)
 
   **qualification** means a qualification listed on the New Zealand Qualifications Framework described in section 248 of the Education Act 1989
 
@@ -39,5 +39,3 @@
   - **(b)** in relation to a body corporate applying for recognition as an industry training organisation, the industry or industries in respect of which the body corporate seeks to be recognised
 
   **training contract** means a contract between an employer and an employee that relates to the employee's receipt of, or provides for the employee to receive, industry training (whether provided by the employer or by some other person)
-
-  .

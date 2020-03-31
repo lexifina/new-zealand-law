@@ -3,5 +3,3 @@
 After section 9, insert:
 
 ### Funding of industry training
-
-.

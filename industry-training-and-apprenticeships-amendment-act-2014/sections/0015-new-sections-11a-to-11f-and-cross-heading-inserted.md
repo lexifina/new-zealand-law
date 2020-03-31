@@ -12,7 +12,7 @@ After section 11, insert:
 
     - **(ii)** assessing trainees and the extent to which they have attained those standards; and
 
-  - **(b)** to perform, in respect of an industry or industries described in the agreement, the apprenticeship training activities described in section 13D(2)(c) to (h) (which, if funded, must be carried out as a package); and
+  - **(b)** to perform, in respect of an industry or industries described in the agreement, the apprenticeship training activities described in section 13D(2)﻿(c) to (h) (which, if funded, must be carried out as a package); and
 
   - **(c)** to receive funding from the Commission for the purposes described in paragraphs (a) and (b).
 
@@ -40,7 +40,7 @@ After section 11, insert:
 
   - **(d)** develop and maintain arrangements for the collective representation of employees in the governance of the organisation.
 
-- **(2)** In carrying out the activity described in subsection (1)(a)(ii), an industry training organisation must have regard to the needs of Māori and other population groups identified in the tertiary education strategy issued under section 159AA of the Education Act 1989.
+- **(2)** In carrying out the activity described in subsection (1)﻿(a)﻿(ii), an industry training organisation must have regard to the needs of Māori and other population groups identified in the tertiary education strategy issued under section 159AA of the Education Act 1989.
 
 ## 11C: Qualifications Authority may issue quality assurance improvement notice
 
@@ -70,7 +70,7 @@ After section 11, insert:
 
   - **(a)** issue a notice in accordance with section 9(3B) (which may lead to cancellation of the organisation's recognition under section 9(3)):
 
-  - **(b)** impose a new condition of recognition, or amend an existing condition, under section 5(5)(b).
+  - **(b)** impose a new condition of recognition, or amend an existing condition, under section 5(5)﻿(b).
 
 - **(4)** A compliance notice may be issued to an industry training organisation whether or not a quality assurance improvement notice has been issued under section 11C.
 
@@ -90,11 +90,11 @@ After section 11, insert:
 
 ## 11F: Annual fee
 
-- **(1)** Every industry training organisation must pay to the Qualifications Authority an annual fee prescribed by or determined under rules made under section 253(1)(ga) of the Education Act 1989.
+- **(1)** Every industry training organisation must pay to the Qualifications Authority an annual fee prescribed by or determined under rules made under section 253(1)﻿(ga) of the Education Act 1989.
 
 - **(2)** The annual fee may recover no more than the reasonable costs, excluding those costs that are recoverable through fees charged under section 254 of the Education Act 1989, incurred by the Qualifications Authority for—
 
-  - **(a)** prescribing quality assurance requirements under section 253(1)(gb) of the Education Act 1989; and
+  - **(a)** prescribing quality assurance requirements under section 253(1)﻿(gb) of the Education Act 1989; and
 
   - **(b)** monitoring compliance, and addressing non-compliance, with those requirements in accordance with its function under section 13A(a); and
 

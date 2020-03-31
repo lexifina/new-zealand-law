@@ -32,7 +32,7 @@ In addition to the functions given to the Qualifications Authority by or under e
 
 ## 13B: Qualifications Authority may prescribe quality assurance requirements
 
-- **(1)** Rules made under section 253(1)(gb) of the Education Act 1989 to prescribe quality assurance requirements for industry training organisations may include, without limitation other than subsection (2), requirements relating to—
+- **(1)** Rules made under section 253(1)﻿(gb) of the Education Act 1989 to prescribe quality assurance requirements for industry training organisations may include, without limitation other than subsection (2), requirements relating to—
 
   - **(a)** the quality of the management, operation, and governance of industry training organisations; and
 
@@ -46,4 +46,4 @@ In addition to the functions given to the Qualifications Authority by or under e
 
     - **(ii)** Qualifications Authority consent, under section 252 of the Education Act 1989, to assess their students against listed skill standards.
 
-- **(2)** Rules made under section 253(1)(gb) of the Education Act 1989 may not prescribe quality assurance requirements relating to the governance of industry training organisations unless the quality of governance affects a matter described in subsection (1)(b), (c), or (d).
+- **(2)** Rules made under section 253(1)﻿(gb) of the Education Act 1989 may not prescribe quality assurance requirements relating to the governance of industry training organisations unless the quality of governance affects a matter described in subsection (1)﻿(b), (c), or (d).
