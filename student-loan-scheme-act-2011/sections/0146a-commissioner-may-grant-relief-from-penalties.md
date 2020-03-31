@@ -16,7 +16,7 @@
 
     - **(i)** a late notification penalty:
 
-    - **(ii)** an underestimation penalty:
+    - **(ii)**
 
     - **(iii)** a student loan shortfall penalty; but
 
@@ -26,3 +26,4 @@
 
 - Section 146A: inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 62 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 146A(3)﻿(a)﻿(i): replaced, on 14 May 2016, by section 19 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 146A(3)﻿(a)﻿(ii): repealed, on 1 April 2020, by section 69 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

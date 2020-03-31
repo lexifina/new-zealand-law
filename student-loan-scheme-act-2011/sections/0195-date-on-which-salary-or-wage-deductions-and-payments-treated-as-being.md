@@ -4,17 +4,13 @@
 
 - **(2)** A payment is made to the Commissioner on the date it is received by the Commissioner.
 
-- **(3)** For the purposes of calculating late payment interest, determining whether an annual administration fee is payable, and determining whether a borrower's consolidated loan balance is less than $20 for the purposes of section 197,—
+- **(3)** For the purposes of calculating loan interest and late payment interest, determining whether an annual administration fee is payable, and determining whether a borrower’s consolidated loan balance is not more than $20 for the purposes of section 197,—
 
-  - **(a)** a salary or wage deduction is credited on the 15th day of the month in which the deduction is made; and
-
-  - **(b)** all other payments are credited on the date on which they are received by the Commissioner.
-
-- **(3A)** For the purpose of calculating loan interest,—
-
-  - **(a)** a salary or wage deduction is credited on the 16th day of the month in which the deduction is made; and
+  - **(a)** a salary or wage deduction is credited on the day after the date on which the deduction is made; and
 
   - **(b)** all other payments are credited on the day after the date on which they are received by the Commissioner.
+
+- **(3A)**
 
 - **(4)** Other than for the purposes set out in subsection (3),—
 
@@ -26,6 +22,6 @@
 
 ## History
 
-- Section 195(3): amended (with effect on 1 April 2012), on 12 April 2012, by section 49(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 195(3A): inserted (with effect on 1 April 2012), on 12 April 2012, by section 49(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 195(3): replaced, on 1 April 2020, by section 76 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 195(3A): repealed, on 1 April 2020, by section 76 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 195(4)﻿(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

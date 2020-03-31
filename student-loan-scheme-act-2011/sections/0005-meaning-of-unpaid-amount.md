@@ -16,9 +16,9 @@
 
   - **(g)** a late notification penalty:
 
-  - **(h)** a student loan shortfall penalty:
+  - **(h)** a student loan shortfall penalty.
 
-  - **(i)** an underestimation penalty.
+  - **(i)**
 
 - **(2)** In this section,—
 
@@ -59,7 +59,7 @@
 - Section 5(1)﻿(f): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(1)﻿(g): replaced, on 14 May 2016, by section 5 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(1)﻿(h): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(1)﻿(i): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)﻿(i): repealed, on 1 April 2020, by section 53 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 5(2) *due date* paragraph (b)﻿(ii): replaced, on 30 March 2013, by section 7(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) *interim payment default* paragraph (a)﻿(i): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) *interim payment default* paragraph (a)﻿(ii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

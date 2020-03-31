@@ -9,6 +9,7 @@
 - [Clause 3: Non-resident's foreign-sourced income](0003-non-resident-s-foreign-sourced-income.md)
 - [Clause 4: Borrowers who carry on business and investment activities](0004-borrowers-who-carry-on-business-and-investment-activities.md)
 - [Clause 5: Exempt income included](0005-exempt-income-included.md)
+- [Clause 5A: Excluded income](0005a-excluded-income.md)
 - [Clause 6: Income from portfolio investment entities](0006-income-from-portfolio-investment-entities.md)
 - [Clause 7: Deposits in main income equalisation accounts](0007-deposits-in-main-income-equalisation-accounts.md)
 - [Clause 7A: Refunds from main income equalisation accounts](0007a-refunds-from-main-income-equalisation-accounts.md)

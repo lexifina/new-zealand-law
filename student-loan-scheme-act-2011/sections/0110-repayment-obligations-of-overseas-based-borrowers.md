@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to an overseas-based borrower who—
 
-  - **(a)** is not or is no longer entitled to a repayment holiday under section 107B or 108A(2); and
+  - **(a)** is not or is no longer entitled to a temporary repayment suspension under section 107B or 108A(2); and
 
   - **(b)** has not had his or her overseas-based repayment obligation reassessed under section 115A.
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section 110: replaced, on 1 April 2014, by section 6 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+- Section 110(1)﻿(a): amended, on 1 April 2020, by section 65 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

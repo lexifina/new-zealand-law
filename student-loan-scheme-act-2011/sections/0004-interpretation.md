@@ -100,7 +100,7 @@
 
     - **(iv)** student loan shortfall penalties; and
 
-    - **(iva)** an underestimation penalty; and
+    - **(iva)**
 
     - **(v)** annual administration fees charged under section 63L of the Student Loan Scheme Act 1992 or section 189 of this Act; and
 
@@ -258,8 +258,6 @@
 
   **terminal payment** means the amount that a borrower is obliged to pay in relation to an end-of-year repayment obligation in accordance with section 80 and section 81 or 85
 
-  **underestimation penalty** means a penalty that a borrower is liable to pay under section 161A
-
   **unpaid amount** has the meaning given to it in section 5.
 
 - **(2)** A reference to a borrower estimating his or her end-of-year repayment obligation is a reference to a borrower making a fair and reasonable estimate of his or her end-of-year repayment obligation in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 86 and Schedule 4 of this Act.
@@ -283,7 +281,7 @@
 - Section 4(1) *late notification penalty*: inserted, on 14 May 2016, by section 4(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *lender*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 4(1) *list*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 4(1) *loan balance* paragraph (a)﻿(iva): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *loan balance* paragraph (a)﻿(iva): repealed, on 1 April 2020, by section 52(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) *main income equalisation account*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *main income equalisation deposit*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *main income equalisation refund*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -303,5 +301,5 @@
 - Section 4(1) *special deduction rate* paragraph (b): repealed (with effect on 1 April 2012), on 12 April 2012, by section 5(6) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *statement of adjusted net income* and *provides a statement of adjusted net income*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *terminal payment*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(7) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 4(1) *underestimation penalty*: inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *underestimation penalty*: repealed, on 1 April 2020, by section 52(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(2): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(8) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

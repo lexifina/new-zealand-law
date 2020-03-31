@@ -6,7 +6,7 @@
 
   - **(b)** the Commissioner has reasonable grounds for believing that the borrower has died.
 
-- **(2)** The Commissioner may reduce a borrower's consolidated loan balance to zero if that balance is less than $20.
+- **(2)** The Commissioner may reduce a borrower's consolidated loan balance to zero if that balance is not more than $20.
 
 - **(3)** Subsection (1)﻿(a) has effect from the day on which the borrower died.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 197: replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by section 68 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 197(2): amended, on 1 April 2020, by section 77 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

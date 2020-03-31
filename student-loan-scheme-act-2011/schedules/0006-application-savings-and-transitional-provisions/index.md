@@ -13,7 +13,7 @@
 *Savings provisions*
 
 - [Clause 1: Schedule applies despite repeal of Student Loan Scheme Act 1992 and anything to contrary](0001-schedule-applies-despite-repeal-of-student-loan-scheme-act-1992-and-an.md)
-- [Clause 2: Student Loan Scheme Act 1992 applies to tax years prior to 1 April 2012](0002-student-loan-scheme-act-1992-applies-to-tax-years-prior-to-1-april-201.md)
+- [Clause 2: Student Loan Scheme Act 1992 applies to tax years prior to 1 April 2012 in limited circumstances](0002-student-loan-scheme-act-1992-applies-to-tax-years-prior-to-1-april-201.md)
 - [Clause 2A: Commissioner must not collect amount assessed as repayment obligation of certain borrowers for 2011–2012 tax year](0002a-commissioner-must-not-collect-amount-assessed-as-repayment-obligation.md)
 
 *Transitional provisions*
@@ -51,6 +51,30 @@
 
 - [Clause 19: Application of specified amendments](0019-application-of-specified-amendments.md)
 - [Clause 20: Existing charities to be listed as charities on commencement](0020-existing-charities-to-be-listed-as-charities-on-commencement.md)
+
+### Part 5: Transitional provisions relating to Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020
+
+> Schedule 6 Part 5: inserted, on 1 April 2020, by section 80(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+> Heading: inserted, on 1 April 2020, by section 80(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+> Heading: inserted, on 1 April 2020, by section 80(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+
+*Provisions relating to tax year ending on 31 March 2013 and all earlier tax years*
+
+- [Clause 21: Outline of clauses 22 to 27](0021-outline-of-clauses-22-to-27.md)
+- [Clause 22: Interpretation for clauses 23 to 27](0022-interpretation-for-clauses-23-to-27.md)
+- [Clause 23: General rules for closed-off tax years](0023-general-rules-for-closed-off-tax-years.md)
+- [Clause 24: Residency errors: when repayment obligations should have been overseas-based repayment obligations](0024-residency-errors-when-repayment-obligations-should-have-been-overseas.md)
+- [Clause 25: Residency errors: when repayment obligations should have been New Zealand-based repayment obligations](0025-residency-errors-when-repayment-obligations-should-have-been-new-zeala.md)
+- [Clause 26: Evasion or similar offences](0026-evasion-or-similar-offences.md)
+- [Clause 27: Persons adversely affected](0027-persons-adversely-affected.md)
+
+*Other application, savings, and transitional provisions*
+
+- [Clause 28: Loans resulting from identity theft, etc](0028-loans-resulting-from-identity-theft-etc.md)
+- [Clause 29: New Zealand-based borrowers and interest in respect of periods on or before 1 April 2020](0029-new-zealand-based-borrowers-and-interest-in-respect-of-periods-on-or-b.md)
 
 ## History
 

@@ -122,6 +122,7 @@
 
 - [Section 61: Information to show salary or wage deductions made](sections/0061-information-to-show-salary-or-wage-deductions-made.md)
 - [Section 62: Commissioner must determine question about amount of salary or wage deductions](sections/0062-commissioner-must-determine-question-about-amount-of-salary-or-wage-de.md)
+- [Section 62A: Commissioner may notify employers when loan balance close to zero](sections/0062a-commissioner-may-notify-employers-when-loan-balance-close-to-zero.md)
 
 *Standard deductions resulting in significant under-deductions or over-deductions*
 
@@ -213,16 +214,18 @@
 
 > Heading: replaced (with effect on 1 April 2012), on 12 April 2012, by section 30 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
+> Heading: amended, on 1 April 2020, by section 61(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
 - [Section 105: Application of this subpart](sections/0105-application-of-this-subpart.md)
-- [Section 106: Meaning of repayment holiday](sections/0106-meaning-of-repayment-holiday.md)
+- [Section 106: Meaning of temporary repayment suspension](sections/0106-meaning-of-temporary-repayment-suspension.md)
 
-*Repayment holiday from overseas-based repayment obligations*
+*Temporary repayment suspension of overseas-based repayment obligations*
 
-- [Section 107: Borrowers who intend to be overseas-based may apply for repayment holidays](sections/0107-borrowers-who-intend-to-be-overseas-based-may-apply-for-repayment-holi.md)
+- [Section 107: Borrowers who intend to be overseas-based may apply for temporary repayment suspensions](sections/0107-borrowers-who-intend-to-be-overseas-based-may-apply-for-temporary-repa.md)
 - [Section 107A: Contact person to be nominated](sections/0107a-contact-person-to-be-nominated.md)
-- [Section 107B: Grant of repayment holiday](sections/0107b-grant-of-repayment-holiday.md)
-- [Section 108: Duration of repayment holiday](sections/0108-duration-of-repayment-holiday.md)
-- [Section 108A: Borrowers who have had, or are having, repayment holidays under Student Loan Scheme Act 1992](sections/0108a-borrowers-who-have-had-or-are-having-repayment-holidays-under-student.md)
+- [Section 107B: Grant of temporary repayment suspension](sections/0107b-grant-of-temporary-repayment-suspension.md)
+- [Section 108: Duration of temporary repayment suspension](sections/0108-duration-of-temporary-repayment-suspension.md)
+- [Section 108A: Borrowers who have had, or are having, temporary repayment suspensions under Student Loan Scheme Act 1992](sections/0108a-borrowers-who-have-had-or-are-having-temporary-repayment-suspensions-u.md)
 
 *Assessment of overseas-based repayment obligation*
 
@@ -275,14 +278,16 @@
 
 #### Subpart 1: Interest
 
+> Heading: replaced, on 1 April 2020, by section 119 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
 - [Section 133: No interest applied to student loans except as specified in this Part](sections/0133-no-interest-applied-to-student-loans-except-as-specified-in-this-part.md)
 
-*Loan interest charged for all borrowers*
+*Loan interest charged for all overseas-based borrowers*
 
-- [Section 134: Loan interest charged for all borrowers](sections/0134-loan-interest-charged-for-all-borrowers.md)
+- [Section 134: Loan interest charged for all overseas-based borrowers](sections/0134-loan-interest-charged-for-all-overseas-based-borrowers.md)
 - [Section 135: Loan interest calculated daily and charged and compounded annually](sections/0135-loan-interest-calculated-daily-and-charged-and-compounded-annually.md)
 - [Section 136: Notification that loan interest has compounded](sections/0136-notification-that-loan-interest-has-compounded.md)
-- [Section 137: Full interest write-off for New Zealand-based borrowers](sections/0137-full-interest-write-off-for-new-zealand-based-borrowers.md)
+- [Section 137: Full interest write-off for New Zealand-based borrowers](sections/0137-full-interest-write-off-for-new-zealand-based-borrowers.md) *(repealed)*
 - [Section 138: Loan interest written off for quick repayment of consolidated loan balance](sections/0138-loan-interest-written-off-for-quick-repayment-of-consolidated-loan-bal.md)
 
 *Late payment interest*
@@ -331,7 +336,7 @@
 
 #### Subpart 3: Penalties and offences
 
-> Heading: inserted, on 1 April 2013, by section 65 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+> Heading: repealed, on 1 April 2020, by section 70 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 
 *Late filing penalties*
@@ -349,7 +354,7 @@
 
 *Underestimation penalty*
 
-- [Section 161A: Underestimation penalty where interim payments underestimated as at last interim payment date](sections/0161a-underestimation-penalty-where-interim-payments-underestimated-as-at-la.md)
+- [Section 161A: Underestimation penalty where interim payments underestimated as at last interim payment date](sections/0161a-underestimation-penalty-where-interim-payments-underestimated-as-at-la.md) *(repealed)*
 
 *Offences*
 
@@ -392,7 +397,7 @@
 - [Section 180: Challenge to decision regarding significant over-deduction](sections/0180-challenge-to-decision-regarding-significant-over-deduction.md)
 - [Section 181: Challenge to prohibition on applications or declarations](sections/0181-challenge-to-prohibition-on-applications-or-declarations.md)
 - [Section 182: Challenge to assessments](sections/0182-challenge-to-assessments.md)
-- [Section 182A: Challenge to decision concerning repayment holiday](sections/0182a-challenge-to-decision-concerning-repayment-holiday.md)
+- [Section 182A: Challenge to decision concerning temporary repayment suspension](sections/0182a-challenge-to-decision-concerning-temporary-repayment-suspension.md)
 - [Section 183: Challenge to interest charged](sections/0183-challenge-to-interest-charged.md)
 - [Section 184: Challenge to decision concerning relief](sections/0184-challenge-to-decision-concerning-relief.md)
 - [Section 185: Challenge to late notification penalty](sections/0185-challenge-to-late-notification-penalty.md)
@@ -413,7 +418,7 @@
 - [Section 193A: Contact person may be requested to assist](sections/0193a-contact-person-may-be-requested-to-assist.md)
 - [Section 193B: Changes relating to identity and details of contact person](sections/0193b-changes-relating-to-identity-and-details-of-contact-person.md)
 - [Section 193C: Changes relating to contact details of borrower](sections/0193c-changes-relating-to-contact-details-of-borrower.md)
-- [Section 194: Order in which salary or wage deductions and payments offset against borrower's consolidated loan balance](sections/0194-order-in-which-salary-or-wage-deductions-and-payments-offset-against-b.md)
+- [Section 194: Order in which certain deductions and payments offset against borrower's consolidated loan balance](sections/0194-order-in-which-certain-deductions-and-payments-offset-against-borrower.md)
 - [Section 195: Date on which salary or wage deductions and payments treated as being made and credited](sections/0195-date-on-which-salary-or-wage-deductions-and-payments-treated-as-being.md)
 - [Section 196: Cancellation of interest if consolidated loan balance repaid early](sections/0196-cancellation-of-interest-if-consolidated-loan-balance-repaid-early.md)
 - [Section 197: Write-off of consolidated loan balance](sections/0197-write-off-of-consolidated-loan-balance.md)
