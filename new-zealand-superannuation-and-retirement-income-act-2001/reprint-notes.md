@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): clauses 5, 6(2)
+
 New Zealand Superannuation and Retirement Income Amendment Act 2019
 
 Statutes Amendment Act 2019 (2019 No 56):
@@ -26,8 +28,6 @@ Part 27
 
 Accident Compensation Amendment Act 2019 (2019 No 10):
 Part 2 subpart 1
-
-Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): clauses 4, 5(2)
 
 Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45):
 Part 1
