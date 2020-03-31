@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
+
 Statutes Amendment Act 2019 (2019 No 56):
 Part 34
 
@@ -32,8 +34,6 @@ Land Transfer Act 2017 (2017 No 30): section 250
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
-
-Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): section 23
 
 Auctioneers Act 2013 (2013 No 148): section 28(3)
 
