@@ -2,9 +2,9 @@
 
 - **(1)**
 
-- **(2)** A registered establishment may apply to the Minister for consent to describe itself using the term university, college of education, polytechnic, or institute of technology.
+- **(2)** A registered establishment may apply to the Minister for consent to describe itself using the term university or college of education.
 
-- **(2A)** A wananga may apply to the Minister for consent to describe itself using the term university, college of education, polytechnic, or institute of technology.
+- **(2A)** A wananga may apply to the Minister for consent to describe itself using the term university or college of education.
 
 - **(3)** Before deciding whether to grant consent under subsection (2) or (2A), the Minister must—
 
@@ -18,7 +18,7 @@
 
   - **(e)** in the case of a wananga, consult with such persons or bodies who are knowledgeable in āhuatanga Māori (Māori tradition) and tikanga Māori (Māori custom) within a kaupapa Māori pedagogy as the Minister considers appropriate.
 
-- **(4)** In deciding whether to grant consent under subsection (2) or (2A) to the use of the term “institute of technology”, the relevant characteristics that the Minister must take into account are the characteristics of a polytechnic.
+- **(4)**
 
 - **(5)** The Minister may grant consent under subsection (2) or (2A) subject to conditions that the Minister considers reasonably necessary to—
 
@@ -42,12 +42,14 @@
 - Section 253C heading: replaced, on 30 March 2018, by section 34(1) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 253C(1): repealed, on 30 March 2018, by section 34(2) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 253C(2): replaced, on 30 March 2018, by section 34(3) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(2): amended, on 1 April 2020, by section 63(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 253C(2A): inserted, on 30 March 2018, by section 34(3) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(2A): amended, on 1 April 2020, by section 63(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 253C(3): amended, on 30 March 2018, by section 34(4) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 253C(3)﻿(b): amended, on 30 March 2018, by section 34(5) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 253C(3)﻿(d): amended, on 30 March 2018, by section 34(6) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 253C(3)﻿(e): inserted, on 30 March 2018, by section 34(7) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
-- Section 253C(4): amended, on 30 March 2018, by section 34(4) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(4): repealed, on 1 April 2020, by section 63(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 253C(5): replaced, on 30 March 2018, by section 34(8) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 253C(5A): inserted, on 30 March 2018, by section 34(8) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 253C(6): amended, on 30 March 2018, by section 34(9) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).

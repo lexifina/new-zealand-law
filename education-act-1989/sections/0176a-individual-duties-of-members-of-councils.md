@@ -42,6 +42,9 @@
 
 - **(4)** Subparagraphs (i) to (iii) of paragraph (b) of subsection (1) do not limit the generality of that paragraph.
 
+- **(5)** This section does not apply to a member of NZIST’s council.
+
 ## History
 
 - Section 176A: inserted, on 13 February 2015, by section 10 of the Education Amendment Act 2015 (2015 No 1).
+- Section 176A(5): inserted, on 1 April 2020, by section 36 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

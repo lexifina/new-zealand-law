@@ -20,10 +20,11 @@
 
   - **(a)** does not apply to any secondary school qualification or class of secondary school qualification that the Authority exempts, by notice in the *Gazette*, from the application of this section:
 
-  - **(b)** does not apply to any workplace training components of any programmes:
+  - **(b)**
 
   - **(c)** is subject to section 253A.
 
 ## History
 
 - Section 250: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 250(6)﻿(b): repealed, on 1 April 2020, by section 59 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

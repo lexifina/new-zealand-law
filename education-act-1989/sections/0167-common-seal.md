@@ -12,6 +12,9 @@
 
 - **(3)** The common seal of an institution must be judicially noticed in all courts and for all purposes.
 
+- **(4)** This section does not apply to NZIST or its subsidiaries.
+
 ## History
 
 - Section 167: replaced, on 30 March 2018, by section 22 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 167(4): inserted, on 1 April 2020, by section 22 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

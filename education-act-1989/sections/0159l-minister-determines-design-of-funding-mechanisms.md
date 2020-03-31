@@ -22,10 +22,15 @@
 
   - **(c)** provide for different versions of, or modifications to, a funding mechanism when applying it to different groups of organisations or types of organisation; and
 
-  - **(d)** specify conditions that the Commission must attach to funding that is provided under any funding mechanism including, without limitation, conditions setting limits on the fees that an organisation may charge domestic students; and
+  - **(d)** specify the conditions that the Commission must attach to funding that is provided under funding mechanisms, including (without limitation) conditions setting limits on fees that—
+
+    - **(i)** organisations may charge domestic students:
+
+    - **(ii)** organisations may charge employers for supporting their employees’ work-based training; and
 
   - **(e)** provide for funding that targets particular groups of students.
 
 ## History
 
 - Section 159L: replaced, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159L(3)﻿(d): replaced, on 1 April 2020, by section 13 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

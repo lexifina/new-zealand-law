@@ -14,6 +14,8 @@
 
 - **(5)** In this section, **Commission** means the Tertiary Education Commission established under section 159C.
 
+- **(6)** This section does not apply to NZIST’s council (for which section 222Q provides).
+
 ## History
 
 - Section 195B: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
@@ -22,3 +24,4 @@
 - Section 195B(3): amended, on 1 January 2008, by section 25(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 195B(4): amended, on 1 January 2008, by section 25(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 195B(5): replaced, on 1 January 2008, by section 25(5) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 195B(6): inserted, on 1 April 2020, by section 47 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

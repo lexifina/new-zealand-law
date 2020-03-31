@@ -14,7 +14,7 @@
 
   - **(b)** all other persons and organisations that the Minister considers ought to be consulted.
 
-- **(4)** However, the Minister is not required to consult under subsection (3) in relation to a variation of the conditions under section 159L(3)﻿(d) that set limits on the fees that organisations may charge domestic students.
+- **(4)** However, the Minister is not required to consult under subsection (3) in relation to a variation of the conditions under section 159L(3)﻿(d) that set limits on the fees that organisations may charge domestic students and that organisations may charge employers.
 
 - **(5)** If the Minister varies a determination, an organisation affected by the variation must—
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 159OA: inserted, on 30 March 2018, by section 12 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159OA(4): amended, on 1 April 2020, by section 15 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

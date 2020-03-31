@@ -18,8 +18,9 @@
 
     - **(ii)** whose order of discharge has been suspended for a term not yet expired or is subject to conditions not yet fulfilled.
 
-- **(2)** Subsection (1) does not apply to the membership of the council of a designated polytechnic (for which section 222AA provides).
+- **(2)** Subsection (1) does not apply to the membership of NZIST’s council (for which section 222G(2) provides).
 
 ## History
 
 - Section 171A: inserted, on 13 February 2015, by section 7 of the Education Amendment Act 2015 (2015 No 1).
+- Section 171A(2): replaced, on 1 April 2020, by section 28 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

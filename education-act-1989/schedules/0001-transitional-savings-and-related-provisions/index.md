@@ -91,6 +91,92 @@
 - [Clause 26: Transitional provision relating to code for domestic tertiary students](0026-transitional-provision-relating-to-code-for-domestic-tertiary-students.md)
 - [Clause 27: Transitional provision relating to code in respect of international students](0027-transitional-provision-relating-to-code-in-respect-of-international-st.md)
 
+### Part 10: Provisions relating to Education (Vocational Education and Training Reform) Amendment Act 2020
+
+> Schedule 1 Part 10: inserted, on 1 April 2020, by section 71(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+- [Clause 28: Interpretation](0028-interpretation.md)
+
+#### Subpart 1: Transitional provisions relating to polytechnics
+
+> Schedule 1 subpart 1: inserted, on 1 April 2020, by section 71(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 71(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 71(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 71(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+
+*Conversion of polytechnics to corresponding NZIST subsidiaries*
+
+- [Clause 29: Polytechnics converted to corresponding NZIST subsidiaries](0029-polytechnics-converted-to-corresponding-nzist-subsidiaries.md)
+
+*Duration of corresponding NZIST subsidiaries*
+
+- [Clause 30: Duration of corresponding NZIST subsidiaries](0030-duration-of-corresponding-nzist-subsidiaries.md)
+- [Clause 31: NZIST’s council may dissolve corresponding NZIST subsidiary](0031-nzists-council-may-dissolve-corresponding-nzist-subsidiary.md)
+
+*Consequences of conversion of polytechnics to corresponding NZIST subsidiaries*
+
+- [Clause 32: Directors of corresponding NZIST subsidiary](0032-directors-of-corresponding-nzist-subsidiary.md)
+- [Clause 33: Application of this Act to corresponding NZIST subsidiary](0033-application-of-this-act-to-corresponding-nzist-subsidiary.md)
+- [Clause 34: Corresponding NZIST subsidiary is organisation, provider, and institution for purposes of this Act](0034-corresponding-nzist-subsidiary-is-organisation-provider-and-institutio.md)
+- [Clause 35: Members of existing polytechnic council cease to hold office](0035-members-of-existing-polytechnic-council-cease-to-hold-office.md)
+- [Clause 36: Rights, assets, and liabilities of existing polytechnics](0036-rights-assets-and-liabilities-of-existing-polytechnics.md)
+- [Clause 37: Same person for purposes of Inland Revenue Acts](0037-same-person-for-purposes-of-inland-revenue-acts.md)
+- [Clause 38: Employees of existing polytechnics](0038-employees-of-existing-polytechnics.md)
+- [Clause 39: Government Superannuation Fund](0039-government-superannuation-fund.md)
+- [Clause 40: Students of existing polytechnics](0040-students-of-existing-polytechnics.md)
+- [Clause 41: Visas granted under Immigration Act 2009](0041-visas-granted-under-immigration-act-2009.md)
+- [Clause 42: Existing Qualifications Authority approvals, accreditations, and consents](0042-existing-qualifications-authority-approvals-accreditations-and-consent.md)
+- [Clause 43: Existing funding paid by Commission under funding mechanism](0043-existing-funding-paid-by-commission-under-funding-mechanism.md)
+- [Clause 44: Other references to existing polytechnics](0044-other-references-to-existing-polytechnics.md)
+- [Clause 45: Existing proceedings and other matters](0045-existing-proceedings-and-other-matters.md)
+- [Clause 46: Final report of existing polytechnics](0046-final-report-of-existing-polytechnics.md)
+
+#### Subpart 2: Transitional provisions relating to NZIST
+
+> Schedule 1 subpart 2: inserted, on 1 April 2020, by section 71(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+- [Clause 47: Validation of pre-commencement actions and processes regarding Ministerial appointments to NZIST’s council](0047-validation-of-pre-commencement-actions-and-processes-regarding-ministe.md)
+- [Clause 48: Interim chief executive of NZIST](0048-interim-chief-executive-of-nzist.md)
+- [Clause 49: Membership of NZIST’s council reduced until all appointments made](0049-membership-of-nzists-council-reduced-until-all-appointments-made.md)
+- [Clause 50: Restriction on NZIST forming new subsidiaries](0050-restriction-on-nzist-forming-new-subsidiaries.md)
+- [Clause 51: NZIST subsidiary is organisation, provider, and institution](0051-nzist-subsidiary-is-organisation-provider-and-institution.md)
+
+#### Subpart 3: Transitional arrangements for work-based training
+
+> Schedule 1 subpart 3: inserted, on 1 April 2020, by section 71(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+- [Clause 52: Interpretation](0052-interpretation.md)
+- [Clause 53: Application of clauses 54 to 67](0053-application-of-clauses-54-to-67.md)
+- [Clause 54: Recognition of transitional ITOs](0054-recognition-of-transitional-itos.md)
+- [Clause 55: Effect of recognition](0055-effect-of-recognition.md)
+- [Clause 56: Minister may impose conditions on recognition of transitional ITO](0056-minister-may-impose-conditions-on-recognition-of-transitional-ito.md)
+- [Clause 57: Minister may change specified industries or activities of transitional ITO](0057-minister-may-change-specified-industries-or-activities-of-transitional.md)
+- [Clause 58: Application of provisions of 1992 Act to transitional ITO](0058-application-of-provisions-of-1992-act-to-transitional-ito.md)
+- [Clause 59: Existing approvals and consents granted to former ITO](0059-existing-approvals-and-consents-granted-to-former-ito.md)
+- [Clause 60: Transitional ITO is organisation](0060-transitional-ito-is-organisation.md)
+- [Clause 61: Transitional ITO is approved standard-setting body](0061-transitional-ito-is-approved-standard-setting-body.md)
+- [Clause 62: Transitional ITOs must develop transition plan](0062-transitional-itos-must-develop-transition-plan.md)
+- [Clause 63: Commission must issue guidance on transition plans](0063-commission-must-issue-guidance-on-transition-plans.md)
+- [Clause 64: Minister may direct funding to provider for work-based training](0064-minister-may-direct-funding-to-provider-for-work-based-training.md)
+- [Clause 65: Cancellation of recognition of transitional ITO](0065-cancellation-of-recognition-of-transitional-ito.md)
+- [Clause 66: Recognition lapses at end of transition period](0066-recognition-lapses-at-end-of-transition-period.md)
+- [Clause 67: Allocation of assets of transitional ITO](0067-allocation-of-assets-of-transitional-ito.md)
+
+#### Subpart 4: Other matters
+
+> Schedule 1 subpart 4: inserted, on 1 April 2020, by section 71(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+- [Clause 68: Employment of transitional ITO employees by NZIST, NZIST subsidiary, wananga, workforce development council, or other transitional ITO](0068-employment-of-transitional-ito-employees-by-nzist-nzist-subsidiary-wan.md)
+- [Clause 69: Employment of Qualifications Authority employees by workforce development council](0069-employment-of-qualifications-authority-employees-by-workforce-developm.md)
+- [Clause 70: Provider must not charge fee for compulsory student services during specified period](0070-provider-must-not-charge-fee-for-compulsory-student-services-during-sp.md)
+- [Clause 71: Existing training contracts](0071-existing-training-contracts.md)
+- [Clause 72: References to industry training organisation to be treated as references to transitional ITO](0072-references-to-industry-training-organisation-to-be-treated-as-referenc.md)
+- [Clause 73: Transitional regulations](0073-transitional-regulations.md)
+
 ## History
 
 - Schedule 1: replaced, on 19 May 2017, by section 156(1) of the Education (Update) Amendment Act 2017 (2017 No 20).

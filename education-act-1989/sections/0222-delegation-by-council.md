@@ -40,6 +40,9 @@
 
   - **(b)** all its powers are powers of the council, conferred on the committee by the council by delegation.
 
+- **(12)** This section does not apply to NZIST’s council.
+
 ## History
 
 - Section 222: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 222(12): inserted, on 1 April 2020, by section 52 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

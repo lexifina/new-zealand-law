@@ -36,9 +36,11 @@
 
   - **(g)** prescribing the quality assurance requirements that must be met by providers of adult and community education:
 
-  - **(ga)** prescribing the amount of, or the method for determining, the annual registration fee required under section 11F of the Industry Training and Apprenticeships Act 1992, and when and how that fee is payable:
+  - **(ga)** prescribing the amount of, or the method for determining, the annual fee payable by a workforce development council and when and how that fee is payable:
 
-  - **(gb)** prescribing quality assurance requirements for industry training organisations, including, without limitation, requirements relating to the matters described in section 13B of the Industry Training and Apprenticeships Act 1992:
+  - **(gb)** prescribing quality assurance requirements for workforce development councils, including (without limitation) requirements relating to the performance of the relevant functions of workforce development councils:
+
+  - **(gc)** prescribing matters relating to training packages:
 
   - **(h)** providing for the review, amendment, removal, or alteration of the status of qualifications and standards, including their components (including where amendments to titles occur, consequential amendments to programmes of study or training titles, accreditations, and consents to assess against standards):
 
@@ -50,7 +52,7 @@
 
   - **(l)** prescribing requirements for qualifications in respect of which the Authority is the qualifications developer:
 
-  - **(m)** prescribing requirements relating to workplace training:
+  - **(m)** prescribing requirements relating to work-based training:
 
   - **(n)** providing for the following matters for the purposes of section 236A:
 
@@ -107,8 +109,10 @@
 ## History
 
 - Section 253: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
-- Section 253(1)﻿(ga): inserted, on 23 April 2014, by section 25 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
-- Section 253(1)﻿(gb): inserted, on 23 April 2014, by section 25 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+- Section 253(1)﻿(ga): replaced, on 1 April 2020, by section 62(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 253(1)﻿(gb): replaced, on 1 April 2020, by section 62(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 253(1)﻿(gc): inserted, on 1 April 2020, by section 62(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 253(1)﻿(m): amended, on 1 April 2020, by section 62(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 253(1)﻿(pa): inserted, on 13 February 2015, by section 34(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 253(1)﻿(pb): inserted, on 13 February 2015, by section 34(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 253(3A): inserted, on 13 February 2015, by section 34(2) of the Education Amendment Act 2015 (2015 No 1).

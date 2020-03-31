@@ -6,6 +6,9 @@
 
 - **(3)** For the purposes of this section, **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest, including statutory entities and their subsidiaries and tertiary education institutions.
 
+- **(4)** This section does not apply to a member of NZIST’s council.
+
 ## History
 
 - Section 179: replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 179(4): inserted, on 1 April 2020, by section 40 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

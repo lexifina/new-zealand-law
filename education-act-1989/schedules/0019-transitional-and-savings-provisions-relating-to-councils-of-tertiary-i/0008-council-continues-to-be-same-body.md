@@ -1,9 +1,7 @@
 # Clause 8: Council continues to be same body
 
-- **(1)** After the close of its transition period, a council—
+*[repealed]*
 
-  - **(a)** is the same body it was immediately before that close; and
+## History
 
-  - **(b)** continues to have the rights and obligations it then had.
-
-- **(2)** Subclause (1) is subject to clause 9.
+- Schedule 19 clause 8: repealed, on 1 April 2020, by section 73 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

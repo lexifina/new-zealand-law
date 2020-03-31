@@ -48,7 +48,7 @@
 
 - **(2E)** Before making an appointment under this section, the Minister must seek, and consider, nominations from the relevant council.
 
-- **(3)** This section does not apply to the membership of the council of a designated polytechnic (for which section 222AD provides).
+- **(3)** This section does not apply to the membership of NZIST’s council (for which section 222H provides).
 
 ## History
 
@@ -58,4 +58,4 @@
 - Section 171B(2C): inserted, on 24 October 2018, by section 13(1) of the Education Amendment Act 2018 (2018 No 40).
 - Section 171B(2D): inserted, on 24 October 2018, by section 13(1) of the Education Amendment Act 2018 (2018 No 40).
 - Section 171B(2E): inserted, on 24 October 2018, by section 13(1) of the Education Amendment Act 2018 (2018 No 40).
-- Section 171B(3): amended, on 24 October 2018, by section 13(2) of the Education Amendment Act 2018 (2018 No 40).
+- Section 171B(3): replaced, on 1 April 2020, by section 29 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

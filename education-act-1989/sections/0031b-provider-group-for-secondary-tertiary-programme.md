@@ -14,7 +14,7 @@
 
     - **(i)** a government training establishment:
 
-    - **(ii)** an industry training organisation:
+    - **(ii)**
 
     - **(iii)** an institution:
 
@@ -28,3 +28,4 @@
 
 - Section 31B: inserted, on 21 December 2010, by section 10 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 31B(1)﻿(a)﻿(ia): repealed, on 24 October 2018, by section 22 of the Education Amendment Act 2018 (2018 No 40).
+- Section 31B(1)﻿(b)﻿(ii): repealed, on 1 April 2020, by section 5 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

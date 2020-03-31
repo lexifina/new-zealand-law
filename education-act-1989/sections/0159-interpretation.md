@@ -24,21 +24,17 @@
 
   **college of education** means, subject to subsection (3), a body referred to in section 162(1)﻿(b) or a body established as a college of education under section 162(2)
 
-  **combined council** means a body constituted under section 222AM
-
   **Commission** means the Tertiary Education Commission established under section 159C
 
   **community tertiary education provider** means a registered establishment that has been recognised by the Minister under section 232AA
 
   **constituents**, in relation to an institution, means the people who (by virtue of section 163) constitute it
 
-  **council**, in relation to an institution, means the body that governs the institution in accordance with section 165
+  **council**,—
 
-  **designated polytechnic**,—
+  - **(a)** in relation to an institution other than NZIST, means the body that governs the institution in accordance with section 165:
 
-  - **(a)** after 28 February 2010 and before 1 May 2010, means a polytechnic designated for the purposes of Part 15A by the Governor-General by Order in Council:
-
-  - **(b)** on or after 1 May 2010, means any polytechnic
+  - **(b)** in relation to NZIST, means NZIST’s council members appointed under section 222G
 
   **domestic student**, at any time, means a person who is then—
 
@@ -60,11 +56,7 @@
 
   **equivalent full-time student formula** means the formula of that name that is based on the student workload that would normally be carried out by a full-time student in a single academic year
 
-  **existing institution** means—
-
-  - **(a)** a body specified in Part 1 or Part 2 of Schedule 13; or
-
-  - **(b)** a body that was established immediately before the day on which the Education Amendment Act 1990 received the Royal assent, or is established on or after that day and before 1 January 1991, as a polytechnic, institute of technology, technical institute or community college under the Education Act 1964
+  **existing institution** means a body specified in Part 1 or 2 of Schedule 13
 
   **existing non-university institution** means an existing institution other than a body specified in Part 1 of Schedule 13
 
@@ -90,13 +82,11 @@
 
   **grant**, in relation to an award, includes confer and issue
 
-  **industry training organisation** means a body corporate for the time being recognised under section 5 or section 8(1) of the Industry Training and Apprenticeships Act 1992
-
   **institution** means—
 
   - **(a)** a college of education; or
 
-  - **(b)** a polytechnic; or
+  - **(b)** NZIST (including, as the case requires, its subsidiaries that provide education or training, or both); or
 
   - **(ba)** a specialist college; or
 
@@ -112,6 +102,10 @@
 
   **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
+  **New Zealand Institute of Skills and Technology** or **NZIST** means the New Zealand Institute of Skills and Technology established by section 222A
+
+  **NZIST subsidiary** means a Crown entity subsidiary of NZIST
+
   **permanent member**, in relation to the teaching or general staff of an institution, means a member of the staff who—
 
   - **(a)** is employed, on either a full-time or part-time basis, for a period ending, unless sooner terminated, on his or her resignation or retirement; or
@@ -124,19 +118,7 @@
 
   **plan** means a plan in relation to which funding approval has been given
 
-  **polytechnic** means, subject to subsection (3),—
-
-  - **(a)** a body that was established immediately before the day on which the Education Amendment Act 1990 received the Royal assent, or is established on or after that day and before 1 January 1991, as a polytechnic, institute of technology, technical institute or community college under the Education Act 1964; or
-
-  - **(b)** a body established as a polytechnic under section 162(2)
-
-  **polytechnic council**—
-
-  - **(a)** means the council of a polytechnic; and
-
-  - **(b)** includes a combined council
-
-  **private training establishment** means an establishment, other than an institution, that provides post-school education or vocational training
+  **private training establishment** means an establishment, other than an institution, that provides post-school education or training, including vocational education and training
 
   **proceeding** means any legal or administrative proceeding, and includes an arbitration
 
@@ -148,13 +130,7 @@
 
   **Qualifications Framework** means the framework referred to in section 248
 
-  **reconstitution day**,—
-
-  - **(a)** in relation to a polytechnic designated for the purposes of Part 15A by the Governor-General by Order in Council, means the day on which the order comes into force:
-
-  - **(b)** in relation to any other polytechnic, means 1 May 2010
-
-  **record of achievement** means a record of a student’s educational outcomes maintained by the Qualifications Authority, a tertiary education provider, or an industry training organisation
+  **record of achievement** means a record of a student’s educational outcomes maintained by the Qualifications Authority or a tertiary education provider
 
   **Regional Employment and Access Council** means a council of that name established under section 7 of the Access Training Scheme Act 1988
 
@@ -168,7 +144,7 @@
 
   **student member**, in relation to the council of an institution, means a member of that council referred to in section 171(2)﻿(e)
 
-  **tertiary education provider** means all or any of the following, but does not include an industry training organisation:
+  **tertiary education provider** means all or any of the following:
 
   - **(a)** an institution:
 
@@ -179,6 +155,14 @@
   - **(d)** any other person or body that provides, or proposes to provide, tertiary education and that is funded through non-departmental output classes from Vote Education
 
   **tertiary education strategy** means the latest strategy document issued under section 159AA
+
+  **trainee**—
+
+  - **(a)** means an employee who has a training agreement; and
+
+  - **(b)** includes an apprentice as defined in section 492
+
+  **training agreement** means an agreement between an employer and an employee that relates to the employee’s receipt of, or provides for the employee to receive, vocational education and training (whether provided by the employer or some other person)
 
   **training scheme** means study or training that—
 
@@ -194,7 +178,17 @@
 
   **Vice-Chancellors Committee** means the New Zealand Vice-Chancellors Committee established by Part 19
 
-  **wananga** means, subject to subsection (3), a body established as a wananga under section 162(2).
+  **vocational education and training**—
+
+  - **(a)** means education and training that leads to the achievement of industry-developed skill standards, qualifications, or other awards; and
+
+  - **(b)** includes work-based training
+
+  **wananga** means, subject to subsection (3), a body established as a wananga under section 162(2)
+
+  **work-based training** has the same meaning as in section 477
+
+  **workforce development council** means a workforce development council established under section 479.
 
 - **(2)** In the absence of proof to the contrary,—
 
@@ -204,7 +198,7 @@
 
   is, for the purposes of the definitions of assisted student and exempt student in subsection (1), conclusive evidence of the matter certified; and judicial notice shall be taken of the signature on any such certificate of the chief executive or (as the case may be) the Secretary.
 
-- **(3)** The definitions of the terms college of education, polytechnic, specialist college, university and wananga do not apply for the purposes of subsections (1), (2), and (4) of section 162.
+- **(3)** The definitions of the terms college of education, specialist college, university and wananga do not apply for the purposes of subsections (1), (2), and (4) of section 162.
 
 - **(4)** The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence class visa granted under the Immigration Act 2009 must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student in subsection (1).
 
@@ -234,46 +228,59 @@
 - Section 159(1) *award*: replaced, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *charter*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *Chief Review Officer*: repealed, on 25 June 1993, by section 26(1) of the Education Amendment Act 1993 (1993 No 51).
-- Section 159(1) *combined council*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) *combined council*: repealed, on 1 April 2020, by section 7(7)﻿(a) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(1) *Commission*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *community tertiary education provider*: inserted, on 30 March 2018, by section 9(1) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) *constituents*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) *council*: replaced, on 1 April 2020, by section 7(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(1) *course of study or training*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
-- Section 159(1) *designated polytechnic*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) *designated polytechnic*: repealed, on 1 April 2020, by section 7(7)﻿(b) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(1) *domestic student*: replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 159(1) *domestic student*: amended, on 30 August 2011, by section 17(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *educational outcome*: inserted, on 30 March 2018, by section 9(1) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) *exempt student*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *existing institution*: replaced, on 1 April 2020, by section 7(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(1) *foreign student*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *funding approval*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *give public notice*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *government training establishment*: replaced, on 25 June 1993, by section 13(1) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) *government training establishment* paragraph (a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 159(1) *industry training organisation*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159(1) *industry training organisation*: amended, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+- Section 159(1) *industry training organisation*: repealed, on 1 April 2020, by section 7(7)﻿(c) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159(1) *institution* paragraph (b): replaced, on 1 April 2020, by section 7(3) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(1) *institution* paragraph (ba): inserted, on 1 January 2003, by section 7(4) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *international student*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *Minister*: replaced, on 1 January 1992, by section 2(5) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) *Ministry*: replaced, on 1 January 1992, by section 2(5) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) *nationally recognised award*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *New Zealand apprenticeship committee*: repealed, on 20 May 2010, by section 44 of the Education Amendment Act 2010 (2010 No 25).
+- Section 159(1) *New Zealand Institute of Skills and Technology* or *NZIST*: inserted, on 1 April 2020, by section 7(8) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159(1) *NZIST subsidiary*: inserted, on 1 April 2020, by section 7(8) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No  1).
 - Section 159(1) *permanent member*: inserted, on 24 October 2018, by section 12 of the Education Amendment Act 2018 (2018 No 40).
 - Section 159(1) *plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 159(1) *polytechnic council*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) *polytechnic*: repealed, on 1 April 2020, by section 7(7)﻿(d) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159(1) *polytechnic council*: repealed, on 1 April 2020, by section 7(7)﻿(e) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159(1) *private training establishment*: replaced, on 1 April 2020, by section 7(4) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(1) *profile*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *programme*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *proposed plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *Qualifications Framework*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
-- Section 159(1) *reconstitution day*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
-- Section 159(1) *record of achievement*: inserted, on 30 March 2018, by section 9(1) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159(1) *reconstitution day*: repealed, on 1 April 2020, by section 7(7)﻿(f) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159(1) *record of achievement*: replaced, on 1 April 2020, by section 7(5) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(1) *specialist college*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *statement of tertiary education priorities*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *tertiary education provider*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) *tertiary education provider*: amended, on 1 April 2020, by section 7(6) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(1) *tertiary education provider* paragraph (d): amended, on 30 March 2018, by section 9(2) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) *tertiary education strategy*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *tertiary education strategy*: amended, on 1 January 2008, by section 6(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *trainee*: inserted, on 1 April 2020, by section 7(8) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159(1) *training agreement*: inserted, on 1 April 2020, by section 7(8) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(1) *training scheme*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *vocational education and training*: inserted, on 1 April 2020, by section 7(8) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159(1) *work-based training*: inserted, on 1 April 2020, by section 7(8) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159(1) *workforce development council*: inserted, on 1 April 2020, by section 7(8) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(2)﻿(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 159(3): amended, on 1 April 2020, by section 7(9) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159(3): amended, on 1 January 2003, by section 7(6) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(4): inserted, on 1 January 2003, by section 7(7) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

@@ -10,6 +10,10 @@
 
   - **(d)** to maintain the Qualifications Framework and Directory of Assessment Standards:
 
+  - **(da)** to monitor, through the exercise of its powers under this Act, compliance by workforce development councils with the prescribed quality assurance requirements, and to address non-compliance:
+
+  - **(db)** to monitor the quality and results of a workforce development council’s systems and procedures for its moderation activities:
+
   - **(e)** to make rules, not inconsistent with this Act, under any provision of this Part that empowers the Authority to make rules:
 
   - **(f)** to ensure there are mechanisms in place to guarantee that relevant schools and tertiary education providers that provide programmes or training schemes that, in the view of the Authority, require national consistency have assessment and moderation procedures that are fair, equitable, and consistent, and comply with the appropriate standards:
@@ -37,4 +41,6 @@
 ## History
 
 - Section 246A: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 246A(1)﻿(da): inserted, on 1 April 2020, by section 56 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 246A(1)﻿(db): inserted, on 1 April 2020, by section 56 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 246A(1)﻿(f): amended, on 13 June 2013, by section 33 of the Education Amendment Act 2013 (2013 No 34).

@@ -14,7 +14,10 @@
 
 - **(3)** Sections 173 and 174 apply to an appointment under this section.
 
+- **(4)** This section does not apply to appointments to NZIST’s council.
+
 ## History
 
 - Section 176: replaced, on 13 February 2015, by section 9 of the Education Amendment Act 2015 (2015 No 1).
 - Section 176(2): amended, on 30 March 2018, by section 24 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 176(4): inserted, on 1 April 2020, by section 35 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

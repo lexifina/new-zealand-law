@@ -36,7 +36,7 @@
 
 - **(8)** The deputy chairperson of the council of a university may be referred to as the Pro-Chancellor or by such other title as the council determines and the deputy chairperson of the council of an institution other than a university may be referred to by such title (other than Pro-Chancellor or another title that includes the word Chancellor) as the council determines.
 
-- **(9)** Subsections (1) to (8) do not apply to the chairperson and deputy chairperson of the council of a designated polytechnic (for which section 222AG provides).
+- **(9)** This section does not apply to the chairperson or deputy chairperson of NZIST’s council (for which section 222I provides).
 
 ## History
 
@@ -47,4 +47,4 @@
 - Section 177(5): replaced, on 13 February 2015, by section 11(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 177(5A): inserted, on 13 February 2015, by section 11(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 177(6A): inserted, on 13 February 2015, by section 11(2) of the Education Amendment Act 2015 (2015 No 1).
-- Section 177(9): inserted, on 1 March 2010, by section 13 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 177(9): replaced, on 1 April 2020, by section 39 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

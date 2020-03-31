@@ -38,6 +38,8 @@
 
 - **(4)** The chief executive shall send to the member concerned a letter setting out the terms of the resolution dismissing or suspending the member.
 
+- **(5)** This section does not apply to a member of NZIST’s council.
+
 ## History
 
 - Section 174: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
@@ -51,3 +53,4 @@
 - Section 174(3A): inserted, on 10 September 2008, by section 4(6) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3B): inserted, on 10 September 2008, by section 4(6) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(4): amended, on 10 September 2008, by section 4(7) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 174(5): inserted, on 1 April 2020, by section 34 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

@@ -14,8 +14,9 @@
 
   - **(f)** a defect in the convening of any meeting.
 
-- **(2)** Subsection (1) does not apply to the council of a designated polytechnic (for which section 222AA provides).
+- **(2)** This section does not apply to NZIST’s council (for which section 222G(3) provides).
 
 ## History
 
 - Section 171F: inserted, on 13 February 2015, by section 7 of the Education Amendment Act 2015 (2015 No 1).
+- Section 171F(2): replaced, on 1 April 2020, by section 32 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

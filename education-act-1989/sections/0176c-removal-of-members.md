@@ -24,8 +24,9 @@
 
 - **(7)** For the purposes of subsection (2), **just cause** includes misconduct, inability to perform the functions of office, neglect of duty, and breach of any of the collective duties of the council or the individual duties of members (depending on the seriousness of the breach).
 
-- **(8)** Subsections (1) to (7) do not apply to the removal from office of a member of the council of a designated polytechnic (for which section 222AJ provides).
+- **(8)** This section does not apply to the removal from office of a member of NZIST’s council.
 
 ## History
 
 - Section 176C: inserted, on 13 February 2015, by section 10 of the Education Amendment Act 2015 (2015 No 1).
+- Section 176C(8): replaced, on 1 April 2020, by section 38 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

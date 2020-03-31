@@ -1,7 +1,7 @@
 # Section 222AF: Reappointment and re-election
 
-Any member of the council of a designated polytechnic can be reappointed for a second or later term.
+*[repealed]*
 
 ## History
 
-- Section 222AF: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 222AF: repealed, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

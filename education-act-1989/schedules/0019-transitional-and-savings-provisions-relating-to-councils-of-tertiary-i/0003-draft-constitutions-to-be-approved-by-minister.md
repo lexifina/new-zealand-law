@@ -1,7 +1,7 @@
 # Clause 3: Draft constitutions to be approved by Minister
 
-The Minister must, by notice in the *Gazette* setting out the constitution, confirm a draft constitution for a new council of an institution if—
+*[repealed]*
 
-- **(a)** the council has given a copy to the Minister at least 2 months before the end of the transition period; and
+## History
 
-- **(b)** he or she is satisfied that it complies with the requirements of this Act.
+- Schedule 19 clause 3: repealed, on 1 April 2020, by section 73 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

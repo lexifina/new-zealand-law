@@ -2,7 +2,7 @@
 
 - **(1)** An educational body may be paid grants out of public money appropriated by Parliament for the purpose on such conditions as the Minister thinks fit.
 
-- **(2)** However, a grant may not be paid under this section to a tertiary education provider or an industry training organisation (as those terms are defined in section 159) unless the Minister is satisfied that payment under this section is in the national interest.
+- **(2)** However, a grant may not be paid under this section to a tertiary education provider or a workforce development council (as those terms are defined in section 159) unless the Minister is satisfied that payment under this section is in the national interest.
 
 - **(3)** The amount of every grant and the conditions subject to which it will be paid shall be determined by the Minister.
 
@@ -20,3 +20,4 @@
 - Section 321 heading: amended, on 1 January 2003, by section 43(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 321(1): replaced, on 1 January 2003, by section 43(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 321(2): replaced, on 1 January 2003, by section 43(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 321(2): amended, on 1 April 2020, by section 69 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

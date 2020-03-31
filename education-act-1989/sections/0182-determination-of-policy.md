@@ -14,6 +14,9 @@
 
 - **(5)** Without derogating from the duties of the council of an institution under subsections (1) and (4), a decision or statute made by the council is not invalid merely because of a failure of the council to comply with either of those subsections.
 
+- **(6)** This section does not apply to NZIST (for which section 222K provides).
+
 ## History
 
 - Section 182: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 182(6): inserted, on 1 April 2020, by section 42 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

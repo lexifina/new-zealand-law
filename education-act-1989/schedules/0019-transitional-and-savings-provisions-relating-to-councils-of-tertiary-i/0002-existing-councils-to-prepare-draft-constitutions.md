@@ -1,9 +1,7 @@
 # Clause 2: Existing councils to prepare draft constitutions
 
-- **(1)** Every council must, in accordance with this Act,—
+*[repealed]*
 
-  - **(a)** prepare a draft constitution for a new council for its institution; and
+## History
 
-  - **(b)** give a copy to the Minister.
-
-- **(2)** The copy must be given to the Minister at least 2 months before the end of the transition period, and the draft constitution must be prepared early enough for this to be done.
+- Schedule 19 clause 2: repealed, on 1 April 2020, by section 73 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

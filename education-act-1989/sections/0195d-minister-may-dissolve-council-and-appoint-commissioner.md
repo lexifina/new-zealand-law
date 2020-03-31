@@ -40,7 +40,10 @@
 
 - **(8)** A commissioner's appointment ends on the close of the day before a new council takes office.
 
+- **(9)** This section does not apply to NZIST or its subsidiaries (for which section 222X provides).
+
 ## History
 
 - Section 195D: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
 - Section 195D(7): amended, on 20 May 2010, by section 45 of the Education Amendment Act 2010 (2010 No 25).
+- Section 195D(9): inserted, on 1 April 2020, by section 49 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

@@ -1,6 +1,6 @@
 # Section 171C: Statutes relating to appointment of members by councils of institutions
 
-- **(1)** The council of an institution may make statutes relating to the appointment of members under section 171(1)﻿(b) (or, as the case requires, section 222AA(1)﻿(b)).
+- **(1)** The council of an institution may make statutes relating to the appointment of members under section 171(1)﻿(b).
 
 - **(2)** In respect of any of the appointments the council has power to make, the statutes—
 
@@ -34,6 +34,10 @@
 
 - **(6)** Subsections (2) to (4) do not limit the generality of section 194.
 
+- **(7)** This section does not apply to the membership of NZIST’s council.
+
 ## History
 
 - Section 171C: inserted, on 13 February 2015, by section 7 of the Education Amendment Act 2015 (2015 No 1).
+- Section 171C(1): amended, on 1 April 2020, by section 30(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 171C(7): inserted, on 1 April 2020, by section 30(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

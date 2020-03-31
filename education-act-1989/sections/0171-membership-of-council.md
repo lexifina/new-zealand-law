@@ -10,8 +10,9 @@
 
   - **(b)** enough members appointed by the council by resolution, in accordance with its statutes, to bring the membership up to that total number.
 
-- **(2)** Subsection (1) does not apply to the membership of the council of a designated polytechnic (for which sections 222AA and 222AM provide).
+- **(2)** Subsection (1) does not apply to the membership of NZIST’s council (for which section 222G provides).
 
 ## History
 
 - Section 171: replaced, on 13 February 2015, by section 7 of the Education Amendment Act 2015 (2015 No 1).
+- Section 171(2): replaced, on 1 April 2020, by section 27 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

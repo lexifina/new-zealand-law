@@ -1,6 +1,6 @@
 # Section 194: Statutes
 
-- **(1)** The council of an institution may make statutes, not inconsistent with this Act or the State Sector Act 1988, with respect to any of the following matters:
+- **(1)** The council of an institution and the board of an NZIST subsidiary may make statutes, not inconsistent with this Act or the State Sector Act 1988, with respect to any of the following matters:
 
   - **(a)** the good government and discipline of the institution:
 
@@ -24,11 +24,15 @@
 
   - **(j)** any other matter required or permitted by this Act to be provided for by statutes.
 
+- **(1A)** Subsection (1)﻿(ia) does not apply to NZIST’s council or the board of an NZIST subsidiary.
+
 - **(2)** If the council of an institution makes a statute under subsection (1)﻿(b) providing for the imposition of penalties upon staff or students of the institution, the statute shall provide for the council, if so requested by a member of the staff or a student upon whom a penalty is imposed, to review, or arrange for the review of, the amount of the penalty, the imposition of the penalty, or both.
 
 ## History
 
 - Section 194: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 194(1): amended, on 1 April 2020, by section 44(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 194(1)﻿(c): repealed, on 13 February 2015, by section 13(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 194(1)﻿(d): repealed, on 13 February 2015, by section 13(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 194(1)﻿(ia): inserted, on 13 February 2015, by section 13(2) of the Education Amendment Act 2015 (2015 No 1).
+- Section 194(1A): inserted, on 1 April 2020, by section 44(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

@@ -1,7 +1,7 @@
 # Clause 5: When new constitution established
 
-A constitution of an institution—
+*[repealed]*
 
-- **(a)** is established when a notice under clause 3 or 4 is published; and
+## History
 
-- **(b)** comes into effect at the close of the council's transition period.
+- Schedule 19 clause 5: repealed, on 1 April 2020, by section 73 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

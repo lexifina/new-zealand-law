@@ -1,6 +1,6 @@
 # Section 255: Compliance notices
 
-- **(1)** In this section, **institution** includes any institution, government training establishment, registered establishment, relevant school, industry training organisation, or other body.
+- **(1)** In this section, **institution** includes any institution, government training establishment, registered establishment, relevant school, workforce development council, or other body.
 
 - **(2)** The Authority may issue a compliance notice to an institution requiring the institution to do, or refrain from doing, a particular thing in relation to—
 
@@ -10,7 +10,7 @@
 
   - **(c)** any consent that the institution has to assess against standards; or
 
-  - **(d)** any quality assurance conditions on workplace training; or
+  - **(d)** any quality assurance conditions on work-based training; or
 
   - **(e)** any notice issued under section 254A(2)﻿(b).
 
@@ -38,7 +38,7 @@
 
   - **(d)** if the notice related to a consent to assess against standards, withdraw the consent, impose new conditions, or amend or revoke any existing conditions on the consent; or
 
-  - **(e)** if the notice related to any quality assurance conditions on workplace training, withdraw the programme or training scheme approval to which the training relates, impose new conditions, or amend or revoke any existing conditions.
+  - **(e)** if the notice related to any quality assurance conditions on work-based training, withdraw the programme or training scheme approval to which the training relates, impose new conditions, or amend or revoke any existing conditions.
 
 - **(8)** The Authority may not do any of the things specified in subsection (7) until the later of—
 
@@ -53,4 +53,7 @@
 ## History
 
 - Section 255: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 255(1): amended, on 1 April 2020, by section 66(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 255(2)﻿(d): amended, on 1 April 2020, by section 66(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 255(7)﻿(d): amended, on 13 February 2015, by section 35 of the Education Amendment Act 2015 (2015 No 1).
+- Section 255(7)﻿(e): amended, on 1 April 2020, by section 66(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

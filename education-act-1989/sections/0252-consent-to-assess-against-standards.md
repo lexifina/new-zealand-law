@@ -1,6 +1,6 @@
 # Section 252: Consent to assess against standards
 
-- **(1)** In this section, **institution** includes any institution, government training establishment, registered establishment, relevant school, industry training organisation, or other body.
+- **(1)** In this section, **institution** includes any institution, government training establishment, registered establishment, relevant school, or other body.
 
 - **(2)** An institution that proposes to assess its students against standards listed on the Directory of Assessment Standards must apply to the Authority for a grant of consent to assess against those standards.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 252: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 252(1): amended, on 1 April 2020, by section 61 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

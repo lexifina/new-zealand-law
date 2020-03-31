@@ -1,9 +1,7 @@
 # Clause 9: Temporary power of direction
 
-- **(1)** Before the close of a council's transition period, the Minister may, by written notice to the chief executive of the institution concerned, give any directions he or she thinks reasonably necessary to ensure that the council as reconstituted can deal effectively with the business before it after the close of that period, and—
+*[repealed]*
 
-  - **(a)** the chief executive must give the council notice of the directions as soon as practicable after the close of that period; and
+## History
 
-  - **(b)** the council must comply with the directions.
-
-- **(2)** The Minister must consult the council before giving the directions.
+- Schedule 19 clause 9: repealed, on 1 April 2020, by section 73 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

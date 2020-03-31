@@ -28,6 +28,9 @@
 
   - **(b)** exercise any of the powers, or perform any of the functions or duties, of a member of the council.
 
+- **(7)** This section does not apply to NZIST or its subsidiaries (for which section 222R provides).
+
 ## History
 
 - Section 195C: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
+- Section 195C(7): inserted, on 1 April 2020, by section 48 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

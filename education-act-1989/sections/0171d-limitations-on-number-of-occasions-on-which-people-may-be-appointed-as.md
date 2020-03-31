@@ -12,8 +12,9 @@
 
 - **(4)** Except as provided in subsection (2), a person is not ineligible for appointment as a member of the council of an institution just because he or she has previously been a member of the council.
 
-- **(5)** Subsections (1) to (3) do not apply to the council of a designated polytechnic (for which section 222AF provides).
+- **(5)** This section does not apply to NZIST’s council.
 
 ## History
 
 - Section 171D: inserted, on 13 February 2015, by section 7 of the Education Amendment Act 2015 (2015 No 1).
+- Section 171D(5): replaced, on 1 April 2020, by section 31 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

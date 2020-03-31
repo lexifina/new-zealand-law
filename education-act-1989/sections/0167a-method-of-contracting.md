@@ -14,6 +14,9 @@
 
   - **(b)** whether or not the law governing that obligation is the law of New Zealand.
 
+- **(6)** This section does not apply to NZIST or its subsidiaries.
+
 ## History
 
 - Section 167A: inserted, on 30 March 2018, by section 23 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 167A(6): inserted, on 1 April 2020, by section 23 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).

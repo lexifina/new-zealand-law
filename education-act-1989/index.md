@@ -850,8 +850,11 @@
 *Functions of Commission*
 
 - [Section 159F: Functions of Commission](sections/0159f-functions-of-commission.md)
+- [Section 159FA: Duties of Commission in relation to workforce development council](sections/0159fa-duties-of-commission-in-relation-to-workforce-development-council.md)
 - [Section 159FA: Offers of employment in equivalent positions for Careers New Zealand employees](sections/0159fa-offers-of-employment-in-equivalent-positions-for-careers-new-zealand-e.md) *(repealed)*
+- [Section 159FB: Power of Commission to require information from workforce development council](sections/0159fb-power-of-commission-to-require-information-from-workforce-development.md)
 - [Section 159FB: Effect of offers on certain agreements and entitlements](sections/0159fb-effect-of-offers-on-certain-agreements-and-entitlements.md) *(repealed)*
+- [Section 159FC: Power of Commission to audit workforce development council](sections/0159fc-power-of-commission-to-audit-workforce-development-council.md)
 - [Section 159FC: No compensation for technical redundancy of employees of Careers New Zealand](sections/0159fc-no-compensation-for-technical-redundancy-of-employees-of-careers-new-z.md) *(repealed)*
 - [Section 159FD: Repeal of sections 159FA to 159FD](sections/0159fd-repeal-of-sections-159fa-to-159fd.md) *(repealed)*
 - [Section 159G: Principles guiding how Commission operates](sections/0159g-principles-guiding-how-commission-operates.md)
@@ -862,6 +865,7 @@
 - [Section 159KA: Chief executive](sections/0159ka-chief-executive.md)
 - [Section 159KB: Responsibilities of chief executive](sections/0159kb-responsibilities-of-chief-executive.md)
 - [Section 159KBA: Monitoring and reporting function of chief executive in relation to institutions](sections/0159kba-monitoring-and-reporting-function-of-chief-executive-in-relation-to-in.md)
+- [Section 159KBB: Additional requirement of NZIST’s council to provide information](sections/0159kbb-additional-requirement-of-nzists-council-to-provide-information.md)
 - [Section 159KC: Declaration of interests](sections/0159kc-declaration-of-interests.md)
 - [Section 159KD: Superannuation](sections/0159kd-superannuation.md)
 - [Section 159KE: Statement of intent](sections/0159ke-statement-of-intent.md)
@@ -946,7 +950,7 @@
 > Part 14: inserted, on 23 July 1990, by section 36 of the Education Amendment Act 1990 (1990 No 60).
 
 - [Section 160: Object](sections/0160-object.md)
-- [Section 161: Academic freedom](sections/0161-academic-freedom.md)
+- [Section 161: Academic freedom and institutional autonomy of institutions (other than NZIST)](sections/0161-academic-freedom-and-institutional-autonomy-of-institutions-other-than.md)
 - [Section 162: Establishment of institutions](sections/0162-establishment-of-institutions.md)
 - [Section 163: Constitution of institutions](sections/0163-constitution-of-institutions.md)
 - [Section 164: Disestablishment of institutions](sections/0164-disestablishment-of-institutions.md)
@@ -1045,7 +1049,7 @@
 
 *Institutions at risk*
 
-- [Section 195A: Criteria for risk assessment of institutions](sections/0195a-criteria-for-risk-assessment-of-institutions.md)
+- [Section 195A: Criteria for risk assessment of institutions (other than NZIST)](sections/0195a-criteria-for-risk-assessment-of-institutions-other-than-nzist.md)
 - [Section 195B: Institutions to provide information if required](sections/0195b-institutions-to-provide-information-if-required.md)
 - [Section 195C: Minister may appoint Crown observer](sections/0195c-minister-may-appoint-crown-observer.md)
 - [Section 195D: Minister may dissolve council and appoint commissioner](sections/0195d-minister-may-dissolve-council-and-appoint-commissioner.md)
@@ -1099,54 +1103,101 @@
 - [Section 221: Annual report to be available for inspection](sections/0221-annual-report-to-be-available-for-inspection.md)
 - [Section 222: Delegation by council](sections/0222-delegation-by-council.md)
 
-### Part 15A: Special provisions relating to polytechnics
+### Part 15A: New Zealand Institute of Skills and Technology
 
-> Part 15A: inserted, on 18 December 2009, by section 15 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+> Part 15A: replaced, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
-> Heading: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+> Heading: repealed, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
-> Heading: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+> Heading: repealed, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
-> Heading: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+> Heading: repealed, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
-> Heading: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+> Heading: repealed, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 53 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 
 *Polytechnic councils*
 
-- [Section 222AA: Constitution of polytechnic councils](sections/0222aa-constitution-of-polytechnic-councils.md)
+- [Section 222AA: Constitution of polytechnic councils](sections/0222aa-constitution-of-polytechnic-councils.md) *(repealed)*
 - [Section 222AB: Statutes relating to appointment of members by polytechnic councils](sections/0222ab-statutes-relating-to-appointment-of-members-by-polytechnic-councils.md) *(repealed)*
 - [Section 222AC: Membership of more than one polytechnic council](sections/0222ac-membership-of-more-than-one-polytechnic-council.md) *(repealed)*
-- [Section 222AD: Matters to be considered when appointments made](sections/0222ad-matters-to-be-considered-when-appointments-made.md)
+- [Section 222AD: Matters to be considered when appointments made](sections/0222ad-matters-to-be-considered-when-appointments-made.md) *(repealed)*
 - [Section 222AE: Term of office](sections/0222ae-term-of-office.md) *(repealed)*
-- [Section 222AF: Reappointment and re-election](sections/0222af-reappointment-and-re-election.md)
-- [Section 222AG: Chairperson and deputy chairperson](sections/0222ag-chairperson-and-deputy-chairperson.md)
+- [Section 222AF: Reappointment and re-election](sections/0222af-reappointment-and-re-election.md) *(repealed)*
+- [Section 222AG: Chairperson and deputy chairperson](sections/0222ag-chairperson-and-deputy-chairperson.md) *(repealed)*
 - [Section 222AH: Duties of members of polytechnic councils](sections/0222ah-duties-of-members-of-polytechnic-councils.md) *(repealed)*
 - [Section 222AI: Accountability for individual duties](sections/0222ai-accountability-for-individual-duties.md) *(repealed)*
-- [Section 222AJ: Removal of members](sections/0222aj-removal-of-members.md)
-- [Section 222AK: Process for removal](sections/0222ak-process-for-removal.md)
+- [Section 222AJ: Removal of members](sections/0222aj-removal-of-members.md) *(repealed)*
+- [Section 222AK: Process for removal](sections/0222ak-process-for-removal.md) *(repealed)*
 
 *Combination of polytechnic councils*
 
-- [Section 222AL: Voluntary combination of councils](sections/0222al-voluntary-combination-of-councils.md)
-- [Section 222AM: Constitution of combined councils](sections/0222am-constitution-of-combined-councils.md)
-- [Section 222AN: Effect of combination](sections/0222an-effect-of-combination.md)
-- [Section 222AO: Dissolution of combined council](sections/0222ao-dissolution-of-combined-council.md)
-- [Section 222AP: Effect of dissolution](sections/0222ap-effect-of-dissolution.md)
-- [Section 222AQ: Initial membership of polytechnic councils after dissolution of combined council](sections/0222aq-initial-membership-of-polytechnic-councils-after-dissolution-of-combin.md)
+- [Section 222AL: Voluntary combination of councils](sections/0222al-voluntary-combination-of-councils.md) *(repealed)*
+- [Section 222AM: Constitution of combined councils](sections/0222am-constitution-of-combined-councils.md) *(repealed)*
+- [Section 222AN: Effect of combination](sections/0222an-effect-of-combination.md) *(repealed)*
+- [Section 222AO: Dissolution of combined council](sections/0222ao-dissolution-of-combined-council.md) *(repealed)*
+- [Section 222AP: Effect of dissolution](sections/0222ap-effect-of-dissolution.md) *(repealed)*
+- [Section 222AQ: Initial membership of polytechnic councils after dissolution of combined council](sections/0222aq-initial-membership-of-polytechnic-councils-after-dissolution-of-combin.md) *(repealed)*
 
 *Combined academic boards*
 
-- [Section 222AR: Polytechnic councils may establish combined academic boards](sections/0222ar-polytechnic-councils-may-establish-combined-academic-boards.md)
+- [Section 222AR: Polytechnic councils may establish combined academic boards](sections/0222ar-polytechnic-councils-may-establish-combined-academic-boards.md) *(repealed)*
 
 *Interventions*
 
-- [Section 222A: Specialist help](sections/0222a-specialist-help.md)
-- [Section 222B: Performance improvement plans](sections/0222b-performance-improvement-plans.md)
-- [Section 222C: Crown manager](sections/0222c-crown-manager.md)
-- [Section 222D: Protection of Crown managers](sections/0222d-protection-of-crown-managers.md)
-- [Section 222E: Powers may be used concurrently](sections/0222e-powers-may-be-used-concurrently.md)
-- [Section 222F: Polytechnic council may request intervention](sections/0222f-polytechnic-council-may-request-intervention.md)
+- [Section 222A: NZIST established](sections/0222a-nzist-established.md)
+- [Section 222B: Functions of NZIST](sections/0222b-functions-of-nzist.md)
+- [Section 222C: NZIST’s charter](sections/0222c-nzists-charter.md)
+- [Section 222D: Minister may specify administrative regions for NZIST](sections/0222d-minister-may-specify-administrative-regions-for-nzist.md)
+- [Section 222E: Academic freedom of NZIST](sections/0222e-academic-freedom-of-nzist.md)
+- [Section 222F: NZIST must establish regional divisions](sections/0222f-nzist-must-establish-regional-divisions.md)
+
+*NZIST’s council*
+
+- [Section 222G: Membership of NZIST’s council](sections/0222g-membership-of-nzists-council.md)
+- [Section 222H: Matters to be considered when Minister appoints members to NZIST’s council](sections/0222h-matters-to-be-considered-when-minister-appoints-members-to-nzists-coun.md)
+- [Section 222I: Chairperson and deputy chairperson](sections/0222i-chairperson-and-deputy-chairperson.md)
+- [Section 222J: Term of office](sections/0222j-term-of-office.md)
+
+*Additional provisions applying to NZIST’s council and NZIST subsidiaries*
+
+- [Section 222K: Determination of policy](sections/0222k-determination-of-policy.md)
+- [Section 222L: NZIST’s council must establish advisory committees](sections/0222l-nzists-council-must-establish-advisory-committees.md)
+- [Section 222M: Membership of advisory committees](sections/0222m-membership-of-advisory-committees.md)
+- [Section 222N: NZIST must obtain consent for certain capital projects of NZIST or NZIST subsidiary](sections/0222n-nzist-must-obtain-consent-for-certain-capital-projects-of-nzist-or-nzi.md)
+- [Section 222O: NZIST subsidiary must obtain consent before exercising powers under section 192(4)](sections/0222o-nzist-subsidiary-must-obtain-consent-before-exercising-powers-under-se.md)
+
+*Interventions*
+
+- [Section 222P: Criteria for risk assessment of NZIST and related entities](sections/0222p-criteria-for-risk-assessment-of-nzist-and-related-entities.md)
+- [Section 222Q: NZIST or related entity must provide information if required](sections/0222q-nzist-or-related-entity-must-provide-information-if-required.md)
+- [Section 222R: Minister may appoint Crown observer](sections/0222r-minister-may-appoint-crown-observer.md)
+- [Section 222S: Specialist help](sections/0222s-specialist-help.md)
+- [Section 222T: Performance improvement plan](sections/0222t-performance-improvement-plan.md)
+- [Section 222U: Minister may appoint Crown manager](sections/0222u-minister-may-appoint-crown-manager.md)
+- [Section 222V: Protection of Crown manager](sections/0222v-protection-of-crown-manager.md)
+- [Section 222W: Powers may be used concurrently](sections/0222w-powers-may-be-used-concurrently.md)
+- [Section 222X: Minister may dissolve NZIST’s council and appoint commissioner](sections/0222x-minister-may-dissolve-nzists-council-and-appoint-commissioner.md)
+- [Section 222Y: NZIST’s council may request intervention](sections/0222y-nzists-council-may-request-intervention.md)
+
+*Application of Crown Entities Act 2004 to NZIST’s council*
+
+- [Section 222Z: Additional provisions of Crown Entities Act 2004 that apply to NZIST’s council](sections/0222z-additional-provisions-of-crown-entities-act-2004-that-apply-to-nzists.md)
+
+*Further provisions relating to NZIST subsidiaries*
+
+- [Section 222ZA: Formation of NZIST subsidiaries](sections/0222za-formation-of-nzist-subsidiaries.md)
+- [Section 222ZB: Application of Schedule 23](sections/0222zb-application-of-schedule-23.md)
 
 ### Part 16: Programmes and students
 
@@ -1249,7 +1300,7 @@
 
 *Fees for domestic students*
 
-- [Section 234A: Fees for domestic students must not exceed maximums set in conditions of funding](sections/0234a-fees-for-domestic-students-must-not-exceed-maximums-set-in-conditions.md)
+- [Section 234A: Fees for domestic students and employers must not exceed maximums set in conditions of funding](sections/0234a-fees-for-domestic-students-and-employers-must-not-exceed-maximums-set.md)
 
 *Information that must be given to prospective students*
 
@@ -1581,7 +1632,7 @@
 - [Section 297: Transitional provisions consequential on repeal of Universities Act 1961](sections/0297-transitional-provisions-consequential-on-repeal-of-universities-act-19.md)
 - [Section 298: Taxes and duties in relation to certain property of former University Grants Committee](sections/0298-taxes-and-duties-in-relation-to-certain-property-of-former-university.md)
 - [Section 299: Transitional provisions consequential on repeal of Vocational Awards Act 1979](sections/0299-transitional-provisions-consequential-on-repeal-of-vocational-awards-a.md)
-- [Section 299A: Transitional and savings provisions relating to councils of tertiary institutions consequential on enactment of Education Amendment Act 2015](sections/0299a-transitional-and-savings-provisions-relating-to-councils-of-tertiary-i.md)
+- [Section 299A: Transitional and savings provisions relating to councils of tertiary institutions consequential on enactment of Education Amendment Act 2015](sections/0299a-transitional-and-savings-provisions-relating-to-councils-of-tertiary-i.md) *(repealed)*
 - [Section 299B: Transitional and savings provisions relating to other matters consequential on enactment of Education Amendment Act 2015](sections/0299b-transitional-and-savings-provisions-relating-to-other-matters-conseque.md)
 - [Section 300: Taxes and duties in relation to property of former Authority for Advanced Vocational Awards](sections/0300-taxes-and-duties-in-relation-to-property-of-former-authority-for-advan.md)
 - [Section 301: Regulations](sections/0301-regulations.md)
@@ -2018,6 +2069,111 @@
 - [Section 476E: Publication and review of directions](sections/0476e-publication-and-review-of-directions.md)
 - [Section 476F: Academic freedom unaffected](sections/0476f-academic-freedom-unaffected.md)
 
+### Part 34: Vocational education and training
+
+> Part 34: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+- [Section 477: Interpretation](sections/0477-interpretation.md)
+- [Section 478: Training agreements and apprenticeship training agreements part of employment agreement](sections/0478-training-agreements-and-apprenticeship-training-agreements-part-of-emp.md)
+
+#### Subpart 1: Workforce development councils
+
+> Subpart 1: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+- [Section 479: Establishment of workforce development councils](sections/0479-establishment-of-workforce-development-councils.md)
+- [Section 480: Disestablishment of workforce development councils](sections/0480-disestablishment-of-workforce-development-councils.md)
+- [Section 481: Incorporation](sections/0481-incorporation.md)
+- [Section 482: Functions of workforce development councils](sections/0482-functions-of-workforce-development-councils.md)
+- [Section 483: Workforce development council’s functions in relation to wananga](sections/0483-workforce-development-councils-functions-in-relation-to-wananga.md)
+- [Section 484: Workforce development council must not operate registered establishment](sections/0484-workforce-development-council-must-not-operate-registered-establishmen.md)
+- [Section 485: Duties of workforce development councils](sections/0485-duties-of-workforce-development-councils.md)
+- [Section 486: Annual fee payable by workforce development council](sections/0486-annual-fee-payable-by-workforce-development-council.md)
+- [Section 487: Qualifications Authority may issue quality assurance improvement notice](sections/0487-qualifications-authority-may-issue-quality-assurance-improvement-notic.md)
+- [Section 488: Qualifications Authority may issue compliance notice](sections/0488-qualifications-authority-may-issue-compliance-notice.md)
+
+*Audit*
+
+- [Section 489: Application of Public Audit Act 2001](sections/0489-application-of-public-audit-act-2001.md)
+
+*Validity of acts*
+
+- [Section 490: Act in breach of statute invalid](sections/0490-act-in-breach-of-statute-invalid.md)
+- [Section 491: Some natural person acts protected](sections/0491-some-natural-person-acts-protected.md)
+
+#### Subpart 2: Apprenticeships
+
+> Subpart 2: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+- [Section 492: Interpretation](sections/0492-interpretation.md)
+- [Section 493: Apprenticeship training activities must be included in proposed plan](sections/0493-apprenticeship-training-activities-must-be-included-in-proposed-plan.md)
+- [Section 494: Duties of persons carrying out apprenticeship training activities](sections/0494-duties-of-persons-carrying-out-apprenticeship-training-activities.md)
+- [Section 495: Minister may issue apprenticeship training code](sections/0495-minister-may-issue-apprenticeship-training-code.md)
+- [Section 496: Availability of apprenticeship training code](sections/0496-availability-of-apprenticeship-training-code.md)
+- [Section 497: Apprenticeship training code to be taken into account by mediator, Employment Relations Authority, and Employment Court](sections/0497-apprenticeship-training-code-to-be-taken-into-account-by-mediator-empl.md)
+- [Section 498: Application of Legislation Act 2012 to apprenticeship training code](sections/0498-application-of-legislation-act-2012-to-apprenticeship-training-code.md)
+
+#### Subpart 3: Training levy
+
+> Subpart 3: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+> Heading: inserted, on 1 April 2020, by section 70 of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+
+- [Section 499: Interpretation](sections/0499-interpretation.md)
+- [Section 500: Purpose of levy](sections/0500-purpose-of-levy.md)
+
+*Imposition of levy*
+
+- [Section 501: Levy may be imposed by Order in Council](sections/0501-levy-may-be-imposed-by-order-in-council.md)
+- [Section 502: Restrictions on making of levy orders](sections/0502-restrictions-on-making-of-levy-orders.md)
+- [Section 503: Matters to be specified in levy orders](sections/0503-matters-to-be-specified-in-levy-orders.md)
+- [Section 504: Purposes for which levy may be required](sections/0504-purposes-for-which-levy-may-be-required.md)
+- [Section 505: Levy order may require provision of information](sections/0505-levy-order-may-require-provision-of-information.md)
+- [Section 506: Orders are confirmable instruments](sections/0506-orders-are-confirmable-instruments.md)
+- [Section 507: Expiry of levy orders](sections/0507-expiry-of-levy-orders.md)
+
+*Ballots*
+
+- [Section 508: Independent returning officer must conduct ballot](sections/0508-independent-returning-officer-must-conduct-ballot.md)
+- [Section 509: Workforce development council must identify potential members of levy group](sections/0509-workforce-development-council-must-identify-potential-members-of-levy.md)
+- [Section 510: Returning officer must notify potential members of levy group](sections/0510-returning-officer-must-notify-potential-members-of-levy-group.md)
+- [Section 511: Commission must resolve coverage disputes](sections/0511-commission-must-resolve-coverage-disputes.md)
+- [Section 512: Population to be balloted](sections/0512-population-to-be-balloted.md)
+- [Section 513: Requirements of ballot papers](sections/0513-requirements-of-ballot-papers.md)
+- [Section 514: Returning officer must count votes](sections/0514-returning-officer-must-count-votes.md)
+- [Section 515: Returning officer must keep ballot papers, etc](sections/0515-returning-officer-must-keep-ballot-papers-etc.md)
+
+*Collection of levy*
+
+- [Section 516: Levy is payable by qualifying members to workforce development council](sections/0516-levy-is-payable-by-qualifying-members-to-workforce-development-council.md)
+- [Section 517: Certificate of exemption](sections/0517-certificate-of-exemption.md)
+- [Section 518: Method of collecting levy](sections/0518-method-of-collecting-levy.md)
+- [Section 519: Levy order may provide for collection by agent](sections/0519-levy-order-may-provide-for-collection-by-agent.md)
+
+*Duties of workforce development councils and others in relation to levies*
+
+- [Section 520: Levy funds must be kept in separate bank accounts and used only for authorised purposes](sections/0520-levy-funds-must-be-kept-in-separate-bank-accounts-and-used-only-for-au.md)
+- [Section 521: Duty to keep records](sections/0521-duty-to-keep-records.md)
+- [Section 522: Duty to provide annual report](sections/0522-duty-to-provide-annual-report.md)
+- [Section 523: Duty to protect commercially sensitive information](sections/0523-duty-to-protect-commercially-sensitive-information.md)
+
+*Disputes*
+
+- [Section 524: Arbitration or mediation system must be established](sections/0524-arbitration-or-mediation-system-must-be-established.md)
+- [Section 525: Disputes about coverage](sections/0525-disputes-about-coverage.md)
+- [Section 526: Appeals to District Court](sections/0526-appeals-to-district-court.md)
+
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
@@ -2040,6 +2196,10 @@
 - [Schedule 16: Administrative provisions applying to the Agency continued by section 270](schedules/0016-administrative-provisions-applying-to-the-agency-continued-by-section.md) *(repealed)*
 - [Schedule 17: Administrative provisions applying to the Service continued by section 279](schedules/0017-administrative-provisions-applying-to-the-service-continued-by-section.md) *(repealed)*
 - [Schedule 18: Administrative provisions applying to Tertiary Research Board](schedules/0018-administrative-provisions-applying-to-tertiary-research-board.md) *(repealed)*
-- [Schedule 19: Transitional and savings provisions relating to councils of tertiary institutions](schedules/0019-transitional-and-savings-provisions-relating-to-councils-of-tertiary-i/index.md)
+- [Schedule 19: Transitional and savings provisions relating to councils of tertiary institutions](schedules/0019-transitional-and-savings-provisions-relating-to-councils-of-tertiary-i/index.md) *(repealed)*
 - [Schedule 20: Transitional and savings provisions relating to other matters](schedules/0020-transitional-and-savings-provisions-relating-to-other-matters/index.md)
 - [Schedule 21: Governance provisions of Teaching Council](schedules/0021-governance-provisions-of-teaching-council/index.md)
+- [Schedule 22: NZIST’s charter](schedules/0022-nzists-charter.md)
+- [Schedule 23: Provisions applying on dissolution of NZIST subsidiary](schedules/0023-provisions-applying-on-dissolution-of-nzist-subsidiary/index.md)
+- [Schedule 24: Matters to be specified in levy orders](schedules/0024-matters-to-be-specified-in-levy-orders.md)
+- [Schedule 25: Further provisions of Act that apply and do not apply to NZIST subsidiaries](schedules/0025-further-provisions-of-act-that-apply-and-do-not-apply-to-nzist-subsidi.md)

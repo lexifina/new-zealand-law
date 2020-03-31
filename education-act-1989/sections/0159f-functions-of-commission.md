@@ -44,7 +44,19 @@
 
   - **(e)** to undertake any functions delegated to the Commission, including (without limitation) functions relating to the funding of organisations other than under section 159YA or 159ZC; and
 
-  - **(f)** to undertake any other function given by this Act, the Industry Training Act 1992, the Modern Apprenticeship Training Act 2000, or any other enactment.
+  - **(ea)** to ensure the availability within industry of high-quality vocational education and training; and
+
+  - **(eb)** to promote the availability of vocational education and training to people of a kind or description specified in the Commission’s statement of intent as people to whom that training has not traditionally been available (whether within a particular industry or industries, or generally); and
+
+  - **(ec)** to develop and recommend to the Minister an apprenticeship training code for the purposes of section 495; and
+
+  - **(ed)** to make the apprenticeship training code available as required by section 496; and
+
+  - **(ee)** to monitor the performance of persons carrying out apprenticeship training activities (whether or not under a plan) to ensure that they comply with the apprenticeship training code; and
+
+  - **(ef)** to exercise the powers and perform the functions of the Commission under subpart 3 of Part 34 (which relates to work-based training levies); and
+
+  - **(f)** to undertake any other function given by this Act or any other enactment.
 
   - **(g)**
 
@@ -66,4 +78,11 @@
 - Section 159F(1)﻿(d): replaced, on 1 January 2008, by section 14(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)﻿(da): inserted, on 1 January 2008, by section 14(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)﻿(e): amended, on 1 January 2008, by section 14(5) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159F(1)﻿(ea): inserted, on 1 April 2020, by section 9(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159F(1)﻿(eb): inserted, on 1 April 2020, by section 9(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159F(1)﻿(ec): inserted, on 1 April 2020, by section 9(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159F(1)﻿(ed): inserted, on 1 April 2020, by section 9(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159F(1)﻿(ee): inserted, on 1 April 2020, by section 9(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 159F(1)﻿(ef): inserted, on 1 April 2020, by section 9(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 159F(1)﻿(g): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 159F(1)﻿(f): amended, on 1 April 2020, by section 9(2) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
