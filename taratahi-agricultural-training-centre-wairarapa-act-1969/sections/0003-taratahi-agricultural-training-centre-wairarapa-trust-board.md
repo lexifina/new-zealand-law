@@ -10,7 +10,7 @@
 
   - **(c)** 1 member to be appointed on the nomination of the Federated Farmers of New Zealand Wairarapa Provincial District Incorporated:
 
-  - **(d)** 1 member to be appointed on the nomination of the Agriculture Industry Training Organisation Incorporated:
+  - **(d)** 1 member appointed on the nomination of the workforce development council whose specified industry coverage includes agriculture:
 
   - **(e)**
 
@@ -32,14 +32,14 @@
 
 ## History
 
-- Section 3 heading: amended, on 22 October 1981, pursuant to section 3(2)(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
-- Section 3(1): amended, on 22 October 1981, pursuant to section 3(2)(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
+- Section 3 heading: amended, on 22 October 1981, pursuant to section 3(2)﻿(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
+- Section 3(1): amended, on 22 October 1981, pursuant to section 3(2)﻿(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 - Section 3(2): substituted, on 8 March 1985, by section 2 of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1985 (1985 No 39).
-- Section 3(2)(d): amended, on 7 July 2010, by section 4 of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2010 (2010 No 89).
-- Section 3(2)(e): repealed, on 2 September 1996, by section 2(1)(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
-- Section 3(2)(g): amended, on 1 March 1998, pursuant to section 5(1)(a) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- Section 3(2)(h): substituted, on 2 September 1996, by section 2(1)(c) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
+- Section 3(2)﻿(d): replaced, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 3(2)﻿(e): repealed, on 2 September 1996, by section 2(1)﻿(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
+- Section 3(2)﻿(g): amended, on 1 March 1998, pursuant to section 5(1)﻿(a) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 3(2)﻿(h): substituted, on 2 September 1996, by section 2(1)﻿(c) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
 - Section 3(2A): inserted, on 2 September 1996, by section 2(2) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
 - Section 3(2B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 3(3): amended, on 1 March 1998, pursuant to section 5(1)(a) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 3(3): amended, on 1 March 1998, pursuant to section 5(1)﻿(a) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 3(4): repealed, on 12 December 2000, by section 3(2) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2000 (2000 No 83).

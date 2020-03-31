@@ -8,4 +8,4 @@
 
 ## History
 
-- Schedule heading: amended, on 22 October 1981, pursuant to section 3(2)(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
+- Schedule heading: amended, on 22 October 1981, pursuant to section 3(2)﻿(b) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).

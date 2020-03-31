@@ -31,9 +31,9 @@
 
 ## History
 
-- Section 9(1)(a): amended, on 22 October 1981, pursuant to section 3(2)(a) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
-- Section 9(1)(e): amended, on 22 October 1981, pursuant to section 3(2)(a) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
-- Section 9(2)(a): amended, 19 December 2002, by section 3 of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2002 (2002 No 76).
-- Section 9(2)(c): amended, on 22 October 1981, by section 3(2)(a) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
-- Section 9(1)(g): amended, on 7 September 1990, pursuant to section 34(b) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Section 9(1)﻿(a): amended, on 22 October 1981, pursuant to section 3(2)﻿(a) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
+- Section 9(1)﻿(e): amended, on 22 October 1981, pursuant to section 3(2)﻿(a) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
+- Section 9(2)﻿(a): amended, 19 December 2002, by section 3 of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2002 (2002 No 76).
+- Section 9(2)﻿(c): amended, on 22 October 1981, by section 3(2)﻿(a) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
+- Section 9(1)﻿(g): amended, on 7 September 1990, pursuant to section 34(b) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
 - Section 9(2A): inserted, on 9 October 1975, by section 3(2) of the Wairarapa Cadet Training Farm Amendment Act 1975 (1975 No 110).
