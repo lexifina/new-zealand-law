@@ -30,8 +30,6 @@
 
   **income** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
-  **Income Test 3** means that the applicable rate of veterans’ pension must be reduced by 70 cents for every $1 of the combined income of the person receiving a veteran’s pension and his or her spouse or partner that is in excess of $100 per week
-
   **living alone**, in relation to a single person, has the meaning given to it by section 159
 
   **New Zealand superannuation** means New Zealand superannuation paid or payable under the New Zealand Superannuation and Retirement Income Act 2001
@@ -73,4 +71,5 @@
 - Section 158(1) *dependent child* paragraph (d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 158(1) *full-time employment*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 158(1) *income*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 158(1) *Income Test 3*: repealed, on 1 April 2020, by section 18 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 158(2)﻿(b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

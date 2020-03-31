@@ -60,6 +60,8 @@
 
   - **(29)** section 170 (annual adjustment of rates of veteran's pension):
 
+  - **(29A)** section 171 (abatement of veteran’s pension):
+
   - **(30)** section 174 (lump sum payment on death):
 
   - **(31)** section 208 (payments to persons other than claimants):
@@ -88,4 +90,5 @@
 
 ## History
 
+- Section 265(1)﻿(29A): inserted, on 1 April 2020, by section 20 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 265(1)﻿(40): amended, on 21 January 2019, by section 12 of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).

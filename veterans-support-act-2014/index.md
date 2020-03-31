@@ -334,7 +334,7 @@
 - [Section 168: Commencement of veteran’s pension](sections/0168-commencement-of-veterans-pension.md)
 - [Section 169: Rates of veteran's pension](sections/0169-rates-of-veteran-s-pension.md)
 - [Section 170: Annual adjustment of rates of veteran's pension](sections/0170-annual-adjustment-of-rates-of-veteran-s-pension.md)
-- [Section 171: Abatement of veteran's pension](sections/0171-abatement-of-veteran-s-pension.md)
+- [Section 171: Abatement of veteran’s pension](sections/0171-abatement-of-veterans-pension.md)
 - [Section 172: Election if spouse or partner not entitled to superannuation or veteran's pension](sections/0172-election-if-spouse-or-partner-not-entitled-to-superannuation-or-vetera.md)
 - [Section 173: Entitlement to veteran's pension for spouses or partners of persons in long-term residential care in hospital or rest home](sections/0173-entitlement-to-veteran-s-pension-for-spouses-or-partners-of-persons-in.md)
 
