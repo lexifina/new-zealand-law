@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9):
 Part 4
 
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
+
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
 Part 5
 

@@ -30,9 +30,13 @@ National Animal Ethics Advisory Committee
 
 National Animal Welfare Advisory Committee
 
+New Zealand Institute of Skills and Technology established under Part 15A of the Education Act 1989 and its subsidiaries
+
 The New Zealand Conservation Authority
 
 The New Zealand Fish and Game Council
+
+> Schedule 2 Part 2: amended, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 > Schedule 2 Part 2: amended, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 
