@@ -32,7 +32,7 @@
 
 | *What are they?* |  | *Definition* |
 | --- | --- | --- |
-| These are tertiary institutions (for example, colleges of education, polytechnics, specialist colleges, universities, or wananga) that are bodies corporate established under the Education Act 1989 |  | An institution established under Part 14 of the Education Act 1989 |
+| These are tertiary institutions (for example, colleges of education, the New Zealand Institute of Skills and Technology, specialist colleges, universities, or wananga) that are bodies corporate established under the Education Act 1989 |  | An institution established under Part 14 of the Education Act 1989 |
 
 - **(1A)** Despite section 5(3) of the Companies Act 1993, a Crown entity subsidiary must be a company incorporated under that Act.
 
@@ -41,4 +41,5 @@
 ## History
 
 - Section 7(1)﻿(c): amended, on 18 July 2013, by section 4(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 7(1)﻿(e): amended, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 7(1A): inserted, on 18 July 2013, by section 4(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
