@@ -20,7 +20,7 @@
 
 - **(3)** In addition to meeting a requirement of subsection (2), 1 of the following requirements must be met at the time the payment is made:
 
-  - **(a)** the person holds an RWT exemption certificate:
+  - **(a)** the person has RWT-exempt status under section RE 27:
 
   - **(b)** the payment is made in whole or in part in carrying on a taxable activity, whether or not the person acts as agent or trustee for another person:
 
@@ -28,7 +28,9 @@
 
   - **(d)** the payment is a taxable Maori authority distribution:
 
-  - **(e)** the payment is a replacement payment under a share-lending arrangement.
+  - **(e)** the payment is a replacement payment under a share-lending arrangement:
+
+  - **(f)** the person is a custodial institution that pays on or transfers an amount of investment income to an end investor, *see* section RE 10C.
 
 ### When person not treated as resident or carrying on taxable activity
 
@@ -60,14 +62,25 @@
 
   - **(a)** the close of trading spot exchange rate on the first working day of the month after the month in which the day the RWT is withheld; or
 
-  - **(b)** a conversion rate applying under section OB 60(6) (Imputation credits attached to dividends) if the resident passive income is a dividend and the person required to withhold RWT under subsection (5) is an Australian ICA company that chooses to use that rate.
+  - **(b)** a conversion rate applying under section OB 60(6) (Imputation credits attached to dividends) if the resident passive income is a dividend and the person required to withhold RWT under subsection (5) is an Australian ICA company that chooses to use that rate; or
 
-*Defined in this Act: amount, Australian ICA company, close of trading spot exchange rate, Commissioner, company, dividend, fixed establishment, income tax, interest, money lent, New Zealand, pay, replacement payment, resident in New Zealand, resident passive income, RWT, RWT exemption certificate, share, share-lending arrangement, taxable activity, taxable Maori authority distribution, trustee, working day*
+  - **(c)** the exchange rate on the date on which the payment of income is received.
+
+*Defined in this Act: amount, Australian ICA company, close of trading spot exchange rate, Commissioner, company, custodial institution, dividend, end investor, fixed establishment, income tax, investment income, interest, money lent, New Zealand, pay, replacement payment, resident in New Zealand, resident passive income, RWT, RWT-exempt status, share, share-lending arrangement, taxable activity, taxable Maori authority distribution, trustee, working day*
 
 ## History
 
 - Section RE 4(1): amended (with effect on 1 April 2008), on 27 February 2014, by section 125(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section RE 4(3)﻿(a): amended, on 1 April 2020, by section 219(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 4(3)﻿(f): inserted, on 1 April 2020, by section 180(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RE 4(4)﻿(a): replaced (with effect on 1 April 2008), on 27 February 2014, by section 125(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RE 4(4)﻿(b): replaced (with effect on 1 April 2008), on 27 February 2014, by section 125(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RE 4(6): amended (with effect on 30 June 2009), on 6 October 2009, by section 527(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RE 4(7)﻿(b): amended, on 1 April 2020, by section 180(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RE 4(7)﻿(c): inserted, on 1 April 2020, by section 180(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RE 4 list of defined terms *custodial institution*: inserted, on 1 April 2020, by section 180(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RE 4 list of defined terms *end investor*: inserted, on 1 April 2020, by section 180(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RE 4 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 527(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RE 4 list of defined terms *investment income*: inserted, on 1 April 2020, by section 180(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RE 4 list of defined terms *RWT-exempt status*: inserted, on 1 April 2020, by section 219(2)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 4 list of defined terms *RWT exemption certificate*: repealed, on 1 April 2020, by section 219(2)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

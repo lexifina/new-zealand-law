@@ -14,6 +14,12 @@
 
 ### Exemption continuing
 
-- **(3)** This section does not apply for resident passive income if the person continues to hold an RWT exemption certificate.
+- **(3)** This section does not apply for resident passive income if the person’s RWT-exempt status continues.
 
-*Defined in this Act: amount of tax, Commissioner, NRWT, pay, registered person, resident passive income, RWT, RWT exemption certificate, taxable activity*
+*Defined in this Act: amount of tax, Commissioner, NRWT, pay, registered person, resident passive income, RWT, RWT-exempt status, taxable activity*
+
+## History
+
+- Section RA 16(3): amended, on 1 April 2020, by section 181(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RA 16 list of defined terms *RWT-exempt status*: inserted, on 1 April 2020, by section 181(2)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RA 16 list of defined terms *RWT exemption certificate*: repealed, on 1 April 2020, by section 181(2)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

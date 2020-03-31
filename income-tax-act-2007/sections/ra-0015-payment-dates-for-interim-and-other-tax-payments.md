@@ -48,27 +48,15 @@
 
 ### When payment due in December
 
-- **(4)** Despite subsection (2), for the purposes of this section and the payment of PAYE and ESCT to the Commissioner, if the month referred to in subsection (3) is December, the payment is due by 15 January.
+- **(4)** Despite subsection (2), for the purposes of this section and the payment of PAYE and ESCT to the Commissioner, if the month referred to in subsection (3)﻿(a)﻿(ii) is December, the payment is due by 15 January.
 
 ### Discrepancies
 
-- **(5)** Subsection (6)—
-
-  - **(a)** applies when a discrepancy arises in the information that a person is required to provide under,—
-
-    - **(i)** for resident passive income, section 51(1), (4), or (5) of the Tax Administration Act 1994:
-
-    - **(ii)** for non-resident passive income, section 49(1) or (2) of that Act:
-
-  - **(b)** does not apply to an unpaid amount that the Commissioner assesses for a particular return period.
+- **(5)**
 
 ### Payment dates
 
-- **(6)** If an amount of RWT or NRWT remains unpaid, the person required to withhold the amount must pay it to the Commissioner no later than—
-
-  - **(a)** 20 April after the end of the tax year in relation to information provided under section 49(1) or 51(1) of the Tax Administration Act 1994:
-
-  - **(b)** the last date for providing the information, in relation to information provided under section 49(2) or 51(4) or (5) of that Act.
+- **(6)**
 
 ### Non-resident passive income
 
@@ -91,6 +79,11 @@
 - Section RA 15(3)﻿(b): amended, on 1 July 2016, by section 48(2)﻿(a) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15(3)﻿(b): amended, on 1 July 2016, by section 48(2)﻿(b) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15(3)﻿(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 492(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15(4): amended, on 1 April 2020, by section 180(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RA 15(5) heading: repealed, on 1 April 2020, pursuant to section 180(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RA 15(5): repealed, on 1 April 2020, by section 180(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RA 15(6) heading: repealed, on 1 April 2020, pursuant to section 180(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RA 15(6): repealed, on 1 April 2020, by section 180(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RA 15 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 492(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15 list of defined terms *residential land purchase amount*: inserted, on 1 July 2016, by section 48(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 524(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

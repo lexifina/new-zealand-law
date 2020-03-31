@@ -42,11 +42,7 @@
 
   - **(b)** the holder has not applied for a refund under subsection (4) in relation to the amount; and
 
-  - **(c)** they provide, in relation to the amount,—
-
-    - **(i)** a statement that they will not include particulars in an RWT withholding reconciliation statement made under section 51 of the Tax Administration Act 1994; and
-
-    - **(ii)** the disclosure information required by section 52 of that Act.
+  - **(c)** they provide, in relation to the amount, a statement that they will not include particulars in their investment income information under sections 25F to 25H and make disclosure under section 25N of the Tax Administration Act 1994.
 
 ### Use of refund
 
@@ -62,6 +58,7 @@
 - Section RM 8(4): added (with effect on 1 April 2008), on 7 December 2009, by section 117(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8(5) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 117(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8(5): added (with effect on 1 April 2008), on 7 December 2009, by section 117(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RM 8(5)﻿(c): replaced, on 1 April 2020, by section 233(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RM 8(6) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 117(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8(6): added (with effect on 1 April 2008), on 7 December 2009, by section 117(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -69,5 +66,6 @@
 - Section RM 8 list of defined terms *corresponding income year*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8 list of defined terms *FIF*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8 list of defined terms *Inland Revenue Acts*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RM 8 list of defined terms *investment income information*: inserted, on 1 April 2020, by section 233(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RM 8 list of defined terms *notify*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8 list of defined terms *resident passive income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

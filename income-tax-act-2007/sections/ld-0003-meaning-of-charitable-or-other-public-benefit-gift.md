@@ -4,7 +4,13 @@
 
 - **(1)** For the purposes of sections DB 41 and DV 12 (which relate to deductions for gifts of money), and this subpart, a **charitable or other public benefit gift**—
 
-  - **(a)** means a gift of money of $5 or more that is paid to a society, institution, association, organisation, trust, or fund, described in subsection (2) or listed in schedule 32 (Recipients of charitable or other public benefit gifts) (the *entity*):
+  - **(a)** means a gift of money of $5 or more that is paid to a society, institution, association, organisation, trust, or fund (the *entity*), if—
+
+    - **(i)** the entity is described in subsection (2)﻿(a), (ab), (b), (c), or (d), and the name of the entity is on the list published by the Commissioner under section 41A(14) to (16) of the Tax Administration Act 1994:
+
+    - **(ii)** the entity is described in subsection (2)﻿(ac), (bb), or (bc):
+
+    - **(iii)** the name of the entity is listed in schedule 32 (Recipients of charitable or other public benefit gifts):
 
   - **(b)** includes a subscription of $5 or more paid to an entity only if the subscription does not confer any rights arising from membership in that entity or any other society, institution, association, organisation, trust, or fund:
 
@@ -38,13 +44,20 @@
 
   - **(d)** a public fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a).
 
-*Defined in this Act: charitable or other public benefit gift, charitable purpose, community housing entity, New Zealand, pay, tertiary education institution*
+### Exception for certain entities
+
+- **(3)** Despite subsection (2)﻿(a), (b), (c), and (d), a society, institution, association, organisation, trust, or fund is not a relevant entity for the purposes of subsection (1) if the society, institution, association, organisation, trust, or fund,—
+
+  - **(a)** is not a tax charity, because it is not registered as a charitable entity under the Charities Act 2005; and
+
+  - **(b)** in the opinion of the Commissioner, is eligible to be registered as a charitable entity under that Act.
+
+*Defined in this Act: charitable or other public benefit gift, charitable purpose, community housing entity, New Zealand, pay, tax charity, tertiary education institution*
 
 ## History
 
 - Section LD 3(1): amended (with effect on 1 April 2008), on 23 March 2020, by section 157(1) (and see section 157(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section LD 3(1)﻿(a): amended (with effect on 1 April 2008), on 18 March 2019, by section 230(1) (and see section 230(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section LD 3(1)﻿(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 201(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section LD 3(1)﻿(a): replaced, on 1 April 2020, by section 231(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LD 3(1)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 201(2)﻿(a) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(1)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 201(2)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(1)﻿(c): replaced (with effect on 1 April 2008), on 23 March 2020, by section 157(2) (and see section 157(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -54,8 +67,11 @@
 - Section LD 3(2)﻿(ac): amended, on 29 March 2018 (with effect on 14 April 2014), by section 157 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LD 3(2)﻿(bb): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LD 3(2)﻿(bc): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 201(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section LD 3(3) heading: inserted, on 1 April 2020, by section 231(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section LD 3(3): inserted, on 1 April 2020, by section 231(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LD 3 list of defined terms *charitable or other public benefit*: repealed (with effect on 1 April 2008), on 2 November 2012, by section 115(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section LD 3 list of defined terms *charitable or other public benefit gift*: inserted (with effect on 1 April 2008), on 2 November 2012, by section 115(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section LD 3 list of defined terms *community housing entity*: inserted, on 30 June 2014, by section 131(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LD 3 list of defined terms *gift*: repealed (with effect on 1 April 2008), on 2 November 2012, by section 115(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LD 3 list of defined terms *tax charity*: inserted, on 1 April 2020, by section 231(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LD 3 list of defined terms *tertiary education institution*: inserted (with effect on 1 April 2008), on 24 February 2016, by section 201(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

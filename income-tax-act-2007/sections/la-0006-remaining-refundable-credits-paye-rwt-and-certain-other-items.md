@@ -22,7 +22,11 @@
 
   - **(f)** section LS 1 (Tax credits for multi-rate PIEs):
 
-  - **(g)** section LS 2 (Tax credits for investors in multi-rate PIEs), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
+  - **(g)** section LS 2 (Tax credits for investors in multi-rate PIEs) and the person is not a natural person, or is a natural person who—
+
+    - **(i)** has the tax credit as a beneficiary of a trust:
+
+    - **(ii)** uses the tax credit in the calculation of their PIE schedular income under section HM 36B (Calculating PIE schedular income adjustments for natural person investors):
 
   - **(h)** section LS 3 (Tax credits for zero-rated investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 
@@ -50,7 +54,7 @@
 
 - **(3)** The Commissioner may amend an assessment or a determination to give effect to this section despite the time bar.
 
-*Defined in this Act: assessment, Commissioner, income tax liability, PAYE, provisional tax, RWT, tax credit, tax year, time bar*
+*Defined in this Act: assessment, Commissioner, income tax liability, PAYE, PIE schedular income, provisional tax, RWT, tax credit, tax year, time bar*
 
 ## History
 
@@ -62,7 +66,7 @@
 - Section LA 6(1)﻿(f): added (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6(1)﻿(f): amended, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)﻿(f): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 308(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LA 6(1)﻿(g): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)﻿(g): replaced, on 1 April 2020, by section 156(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LA 6(1)﻿(h): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)﻿(i): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)﻿(ib): inserted, on 1 April 2018, by section 152(1) (and see section 152(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -70,3 +74,4 @@
 - Section LA 6(2)﻿(d): amended, on 29 March 2018 (with effect on 1 April 2017), by section 152(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LA 6 compare note: amended (with effect on 1 April 2008), on 17 July 2013, by section 68(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6 compare note: amended, on 1 April 2008, by section 433(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LA 6 list of defined terms *PIE schedular income*: inserted, on 1 April 2020, by section 156(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

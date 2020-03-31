@@ -4,6 +4,8 @@
 
 - **(1)** Income derived directly or indirectly from a business carried on by, or for, or for the benefit of a trust, society, or institution of a kind referred to in section CW 41(1) is exempt income if—
 
+  - **(aa)** the entity carrying on the business is, at the time that the income is derived, registered as a charitable entity under the Charities Act 2005; and
+
   - **(a)** the trust, society, or institution carries out its charitable purposes in New Zealand; and
 
   - **(b)** the trustee or trustees of the trust, the society, or the institution is or are, at the time that the income is derived, a tax charity; and
@@ -125,6 +127,7 @@
 
 ## History
 
+- Section CW 42(1)﻿(aa): inserted, on 1 April 2020, by section 141(1) (and see section 141(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 42(1)﻿(b): amended, on 1 July 2008, by section 21(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 42(1)﻿(c): replaced (with effect on 1 July 2008), on 24 February 2016, by section 84(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CW 42(2): substituted, on 1 April 2008, by section 332 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

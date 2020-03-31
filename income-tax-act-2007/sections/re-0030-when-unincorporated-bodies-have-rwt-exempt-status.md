@@ -1,10 +1,10 @@
-# Section RE 30: When unincorporated bodies hold certificates
+# Section RE 30: When unincorporated bodies have RWT-exempt status
 
 ### When this section applies
 
 - **(1)** This section applies when—
 
-  - **(a)** an unincorporated body that is carrying on a taxable activity holds an RWT exemption certificate; and
+  - **(a)** an unincorporated body that is carrying on a taxable activity has RWT-exempt status; and
 
   - **(b)** the exemption relates to the carrying on of the taxable activity.
 
@@ -56,9 +56,13 @@
 
   **member** means a partner, joint venturer, a trustee, or a member of a body.
 
-*Defined in this Act: amount, member, notify, partner, partnership, pay, RWT, RWT exemption certificate, RWT rules, taxable activity, trustee*
+*Defined in this Act: amount, member, notify, partner, partnership, pay, RWT, RWT-exempt status, RWT rules, taxable activity, trustee*
 
 ## History
 
+- Section RE 30 heading: amended, on 1 April 2020, by section 229(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 30(1)﻿(a): amended, on 1 April 2020, by section 229(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 30(10) *partnership* and *partner*: repealed, on 1 April 2008, by section 22(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section RE 30 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RE 30 list of defined terms *RWT-exempt status*: inserted, on 1 April 2020, by section 229(3)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 30 list of defined terms *RWT exemption certificate*: repealed, on 1 April 2020, by section 229(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

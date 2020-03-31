@@ -4,28 +4,50 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person (the **payer**) is required to withhold and pay to the Commissioner—
-
-    - **(i)** RWT in relation to a payment to another person (the **payee**) of resident passive income that is interest or a dividend treated as interest; or
-
-    - **(ii)** NRWT in relation to a payment to the payee of non-resident passive income; and
+  - **(a)** a person (the *payer*) is required to withhold an amount of tax for resident passive income or non-resident passive income in relation to a payment to another person (the *payee*); and
 
   - **(b)** the payer, through an error, does not withhold some or all of the amount.
 
-### Amount withheld from later payment or recovered
+### Adjustments for errors
 
-- **(2)** The payer may—
+- **(2)** To correct the error, the payer may make an adjustment by—
 
-  - **(a)** subtract from a later payment to the payee an amount to correct the deficiency; or
+  - **(a)** subtracting from a later payment to the payee an amount to correct the deficiency; or
 
-  - **(b)** recover from the payee an amount to correct the deficiency.
+  - **(b)** recovering from the payee an amount to correct the deficiency; or
 
-### Requirements when withholding from later payment
+  - **(c)** for a non-cash dividend, adjusting the amount that is subject to tax.
 
-- **(3)** For the purposes of subsection (2)﻿(a),—
+### Timing of and limitations on adjustments
 
-  - **(a)** the later payment must be a payment of interest, a dividend treated as interest, or a payment of non-resident passive income, as applicable; and
+- **(3)** Subject to subsection (4),—
 
-  - **(b)** the payment must be made in the same tax year in which the first payment is made.
+  - **(a)** for an adjustment for an error discovered in the tax year in which it is made (*year 1*), the payer must, if it is reasonably practical to do so, make the adjustment under subsection (2) by the next regular reporting date for the delivery of investment income information relating to the payee:
 
-*Defined in this Act: amount, Commissioner, dividend treated as interest, interest, non-resident passive income, NRWT, pay, resident passive income, RWT, tax year*
+  - **(b)** for an adjustment for an error discovered in a tax year following that in which the error is made (*year 2*), the payer may make an adjustment under subsection (2) by the next regular reporting date in year 2 but only to the extent to which the total adjustments made by the payer in year 2 relating to year 1 are no more than the greater of—
+
+    - **(i)** $2,000; or
+
+    - **(ii)** 5% of the payer’s withholding liability for RWT or NRWT, as applicable, for the tax year in which the first payment is made to the payee.
+
+### Requirements when recovering amounts from payees
+
+- **(4)** For the purposes of subsection (2)﻿(b), the recovery action must be taken in the same tax year in which the error is made.
+
+### When adjustments made
+
+- **(5)** An adjustment under this section is treated as made on the due date for the amount of tax referred to in subsection (1)﻿(a).
+
+### Notifying Commissioner of adjustments
+
+- **(6)** The payer must notify the Commissioner of an adjustment made under subsection (3)﻿(b) at the time it is made, including in their notification—
+
+  - **(a)** the information in schedule 6, table 1, rows 1 to 7, 10, 16, and 22 of the Tax Administration Act 1994, as applicable; and
+
+  - **(b)** adjustments to the items referred to in schedule 6, table 1, rows 8, 9, 11, 14, 15, and 21 of that Act, as applicable.
+
+*Defined in this Act: amount, amount of tax, Commissioner, non-cash dividend, non-resident passive income, notify, NRWT, pay, resident passive income, RWT, tax year*
+
+## History
+
+- Section RA 11: replaced, on 1 April 2020, by section 178 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

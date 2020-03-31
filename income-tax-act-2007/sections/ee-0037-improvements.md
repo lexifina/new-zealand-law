@@ -16,19 +16,15 @@
 
 - **(3)** For income years following the income year in which the person makes the improvement,—
 
-  - **(a)** a person who uses the diminishing value method or the straight-line method for the item that was improved may choose to apply subsection (4) or (5), if paragraph (ab) does not apply:
+  - **(a)** a person who uses the diminishing value method or the straight-line method for the item that was improved may choose to apply subsection (4) or (5):
 
-  - **(ab)** a person who uses the diminishing value method or the straight-line method for the item that was improved must use subsection (3B) if—
-
-    - **(i)** treating the improvement as an item, section EE 31(2A) does not apply, but section EE 31(3A) does apply; and
-
-    - **(ii)** the item that was improved is a grandparented structure, or is not a building, is not a used import car, is not an international aircraft, or has not been used or held for use in New Zealand as an item of depreciable property before the date on which the person acquires it:
+  - **(ab)**
 
   - **(b)** a person who uses the pool method for the item that was improved must apply subsections (6) and (7).
 
 ### Improvement compulsorily treated as separate item
 
-- **(3B)** For the purposes of subsection (3)﻿(ab), a person must treat the improvement as a separate item of depreciable property.
+- **(3B)**
 
 ### Improvement treated as separate item
 
@@ -60,16 +56,15 @@
 
   - **(b)** the improvement’s adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in section EE 21(5).
 
-*Defined in this Act: adjusted tax value, building, depreciable property, diminishing value method, grandparented structure, improvement, income year, international aircraft, maximum pooling value, New Zealand, pool, pool method, straight-line method*
+*Defined in this Act: adjusted tax value, building, depreciable property, diminishing value method, improvement, income year, maximum pooling value, pool, pool method, straight-line method*
 
 ## History
 
-- Section EE 37(3)﻿(a): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37(3)﻿(ab): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37(3)﻿(ab)﻿(i): substituted (with effect on 20 May 2010), on 21 December 2010, by section 50 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EE 37(3B) heading: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37(3B): inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)﻿(a): replaced, on 1 April 2020, by section 7(1) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 37(3)﻿(ab): repealed, on 1 April 2020, by section 7(1) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 37(3B) heading: repealed, on 1 April 2020, pursuant to section 7(2) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 37(3B): repealed, on 1 April 2020, by section 7(2) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 37 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37 list of defined terms *grandparented structure*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37 list of defined terms *international aircraft*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37 list of defined terms *New Zealand*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms *grandparented structure*: repealed, on 1 April 2020, by section 7(3) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 37 list of defined terms *international aircraft*: repealed, on 1 April 2020, by section 7(3) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 37 list of defined terms *New Zealand*: repealed, on 1 April 2020, by section 7(3) (and see section 7(4) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).

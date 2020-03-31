@@ -35,7 +35,7 @@
 
   - **(bb)** to a person that uses the AIM method for the tax year:
 
-  - **(c)** to a person liable to pay provisional tax who has not provided a return of income for the preceding tax year, and whose residual income tax for the tax year before the preceding tax year was $2,500 or less:
+  - **(c)** to a person liable to pay provisional tax who has not provided a return of income for the preceding tax year, and whose residual income tax for the tax year before the preceding tax year was $5,000 or less:
 
   - **(d)** in a transitional year.
 
@@ -79,7 +79,7 @@
 
 ### Persons with initial provisional tax liability
 
-- **(9)** A person with a new provisional tax liability who starts a taxable activity in a tax year is liable to pay interest calculated under section 120KC of the Tax Administration Act 1994 as if they were liable to pay provisional tax for the tax year—
+- **(9)** A person with an initial provisional tax liability who starts a taxable activity in a tax year is liable to pay interest calculated under section 120KC of the Tax Administration Act 1994 as if they were liable to pay provisional tax for the tax year—
 
   - **(a)** in 3 instalments under subsection (3) if they start a taxable activity at some time in the period that starts at the beginning of the corresponding income year and ends 30 days before the date of instalment B:
 
@@ -93,7 +93,7 @@
 
 ### Extension of time for return
 
-- **(10)** A person who has not provided a return of income for a preceding tax year and whose residual income tax for the tax year before the preceding tax year was $2,500 or less must pay provisional tax for the tax year on the instalment dates set out in section RC 13 or RC 14, as applicable.
+- **(10)** A person who has not provided a return of income for a preceding tax year and whose residual income tax for the tax year before the preceding tax year was $5,000 or less must pay provisional tax for the tax year on the instalment dates set out in section RC 13 or RC 14, as applicable.
 
 ### Transitional years
 
@@ -112,13 +112,16 @@
 ## History
 
 - Section RC 9(4)﻿(bb): inserted, on 1 April 2018, by section 37(1) (and see section 37(4) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 9(4)﻿(c): amended, on 1 April 2020, by section 24(1) (and see section 24(3) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section RC 9(4B) heading: inserted, on 1 April 2018, by section 37(2) (and see section 37(4) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 9(4B): inserted, on 1 April 2018, by section 37(2) (and see section 37(4) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 9(4C) heading: inserted, on 1 April 2019, by section 249(1) (and see section 249(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RC 9(4C): inserted, on 1 April 2019, by section 249(1) (and see section 249(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RC 9(6): amended, on 1 April 2018, by section 37(3) (and see section 37(4) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 9(7): amended, on 1 April 2008, by section 529(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 9(9): amended, on 1 April 2020, by section 170(1) (and see section 170(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RC 9(9): amended, on 1 April 2008, by section 529(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 9(9)﻿(b)﻿(ii): substituted, on 1 April 2008, by section 529(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 9(10): amended, on 1 April 2020, by section 24(2) (and see section 24(3) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section RC 9(13) heading: inserted (with effect on 1 April 2017), on 23 March 2020, by section 170(2) (and see section 170(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RC 9(13): inserted (with effect on 1 April 2017), on 23 March 2020, by section 170(2) (and see section 170(4) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

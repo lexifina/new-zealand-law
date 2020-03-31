@@ -56,7 +56,7 @@
 
 - **(5D)** Section LZ 14 (Research and development tax credits’ refundability: option for 2019–20 income year) may modify this section for a person’s research and development tax credits for the 2019–20 income year.
 
-*Defined in this Act: approved research provider, Commissioner, eligible research and development expenditure, ESCT, FBT, foreign attributed income, foreign income tax, imputation credit, income tax, non-refundable tax credit, PAYE, refundability cap, refundable tax credit, research and development tax credit, supplementary dividend, tax credit*
+*Defined in this Act: approved research provider, Commissioner, eligible research and development expenditure, ESCT, FBT, foreign attributed income, foreign income tax, imputation credit, income tax, levy body researcher, non-refundable tax credit, PAYE, refundability cap, refundable tax credit, research and development tax credit, supplementary dividend, tax credit*
 
 ## History
 

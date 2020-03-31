@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an investor in a multi-rate PIE derives income attributed under section CP 1 (Attributed income of investors in multi-rate PIEs) in an income year, and—
+- **(1)** This section applies when an investor in a multi-rate PIE, other than an investor who is a natural person, derives income attributed under section CP 1 (Attributed income of investors in multi-rate PIEs) in an income year, and—
 
   - **(a)** the prescribed investor rate for the investor in the relevant calculation period is more than zero; and
 
@@ -25,6 +25,10 @@
 
   - **(d)** an investor in the PIE when the calculation period falls in the tax year in which the person either becomes or ceases to be resident in New Zealand.
 
+### When this section also applies
+
+- **(1C)** When a trustee of a trust is an investor in a multi-rate PIE and an election is made in an income year (the *election year*) for the trust under section HC 33 (Choosing to satisfy income tax liability of trustee), this section also applies to the trustee for the income years that end before the election year and for which the election applies.
+
 ### When this section does not apply
 
 - **(2)** This section does not apply when—
@@ -33,27 +37,35 @@
 
   - **(b)** an amount of attributed PIE income is derived by a trustee who has chosen a prescribed investor rate referred to in schedule 6, table 1, row 5 or 7, as applicable:
 
-  - **(c)** a person to whom section HM 57B (Prescribed investor rates for new residents) applies chooses not to apply the section to determine their prescribed investor rate for a resident year.
+  - **(c)** a person to whom section HM 57B (Prescribed investor rates for new residents) applies chooses not to apply the section to determine their prescribed investor rate for a resident year:
+
+  - **(d)** an amount of PIE schedular income is derived by a natural person who is an investor in the PIE.
 
 ### Excluded income
 
 - **(3)** The amount is excluded income of the investor.
 
-*Defined in this Act: amount, attribution period, calculation period, excluded income, foreign investment PIE, income, income tax liability, income year, investor, multi-rate PIE, notified foreign investor, notified investor rate, pay, PIE, prescribed investor rate, quarter, resident in New Zealand, tax year, transitional resident*
+*Defined in this Act: amount, attribution period, calculation period, excluded income, foreign investment PIE, income, income tax liability, income year, investor, multi-rate PIE, natural person, notified foreign investor, notified investor rate, pay, PIE, PIE schedular income, prescribed investor rate, quarter, resident in New Zealand, tax year, transitional resident*
 
 ## History
 
 - Section CX 56: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 65(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 56(1): amended, on 1 April 2020, by section 103(1) (and see section 103(5) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CX 56(1)﻿(b): amended, on 1 October 2010, by section 5(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section CX 56(1B) heading: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 9(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56(1B): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 9(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CX 56(1C) heading: inserted, on 1 April 2020, by section 103(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CX 56(1C): inserted, on 1 April 2020, by section 103(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CX 56(2)﻿(b): amended, on 1 April 2012 (applying for the 2012–13 and later income years), by section 9(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56(2)﻿(b): amended, on 29 August 2011, by section 9(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56(2)﻿(b): amended, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by section 8(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CX 56(2)﻿(c): inserted, on 1 April 2012 (applying for the 2012–13 and later income years), by section 9(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CX 56(2)﻿(d): inserted, on 1 April 2020, by section 103(3) (and see section 103(5) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CX 56 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 9(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CX 56 list of defined terms *natural person*: inserted, on 1 April 2020, by section 103(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CX 56 list of defined terms *notified foreign investor*: inserted, on 29 August 2011, by section 9(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56 list of defined terms *notified investor rate*: inserted, on 1 October 2010, by section 5(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section CX 56 list of defined terms *PIE schedular income*: inserted, on 1 April 2020, by section 103(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CX 56 list of defined terms *resident in New Zealand*: inserted, on 29 August 2011, by section 9(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56 list of defined terms *tax year*: inserted, on 29 August 2011, by section 9(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56 list of defined terms *transitional resident*: inserted, on 29 August 2011, by section 9(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

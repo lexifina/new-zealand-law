@@ -14,7 +14,7 @@
 
 ### Reduction in assessment
 
-- **(3)** If the person’s residual income tax for the relevant tax year is no more than $2,500, and they apply for the refund of an amount of provisional tax that has been determined under section RC 9 (Provisional tax payable in instalments) and already paid, other than on a final instalment, the Commissioner must—
+- **(3)** If the person’s residual income tax for the relevant tax year is no more than $5,000, and they apply for the refund of an amount of provisional tax that has been determined under section RC 9 (Provisional tax payable in instalments) and already paid, other than on a final instalment, the Commissioner must—
 
   - **(a)** apply the amount as the person asks under section 173T of the Tax Administration Act 1994 or, if no request is made, in a way the Commissioner determines in payment of tax or another amount that is payable by them; and
 
@@ -33,6 +33,7 @@
 ## History
 
 - Section RM 12(2): amended, on 2 June 2016, by section 63(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 12(3): amended, on 1 April 2020, by section 28(1) (and see section 28(2) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section RM 12(3): amended, on 2 June 2016, by section 63(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 12 list of defined terms *apply*: inserted, on 2 June 2016, by section 63(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 12 list of defined terms *ask*: inserted, on 2 June 2016, by section 63(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

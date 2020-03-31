@@ -8,7 +8,7 @@
 
   - **(a)** sections 101G and 127 of the KiwiSaver Act 2006; and
 
-  - **(b)** schedule 1, clauses 2, 4(1), (2), (4), (5), and (6), 7, 9, and 17 of that Act.
+  - **(b)** schedule 1, clauses 2, 4(1), (2), (4), (5), and (6), 7, 9, 12B, and 17 of that Act.
 
 ### Withdrawals
 
@@ -73,6 +73,8 @@
 ### Continuation as member
 
 - **(9)** The eighth requirement is that the rules commit an employee to continue to be a member unless otherwise provided by clauses 1 to 8.
+
+> Schedule 28: amended, on 1 April 2020, by section 188 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 > Schedule 28: amended, on 1 July 2019, by section 289(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 

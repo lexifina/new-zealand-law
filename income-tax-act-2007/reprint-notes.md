@@ -25,7 +25,11 @@ Part 1
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5):
 Part 3
 
+Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
+
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): section 17
+
+Income Tax (Minimum Family Tax Credit) Order 2019
 
 Income Tax (Provincial Growth Fund Limited) Order 2019
 
@@ -39,14 +43,12 @@ Racing Reform Act 2019 (2019 No 32): section 25(2)
 
 Income Tax (New Zealand Green Investment Finance Limited) Order 2019
 
-Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): sections 4–22
+Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): sections 4–22, 40, 41
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5):
 Part 3
 
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): section 65
-
-Income Tax (Minimum Family Tax Credit) Order 2018
 
 Family Violence Act 2018 (2018 No 46): section 259(1)
 

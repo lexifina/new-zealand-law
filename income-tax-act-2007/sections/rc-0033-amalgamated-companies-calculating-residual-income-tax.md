@@ -6,10 +6,14 @@
 
 ### Residual income tax for preceding tax year
 
-- **(2)** The residual income tax of the amalgamated company for the preceding tax year is the amount that would have been the residual income tax of the amalgamated company for the preceding tax year if the amalgamating company and the amalgamated company had been 1 company.
+- **(2)** The residual income tax of the amalgamated company for the preceding tax year, or for the tax year before the preceding tax year, as applicable is the amount that would have been the residual income tax of the amalgamated company for the preceding tax year, or for the tax year before the preceding tax year, as applicable if the amalgamating company and the amalgamated company had been 1 company.
 
 ### Exclusion
 
 - **(3)** Subsection (2) does not apply for the purposes of the provisional tax rules in relation to instalments of provisional tax payable before the amalgamation.
 
 *Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, pay, provisional tax, provisional tax rules, residual income tax, tax year*
+
+## History
+
+- Section RC 33(2): amended, on 1 April 2020, by section 176(1) (and see section 176(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

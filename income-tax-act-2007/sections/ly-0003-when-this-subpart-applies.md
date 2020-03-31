@@ -16,8 +16,7 @@
 
     - **(iii)** owned by a joint venture of which the person is a member; and
 
-  - **(d)** where the person is part of the in-year approval pilot under section 68CB or 68CC of the Tax Administration Act 1994, the relevant research and development activity and the person, as applicable, are approved under those sections.
-    If the Commissioner declines to approve the relevant research and development activity or the person under the in-year approval pilot, the person may choose to ignore this paragraph.
+  - **(d)** the relevant research and development activity and the person, as applicable, are approved under section 68CB or 68CC of the Tax Administration Act 1994 (which relate to in-year approval).
 
 ### When this subpart does not apply
 
@@ -37,22 +36,38 @@
 
     - **(iii)** a tertiary education organisation, including a foreign tertiary education organisation:
 
-    - **(iv)** Callaghan Innovation.
+    - **(iv)** Callaghan Innovation:
 
-  - **(e)** if the person is a member of a joint venture or a partner in a partnership or has owner’s interests for a look-through company, and the person is not resident in New Zealand in the tax year.
+  - **(e)** if the person is a member of a joint venture or a partner in a partnership or has owner’s interests for a look-through company, and the person is not resident in New Zealand in the tax year:
+
+  - **(f)** if the person is not a levy body researcher and the person derives exempt income under section CW 38, CW 39, CW 40, CW 41, CW 42, or CW 55BA (which relate to exempt income).
 
 ### Exception: carry forward
 
 - **(3)** Despite subsection (1), sections LY 1(3)﻿(b) and LY 8 may apply to carry forward a person’s research and development tax credit.
 
-### Special rule: non-business researcher
+### Special rule: levy body researcher
 
-- **(4)** For the purposes of subsection (1), a person that is a non-business researcher is treated as carrying on a business in New Zealand through a fixed establishment in New Zealand.
+- **(4)** For the purposes of subsection (1), a person that is a levy body researcher is treated as carrying on a business in New Zealand through a fixed establishment in New Zealand.
 
-*Defined in this Act: associated, business, core research and development activity, fixed establishment, group of companies, look-through company, New Zealand, non-business researcher, partner, partnership, research and development contractor, return of income*
+### Relationship with subject matter
+
+- **(5)** Section LZ 13 (Part-year override of section LY 3(2)﻿(b)) overrides subsection (2)﻿(c) for the 2020–21 income year.
+
+*Defined in this Act: associated, business, core research and development activity, exempt income, fixed establishment, group of companies, levy body researcher, look-through company, New Zealand, owner's interests, partner, partnership, research and development contractor, return of income*
 
 ## History
 
 - Section LY 3: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 3(1)﻿(d): replaced, on 1 April 2020, by section 40(1) (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section LY 3(2)﻿(d)﻿(iii): replaced (with effect on 1 April 2019), on 23 March 2020, by section 163(1) (and see section 163(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LY 3(2)﻿(d)﻿(iv): inserted (with effect on 1 April 2019), on 23 March 2020, by section 163(1) (and see section 163(8) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 3(2)﻿(f): inserted, on 1 April 2020, by section 163(2) (and see section 163(7) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 3(4) heading: amended, on 1 April 2020, by section 163(3) (and see section 163(7) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 3(4): amended, on 1 April 2020, by section 163(4) (and see section 163(7) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 3(5) heading: inserted, on 1 April 2020, by section 40(2) (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 3(5): inserted, on 1 April 2020, by section 40(2) (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 3(5): amended, on 1 April 2020, by section 163(5) (and see section 163(7) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 3 list of defined terms *exempt income*: inserted, on 1 April 2020, by section 163(6)﻿(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 3 list of defined terms *levy body researcher*: inserted, on 1 April 2020, by section 163(6)﻿(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section LY 3 list of defined terms *non-business researcher*: repealed, on 1 April 2020, by section 163(6)﻿(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

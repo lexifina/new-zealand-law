@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of the provisional tax rules if a company is part of a consolidated group of companies in a tax year but was not part of the group for some or all of the preceding tax year.
+- **(1)** This section applies for the purposes of the provisional tax rules if a company is part of a consolidated group of companies in a tax year but was not part of the group for some or all of the preceding tax year, or some or all of the tax year before the preceding tax year, as applicable.
 
 ### Increased residual income tax
 
-- **(2)** The residual income tax of the consolidated group for the preceding tax year is treated as increased by an amount equal to the residual income tax of the company for the preceding tax year.
+- **(2)** The residual income tax of the consolidated group for the preceding tax year, or for the tax year before the preceding tax year, as applicable is treated as increased by an amount equal to the residual income tax of the company for the preceding tax year, or for the tax year before the preceding tax year, as applicable.
   If the company is part of the group for part of the current tax year, the amount of residual income tax is increased as a proportion on the basis of the part of the tax year during which the company is part of the group.
 
 ### Instalments after company joins group
@@ -14,3 +14,8 @@
 - **(3)** If the company is part of a group for part of the tax year, this section applies only to instalments of provisional tax payable after the date on which the company becomes part of the group.
 
 *Defined in this Act: amount, company, consolidated group, pay, provisional tax, provisional tax rules, residual income tax, tax year*
+
+## History
+
+- Section RC 29(1): amended, on 1 April 2020, by section 175(1) (and see section 175(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RC 29(2): amended, on 1 April 2020, by section 175(2) (and see section 175(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

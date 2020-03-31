@@ -1154,7 +1154,7 @@
 *Capital contributions*
 
 - [Section DB 64: Capital contributions](sections/db-0064-capital-contributions.md)
-- [Section DB 65: Allowance for certain commercial buildings](sections/db-0065-allowance-for-certain-commercial-buildings.md)
+- [Section DB 65: Allowance for certain commercial buildings](sections/db-0065-allowance-for-certain-commercial-buildings.md) *(repealed)*
 
 #### Subpart DC: Employee or contractor expenditure
 
@@ -3906,6 +3906,7 @@
 - [Section HM 35B: Treatment of certain provisions made by multi-rate PIEs](sections/hm-0035b-treatment-of-certain-provisions-made-by-multi-rate-pies.md)
 - [Section HM 35C: Determining amounts for notified foreign investors](sections/hm-0035c-determining-amounts-for-notified-foreign-investors.md)
 - [Section HM 36: Calculating amounts attributed to investors](sections/hm-0036-calculating-amounts-attributed-to-investors.md)
+- [Section HM 36B: Calculating PIE schedular income adjustments for natural person investors](sections/hm-0036b-calculating-pie-schedular-income-adjustments-for-natural-person-invest.md)
 - [Section HM 37: When income cannot be attributed](sections/hm-0037-when-income-cannot-be-attributed.md)
 - [Section HM 38: When superannuation fund investor has conditional entitlement](sections/hm-0038-when-superannuation-fund-investor-has-conditional-entitlement.md)
 - [Section HM 39: New investors in existing investor classes](sections/hm-0039-new-investors-in-existing-investor-classes.md)
@@ -3955,6 +3956,7 @@
 - [Section HM 58: Transition of rate for certain investors](sections/hm-0058-transition-of-rate-for-certain-investors.md)
 - [Section HM 59: Prescribed investor rates for certain investors: 0%](sections/hm-0059-prescribed-investor-rates-for-certain-investors-0.md) *(repealed)*
 - [Section HM 60: Notified investor rates](sections/hm-0060-notified-investor-rates.md)
+- [Section HM 60B: Investor rates provided by Commissioner](sections/hm-0060b-investor-rates-provided-by-commissioner.md)
 - [Section HM 61: Certain exiting investors zero-rated](sections/hm-0061-certain-exiting-investors-zero-rated.md)
 
 **Exit levels and periods**
@@ -4502,6 +4504,8 @@
 
 > Heading: repealed, on 2 June 2016, by section 50 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
+> Heading: inserted, on 1 April 2020, by section 41 (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
 
 *Underlying foreign tax credits*
 
@@ -4526,6 +4530,10 @@
 - [Section LZ 10: Maximum amount for 1 special home ownership account for 1 tax year](sections/lz-0010-maximum-amount-for-1-special-home-ownership-account-for-1-tax-year.md) *(repealed)*
 - [Section LZ 11: Maximum amount for all special home ownership accounts for all tax years](sections/lz-0011-maximum-amount-for-all-special-home-ownership-accounts-for-all-tax-yea.md) *(repealed)*
 - [Section LZ 12: Meaning of increase in savings](sections/lz-0012-meaning-of-increase-in-savings.md) *(repealed)*
+
+*Research and development tax credits*
+
+- [Section LZ 13: Part-year override of section LY 3(2)﻿(b)](sections/lz-0013-part-year-override-of-section-ly-3-2-b.md)
 - [Section LZ 14: Research and development tax credits’ refundability: option for 2019–20 income year](sections/lz-0014-research-and-development-tax-credits-refundability-option-for-201920-i.md)
 
 ### Part M: Tax credits paid in cash
@@ -4567,7 +4575,7 @@
 - [Section MC 2: Who qualifies for entitlements under family scheme?](sections/mc-0002-who-qualifies-for-entitlements-under-family-scheme.md)
 - [Section MC 3: First requirement: person’s age](sections/mc-0003-first-requirement-persons-age.md)
 - [Section MC 4: Second requirement: principal care](sections/mc-0004-second-requirement-principal-care.md)
-- [Section MC 5: Third requirement: residence](sections/mc-0005-third-requirement-residence.md)
+- [Section MC 5: Third requirement: residence or entitlement to emergency benefit](sections/mc-0005-third-requirement-residence-or-entitlement-to-emergency-benefit.md)
 - [Section MC 6: When person does not qualify](sections/mc-0006-when-person-does-not-qualify.md)
 - [Section MC 7: When spouse or partner entitled under family scheme](sections/mc-0007-when-spouse-or-partner-entitled-under-family-scheme.md)
 - [Section MC 8: Continuing requirements](sections/mc-0008-continuing-requirements.md)
@@ -5651,7 +5659,7 @@
 - [Section RA 14: Payment dates for provisional tax](sections/ra-0014-payment-dates-for-provisional-tax.md)
 - [Section RA 15: Payment dates for interim and other tax payments](sections/ra-0015-payment-dates-for-interim-and-other-tax-payments.md)
 - [Section RA 16: Payment date when taxable activity ends](sections/ra-0016-payment-date-when-taxable-activity-ends.md)
-- [Section RA 17: Payment date when RWT exemption certificate expires](sections/ra-0017-payment-date-when-rwt-exemption-certificate-expires.md)
+- [Section RA 17: Payment date when RWT-exempt status ends](sections/ra-0017-payment-date-when-rwt-exempt-status-ends.md)
 - [Section RA 18: Payment date for emigrating companies](sections/ra-0018-payment-date-for-emigrating-companies.md)
 
 *Refunds*
@@ -5901,6 +5909,8 @@
 
 #### Subpart RE: Withholding tax on resident passive income (RWT)
 
+> Heading: replaced, on 1 April 2020, by section 226(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
 
 *Introductory provisions*
 
@@ -5918,6 +5928,7 @@
 - [Section RE 9: Agents’ or trustees’ obligations in relation to certain dividends](sections/re-0009-agents-or-trustees-obligations-in-relation-to-certain-dividends.md)
 - [Section RE 10: Special rule relating to payments of interest](sections/re-0010-special-rule-relating-to-payments-of-interest.md)
 - [Section RE 10B: Amounts withheld from distributions to holders of FIF attributing interests](sections/re-0010b-amounts-withheld-from-distributions-to-holders-of-fif-attributing-inte.md)
+- [Section RE 10C: Obligations of custodial institutions in relation to certain payments of investment income](sections/re-0010c-obligations-of-custodial-institutions-in-relation-to-certain-payments.md)
 - [Section RE 11: Notification by companies](sections/re-0011-notification-by-companies.md)
 
 *Calculating amounts of tax*
@@ -5944,12 +5955,12 @@
 - [Section RE 25: When amount of tax treated as imputation credit](sections/re-0025-when-amount-of-tax-treated-as-imputation-credit.md)
 - [Section RE 26: Payment by proxy](sections/re-0026-payment-by-proxy.md)
 
-*RWT exemption certificates*
+*Persons with RWT-exempt status*
 
-- [Section RE 27: RWT exemption certificates](sections/re-0027-rwt-exemption-certificates.md)
-- [Section RE 28: When certificates expire](sections/re-0028-when-certificates-expire.md)
-- [Section RE 29: Establishing whether person holds certificate](sections/re-0029-establishing-whether-person-holds-certificate.md)
-- [Section RE 30: When unincorporated bodies hold certificates](sections/re-0030-when-unincorporated-bodies-hold-certificates.md)
+- [Section RE 27: RWT-exempt status](sections/re-0027-rwt-exempt-status.md)
+- [Section RE 28: When RWT-exempt status ends](sections/re-0028-when-rwt-exempt-status-ends.md)
+- [Section RE 29: Establishing whether persons have RWT-exempt status](sections/re-0029-establishing-whether-persons-have-rwt-exempt-status.md)
+- [Section RE 30: When unincorporated bodies have RWT-exempt status](sections/re-0030-when-unincorporated-bodies-have-rwt-exempt-status.md)
 
 #### Subpart RF: Withholding tax on non-resident passive income (NRWT)
 
@@ -6143,9 +6154,9 @@
 *Obligations and treatment of PAYE intermediaries*
 
 - [Section RP 2: PAYE intermediaries](sections/rp-0002-paye-intermediaries.md)
-- [Section RP 3: Requirements for listed PAYE intermediaries](sections/rp-0003-requirements-for-listed-paye-intermediaries.md)
-- [Section RP 4: Payment of subsidies to certain PAYE intermediaries](sections/rp-0004-payment-of-subsidies-to-certain-paye-intermediaries.md)
-- [Section RP 5: Subsidy claims](sections/rp-0005-subsidy-claims.md)
+- [Section RP 3: Requirements for listed PAYE intermediaries](sections/rp-0003-requirements-for-listed-paye-intermediaries.md) *(repealed)*
+- [Section RP 4: Payment of subsidies to certain PAYE intermediaries](sections/rp-0004-payment-of-subsidies-to-certain-paye-intermediaries.md) *(repealed)*
+- [Section RP 5: Subsidy claims](sections/rp-0005-subsidy-claims.md) *(repealed)*
 - [Section RP 6: Operation of PAYE intermediaries’ trust accounts](sections/rp-0006-operation-of-paye-intermediaries-trust-accounts.md)
 
 *Employers’ responsibilities*
@@ -6218,6 +6229,7 @@
 *Non-resident financial arrangement income*
 
 - [Section RZ 13: Treatment of prepayments](sections/rz-0013-treatment-of-prepayments.md)
+- [Section RZ 14: Listed PAYE intermediaries: transitional provision](sections/rz-0014-listed-paye-intermediaries-transitional-provision.md)
 - [Section RZ 15: Treatment of certain refunds made on income statements: 1 April 2008 to 31 March 2019](sections/rz-0015-treatment-of-certain-refunds-made-on-income-statements-1-april-2008-to.md)
 - [Section RZ 16: Treatment of certain refunds not paid within 4-year period: 1 April 2008 to 31 March 2013](sections/rz-0016-treatment-of-certain-refunds-not-paid-within-4-year-period-1-april-200.md)
 
@@ -6403,7 +6415,7 @@
 - [Schedule 36: Government enterprises](schedules/0036-government-enterprises.md)
 - [Schedule 37: Statutory producer boards](schedules/0037-statutory-producer-boards.md)
 - [Schedule 38: Acts exempting income from tax: income included in family scheme income](schedules/0038-acts-exempting-income-from-tax-income-included-in-family-scheme-income.md)
-- [Schedule 39: Items for purposes of definition of special excluded depreciable property](schedules/0039-items-for-purposes-of-definition-of-special-excluded-depreciable-prope.md)
+- [Schedule 39: Items for purposes of definition of special excluded depreciable property](schedules/0039-items-for-purposes-of-definition-of-special-excluded-depreciable-prope.md) *(repealed)*
 - [Schedule 48: Enactments repealed](schedules/0048-enactments-repealed.md)
 - [Schedule 49: Enactments amended](schedules/0049-enactments-amended.md)
 - [Schedule 50: Amendments to Tax Administration Act 1994](schedules/0050-amendments-to-tax-administration-act-1994.md)

@@ -13,7 +13,7 @@
 
 - **(3)** For all dividends, whether or not credits have been attached, the company must complete the following statements detailing the extent to which the dividends are assessable income or exempt income:
 
-  - **(a)** a company dividend statement under section 67(1) of the Tax Administration Act 1994; and
+  - **(a)** a company dividend statement under section 25G of the Tax Administration Act 1994; and
 
   - **(b)** a shareholder dividend statement under section 29 of that Act.
 
@@ -31,6 +31,7 @@
 
 - Section HA 19(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 258(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 19(2): replaced, on 1 April 2017, by section 127(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 19(3)﻿(a): amended, on 1 April 2020, by section 112 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HA 19 list of defined terms *ask*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HA 19 list of defined terms *FDP account*: repealed, on 1 April 2017, by section 127(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HA 19 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 127(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

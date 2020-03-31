@@ -24,13 +24,13 @@
 
 ### Another exclusion
 
-- **(3)** **Excluded depreciable property** does not include special excluded depreciable property.
+- **(3)**
 
-*Defined in this Act: Commissioner, depreciable property, excluded depreciable property, income year, New Zealand, property, qualifying improvement, qualifying asset, special excluded depreciable property, trading stock*
+*Defined in this Act: Commissioner, depreciable property, excluded depreciable property, income year, New Zealand, property, qualifying improvement, qualifying asset, trading stock*
 
 ## History
 
 - Section EE 64(1)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section EE 64(3) heading: added, on 1 April 2011 (applying for the 2011–12 and later income years), by section 82(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 64(3): added, on 1 April 2011 (applying for the 2011–12 and later income years), by section 82(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 64 list of defined terms *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 82(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 64(3) heading: repealed, on 1 April 2020, pursuant to section 11(1) (and see section 11(3) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 64(3): repealed, on 1 April 2020, by section 11(1) (and see section 11(3) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 64 list of defined terms *special excluded depreciable property*: repealed, on 1 April 2020, by section 11(2) (and see section 11(3) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).

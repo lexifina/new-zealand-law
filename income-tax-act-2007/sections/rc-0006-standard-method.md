@@ -22,7 +22,7 @@
 
   - **(a)** they are not required to provide a return of income for the preceding tax year; or
 
-  - **(b)** their residual income tax for the tax year before the preceding tax year was $2,500 or less, and they were not required to provide, and have not provided, a return of income for the tax year by the date of instalment F for the corresponding income year.
+  - **(b)** their residual income tax for the tax year before the preceding tax year was $5,000 or less, and they were not required to provide, and have not provided, a return of income for the tax year by the date of instalment F for the corresponding income year.
 
 ### Later increased assessment
 
@@ -34,3 +34,7 @@
   For consolidated groups, the calculation is made under section RC 29.
 
 *Defined in this Act: amount, assessment, Commissioner, consolidated group, corresponding income year, income tax liability, instalment date, notice, pay, provisional tax, provisional tax rules, residual income tax, return of income, tax year, transitional year*
+
+## History
+
+- Section RC 6(4)﻿(b): amended, on 1 April 2020, by section 23(1) (and see section 23(2) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).

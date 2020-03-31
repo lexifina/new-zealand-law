@@ -20,11 +20,17 @@
 
 - **(4)** The income tax liability for a tax year of a multi-rate PIE is determined under subpart HM (Portfolio investment entities).
 
+### Special rule for natural person investors in multi-rate PIEs
+
+- **(5)** The schedular income tax liability of a natural person investor in a multi-rate PIE who derives income under section CP 1 (Attributed income of investors in multi-rate PIEs) is calculated under section HM 36B (Calculating PIE schedular income adjustments for natural person investors) to provide an adjustment to the amount of the person’s income tax liability referred to in subsection (1)﻿(b).
+
 *Defined in this Act: amount, income, income tax liability, multi-rate PIE, schedular income, schedular income tax liability, tax year*
 
 ## History
 
 - Section BC 7(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 4(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BC 7(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 4(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BC 7(5) heading: inserted, on 1 April 2020, by section 83(1) (and see section 83(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section BC 7(5): inserted, on 1 April 2020, by section 83(1) (and see section 83(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section BC 7 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 4(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Flowchart B4: amended, on 1 April 2019, by section 5 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).

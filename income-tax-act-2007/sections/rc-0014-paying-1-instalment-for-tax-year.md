@@ -10,7 +10,7 @@
 
     - **(i)** they were required to provide a return for the preceding tax year but, under section 37 of the Tax Administration Act 1994 or an extension under that section, are not required to provide the return by the date of instalment D; and
 
-    - **(ii)** their residual income tax for the tax year before the preceding tax year was $2,500 or less:
+    - **(ii)** their residual income tax for the tax year before the preceding tax year was $5,000 or less:
 
   - **(c)** a person who pays GST on a 6-monthly basis if—
 
@@ -20,10 +20,15 @@
 
 ### When instalment payable
 
-- **(2)** For the purposes of section RC 9(9)﻿(c), the instalment is payable on the date of instalment F for the person’s corresponding income year.
+- **(2)** The instalment is payable on the date of instalment F for the person’s corresponding income year.
 
 ### Amount of instalment
 
 - **(3)** The amount of the instalment is calculated under section RC 10.
 
 *Defined in this Act: amount, corresponding income year, first business day, GST, initial provisional tax liability, pay, provisional tax, residual income tax, return of income, tax year*
+
+## History
+
+- Section RC 14(1)﻿(b)﻿(ii): amended, on 1 April 2020, by section 26(1) (and see section 26(2) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section RC 14(2): amended, on 1 April 2020, by section 173(1) (and see section 173(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
