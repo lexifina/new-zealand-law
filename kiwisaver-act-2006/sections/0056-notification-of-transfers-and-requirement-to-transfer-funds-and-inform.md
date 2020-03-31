@@ -40,7 +40,7 @@
 
     - **(vi)** of any information held by a provider of the old scheme that would be relevant to a provider of the new scheme making a claim under section 68C of the Tax Administration Act 1994, including information as to the periods for which claims have already been made.
 
-- **(4)** The provider must comply with subsection (3) within 35 days of receiving that notice or any longer period agreed between the providers of the old and new schemes.
+- **(4)** The provider must comply with subsection (3) within 10 working days of receiving that notice or any longer period agreed between the providers of the old and new schemes.
 
 - **(5)** Despite subsections (3) and (4), in the circumstances described in subsection (6), the provider of the old scheme must not transfer the member’s accumulation to the new scheme other than by way of distributing the assets of the old scheme as the scheme is wound up.
 
@@ -58,5 +58,6 @@
 - Section 56(3)﻿(c)﻿(iv): substituted, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 56(3)﻿(c)﻿(v): repealed, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 56(3)﻿(c)﻿(vi): added, on 1 July 2007, by section 63 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 56(4): amended, on 1 April 2020, by section 14 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 56(5): added, on 1 May 2011, by section 8 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 56(6): replaced, on 1 December 2014, by section 86 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

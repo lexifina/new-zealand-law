@@ -80,11 +80,7 @@
 
   - **(b)** includes a compulsory employer contribution under subpart 3A of Part 3; and
 
-  - **(c)** does not include—
-
-    - **(i)** an amount that does not count as a contribution under section 68(2); and
-
-    - **(ii)** for the purposes of section 99, a compulsory employer contribution to the extent provided by that section
+  - **(c)** does not include an amount that does not count as a contribution under section 68(2)
 
   **employer contributor**, in relation to a KiwiSaver scheme, means an employer who—
 
@@ -220,6 +216,8 @@
 
   **pay period** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
+  **payday** has the same meaning as in section 3(1) of the Tax Administration Act 1994
+
   **PAYE period** means, as applicable, a first payment period as defined in the Income Tax Act 2007, a second payment period as defined in that Act, or a month in which PAYE is withheld in relation to an employee
 
   **PAYE rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
@@ -292,7 +290,7 @@
 
 - **(2)** References in a provision to a period **after the Commissioner receives the first contribution** in respect of a person are references to the expiry of the relevant number of days or months after the date on which the first amount of contribution is received, or treated as received, by the Commissioner for the person in the current context of the provision, ignoring any earlier contribution received in a prior context (for example, a prior automatic enrolment and opt out of the person).
 
-- **(3)** References in this Act to **3 months** are references to a period of 92 days.
+- **(3)**
 
 - **(4)** An outline provision in this Act is only a guide to the general scheme and effect of the part of the Act that it describes.
 
@@ -323,6 +321,7 @@
 - Section 4(1) *employer* paragraph (c): amended, on 1 April 2019, by section 374(1)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *employer* paragraph (c): amended, on 1 April 2008, by section 27(5)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer contribution*: inserted, on 1 April 2008, by section 27(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer contribution* paragraph (c): replaced, on 1 April 2020, by section 4(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) *employer monthly schedule*: repealed, on 1 April 2019, by section 374(1)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) *employer’s superannuation contribution*: inserted, on 1 April 2008, by section 27(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employment*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -355,6 +354,7 @@
 - Section 4(1) *non-deduction notice*: inserted (with effect on 1 July 2012), on 2 November 2012, by section 228 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 4(1) *Oranga Tamariki guardian*: inserted, on 27 August 2019, by section 4(3) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *payday*: inserted, on 1 April 2020, by section 4(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) *PAYE period*: substituted (with effect on 1 April 2009), on 6 October 2009, by section 715(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *private domestic worker*: substituted, on 1 April 2008, by section 27(12) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -392,3 +392,4 @@
 - Section 4(1) *umbrella trust*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *workplace savings scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(2): substituted, on 1 April 2008, by section 27(14) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(3): repealed, on 1 April 2020, by section 4(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

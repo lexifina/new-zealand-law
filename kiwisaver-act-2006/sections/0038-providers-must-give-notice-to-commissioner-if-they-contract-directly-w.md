@@ -10,12 +10,12 @@
 
   - **(c)** the date of the first contribution received by the provider in respect of A (if any); and
 
-  - **(d)** if A is an employee,—
-
-    - **(i)** the name and address of each of A’s employers in respect of whom deductions of contributions are to be made from salary or wages; and
-
-    - **(ii)** the contribution rate in relation to each of those employers; and
+  - **(d)** if A is an employee, A’s contribution rate; and
 
   - **(e)** the name and address and tax file number of both the provider and the scheme; and
 
   - **(f)** any other information that the Commissioner requires.
+
+## History
+
+- Section 38(2)﻿(d): replaced, on 1 April 2020, by section 10(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

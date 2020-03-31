@@ -16,7 +16,7 @@
 
     - **(v)** a mistake described in section 59A(b)﻿(i) has occurred.
 
-- **(2)** The Commissioner may accept the opt-out notice, if it is received by the Commissioner or the employer in the period that ends 3 months after the date on which the Commissioner receives the first contribution in respect of the employee.
+- **(2)** The Commissioner may accept the opt-out notice, if it is received by the Commissioner or the employer in the period that ends 92 days after the date on which the Commissioner receives the first contribution in respect of the employee.
 
 - **(3)** If an opt-out notice is received by the Commissioner outside the time limit in section 16, and the Commissioner does not exercise his or her discretion to accept it under this section, the Commissioner must treat the notice as if it were an application for a savings suspension under section 102, if the person could have applied under that provision.
 
@@ -27,5 +27,6 @@
 - Section 18(1)﻿(b)﻿(iv): amended (with effect on 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(1)﻿(b)﻿(v): added (with effect on 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(1)﻿(b)﻿(v): amended, on 2 June 2016, by section 211 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 18(2): amended, on 1 April 2020, by section 6 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 18(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 35(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(3): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

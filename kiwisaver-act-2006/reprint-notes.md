@@ -55,8 +55,6 @@ Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No�
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 210, 211
 
-Student Loan Scheme Act 2011 (2011 No 62): section 223
-
 KiwiSaver Amendment Act 2011
 
 Financial Markets Authority Act 2011 (2011 No 5): sections 82, 85(1)

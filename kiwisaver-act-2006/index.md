@@ -45,7 +45,7 @@
 *Notice requirements for employees and employers*
 
 - [Section 22: Employees giving information to employers](sections/0022-employees-giving-information-to-employers.md)
-- [Section 23: Employers must give information to Commissioner](sections/0023-employers-must-give-information-to-commissioner.md)
+- [Section 23: Employers must give information about new employees to Commissioner](sections/0023-employers-must-give-information-about-new-employees-to-commissioner.md)
 - [Section 23A: PAYE intermediaries](sections/0023a-paye-intermediaries.md)
 
 *Exempt employers*
@@ -145,6 +145,7 @@
 - [Section 62: When subpart does not apply](sections/0062-when-subpart-does-not-apply.md)
 - [Section 63: Part also applies to PAYE intermediaries](sections/0063-part-also-applies-to-paye-intermediaries.md)
 - [Section 63A: How subpart applies to private domestic workers](sections/0063a-how-subpart-applies-to-private-domestic-workers.md)
+- [Section 63B: Information on salary or wages from which deductions are made](sections/0063b-information-on-salary-or-wages-from-which-deductions-are-made.md)
 
 *Deduction rules*
 
@@ -157,7 +158,7 @@
 - [Section 68: Money paid for things other than retirement benefits does not count as contribution under this Act](sections/0068-money-paid-for-things-other-than-retirement-benefits-does-not-count-as.md)
 - [Section 69: Unremitted deductions made by employers](sections/0069-unremitted-deductions-made-by-employers.md)
 - [Section 70: Unexplained remittances of deductions received from employers](sections/0070-unexplained-remittances-of-deductions-received-from-employers.md)
-- [Section 71: Time at which unexplained remittances deemed to be received](sections/0071-time-at-which-unexplained-remittances-deemed-to-be-received.md)
+- [Section 71: Time at which unexplained remittances of deductions deemed to be received](sections/0071-time-at-which-unexplained-remittances-of-deductions-deemed-to-be-recei.md)
 
 #### Subpart 2: Miscellaneous provisions relating to contributions
 
@@ -165,15 +166,15 @@
 *Inland Revenue KiwiSaver Holding Account*
 
 - [Section 72: Inland Revenue KiwiSaver Holding Account](sections/0072-inland-revenue-kiwisaver-holding-account.md)
-- [Section 73: Deductions entered in and paid out of holding account](sections/0073-deductions-entered-in-and-paid-out-of-holding-account.md)
+- [Section 73: Certain unremitted deductions and employer contributions entered in and paid out of holding account](sections/0073-certain-unremitted-deductions-and-employer-contributions-entered-in-an.md)
 - [Section 74: Other contributions entered in and paid out of holding account](sections/0074-other-contributions-entered-in-and-paid-out-of-holding-account.md)
-- [Section 75: Initial contributions stay in holding account for 3 months](sections/0075-initial-contributions-stay-in-holding-account-for-3-months.md)
-- [Section 76: Employer contributions may stay in holding account until deducted contributions paid](sections/0076-employer-contributions-may-stay-in-holding-account-until-deducted-cont.md)
+- [Section 75: Initial contributions stay in holding account for 62 days](sections/0075-initial-contributions-stay-in-holding-account-for-62-days.md)
+- [Section 76: Employer contributions may stay in holding account until deducted contributions paid](sections/0076-employer-contributions-may-stay-in-holding-account-until-deducted-cont.md) *(repealed)*
 - [Section 77: Small amounts of contributions may be held until big enough to be on-paid](sections/0077-small-amounts-of-contributions-may-be-held-until-big-enough-to-be-on-p.md)
-- [Section 78: Treatment of unremitted deductions in holding account](sections/0078-treatment-of-unremitted-deductions-in-holding-account.md)
+- [Section 78: Treatment of certain unremitted deductions and employer contributions in holding account](sections/0078-treatment-of-certain-unremitted-deductions-and-employer-contributions.md)
 - [Section 79: Information that Commissioner must supply to providers when paying contributions](sections/0079-information-that-commissioner-must-supply-to-providers-when-paying-con.md)
 - [Section 80: Refund by Commissioner of amounts paid in excess of required amount of deduction or if employee opts out](sections/0080-refund-by-commissioner-of-amounts-paid-in-excess-of-required-amount-of.md)
-- [Section 81: Refund by provider of amounts paid in excess of required amount of contribution](sections/0081-refund-by-provider-of-amounts-paid-in-excess-of-required-amount-of-con.md)
+- [Section 81: Refund by provider of amounts paid in excess of required amount of contribution or if member opts out](sections/0081-refund-by-provider-of-amounts-paid-in-excess-of-required-amount-of-con.md)
 - [Section 81B: Residual refunds](sections/0081b-residual-refunds.md)
 - [Section 82: Trustee investment rules do not apply to contributions in holding account](sections/0082-trustee-investment-rules-do-not-apply-to-contributions-in-holding-acco.md)
 - [Section 83: Unclaimed money held by Commissioner](sections/0083-unclaimed-money-held-by-commissioner.md)
@@ -181,7 +182,7 @@
 *Interest on contributions*
 
 - [Section 84: Interest on money in holding account](sections/0084-interest-on-money-in-holding-account.md)
-- [Section 85: Time when contributions treated as received for interest purposes](sections/0085-time-when-contributions-treated-as-received-for-interest-purposes.md)
+- [Section 85: Time when deductions and employer contributions treated as received for interest purposes](sections/0085-time-when-deductions-and-employer-contributions-treated-as-received-fo.md)
 - [Section 86: Interest rate](sections/0086-interest-rate.md)
 - [Section 87: Amount of interest payable](sections/0087-amount-of-interest-payable.md)
 - [Section 88: How and when interest is paid on on-payments](sections/0088-how-and-when-interest-is-paid-on-on-payments.md)
@@ -196,13 +197,17 @@
 - [Section 93: Employer contributions paid via Commissioner](sections/0093-employer-contributions-paid-via-commissioner.md)
 - [Section 94: Employer must give notice that employer contributions to be paid via Commissioner](sections/0094-employer-must-give-notice-that-employer-contributions-to-be-paid-via-c.md) *(repealed)*
 - [Section 95: Contributions from persons other than employers may be paid via Commissioner](sections/0095-contributions-from-persons-other-than-employers-may-be-paid-via-commis.md)
-- [Section 96: What Commissioner must do with contributions received under this subpart](sections/0096-what-commissioner-must-do-with-contributions-received-under-this-subpa.md)
+- [Section 95B: Unremitted employer contributions](sections/0095b-unremitted-employer-contributions.md)
+- [Section 95C: Unexplained remittances of employer contributions](sections/0095c-unexplained-remittances-of-employer-contributions.md)
+- [Section 95D: Time at which unexplained remittances of employer contributions deemed to be received](sections/0095d-time-at-which-unexplained-remittances-of-employer-contributions-deemed.md)
+- [Section 96: What Commissioner must do with contributions received, or treated as received, under this subpart](sections/0096-what-commissioner-must-do-with-contributions-received-or-treated-as-re.md)
 - [Section 97: Commissioner must give notice if employer contributions not remitted](sections/0097-commissioner-must-give-notice-if-employer-contributions-not-remitted.md)
-- [Section 98: Short payments by employers if not enough money remitted to Commissioner to cover all of employees’ deductions and employer contributions](sections/0098-short-payments-by-employers-if-not-enough-money-remitted-to-commission.md)
-- [Section 98A: Quantifying short payments for the purposes of Income Tax Act 2007 and Tax Administration Act 1994](sections/0098a-quantifying-short-payments-for-the-purposes-of-income-tax-act-2007-and.md)
-- [Section 99: Short payments if not enough employer contribution remitted to cover all employees](sections/0099-short-payments-if-not-enough-employer-contribution-remitted-to-cover-a.md)
+- [Section 98: Short payments by employers if not enough money remitted to Commissioner to cover all of employees’ deductions and employer contributions](sections/0098-short-payments-by-employers-if-not-enough-money-remitted-to-commission.md) *(repealed)*
+- [Section 98A: Short payments of employer contributions](sections/0098a-short-payments-of-employer-contributions.md)
+- [Section 99: Short payments if not enough employer contribution remitted to cover all employees](sections/0099-short-payments-if-not-enough-employer-contribution-remitted-to-cover-a.md) *(repealed)*
 - [Section 100: Refunds of employer contribution by Commissioner if employee opts out](sections/0100-refunds-of-employer-contribution-by-commissioner-if-employee-opts-out.md)
 - [Section 101: Refunds of employer contribution by provider](sections/0101-refunds-of-employer-contribution-by-provider.md)
+- [Section 101AA: What Commissioner must do with employer contribution refunded by provider](sections/0101aa-what-commissioner-must-do-with-employer-contribution-refunded-by-provi.md)
 
 #### Subpart 3A: Compulsory employer contributions to KiwiSaver schemes and complying superannuation funds
 
@@ -246,7 +251,7 @@
 - [Section 105: Commissioner must give notice of grant of savings suspension](sections/0105-commissioner-must-give-notice-of-grant-of-savings-suspension.md)
 - [Section 106: When deductions stop at start of savings suspension](sections/0106-when-deductions-stop-at-start-of-savings-suspension.md)
 - [Section 107: Employers to whom savings suspension applies](sections/0107-employers-to-whom-savings-suspension-applies.md)
-- [Section 108: Savings suspensions have 3-month minimum life](sections/0108-savings-suspensions-have-3-month-minimum-life.md)
+- [Section 108: Savings suspensions have 92-day minimum life](sections/0108-savings-suspensions-have-92-day-minimum-life.md)
 
 *End of savings suspension*
 
@@ -490,6 +495,7 @@
 *Miscellaneous provisions*
 
 - [Section 221: Refunds made by direct credit to bank account](sections/0221-refunds-made-by-direct-credit-to-bank-account.md)
+- [Section 221B: Commissioner may make certain assumptions](sections/0221b-commissioner-may-make-certain-assumptions.md)
 - [Section 222: Role of Commissioner under this Act](sections/0222-role-of-commissioner-under-this-act.md)
 - [Section 223: Use of information by Commissioner obtained under this Act and other Inland Revenue Acts](sections/0223-use-of-information-by-commissioner-obtained-under-this-act-and-other-i.md)
 - [Section 224: Administration of Act](sections/0224-administration-of-act.md)
@@ -512,6 +518,7 @@
 - [Section 240: Protection from non-compliance: KiwiSaver Budget Measures Act 2015](sections/0240-protection-from-non-compliance-kiwisaver-budget-measures-act-2015.md)
 - [Section 241: Protection from non-compliance: Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](sections/0241-protection-from-non-compliance-taxation-annual-rates-for-201819-modern.md)
 - [Section 242: Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019](sections/0242-protection-from-non-compliance-kiwisaver-oranga-tamariki-guardians-ame.md)
+- [Section 243: Protection from non-compliance: Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020](sections/0243-protection-from-non-compliance-taxation-kiwisaver-student-loans-and-re.md)
 
 ### Schedules
 

@@ -22,7 +22,7 @@
 
     - **(iii)** that deductions of contributions may not be made from the salary or wages paid to the person by the relevant employers during the period of the suspension.
 
-- **(2)** In this section, **relevant employer** means each employer to whom the person stated, in the application for the savings suspension, that the savings suspension was intended to apply.
+- **(2)** In this section, **relevant employer**, for an application for a savings suspension that was required by the Commissioner to contain the information described in section 103(2)﻿(c), means each employer to whom the person stated, in the application, that the savings suspension was intended to apply.
 
 ## History
 
@@ -34,4 +34,4 @@
 - Section 105(1)﻿(b)﻿(i): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 105(1)﻿(c)﻿(i): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 105(1)﻿(c)﻿(iii): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 105(2): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 105(2): replaced, on 1 April 2020, by section 42 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

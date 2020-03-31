@@ -128,15 +128,21 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
   - **(b)** the 5-year grandparenting date
 
-  **grandparented member** means a member for whom 1 of the following dates is before 1 July 2019:
+  **grandparented member**—
 
-  - **(a)** the date on which the member first became a member of a KiwiSaver scheme:
+  - **(a)** means a member for whom 1 of the following dates is before 1 July 2019:
 
-  - **(b)** the date, under section 85, on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member:
+    - **(i)** the date on which the member first became a member of a KiwiSaver scheme:
 
-  - **(c)** the date on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund.
+    - **(ii)** the date, under section 85, on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member:
+
+    - **(iii)** the date on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund; but
+
+  - **(b)** does not include a person who has given their KiwiSaver scheme provider notice of the person’s election that this definition does not apply to them.
 
 > Schedule 1 clause 4: replaced, on 1 July 2019, by section 320(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 1 clause 4(6) *grandparented member*: replaced, on 1 April 2020, by section 320(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 ## 4A: No external financial advantages from funds
 
@@ -208,7 +214,11 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
   - **(b)** the person has been a member of 1 or more KiwiSaver schemes or complying superannuation funds for a combined total period of 3 years or more.
 
-- **(2)** Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of subclause (1)﻿(a), as received by the Commissioner on the 15th day of the month in which the deduction is made.
+- **(2)** An amount of contribution that is deducted from salary or wages under this Act is treated, for the purposes of subclause (1)﻿(a), as received by the Commissioner,—
+
+  - **(a)** for employment income information received by the Commissioner that includes the date of the payday on which the deduction was made, on that date; or
+
+  - **(b)** otherwise, on the 15th day of the month in which the deduction was made.
 
 - **(3)** A member to whom this clause applies may make a withdrawal from the KiwiSaver scheme of which the member is currently a member for the purchase of an estate in land located in New Zealand (whether alone or as a joint tenant or tenant in common) if—
 
@@ -308,6 +318,8 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 > Schedule 1 clause 8(1)﻿(b): replaced (with effect on 1 April 2015), on 27 May 2015, by section 4 of the KiwiSaver (HomeStart) Amendment Act 2015 (2015 No 53).
 
+> Schedule 1 clause 8(2): replaced, on 1 April 2020, by section 50(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
 > Schedule 1 clause 8(3): amended, on 1 April 2015, by section 8(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 > Schedule 1 clause 8(3B): inserted, on 1 April 2015, by section 8(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
@@ -406,11 +418,58 @@ If a member dies, the manager must,—
 
 > Schedule 1 clause 12(3)﻿(a): amended, on 19 December 2007, by section 102(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-## 13: Application for withdrawal for significant financial hardship or serious illness
+## 12B: Withdrawal in cases of life-shortening congenital conditions
 
-- **(1)** The application for a withdrawal under clause 10 or 12 must be in the form required by the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme).
+- **(1)** A member may apply under this clause for a withdrawal, in addition to a withdrawal on the grounds of serious illness under clause 11(1)﻿(g) or 12, when the member suffers from a condition that exists from the date of their birth—
+
+  - **(a)** that is identified as a life-shortening congenital condition by a regulation made under section 228(1)﻿(mb) (a *listed condition*); or
+
+  - **(b)** for which the member has medical evidence to verify that the congenital condition is expected to reduce life expectancy below the New Zealand superannuation qualification age for the member or for persons in general with the condition (a *non-listed condition*).
+
+- **(2)** The member may apply under clause 13 for a congenital condition withdrawal to the manager (in the case of a restricted KiwiSaver scheme) or supervisor (in the case of any other KiwiSaver scheme) if,—
+
+  - **(a)** for a listed condition that exists for a person from the date of their birth, the manager or the supervisor, as applicable, is satisfied that a medical certificate issued by a medical practitioner verifies that the member suffers from the condition:
+
+  - **(b)** for a non-listed condition that exists for a person from the date of their birth, the manager or the supervisor, as applicable, is satisfied that a medical certificate issued by a medical practitioner verifies that—
+
+    - **(i)** the condition is a life-shortening congenital condition for the member or for persons in general with the condition; and
+
+    - **(ii)** the member suffers from the condition.
+
+- **(3)** The member may choose the amount of the congenital condition withdrawal, which may be up to the value of their accumulation.
+
+- **(4)** For the purposes of the KiwiSaver scheme rules, a member who makes a congenital condition withdrawal is treated as if—
+
+  - **(a)** they are not a grandparented member; and
+
+  - **(b)** they have reached the New Zealand superannuation qualification age referred to in clause 4(1).
+
+- **(5)** A withdrawal under this clause does not prevent a member continuing in paid employment.
+  However, no Crown contribution or compulsory employer contribution is payable in relation to the member’s continuing contributions.
+
+> Schedule 1 clause 12B: inserted, on 1 April 2020, by section 50(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+## 13: Application for withdrawal for significant financial hardship, serious illness, or life-shortening congenital condition
+
+- **(1)** The application for a withdrawal under clause 10, 12, or 12B must be in the form required by the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme).
 
 - **(1B)** The application for a withdrawal under clause 10 must include a completed statutory declaration in respect of the member’s assets and liabilities.
+
+- **(1C)** The application by a member for a withdrawal under clause 12B must include—
+
+  - **(a)** a completed statutory declaration by the member to acknowledge that they understand—
+
+    - **(i)** first, that their KiwiSaver funds are to be released to them as if they had reached the New Zealand superannuation qualification age; and
+
+    - **(ii)** secondly, that after the withdrawal of the funds, they are no longer eligible to receive Crown contributions or compulsory employer contributions in relation to their future contributions, if any; and
+
+  - **(b)** a medical certificate issued by a medical practitioner that verifies that the member suffers from—
+
+    - **(i)** a listed condition:
+
+    - **(ii)** a non-listed condition that is a life-shortening congenital condition.
+
+- **(1D)** For the purposes of subclause (1C)﻿(b)﻿(i) and clause 12B(2), **medical practitioner** has the meaning given in the definition set out in the Social Security Act 2018, schedule 2.
 
 - **(2)** The manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme)—
 
@@ -418,11 +477,19 @@ If a member dies, the manager must,—
 
   - **(b)** may require that any other documents, things, or information produced in support of the application be verified by oath, statutory declaration, or otherwise.
 
+> Schedule 1 clause 13 heading: replaced, on 1 April 2020, by section 50(3)﻿(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+> Schedule 1 clause 13(1): amended, on 1 April 2020, by section 50(3)﻿(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
 > Schedule 1 clause 13(1): amended, on 1 December 2014, by section 108(18) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 clause 13(1): amended, on 19 December 2007, by section 102(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 > Schedule 1 clause 13(1B): inserted, on 19 December 2007, by section 102(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+> Schedule 1 clause 13(1C): inserted, on 1 April 2020, by section 50(3)﻿(c) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+> Schedule 1 clause 13(1D): inserted, on 1 April 2020, by section 50(3)﻿(c) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 > Schedule 1 clause 13(2): amended, on 1 December 2014, by section 108(19) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 

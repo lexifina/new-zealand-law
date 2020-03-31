@@ -34,9 +34,13 @@
 
   - **(m)** prescribing matters that may be regarded as matters from which significant financial difficulties have arisen for the purposes of clause 11 of the KiwiSaver scheme rules:
 
+  - **(mb)** prescribing conditions that are regarded as life-shortening congenital conditions for the purposes of clause 12B of the KiwiSaver scheme rules:
+
   - **(n)** recognising specific foreign superannuation schemes or classes of specific foreign superannuation schemes that are based in named countries as schemes to which funds can be transferred on permanent emigration under the provision implied by clause 14 of the KiwiSaver scheme rules:
 
   - **(o)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+- **(1B)** For the purposes of subsection (1)﻿(mb), **life-shortening congenital condition** means a condition that exists for a person from the date of their birth and is likely to reduce the life expectancy for persons in general with the condition below the New Zealand superannuation qualification age.
 
 - **(2)** Regulations may be made under this section for the purpose of a matter dealt with in Part 4 only on the recommendation of the Minister.
 
@@ -58,3 +62,5 @@
 
 - Section 228: replaced, on 1 December 2014, by section 100 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 228(1)﻿(l): replaced, on 1 April 2015, by section 6 of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section 228(1)﻿(mb): inserted, on 1 April 2020, by section 48(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 228(1B): inserted, on 1 April 2020, by section 48(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

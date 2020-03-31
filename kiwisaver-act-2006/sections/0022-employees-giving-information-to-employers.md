@@ -2,7 +2,9 @@
 
 - **(1)** Every person who starts new employment must give notice to the employer of—
 
-  - **(a)** his or her name and address; and
+  - **(a)** his or her name; and
+
+  - **(ab)** his or her address; and
 
   - **(b)** his or her tax file number; and
 
@@ -21,6 +23,8 @@
 ## History
 
 - Section 22 heading: amended, on 7 September 2010, by section 177(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 22(1)﻿(a): replaced, on 1 April 2020, by section 7 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22(1)﻿(ab): inserted, on 1 April 2020, by section 7 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22(1)﻿(c)﻿(i): replaced, on 1 April 2019, by section 376(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 22(1)﻿(c)﻿(ii): amended, on 1 April 2019, by section 321 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22(1)﻿(c)﻿(ii): amended (with effect on 1 July 2012), on 2 November 2012, by section 229 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

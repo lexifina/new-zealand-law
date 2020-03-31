@@ -8,6 +8,8 @@
 
   - **(ba)** a scheme winds up, if that winding-up is after the Commissioner receives notice under section 212(1)﻿(b) of the Financial Markets Conduct Act 2013; or
 
+  - **(bb)**
+
   - **(c)** the Commissioner receives notice under section 131(1); or
 
   - **(d)** the Commissioner has received notice in accordance with clauses 4(a) and 5(a) in schedule 28 of the Income Tax Act 2007.
@@ -18,7 +20,7 @@
 
 - **(4)** The Commissioner must take whatever steps the Commissioner thinks appropriate to ensure that, so far as practicable, the process for an involuntary transfer follows the process for a voluntary transfer under section 56.
 
-- **(5)** Section 56(3) and (4) applies to an involuntary transfer, but as if the requirement in section 56(4) referred to 3 months instead of 35 days.
+- **(5)** Section 56(3) and (4) applies to an involuntary transfer, but as if the requirement in section 56(4) referred to 62 days instead of 10 working days.
 
 - **(6)** Sections 45 to 53 apply to an involuntary transfer with necessary modifications.
 
@@ -35,3 +37,4 @@
 - Section 57(1)﻿(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 719 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 57(2): amended, on 1 December 2014, by section 87(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 57(3): amended (with effect on 1 July 2007), on 19 December 2007, by section 46 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 57(5): amended, on 1 April 2020, by section 15 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

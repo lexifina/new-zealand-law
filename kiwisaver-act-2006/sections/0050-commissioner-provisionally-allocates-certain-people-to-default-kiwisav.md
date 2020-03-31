@@ -32,6 +32,8 @@
 
   - **(ba)** a scheme winds up, if that winding up is after the Commissioner receives notice under that section; or
 
+  - **(bb)**
+
   - **(c)** the Commissioner receives notice under section 131(1); or
 
   - **(d)** the Commissioner receives notice of any other situation where a person is not, or is no longer, eligible to become or be a member of a certain KiwiSaver scheme and needs to be allocated to a KiwiSaver scheme under this section in order to comply with this Act.

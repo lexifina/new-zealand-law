@@ -24,11 +24,11 @@
 
     - **(ii)** received by the employer, in the case of a notice given to the employer.
 
-- **(5)** An employer who receives an opt-out notice must give notice of that opt-out to the Commissioner no later than the time the employer is next required to provide their employment income information for payday reporting to the Commissioner under section RD 22 of the Income Tax Act 2007 and sections 23E to 23I of the Tax Administration Act 1994.
+- **(5)** An employer who receives an opt-out notice from an employee must give notice of that opt-out to the Commissioner no later than the time the employer is next required to deliver employment income information in relation to the employee to the Commissioner under section RD 22 of the Income Tax Act 2007 and sections 23E to 23H and 23J of the Tax Administration Act 1994.
 
 - **(6)** For the purposes of sections 17 to 20, a PAYE intermediary (within the meaning of section YA 1 of the Income Tax Act 2007) acting under sections RP 2 and RP 6 to RP 16 of that Act is treated as an employer.
 
 ## History
 
-- Section 17(5): replaced, on 1 April 2019, by section 375 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 17(5): replaced, on 1 April 2020, by section 5 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 17(6): substituted, on 1 April 2008, by section 34(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

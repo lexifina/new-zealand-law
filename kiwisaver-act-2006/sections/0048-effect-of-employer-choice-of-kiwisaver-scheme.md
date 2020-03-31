@@ -12,7 +12,7 @@
 
     - **(ii)** who opted in under section 34(1)﻿(b); and
 
-  - **(d)** more than 3 months have passed since the Commissioner received the first contribution in respect of the employee; and
+  - **(d)** more than 62 days have passed since the Commissioner received the first contribution in respect of the employee; and
 
   - **(e)** there is no relevant dispute under section 212 or 213 in relation to Part 2 or 3.
 
@@ -41,6 +41,7 @@
 ## History
 
 - Section 48(1): substituted (with effect on 1 July 2007), on 19 December 2007, by section 42 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 48(1)﻿(d): amended, on 1 April 2020, by section 12 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 48(2): replaced, on 1 December 2014, by section 82 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 48(3): replaced, on 1 December 2014, by section 82 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 48(4): replaced, on 1 December 2014, by section 82 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

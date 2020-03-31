@@ -20,7 +20,7 @@
 
 - **(3B)** For a contribution rate under subsection (1)﻿(a), when a change occurs to a rate in this Act, or in regulations made under this Act, affecting the contribution that must be deducted from a payment of salary or wages, the calculation of the amount of the contribution must be made at the rate applying on the day on which the salary or wages are paid.
 
-- **(4)** An employee may not change his or her contribution rate in relation to an employer at intervals that are less than 3 months apart unless the employer agrees.
+- **(4)** An employee may not change his or her contribution rate in relation to an employer at intervals that are less than 92 days apart unless the employer agrees.
 
 ## History
 
@@ -31,3 +31,4 @@
 - Section 64(2): substituted (with effect on 1 April 2009), on 6 October 2009, by section 721 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 64(2): amended, on 1 April 2019, by section 314 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 64(3B): inserted, on 1 April 2018, by section 381 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 64(4): amended, on 1 April 2020, by section 20(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
