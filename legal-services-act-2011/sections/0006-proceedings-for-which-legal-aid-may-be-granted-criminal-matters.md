@@ -12,10 +12,13 @@ Legal aid may be granted in respect of the following criminal matters:
 
   - **(ii)** otherwise concern an offender who is entitled, under section 49(3)﻿(c) of the Parole Act 2002, to be represented by counsel in the proceeding:
 
-- **(d)** proceedings in the High Court on an application under section 68 of the Parole Act 2002 (which relates to appeals against postponement orders, section 107 orders, and final recall orders).
+- **(d)** proceedings in the High Court on an application under section 68 of the Parole Act 2002 (which relates to appeals against postponement orders, section 107 orders, and final recall orders):
+
+- **(e)** applications to the Criminal Cases Review Commission under section 21 of the Criminal Cases Review Commission Act 2019.
 
 ## History
 
 - Section 6(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 6(c): replaced, on 2 September 2013, by section 5 of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 6(d): inserted, on 2 September 2013, by section 5 of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 6(e): inserted, on 3 April 2020, by section 54 of the Criminal Cases Review Commission Act 2019 (2019 No 66).

@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Terrorism Suppression (Control Orders) Act 2019 (2019 No 79): section 37(2)
 
+Criminal Cases Review Commission Act 2019 (2019 No 66): section 54
+
 Statutes Amendment Act 2019 (2019 No 56):
 Part 23
 
