@@ -23,6 +23,8 @@ Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No
 
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): section 17
 
+Criminal Cases Review Commission Act 2019 (2019 No 66): section 54
+
 Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): section 12
 
 Statutes Amendment Act 2019 (2019 No 56):

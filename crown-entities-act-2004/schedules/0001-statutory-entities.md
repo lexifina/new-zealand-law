@@ -147,6 +147,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Children's Commissioner |  |  |  |  |  |  |  |
 | Climate Change Commission |  |  |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |  |  |
+| Criminal Cases Review Commission |  |  |  |  |  |  |  |
 | Drug Free Sport New Zealand |  |  |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |  |  |
 | Electricity Authority |  |  |  |  |  |  | ✓ |
@@ -167,6 +168,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 > Schedule 1 Part 3 Climate Change Commission: inserted, on 14 November 2019, by section 12 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+
+> Schedule 1 Part 3 Criminal Cases Review Commission: inserted, on 3 April 2020, by section 54 of the Criminal Cases Review Commission Act 2019 (2019 No 66).
 
 > Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
 
