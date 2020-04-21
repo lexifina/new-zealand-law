@@ -142,7 +142,7 @@
 
   **new motor vehicle** means a motor vehicle that is not a used motor vehicle
 
-  **partnership** has the meaning set out in section 4 of the Partnership Act 1908; and **partner** has a corresponding meaning
+  **partnership** has the meaning set out in sections 8 and 9 of the Partnership Law Act 2019; and **partner** has a corresponding meaning
 
   **possession**, in relation to a motor vehicle, includes custody and control of the motor vehicle
 
@@ -276,6 +276,7 @@
 - Section 6(1) *motor vehicle* paragraph (b)﻿(vi): amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *partnership*: amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section 6(1) *sales by auction*: repealed, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 - Section 6(1) *specified offence* paragraph (a)﻿(iii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6(1) *transitional period*: repealed, on 24 October 2019, by section 81 of the Statutes Amendment Act 2019 (2019 No 56).

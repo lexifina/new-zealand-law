@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2019 (2019 No 56):
 Part 24
 
+Partnership Law Act 2019 (2019 No 53): section 86
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 13
 
