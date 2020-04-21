@@ -31,6 +31,8 @@ New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77
 
 Income Tax (Minimum Family Tax Credit) Order 2019
 
+Partnership Law Act 2019 (2019 No 53): section 86
+
 Income Tax (Provincial Growth Fund Limited) Order 2019
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33

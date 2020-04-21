@@ -4856,7 +4856,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 **partnership** means—
 
-- **(a)** a group of 2 or more persons who have, between themselves, the relationship described in section 4(1) of the Partnership Act 1908:
+- **(a)** a group of 2 or more persons who have, between themselves, the relationship described in section 8(1) of the Partnership Law Act 2019:
 
 - **(b)** a joint venture, if the joint venturers all choose to be treated as a partnership for the purposes of this Act and the Tax Administration Act 1994:
 
@@ -5445,7 +5445,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(c)** person A participates in the profits and losses of the business; and
 
-- **(d)** if a partnership between person A and person B arises, person A is bound by the requirements of the Partnership Act 1908 for third parties
+- **(d)** if a partnership between person A and person B arises, person A is bound by the requirements of the Partnership Law Act 2019 for third parties
 
 **project of limited duration** is defined in section CW 16B(5) (Accommodation expenditure: out-of-town secondments and projects)
 
@@ -8188,6 +8188,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *partner’s associate*: inserted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *partner’s interests*: inserted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *partnership*: substituted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *partnership* paragraph (a): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section YA 1 *partnership share*: inserted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *partnership share*: amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 127(41) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *pay* paragraph (bb): inserted, on 6 January 2010, by section 557(145) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -8316,6 +8317,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *profit participation policy* paragraph (b)﻿(ii): amended (with effect on 1 July 2010), on 21 December 2010, by section 132(35) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *profit participation policy* paragraph (c): added (with effect on 1 July 2010), on 21 December 2010, by section 132(35) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *profit-related debenture*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(170) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *profit-sharing arrangement* paragraph (d): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section YA 1 *project of limited duration*: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 144(36) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *project of limited duration*: amended (with effect on 1 April 2015), on 30 March 2017, by section 288(89) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *project of limited duration*: inserted (with effect on 4 September 2010), on 30 March 2017, by section 288(87) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

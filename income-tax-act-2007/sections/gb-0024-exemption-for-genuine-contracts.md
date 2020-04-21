@@ -16,7 +16,7 @@
 
   - **(d)** in the case of a contract of partnership, each partner is 20 years or older on the date of signing the contract; and
 
-  - **(e)** the contract is binding for at least 3 years, except for the reasons set out in sections 36 and 38 of the Partnership Act 1908; and
+  - **(e)** the contract is binding for at least 3 years, except for the reasons set out in sections 69, 70, 72, and 73 of the Partnership Law Act 2019; and
 
   - **(f)** in the case of a contract of employment or engagement, each person employed or engaged has real control over their income under the contract; and
 
@@ -32,4 +32,5 @@
 
 ## History
 
+- Section GB 24(2)﻿(e): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section GB 24(2)﻿(h): replaced (with effect on 1 October 2011), on 17 July 2013, by section 58 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
