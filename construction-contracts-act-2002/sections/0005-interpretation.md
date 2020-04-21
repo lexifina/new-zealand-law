@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in relation to related services, the land or premises that are the subject of the contract
 
-**construction work** or **work** has the meaning set out in section 6
+**construction work** or **work** has the meaning set out in section 6
 
 **contract price**, in relation to a construction contract,—
 
@@ -76,7 +76,7 @@ In this Act, unless the context otherwise requires,—
 
 **nominating body** means a person (whether incorporated or not) who nominates adjudicators for the purposes of this Act
 
-**notice of adjudication** means the notice referred to in section 28
+**notice of adjudication** means the notice referred to in section 28
 
 **owner** means an owner of a construction site
 

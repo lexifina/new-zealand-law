@@ -8,7 +8,7 @@ In determining a dispute, an adjudicator must consider only the following matter
 
 - **(c)** the adjudication claim referred to in section 36 and the claimant’s written reply (if any) referred to in section 37A, together with all submissions (including relevant documentation) that have been made by the claimant:
 
-- **(d)** the respondent's response (if any) referred to in section 37 and the respondent’s rejoinder (if any) referred to in section 37A(4)﻿(b), together with all submissions (including relevant documentation) that have been made by the respondent:
+- **(d)** the respondent's response (if any) referred to in section 37 and the respondent’s rejoinder (if any) referred to in section 37A(4)﻿(b), together with all submissions (including relevant documentation) that have been made by the respondent:
 
 - **(e)** the report of the experts appointed to advise on specific issues (if any):
 

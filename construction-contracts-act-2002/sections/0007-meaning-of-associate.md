@@ -14,7 +14,7 @@
 
   - **(c)**
 
-  - **(d)** person A is a partner, to whom the Partnership Act 1908 applies, of person B; or
+  - **(d)** person A is a partner, to whom the Partnership Law Act 2019 applies, of person B; or
 
   - **(e)** person A is a nominee or trustee for person B; or
 
@@ -71,6 +71,7 @@
 - Section 7(1)﻿(a)﻿(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(1)﻿(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 7(1)﻿(c): repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 7(1)﻿(d): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section 7(2) *control right*: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(3): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(4): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Partnership Law Act 2019 (2019 No 53): section 86
+
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
 Part 4
 
