@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Partnership Law Act 2019 (2019 No 53): section 86
+
 Friendly Societies and Credit Unions (Specified Date) Order 2018
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018

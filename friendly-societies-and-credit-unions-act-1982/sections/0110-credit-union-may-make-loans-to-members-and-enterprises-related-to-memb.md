@@ -34,7 +34,7 @@
 
   - **(a)** a body corporate:
 
-  - **(b)** a firm under the Partnership Act 1908:
+  - **(b)** a firm under the Partnership Law Act 2019:
 
   - **(c)** the trustee or trustees of a trust.
 
@@ -42,7 +42,7 @@
 
   - **(a)** the enterprise is a body corporate and M has the power, directly or indirectly, to exercise, or to control the exercise of, the rights to vote attaching to 25% or more of the voting products (as defined in section 6(1) of the Financial Markets Conduct Act 2013) of the body corporate; or
 
-  - **(b)** the enterprise is a firm under the Partnership Act 1908 in which M is a partner and—
+  - **(b)** the enterprise is a firm under the Partnership Law Act 2019 in which M is a partner and—
 
     - **(i)** M’s share of the firm’s profits in accordance with the terms of the partnership is 25% or more; or
 
@@ -63,3 +63,5 @@
 ## History
 
 - Section 110: replaced, on 1 April 2019, by section 28 of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 110(3)﻿(b): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
+- Section 110(4)﻿(b): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
