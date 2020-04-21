@@ -23,6 +23,8 @@ COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (202
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): sections 242–254
 
+Partnership Law Act 2019 (2019 No 53): section 86
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33):

@@ -268,7 +268,7 @@
 
   **output tax**, in relation to any registered person, means the tax charged pursuant to section 8(1) in respect of the supply of goods and services made by that person
 
-  **partnership** and **partner** have the meanings set out in the Partnership Act 1908
+  **partnership** and **partner** have the meanings set out in the Partnership Law Act 2019
 
   **percentage actual use** is defined in section 21G(1)﻿(a) for the purposes of sections 8(4B)﻿(b), 9(2)﻿(h), 20(3JC), 20G, and 21 to 21H
 
@@ -519,6 +519,7 @@
 - Section 2(1) *Office of Parliament* paragraph (b): repealed, on 1 July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
 - Section 2(1) *officer of the department*: inserted (with effect on 1 April 1995), on 2 September 1996, by section 51(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 2(1) *partnership* and *partner*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) *partnership* and *partner*: amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section 2(1) *penal tax*: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(4) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *percentage actual use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *percentage actual use*: amended, on 1 October 2016, by section 52(6) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
