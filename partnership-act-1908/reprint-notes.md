@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Partnership Law Act 2019 (2019 No 53): section 85
+
 District Court Act 2016 (2016 No 49): section 261
 
 Companies Amendment Act 2013 (2013 No 111): section 14
