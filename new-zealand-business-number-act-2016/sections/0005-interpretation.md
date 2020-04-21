@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** a sole trader:
 
-- **(e)** a partnership (within the meaning of section 4(1) of the Partnership Act 1908), or association of persons, whether incorporated or not:
+- **(e)** a partnership (within the meaning of section 8(1) of the Partnership Law Act 2019), or association of persons, whether incorporated or not:
 
 - **(f)** in the case of a trust,—
 
@@ -74,5 +74,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *entity* paragraph (e): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section 5 *entity* paragraph (g): amended, on 1 April 2019, by section 59(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 5 *government agency* paragraph (e): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
