@@ -12,7 +12,7 @@
 
   - **(d)** A holds or controls 20% or more of the voting products of a related body corporate of the offeror; or
 
-  - **(e)** A is a partner of the offeror or of a director of the offeror (under the Partnership Act 1908); or
+  - **(e)** A is a partner of the offeror or of a director of the offeror (under the Partnership Law Act 2019); or
 
   - **(f)** A is a spouse, civil union partner, or de facto partner of a person who is a close business associate of the offeror under any of paragraphs (a) to (e) or subclause (3); or
 
@@ -25,3 +25,7 @@
   - **(b)** obtain information from the offeror or any other person involved in the offer that will enable A to assess the merits of the offer.
 
 - **(4)** In this clause, **control**, in relation to a voting product, means having, directly or indirectly, effective control of the voting rights attached to the product.
+
+## History
+
+- Schedule 1 clause 4(2)﻿(e): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).

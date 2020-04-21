@@ -6,7 +6,7 @@
 
   - **(b)** A and B are relatives or related bodies corporate:
 
-  - **(c)** A and B are partners to whom the Partnership Act 1908 applies:
+  - **(c)** A and B are partners to whom the Partnership Law Act 2019 applies:
 
   - **(d)** A is a director or senior manager of B (or vice versa):
 
@@ -31,3 +31,7 @@
   - **(d)** the businesses of A and B have been so carried on that the separate business of each body corporate, or a substantial part of that business, is not readily identifiable; or
 
   - **(e)** there is another body corporate to which A and B are both related.
+
+## History
+
+- Section 12(1)﻿(c): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
