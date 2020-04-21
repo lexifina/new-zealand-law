@@ -180,7 +180,7 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
   - **(b)** person A is a spouse, civil union partner, de facto partner, child, or parent of person B; or
 
-  - **(c)** person A is a partner, to whom the Partnership Act 1908 applies, of person B; or
+  - **(c)** person A is a partner, to whom the Partnership Law Act 2019 applies, of person B; or
 
   - **(d)** person A is a limited partnership or an overseas limited partnership and person B is a general partner or a limited partner who takes part in the management of the limited partnership (within the meaning of the Limited Partnerships Act 2008); or
 
@@ -199,6 +199,8 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 - **(2)** References in subclause (1)﻿(e) to (h) to a company or business relate to a company or business in respect of which a connection with a business is relevant.
 
 > Schedule 2 clause 8(1)﻿(a)﻿(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 2 clause 8(1)﻿(c): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 
 ## 9: Substance matters, not form, for purposes of determining level of involvement
 

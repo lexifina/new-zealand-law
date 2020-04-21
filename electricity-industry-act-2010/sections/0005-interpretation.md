@@ -46,13 +46,13 @@ In this Act, unless the context otherwise requires,—
 
 **domestic consumer** means a person who purchases or uses electricity in respect of domestic premises
 
-**domestic premises** means premises that are used or intended for occupation by a person principally as a place of residence; but does not include premises that constitute any part of premises described in section 5(c) to (k) of the Residential Tenancies Act 1986 (which refers to places such as jails, hospitals, hostels, hotels, and other places providing temporary accommodation)
+**domestic premises** means premises that are used or intended for occupation by a person principally as a place of residence; but does not include premises that constitute any part of premises described in section 5(1)﻿(c) to (k) of the Residential Tenancies Act 1986 (which refers to places such as jails, hospitals, hostels, hotels, and other places providing temporary accommodation)
 
 **generation** means the generation of electricity that is fed into the national grid or a network
 
 **generator** means a business engaged in generation
 
-**industry participant**, or **participant**, means a person, or a person belonging to a class of persons, identified in section 7 as being a participant in the electricity industry
+**industry participant**, or **participant**, means a person, or a person belonging to a class of persons, identified in section 7 as being a participant in the electricity industry
 
 **industry service provider** means a person who—
 
