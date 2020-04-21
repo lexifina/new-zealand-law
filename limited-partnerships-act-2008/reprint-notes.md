@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): sections 100–103
 
+Partnership Law Act 2019 (2019 No 53): section 86
+
 Intelligence and Security Act 2017 (2017 No 10): section 335
 
 Limited Partnerships Amendment Act 2015
