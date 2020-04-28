@@ -84,7 +84,9 @@
 
   - **(a)** a controlled drug within the meaning of the Misuse of Drugs Act 1975:
 
-  - **(b)** a prescription medicine or restricted medicine within the meaning of the Medicines Act 1981
+  - **(b)** a prescription medicine or restricted medicine within the meaning of the Medicines Act 1981:
+
+  - **(c)** a psychoactive substance within the meaning of section 9 of the Psychoactive Substances Act 2013
 
   **electronic communication device**—
 
@@ -465,6 +467,7 @@
 - Section 3(1) *contract prison*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *contractor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *Director-General of an intelligence and security agency*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 3(1) *drug* paragraph (c): inserted, on 28 April 2020, by section 4(1) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 3(1) *escort duty* paragraph (a)﻿(iii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

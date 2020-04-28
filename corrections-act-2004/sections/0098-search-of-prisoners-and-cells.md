@@ -34,6 +34,8 @@
 
   - **(b)** on the return of the prisoner to the prison after the prisoner is temporarily released from custody:
 
+  - **(ba)** on the return of the prisoner to the prison after the prisoner has been outside the prison in the control of an officer, a probation officer, or a staff member who is not an officer:
+
   - **(c)** on the return of the prisoner from work or from a part of the prison that is not supervised:
 
   - **(d)** immediately before the prisoner leaves the prison:
@@ -62,25 +64,17 @@
 
   - **(a)** on first being admitted to a prison; and
 
-  - **(b)** on the return of the prisoner to the prison—
-
-    - **(i)** after the prisoner has been outside the prison in the control of an officer, probation officer, or staff member who is not an officer; but
-
-    - **(ii)** not if the prisoner is returning to the prison from work; and
+  - **(b)**
 
   - **(c)** on being received in a prison on transfer from another prison.
 
-- **(7A)** Every prisoner who is subject to a direction under section 60(1)﻿(b) because of risk of self-harm must be required to undergo a strip search conducted by an officer—
+- **(7A)** Every at-risk prisoner must be required to undergo a strip search conducted by an officer—
 
-  - **(a)** when the prisoner is first placed in a segregation area pursuant to the direction; and
+  - **(a)** each time the prisoner enters an at-risk cell, until an at-risk management plan is established for the prisoner:
 
-  - **(b)** each time the prisoner is returned to the segregation area after the prisoner has been in a part of the prison that is used by prisoners who are not subject to a segregation direction.
+  - **(b)** in the situations set out in the at-risk management plan for the prisoner.
 
-- **(7B)** In this subsection and subsection (7A),—
-
-  **segregation area** means any confined area of the prison for the accommodation of prisoners who are subject to a segregation direction
-
-  **segregation direction** means any direction under section 60.
+- **(7B)**
 
 - **(8)** A prisoner who is required under section 124 (other than in the situation referred to in section 124(2)﻿(d)) to submit to a prescribed procedure for the purpose of detecting whether or not the prisoner has used drugs or consumed alcohol, or both, may, immediately before the prisoner supplies a sample in accordance with that procedure, be required to undergo a strip search conducted by an officer, but only if—
 
@@ -93,12 +87,13 @@
 ## History
 
 - Section 98(6)﻿(b): amended, on 4 June 2013, by section 23(1) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(6)﻿(ba): inserted, on 28 April 2020, by section 25(1) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 98(6)﻿(g): amended, on 3 April 2009, by section 10(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(6)﻿(g)﻿(iv): inserted, on 3 April 2009, by section 10(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(6)﻿(j): inserted, on 3 April 2009, by section 10(3) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 98(7)﻿(b): replaced, on 4 June 2013, by section 23(2) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 98(7A): inserted, on 4 June 2013, by section 23(3) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 98(7B): inserted, on 4 June 2013, by section 23(3) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(7)﻿(b): repealed, on 28 April 2020, by section 25(2) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 98(7A): replaced, on 28 April 2020, by section 25(3) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 98(7B): repealed, on 28 April 2020, by section 25(3) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 98(8): amended, on 3 April 2009, by section 10(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(8)﻿(a): amended, on 4 June 2013, by section 23(4) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(8)﻿(b): amended, on 4 June 2013, by section 23(5) of the Corrections Amendment Act 2013 (2013 No 5).

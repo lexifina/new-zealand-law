@@ -68,6 +68,8 @@
 
 #### Subpart 3: Establishment and operation of prisons
 
+> Heading: inserted, on 28 April 2020, by section 12 of the Corrections Amendment Act 2019 (2019 No 57).
+
 > Heading: inserted, on 22 December 2016, by section 7 of the Corrections (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 45).
 
 - [Section 32: Establishment of prisons](sections/0032-establishment-of-prisons.md)
@@ -118,11 +120,22 @@
 
 *Denial or restriction of ability to associate*
 
-- [Section 57: Segregation](sections/0057-segregation.md)
+- [Section 57: Denial or restriction of prisoner’s opportunity to associate with other prisoners](sections/0057-denial-or-restriction-of-prisoners-opportunity-to-associate-with-other.md)
 - [Section 58: Segregation for purpose of security, good order, or safety](sections/0058-segregation-for-purpose-of-security-good-order-or-safety.md)
 - [Section 59: Segregation for purpose of protective custody](sections/0059-segregation-for-purpose-of-protective-custody.md)
 - [Section 60: Segregation for purpose of medical oversight](sections/0060-segregation-for-purpose-of-medical-oversight.md)
 - [Section 61: Accommodation to be provided if segregation direction in force](sections/0061-accommodation-to-be-provided-if-segregation-direction-in-force.md)
+
+*Prisoners at risk of self-harm*
+
+- [Section 61A: Ongoing assessment for risk of self-harm](sections/0061a-ongoing-assessment-for-risk-of-self-harm.md)
+- [Section 61B: Initial steps that prison manager and health centre manager must take in respect of at-risk prisoner](sections/0061b-initial-steps-that-prison-manager-and-health-centre-manager-must-take.md)
+- [Section 61C: Confirmation of at-risk prisoner assessment](sections/0061c-confirmation-of-at-risk-prisoner-assessment.md)
+- [Section 61D: At-risk management plan established](sections/0061d-at-risk-management-plan-established.md)
+- [Section 61E: Content of at-risk management plan](sections/0061e-content-of-at-risk-management-plan.md)
+- [Section 61F: Revocation of confirmed at-risk assessment](sections/0061f-revocation-of-confirmed-at-risk-assessment.md)
+- [Section 61G: Health centre manager must consult registered health professional if advice outside scope of practice](sections/0061g-health-centre-manager-must-consult-registered-health-professional-if-a.md)
+- [Section 61H: Designation of at-risk cell](sections/0061h-designation-of-at-risk-cell.md)
 
 *Temporary release from custody and temporary removal of prisoners*
 
