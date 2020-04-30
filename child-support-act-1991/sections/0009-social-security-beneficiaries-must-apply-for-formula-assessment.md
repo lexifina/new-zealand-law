@@ -58,6 +58,8 @@
 
   **sole parent** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
+  **unsupported child’s benefit** includes special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to an unsupported child’s benefit under section 46 of the Social Security Act 2018
+
   **violence** has the same meaning as in section 9 of the Family Violence Act 2018.
 
 ## History
@@ -74,4 +76,5 @@
 - Section 9(7): repealed, on 1 April 2020, by section 14(2)﻿(a) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 9(8): inserted, on 2 June 2016, by section 220(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(8) *sole parent*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 9(8) *unsupported child’s benefit*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 26 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 9(8) *violence*: amended, on 1 July 2019, by section 259(1) of the Family Violence Act 2018 (2018 No 46).

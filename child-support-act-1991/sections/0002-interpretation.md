@@ -50,6 +50,8 @@
 
   **Commissioner** means the Commissioner of Inland Revenue as defined in the Tax Administration Act 1994
 
+  **COVID-19 New Zealanders Stranded Overseas Support Programme** means the welfare programme of that name approved and established under section 101 of the Social Security Act 2018 on 17 April 2020
+
   **domestic maintenance** means any payment required to be made under this Act by any person towards the support of another person under section 58(2) or section 68(2)
 
   **employee** has the same meaning as in paragraph (a) of the definition of employee in section YA 1 of the Income Tax Act 2007
@@ -170,7 +172,11 @@
 
     - **(iii)** young parent payment:
 
-  - **(d)** an emergency benefit under section 63 of that Act, but only if granted to a sole parent (within the meaning of that Act)
+  - **(d)** an emergency benefit under section 63 of that Act, but only if granted to a sole parent (within the meaning of that Act):
+
+  - **(e)** special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to a benefit of a kind specified in paragraph (a), (c), or (d), but only if granted to a sole parent (within the meaning of that Act):
+
+  - **(f)** special assistance under that programme that corresponds to a benefit of the kind specified in paragraph (b)
 
   **source deduction payment** means a PAYE income payment (as defined in section RD 3 of the Income Tax Act 2007)
 
@@ -224,6 +230,7 @@
 - Section 2(1) *child support percentage*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *Commissioner*: amended, on 23 September 1997, by section 2(1) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
 - Section 2(1) *Commissioner*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) *COVID-19 New Zealanders Stranded Overseas Support Programme*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 25(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(1) *domestic maintenance*: inserted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *election period*: repealed, on 1 April 2015, by section 206 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *eligible applicant*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -270,6 +277,8 @@
 - Section 2(1) *relevant average weekly earnings amount*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *shared custody child*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *social security benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 2(1) *social security benefit* paragraph (e): inserted (with effect on 20 April 2020), on 30 April 2020, by section 25(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(1) *social security benefit* paragraph (f): inserted (with effect on 20 April 2020), on 30 April 2020, by section 25(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *spousal maintenance*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *step-parent*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

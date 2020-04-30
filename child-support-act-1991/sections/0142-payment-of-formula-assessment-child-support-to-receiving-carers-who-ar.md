@@ -56,6 +56,8 @@
 
 - **(3)** This section does not limit the application of section 137 to the liable parent.
 
+- **(4)** In this section and section 143, **unsupported child’s benefit** includes special assistance under the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to an unsupported child’s benefit under section 46 of the Social Security Act 2018.
+
 ## History
 
 - Section 142 heading: amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
@@ -87,3 +89,4 @@
 - Section 142(2)﻿(b)﻿(ii)﻿(B): amended, on 1 December 2006, by section 33(9) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 142(2)﻿(b)﻿(iii): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 142(3): added, on 1 December 2006, by section 33(10) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(4): inserted (with effect on 20 April 2020), on 30 April 2020, by section 29 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
