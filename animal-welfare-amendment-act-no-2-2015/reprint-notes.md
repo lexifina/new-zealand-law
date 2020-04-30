@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Animal Welfare Amendment Act (No 2) 2015 Commencement Order 2016
+COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): section 31
+
+Animal Welfare Amendment Act (No 2) 2015 Commencement Order 2016
