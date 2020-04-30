@@ -4,7 +4,13 @@
 
 - **(1)** The following are exempt income:
 
-  - **(a)** a monetary benefit under the Social Security Act 2018, except an income-tested benefit:
+  - **(a)** a monetary benefit under the Social Security Act 2018, except any of the following kinds:
+
+    - **(i)** an income-tested benefit:
+
+    - **(ii)** a payment of New Zealand superannuation equivalent assistance:
+
+    - **(iii)** a payment of veteran’s pension equivalent assistance:
 
   - **(b)** a payment under Part 5 or 13 of the Accident Insurance Act 1998, or under Part 11 of the Accident Compensation Act 2001, of any of the following kinds:
 
@@ -32,11 +38,13 @@
 
 - **(2)** In this section, **disabled workshop payment** means a payment to a disabled person for undertaking therapeutic activities in a sheltered workshop, as defined in the Disabled Persons Employment Promotion Act 1960, or in a similar workshop, if the average amount paid in a tax year is $50 or less per week.
 
-*Defined in this Act: amount, disabled workshop payment, exempt income, income, income-tested benefit, pay, tax year, trustee*
+*Defined in this Act: amount, disabled workshop payment, exempt income, income, income-tested benefit, New Zealand superannuation equivalent assistance, pay, tax year, trustee, veteran’s pension equivalent assistance*
 
 ## History
 
-- Section CW 33(1)﻿(a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section CW 33(1)﻿(a): replaced (with effect on 20 April 2020), on 30 April 2020, by section 4(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section CW 33(1)﻿(b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CW 33(1)﻿(ba): replaced, on 1 July 2019, by section 47 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CW 33(1)﻿(c): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section CW 33 list of defined terms *New Zealand superannuation equivalent assistance*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 4(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section CW 33 list of defined terms *veteran’s pension equivalent assistance*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 4(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).

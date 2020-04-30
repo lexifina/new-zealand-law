@@ -12,7 +12,9 @@
 
     - **(ii)** any of the Inland Revenue Acts; or
 
-    - **(iii)** a loan described in subsection (2).
+    - **(iii)** a loan described in subsection (2); or
+
+    - **(iv)** the terms of a loan under the small business cashflow scheme under section 7AA of the Tax Administration Act 1994.
 
 ### Social assistance suspensory loan
 
@@ -32,4 +34,10 @@
 
 - **(4)** The person is treated as having paid the amount owing on the date on which they are released from the obligation to pay it.
 
-*Defined in this Act: amount, consideration, financial arrangement, Inland Revenue Acts, New Zealand, pay*
+*Defined in this Act: amount, consideration, financial arrangement, Inland Revenue Acts, New Zealand, pay, small business cashflow scheme*
+
+## History
+
+- Section EW 45(1)﻿(b)﻿(iii): amended, on 30 April 2020, by section 6(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section EW 45(1)﻿(b)﻿(iv): inserted, on 30 April 2020, by section 6(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section EW 45 list of defined terms *small business cashflow scheme*: inserted, on 30 April 2020, by section 6(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).

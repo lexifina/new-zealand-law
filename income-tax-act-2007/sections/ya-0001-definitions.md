@@ -479,7 +479,9 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(c)** an attributed CFC net loss or FIF net loss carried forward that, under subpart IQ (Attributed controlled foreign company net losses and foreign investment fund net losses), is required to be subtracted from the net income:
 
-- **(d)** the amount of another company's attributed CFC net loss or FIF net loss that, under subpart IQ, is subtracted from the net income
+- **(d)** the amount of another company's attributed CFC net loss or FIF net loss that, under subpart IQ, is subtracted from the net income:
+
+- **(e)** an amount treated as being an amount of available tax loss under section IZ 8 (Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year) for a tax year referred to in that section as the taxable income year
 
 **balance date**, for the purposes of sections FG 3 (Notional interest) and RC 10 (Calculating amount of instalment under standard and estimation methods) and subpart RC (Provisional tax), section RP 17B (Tax pooling accounts and their use), and schedule 3 (Payment of provisional tax and terminal tax) means the date of the annual balance of a person’s financial statements for their tax year
 
@@ -1248,6 +1250,8 @@ Canterbury earthquake relief) for the purposes of that section
 
 **cover review period** is defined in section EY 30 (Transitional adjustments: life risk)
 
+**COVID-19 New Zealanders Stranded Overseas Support Programme** means the welfare programme of that name approved and established under section 101 of the Social Security Act 2018 on 17 April 2020
+
 **credit account continuity provisions** means section OB 41 (ICA debit for loss of shareholder continuity)
 
 **credit card repayment insurance** is defined in section EY 30 (Transitional adjustments: life risk)
@@ -1441,7 +1445,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(i)** a payment is made under section 363 of the Oranga Tamariki Act 1989:
 
-  - **(ii)** an orphan’s benefit or unsupported child’s benefit is being paid under section 43 or 46 of the Social Security Act 2018:
+  - **(ii)** an orphan’s benefit or unsupported child’s benefit is being paid:
 
 - **(c)** despite paragraph (b)﻿(i), for the purposes of the child tax credit and WFF tax credits other than the Best Start tax credit, includes a child or a young person, as defined in section 2(1) of the Oranga Tamariki Act 1989,—
 
@@ -2367,7 +2371,9 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** receiving payments under a Government-assisted scheme that the chief executive of the administering department considers analogous to a benefit payable under the Social Security Act 2018 (as the term benefit is defined in Schedule 2 of that Act); or
 
-- **(d)** receiving a benefit as defined in Schedule 2 of the Social Security Act 2018
+- **(d)** receiving a benefit as defined in Schedule 2 of the Social Security Act 2018; or
+
+- **(e)** receiving New Zealand superannuation equivalent assistance or veteran’s pension equivalent assistance
 
 **first business day**, in relation to provisional tax, means—
 
@@ -3110,7 +3116,9 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(e)** young parent payment:
 
-- **(f)** emergency benefit
+- **(f)** emergency benefit:
+
+- **(g)** main benefit equivalent assistance
 
 **increase in savings**
 
@@ -3894,6 +3902,12 @@ Canterbury earthquake relief) for the purposes of that section
 
 **MACA** means **Maori authority credit account**
 
+**main benefit equivalent assistance** means special assistance granted under—
+
+- **(a)** clause 9 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to a main benefit, as defined in schedule 2 of the Social Security Act 2018; or
+
+- **(b)** clause 11 of that programme
+
 **main deposit** is defined in section EH 36 (Other definitions)
 
 **main home** means, for a person, the 1 dwelling—
@@ -4400,7 +4414,11 @@ Canterbury earthquake relief) for the purposes of that section
 
 **New Zealand superannuation**—
 
-- **(a)** means New Zealand superannuation payable under Part 1 of the New Zealand Superannuation and Retirement Income Act 2001; and
+- **(a)** means any of the following:
+
+  - **(i)** New Zealand superannuation payable under Part 1 of the New Zealand Superannuation and Retirement Income Act 2001:
+
+  - **(ii)** New Zealand superannuation equivalent assistance; and
 
 - **(b)** includes—
 
@@ -4415,6 +4433,8 @@ Canterbury earthquake relief) for the purposes of that section
   - **(i)** portable New Zealand superannuation; or
 
   - **(ii)** a supplement or benefit paid or payable under any of sections 65 (accommodation supplement), 85 (disability allowance), 90 (funeral grants, *see also* regulations made under section 427), and 96 (temporary additional support) of the Social Security Act 2018
+
+**New Zealand superannuation equivalent assistance** means special assistance granted under clause 9 or 10 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to New Zealand superannuation, ignoring paragraph (a)﻿(ii) of the definition of **New Zealand superannuation**
 
 **New Zealand superannuitant**, for a tax year,—
 
@@ -4781,6 +4801,14 @@ Canterbury earthquake relief) for the purposes of that section
 - **(c)** is a member of the same wholly-owned group of companies as all other persons who have transferred some or all of their assets to the debt funding special purpose vehicle, if more than 1 person has transferred some or all of their assets to the debt funding special purpose vehicle; and
 
 - **(d)** is a New Zealand resident
+
+**orphan’s benefit** means any of the following:
+
+- **(a)** an orphan’s benefit payable under section 43 of the Social Security Act 2018:
+
+- **(b)** orphan’s benefit equivalent assistance
+
+**orphan’s benefit equivalent assistance** means special assistance granted under clause 9 or 12 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to an orphan’s benefit payable under section 43 of the Social Security Act 2018
 
 **other amortisation provision** means a provision of this Act that has similar intent and application to sections EE 1 (What this subpart does), EZ 7 (Acquiring patent rights before 1 April 1993), and EZ 8 (Premium paid on land leased before 1 April 1993)
 
@@ -6463,6 +6491,8 @@ PIE investments and retirement scheme contributions)
 
 **slice rule** means the rule set out in section CD 23(3) (Ordering rule and slice rule) for calculating the amount of available subscribed capital per share
 
+**small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances
+
 **small-business person** is defined in section RC 40 (Some definitions) for the purposes of subpart RC (Provisional tax)
 
 **small partnership** means a partnership that is not a limited partnership and has 5 or less partners, none of whom are companies or partnerships
@@ -7208,6 +7238,14 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **unrepaid PAYE income overpayment** is defined in section RD 8B(3) (Treatment of PAYE-related overpayments)
 
+**unsupported child’s benefit** means any of the following:
+
+- **(a)** an unsupported child’s benefit payable under section 46 of the Social Security Act 2018:
+
+- **(b)** unsupported child’s benefit equivalent assistance
+
+**unsupported child’s benefit equivalent assistance** means special assistance granted under clause 9 or 12 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to an unsupported child’s benefit payable under section 46 of the Social Security Act 2018
+
 **unused specified activity net loss** is the amount of specified activity net loss, under section IZ 1 as that section was immediately before its repeal by section 148 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018, that—
 
 - **(a)** existed at the close of the 2017–18 income year; and
@@ -7234,7 +7272,13 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **Venture Investment Fund** means the company called New Zealand Venture Investment Fund Limited that is listed in Schedule 2 of the Crown Entities Act 2004
 
-**veteran’s pension** means a veteran's pension, other than a portable veteran's pension, paid or payable under Part 6 of the Veterans' Support Act 2014
+**veteran’s pension** means any of the following:
+
+- **(a)** a veteran’s pension, other than a portable veteran’s pension, paid or payable under Part 6 of the Veterans’ Support Act 2014:
+
+- **(b)** veteran’s pension equivalent assistance
+
+**veteran’s pension equivalent assistance** means special assistance granted under clause 9 or 10 of the COVID-19 New Zealanders Stranded Overseas Support Programme that corresponds to a veteran’s pension, ignoring paragraph (b) of the definition of **veteran’s pension**
 
 **volunteer** is defined in section CW 62B (Voluntary activities) for the purposes of that section
 
@@ -7417,6 +7461,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *authorised savings institution*: repealed, on 2 June 2016, by section 71(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *available tax loss* paragraph (c): added (with effect on 1 April 2008), on 29 August 2011, by section 130(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *available tax loss* paragraph (d): added (with effect on 1 April 2008), on 29 August 2011, by section 130(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 *available tax loss* paragraph (d): amended (with effect on 15 April 2020), on 30 April 2020, by section 15(2)﻿(a) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 *available tax loss* paragraph (e): inserted (with effect on 15 April 2020), on 30 April 2020, by section 15(2)﻿(b) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *balance date*: amended, on 30 March 2017, by section 288(8) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *balance date*: amended, on 29 August 2011, by section 130(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *basic tax rate* paragraph (a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7529,6 +7575,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *council-controlled organisation* paragraph (b): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 *country-by-country report*: inserted, on 1 July 2018, by section 49(6) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *cover review period*: inserted, on 1 July 2010, by section 557(33) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *COVID-19 New Zealanders Stranded Overseas Support Programme*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(3) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *credit account continuity provisions*: replaced, on 1 April 2017, by section 288(18) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *credit card repayment insurance*: inserted, on 1 July 2010, by section 557(35) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *creditable membership*: inserted, on 1 April 2008, by section 135(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -7572,6 +7619,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *dependent child* paragraph (b): amended, on 1 July 2018, by section 23(9)﻿(a) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *dependent child* paragraph (b)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section YA 1 *dependent child* paragraph (b)﻿(ii): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 *dependent child* paragraph (b)﻿(ii): amended (with effect on 20 April 2020), on 30 April 2020, by section 15(4) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *dependent child* paragraph (c): amended, on 1 July 2018, by section 23(9)﻿(b) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *dependent child* paragraph (c)﻿(iii): amended, on 1 July 2018, by section 23(9)﻿(c) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *dependent child* paragraph (d): inserted, on 1 July 2018, by section 23(9)﻿(c) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -7747,6 +7795,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 *financially independent* paragraph (c): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 *financially independent* paragraph (d): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 *financially independent* paragraph (d): amended (with effect on 20 April 2020), on 30 April 2020, by section 15(5)﻿(a) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 *financially independent* paragraph (e): inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(5)﻿(b) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *first tracking date*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(74) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 117(7) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *fixed establishment* paragraph (c)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -7871,6 +7921,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *income statement*: repealed, on 1 April 2019, by section 278(15) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *income tax liability* paragraph (a)﻿(ii): substituted, on 1 April 2010, by section 557(97) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *income-tested benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 *income-tested benefit* paragraph (g): inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(6) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *increase in savings*: repealed, on 2 June 2016, by section 71(7) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *independent living*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(21) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *indirect attributing interest*: inserted (with effect on 1 April 2014), on 24 February 2016, by section 235(23) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -8007,6 +8058,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *loss* paragraph (c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(24) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *loss-attributing qualifying company*: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(28) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *loss balance*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(13) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *main benefit equivalent assistance*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(7) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *main home*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(9) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 *main income equalisation deposit*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 235(29) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *main income equalisation refund*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 235(30) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -8093,10 +8145,12 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *New Zealand repatriation amount*: repealed, on 24 February 2016, by section 235(36) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *New Zealand resident* paragraph (a)﻿(ii): amended, on 23 March 2020, by section 185(13) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 *New Zealand resident* paragraph (b): amended, on 1 July 2018, by section 23(19) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 *New Zealand superannuation* paragraph (a): replaced (with effect on 20 April 2020), on 30 April 2020, by section 15(8) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *New Zealand superannuation* paragraph (b)﻿(i): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section YA 1 *New Zealand superannuation* paragraph (b)﻿(ii): repealed, on 17 July 2013, by section 98(27) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *New Zealand superannuation* paragraph (b)﻿(iii): repealed, on 17 July 2013, by section 98(27) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *New Zealand superannuation* paragraph (c)﻿(ii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 *New Zealand superannuation equivalent assistance*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(9) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *New Zealand superannuitant* paragraph (b)﻿(ii): repealed, on 17 July 2013, by section 98(28) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(127) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *Niue International Trust Fund*: inserted, on 1 April 2008, by section 550(32) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -8167,6 +8221,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *operational expenditure*: inserted, on 27 February 2014, by section 127(40) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *option*: amended, on 2 November 2012, by section 154(26) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *originator*: inserted, on 18 March 2019, by section 278(22) (and see section 278(43) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 *orphan’s benefit*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(10) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 *orphan’s benefit equivalent assistance*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(11) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *other amortisation provision*: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *out-of-town secondment*: inserted, on 1 April 2015, by section 144(33) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *out-of-town secondment*: amended (with effect on 1 April 2015), on 30 March 2017, by section 288(78) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -8513,6 +8569,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *shareholding*: inserted, on 24 February 2016, by section 235(60) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *significant capital activity*: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by section 98(40) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *significant financial hardship*: repealed, on 1 April 2011, by section 117(27) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *small business cashflow scheme*: inserted, on 30 April 2020, by section 15(12) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *small partnership*: inserted, on 1 April 2008, by section 23(13) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *small passenger service vehicle*: inserted, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section YA 1 *social assistance payment*: amended, on 1 July 2018, by section 23(24) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -8548,11 +8605,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *surrender*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 557(206) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *surrender value*: inserted, on 1 July 2010, by section 557(207) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *systematic, investigative, and experimental activities*: repealed (with effect on 1 April 2009), on 30 March 2017, by section 288(108) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 *tax-base property*: amended, on 30 March 2017, by section 288(110) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *tax advantage* paragraph (b): repealed, on 1 April 2017, by section 288(109) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *tax advantage* paragraph (c): repealed, on 1 April 2017, by section 288(109) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *tax advantage* paragraph (f): repealed, on 1 April 2017, by section 288(109) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *tax agent*: replaced, on 18 March 2019, by section 278(38) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 *tax-base property*: amended, on 30 March 2017, by section 288(110) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *tax charity*: replaced, on 1 April 2019, by section 278(39) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *tax file number* paragraph (b): replaced, on 1 April 2020, by section 243(83) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *tax loss*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(31) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -8619,6 +8676,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *UFTC accounting period*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(216) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *unpriced aircraft engine*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 288(117) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *unrepaid PAYE income overpayment*: inserted, on 1 April 2019, by section 278(40) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 *unsupported child’s benefit*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(13) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 *unsupported child’s benefit equivalent assistance*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(14) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *unused specified activity net loss*: inserted, on 1 April 2018, by section 243(87) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *unwind*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(217) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *unwind*: amended, on 18 March 2019, by section 278(41) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -8626,8 +8685,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *VCF*: inserted, on 14 December 2019, by section 17 of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section YA 1 *venture investment agreement*: amended, on 1 April 2008, by section 550(67) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *Venture Investment Fund*: amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section YA 1 *veteran's pension*: replaced, on 17 July 2013, by section 98(41) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section YA 1 *veteran’s pension*: amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
+- Section YA 1 *veteran’s pension*: replaced (with effect on 20 April 2020), on 30 April 2020, by section 15(15) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section YA 1 *veteran’s pension equivalent assistance*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(16) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 *volunteer*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(219) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *voting interest* paragraph (a): amended, on 2 November 2012, by section 154(41) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *voting interest* paragraph (b): amended, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -3240,6 +3240,7 @@
 *Arrangements involving tax losses*
 
 - [Section GB 3: Arrangements for carrying forward loss balances: companies](sections/gb-0003-arrangements-for-carrying-forward-loss-balances-companies.md)
+- [Section GB 3B: Arrangements for carrying back net losses: companies](sections/gb-0003b-arrangements-for-carrying-back-net-losses-companies.md)
 - [Section GB 4: Arrangements for grouping tax losses: companies](sections/gb-0004-arrangements-for-grouping-tax-losses-companies.md)
 
 *Arrangements to defeat continuity provisions*
@@ -4188,6 +4189,7 @@
 - [Section IZ 5: Companies’ tax losses for tax years before 1991–92 tax year](sections/iz-0005-companies-tax-losses-for-tax-years-before-199192-tax-year.md)
 - [Section IZ 6: Companies’ tax losses for 1990–91 and 1991–92 tax years](sections/iz-0006-companies-tax-losses-for-199091-and-199192-tax-years.md)
 - [Section IZ 7: Grouping tax losses for tax years before 1981–82 and between 1981–82 and 1991–92](sections/iz-0007-grouping-tax-losses-for-tax-years-before-198182-and-between-198182-and.md)
+- [Section IZ 8: Election to use net loss for 2019–20 or 2020–21 year as tax loss in preceding year](sections/iz-0008-election-to-use-net-loss-for-201920-or-202021-year-as-tax-loss-in-prec.md)
 
 ### Part L: Tax credits and other credits
 

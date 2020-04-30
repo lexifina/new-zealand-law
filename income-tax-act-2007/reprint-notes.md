@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10):
+Part 1
+
 COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8):
 Part 1
 
