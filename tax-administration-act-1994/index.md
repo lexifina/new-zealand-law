@@ -32,6 +32,8 @@
 
 > Heading: inserted, on 26 June 2019, by section 85 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
+> Heading: inserted (with effect on 17 March 2020), on 30 April 2020, by section 18 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
 
 *Responsibilities and duties*
 
@@ -47,11 +49,17 @@
 - [Section 6F: Consultation on proposed modifications and exemptions](sections/0006f-consultation-on-proposed-modifications-and-exemptions.md)
 - [Section 6G: Meaning of obvious error](sections/0006g-meaning-of-obvious-error.md)
 
+*COVID-19 response variations*
+
+- [Section 6H: COVID-19 response: powers to vary provisions of Inland Revenue Acts](sections/0006h-covid-19-response-powers-to-vary-provisions-of-inland-revenue-acts.md)
+- [Section 6I: COVID-19 response: Commissioner’s variations](sections/0006i-covid-19-response-commissioners-variations.md)
+
 #### Subpart 2C: Functions and powers of Commissioner
 
 > Subpart 2C heading: inserted, on 26 June 2019, by section 86 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 - [Section 7: Delegation of powers by Commissioner](sections/0007-delegation-of-powers-by-commissioner.md)
+- [Section 7AA: Authorisation to make payments under small business cashflow loan scheme](sections/0007aa-authorisation-to-make-payments-under-small-business-cashflow-loan-sche.md)
 - [Section 7A: Authorisation to take securities](sections/0007a-authorisation-to-take-securities.md)
 - [Section 8: Deputy Commissioners of Inland Revenue](sections/0008-deputy-commissioners-of-inland-revenue.md) *(repealed)*
 - [Section 9: Regional Controllers of Inland Revenue](sections/0009-regional-controllers-of-inland-revenue.md) *(repealed)*
@@ -878,6 +886,7 @@
 - [Section 113D: Amended assessments for research and development tax credits](sections/0113d-amended-assessments-for-research-and-development-tax-credits.md) *(repealed)*
 - [Section 113E: Amended assessments: research and development tax credits](sections/0113e-amended-assessments-research-and-development-tax-credits.md)
 - [Section 113F: Amended assessments: election under section HC 33 to satisfy trustee liability](sections/0113f-amended-assessments-election-under-section-hc-33-to-satisfy-trustee-li.md)
+- [Section 113G: Amended assessments: tax year to which net loss carried back under section IZ 8](sections/0113g-amended-assessments-tax-year-to-which-net-loss-carried-back-under-sect.md)
 - [Section 114: Validity of assessments](sections/0114-validity-of-assessments.md)
 - [Section 115: Determination of claims for foreign tax credits](sections/0115-determination-of-claims-for-foreign-tax-credits.md) *(repealed)*
 - [Section 116: Notice of foreign tax credit determination to taxpayer](sections/0116-notice-of-foreign-tax-credit-determination-to-taxpayer.md) *(repealed)*

@@ -6,7 +6,9 @@
 
   - **(b)** the due date for the payment is no earlier than 14 February 2020; and
 
-  - **(c)** the taxpayer is charged with interest under Part 7 for failing to make the payment by the due date.
+  - **(c)** the taxpayer is charged with interest under Part 7 for failing to make the payment by the due date; and
+
+  - **(d)** the requirement for the payment does not arise from an election under section IZ 8 of the Income Tax Act 2007 by the taxpayer, or by a company in the same group of companies as the taxpayer.
 
 - **(2)** The taxpayer may ask the Commissioner to remit interest accrued after 14 February 2020 (the *interest*) on the payment.
 
@@ -47,3 +49,5 @@
 ## History
 
 - Section 183ABAB: inserted, on 25 March 2020, by section 33 of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section 183ABAB(1)﻿(c): amended (with effect on 15 April 2020), on 30 April 2020, by section 22(1)﻿(a) (and see section 22(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 183ABAB(1)﻿(d): inserted (with effect on 15 April 2020), on 30 April 2020, by section 22(1)﻿(b) (and see section 22(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).

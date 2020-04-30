@@ -288,7 +288,11 @@
 
     - **(iii)** that cannot be challenged under Part 8A; or
 
-    - **(iv)** to issue a Commissioner's notice of proposed adjustment under section 89B, a Commissioner's disclosure notice or statement of position under section 89M, or a challenge notice
+    - **(iv)** to issue a Commissioner's notice of proposed adjustment under section 89B, a Commissioner's disclosure notice or statement of position under section 89M, or a challenge notice; or
+
+    - **(v)** to issue, or to decline to issue, a Commissioner’s COVID-19 response variation under section 6I; or
+
+    - **(vi)** to grant, or to decline to grant, a loan under the small business cashflow scheme under section 7AA
 
   **disputant** means a person—
 
@@ -1282,6 +1286,9 @@
 - Section 3(1) *disputable decision* paragraph (b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(c) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *disputable decision* paragraph (b)﻿(iii): amended, on 1 April 2005, by section 88(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *disputable decision* paragraph (b)﻿(iv): replaced, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by section 142(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 3(1) *disputable decision* paragraph (b)﻿(iv): amended (with effect on 17 March 2020), on 30 April 2020, by section 17 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 3(1) *disputable decision* paragraph (b)﻿(v): inserted (with effect on 17 March 2020), on 30 April 2020, by section 17 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 3(1) *disputable decision* paragraph (b)﻿(vi): inserted (with effect on 17 March 2020), on 30 April 2020, by section 17 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 3(1) *disputant*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(16) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *disputant's statement of position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(16) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *disqualifying offence*: inserted, on 21 December 2004, by section 88(4) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
