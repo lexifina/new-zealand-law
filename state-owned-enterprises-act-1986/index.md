@@ -28,6 +28,7 @@
 ### Part 3: Accountability
 
 - [Section 14: Statement of corporate intent](sections/0014-statement-of-corporate-intent.md)
+- [Section 14A: Shareholding Ministers may grant extension of time for delivery of statement of corporate intent: COVID-19](sections/0014a-shareholding-ministers-may-grant-extension-of-time-for-delivery-of-sta.md)
 - [Section 15: Annual report, financial statements, and dividend](sections/0015-annual-report-financial-statements-and-dividend.md)
 - [Section 16: Half-yearly reports](sections/0016-half-yearly-reports.md)
 - [Section 16A: Information to be published by boards](sections/0016a-information-to-be-published-by-boards.md)
