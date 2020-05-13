@@ -1,0 +1,98 @@
+# COVID-19 Public Health Response Act 2020
+
+- Act 2020 No 12
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+
+### Part 1: Preliminary provisions
+
+- [Section 3: Repeal of this Act](sections/0003-repeal-of-this-act.md)
+- [Section 4: Purpose](sections/0004-purpose.md)
+- [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 6: Transitional, savings, and related provisions](sections/0006-transitional-savings-and-related-provisions.md)
+- [Section 7: Act binds the Crown](sections/0007-act-binds-the-crown.md)
+
+### Part 2: Provisions to limit the risk of outbreak or spread of COVID-19
+
+
+#### Subpart 1: Section 11 orders
+
+- [Section 8: Prerequisites for all section 11 orders](sections/0008-prerequisites-for-all-section-11-orders.md)
+- [Section 9: Minister may make section 11 orders](sections/0009-minister-may-make-section-11-orders.md)
+- [Section 10: Director-General may make section 11 orders](sections/0010-director-general-may-make-section-11-orders.md)
+- [Section 11: Orders that can be made under this Act](sections/0011-orders-that-can-be-made-under-this-act.md)
+- [Section 12: General provisions relating to section 11 orders](sections/0012-general-provisions-relating-to-section-11-orders.md)
+- [Section 13: Effect of section 11 orders](sections/0013-effect-of-section-11-orders.md)
+
+#### Subpart 2: Further provisions relating to section 11 orders
+
+
+*Form of orders, etc*
+
+- [Section 14: Form, publication, and duration of section 11 orders](sections/0014-form-publication-and-duration-of-section-11-orders.md)
+- [Section 15: Amendment or extension of section 11 orders](sections/0015-amendment-or-extension-of-section-11-orders.md)
+
+*Parliamentary approval*
+
+- [Section 16: Section 11 order made by Minister revoked if not approved by House of Representatives](sections/0016-section-11-order-made-by-minister-revoked-if-not-approved-by-house-of.md)
+
+*Application of Legislation Act 2012*
+
+- [Section 17: Section 11 orders to be disallowable instruments](sections/0017-section-11-orders-to-be-disallowable-instruments.md)
+
+#### Subpart 3: Enforcement, offences, and penalties
+
+
+*Authorised persons*
+
+- [Section 18: Authorised persons](sections/0018-authorised-persons.md)
+- [Section 19: Evidence of identity](sections/0019-evidence-of-identity.md)
+
+*Enforcement*
+
+- [Section 20: Powers of entry](sections/0020-powers-of-entry.md)
+- [Section 21: Power to give directions](sections/0021-power-to-give-directions.md)
+- [Section 22: Power to close roads and public places and stop vehicles](sections/0022-power-to-close-roads-and-public-places-and-stop-vehicles.md)
+- [Section 23: Power to direct person to provide identifying information](sections/0023-power-to-direct-person-to-provide-identifying-information.md)
+- [Section 24: Power to direct business or undertaking to close](sections/0024-power-to-direct-business-or-undertaking-to-close.md)
+- [Section 25: Directions may be given verbally or in writing](sections/0025-directions-may-be-given-verbally-or-in-writing.md)
+
+*Offences*
+
+- [Section 26: Offences relating to compliance with orders](sections/0026-offences-relating-to-compliance-with-orders.md)
+- [Section 27: Offences relating to exercise of enforcement powers](sections/0027-offences-relating-to-exercise-of-enforcement-powers.md)
+
+*Provisions relating to infringement offences*
+
+- [Section 28: Proceedings for infringement offences](sections/0028-proceedings-for-infringement-offences.md)
+- [Section 29: Who may issue infringement notices](sections/0029-who-may-issue-infringement-notices.md)
+- [Section 30: Infringement notices](sections/0030-infringement-notices.md)
+- [Section 31: Reminder notices](sections/0031-reminder-notices.md)
+- [Section 32: Payment of infringement fees](sections/0032-payment-of-infringement-fees.md)
+
+#### Subpart 4: Miscellaneous provisions
+
+- [Section 33: Regulations](sections/0033-regulations.md)
+- [Section 34: Protection of persons acting under authority of this Act](sections/0034-protection-of-persons-acting-under-authority-of-this-act.md)
+
+### Part 3: Amendments to Civil Defence Emergency Management Act 2002
+
+- [Section 35: Amendments to Civil Defence Emergency Management Act 2002](sections/0035-amendments-to-civil-defence-emergency-management-act-2002.md)
+- [Section 36: Section 66 amended (Minister may declare state of national emergency)](sections/0036-section-66-amended-minister-may-declare-state-of-national-emergency.md)
+- [Section 37: Section 68 amended (Declaration of state of local emergency)](sections/0037-section-68-amended-declaration-of-state-of-local-emergency.md)
+- [Section 38: Section 94B amended (Notice of local transition period)](sections/0038-section-94b-amended-notice-of-local-transition-period.md)
+- [Section 39: Section 94E amended (Termination of transition periods)](sections/0039-section-94e-amended-termination-of-transition-periods.md)
+
+### Part 4: Amendment to Oranga Tamariki Act 1989
+
+- [Section 40: Amendment to Oranga Tamariki Act 1989](sections/0040-amendment-to-oranga-tamariki-act-1989.md)
+- [Section 41: Section 272 amended (Jurisdiction of Youth Court and children’s liability to be prosecuted for criminal offences)](sections/0041-section-272-amended-jurisdiction-of-youth-court-and-childrens-liabilit.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 2: Orders under section 70 of Health Act 1956 relating to COVID-19](schedules/0002-orders-under-section-70-of-health-act-1956-relating-to-covid-19.md)
+- [Schedule 3: Infringement notice and reminder notice](schedules/0003-infringement-notice-and-reminder-notice.md)

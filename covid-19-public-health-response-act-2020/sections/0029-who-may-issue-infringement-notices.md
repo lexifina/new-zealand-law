@@ -1,0 +1,3 @@
+# Section 29: Who may issue infringement notices
+
+An enforcement officer may issue infringement notices under this Act.
