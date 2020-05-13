@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+COVID-19 Public Health Response Act 2020 (2020 No 12):
+Part 3
+
 Building Amendment Act 2019 (2019 No 27):
 Part 2 subpart 1
 
