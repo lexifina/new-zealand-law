@@ -50,4 +50,4 @@
 
   - **(c)** replace paragraph (a) or paragraph (b) of section 241(2) with section 241(2)﻿(a) or (b).
 
-- **(10)** Repeal section 292(7).
+- **(10)** Repeal section 293(7).
