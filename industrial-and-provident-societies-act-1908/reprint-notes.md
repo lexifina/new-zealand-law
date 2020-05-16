@@ -1,16 +1,18 @@
 # Industrial and Provident Societies Act 1908: reprint notes
 
-### Eprint notes
+### Reprint notes
 
 ### 1: General
 
-This is an eprint of the Industrial and Provident Societies Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Industrial and Provident Societies Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2: About this eprint
+### 2: About this reprint
 
-This eprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
+This reprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
 
-### 3: Amendments incorporated in this eprint
+### 3: Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 Land Transfer Act 2017 (2017 No 30): section 250
 
