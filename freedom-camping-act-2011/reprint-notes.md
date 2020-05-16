@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
+
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): section 43
 
 District Court Act 2016 (2016 No 49): section 261
