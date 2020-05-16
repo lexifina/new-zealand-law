@@ -14,6 +14,7 @@
 > Heading: inserted, on 7 July 2004, by section 6 of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 - [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 5AA: Temporary definition of public notice as result of outbreak of COVID-19](sections/0005aa-temporary-definition-of-public-notice-as-result-of-outbreak-of-covid-1.md)
 - [Section 5A: General description of First Past the Post electoral system](sections/0005a-general-description-of-first-past-the-post-electoral-system.md)
 - [Section 5B: General description of Single Transferable Voting electoral system](sections/0005b-general-description-of-single-transferable-voting-electoral-system.md)
 - [Section 6: Act binds Crown](sections/0006-act-binds-crown.md)
@@ -211,6 +212,8 @@
 
 - [Section 73: Adjournment of election or poll](sections/0073-adjournment-of-election-or-poll.md)
 - [Section 73A: Adjournment of electoral processes](sections/0073a-adjournment-of-electoral-processes.md)
+- [Section 73AB: Adjournment of electoral processes and conduct of polls while epidemic notice in force for COVID-19](sections/0073ab-adjournment-of-electoral-processes-and-conduct-of-polls-while-epidemic.md)
+- [Section 73AC: Repeal and revocation](sections/0073ac-repeal-and-revocation.md)
 - [Section 73B: Electoral officer may abandon voting method](sections/0073b-electoral-officer-may-abandon-voting-method.md)
 
 *Voting, processing, and counting of votes*
@@ -352,6 +355,9 @@
 - [Section 118: Notice of intention to fill vacancy by appointment](sections/0118-notice-of-intention-to-fill-vacancy-by-appointment.md)
 - [Section 119: Notice of intention to leave vacancy unfilled](sections/0119-notice-of-intention-to-leave-vacancy-unfilled.md)
 - [Section 120: Election to fill extraordinary vacancy](sections/0120-election-to-fill-extraordinary-vacancy.md)
+- [Section 120A: Change of voting period for election to fill extraordinary vacancy in Ōtorohanga District Council during COVID-19 restricted movement period](sections/0120a-change-of-voting-period-for-election-to-fill-extraordinary-vacancy-in.md)
+- [Section 120B: Modification to section 120 if new extraordinary vacancy to be filled by election while epidemic notice in force for COVID-19](sections/0120b-modification-to-section-120-if-new-extraordinary-vacancy-to-be-filled.md)
+- [Section 120C: Repeal](sections/0120c-repeal.md)
 
 ### Part 7: Offences
 
