@@ -123,6 +123,7 @@
 - [Section 56: Bylaws](sections/0056-bylaws.md)
 - [Section 57: Crown bound by bylaws](sections/0057-crown-bound-by-bylaws.md)
 - [Section 58: Review of bylaws](sections/0058-review-of-bylaws.md)
+- [Section 58A: Temporary bylaw review process as result of outbreak of COVID-19](sections/0058a-temporary-bylaw-review-process-as-result-of-outbreak-of-covid-19.md)
 - [Section 59: Regulations in relation to bylaws](sections/0059-regulations-in-relation-to-bylaws.md)
 
 *Relationship of this Part with Local Government Act 2002*
