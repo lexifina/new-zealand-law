@@ -6,4 +6,8 @@
 
 - **(3)** One or more orders may be made under subsection (2) bringing different provisions into force on different dates.
 
-- **(4)** Any provision that has not earlier been brought into force comes into force on the expiry of the 12-month period that starts on the date of Royal assent.
+- **(4)** Any provision that has not earlier been brought into force comes into force on 30 August 2021.
+
+## History
+
+- Section 2(4): amended, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
