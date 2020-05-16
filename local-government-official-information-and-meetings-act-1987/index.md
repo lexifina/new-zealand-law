@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Temporary definition of publicly notified as result of outbreak of COVID-19](sections/0002a-temporary-definition-of-publicly-notified-as-result-of-outbreak-of-cov.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Purposes](sections/0004-purposes.md)
 
