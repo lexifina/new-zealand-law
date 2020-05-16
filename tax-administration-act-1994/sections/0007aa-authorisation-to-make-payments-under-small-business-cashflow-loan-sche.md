@@ -18,6 +18,10 @@
 
 - **(4)** If a person who receives a payment from the Commissioner does not meet the required eligibility requirements, the person must repay the total amount to the Commissioner immediately.
 
+- **(4B)** For the purposes of this section, the chief executive of the Ministry of Social Development is authorised to provide the Commissioner with any information relating to the wage subsidy scheme administered by the Ministry.
+
+- **(4C)** The Commissioner may use the information provided under subsection (4B) in connection with the exercise or performance of any of the Commissioner’s duties, powers, or functions under the Inland Revenue Acts.
+
 - **(5)** A loan contract under this section is not a credit contract or a consumer credit contract for the purposes of the Credit Contracts and Consumer Finance Act 2003.
 
 - **(6)** For the purposes of this section,—
@@ -28,8 +32,14 @@
 
   - **(b)** records the terms on which a loan under the small business cashflow scheme is, or will be, made
 
-  **small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances.
+  **small business cashflow scheme** means the Small Business Cashflow (Loan) Scheme established and administered by the Crown to provide loans to assist small-to-medium businesses in the circumstances arising from the continuing impact of COVID-19 related measures or circumstances
+
+  **wage subsidy scheme** means a subsidy scheme that is established as part of the Government’s COVID-19 response measures and which the Ministry administers on behalf of the Government.
 
 ## History
 
 - Section 7AA: inserted, on 30 April 2020, by section 19 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 7AA(4B): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 7AA(4C): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 7AA(6) *small business cashflow scheme*: replaced (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 7AA(6) *wage subsidy scheme*: inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).

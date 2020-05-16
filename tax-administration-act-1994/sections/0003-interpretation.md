@@ -954,6 +954,8 @@
 
   - **(cb)** for the purposes of sections 156 to 165, includes a combined tax and earner-related payment:
 
+  - **(cc)** for the purposes of sections 6, 6A, 6B, 156 to 165, 174AA, 176, 177, and 177A to 177CA, includes an amount payable in relation to a loan made under the small business cashflow scheme:
+
   - **(d)** for the purpose of sections 176, 177, and 177A to 177D, means—
 
     - **(i)** a tax, levy or duty of any type imposed by a tax law, regardless of how the tax, levy or duty is described:
@@ -1571,6 +1573,7 @@
 - Section 3(1) *tax* paragraph (ca)﻿(ii): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) *tax* paragraph (ca)﻿(iii): repealed, on 1 April 2019, by section 5(62)﻿(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *tax* paragraph (cb): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *tax* paragraph (cc): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 3(1) *tax* paragraph (d): inserted, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by section 60(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1) *tax* paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by section 73(7)﻿(b) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *tax* paragraph (d)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

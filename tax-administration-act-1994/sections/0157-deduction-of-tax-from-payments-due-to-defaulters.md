@@ -116,7 +116,9 @@
 
   - **(h)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
 
-  - **(i)** an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of the KiwiSaver Act 2006
+  - **(i)** an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of the KiwiSaver Act 2006:
+
+  - **(j)** an amount payable in relation to a loan made under the small business cashflow scheme
 
   **taxpayer**—
 
@@ -169,6 +171,8 @@
 - Section 157(10) *income tax* paragraph (g): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 157(10) *income tax* paragraph (h): inserted, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 157(10) *income tax* paragraph (i): inserted, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 157(10) *income tax* paragraph (i): amended (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 157(10) *income tax* paragraph (j): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 157(10) *penalty*: repealed, on 26 July 1996, by section 45(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 157(10) *taxpayer*: replaced, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 140(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 157(11): inserted, on 21 December 2010, by section 161 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

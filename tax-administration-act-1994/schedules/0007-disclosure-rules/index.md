@@ -75,7 +75,7 @@
 - [Clause 43: Justice: fines defaulters](0043-justice-fines-defaulters.md)
 - [Clause 44: Justice and Police: child support exemptions](0044-justice-and-police-child-support-exemptions.md)
 - [Clause 45: Social Development: social security agreements](0045-social-development-social-security-agreements.md)
-- [Clause 45B: Social Development: wage subsidy scheme information](0045b-social-development-wage-subsidy-scheme-information.md)
+- [Clause 45B: Social Development: wage subsidy scheme information](0045b-social-development-wage-subsidy-scheme-information.md) *(repealed)*
 - [Clause 46: Business, Innovation, and Employment: parental leave payments](0046-business-innovation-and-employment-parental-leave-payments.md)
 
 ### Part D: Disclosures for purposes of international arrangements

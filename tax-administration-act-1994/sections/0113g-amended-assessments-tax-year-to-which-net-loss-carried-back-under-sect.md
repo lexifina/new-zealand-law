@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a person elects to carry back a net loss from a tax year (the *loss year*) to the preceding tax year under section IZ 8 of the Income Tax Act 2007; and
+  - **(a)** a person elects to carry back a net loss from a tax year (the *loss year*) to the preceding tax year under section IZ 8 of the Income Tax Act 2007; and
 
   - **(b)** the Commissioner amends the assessment for the loss year because the person’s assessment for the loss year is based on an amount for the net loss carried back that does not meet the requirements of that section.
 

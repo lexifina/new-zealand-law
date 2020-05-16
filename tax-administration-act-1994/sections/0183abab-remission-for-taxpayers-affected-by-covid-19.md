@@ -8,7 +8,7 @@
 
   - **(c)** the taxpayer is charged with interest under Part 7 for failing to make the payment by the due date; and
 
-  - **(d)** the requirement for the payment does not arise from an election under section IZ 8 of the Income Tax Act 2007 by the taxpayer, or by a company in the same group of companies as the taxpayer.
+  - **(d)** the requirement for the payment does not arise from an election under section IZ 8 of the Income Tax Act 2007 by the taxpayer, or by a company in the same group of companies as the taxpayer.
 
 - **(2)** The taxpayer may ask the Commissioner to remit interest accrued after 14 February 2020 (the *interest*) on the payment.
 

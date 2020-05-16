@@ -6,7 +6,13 @@
 
   - **(b)** the person is an interest concession provisional taxpayer; and
 
-  - **(c)** all provisional tax associates of the person that are liable to pay provisional tax are either interest concession provisional taxpayers or use, for the tax year, the GST ratio method described in section RC 5(6) of the Income Tax Act 2007; and
+  - **(c)** the provisional tax associates of the person that are liable to pay provisional tax—
+
+    - **(i)** are interest concession provisional taxpayers:
+
+    - **(ii)** use, for the tax year, the GST ratio method described in section RC 5(6) of the Income Tax Act 2007:
+
+    - **(iii)** use, for the tax year, the estimation method described in section RC 7 of the Income Tax Act 2007, and have elected to use a net loss under section IZ 8 of that Act for the tax year; and
 
   - **(d)** there is no provisional tax interest avoidance arrangement in relation to the person.
 
@@ -53,6 +59,7 @@
 ## History
 
 - Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 115(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 120KBB(1)﻿(c): replaced (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 120KBB(2): amended (with effect on 1 April 2017), on 18 March 2019, by section 80(1) (and see section 80(3) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(3): amended (with effect on 1 April 2017), on 18 March 2019, by section 80(2), of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(3)﻿(a): amended (with effect on 1 April 2017), on 23 March 2020, by section 222(1) (and see section 222(6) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
