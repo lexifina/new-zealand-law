@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Remuneration Authority (COVID-19 Measures) Amendment Act 2020
+
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83):
 Part 1
 

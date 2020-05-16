@@ -31,6 +31,7 @@
 - [Section 18A: Countervailing economic conditions](sections/0018a-countervailing-economic-conditions.md)
 - [Section 18B: Fixing salaries of members of Parliament](sections/0018b-fixing-salaries-of-members-of-parliament.md) *(repealed)*
 - [Section 19: Frequency of adjustments](sections/0019-frequency-of-adjustments.md)
+- [Section 19A: Temporary reduction determinations (COVID-19)](sections/0019a-temporary-reduction-determinations-covid-19.md)
 - [Section 20: Interim adjustments](sections/0020-interim-adjustments.md) *(repealed)*
 - [Section 21: Submissions to Authority](sections/0021-submissions-to-authority.md)
 - [Section 22: Recommendations to Commission](sections/0022-recommendations-to-commission.md) *(repealed)*
@@ -56,4 +57,5 @@
 - [Schedule 2: University positions the remuneration for which is to be determined by Higher Salaries Commission](schedules/0002-university-positions-the-remuneration-for-which-is-to-be-determined-by.md) *(repealed)*
 - [Schedule 3: Local authorities whose chief executive officers' remuneration is to be determined by Higher Salaries Commission](schedules/0003-local-authorities-whose-chief-executive-officers-remuneration-is-to-be.md) *(repealed)*
 - [Schedule 4: Officers whose remuneration is to be determined by Authority](schedules/0004-officers-whose-remuneration-is-to-be-determined-by-authority.md)
+- [Schedule 4A: Office holders in respect of whom temporary reduction determination may be made](schedules/0004a-office-holders-in-respect-of-whom-temporary-reduction-determination-ma.md)
 - [Schedule 5: Enactments amended](schedules/0005-enactments-amended.md)
