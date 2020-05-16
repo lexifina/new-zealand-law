@@ -44,7 +44,7 @@
 
 - **(5)** The food that is excluded may be defined in any way (for example, as a food that is supplied, or offered or advertised for supply, in specified circumstances).
 
-- **(6)** The Minister must make the recommendation as soon as practicable after the commencement of this Act, but no later than 18 months after its commencement.
+- **(6)** The Minister must make the recommendation before 4 June 2021.
 
 - **(7)** The requirements of this section continue to apply even if the deadline in subsection (6) has passed or this section has been repealed by section 6.
 
@@ -57,3 +57,7 @@
     - **(i)** may prescribe a consumer information standard that includes other food as a regulated food or includes other matters; and
 
     - **(ii)** may be amended or repealed later.
+
+## History
+
+- Section 5(6): replaced, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
