@@ -54,6 +54,8 @@
 
   - **(j)** compensation for a loss other than a loss of income:
 
+  - **(jb)** a loan made under the small business cashflow scheme:
+
   - **(k)** lump sum compensation under the Accident Compensation Act 2001:
 
   - **(kb)** a payment of a foster care allowance under section 363 of the Oranga Tamariki Act 1989:
@@ -82,7 +84,7 @@
 
 - **(3)** If, in the absence of this subsection, the total value of payments that would be included under subsection (1) in the family scheme income for the year of the person and the person's spouse, civil union partner, or de facto partner is less than or equal to $5,000, then the payments paid or provided to the person are not included in the person's family scheme income for the income year.
 
-*Defined in this Act: assessable income, dispose, exempt income, family scheme income, income, income year, insurance contract, land, loan, local authority, pay, public authority, trustee*
+*Defined in this Act: assessable income, dispose, exempt income, family scheme income, income, income year, insurance contract, land, loan, local authority, pay, public authority, small business cashflow scheme, trustee*
 
 ## History
 
@@ -94,6 +96,7 @@
 - Section MB 13(2)﻿(bf): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 137(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section MB 13(2)﻿(f): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 24 February 2016, by section 210(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 13(2)﻿(g): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section MB 13(2)﻿(jb): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section MB 13(2)﻿(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by section 123 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)﻿(kb): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MB 13(2)﻿(kc): inserted, on 1 July 2019, by section 70 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -102,4 +105,5 @@
 - Section MB 13(2)﻿(o): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section MB 13(2)﻿(q): amended (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)﻿(r): added (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+- Section MB 13 list of defined terms *small business cashflow scheme*: inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section MB 13 list of defined terms *trustee*: inserted, on 1 April 2015, by section 137(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

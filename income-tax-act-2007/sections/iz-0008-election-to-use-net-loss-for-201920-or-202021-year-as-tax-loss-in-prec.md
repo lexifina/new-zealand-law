@@ -2,7 +2,7 @@
 
 ### Terms used in this section
 
-- **(1)** This section provides that a person who has taxable income in the 2018–19 or 2019–20 income year and a net loss in the following income year may choose to reduce the taxable income in the first year by an amount, which is treated as being available tax loss that can be used in the first income year, and subtracting the same amount from the net loss that would otherwise be available in the second income year, subject to restrictions that are expressed in terms of—
+- **(1)** This section provides that a person who has taxable income in the 2018–19 or 2019–20 income year and a net loss in the following income year may choose to reduce the taxable income in the first year by an amount, which is treated as being an available tax loss that can be used in the first income year, and subtracting the same amount from the net loss that would otherwise be available in the second income year, subject to restrictions that are expressed in terms of—
 
   - **(a)** the *offset years*, which refers to the period of 2 years that is affected by the election and begins with either the 2018–19 or the 2019–20 income year:
 
@@ -30,7 +30,7 @@
 
   - **(b)** in the absence of an election under this section, the person would have a net loss in the net loss year; and
 
-  - **(c)** the person is not a qualifying individual, as defined in section 3 of the Tax Administration Act 1994, in the net loss year and is not a multi-rate PIE in the offset years; and
+  - **(c)** the person is not a qualifying individual, as defined in section 3(1) of the Tax Administration Act 1994, in the net loss year and is not a multi-rate PIE in the offset years; and
 
   - **(d)** when the person is a company, the person meets the requirements relating to continuity of ownership given by section IA 5 or IP 3 (which give the requirements for companies to carry forward loss balances) during the offset ownership period.
 
@@ -98,7 +98,7 @@
 
   - **(b)** the commonality period referred to in section IC 6 (Common ownership for period) is the period consisting of the offset years:
 
-  - **(c)** the requirements in section IP 4(2)﻿(d) and (4) and section IP 5 (which relate to breaches of continuity or commonality requirements) are not applied:
+  - **(c)** the requirements in section IP 4(4) and section IP 5 (which relate to breaches of continuity or commonality requirements) are not applied:
 
   - **(d)** the requirements in section IP 4(2)﻿(a), (ab), and (c) (Breach in income year in which tax loss component arises) are replaced by the requirements given by subsection (9).
 
@@ -133,3 +133,7 @@
 ## History
 
 - Section IZ 8: inserted (with effect on 15 April 2020), on 30 April 2020, by section 11(1) (and see section 11(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section IZ 8(1): amended (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8(2)﻿(c): amended (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8(8)﻿(c): amended (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8 list of defined terms *qualifying individual*: repealed (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
