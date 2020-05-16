@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Immigration (COVID-19 Response) Amendment Act 2020
+
 Statutes Amendment Act 2019 (2019 No 56):
 Part 20
 

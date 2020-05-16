@@ -19,6 +19,7 @@
 - [Section 9A: Meaning of mass arrival group](sections/0009a-meaning-of-mass-arrival-group.md)
 - [Section 10: Meaning of deported](sections/0010-meaning-of-deported.md)
 - [Section 11: Meaning of absolute discretion of the decision maker](sections/0011-meaning-of-absolute-discretion-of-the-decision-maker.md)
+- [Section 11A: Transitional, savings, and related provisions](sections/0011a-transitional-savings-and-related-provisions.md)
 - [Section 12: Act binds the Crown](sections/0012-act-binds-the-crown.md)
 
 ### Part 2: Core provisions and matters in relation to decision making
@@ -109,6 +110,7 @@
 - [Section 59: Applications by minors](sections/0059-applications-by-minors.md)
 - [Section 60: Biometric information may be required from visa applicant](sections/0060-biometric-information-may-be-required-from-visa-applicant.md)
 - [Section 61: Grant of visa in special case](sections/0061-grant-of-visa-in-special-case.md)
+- [Section 61A: Grant of visas by special direction](sections/0061a-grant-of-visas-by-special-direction.md)
 - [Section 62: Form of visa](sections/0062-form-of-visa.md)
 - [Section 63: Expiry of visa](sections/0063-expiry-of-visa.md)
 - [Section 64: Cancellation of visa on triggering event](sections/0064-cancellation-of-visa-on-triggering-event.md)
@@ -138,6 +140,7 @@
 - [Section 76: Decisions on applications for temporary entry class visa](sections/0076-decisions-on-applications-for-temporary-entry-class-visa.md)
 - [Section 77: Currency and nature of temporary entry class visa](sections/0077-currency-and-nature-of-temporary-entry-class-visa.md)
 - [Section 78: Deemed extension of temporary entry class visa expiring during epidemic](sections/0078-deemed-extension-of-temporary-entry-class-visa-expiring-during-epidemi.md)
+- [Section 78A: Extension of temporary entry class visa by special direction](sections/0078a-extension-of-temporary-entry-class-visa-by-special-direction.md)
 
 *Temporary entry class visas: provisions applying to temporary visas*
 
@@ -206,6 +209,7 @@
 - [Section 111: Collection of biometric information](sections/0111-collection-of-biometric-information.md)
 - [Section 112: Obligation to inform of all relevant facts, including changed circumstances](sections/0112-obligation-to-inform-of-all-relevant-facts-including-changed-circumsta.md)
 - [Section 113: Revocation of entry permission for administrative error](sections/0113-revocation-of-entry-permission-for-administrative-error.md)
+- [Section 113A: Revocation of deemed entry permission](sections/0113a-revocation-of-deemed-entry-permission.md)
 
 *Turnaround provisions*
 
@@ -645,6 +649,8 @@
 
 ### Part 11: Miscellaneous provisions
 
+> Heading: inserted, on 16 May 2020, by section 18 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+
 
 *Matters relating to immigration status of persons born in New Zealand*
 
@@ -715,9 +721,15 @@
 
 - [Section 400: Regulations generally](sections/0400-regulations-generally.md)
 - [Section 401: Regulations relating to visas and expressions of interest](sections/0401-regulations-relating-to-visas-and-expressions-of-interest.md)
+- [Section 401A: Regulations relating to suspending ability to make applications for visas and expressions of interest](sections/0401a-regulations-relating-to-suspending-ability-to-make-applications-for-vi.md)
+- [Section 401B: Provisions relating to regulations made for purposes of section 401A](sections/0401b-provisions-relating-to-regulations-made-for-purposes-of-section-401a.md)
 - [Section 402: Regulations relating to procedures and requirements in relation to arrivals in and departures from New Zealand](sections/0402-regulations-relating-to-procedures-and-requirements-in-relation-to-arr.md)
 - [Section 403: Regulations in respect of refugee and protection matters](sections/0403-regulations-in-respect-of-refugee-and-protection-matters.md)
 - [Section 403A: Regulations made on recommendation of Minister](sections/0403a-regulations-made-on-recommendation-of-minister.md)
+
+*Modifications of Act relating to COVID-19 outbreak*
+
+- [Section 403B: Modifications of Act relating to COVID-19 outbreak](sections/0403b-modifications-of-act-relating-to-covid-19-outbreak.md)
 
 ### Part 12: Repeals, transitional provisions, saving provisions, and related matters
 
@@ -853,8 +865,10 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Convention Relating to the Status of Refugees](schedules/0001-convention-relating-to-the-status-of-refugees.md)
 - [Schedule 2: Provisions relating to Tribunal](schedules/0002-provisions-relating-to-tribunal/index.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
 - [Schedule 4: Regulations, rules, and orders amended](schedules/0004-regulations-rules-and-orders-amended.md)
 - [Schedule 5: Visas corresponding to visas and permits held under former Act](schedules/0005-visas-corresponding-to-visas-and-permits-held-under-former-act.md)
+- [Schedule 6: Modifications of Act relating to COVID-19 outbreak](schedules/0006-modifications-of-act-relating-to-covid-19-outbreak/index.md)

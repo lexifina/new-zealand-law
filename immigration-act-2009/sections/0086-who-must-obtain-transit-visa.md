@@ -28,6 +28,22 @@
 
   - **(b)** suspend any transit visa waiver specified in regulations for any class or classes of person.
 
+- **(4A)** The Minister may, by special direction,—
+
+  - **(a)** waive, in any individual case, the requirement to hold a transit visa:
+
+  - **(b)** suspend, in any individual case, a transit visa waiver made by regulations referred to in subsection (2)﻿(a).
+
+- **(4B)** However, the Minister may not make a special direction under subsection (4A) unless satisfied that doing so is reasonably necessary to manage the effects, or deal with the consequences, of—
+
+  - **(a)** the outbreak of COVID-19; or
+
+  - **(b)** measures taken under this Act or any other enactment to contain or mitigate the outbreak of COVID-19 or its effects; or
+
+  - **(c)** any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects.
+
+- **(4C)** This subsection and subsections (4A) and (4B) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+
 - **(5)** A special direction made under subsection (4)—
 
   - **(a)** must be published in the *Gazette* and notified in writing through diplomatic channels to any country concerned; and
@@ -42,6 +58,9 @@
 
 ## History
 
+- Section 86(4A): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 86(4B): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 86(4C): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(5)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 86(5)﻿(c): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 86(7): repealed, on 6 November 2015, by section 22 of the Immigration Amendment Act 2015 (2015 No 48).
