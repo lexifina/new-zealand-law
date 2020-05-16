@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
+
 Racing Reform Act 2019 (2019 No 32): section 25(2)
 
 Gambling (Problem Gambling Levy) Regulations 2019 (LI 2019/134): regulation 5
