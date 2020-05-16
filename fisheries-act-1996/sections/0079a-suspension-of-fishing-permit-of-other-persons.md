@@ -38,6 +38,8 @@
 
 - **(7)** A suspension of a fishing permit under subsection (1) ceases to be of effect once the total amount of all outstanding deemed values owed by the person who incurred the deemed value liability referred to in section 79(1) is $1,000 or less.
 
+- **(7A)** A suspension of a fishing permit under subsection (1) also ceases to be of effect if the chief executive ceases suspension of person A’s licence under section 79(1A).
+
 - **(8)** If—
 
   - **(a)** a person (*person B*) is, in respect of commercial fishing, in substance the same person as a person (*person A*) whose fishing permit is suspended under section 79(1); and
@@ -48,6 +50,10 @@
 
 - **(9)** If a person (*person B*) knowingly allows another person (*person A*) to conduct commercial fishing under person B's permit for the purpose of assisting person A to fish despite the suspension of person A's permit under section 79(1), and person A does so, then each of person A and person B commits an offence and is liable to the penalty set out in section 252(3).
 
+- **(10)** Subsection (7A) and this subsection are repealed on 1 October 2021.
+
 ## History
 
 - Section 79A: inserted, on 1 October 2001, by section 14(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79A(7A): inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 79A(10): inserted, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
