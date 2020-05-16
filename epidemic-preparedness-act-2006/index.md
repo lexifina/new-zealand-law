@@ -8,6 +8,7 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 
 *Epidemic notices and epidemic management notices*
 
@@ -45,3 +46,9 @@
 - [Section 24: Judges may modify rules of court during epidemic](sections/0024-judges-may-modify-rules-of-court-during-epidemic.md)
 - [Section 25: Certain common law doctrines not affected](sections/0025-certain-common-law-doctrines-not-affected.md)
 - [Section 26: Effect of modification orders on requirements to tell people of their rights](sections/0026-effect-of-modification-orders-on-requirements-to-tell-people-of-their.md)
+- [Section 27: Provisions regarding COVID-19 set out in Schedule 2](sections/0027-provisions-regarding-covid-19-set-out-in-schedule-2.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 2: Provision regarding COVID-19](schedules/0002-provision-regarding-covid-19/index.md)
