@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
+
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
