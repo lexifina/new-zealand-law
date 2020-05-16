@@ -15,6 +15,7 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Outline](sections/0004-outline.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 5A: Temporary definition of public notice as result of outbreak of COVID-19](sections/0005a-temporary-definition-of-public-notice-as-result-of-outbreak-of-covid-1.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 #### Subpart 2: Key provisions
