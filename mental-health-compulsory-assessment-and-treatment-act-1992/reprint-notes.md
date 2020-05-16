@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
+
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
 Part 2 subpart 8
 
