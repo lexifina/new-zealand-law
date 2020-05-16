@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
+
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): sections 100–103
 
 Partnership Law Act 2019 (2019 No 53): section 86
