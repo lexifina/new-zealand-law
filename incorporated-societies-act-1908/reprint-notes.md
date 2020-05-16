@@ -12,6 +12,8 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
