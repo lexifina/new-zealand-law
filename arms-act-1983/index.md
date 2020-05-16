@@ -157,6 +157,7 @@
 
 *Miscellaneous provisions*
 
+- [Section 65I: Duration of licences extended because of COVID-19 outbreak](sections/0065i-duration-of-licences-extended-because-of-covid-19-outbreak.md)
 - [Section 66: Occupier of premises or driver of vehicle deemed to be in possession of firearm, airgun, pistol, imitation firearm, restricted weapon, prohibited magazine, or explosive found therein](sections/0066-occupier-of-premises-or-driver-of-vehicle-deemed-to-be-in-possession-o.md)
 - [Section 67: Liability of principal for acts of agent, etc](sections/0067-liability-of-principal-for-acts-of-agent-etc.md)
 - [Section 68: Time for prosecutions not limited](sections/0068-time-for-prosecutions-not-limited.md)
