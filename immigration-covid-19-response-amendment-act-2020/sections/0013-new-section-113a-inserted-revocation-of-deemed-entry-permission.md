@@ -1,0 +1,21 @@
+# Section 13: New section 113A inserted (Revocation of deemed entry permission)
+
+After section 113, insert:
+
+## 113A: Revocation of deemed entry permission
+
+- **(1)** This section applies if a person’s entry permission is deemed to have been granted under regulations made under this Act.
+
+- **(2)** An immigration officer may revoke the entry permission if permitted or required by, and only in accordance with, immigration instructions certified under section 22(1)﻿(b).
+
+- **(3)** Subsection (2) applies despite anything in the regulations under which entry permission is deemed to have been granted or in any other provision of this Act.
+
+- **(4)** If the person arrives at an immigration control area, entry permission may be revoked at any time before the person leaves the immigration control area.
+
+- **(5)** If the person arrives in New Zealand other than at an immigration control area, entry permission may be revoked within 72 hours of the person first arriving in New Zealand.
+
+- **(6)** A revocation under this section is made by entry on the records of the Department and takes effect immediately.
+
+- **(7)** Without limiting the generality of section 22, immigration instructions certified under section 22(1)﻿(b) may provide for the revocation of entry permission that is deemed to have been granted under regulations made under this Act.
+
+- **(8)** This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
