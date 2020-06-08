@@ -18,6 +18,7 @@
 - [Clause 6: Income includes specified other payments related to work ending](0006-income-includes-specified-other-payments-related-to-work-ending.md)
 - [Clause 7: Income includes value of goods, etc, supplied on regular basis](0007-income-includes-value-of-goods-etc-supplied-on-regular-basis.md)
 - [Clause 8: Income excludes specified benefits, etc](0008-income-excludes-specified-benefits-etc.md)
+- [Clause 8A: Exception to exclusion in clause 8(a): income includes COVID-19 income relief payment](0008a-exception-to-exclusion-in-clause-8-a-income-includes-covid-19-income-r.md)
 - [Clause 9: Income excludes amounts, etc, declared not to be income](0009-income-excludes-amounts-etc-declared-not-to-be-income.md)
 - [Clause 10: Considerations for whether income-related insurance payment or income-related purpose](0010-considerations-for-whether-income-related-insurance-payment-or-income.md)
 

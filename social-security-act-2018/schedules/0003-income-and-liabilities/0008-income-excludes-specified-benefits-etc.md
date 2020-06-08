@@ -2,7 +2,7 @@
 
 A person’s income excludes the following payments:
 
-- **(a)** any benefit, grant, allowance, or concession received by the person under this Act, Part 6 of the Veterans’ Support Act 2014, or Part 1 of the New Zealand Superannuation and Retirement Income Act 2001:
+- **(a)** any benefit, grant, allowance, or concession received by the person under this Act (but *see* clause 8A), Part 6 of the Veterans’ Support Act 2014, or Part 1 of the New Zealand Superannuation and Retirement Income Act 2001:
 
 - **(b)** any pension or allowance (other than weekly income compensation or weekly compensation) under the Veterans’ Support Act 2014 received by any person because of the person’s own disablement:
 
@@ -44,4 +44,5 @@ A person’s income excludes the following payments:
 
 ## History
 
+- Schedule 3 clause 8(a): amended, on 8 June 2020, by section 5(1) of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
 - Schedule 3 clause 8(k): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

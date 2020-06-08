@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020
+
 Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020
 
 Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): clauses 3, 4, and 6(1), (3), (4) (as amended by Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49))

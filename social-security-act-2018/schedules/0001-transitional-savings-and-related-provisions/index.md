@@ -134,3 +134,10 @@
 > Schedule 1 Part 3: inserted, on 1 April 2020, by section 10(3) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 - [Clause 79: Effect of repeal of MSD’s duty to reduce rates of benefits for sole parents for failure to assist child support](0079-effect-of-repeal-of-msds-duty-to-reduce-rates-of-benefits-for-sole-par.md)
+
+### Part 4: Provisions relating to Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020
+
+> Schedule 1 Part 4: inserted, on 8 June 2020, by section 6 of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
+
+- [Clause 80: Repeals and amendment](0080-repeals-and-amendment.md)
+- [Clause 81: Effect of repeal or amendment of provisions ensuring COVID-19 income relief payment is income](0081-effect-of-repeal-or-amendment-of-provisions-ensuring-covid-19-income-r.md)
