@@ -10,7 +10,7 @@
 
   - **(b)** the asset types, value thresholds, and area thresholds over which the regulator has power to make decisions:
 
-  - **(ba)** conditions of consent, including conditions that this Act requires be imposed:
+  - **(ba)** conditions of consents or direction orders, including conditions that this Act requires be imposed:
 
   - **(c)** the level of monitoring required in relation to conditions of consent:
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 34(3)﻿(ba): inserted, on 22 October 2018, by section 23 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 34(3)﻿(ba): replaced, on 16 June 2020, by section 23 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

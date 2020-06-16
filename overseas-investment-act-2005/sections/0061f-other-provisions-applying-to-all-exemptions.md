@@ -16,8 +16,9 @@
 
 - **(5)** The reasons of the Minister for recommending the regulations or granting an exemption (including why the exemption is necessary, appropriate, or desirable) must be published together with the regulations or exemption.
 
-- **(6)** However, the publication of an exemption under section 61D, or of the reasons for granting any exemption, may be deferred or dispensed with (in whole or in part) if the Minister is satisfied on reasonable grounds that good reason for withholding the exemption or the reasons (as the case may be) would exist under the Official Information Act 1982 if they were official information.
+- **(6)** However, the publication of an exemption under section 61D, or of the reasons for granting any exemption, may be deferred or dispensed with (in whole or in part) if the Minister is satisfied on reasonable grounds that good reason for withholding the exemption or the reasons (as the case may be) would exist under the Official Information Act 1982.
 
 ## History
 
 - Section 61F: inserted, on 22 October 2018, by section 47 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 61F(6): amended, on 16 June 2020, by section 51 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

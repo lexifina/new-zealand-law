@@ -1,10 +1,10 @@
 # Section 49: Court may order mortgage to be registered over land
 
-- **(1)** The court may, on the application of the regulator, order that a mortgage in favour of the Crown or any other person be registered over land to which a consent, an exemption, or an exemption certificate relates for the purpose of securing—
+- **(1)** The court may, on the application of the regulator, order that a mortgage in favour of the Crown or any other person be registered over land to which a consent, an exemption, an exemption certificate, a direction order, an interim direction order, a prohibition order, or a disposal order relates for the purpose of securing—
 
-  - **(a)** the performance of any obligation, or the payment of any money, under a condition of the consent, the exemption, or the exemption certificate; or
+  - **(a)** the performance of any obligation, or the repayment of any money, under a term or condition of the consent, the exemption, the exemption certificate, the direction order, the interim direction order, the prohibition order, or the disposal order; or
 
-  - **(b)** the payment of a fine or civil penalty imposed under this Act; or
+  - **(b)** the payment of a fine or civil pecuniary penalty imposed under this Act; or
 
   - **(c)** the payment of interest that must be paid under an order made under section 50.
 
@@ -14,5 +14,6 @@
 
 ## History
 
-- Section 49(1): amended, on 22 October 2018, by section 40(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 49(1)﻿(a): amended, on 22 October 2018, by section 40(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 49(1): amended, on 16 June 2020, by section 39(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 49(1)﻿(a): replaced, on 16 June 2020, by section 39(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 49(1)﻿(b): amended, on 16 June 2020, by section 39(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

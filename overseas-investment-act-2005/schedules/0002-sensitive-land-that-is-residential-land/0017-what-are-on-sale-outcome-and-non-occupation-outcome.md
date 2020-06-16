@@ -8,7 +8,7 @@
 
   - **(a)** the relevant overseas person (**A**):
 
-  - **(b)** any overseas person (**B**) who has a 25% or more ownership or control interest in A:
+  - **(b)** any overseas person (**B**) who has a more than 25% ownership or control interest in A:
 
   - **(c)** any overseas person (**C**) who occupies the land otherwise than on arm’s-length terms (for example, a relative who occupies rent-free), where **arm’s-length terms** means terms that—
 
@@ -21,3 +21,7 @@
   - **(e)** if A is a trust, a person who may (directly or indirectly) benefit under the trust at the discretion of the trustees.
 
 - **(4)** However, subclause (3)﻿(c) to (e) do not apply to a person who is entitled to occupy the land under any consent or any exemption in this Act or the regulations (for example, a person who has consent on the basis of the commitment to reside in New Zealand test may be entitled to lease a new dwelling in respect of which the developer is subject to a non-occupation outcome under the increased housing test).
+
+## History
+
+- Schedule 2 clause 17(3)﻿(b): amended, on 16 June 2020, by section 55(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

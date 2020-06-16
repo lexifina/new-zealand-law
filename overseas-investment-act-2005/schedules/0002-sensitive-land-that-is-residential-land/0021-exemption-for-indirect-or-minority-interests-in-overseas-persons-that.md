@@ -4,7 +4,7 @@
 
   - **(a)** a person (*OP*) has applied for consent under the benefit to New Zealand test in respect of an acquisition of rights or interests in securities referred to in section 12(b); and
 
-  - **(b)** as a result of that acquisition, OP will have an indirect interest or a minority interest in an overseas person (*A*) that directly owns or controls an interest in residential land described in section 12(a) (the **relevant land**).
+  - **(b)** as a result of that acquisition, OP will have an indirect interest or a minority interest in an overseas person (*A*) that directly owns or controls an estate or interest in residential land described in section 12(a) (the **relevant land**).
 
 - **(2)** The exemption applies if the relevant Ministers are satisfied that, by reason of the circumstances relating to OP and the degree of control that OP will have in A, OP and its associates would not have, or would be unlikely to exercise or control the exercise of, any substantial influence over the relevant land.
 
@@ -25,3 +25,7 @@
   - **(b)** the power to control the composition of 50% or more of the governing body of A; or
 
   - **(c)** the right to exercise or control the exercise of 50% or more of the voting power at a meeting of A.
+
+## History
+
+- Schedule 2 clause 21(1)﻿(b): amended, on 16 June 2020, by section 55(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

@@ -22,7 +22,7 @@
 
   - **(c)** failed to comply with a notice under section 38, 39, 40, or 41; or
 
-  - **(d)** failed to comply with a condition of a consent, an exemption, or an exemption certificate.
+  - **(d)** failed to comply with a condition of a consent, an exemption, an exemption certificate, a direction order, or an interim direction order.
 
 - **(3)** Subsection (1)﻿(b)﻿(iv) applies regardless of whether the agent is acting or has acted on behalf of A in respect of the matter to which the document relates.
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 54A: inserted, on 22 October 2018, by section 45 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 54A(2)﻿(d): amended, on 16 June 2020, by section 47 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

@@ -8,7 +8,7 @@
 
   - **(c)** failed to comply with a notice under section 38 or section 39 or section 40 or section 41; or
 
-  - **(d)** failed to comply with a condition of a consent or of an exemption.
+  - **(d)** failed to comply with a condition of a consent, an exemption, or a direction order.
 
 - **(2)** The court may, on the application of the regulator,—
 
@@ -20,8 +20,13 @@
 
   - **(a)** a right or interest in any security; or
 
-  - **(b)** an interest in land; or
+  - **(b)** an estate or interest in land; or
 
   - **(c)** an interest in fishing quota; or
 
   - **(d)** any other property or any rights or interests in any other property.
+
+## History
+
+- Section 47(1)﻿(d): amended, on 16 June 2020, by section 37(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 47(3)﻿(b): amended, on 16 June 2020, by section 37(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

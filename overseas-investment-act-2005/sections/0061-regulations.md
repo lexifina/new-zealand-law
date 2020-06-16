@@ -64,11 +64,19 @@
 
   - **(l)** providing for and regulating the giving or service of notices for the purposes of this Act, and the effect of those notices:
 
+  - **(la)** providing for definitions for the purposes of section 82(2):
+
+  - **(lb)** prescribing enactments for the purposes of the standing consent in Part 4 of Schedule 1AA and of rows 10 and 11 of table 2 in Part 1 of Schedule 1 (after Schedule 1 is amended by the Overseas Investment Amendment Act (No 3) 2020):
+
+  - **(lc)** exempting, if necessary or desirable to respond to an epidemic in New Zealand, any transaction, person, interest, right, or assets, or any class of transactions, persons, interests, rights, or assets, from the requirement for consent or from the definition of overseas person or associate or associated land:
+
   - **(m)** providing for transitional provisions:
 
   - **(n)** providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
 - **(2)** Regulations under this Act (including regulations for prescribing fees, charges, bonds, or administrative penalties) may make different provisions for different cases on any differential basis.
+
+- **(3)** Any exemptions made in respect of the matters in subsection (1)﻿(lc) are revoked on the 42nd day after the date on which the Overseas Investment Amendment Act (No 3) 2020 receives the Royal assent.
 
 ## History
 
@@ -84,4 +92,8 @@
 - Section 61(1)﻿(ja): inserted, on 22 October 2018, by section 46(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(jb): inserted, on 22 October 2018, by section 46(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(ka): inserted, on 22 October 2018, by section 46(5) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 61(1)﻿(la): inserted, on 16 June 2020, by section 48(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 61(1)﻿(lb): inserted, on 16 June 2020, by section 48(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 61(1)﻿(lc): inserted, on 16 June 2020, by section 48(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 61(2): replaced, on 22 October 2018, by section 46(6) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 61(3): inserted, on 16 June 2020, by section 48(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

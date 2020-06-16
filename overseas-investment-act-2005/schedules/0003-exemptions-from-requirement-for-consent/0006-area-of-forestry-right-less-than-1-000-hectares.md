@@ -36,10 +36,15 @@
 
   - **(b)** a related forestry investor (**B**) is treated as acquiring a forestry right if—
 
-    - **(i)** B acquires rights or interests in securities of a person (**C**) who owns or controls (directly or indirectly) the forestry right and, as a result of the acquisition, B has (either alone or together with B’s associates) a 25% or more ownership or control interest in C; or
+    - **(i)** B acquires rights or interests in securities of a person (**C**) who owns or controls (directly or indirectly) the forestry right and, as a result of the acquisition, B has (either alone or together with B’s associates) a more than 25% ownership or control interest in C; or
 
-    - **(ii)** the forestry right comes under the ownership or control (direct or indirect) of a person in whom B has (either alone or together with B’s associates) a 25% or more ownership or control interest; and
+    - **(ii)** the forestry right comes under the ownership or control (direct or indirect) of a person in whom B has (either alone or together with B’s associates) a more than 25% ownership or control interest; and
 
   - **(c)** it does not matter if a forestry right is acquired (or treated as acquired) by a related forestry investor before the relevant forestry investment is given effect to.
 
 - **(6)** In this clause, **area**, in relation to a forestry right, means the area of land covered by the forestry right (including any right, whether of the grantor or grantee, to have the original area increased).
+
+## History
+
+- Schedule 3 clause 6(5)﻿(b)﻿(i): amended, on 16 June 2020, by section 56(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 3 clause 6(5)﻿(b)﻿(ii): amended, on 16 June 2020, by section 56(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

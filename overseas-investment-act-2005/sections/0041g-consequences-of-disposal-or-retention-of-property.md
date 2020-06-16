@@ -18,7 +18,7 @@
 
   - **(b)** provided the regulator with a document that is false or misleading in any material particular.
 
-- **(3)** If another person (**B**) is involved in the contravention, offence, or failure referred to in section 41F(1), B may be ordered to pay a civil penalty under section 48 even though A is not liable under subsection (1).
+- **(3)** If another person (**B**) is involved in the contravention, offence, or failure referred to in section 41F(1), B may be ordered to pay a civil pecuniary penalty under section 48 even though A is not liable under subsection (1).
 
 - **(4)** *See also* Part 4 of the Crimes Act 1961, which relates to parties to the commission of offences.
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 41G: inserted, on 22 October 2018, by section 36 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 41G(3): amended, on 16 June 2020, by section 30 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

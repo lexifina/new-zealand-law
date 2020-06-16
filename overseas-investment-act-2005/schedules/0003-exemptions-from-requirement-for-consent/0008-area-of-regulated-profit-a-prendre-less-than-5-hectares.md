@@ -40,8 +40,12 @@
 
   - **(b)** **held** includes owned or in the possession of by any means; and
 
-  - **(c)** a related *profit* investor (**B**) is treated as holding a regulated *profit à prendre* if the regulated *profit à prendre* is under the ownership or control (direct or indirect) of a person in whom B has (either alone or together with B’s associates) a 25% or more ownership or control interest; and
+  - **(c)** a related *profit* investor (**B**) is treated as holding a regulated *profit à prendre* if the regulated *profit à prendre* is under the ownership or control (direct or indirect) of a person in whom B has (either alone or together with B’s associates) a more than 25% ownership or control interest; and
 
   - **(d)** it does not matter if a regulated *profit à prendre* is first held (or treated as first held) by a related *profit* investor before the relevant *profit* investment is given effect to.
 
 - **(6)** In this clause, **area**, in relation to a regulated *profit à prendre*, means the area of land covered by the regulated *profit à prendre* (including any right, whether of the grantor or grantee, to have the original area increased).
+
+## History
+
+- Schedule 3 clause 8(5)﻿(c): amended, on 16 June 2020, by section 56(5) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

@@ -12,9 +12,9 @@ In this schedule,—
 
 **relevant interest**, in relation to residential land, means—
 
-- **(a)** the interest in the residential land; or
+- **(a)** the estate or interest in the residential land; or
 
-- **(b)** rights or interests in securities of a person who owns or controls (directly or indirectly) any interest in the residential land
+- **(b)** rights or interests in securities of a person who owns or controls (directly or indirectly) any estate or interest in the residential land
 
 **resolved**, in relation to a trigger event, has the meaning set out in clause 7
 
@@ -23,3 +23,8 @@ In this schedule,—
 **spouse or partner** means spouse, civil union partner, or de facto partner
 
 **trigger event** is defined in clause 7.
+
+## History
+
+- Schedule 2 clause 2 *relevant interest* paragraph (a): amended, on 16 June 2020, by section 55(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 2 clause 2 *relevant interest* paragraph (b): amended, on 16 June 2020, by section 55(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

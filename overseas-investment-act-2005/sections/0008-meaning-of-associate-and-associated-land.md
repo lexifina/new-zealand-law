@@ -26,6 +26,11 @@
 
   - **(a)** land A adjoins land B or, in the case of land on an island listed in Part 2 of Schedule 1, land A and land B are on the same island; and
 
-  - **(b)** a person owns or controls, or will (as the result of any transaction entered into or to be entered into) own or control, (directly or indirectly) an interest in land A (other than an exempted interest); and
+  - **(b)** a person owns or controls, or will (as the result of any transaction entered into or to be entered into) own or control, (directly or indirectly) an estate or interest in land A (other than an exempted interest); and
 
-  - **(c)** the same person, or an associate of that person, owns or controls, or will (as the result of any transaction entered into or to be entered into) own or control, (directly or indirectly) an interest in land B (other than an exempted interest).
+  - **(c)** the same person, or an associate of that person, owns or controls, or will (as the result of any transaction entered into or to be entered into) own or control, (directly or indirectly) an estate or interest in land B (other than an exempted interest).
+
+## History
+
+- Section 8(4)﻿(b): amended, on 16 June 2020, by section 8 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 8(4)﻿(c): amended, on 16 June 2020, by section 8 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Overseas Investment (Urgent Measures) Amendment Act 2020
+
 Overseas Investment Amendment Act 2018
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347

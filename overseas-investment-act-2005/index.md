@@ -32,6 +32,8 @@
 
 #### Subpart 1: When consent required and criteria for consent
 
+> Heading: inserted, on 16 June 2020, by section 17 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
 
 *When consent required*
 
@@ -57,6 +59,16 @@
 - [Section 19: Applying good character and Immigration Act 2009 criteria](sections/0019-applying-good-character-and-immigration-act-2009-criteria.md)
 - [Section 20: Exemptions from farm land offer criterion](sections/0020-exemptions-from-farm-land-offer-criterion.md)
 
+*Transactions of national interest*
+
+- [Section 20A: Transactions that are transactions of national interest](sections/0020a-transactions-that-are-transactions-of-national-interest.md)
+- [Section 20B: Other transactions may be transactions of national interest if notice given](sections/0020b-other-transactions-may-be-transactions-of-national-interest-if-notice.md)
+- [Section 20C: Consent may be declined if transaction contrary to national interest](sections/0020c-consent-may-be-declined-if-transaction-contrary-to-national-interest.md)
+- [Section 20D: Who are critical direct suppliers](sections/0020d-who-are-critical-direct-suppliers.md)
+- [Section 20E: Provisions relating to unpublished CDS](sections/0020e-provisions-relating-to-unpublished-cds.md)
+- [Section 20F: Status of unpublished CDS confidential](sections/0020f-status-of-unpublished-cds-confidential.md)
+- [Section 20G: What are media businesses with significant impact](sections/0020g-what-are-media-businesses-with-significant-impact.md)
+
 #### Subpart 2: Procedure for making an application for consent and for granting consent
 
 - [Section 21: Application for consent](sections/0021-application-for-consent.md)
@@ -67,6 +79,7 @@
 - [Section 25: Granting or refusal of consent](sections/0025-granting-or-refusal-of-consent.md)
 - [Section 25A: Conditions of consent](sections/0025a-conditions-of-consent.md)
 - [Section 25B: Automatic conditions: every overseas investment](sections/0025b-automatic-conditions-every-overseas-investment.md)
+- [Section 25C: Automatic condition: every transaction of national interest](sections/0025c-automatic-condition-every-transaction-of-national-interest.md)
 - [Section 26: Minister may revoke consent in case of fraud](sections/0026-minister-may-revoke-consent-in-case-of-fraud.md)
 - [Section 27: Consent may be varied by agreement](sections/0027-consent-may-be-varied-by-agreement.md)
 - [Section 27A: Consent holder may apply for new consent](sections/0027a-consent-holder-may-apply-for-new-consent.md)
@@ -83,15 +96,17 @@
 - [Section 35: Ministerial directive letter must be published, etc](sections/0035-ministerial-directive-letter-must-be-published-etc.md)
 - [Section 36: Regulator may issue guidelines](sections/0036-regulator-may-issue-guidelines.md)
 - [Section 37: Regulator must keep list of reserves, parks, and other sensitive areas](sections/0037-regulator-must-keep-list-of-reserves-parks-and-other-sensitive-areas.md)
+- [Section 37A: Regulator must publish list of sensitive adjoining land relating to collective group of Māori](sections/0037a-regulator-must-publish-list-of-sensitive-adjoining-land-relating-to-co.md)
+- [Section 37B: Time frames](sections/0037b-time-frames.md)
 
 #### Subpart 4: Information-gathering powers
 
 > Heading: replaced, on 22 October 2018, by section 30 of the Overseas Investment Amendment Act 2018 (2018 No 25).
 
-- [Section 38: Regulator may require person who is subject to condition to provide information for monitoring purposes](sections/0038-regulator-may-require-person-who-is-subject-to-condition-to-provide-in.md)
+- [Section 38: Regulator may require person to provide information for monitoring purposes](sections/0038-regulator-may-require-person-to-provide-information-for-monitoring-pur.md)
 - [Section 39: Regulator may require any person to provide information for statistical or monitoring purposes](sections/0039-regulator-may-require-any-person-to-provide-information-for-statistica.md)
-- [Section 40: Regulator may require person who is subject to condition to provide statutory declaration as to compliance](sections/0040-regulator-may-require-person-who-is-subject-to-condition-to-provide-st.md)
-- [Section 41: Regulator may require information and documents to be provided for purpose of monitoring compliance, investigating, and enforcing Act and regulations](sections/0041-regulator-may-require-information-and-documents-to-be-provided-for-pur.md)
+- [Section 40: Regulator may require person to provide statutory declaration as to compliance](sections/0040-regulator-may-require-person-to-provide-statutory-declaration-as-to-co.md)
+- [Section 41: Regulator may require information and documents to be provided](sections/0041-regulator-may-require-information-and-documents-to-be-provided.md)
 - [Section 41A: Privileges for person required to provide information or document](sections/0041a-privileges-for-person-required-to-provide-information-or-document.md)
 - [Section 41B: Effect of proceedings](sections/0041b-effect-of-proceedings.md)
 - [Section 41C: Effect of final decision that exercise of powers under sections 38 to 41 unlawful](sections/0041c-effect-of-final-decision-that-exercise-of-powers-under-sections-38-to.md)
@@ -101,6 +116,8 @@
 #### Subpart 5: Enforcement
 
 > Heading: inserted, on 22 October 2018, by section 36 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+
+> Heading: inserted, on 16 June 2020, by section 35 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 > Heading: inserted, on 22 October 2018, by section 43 of the Overseas Investment Amendment Act 2018 (2018 No 25).
 
@@ -120,18 +137,33 @@
 - [Section 45: Offence of failing to comply with notice, requirement, or condition](sections/0045-offence-of-failing-to-comply-with-notice-requirement-or-condition.md)
 - [Section 46: Offence of false or misleading statement or omission](sections/0046-offence-of-false-or-misleading-statement-or-omission.md)
 
+*Enforceable undertakings*
+
+- [Section 46A: Regulator may accept undertakings](sections/0046a-regulator-may-accept-undertakings.md)
+- [Section 46B: When undertaking is enforceable](sections/0046b-when-undertaking-is-enforceable.md)
+- [Section 46C: Notice of decision](sections/0046c-notice-of-decision.md)
+- [Section 46D: Withdrawal or variation of enforceable undertaking](sections/0046d-withdrawal-or-variation-of-enforceable-undertaking.md)
+- [Section 46E: Proceedings for alleged contravention](sections/0046e-proceedings-for-alleged-contravention.md)
+- [Section 46F: Contravention of enforceable undertaking](sections/0046f-contravention-of-enforceable-undertaking.md)
+- [Section 46G: Considerations for court orders](sections/0046g-considerations-for-court-orders.md)
+
 *Powers of court*
 
 - [Section 47: Court may order disposal of property](sections/0047-court-may-order-disposal-of-property.md)
-- [Section 48: Court may order person in breach or involved in breach to pay civil penalty](sections/0048-court-may-order-person-in-breach-or-involved-in-breach-to-pay-civil-pe.md)
+- [Section 48: Court may order person in breach or involved in breach to pay civil pecuniary penalty](sections/0048-court-may-order-person-in-breach-or-involved-in-breach-to-pay-civil-pe.md)
 - [Section 48A: Defences for person involved in contravention, offence, or failure](sections/0048a-defences-for-person-involved-in-contravention-offence-or-failure.md)
 - [Section 49: Court may order mortgage to be registered over land](sections/0049-court-may-order-mortgage-to-be-registered-over-land.md)
 - [Section 50: Court may order interest to be paid](sections/0050-court-may-order-interest-to-be-paid.md)
-- [Section 51: Court may order compliance with condition of consent, exemption, or exemption certificate](sections/0051-court-may-order-compliance-with-condition-of-consent-exemption-or-exem.md)
+- [Section 51: Court may order compliance with condition of consent, exemption, exemption certificate, direction order, or interim direction order](sections/0051-court-may-order-compliance-with-condition-of-consent-exemption-exempti.md)
+- [Section 51AAA: Court may grant injunction](sections/0051aaa-court-may-grant-injunction.md)
+- [Section 51AAB: When court may grant restraining injunctions](sections/0051aab-when-court-may-grant-restraining-injunctions.md)
+- [Section 51AAC: When court may grant performance injunctions](sections/0051aac-when-court-may-grant-performance-injunctions.md)
+- [Section 51AAD: Undertaking as to damages not required by regulator](sections/0051aad-undertaking-as-to-damages-not-required-by-regulator.md)
+- [Section 51AAE: Publication under this subpart may be deferred or dispensed with](sections/0051aae-publication-under-this-subpart-may-be-deferred-or-dispensed-with.md)
 
 *Statement relating to compliance with consent requirement*
 
-- [Section 51A: Person who acquires interest in residential land must make and provide statement](sections/0051a-person-who-acquires-interest-in-residential-land-must-make-and-provide.md)
+- [Section 51A: Person who acquires residential land must make and provide statement](sections/0051a-person-who-acquires-residential-land-must-make-and-provide-statement.md)
 - [Section 51B: Regulator must authorise manner of providing statement](sections/0051b-regulator-must-authorise-manner-of-providing-statement.md)
 - [Section 51C: Conveyancer must obtain and keep statement](sections/0051c-conveyancer-must-obtain-and-keep-statement.md)
 
@@ -208,6 +240,120 @@
 - [Section 78: Transitional provision for consents, exemptions, and conditions under 1973 Act and Regulations](sections/0078-transitional-provision-for-consents-exemptions-and-conditions-under-19.md)
 - [Section 79: Transitional provision for permissions, etc, under Fisheries Act 1996](sections/0079-transitional-provision-for-permissions-etc-under-fisheries-act-1996.md)
 - [Section 80: Transitional provision relating to clause 6 of Schedule 1AA (Exemption relating to dwellings in large apartment developments where sales of dwellings have begun before assent date)](sections/0080-transitional-provision-relating-to-clause-6-of-schedule-1aa-exemption.md)
+
+### Part 3: National security and public order risks management regime
+
+> Part 3: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+- [Section 81: Purpose of Part](sections/0081-purpose-of-part.md)
+
+#### Subpart 1: Call-in transactions during emergency notification regime
+
+> Subpart 1: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+> Heading: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+> Heading: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+> Heading: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+
+*Call-in transactions, etc*
+
+- [Section 82: What are call-in transactions and overseas investments covered by emergency notification regime](sections/0082-what-are-call-in-transactions-and-overseas-investments-covered-by-emer.md)
+- [Section 83: Who are relevant acquirers](sections/0083-who-are-relevant-acquirers.md)
+
+*Review of call-in transactions*
+
+- [Section 84: Review of call-in transactions](sections/0084-review-of-call-in-transactions.md)
+
+*Notification of call-in transactions*
+
+- [Section 85: Requirement to notify](sections/0085-requirement-to-notify.md)
+- [Section 86: Measures to ensure emergency notification regime no broader than reasonably necessary](sections/0086-measures-to-ensure-emergency-notification-regime-no-broader-than-reaso.md)
+- [Section 87: Requirements for notification of call-in transaction](sections/0087-requirements-for-notification-of-call-in-transaction.md)
+
+#### Subpart 2: Risk management actions
+
+> Subpart 2: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+> Heading: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+> Heading: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+> Heading: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+> Heading: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+> Heading: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+
+*Direction orders*
+
+- [Section 88: Direction orders](sections/0088-direction-orders.md)
+- [Section 89: Direction orders may be varied by agreement](sections/0089-direction-orders-may-be-varied-by-agreement.md)
+- [Section 90: Revocation of direction order](sections/0090-revocation-of-direction-order.md)
+- [Section 91: Interim direction orders](sections/0091-interim-direction-orders.md)
+
+*Prohibition orders*
+
+- [Section 92: Prohibition orders](sections/0092-prohibition-orders.md)
+
+*Disposal orders*
+
+- [Section 93: Disposal orders](sections/0093-disposal-orders.md)
+
+*Statutory management*
+
+- [Section 94: Purpose of statutory management](sections/0094-purpose-of-statutory-management.md)
+- [Section 95: Statutory management of person who owns sensitive assets and associates](sections/0095-statutory-management-of-person-who-owns-sensitive-assets-and-associate.md)
+- [Section 96: Recommendation of Minister](sections/0096-recommendation-of-minister.md)
+- [Section 97: Statutory management of New Zealand business only](sections/0097-statutory-management-of-new-zealand-business-only.md)
+- [Section 98: Date and time of appointment](sections/0098-date-and-time-of-appointment.md)
+- [Section 99: Considerations affecting exercise of powers by statutory manager](sections/0099-considerations-affecting-exercise-of-powers-by-statutory-manager.md)
+- [Section 100: Role of regulator in statutory management](sections/0100-role-of-regulator-in-statutory-management.md)
+- [Section 101: Statutory manager may form body corporate to acquire business of branch of persons not incorporated in New Zealand](sections/0101-statutory-manager-may-form-body-corporate-to-acquire-business-of-branc.md)
+- [Section 102: Body corporate formed and registered also subject to statutory management](sections/0102-body-corporate-formed-and-registered-also-subject-to-statutory-managem.md)
+- [Section 103: Statutory manager may sell vested assets](sections/0103-statutory-manager-may-sell-vested-assets.md)
+- [Section 104: Statutory manager may terminate contracts or arrangements posing significant risk to national security or public order](sections/0104-statutory-manager-may-terminate-contracts-or-arrangements-posing-signi.md)
+- [Section 105: Application of Corporations (Investigation and Management) Act 1989](sections/0105-application-of-corporations-investigation-and-management-act-1989.md)
+- [Section 106: Termination of statutory management](sections/0106-termination-of-statutory-management.md)
+- [Section 107: Effect of termination of statutory management](sections/0107-effect-of-termination-of-statutory-management.md)
+- [Section 108: Powers to obtain documents and information](sections/0108-powers-to-obtain-documents-and-information.md)
+- [Section 109: Protection from liability and indemnity](sections/0109-protection-from-liability-and-indemnity.md)
+- [Section 110: Expenses of statutory management](sections/0110-expenses-of-statutory-management.md)
+- [Section 111: Modifications where person under statutory management is regulated by Reserve Bank](sections/0111-modifications-where-person-under-statutory-management-is-regulated-by.md)
+
+*Risk management actions and transactions of national interest*
+
+- [Section 112: When risk management actions may be taken in connection with consented transactions of national interest](sections/0112-when-risk-management-actions-may-be-taken-in-connection-with-consented.md)
+
+#### Subpart 3: Protection of classified information
+
+> Subpart 3: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+- [Section 113: Application of subpart](sections/0113-application-of-subpart.md)
+- [Section 114: Classified security information and other terms defined](sections/0114-classified-security-information-and-other-terms-defined.md)
+- [Section 115: Obligation to provide court with access to classified security information](sections/0115-obligation-to-provide-court-with-access-to-classified-security-informa.md)
+- [Section 116: Court orders](sections/0116-court-orders.md)
+- [Section 117: Appointment of special advocate](sections/0117-appointment-of-special-advocate.md)
+- [Section 118: Nomination of person for appointment](sections/0118-nomination-of-person-for-appointment.md)
+- [Section 119: Role of special advocates](sections/0119-role-of-special-advocates.md)
+- [Section 120: Court may provide access to classified security information to special advocate](sections/0120-court-may-provide-access-to-classified-security-information-to-special.md)
+- [Section 121: Communication between special advocate and other persons](sections/0121-communication-between-special-advocate-and-other-persons.md)
+- [Section 122: Protection of special advocates from liability](sections/0122-protection-of-special-advocates-from-liability.md)
+- [Section 123: Other matters relating to procedure in proceedings involving classified security information](sections/0123-other-matters-relating-to-procedure-in-proceedings-involving-classifie.md)
+- [Section 124: Nothing in this subpart limits other rules of law that authorise or require withholding of document, etc](sections/0124-nothing-in-this-subpart-limits-other-rules-of-law-that-authorise-or-re.md)
+- [Section 125: Ancillary general practices and procedures to protect classified security information](sections/0125-ancillary-general-practices-and-procedures-to-protect-classified-secur.md)
+
+#### Subpart 4: Miscellaneous provisions
+
+> Subpart 4: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+- [Section 126: Power to use and disclose information relevant to managing certain risks](sections/0126-power-to-use-and-disclose-information-relevant-to-managing-certain-ris.md)
+- [Section 127: Regulations regarding transactions of national interest and overseas investments in SIB assets](sections/0127-regulations-regarding-transactions-of-national-interest-and-overseas-i.md)
+- [Section 128: Giving effect to and unwinding of call-in transactions](sections/0128-giving-effect-to-and-unwinding-of-call-in-transactions.md)
+- [Section 129: Minister must publish decisions on call-in transactions and transaction of national interest](sections/0129-minister-must-publish-decisions-on-call-in-transactions-and-transactio.md)
 
 ### Schedules
 

@@ -98,8 +98,9 @@
 
   - **(c)** establishing a crop of trees
 
-  **special land** means foreshore or seabed or a bed of a river or lake.
+  **special land** means marine and coastal area or a bed of a river or lake.
 
 ## History
 
 - Section 16A: inserted, on 22 October 2018, by section 13 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16A(9) *special land*: amended, on 16 June 2020, by section 13 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

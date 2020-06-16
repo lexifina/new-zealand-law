@@ -4,9 +4,9 @@
 
   - **(a)** the acquisition by an overseas person, or an associate of an overseas person, of rights or interests in securities of a person (**A**) if—
 
-    - **(i)** as a result of the acquisition, the overseas person or the associate (either alone or together with its associates) has a 25% or more ownership or control interest in A or an increase in an existing 25% or more ownership or control interest in A; and
+    - **(i)** as a result of the acquisition, the overseas person or the associate (either alone or together with its associates) has a more than 25% ownership or control interest in A or an increase in an existing more than 25% ownership or control interest in A; and
 
-    - **(ii)** the value of the securities or consideration provided, or the value of the assets of A or A and its 25% or more subsidiaries, exceeds $100 million or an alternative monetary threshold that applies in accordance with regulations made under section 61A; or
+    - **(ii)** the value of the securities or consideration provided, or the value of the assets of A or A and its more than 25% subsidiaries, exceeds $100 million or an alternative monetary threshold that applies in accordance with regulations made under section 61A; or
 
   - **(b)** the establishment by an overseas person, or an associate of an overseas person, of a business in New Zealand (either alone or with any other person) if—
 
@@ -20,6 +20,8 @@
 
 ## History
 
+- Section 13(1)﻿(a)﻿(i): amended, on 16 June 2020, by section 10 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 13(1)﻿(a)﻿(ii): amended, on 16 June 2020, by section 10 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 13(1)﻿(a)﻿(ii): amended, on 30 December 2018, by section 68 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 13(1)﻿(b)﻿(ii): amended, on 30 December 2018, by section 68 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 13(1)﻿(c): amended, on 30 December 2018, by section 68 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).

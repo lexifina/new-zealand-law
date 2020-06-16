@@ -1,12 +1,10 @@
-# Section 51A: Person who acquires interest in residential land must make and provide statement
+# Section 51A: Person who acquires residential land must make and provide statement
 
 - **(1)** This section applies if—
 
-  - **(a)** a person (**A**) is acquiring an interest in residential land under a transaction; and
+  - **(a)** a person (**A**) is acquiring an estate or interest in residential land under a transaction, other than an interest under a mortgage, an interest under any other security arrangement, or an exempted interest; and
 
-  - **(b)** the interest acquired is a freehold estate or a lease, or any other interest, for a term of 3 years or more (including rights of renewal, whether of the grantor or grantee), but excluding an interest under a mortgage, an interest under any other security arrangement, or an exempted interest; and
-
-  - **(c)** an instrument recording A’s acquisition of the interest will be lodged by or under the direction of a conveyancer.
+  - **(b)** an instrument recording A’s acquisition of the estate or interest will be lodged by or under the direction of a conveyancer.
 
 - **(2)** A must, in respect of the acquisition, make a statement, to the best of A’s knowledge and belief, relating to whether the transaction requires consent under this Act and, if so, confirming that—
 
@@ -39,3 +37,5 @@
 ## History
 
 - Section 51A: inserted, on 22 October 2018, by section 43 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 51A heading: amended, on 16 June 2020, by section 43(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 51A(1): replaced, on 16 June 2020, by section 43(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

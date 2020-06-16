@@ -8,8 +8,9 @@
 
 - **(2)** The conveyancer must take reasonable steps to ensure that a copy of the statement is kept for a period of at least 7 years after the date on which the instrument is lodged.
 
-- **(3)** Sections 41F, 45, and 47 do not apply in respect of a contravention of this section (but a conveyancer may be liable to a civil penalty under section 48).
+- **(3)** Sections 41F, 45, and 47 do not apply in respect of a contravention of this section (but a conveyancer may be liable to a civil pecuniary penalty under section 48).
 
 ## History
 
 - Section 51C: inserted, on 22 October 2018, by section 43 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 51C(3): amended, on 16 June 2020, by section 44 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

@@ -26,6 +26,39 @@
 - [Clause 12: No refunds](0012-no-refunds.md)
 - [Clause 13: Validation of exemptions for Australian investors](0013-validation-of-exemptions-for-australian-investors.md)
 
+### Part 3: Provisions relating to Overseas Investment (Urgent Measures) Amendment Act 2020
+
+> Schedule 1AA Part 3: inserted, on 16 June 2020, by section 54(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+- [Clause 14: Interpretation in this Part](0014-interpretation-in-this-part.md)
+- [Clause 15: Existing transactions and applications, etc](0015-existing-transactions-and-applications-etc.md)
+- [Clause 16: Persons who are no longer overseas persons](0016-persons-who-are-no-longer-overseas-persons.md)
+- [Clause 17: Investor test](0017-investor-test.md)
+- [Clause 18: Time frames](0018-time-frames.md)
+- [Clause 19: Administration](0019-administration.md)
+- [Clause 20: New information-gathering powers apply to matters before, on, or after commencement](0020-new-information-gathering-powers-apply-to-matters-before-on-or-after-c.md)
+- [Clause 21: Enforcement](0021-enforcement.md)
+- [Clause 22: Existing regulations saved](0022-existing-regulations-saved.md)
+- [Clause 23: Existing exemptions saved](0023-existing-exemptions-saved.md)
+- [Clause 24: Call-in transactions](0024-call-in-transactions.md)
+- [Clause 25: Overseas investment fishing provisions](0025-overseas-investment-fishing-provisions.md)
+- [Clause 26: Transitionals, savings, and orderly implementation of 2020 Urgent Act](0026-transitionals-savings-and-orderly-implementation-of-2020-urgent-act.md)
+- [Clause 27: Review of emergency notification regime](0027-review-of-emergency-notification-regime.md)
+
+### Part 4: Provisions relating to period between Overseas Investment (Urgent Measures) Amendment Act 2020 and Overseas Investment Amendment Act (No 3) 2020
+
+> Schedule 1AA Part 4: inserted, on 16 June 2020, by section 54(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+- [Clause 28: Purpose and overview of this Part](0028-purpose-and-overview-of-this-part.md)
+- [Clause 29: Interpretation in this Part](0029-interpretation-in-this-part.md)
+- [Clause 30: Application](0030-application.md)
+- [Clause 31: Standing consent relating to New Zealand listed issuers and managed investment schemes](0031-standing-consent-relating-to-new-zealand-listed-issuers-and-managed-in.md)
+- [Clause 32: Standing consent relating to sensitive adjoining land](0032-standing-consent-relating-to-sensitive-adjoining-land.md)
+- [Clause 33: Standing consent relating to transfer of certain debt securities](0033-standing-consent-relating-to-transfer-of-certain-debt-securities.md)
+- [Clause 34: Effect of standing consents on call-in](0034-effect-of-standing-consents-on-call-in.md)
+- [Clause 35: Provisions do not apply to standing consents in this Part](0035-provisions-do-not-apply-to-standing-consents-in-this-part.md)
+- [Clause 36: Other standing consents unaffected](0036-other-standing-consents-unaffected.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 22 October 2018, by section 49 of the Overseas Investment Amendment Act 2018 (2018 No 25).

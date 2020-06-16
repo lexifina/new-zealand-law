@@ -2,7 +2,7 @@
 
 The purpose of sections 61C and 61D is to—
 
-- **(a)** provide flexibility where compliance with this Act is impractical, inefficient, or unduly burdensome but where the purpose of this Act can still be substantially achieved through terms and conditions of the exemption; or
+- **(a)** provide flexibility where compliance with this Act is impractical, inefficient, unduly costly, or unduly burdensome, taking into account the sensitivity of the sensitive assets and the nature of the overseas investment transaction; or
 
 - **(b)** allow for exemptions that are minor or technical; or
 
@@ -20,8 +20,15 @@ The purpose of sections 61C and 61D is to—
 
   - **(vi)** interests in land acquired for the purpose of providing network utility services:
 
-  - **(vii)** interests in residential (but not otherwise sensitive) land acquired in order to comply with a requirement imposed by or under the Resource Management Act 1991 and to support a business that is not principally in the business of using land for residential purposes.
+  - **(vii)** interests in residential (but not otherwise sensitive) land acquired in order to comply with a requirement imposed by or under the Resource Management Act 1991 and to support a business that is not principally in the business of using land for residential purposes:
+
+  - **(viii)** persons, transactions, rights, interests, or assets that the Minister considers to be fundamentally New Zealand owned or controlled or to have a strong connection to New Zealand:
+
+  - **(ix)** persons, transactions, rights, interests, or assets that the Minister considers support, or are related to, the issuance or management of residential mortgage-backed securities complying with a standard created or endorsed by the Reserve Bank.
 
 ## History
 
 - Section 61B: inserted, on 22 October 2018, by section 47 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 61B(a): replaced, on 16 June 2020, by section 49(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 61B(c)﻿(viii): inserted, on 16 June 2020, by section 49(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 61B(c)﻿(ix): inserted, on 16 June 2020, by section 49(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
