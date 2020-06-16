@@ -8,7 +8,7 @@
 
 - **(2)** The relevant Ministers may determine which 1 or more of the following categories of persons are the **individuals with control of the relevant overseas person** for an overseas investment:
 
-  - **(a)** the individual or individuals who each have a 25% or more ownership or control interest in the relevant overseas person:
+  - **(a)** the individual or individuals who each have a more than 25% ownership or control interest in the relevant overseas person:
 
   - **(b)** the member or members of the governing body of the relevant overseas person:
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 57F: inserted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57F(2)﻿(a): amended, on 16 June 2020, by section 62 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

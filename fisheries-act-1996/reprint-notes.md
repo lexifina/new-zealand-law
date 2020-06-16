@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21):
+Part 2 subpart 2
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 Fisheries (Schedule 5A—Rock Lobster) Order 2020
