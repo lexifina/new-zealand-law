@@ -64,6 +64,7 @@
 - [Clause 37: KiwiSaver providers: KiwiSaver details](0037-kiwisaver-providers-kiwisaver-details.md)
 - [Clause 38: Agencies for research and development](0038-agencies-for-research-and-development.md)
 - [Clause 39: Agencies for Australian wine producer rebate](0039-agencies-for-australian-wine-producer-rebate.md)
+- [Clause 39B: Regulator under Overseas Investment Act 2005](0039b-regulator-under-overseas-investment-act-2005.md)
 
 #### Subpart 2: Disclosures in provisions related to exchanges of information
 
