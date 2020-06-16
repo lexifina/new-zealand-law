@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): section 58
+
 Statutes Amendment Act 2019 (2019 No 56):
 Part 1
 

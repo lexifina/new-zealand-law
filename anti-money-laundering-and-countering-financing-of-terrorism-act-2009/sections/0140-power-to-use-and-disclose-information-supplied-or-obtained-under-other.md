@@ -38,6 +38,8 @@
 
   - **(p)** the Non-bank Deposit Takers Act 2013:
 
+  - **(pa)** the Overseas Investment Act 2005:
+
   - **(q)** the Proceeds of Crime Act 1991:
 
   - **(r)** the Racing Act 2003:
@@ -61,3 +63,4 @@
 - Section 140(2)﻿(c): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 140(2)﻿(h): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 140(2)﻿(ha): inserted, on 24 October 2019, by section 5 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 140(2)﻿(pa): inserted, on 16 June 2020, by section 58 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
