@@ -14,7 +14,7 @@
 
     - **(ii)** has the written agreement of the landowner of the land to the forestry right holder or leaseholder, as the case may be, registering as a participant.
 
-- **(2)** A person may not be registered as a participant under section 57 in respect of carrying out an activity listed in Part 1 of Schedule 4 in relation to exempt land that has been deforested unless the person—
+- **(2)** A person may not be registered as a participant under section 57 in respect of carrying out an activity listed in Part 1 of Schedule 4 in relation to exempt land that has been deforested 8 or less years ago unless the person—
 
   - **(a)** has submitted an emissions return to the EPA that—
 
@@ -30,7 +30,7 @@
 
     - **(iv)** is signed by the person submitting the application; and
 
-  - **(b)** has surrendered, within 20 working days of submission of the emissions return under paragraph (a), the number of units listed in the assessment under paragraph (a)﻿(ii); and
+  - **(b)** has surrendered, within 60 working days after the EPA gives the person a notice requiring the surrender, the number of units listed in the assessment under paragraph (a)﻿(ii); and
 
   - **(c)** complies with subsection (1), if applicable.
 
@@ -48,14 +48,17 @@
 
 - **(5)** A person may not be registered as a participant under section 57 in respect of carrying out an activity listed in Part 1 of Schedule 4 in relation to post-1989 forest land where the forest species on the land is predominantly naturally regenerated tree weeds unless the EPA is satisfied that the risk of tree weed spread from the land that is the subject of the application for registration is low.
 
-- **(6)** Subsection (5) does not apply to any person who has registered as a participant before the commencement of this section.
+- **(6)** Subsection (5) does not apply to any person who has registered as a participant before 1 January 2013.
 
 ## History
 
 - Section 187: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 187(2): amended, on 23 June 2020, by section 164(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 187(2)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 187(2)﻿(b): replaced, on 23 June 2020, by section 164(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 187(3): amended, on 8 December 2009, by section 63(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 187(4): added, on 8 December 2009, by section 63(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 187(4)﻿(b): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 187(5): inserted, on 1 January 2013, by section 82 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 187(6): inserted, on 1 January 2013, by section 82 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 187(6): amended, on 23 June 2020, by section 164(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

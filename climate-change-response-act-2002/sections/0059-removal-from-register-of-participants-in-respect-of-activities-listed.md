@@ -6,7 +6,7 @@
 
   - **(a)** remove the name of the person from the register in respect of the activity immediately or, if the notice specifies that the person will cease the activity on a future date, on that date; and
 
-  - **(b)** notify the person, and any other person specified in section 188(7)﻿(a)﻿(i), 198(3)﻿(a), or 209(3)﻿(a), as the case may require, that the person’s name—
+  - **(b)** notify the person that the person’s name—
 
     - **(i)** has been removed from the register in respect of the activity; or
 
@@ -21,5 +21,5 @@
 - Section 59(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 59(2): amended, on 1 January 2013, by section 25 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 59(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 59(2)﻿(b): amended, on 8 December 2009, by section 26(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 59(2)﻿(b): amended, on 23 June 2020, by section 70 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 59(3): amended, on 8 December 2009, by section 26(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

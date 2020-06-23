@@ -10,7 +10,7 @@
 
   - **(a)** the cost of the units owed by the person as a debt; and
 
-  - **(b)** the cost of the units that the insolvent participant would be required to surrender or repay under any other provision of this Act; and
+  - **(b)** the cost of the units that the insolvent participant would be required to surrender or repay under this Act (other than this provision); and
 
   - **(c)** any costs associated with bringing and carrying out the action to recover the debt.
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 159: replaced, on 1 January 2013, by section 60 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 159(2)﻿(b): amended, on 23 June 2020, by section 132 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

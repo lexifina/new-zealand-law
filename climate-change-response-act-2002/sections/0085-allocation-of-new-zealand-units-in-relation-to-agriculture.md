@@ -12,7 +12,7 @@
 
   - **(LA)** is the level of assistance for the eligible agricultural activity for the year, being—
 
-    - **(a)** 0.9 for the first year in which surrender obligations are applicable for the activity; and
+    - **(a)** 0.95 for the first year in which surrender obligations are applicable for the activity; and
 
     - **(b)** in each year after the first year in which surrender obligations are applicable for the activity, the level of assistance from the previous year less 0.01 (the phase-out rate for an eligible agricultural activity)
 
@@ -38,4 +38,5 @@
 
 - Section 85: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 85(2) formula item LA paragraph (a): replaced, on 1 January 2013, by section 35 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 85(2) formula item LA paragraph (a): amended, on 23 June 2020, by section 86 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 85(2) formula item LA paragraph (b): replaced, on 1 January 2013, by section 35 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

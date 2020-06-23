@@ -1,10 +1,10 @@
 # Section 173: Requirement to consult
 
-- **(1)** This section applies to regulations made under section 163, 164, 165, 167, or 168 that—
+- **(1)** This section applies to regulations made under a relevant empowering section that—
 
-  - **(a)** incorporate material by reference:
+  - **(a)** incorporate material by reference; or
 
-  - **(b)** state that an amendment to, or replacement of, material incorporated by reference in regulations has legal effect as part of the regulations.
+  - **(b)** state, as required by section 170(2), that an amendment to, or a replacement of, material incorporated by reference in regulations has legal effect as part of the regulations.
 
 - **(2)** Before regulations to which this section applies are made, the chief executive must—
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 173: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 173(1): replaced, on 23 June 2020, by section 150 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

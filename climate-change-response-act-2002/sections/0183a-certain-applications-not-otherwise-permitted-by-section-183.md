@@ -4,7 +4,7 @@
 
   - **(a)** the area concerned was owned, as at 1 September 2007, by a sole professional trustee or by professional trustees only; and
 
-  - **(b)** an allocation of units has been made before the commencement of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 in respect of the area under an allocation plan under section 72.
+  - **(b)** an allocation of units has been made before the commencement of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 in respect of the area under the pre-1990 forest land allocation plan.
 
 - **(2)** If the EPA proposes to accept the application, the EPA must notify the applicant that—
 
@@ -14,7 +14,7 @@
 
   - **(c)** if the units are not surrendered or repaid in accordance with paragraph (b), then the application will be declined.
 
-- **(3)** The units referred to in subsection (2) must be the same number of units that have been allocated and transferred under an allocation plan under section 72 in relation to the land concerned.
+- **(3)** The units referred to in subsection (2) must be the same number of units that have been allocated and transferred under the pre-1990 forest land allocation plan in relation to the land concerned.
 
 - **(4)** The EPA must,—
 
@@ -26,8 +26,11 @@
 
   - **(a)** section 183 (as amended by the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012) otherwise applies to an application permitted by this section, but subject to the modifications made by this section; and
 
-  - **(b)** if an application is granted and an area is declared to be exempt land, the entitlement to units under the allocation plan in respect of the land is cancelled.
+  - **(b)** if an application is granted and an area is declared to be exempt land, the entitlement to units under the pre-1990 forest land allocation plan in respect of the land is cancelled.
 
 ## History
 
 - Section 183A: inserted, on 1 January 2013, by section 78 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 183A(1)﻿(b): amended, on 23 June 2020, by section 159(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 183A(3): amended, on 23 June 2020, by section 159(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 183A(5)﻿(b): amended, on 23 June 2020, by section 159(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

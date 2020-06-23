@@ -24,9 +24,9 @@
 
   - **(j)** prescribing a format or formats for the keeping of records under section 62(d); and
 
-  - **(k)** prescribing the form and manner in which any application, return, information, or other document must be submitted or notified under this Part and Part 5, and the particulars to be provided in the application, return, or other document; and
+  - **(k)** prescribing the form and manner in which any application, return, information, or other document must be submitted or notified under the ETS participant provisions, and the particulars to be provided in the application, return, or other document; and
 
-  - **(l)** prescribing the information that must be provided in or with applications or other documents under this Part and Part 5; and
+  - **(l)** prescribing the information that must be provided in or with applications or other documents under the ETS participant provisions; and
 
   - **(m)** prescribing a threshold for the purposes of any removal activity listed in Part 2 of Schedule 4; and
 
@@ -38,9 +38,15 @@
 
     - **(iii)** subpart 3 of Part 2 of Schedule 4; and
 
-  - **(o)** providing for any other matters contemplated by this Part and Part 5 or Schedules 3 and 4, necessary for their administration, or necessary for giving them full effect.
+  - **(na)** prescribing rules for the rounding of amounts of units calculated under, or referred to in, this Act; and
+
+  - **(nb)** prescribing the meaning (or things that are included within the meaning) of New Zealand’s best practice forest management for the purposes of section 179A; and
+
+  - **(o)** providing for any other matters contemplated by the ETS participant provisions or Schedules 3 and 4, necessary for their administration, or necessary for giving them full effect.
 
 - **(2)** The power to prescribe the form of any application, return, information, or other document under subsection (1) includes the power to prescribe an electronic format to be used for the electronic transmission of data to or between computers.
+
+- **(3)** *See* sections 3A and 3B for consultation requirements that apply to the making of regulations under subsection (1)﻿(nb).
 
 ## History
 
@@ -53,4 +59,10 @@
 - Section 168(1)﻿(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 168(1)﻿(h): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 168(1)﻿(i): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 168(1)﻿(k): amended, on 23 June 2020, by section 146(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 168(1)﻿(l): amended, on 23 June 2020, by section 146(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 168(1)﻿(n): replaced, on 1 January 2013, by section 69(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 168(1)﻿(na): inserted, on 23 June 2020, by section 146(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 168(1)﻿(nb): inserted, on 23 June 2020, by section 146(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 168(1)﻿(o): amended, on 23 June 2020, by section 146(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 168(3): inserted, on 23 June 2020, by section 146(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

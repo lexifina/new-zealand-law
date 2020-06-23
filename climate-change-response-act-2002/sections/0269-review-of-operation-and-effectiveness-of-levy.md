@@ -14,7 +14,7 @@
 
   - **(a)** specify in writing the terms of reference for the review; and
 
-  - **(b)** publish the report of the panel; and
+  - **(b)** make the report of the panel publicly available; and
 
   - **(c)** present a copy of the report to the House of Representatives.
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 269: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 269(4)﻿(b): replaced, on 23 June 2020, by section 196 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

@@ -10,7 +10,7 @@
 
     - **(i)** this Act; and
 
-    - **(ii)** New Zealand's international obligations under the Protocol and the Convention and any other relevant international agreement; and
+    - **(ii)** international climate change obligations and any other relevant international agreement; and
 
     - **(iii)** the operation of the synthetic greenhouse gas levy; and
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 270: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 270(1)﻿(c)﻿(ii): replaced, on 23 June 2020, by section 197 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

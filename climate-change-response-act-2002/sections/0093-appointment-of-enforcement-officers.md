@@ -1,6 +1,6 @@
 # Section 93: Appointment of enforcement officers
 
-- **(1)** The EPA may appoint 1 or more persons who are employees of the EPA as enforcement officers to exercise 1 or more of the powers and perform the functions conferred on enforcement officers under this Part.
+- **(1)** The EPA may appoint 1 or more persons who are employees of the EPA as enforcement officers to exercise 1 or more of the powers and perform the functions conferred on enforcement officers under this Part (which relate to verification and inquiry about compliance with the ETS participant provisions).
 
 - **(2)** If the EPA delegates the power to appoint a person as an enforcement officer to the chief executive of a department of the Public Service, the chief executive of the department may appoint a person as an enforcement officer only if the person is employed by a government department, in which case the chief executive must employ the person under the State Sector Act 1988.
 
@@ -20,6 +20,7 @@
 
 - Section 93: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 93(1): substituted, on 5 December 2011, by section 15(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 93(1): amended, on 23 June 2020, by section 100 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 93(2): substituted, on 5 December 2011, by section 15(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 93(3): substituted, on 5 December 2011, by section 15(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 93(6): repealed, on 5 December 2011, by section 15(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -1,6 +1,6 @@
 # Section 86C: Reconsideration of allocation decisions
 
-- **(1)** Without limiting section 144, the EPA may reconsider, vary, or revoke any decision made under section 86B if in the EPA's opinion the decision has resulted, or would otherwise result, in a person receiving an incorrect allocation because—
+- **(1)** Without limiting section 144, the EPA may reconsider, vary, or revoke any decision made under section 86B or 86BA if in the EPA's opinion the decision has resulted, or would otherwise result, in a person receiving an incorrect allocation because—
 
   - **(a)** of an error in the calculation of the person’s entitlement to an allocation or liability to repay units under this subpart; or
 
@@ -24,13 +24,14 @@
 
   - **(b)** fewer units than the person was entitled to, or to have repaid too many units, the EPA must, as soon as practicable after the date of the notice under subsection (4), direct the Registrar to transfer to the holding account notified in the person’s application (or any other holding account notified by the person) the number of New Zealand units recorded in the notice.
 
-- **(5A)** Any additional allocation made under subsection (5)﻿(b) must be excluded from the calculation of the number of New Zealand units that may be allocated for the purpose of a recommendation made under section 30GA(1)﻿(a).
+- **(5A)**
 
 - **(6)** Section 83(7) applies to repayment of units under subsection (5) as if it were repayment under section 83.
 
 ## History
 
 - Section 86C: inserted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 86C(1): amended, on 23 June 2020, by section 92(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 86C(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86C(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86C(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -38,4 +39,4 @@
 - Section 86C(5)﻿(a): amended, on 1 January 2013, by section 38(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 86C(5)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86C(5)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 86C(5A): inserted, on 1 January 2013, by section 38(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 86C(5A): repealed, on 23 June 2020, by section 92(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

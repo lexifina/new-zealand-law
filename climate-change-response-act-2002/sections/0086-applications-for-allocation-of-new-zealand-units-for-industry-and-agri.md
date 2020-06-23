@@ -1,10 +1,14 @@
 # Section 86: Applications for allocation of New Zealand units for industry and agriculture
 
-- **(1)** An eligible person who wishes to be allocated New Zealand units for an eligible industrial activity or eligible agricultural activity under this subpart must, unless this subpart otherwise provides, apply to the EPA, in the period beginning on 1 January and ending with the close of 30 April in a year, for—
+- **(1)** An eligible person who wishes to be allocated New Zealand units for an eligible industrial activity or eligible agricultural activity under this subpart must apply to the EPA in the relevant period under subsection (1A), unless this subpart otherwise provides.
 
-  - **(a)** a provisional allocation for an eligible industrial activity in respect of that year:
+- **(1A)** The application must be made,—
 
-  - **(b)** an allocation (other than a provisional allocation for an eligible industrial activity) in respect of the preceding year.
+  - **(a)** for a provisional allocation for an eligible industrial activity, in the period starting on 1 January and ending on 30 April in the year in respect of which the allocation is sought:
+
+  - **(b)** for an allocation for an eligible industrial activity (other than a provisional allocation), in the period starting on 1 January and ending on 30 April in the year after the year in respect of which the allocation is sought:
+
+  - **(c)** for an allocation for an eligible agricultural activity, in the period starting on 1 January and ending on 31 March in the year after the year in respect of which the allocation is sought.
 
 - **(2)** An application under subsection (1) must—
 
@@ -39,5 +43,6 @@
 ## History
 
 - Section 86: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 86(1): replaced, on 1 January 2013, by section 37 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 86(1): replaced, on 23 June 2020, by section 88 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 86(1A): inserted, on 23 June 2020, by section 88 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 86(2)﻿(c)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

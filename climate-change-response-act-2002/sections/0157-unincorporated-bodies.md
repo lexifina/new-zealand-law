@@ -32,7 +32,7 @@
 
       - **(B)** may apply to be registered as the participant under section 57 in respect of the activity (if the activity is an activity listed in Schedule 4):
 
-      - **(C)** when notifying under section 56 or applying to be registered under section 57, as the case may be, advise the EPA of the name of the unincorporated body that should be entered on the register of participants kept for the purposes of section 56 or 57; and
+      - **(C)** when notifying under section 56 or applying to be registered under section 57, as the case may be, must advise the EPA of the name of the unincorporated body that should be entered on the register of participants kept for the purposes of section 56 or 57; and
 
     - **(iii)** the EPA must, for the purpose of section 56(3) or 57(5) (as applicable), enter the name of the unincorporated body on the register kept for the purposes of section 56 or 57; and
 
@@ -70,6 +70,7 @@
 
 - Section 157: substituted, on 8 December 2009, by section 55 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 157(2)﻿(c)﻿(ii)﻿(A): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 157(2)﻿(c)﻿(ii)﻿(C): amended, on 23 June 2020, by section 131 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 157(2)﻿(c)﻿(ii)﻿(C): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 157(2)﻿(c)﻿(iii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 157(2)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

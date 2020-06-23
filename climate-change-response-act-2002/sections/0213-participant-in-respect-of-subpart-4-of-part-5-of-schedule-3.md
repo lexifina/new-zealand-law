@@ -6,9 +6,9 @@
 
   - **(b)** was entered into—
 
-    - **(i)** on or after the date appointed in the Order in Council under section 2A(9) that applies the activity listed in subpart 4 of Part 5 of Schedule 3 to the person carrying out the activity, and is for a term of at least 3 years; or
+    - **(i)** on or after the date appointed in the Order in Council under section 2A(5D) that applies the activity listed in subpart 4 of Part 5 of Schedule 3 to the person carrying out the activity, and is for a term of at least 3 years; or
 
-    - **(ii)** before the date appointed in the Order in Council under section 2A(9) that applies the activity listed in subpart 4 of Part 5 of Schedule 3 to the person carrying out the activity, and had at least 3 years until expiry at the date appointed in the Order in Council.
+    - **(ii)** before the date appointed in the Order in Council under section 2A(5D) that applies the activity listed in subpart 4 of Part 5 of Schedule 3 to the person carrying out the activity, and had at least 3 years until expiry at the date appointed in the Order in Council.
 
 - **(2)** If the EPA is satisfied that the criteria specified in subsection (1)﻿(a) and (b) are met, the third party is to be treated as the person carrying out the activity.
 
@@ -18,4 +18,6 @@
 
 - Section 213: substituted, on 8 December 2009, by section 75 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 213(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 213(1)﻿(b)﻿(i): amended, on 23 June 2020, by section 178 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 213(1)﻿(b)﻿(ii): amended, on 23 June 2020, by section 178 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 213(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

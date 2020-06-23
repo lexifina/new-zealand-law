@@ -22,10 +22,15 @@
 
 - **(4)** The Commission must provide its advice to the Minister,—
 
-  - **(a)** in the case of the first 3 emissions budgets, not later than 1 February 2021:
+  - **(a)** in the case of the first 3 emissions budgets, no later than—
+
+    - **(i)** 1 February 2021; or
+
+    - **(ii)** after a request by the Commission to extend the deadline, any date on or before 1 August 2021 that is specified by the Minister (whether once or more) by notice in the *Gazette*:
 
   - **(b)** in the case of all subsequent emissions budgets, at least 12 months before an emissions budget must be notified under section 5ZD (or at least 15 months before, if a general election is to take place in that year).
 
 ## History
 
 - Section 5ZA: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZA(4)﻿(a): replaced, on 23 June 2020, by section 14 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

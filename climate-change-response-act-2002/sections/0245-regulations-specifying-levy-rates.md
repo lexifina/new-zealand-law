@@ -10,8 +10,9 @@
 
 - **(3)** Regulations made under subsection (1)﻿(b) may specify different rates for different classes of leviable goods.
 
-- **(4)** Regulations made under subsection (1) come into force on a date specified in the regulations that may not be earlier than 3 months after the date of their notification in the *Gazette*.
+- **(4)** Regulations made under subsection (1) come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
 
 ## History
 
 - Section 245: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 245(4): replaced, on 23 June 2020, by section 189 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

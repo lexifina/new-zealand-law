@@ -14,19 +14,15 @@
 
   - **(b)** a list of account holders; and
 
-  - **(c)** the relevant commitment period of any—
-
-    - **(i)** general cancellation account or retirement account; and
-
-    - **(ii)** long-term certified emission reduction replacement account or temporary certified emission reduction replacement account; and
+  - **(c)** for each account whose purpose is to hold approved overseas units, the commitment period that the Protocol provides for and that is associated with the account; and
 
   - **(d)** any other information prescribed in regulations made under this Part.
 
 - **(2)** The following information must be made accessible by a search of the unit register, and be available by 31 January in each year, in a form that shows the relevant totals at the end of the previous year:
 
-  - **(a)** the total holdings of Kyoto units in the Registry; and
+  - **(a)**
 
-  - **(b)** the total holdings of assigned amount units, emission reduction units, certified emission reduction units, long-term certified emission reduction units, temporary certified emission reduction units, and removal units in the Registry; and
+  - **(b)**
 
   - **(c)** the total quantity of New Zealand units issued during that year under section 68 or 178B; and
 
@@ -38,73 +34,92 @@
 
   - **(g)** the total holdings of each type of approved overseas units in the Registry; and
 
-  - **(h)** the total quantity of assigned amount units issued on the basis of New Zealand’s initial assigned amount during that year; and
+  - **(h)** the total quantity of each type of approved overseas units issued during that year; and
 
-  - **(i)** the total quantity of emission reduction units issued on the basis of a joint implementation project during that year; and
+  - **(i)**
 
-  - **(j)** the following information in relation to units transferred to the Registry from overseas registries during that year:
-
-    - **(i)** the total quantity of units transferred; and
-
-    - **(ii)** the total quantity of each type of unit transferred; and
-
-    - **(iii)** the identity of the transferring overseas registries, including the total quantity of—
-
-      - **(A)** units transferred from each overseas registry; and
-
-      - **(B)** each type of unit transferred from each overseas registry; and
-
-  - **(k)** the following information in relation to units transferred from the Registry to overseas registries during that year:
+  - **(j)** the following information in relation to units transferred into the Registry during that year:
 
     - **(i)** the total quantity of units transferred; and
 
     - **(ii)** the total quantity of each type of unit transferred; and
 
-    - **(iii)** the identity of the acquiring overseas registries, including the total quantity of—
+    - **(iii)** the identity of the transferring registry or body, including the total quantity of—
 
-      - **(A)** units transferred to each overseas registry; and
+      - **(A)** units transferred from each registry or body; and
 
-      - **(B)** each type of unit transferred to each overseas registry; and
+      - **(B)** each type of unit transferred from each registry or body; and
+
+  - **(k)** the following information in relation to units transferred out of the Registry during that year:
+
+    - **(i)** the total quantity of units transferred; and
+
+    - **(ii)** the total quantity of each type of unit transferred; and
+
+    - **(iii)** the identity of the acquiring registry or body, including the total quantity of—
+
+      - **(A)** units transferred to each registry or body; and
+
+      - **(B)** each type of unit transferred to each registry or body; and
 
   - **(l)** the total quantity of units transferred between holding accounts in the Registry during that year; and
 
   - **(m)** the total quantity of each type of unit transferred between holding accounts in the Registry during that year; and
 
-  - **(n)** the total quantity of removal units issued in relation to sink activities during that year; and
+  - **(n)**
 
-  - **(o)** the total quantity of Kyoto units transferred to the sink cancellation account during that year; and
+  - **(o)** the total quantity of approved overseas units transferred during that year to any sink cancellation account; and
 
-  - **(p)** the total quantity of Kyoto units transferred to the non-compliance cancellation account during that year; and
+  - **(p)** the total quantity of approved overseas units transferred during that year to any non-compliance cancellation account; and
 
-  - **(q)** the total quantity of units transferred to the general cancellation account during that year; and
+  - **(q)** the total quantity of units transferred to each general cancellation account during that year; and
 
-  - **(r)** the total quantity of Kyoto units retired during that year; and
+  - **(r)**
 
   - **(s)** the total quantity of units surrendered during that year; and
 
   - **(t)** the total quantity of each type of unit surrendered during that year; and
 
-  - **(u)** the following information in relation to New Zealand units transferred to the conversion account during that year:
+  - **(u)** the total quantity of each type of unit into which New Zealand units are converted in accordance with regulations made under this Act.
 
-    - **(i)** the total quantity of New Zealand units converted; and
+  - **(v)**
 
-    - **(ii)** the total quantity of New Zealand units converted for the purpose of transferring designated assigned amount units to—
-
-      - **(A)** an account in an overseas registry; or
-
-      - **(B)** the general cancellation account; and
-
-  - **(v)** the total quantity of assigned amount units, certified emission reduction units, and emission reduction units carried-over from a previous commitment period during that year; and
-
-  - **(w)** the expiry date of each long-term certified emission reduction unit and each temporary certified emission reduction unit held in the Registry.
+  - **(w)**
 
 - **(3)** The following information must be accessible by a search of the unit register in a form that shows the relevant totals at the beginning of the previous year:
 
-  - **(a)** the total holdings of Kyoto units in each holding account in the Registry (including any holding account held by the Crown); and
+  - **(a)** the total holdings in each holding account in the Registry (including any holding account held by the Crown) of each type of approved overseas unit issued in—
 
-  - **(b)** the total holdings of assigned amount units, emission reduction units, certified emission reduction units, long-term certified emission reduction units, temporary certified emission reduction units, and removal units in each holding account in the Registry (including any holding account held by the Crown).
+    - **(i)** the first commitment period starting on 1 January 2008 and ending on 31 December 2012; or
+
+    - **(ii)** the second commitment period starting on 1 January 2013 and ending on 31 December 2020; and
+
+  - **(b)** the total quantity of each type of approved overseas unit in the Registry.
 
 ## History
 
 - Section 27: substituted, on 26 September 2008, by section 31 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 27(1)﻿(c): replaced, on 23 June 2020, by section 45(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(a): repealed, on 23 June 2020, by section 45(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(b): repealed, on 23 June 2020, by section 45(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 27(2)﻿(c): replaced, on 1 January 2013, by section 14 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 27(2)﻿(h): replaced, on 23 June 2020, by section 45(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(i): repealed, on 23 June 2020, by section 45(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(j): amended, on 23 June 2020, by section 45(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(j)﻿(iii): amended, on 23 June 2020, by section 45(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(j)﻿(iii)﻿(A): amended, on 23 June 2020, by section 45(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(j)﻿(iii)﻿(B): amended, on 23 June 2020, by section 45(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(k): amended, on 23 June 2020, by section 45(7) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(k)﻿(iii): amended, on 23 June 2020, by section 45(8) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(k)﻿(iii)﻿(A): amended, on 23 June 2020, by section 45(9) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(k)﻿(iii)﻿(B): amended, on 23 June 2020, by section 45(9) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(n): repealed, on 23 June 2020, by section 45(10) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(o): replaced, on 23 June 2020, by section 45(10) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(p): replaced, on 23 June 2020, by section 45(10) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(q): amended, on 23 June 2020, by section 45(11) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(r): repealed, on 23 June 2020, by section 45(12) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(u): replaced, on 23 June 2020, by section 45(13) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(v): repealed, on 23 June 2020, by section 45(13) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(2)﻿(w): repealed, on 23 June 2020, by section 45(13) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(3)﻿(a): replaced, on 23 June 2020, by section 45(14) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 27(3)﻿(b): replaced, on 23 June 2020, by section 45(14) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

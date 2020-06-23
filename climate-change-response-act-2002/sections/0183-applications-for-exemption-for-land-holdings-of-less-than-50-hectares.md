@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to a person who—
 
-  - **(a)** is a landowner of an area of pre-1990 forest land at the date of issue of the allocation plan referred to in section 72; or
+  - **(a)** is a landowner of an area of pre-1990 forest land at the date of issue of the pre-1990 forest land allocation plan; or
 
-  - **(b)** was the landowner of an area of pre-1990 forest land that was converted to land that is not forest land between 1 January 2008 and the date of issue of the allocation plan referred to in section 72 at the date of the land’s conversion.
+  - **(b)** was the landowner of an area of pre-1990 forest land at the date (if any), between 1 January 2008 and the date of issue of the pre-1990 forest land allocation plan, on which the area was converted to land that is not forest land.
 
 - **(2)** A person to whom this section applies may apply to the EPA for the area of pre-1990 forest land to be declared exempt land if—
 
@@ -12,7 +12,7 @@
 
   - **(b)** the area was owned on 1 September 2007 by a person or persons who, along with any associated persons, owned in total less than 50 hectares of pre-1990 forest land; and
 
-  - **(c)** no allocation of units to a landowner has been made in respect of the area under an allocation plan under section 72.
+  - **(c)** no allocation of units to a landowner has been made in respect of the area under the pre-1990 forest land allocation plan.
 
 - **(3)** An application under subsection (2) must—
 
@@ -64,7 +64,7 @@
 
   - **(d)** if land was owned by a sole professional trustee or owned by professional trustees only, the total pre-1990 forest land held in the trust on 1 September 2007 was less than 50 hectares.
 
-- **(7)** For the purposes of this section,—
+- **(7)** For the purposes of this section and section 183B,—
 
   **own**, in relation to pre-1990 forest land, means to be a landowner of the land
 
@@ -77,10 +77,10 @@
 ## History
 
 - Section 183: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 183(1)﻿(a): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 183(1)﻿(b): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 183(1)﻿(a): amended, on 23 June 2020, by section 158(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 183(1)﻿(b): replaced, on 23 June 2020, by section 158(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 183(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 183(2)﻿(c): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 183(2)﻿(c): amended, on 23 June 2020, by section 158(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 183(3): amended, on 1 July 2009, by section 5(1) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
 - Section 183(3)﻿(a): substituted, on 1 July 2009, by section 5(2) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
 - Section 183(3)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -94,4 +94,5 @@
 - Section 183(6)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 183(6)﻿(c): amended, on 1 January 2013, by section 77(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 183(6)﻿(d): inserted, on 1 January 2013, by section 77(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 183(7): amended, on 23 June 2020, by section 158(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 183(7) *professional trustee*: replaced, on 1 January 2013, by section 77(5) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

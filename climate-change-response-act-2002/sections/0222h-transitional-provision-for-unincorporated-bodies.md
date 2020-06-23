@@ -18,15 +18,11 @@
 
   - **(c)** the EPA must, after receiving the information specified in paragraph (b)﻿(ii), update any records relating to the joint participants, including (but not limited to) by removing the names of the joint participants from any register kept under this Act and substituting the name of the unincorporated body.
 
-- **(3)** Failure to provide the information specified in section 157(2)﻿(d)﻿(i) in response to a notice given under subsection (2)﻿(b) must be treated as an offence under section 131(1)﻿(a) and that section applies as if the reference to section 94 in that section were a reference to this section.
+- **(3)**
 
-- **(4)** If the joint participants fail to provide the information specified in a notice given under subsection (2)﻿(b) within the specified period, the EPA may, as applicable,—
+- **(4)**
 
-  - **(a)** choose a name for the unincorporated body and update any records relating to the joint participants as specified in subsection (2)﻿(c); and
-
-  - **(b)** nominate 1 of the members of the unincorporated body as the person to whom notices are to be given.
-
-- **(5)** If the EPA updates any records relating to joint participants in accordance with subsection (2)﻿(c) or (4), the EPA must notify the person authorised or nominated to receive notices on behalf of the unincorporated body accordingly.
+- **(5)**
 
 - **(6)** Despite subsection (2),—
 
@@ -41,6 +37,7 @@
 - Section 222H(2)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 222H(2)﻿(b)﻿(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 222H(2)﻿(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 222H(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 222H(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 222H(3): repealed, on 23 June 2020, by section 183 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 222H(4): repealed, on 23 June 2020, by section 183 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 222H(5): repealed, on 23 June 2020, by section 183 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 222H(6)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

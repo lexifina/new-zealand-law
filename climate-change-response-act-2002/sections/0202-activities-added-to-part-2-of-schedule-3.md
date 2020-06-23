@@ -10,7 +10,7 @@
 
   - **(b)** fishing within New Zealand’s exclusive economic zone, if the vessel used for fishing consumes fuel that is purchased outside New Zealand.
 
-- **(2)** The Minister may only recommend that an Order in Council be made under subsection (1) if—
+- **(2)** The Minister may only recommend the making of an Order in Council under subsection (1) if—
 
   - **(a)** no participant is, prior to making the recommendation, liable to surrender units in respect of the emissions from the fuel consumed while the activity that is to be the subject of the recommendation is carried out; and
 
@@ -22,7 +22,7 @@
 
       - **(B)** B is the cost increases that a person carrying out a comparable activity faces due to any obligations imposed by this Act on persons carrying out an activity listed in Part 2 of Schedule 3 to surrender units in respect of the emissions from the fuel consumed while the comparable activity is carried out; and
 
-    - **(ii)** not inconsistent with New Zealand's international obligations; and
+    - **(ii)** not inconsistent with international climate change obligations; and
 
   - **(c)** recommending the order will not result in costs to the Crown that exceed the benefits that the Crown expects to receive after the order is made.
 
@@ -35,4 +35,6 @@
 ## History
 
 - Section 202: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 202(2): amended, on 23 June 2020, by section 176(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 202(2)﻿(b)﻿(ii): amended, on 23 June 2020, by section 176(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 202(3): replaced, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

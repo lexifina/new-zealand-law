@@ -96,6 +96,22 @@
 
   - **(c)** signed by both the transferor and the transferee.
 
+- **(5A)** However, if the transmitted interest is part of a deceased participant’s estate,—
+
+  - **(a)** for the transfer to the executor or administrator,—
+
+    - **(i)** subsections (3)﻿(a), (4), and (5) do not apply (so that no notice or emissions return is required); but
+
+    - **(ii)** subsection (3)﻿(b) still applies and the EPA must act under subsection (6); and
+
+  - **(b)** for the transfer from the executor or administrator to a successor,—
+
+    - **(i)** the transferee (not the transferor) must submit the emissions return required by section 193; and
+
+    - **(ii)** for the purposes of that emissions return, the affected carbon accounting areas are those that relate to the transfer to the executor or administrator; and
+
+  - **(c)** in every case, the executor or administrator of more than 1 deceased participant’s estate is treated under this Act as if they were a separate participant for each of those estates.
+
 - **(6)** Following receipt of a notice complying with subsection (5) and the emissions return required under section 193, the EPA must take such of the following actions as are relevant:
 
   - **(a)** if the transferee is not already registered under section 57, enter the transferee's name on the register kept under section 57 as a participant in respect of an activity listed in Part 1 of Schedule 4 that is referred to in the fourth column of the table in subsection (1):
@@ -126,6 +142,7 @@
 
 - Section 192: substituted, on 8 December 2009, by section 66 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 192(3)﻿(a)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(5A): inserted, on 23 June 2020, by section 170 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 192(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 192(6)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 192(6)﻿(e): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

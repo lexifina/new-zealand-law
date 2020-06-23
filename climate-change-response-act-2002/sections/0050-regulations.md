@@ -26,11 +26,11 @@
 
   - **(i)** prescribing forms and notices for the purposes of this Part:
 
-  - **(j)** for the purposes of, and subject to, Part 2, giving effect to the terms of the Convention and the Protocol, including any decisions, rules, guidelines, principles, measures, methodologies, modalities, procedures, mechanisms, or other matters adopted, agreed on, made, or approved in accordance with the Convention or the Protocol:
+  - **(j)** for the purposes of, and subject to, Part 2, giving effect to international climate change obligations, including any decisions, rules, guidelines, principles, measures, methodologies, modalities, procedures, mechanisms, or other matters adopted, agreed on, made, or approved in accordance with international climate change obligations:
 
   - **(k)** providing for the matters that are contemplated by, or necessary for, giving full effect to this Part and for its due administration.
 
-- **(2)** If recommended by the Minister, the Governor-General may, by Order in Council, make regulations requiring persons to keep and provide information to the inventory agency for the purpose of estimating New Zealand's human-induced emissions by sources and removals by sinks of greenhouse gases on any or all of the following:
+- **(2)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations requiring persons to keep and provide information to the inventory agency for the purpose of estimating New Zealand's human-induced emissions by sources and removals by sinks of greenhouse gases on any or all of the following:
 
   - **(a)** emissions of greenhouse gases into the atmosphere from industrial or trade premises:
 
@@ -54,9 +54,9 @@
 
   - **(j)** amount of nitrogenous and lime fertilisers used:
 
-  - **(k)** native and planted trees, the amount of harvesting, the area of land in scrub, and the area of land in other land uses that are necessary to determine land use change under the Convention or the Protocol.
+  - **(k)** native and planted trees, the amount of harvesting, the area of land in scrub, and the area of land in other land uses that are necessary to determine land use change under international climate change obligations.
 
-- **(3)** If recommended by the Minister, the Governor-General may, by Order in Council, make regulations requiring persons to provide to the inventory agency information that the person holds on any matter specified in subsection (2) for any year from 1989 to the current reporting year.
+- **(3)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations requiring persons to provide to the inventory agency information that the person holds on any matter specified in subsection (2) for any year from 1989 to the current reporting year.
 
 - **(4)** Regulations made under subsection (2) may specify the manner and form in which records must be kept and provided, including specifying that those records must be declared as true, the form of that declaration, and who must sign that declaration.
 
@@ -68,19 +68,11 @@
 
   - **(a)** this Act; and
 
-  - **(b)** the Convention; and
+  - **(b)** international climate change obligations.
 
-  - **(c)** the Protocol.
+  - **(c)**
 
-- **(8)** The Governor-General may, by Order in Council, make regulations—
-
-  - **(a)** amending Schedule 1 by making any amendments to the text of the Convention set out in that schedule as are required to bring the text up to date:
-
-  - **(b)** revoking Schedule 1 and substituting a new schedule setting out in an up-to-date form the text of the Convention:
-
-  - **(c)** amending Schedule 2 by making any amendments to the text of the Protocol set out in that schedule as are required to bring the text up to date:
-
-  - **(d)** revoking Schedule 2 and substituting a new schedule setting out in an up-to-date form the text of the Protocol.
+- **(8)** The Governor-General may, by Order in Council, amend or replace Schedule 1, 2, or 2A so that the schedule sets out an up-to-date form of the relevant document (the Convention, the Protocol, or the Paris Agreement).
 
 ## History
 
@@ -93,10 +85,14 @@
 - Section 50(1)﻿(g): repealed, on 26 September 2008, by section 47(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(1)﻿(h): repealed, on 26 September 2008, by section 47(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(1)﻿(i): amended, on 26 September 2008, by section 47(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)﻿(j): amended, on 23 June 2020, by section 61(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 50(1)﻿(j): amended, on 23 June 2020, by section 61(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 50(1)﻿(k): amended, on 26 September 2008, by section 47(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(2): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(2): amended, on 23 June 2020, by section 61(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 50(2)﻿(fa): inserted, on 1 January 2013, by section 22(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 50(2)﻿(k): amended, on 1 January 2013, by section 22(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 50(3): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(2)﻿(k): amended, on 23 June 2020, by section 61(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 50(3): amended, on 23 June 2020, by section 61(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 50(5): substituted, on 26 September 2008, by section 47(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 50(8): added, on 8 December 2009, by section 21 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 50(7)﻿(b): replaced, on 23 June 2020, by section 61(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 50(7)﻿(c): repealed, on 23 June 2020, by section 61(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 50(8): replaced, on 23 June 2020, by section 61(7) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

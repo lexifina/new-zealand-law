@@ -134,9 +134,9 @@
 
   - **(d)** must, if an assessment in the emissions return shows a liability or a net liability to—
 
-    - **(i)** surrender units, surrender those units within 20 working days of submitting the emissions return; or
+    - **(i)** surrender units, surrender those units; or
 
-    - **(ii)** repay units, repay those units, by transferring the number of units required to be transferred, within 60 working days of submitting the emissions return, to a Crown holding account designated by the EPA, and the provisions of sections 134 and 135 apply, with any necessary modifications, as if—
+    - **(ii)** repay units, repay those units, by transferring the number of units required to be transferred to a Crown holding account designated by the EPA, and the provisions of sections 134 and 135 apply, with any necessary modifications, as if—
 
       - **(A)** the units the person is required to repay were units transferred to the person in error; and
 
@@ -149,16 +149,6 @@
   - **(b)** that land is affected by a natural event that permanently prevents re-establishing a forest on that land.
 
 - **(9)** In this section,—
-
-  **mandatory emissions return period** means any of the following periods:
-
-  - **(a)** the first commitment period:
-
-  - **(b)** any subsequent commitment period or, if there is no subsequent commitment period,—
-
-    - **(i)** the 5-year period commencing on 1 January 2013:
-
-    - **(ii)** each subsequent 5-year period after the period specified in subparagraph (i)
 
   **units surrendered**, in relation to an emissions return under subsection (3), include units that a person would have been required to surrender in respect of emissions covered by the return, but which were not actually surrendered because of an election under subsection (8)
 
@@ -184,5 +174,8 @@
 - Section 189(6)﻿(b)﻿(ii): amended, on 8 December 2009, by section 65(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(7)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 189(7A): inserted, on 8 December 2009, by section 65(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 189(8)﻿(d)﻿(i): amended, on 23 June 2020, by section 167(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 189(8)﻿(d)﻿(ii): amended, on 23 June 2020, by section 167(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 189(8)﻿(d)﻿(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 189(8A): amended, on 1 January 2013, by section 86(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 189(9) *mandatory emissions return period*: repealed, on 23 June 2020, by section 167(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

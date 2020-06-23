@@ -22,13 +22,15 @@
 
   - **(a)** must have regard to the report and to the results of consultation; and
 
-  - **(b)** may make, as he or she thinks fit, recommendations to the Governor-General to make regulations under section 50(2) or (3).
+  - **(b)** may recommend the making of regulations under section 50(2) or (3).
 
-- **(4)** The Minister may not recommend the making of regulations under section 50(2) and (3) unless he or she is satisfied, on reasonable grounds, that the regulations are necessary to assist New Zealand to meet its obligations under the Convention or the Protocol.
+- **(4)** The Minister may not recommend the making of regulations under section 50(2) and (3) unless he or she is satisfied, on reasonable grounds, that the regulations are necessary to assist New Zealand to meet its international climate change obligations.
 
 ## History
 
 - Section 52 heading: amended, on 26 September 2008, by section 49(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 52(1): amended, on 26 September 2008, by section 49(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 52(3): amended, on 26 September 2008, by section 49(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 52(3)﻿(b): amended, on 23 June 2020, by section 63(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 52(4): amended, on 23 June 2020, by section 63(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 52(4): amended, on 26 September 2008, by section 49(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -2,11 +2,7 @@
 
 - **(1)** The Minister must prepare and make publicly available a plan setting out the policies and strategies for meeting the next emissions budget, and may include policies and strategies for meeting emissions budgets that have been notified under section 5ZD in accordance with the dates set out in section 5X(3).
 
-- **(2)** The plan must be prepared and published—
-
-  - **(a)** after the relevant emissions budget has been notified under section 5ZD; but
-
-  - **(b)** before the commencement of the relevant emissions budget period.
+- **(2)** The plan must be prepared and made publicly available by the deadlines specified in section 5ZI.
 
 - **(3)** The plan must include—
 
@@ -21,3 +17,4 @@
 ## History
 
 - Section 5ZG: inserted, on 14 November 2019, by section 8 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZG(2): replaced, on 23 June 2020, by section 15 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

@@ -16,7 +16,7 @@
 
   - **(d)** the desirability of there being no overlap between activity definitions; and
 
-  - **(e)** the desirability of activity definitions reflecting activity definitions used in Australia; and
+  - **(e)**
 
   - **(f)** any other matters the Minister considers relevant.
 
@@ -72,9 +72,16 @@
 
 - **(3)** If an activity specified in a notice under section 161D was carried out by any person in each of the financial years 2006/07, 2007/08, and 2008/09, then the notice must specify those financial years as the financial years for which information must be provided in accordance with the notice.
 
+- **(4)** However, subsection (3) does not apply if the purpose of the notice under section 161D is to provide the Minister with the information necessary to determine whether any matter should be considered by a review under section 160.
+
+- **(5)** *See* section 3B for consultation requirements that apply to the giving of a notice specifying a description of an activity under section 161D(1)﻿(a).
+
 ## History
 
 - Section 161E: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161E(1)﻿(e): repealed, on 23 June 2020, by section 139(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161E(2)﻿(a): amended, on 1 January 2013, by section 65(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 161E(2)﻿(a)﻿(i)﻿(D): inserted, on 1 January 2013, by section 65(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 161E(2)﻿(a)﻿(i)﻿(E): inserted, on 1 January 2013, by section 65(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 161E(4): inserted, on 23 June 2020, by section 139(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161E(5): inserted, on 23 June 2020, by section 139(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

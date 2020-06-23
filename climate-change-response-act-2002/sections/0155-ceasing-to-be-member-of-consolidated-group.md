@@ -6,9 +6,9 @@
 
   - **(b)** the entity ceases to be a member of the group in respect of which it is eligible to be a member of the consolidated group; or
 
-  - **(c)** the entity ceases to be a participant, unless the entity is the nominated entity; or
+  - **(c)** the entity ceases to be a participant or an eligible person, unless the entity is the nominated entity; or
 
-  - **(d)** the entity ceases to be the nominated entity and is not a participant; or
+  - **(d)** the entity ceases to be the nominated entity and is not a participant or an eligible person; or
 
   - **(e)** the entity is a member of a consolidated group that has ceased to have a nominated entity.
 
@@ -22,7 +22,11 @@
 
   - **(b)** if subsection (1)﻿(b) applies, with effect from the date on which the entity ceased to be a member of the group in respect of which it is eligible to be a member of the consolidated group; and
 
-  - **(c)** if subsection (1)﻿(c) applies, with effect from the date the participant’s name is removed from the register of participants under section 58 or 59; and
+  - **(c)** if subsection (1)﻿(c) applies, with effect from the date that,—
+
+    - **(i)** in the case of a participant, their name is removed from the register of participants under section 58 or 59; or
+
+    - **(ii)** in the case of an eligible person, they ceased to be an eligible person; and
 
   - **(d)** if subsection (1)﻿(d) applies, with effect from the date of receipt by the EPA of the notice under section 152(3) notifying that the entity has ceased to be the nominated entity for the consolidated group; and
 
@@ -50,7 +54,7 @@
 
 - **(6)** Subsection (7) applies to an entity that—
 
-  - **(a)** ceases to be a member of a consolidated group but remains a participant; and
+  - **(a)** ceases to be a member of a consolidated group but remains a participant or an eligible person; and
 
   - **(b)** does not have its own holding account.
 
@@ -64,8 +68,11 @@
 
 - Section 155: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 155(1)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 155(1)﻿(c): amended, on 23 June 2020, by section 128(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 155(1)﻿(d): amended, on 23 June 2020, by section 128(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 155(2)﻿(a): substituted, on 8 December 2009, by section 53(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 155(2)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 155(2)﻿(c): replaced, on 23 June 2020, by section 128(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 155(2)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 155(2)﻿(d): amended, on 8 December 2009, by section 53(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 155(3)﻿(b): amended, on 1 January 2013, by section 59 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
@@ -75,5 +82,6 @@
 - Section 155(5)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 155(5)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 155(6): added, on 8 December 2009, by section 53(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 155(6)﻿(a): amended, on 23 June 2020, by section 128(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 155(7): added, on 8 December 2009, by section 53(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 155(7)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

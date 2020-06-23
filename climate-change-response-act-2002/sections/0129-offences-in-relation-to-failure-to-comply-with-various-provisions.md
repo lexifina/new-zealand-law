@@ -8,7 +8,7 @@
 
     - **(i)** fails to notify the EPA under section 56 that the person is carrying out an activity listed in Schedule 3; or
 
-    - **(ii)** fails to submit an emissions return when required to do so under section 65, 118, 189, 191, or 193; or
+    - **(ii)** fails to submit an emissions return when required to do so; or
 
     - **(iia)** fails to comply with the requirements relating to the calculation of, application for, or notification of an annual allocation adjustment or closing allocation adjustment under section 83 or 84, including where required to comply with section 84(1)﻿(a) to (c) by the EPA under section 84(2)﻿(c); or
 
@@ -16,9 +16,9 @@
 
       - **(A)** under section 67 or 86D; or
 
-      - **(B)** by a fishing allocation plan; or
+      - **(B)**
 
-      - **(C)** by a pre-1990 forest land allocation plan; or
+      - **(C)** by the pre-1990 forest land allocation plan; or
 
     - **(iv)** fails to notify the EPA of a matter that is required to be notified under section 112; or
 
@@ -37,9 +37,12 @@
 - Section 129: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 129 heading: replaced, on 1 January 2013, by section 50 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 129(1)﻿(b)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 129(1)﻿(b)﻿(ii): amended, on 23 June 2020, by section 116(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 129(1)﻿(b)﻿(iia): inserted, on 8 December 2009, by section 42(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 129(1)﻿(b)﻿(iia): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 129(1)﻿(b)﻿(iii): substituted, on 8 December 2009, by section 42(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 129(1)﻿(b)﻿(iii)﻿(B): repealed, on 23 June 2020, by section 116(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 129(1)﻿(b)﻿(iii)﻿(C): amended, on 23 June 2020, by section 116(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 129(1)﻿(b)﻿(iv): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 129(1)﻿(b)﻿(v): substituted, on 8 December 2009, by section 42(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 129(1)﻿(b)﻿(v): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

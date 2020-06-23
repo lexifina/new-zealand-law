@@ -2,7 +2,7 @@
 
 In order to recognise and respect the Crown’s responsibility to give effect to the principles of the Treaty of Waitangi,—
 
-- **(a)** with respect to section 2B (which relates to Orders in Council in relation to Part 5 of Schedule 3), before recommending the making of an Order in Council under section 2A(8) or (9), the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the order:
+- **(a)**
 
 - **(ab)** with respect to section 5G (which relates to nominations for the Climate Change Commission), particular attention is required to seeking nominations from iwi and Māori representative organisations:
 
@@ -12,9 +12,51 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 - **(ae)** with respect to section 5ZS (which requires the Minister to prepare a national adaptation plan), the Minister must, in preparing a plan, take into account the economic, social, health, environmental, ecological, and cultural effects of climate change on iwi and Māori:
 
-- **(b)** with respect to section 75 (which relates to consultation on a pre-1990 forest land allocation plan), before making a recommendation under section 72, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the pre-1990 forest land allocation plan:
+- **(b)** with respect to the following provisions (which relate to powers to make regulations or Orders in Council or to give notice in the *Gazette*), before recommending the making of regulations or an order, or giving notice in the *Gazette*, under those provisions, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulations, order, or notice:
 
-- **(c)** with respect to section 76 (which relates to consultation on a fishing allocation plan), before making a recommendation under section 74, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the fishing allocation plan:
+  - **(i)** section 2A(5B) or (5D) (Part 5 of Schedule 3):
+
+  - **(ii)** section 30G(1)﻿(b)﻿(i), (c), (j), or (k) (dealings with units under Part 2):
+
+  - **(iii)** section 30GA (auctions to sell New Zealand units):
+
+  - **(iv)** section 30GB (limits and price controls for units):
+
+  - **(v)** section 30GD (auction monitor):
+
+  - **(vi)** section 30M (infringement offences):
+
+  - **(vii)** section 60 (exemptions in respect of activities listed in Schedule 3):
+
+  - **(viii)** section 60A (exemptions for participants in activity listed in Part 1 of Schedule 4):
+
+  - **(ix)** section 84A or 84B (phase-out rates for eligible industrial activities):
+
+  - **(x)** section 161D(1)﻿(a) (notice specifying description of activity in relation to industrial allocations), unless the only purpose of the notice is to require persons to provide electricity-related contracts or any information related to those contracts:
+
+  - **(xi)** section 161G (eligible agricultural activities):
+
+  - **(xii)** section 162 (adding further activity to Part 2 of Schedule 4):
+
+  - **(xiii)** section 163 (methodologies and verifiers):
+
+  - **(xiv)** section 164 (unique emissions factors):
+
+  - **(xv)** section 168(1)﻿(nb) (New Zealand’s best practice forest management):
+
+  - **(xvi)** section 186F (pre-1990 offsetting forest land):
+
+  - **(xvii)** section 194C (input returns):
+
+  - **(xviii)** section 196F (forestry classifications):
+
+  - **(xix)** section 244 (exemptions from payment of synthetic greenhouse gas levy):
+
+  - **(xx)** section 246(1)﻿(a) to (e) (synthetic greenhouse gas levy):
+
+  - **(xxi)** section 258 (verifiers):
+
+- **(c)**
 
 - **(d)** with respect to section 161 (which relates to the appointment and conduct of a review panel),—
 
@@ -22,26 +64,34 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
   - **(ii)** the review panel must consult with the representatives of iwi and Māori that appear to the panel likely to have an interest in the review; and
 
-  - **(iii)** the terms of reference for the review panel must incorporate reference to the principles of the Treaty of Waitangi:
+  - **(iii)** the terms of reference for the review panel must incorporate reference to the principles of the Treaty of Waitangi.
 
-- **(e)** with respect to section 161G (which relates to regulation-making powers in relation to eligible agricultural activities), before recommending the making of a regulation under section 161G(1), the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation:
+- **(e)**
 
-- **(f)** with respect to section 162 (which relates to regulations adding further activity to Part 2 of Schedule 4), before recommending the making of a regulation under section 162(1), the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation:
+- **(f)**
 
-- **(g)** with respect to section 163 (which relates to regulations relating to methodologies and verifiers), before recommending the making of a regulation under section 163(1), the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation:
+- **(g)**
 
-- **(h)** with respect to section 164 (which relates to regulations relating to unique emissions factors), before recommending the making of a regulation under section 164, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation:
+- **(h)**
 
-- **(i)** with respect to section 224 (which relates to the gazetting of targets), before the Minister may set, amend, or revoke a target, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the target:
+- **(i)**
 
-- **(j)** with respect to section 225 (which relates to regulations relating to targets), before recommending the making of a regulation under section 225(1), the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation.
+- **(j)**
 
 ## History
 
 - Section 3A: inserted, on 8 December 2009, by section 7 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 3A(a): repealed, on 23 June 2020, by section 7(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(ab): inserted, on 14 November 2019, by section 5 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(ac): inserted, on 14 November 2019, by section 5 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(ad): inserted, on 14 November 2019, by section 5 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(ae): inserted, on 14 November 2019, by section 5 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 3A(b): replaced, on 23 June 2020, by section 7(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(c): repealed, on 23 June 2020, by section 7(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(d)﻿(i): amended, on 1 January 2013, by section 6 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 3A(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 3A(e): repealed, on 23 June 2020, by section 7(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(f): repealed, on 23 June 2020, by section 7(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(g): repealed, on 23 June 2020, by section 7(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(h): repealed, on 23 June 2020, by section 7(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(i): repealed, on 23 June 2020, by section 7(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(j): repealed, on 23 June 2020, by section 7(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

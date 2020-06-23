@@ -4,7 +4,7 @@
 
   - **(a)** prescribing the data or other information that must be collected under section 62(a) in respect of an activity, and, if relevant, the mechanism or method by which the data or information must be collected; and
 
-  - **(ab)** authorising, in respect of an activity listed in Part 1 or 1A of Schedule 3 or Part 1 of Schedule 4, the EPA to specify the location where, and the device by which, the data or other information prescribed in accordance with paragraph (a) must be collected; and
+  - **(ab)** authorising, in respect of a forestry activity, the EPA to specify the location where, and the device by which, the data or other information prescribed in accordance with paragraph (a) must be collected; and
 
   - **(b)** prescribing a methodology or methodologies for calculating emissions or removals from an activity for the purposes of section 62(b); and
 
@@ -58,7 +58,7 @@
 
   - **(c)** must not cover any emissions in respect of which another person is required to surrender units or any removals of greenhouse gases in respect of which another person is entitled to a transfer of New Zealand units under this Act.
 
-- **(5)** In making a recommendation in relation to a regulation under subsection (1)﻿(a) or (b), the Minister must have regard to New Zealand’s international obligations (if any) in respect of the collection of data and information relating to, and the measurement of, emissions and removals from the activity.
+- **(5)** In recommending the making of regulations under subsection (1)﻿(a) or (b), the Minister must have regard to international climate change obligations (if any) in respect of the collection of data and information relating to, and the measurement of, emissions and removals from the activity.
 
 - **(6)** Any guidelines or standards issued by the chief executive under regulations made under subsection (1)﻿(d) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
@@ -68,12 +68,14 @@
 
 - Section 163: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 163(1)﻿(ab): inserted, on 8 December 2009, by section 57 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 163(1)﻿(ab): amended, on 1 January 2013, by section 66(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 163(1)﻿(ab): amended, on 23 June 2020, by section 143(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 163(1)﻿(ab): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(1)﻿(c): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(1)﻿(d): replaced, on 1 January 2013, by section 66(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 163(1)﻿(e)﻿(v): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(1)﻿(e)﻿(vii): amended, on 5 December 2011, by section 18(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(4)﻿(b): amended, on 5 December 2011, by section 18(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 163(5): amended, on 23 June 2020, by section 143(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 163(5): amended, on 23 June 2020, by section 143(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 163(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 163(7): inserted, on 1 January 2013, by section 66(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

@@ -30,14 +30,9 @@
 
 - **(5)** While an order made under this section is in force, any person or class of persons in respect of whom the order is made is not required to comply with the obligation to pay the levy.
 
-- **(6)** Before recommending the making or revocation of an order under this section, the Minister must—
-
-  - **(a)** consult with persons that the Minister considers are likely to be substantially affected by the making of the order; and
-
-  - **(b)** give those persons the opportunity to make submissions; and
-
-  - **(c)** consider those submissions.
+- **(6)** *See* sections 3A and 3B for consultation requirements that apply to the making or revocation of an order under this section.
 
 ## History
 
 - Section 244: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 244(6): replaced, on 23 June 2020, by section 188 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

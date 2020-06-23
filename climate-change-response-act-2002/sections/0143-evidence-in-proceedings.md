@@ -1,6 +1,6 @@
 # Section 143: Evidence in proceedings
 
-- **(1)** In any proceedings for an offence against this Part or Part 5, a certificate or document (including an electronic copy) of any of the following kinds is admissible in evidence and, in the absence of proof to the contrary, is sufficient evidence of the matter stated in the certificate or the document, as the case may require:
+- **(1)** In any proceedings for an offence against the ETS participant provisions, a certificate or document (including an electronic copy) of any of the following kinds is admissible in evidence and, in the absence of proof to the contrary, is sufficient evidence of the matter stated in the certificate or the document, as the case may require:
 
   - **(a)** a certificate purporting to be signed by a delegate of the EPA, to the effect that, at any specified date or period,—
 
@@ -8,7 +8,7 @@
 
     - **(ii)** a person was, or was not, registered as a participant in relation to an activity listed in Schedule 4:
 
-  - **(b)** a certificate purporting to be signed by any person authorised to delegate to any person, or to persons of any kind or description, the exercise of any power or the performance of any function under this Part or Part 5, stating that the person has delegated—
+  - **(b)** a certificate purporting to be signed by any person authorised to delegate to any person, or to persons of any kind or description, the exercise of any power or the performance of any function under the ETS participant provisions, stating that the person has delegated—
 
     - **(i)** the exercise of the power or the performance of the function specified in the certificate to the person specified in the certificate; or
 
@@ -23,4 +23,6 @@
 ## History
 
 - Section 143: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 143(1): amended, on 23 June 2020, by section 119 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 143(1)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 143(1)﻿(b): amended, on 23 June 2020, by section 119 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

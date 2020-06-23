@@ -1,6 +1,6 @@
 # Section 160: Review of operation of emissions trading scheme
 
-- **(1)** The Minister may, at any time, initiate a review of the operation and effectiveness of the emissions trading scheme established by this Act.
+- **(1)** The Minister may, at any time, initiate a review of the operation and effectiveness of the emissions trading scheme.
 
 - **(2)** A review may be undertaken by any method the Minister considers appropriate.
 
@@ -14,7 +14,7 @@
 
   - **(a)** specify the written terms of reference for the review; and
 
-  - **(b)** publish the report of the panel; and
+  - **(b)** make the report of the panel publicly available; and
 
   - **(c)** present a copy of the report to the House of Representatives.
 
@@ -31,3 +31,5 @@
 ## History
 
 - Section 160: replaced, on 1 January 2013, by section 61 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 160(1): amended, on 23 June 2020, by section 133(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 160(4)﻿(b): replaced, on 23 June 2020, by section 133(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

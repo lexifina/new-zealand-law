@@ -1,6 +1,6 @@
 # Section 167: Regulations relating to fees and charges
 
-- **(1)** The Governor-General may, by Order in Council, make regulations prescribing the amount of any fees payable under this Part or Part 5 and the procedures for payment.
+- **(1)** The Governor-General may, by Order in Council, make regulations prescribing the amount of any fees payable under the ETS participant provisions and the procedures for payment.
 
 - **(2)** The Governor-General may, by Order in Council, make regulations prescribing the fees or charges payable by a person—
 
@@ -10,15 +10,17 @@
 
     - **(ii)** considering whether to make the ruling, making the ruling, or declining to make the ruling; or
 
-  - **(b)** who is a participant, or who has applied to be a participant, in respect of an activity listed in Part 1 or 2 of Schedule 4, to enable the recovery of all or part of the direct and indirect costs of the EPA in—
+  - **(b)** who is a participant, or who has applied to be a participant, in respect of a removal activity, to enable the recovery of all or part of the direct and indirect costs of the EPA in doing 1 or more of the following in relation to the activity:
 
-    - **(i)** publicising and informing people about the operation of this Part and Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+    - **(i)** publicising and informing people about the operation of the ETS participant provisions:
 
-    - **(ii)** administering the operation of this Part and Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+    - **(ii)** administering the operation of the ETS participant provisions:
 
-    - **(iii)** enforcing and monitoring compliance with this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+    - **(iii)** enforcing and monitoring compliance with the ETS participant provisions:
 
-    - **(iv)** doing anything else authorised or required under this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4.
+    - **(iv)** doing anything else authorised or required under the ETS participant provisions; or
+
+  - **(c)** who submits an input return under section 194A, to enable the recovery of all or part of the direct and indirect costs of the EPA in doing calculations and giving notice under section 194B.
 
 - **(3)** Examples of the costs that may be recovered under subsection (2) include (but are not limited to)—
 
@@ -28,7 +30,9 @@
 
     - **(i)** the making of emissions rulings; or
 
-    - **(ii)** the administration of this Part or Part 5 in relation to an activity listed in Part 1 or 2 of Schedule 4:
+    - **(ii)** the administration of the ETS participant provisions in relation to a removal activity; or
+
+    - **(iii)** input returns:
 
   - **(c)** the costs of services provided by third parties.
 
@@ -59,10 +63,14 @@
 ## History
 
 - Section 167: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 167(1): amended, on 23 June 2020, by section 145(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 167(2): substituted, on 8 December 2009, by section 58(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 167(2)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 167(2)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 167(2)﻿(b): replaced, on 23 June 2020, by section 145(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 167(2)﻿(c): inserted, on 23 June 2020, by section 145(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 167(3)﻿(b): substituted, on 8 December 2009, by section 58(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 167(3)﻿(b)﻿(ii): replaced, on 23 June 2020, by section 145(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 167(3)﻿(b)﻿(iii): inserted, on 23 June 2020, by section 145(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 167(4)﻿(h): amended, on 8 December 2009, by section 58(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 167(4)﻿(i): added, on 8 December 2009, by section 58(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 167(4)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

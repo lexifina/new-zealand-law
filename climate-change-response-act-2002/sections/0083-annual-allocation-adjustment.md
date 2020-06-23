@@ -18,21 +18,33 @@
 
     - **(a)** for a moderately emissions-intensive eligible industrial activity,—
 
-      - **(i)** 0.6 in 2010, 2011, and 2012; and
+      - **(i)** 0.6 in each year until and including 2020; and
 
-      - **(ii)** in each year after 2012, the level of assistance from the previous year less 0.01 (the phase-out rate for a moderately emissions-intensive eligible industrial activity):
+      - **(ii)** in each year after 2020, the level of assistance from the previous year less the applicable phase-out rate:
 
     - **(b)** for a highly emissions-intensive eligible industrial activity,—
 
-      - **(i)** 0.9 in 2010, 2011, and 2012; and
+      - **(i)** 0.9 in each year until and including 2020; and
 
-      - **(ii)** in each year after 2012, the level of assistance from the previous year less 0.01 (the phase-out rate for a highly emissions-intensive eligible industrial activity)
+      - **(ii)** in each year after 2020, the level of assistance from the previous year less the applicable phase-out rate
 
   - **(∑)** is the symbol for summation (of each PDCT × AB calculation)
 
   - **(PDCT)** is the amount of each prescribed product from the eligible industrial activity produced by the person in the year, as determined, if relevant, in accordance with regulations made under this Act
 
   - **(AB)** is the prescribed allocative baseline for the applicable product that is required to be used by the eligible person by regulations made under this Act.
+
+- **(2A)** In subsection (2), the **applicable phase-out rate** is,—
+
+  - **(a)** if regulations have not been made under section 84A or 84B that relate to the eligible industrial activity,–
+
+    - **(i)** 0.01 for each year after 2020 until and including 2030; and
+
+    - **(ii)** 0.02 for each year after 2030 until and including 2040; and
+
+    - **(iii)** 0.03 for each year after 2040; and
+
+  - **(b)** if regulations have been made under section 84A or 84B that set a different phase-out rate for the eligible industrial activity for the year, the phase-out rate set under those regulations.
 
 - **(3)** The formula for the calculation of a person’s annual allocation adjustment is as follows:
 
@@ -72,22 +84,15 @@
 
     - **(ii)** by 31 May in the year following the year to which the annual allocation adjustment relates, repay the number of units in the annual allocation adjustment by transferring the units to a Crown holding account designated by the EPA.
 
-- **(7)** If a person is required to repay units under this section, then—
-
-  - **(a)** the units repaid must be of a type that may be transferred to a surrender account at the time the units are repaid; and
-
-  - **(b)** sections 134 and 135 apply, with any necessary modifications, as if—
-
-    - **(i)** the units the person is required to repay were units transferred to the person in error; and
-
-    - **(ii)** the requirement to repay the units arose under section 125.
+- **(7)** If a person is required to repay units under this section, then the units repaid must be of a type that may be transferred to a surrender account at the time the units are repaid.
 
 ## History
 
 - Section 83: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 83(2) formula item LA paragraph (a)﻿(ii): replaced, on 1 January 2013, by section 32(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 83(2) formula item LA paragraph (b)﻿(ii): replaced, on 1 January 2013, by section 32(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 83(2) formula item LA: replaced, on 23 June 2020, by section 84(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 83(2A): inserted, on 23 June 2020, by section 84(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 83(3) formula item PA: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 83(6)﻿(a)﻿(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 83(6)﻿(b)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 83(6)﻿(b)﻿(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 83(7): replaced, on 23 June 2020, by section 84(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

@@ -32,8 +32,12 @@
 
   - **(c)** generally or at any specified time of each year.
 
-- **(3)** Before making a recommendation for the making of regulations under subsection (1)﻿(a), the Minister must have regard to New Zealand’s international obligations in respect of the collection of data and information relating to specified synthetic greenhouse gases.
+- **(3)** Before recommending the making of regulations under subsection (1)﻿(a), the Minister must have regard to international climate change obligations in respect of the collection of data and information relating to specified synthetic greenhouse gases.
+
+- **(4)** *See* sections 3A and 3B for consultation requirements that apply to the making of regulations under this section.
 
 ## History
 
 - Section 258: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 258(3): replaced, on 23 June 2020, by section 195 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 258(4): inserted, on 23 June 2020, by section 195 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

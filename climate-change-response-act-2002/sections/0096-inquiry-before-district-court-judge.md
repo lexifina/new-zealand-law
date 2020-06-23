@@ -1,6 +1,6 @@
 # Section 96: Inquiry before District Court Judge
 
-- **(1)** For the purpose of obtaining information for a purpose specified in section 94(1), or any other information required for the purposes of the administration or enforcement of this Part or Part 5, the EPA or the chief executive, if the EPA or the chief executive, as appropriate, considers it necessary, may apply in writing to a District Court Judge to hold an inquiry under this section.
+- **(1)** For the purpose of obtaining information for a purpose specified in section 94(1), or any other information required for the purposes of the administration or enforcement of the ETS participant provisions, the EPA or the chief executive, if the EPA or the chief executive, as appropriate, considers it necessary, may apply in writing to a District Court Judge to hold an inquiry under this section.
 
 - **(2)** For the purposes of an inquiry under this section,—
 
@@ -29,6 +29,7 @@
 ## History
 
 - Section 96: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 96(1): amended, on 23 June 2020, by section 103 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 96(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 96(2)﻿(a)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 96(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -10,9 +10,9 @@
 
     - **(i)** this Act; and
 
-    - **(ii)** New Zealand's international obligations under the Protocol and the Convention and any other relevant international agreement; and
+    - **(ii)** international climate change obligations and any other relevant international agreement; and
 
-    - **(iii)** the operation of the emissions trading scheme established under this Act, including its environmental, social, and economic effects; and
+    - **(iii)** the operation of the emissions trading scheme, including its environmental, social, and economic effects; and
 
   - **(d)** appoint 1 member as the chairperson of the panel.
 
@@ -39,5 +39,7 @@
 - Section 161: substituted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 161(1): amended, on 1 January 2013, by section 62(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 161(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 161(1)﻿(c)﻿(ii): replaced, on 23 June 2020, by section 134(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161(1)﻿(c)﻿(iii): amended, on 23 June 2020, by section 134(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161(3): replaced, on 1 January 2013, by section 62(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 161(4)﻿(b): amended, on 1 January 2013, by section 62(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

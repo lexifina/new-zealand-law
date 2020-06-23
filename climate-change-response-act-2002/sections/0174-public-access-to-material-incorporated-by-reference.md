@@ -10,7 +10,11 @@
 
   - **(d)** must give notice in the *Gazette* stating—
 
-    - **(i)** that the material is incorporated in the regulations and the date on which the regulations were made; and
+    - **(i)** that the material is incorporated in the regulations and—
+
+      - **(A)** the date on which the regulations were made; or
+
+      - **(B)** if the material has immediate legal effect under section 170(4), the date on which it had legal effect; and
 
     - **(ii)** that the material is available for inspection during working hours, free of charge; and
 
@@ -24,7 +28,7 @@
 
 - **(2)** The material is—
 
-  - **(a)** material incorporated by reference in regulations made under section 163, 164, 165, 167, or 168:
+  - **(a)** material incorporated by reference in regulations made under a relevant empowering section:
 
   - **(b)** any amendment to, or replacement of, that material that is incorporated in the regulations or the material specified in paragraph (a) with the amendments or replacement material incorporated:
 
@@ -35,3 +39,5 @@
 ## History
 
 - Section 174: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 174(1)﻿(d)﻿(i): replaced, on 23 June 2020, by section 151(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 174(2)﻿(a): amended, on 23 June 2020, by section 151(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

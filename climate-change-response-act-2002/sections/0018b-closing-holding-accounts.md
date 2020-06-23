@@ -12,7 +12,7 @@
 
     - **(ii)** if—
 
-      - **(A)** the closure is required to comply with New Zealand's obligations under the Protocol; or
+      - **(A)**
 
       - **(B)** the account holder has failed to comply with this Part or any regulations made regarding the matters specified in section 30G; or
 
@@ -44,6 +44,7 @@
 - Section 18B(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 18B(2)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 18B(2)﻿(b)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 18B(2)﻿(b)﻿(ii)﻿(A): repealed, on 23 June 2020, by section 30 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 18B(2)﻿(b)﻿(ii)﻿(B): amended, on 26 September 2008, by section 18(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 18B(2)﻿(b)﻿(ii)﻿(B): amended, on 26 September 2008, by section 18(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 18B(2)﻿(b)﻿(ii)﻿(C): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

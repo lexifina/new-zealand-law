@@ -28,10 +28,15 @@
 
   - **(i)** providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Before making a recommendation for the making of regulations under subsection (1)﻿(a), the Minister must have regard to New Zealand’s international obligations relating to synthetic greenhouse gases.
+- **(2)** Before recommending the making of regulations under subsection (1)﻿(a), the Minister must have regard to international climate change obligations relating to synthetic greenhouse gases.
 
-- **(3)** Regulations made under subsection (1)﻿(a) to (e) come into force on a date specified in the regulations that may not be earlier than 3 months after the date of their notification in the *Gazette*.
+- **(3)** *See* sections 3A and 3B for consultation requirements that apply to the making of regulations under subsection (1)﻿(a) to (e).
+
+- **(4)** Regulations made under subsection (1)﻿(a) to (e) come into force 3 months after the date of their notification in the *Gazette*, or on any later date specified in the regulations.
 
 ## History
 
 - Section 246: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 246(2): replaced, on 23 June 2020, by section 190 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 246(3): replaced, on 23 June 2020, by section 190 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 246(4): inserted, on 23 June 2020, by section 190 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

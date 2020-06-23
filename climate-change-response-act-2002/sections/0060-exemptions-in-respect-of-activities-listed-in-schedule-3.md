@@ -12,17 +12,19 @@
 
 - **(1A)** An Order in Council made under subsection (1) may specify any terms and conditions (including, but not limited to, terms and conditions imposing geographical or operational restrictions) that the Governor-General thinks fit.
 
+- **(1B)** To avoid doubt, an order made under subsection (1) may exempt a person from being a participant in respect of an activity or emissions that occurred before or after the commencement of the order.
+
 - **(2)** Before recommending the making of an order under subsection (1), the Minister must be satisfied that—
 
-  - **(a)** the order will not materially undermine the environmental integrity of the greenhouse gas emissions trading scheme established under this Act; and
+  - **(a)** the order will not materially undermine the environmental integrity of the emissions trading scheme; and
 
   - **(b)** the costs of making the order do not exceed the benefits of making the order.
 
 - **(3)** In determining whether to recommend the making of an order under subsection (1), the Minister must have regard to the following matters:
 
-  - **(a)** the need to maintain the environmental integrity of the greenhouse gas emissions trading scheme established under this Act; and
+  - **(a)** the need to maintain the environmental integrity of the emissions trading scheme; and
 
-  - **(b)** the desirability of minimising any compliance and administrative costs associated with the greenhouse gas emissions trading scheme established under this Act; and
+  - **(b)** the desirability of minimising any compliance and administrative costs associated with the emissions trading scheme; and
 
   - **(c)** the relative costs of giving the exemption or not giving it, and who bears the costs; and
 
@@ -30,17 +32,11 @@
 
   - **(e)** any other matters the Minister considers relevant.
 
-- **(4)** While an order made under this section is in force, any person or class of persons in respect of whom the order is made is not required to comply with the obligations imposed on participants under this Part and Part 5 in respect of the matters covered by the order.
+- **(4)** While an order made under this section is in force, any person or class of persons in respect of whom the order is made is not required to comply with the obligations imposed on participants under the ETS participant provisions in respect of the matters covered by the order.
 
-- **(5)** Before recommending the making or revocation of an order under this section, the Minister must—
+- **(5)** See sections 3A and 3B for consultation requirements that apply to the making or revocation of an order under this section.
 
-  - **(a)** consult with persons that the Minister considers are likely to be substantially affected by the making of the order; and
-
-  - **(b)** give those persons the opportunity to make submissions; and
-
-  - **(c)** consider those submissions.
-
-- **(6)** Despite anything in subsection (2) or (3), the Minister may make a recommendation for the making of an order under subsection (1) in respect of a person with whom the Crown has signed a negotiated greenhouse agreement if—
+- **(6)** Despite anything in subsection (2) or (3), the Minister may recommend the making of an order under subsection (1) in respect of a person with whom the Crown has signed a negotiated greenhouse agreement if—
 
   - **(a)** the negotiated greenhouse agreement was signed before 31 December 2005; and
 
@@ -48,9 +44,9 @@
 
   - **(c)** the order is in force for a period not exceeding the term of the negotiated greenhouse agreement, including any extension of the term made in accordance with the agreement.
 
-- **(7)** The Minister is not required to comply with subsection (5) before recommending the making of an order under subsection (1) in respect of a person with whom the Crown has signed a negotiated greenhouse agreement.
+- **(7)**
 
-- **(8)** A failure to comply with subsection (5) does not affect the validity of any order made.
+- **(8)**
 
 ## History
 
@@ -59,4 +55,13 @@
 - Section 60(1)﻿(b): amended, on 8 December 2009, by section 27(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 60(1)﻿(c): amended, on 8 December 2009, by section 27(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 60(1A): inserted, on 8 December 2009, by section 27(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 60(1B): inserted, on 23 June 2020, by section 72(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 60(2)﻿(a): amended, on 23 June 2020, by section 72(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 60(2)﻿(b): amended, on 8 December 2009, by section 27(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 60(3)﻿(a): amended, on 23 June 2020, by section 72(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 60(3)﻿(b): amended, on 23 June 2020, by section 72(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 60(4): amended, on 23 June 2020, by section 72(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 60(5): replaced, on 23 June 2020, by section 72(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 60(6): amended, on 23 June 2020, by section 72(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 60(7): repealed, on 23 June 2020, by section 72(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 60(8): repealed, on 23 June 2020, by section 72(6) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

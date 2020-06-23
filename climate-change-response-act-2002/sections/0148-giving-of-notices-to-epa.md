@@ -2,28 +2,20 @@
 
 - **(1)** This section applies if this Act requires a person to give a notice to the EPA.
 
-- **(2)** If this section applies, the person must—
+- **(2)** If this section applies, the notice must be given in writing in 1 of the following ways to the EPA’s office:
 
-  - **(a)** give the notice in writing; and
+  - **(a)** by personal delivery during working hours:
 
-  - **(b)** may—
+  - **(b)** by an electronic means of communication in accordance with Part 4 of the Contract and Commercial Law Act 2017:
 
-    - **(i)** give the notice to the EPA at the office of the EPA:
+  - **(c)** by post to the post office box number for the office.
 
-    - **(ii)** give the notice by—
-
-      - **(A)** personal delivery, if the personal delivery is made during working hours:
-
-      - **(B)** an electronic means of communication, if the person complies with Part 4 of the Contract and Commercial Law Act 2017:
-
-      - **(C)** post to the post office box number for the office.
-
-- **(3)** A notice given by post under subsection (2)﻿(b)﻿(ii)﻿(C) is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+- **(3)** A notice given by post under subsection (2)﻿(c) is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
 
 ## History
 
 - Section 148: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 148 heading: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 148(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 148(2)﻿(b)﻿(i): substituted, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 148(2)﻿(b)﻿(ii)﻿(B): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 148(2): replaced, on 23 June 2020, by section 121(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 148(3): amended, on 23 June 2020, by section 121(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

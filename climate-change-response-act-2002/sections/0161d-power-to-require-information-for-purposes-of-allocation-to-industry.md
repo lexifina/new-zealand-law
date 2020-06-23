@@ -46,7 +46,7 @@
 
 - **(3)** The purpose for which a notice may be issued under subsection (1) is to provide the Minister with the information necessary to determine any 1 or more of the following matters:
 
-  - **(a)** whether an activity meets the criteria listed in section 161A(3)﻿(a) and, if so, determine—
+  - **(a)** whether an activity meets the criteria listed in section 161A(3) and, if so, determine—
 
     - **(i)** whether the activity is highly emissions-intensive or moderately emissions-intensive; and
 
@@ -77,4 +77,5 @@
 ## History
 
 - Section 161D: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161D(3)﻿(a): amended, on 23 June 2020, by section 138 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161D(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

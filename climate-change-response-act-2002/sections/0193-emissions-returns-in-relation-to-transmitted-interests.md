@@ -10,7 +10,7 @@
 
     - **(i)** commencing on the latest of—
 
-      - **(A)** the first day of the mandatory emissions return period (as specified in section 189(9)) in which the interest was transmitted; or
+      - **(A)** the first day of the mandatory emissions return period in which the interest was transmitted; or
 
       - **(B)** the date on which the land in the affected carbon accounting area became post-1989 forest land; or
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 193: substituted, on 8 December 2009, by section 66 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 193(2)﻿(b)﻿(i)﻿(A): amended, on 23 June 2020, by section 171 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

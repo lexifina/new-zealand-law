@@ -32,9 +32,11 @@ Producing a product that contains a substance—
 
   - **(i)** a person is required to surrender units under this Act in respect of the emissions that would result if the substance was not embedded; and
 
-  - **(ii)** the result of the substance being embedded in the circumstances in paragraph (a)﻿(i) or (ii) is a reduction from emissions reported in New Zealand's annual inventory report under the Convention or Protocol or any emissions report from New Zealand under a successor international agreement; and
+  - **(ii)** the result of the substance being embedded in the circumstances in paragraph (a)﻿(i) or (ii) is a reduction from emissions reported in any emissions report provided by New Zealand under its international climate change obligations; and
 
   - **(iii)** any prescribed threshold is met.
+
+> Schedule 4 Part 2 subpart 1 paragraph (c)﻿(ii): amended, on 23 June 2020, by section 201(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 ### Subpart 2
 
@@ -44,19 +46,23 @@ Storing of carbon dioxide after capture, where—
 
 - **(a)** a person is required to surrender units under this Act in respect of the emissions that would result if the carbon dioxide was not captured and stored; and
 
-- **(b)** the result of the carbon dioxide being captured and stored is a reduction from emissions reported in New Zealand’s annual inventory report under the Convention or Protocol or any emissions report from New Zealand under a successor international agreement; and
+- **(b)** the result of the carbon dioxide being captured and stored is a reduction from emissions reported in any emissions report provided by New Zealand under its international climate change obligations; and
 
 - **(c)** any prescribed threshold is met.
 
+> Schedule 4 Part 2 subpart 2 paragraph (b): amended, on 23 June 2020, by section 201(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
 ### Subpart 3
 
-### (applies, subject to sections 218, 219, and 220, on and after 1 January 2011)
+### (applies on and after 1 January 2011)
 
 > Schedule 4 Part 2 subpart 3: replaced, on 1 January 2013, by section 102(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 Exporting hydrofluorocarbons or perfluorocarbons, including hydrofluorocarbons or perfluorocarbons contained in goods, where any prescribed threshold is met.
 
 Destroying hydrofluorocarbons or perfluorocarbons where any prescribed threshold is met.
+
+> Schedule 4 Part 2 subpart 3: amended, on 23 June 2020, by section 201(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 ### Part 3: Liquid fossil fuels
 

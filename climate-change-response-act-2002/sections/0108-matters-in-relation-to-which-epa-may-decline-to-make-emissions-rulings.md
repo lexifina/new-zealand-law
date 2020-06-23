@@ -12,7 +12,7 @@
 
     - **(iv)** recover any debt owing by any person; or
 
-  - **(b)** if the information submitted with the application for the ruling, including (but not limited to) information submitted under section 107(3), raises questions of fact that the EPA would need to determine in order to make the ruling.
+  - **(b)** if the information submitted with the application for the ruling, including (but not limited to) information submitted under section 107A(1), raises questions of fact that the EPA would need to determine in order to make the ruling.
 
 - **(2)** The EPA may decline to make an emissions ruling if—
 
@@ -30,7 +30,7 @@
 
   - **(g)** in the EPA's opinion—
 
-    - **(i)** the EPA has insufficient information to make the ruling; or
+    - **(i)** the EPA has insufficient information to make the ruling but subject to section 107A; or
 
     - **(ii)** it would be unreasonable to make a ruling in view of the resources available to the EPA.
 
@@ -41,11 +41,13 @@
 - Section 108(1): substituted, on 8 December 2009, by section 36 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 108(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 108(1)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 108(1)﻿(b): amended, on 23 June 2020, by section 109(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 108(1)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 108(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 108(2)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 108(2)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 108(2)﻿(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 108(2)﻿(g): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 108(2)﻿(g)﻿(i): amended, on 23 June 2020, by section 109(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 108(2)﻿(g)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 108(2)﻿(g)﻿(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

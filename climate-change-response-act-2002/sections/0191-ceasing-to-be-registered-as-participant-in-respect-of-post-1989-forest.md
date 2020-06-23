@@ -42,7 +42,7 @@
 
     - **(i)** commencing on the latest of—
 
-      - **(A)** the first day of the mandatory emissions return period (as defined in section 189(9)) in which the land was removed from the carbon accounting area (or the person ceased to carry out the activity on part of the land in the carbon accounting area); or
+      - **(A)** the first day of the mandatory emissions return period in which the land was removed from the carbon accounting area (or the person ceased to carry out the activity on part of the land in the carbon accounting area); or
 
       - **(B)** the date on which the land in the carbon accounting area became post-1989 forest land; or
 
@@ -111,4 +111,5 @@
 - Section 191(1)﻿(b)﻿(ii)﻿(B): amended (with effect on 16 May 2014), on 20 May 2014, by section 5(1) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
 - Section 191(1)﻿(c): inserted (with effect on 16 May 2014), on 20 May 2014, by section 5(2) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
 - Section 191(1A): inserted (with effect on 16 May 2014), on 20 May 2014, by section 5(3) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
+- Section 191(3)﻿(b)﻿(i)﻿(A): amended, on 23 June 2020, by section 168 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 191(6): replaced, on 1 January 2013, by section 87 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

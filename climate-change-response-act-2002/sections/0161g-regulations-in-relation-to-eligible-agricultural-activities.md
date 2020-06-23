@@ -36,24 +36,28 @@
 
   - **(∑)** is the symbol for the summation of E for the year or years for which E must be calculated (as prescribed by regulations made under this Act) and of PDCT for the year or years for which PDCT must be calculated (as prescribed in regulations made under this Act).
 
-- **(3)** Before recommending the making of a regulation under subsection (1) prescribing the allocative baseline or baselines of an eligible agricultural activity, the Minister must consult, or be satisfied that the chief executive has consulted, the persons (or representatives of the persons) that appear to the Minister or the chief executive likely to be substantially affected by any regulation made in accordance with the recommendation.
+- **(3)** Before recommending the making of regulations under subsection (1)﻿(a)﻿(ii) prescribing the allocative baseline or baselines of an eligible agricultural activity, the Minister must—
 
-- **(4)** The process for consultation under subsection (3) must include—
+  - **(a)** have regard to the most recent New Zealand Greenhouse Gas Inventory; and
 
-  - **(a)** giving adequate and appropriate notice of the proposed allocative baseline or baselines and the reasons for them; and
+  - **(b)** comply with the consultation requirements in sections 3A and 3B.
 
-  - **(b)** the provision of a reasonable opportunity for interested persons to consider the proposed allocative baseline or baselines and make submissions; and
+- **(4)** *See* section 3A for consultation requirements that apply to the making of other regulations under this section.
 
-  - **(c)** adequate and appropriate consideration of submissions.
+- **(5)** For each eligible agricultural activity, the Minister—
 
-- **(5)** A failure to comply with subsections (3) and (4) does not affect the validity of any regulations made under subsection (1).
+  - **(a)** must recommend the making of regulations under this section before surrender obligations for participants in that activity start; and
 
-- **(6)** Despite section 4, in this section and section 161H, **eligible agricultural activity**—
+  - **(b)** must review those regulations at least once in every 5-year period; and
 
-  - **(a)** means any activity or subclass of any activity listed in Part 5 of Schedule 3; but
+  - **(c)** must not recommend the making of regulations that would result in there being no regulations in force under this section for the activity while surrender obligations for the activity exist.
 
-  - **(b)** excludes any activity or subclass of any activity listed in subpart 2 or 4 of Part 5 of Schedule 3, unless an Order in Council has been made under section 2A(8) or (9) in respect of any such activity or subclass of activity.
+- **(6)** In conducting a review under subsection (5)﻿(b), the Minister must comply with subsections (3) and (4).
 
 ## History
 
 - Section 161G: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161G(3): replaced, on 23 June 2020, by section 141 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161G(4): replaced, on 23 June 2020, by section 141 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161G(5): replaced, on 23 June 2020, by section 141 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161G(6): replaced, on 23 June 2020, by section 141 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

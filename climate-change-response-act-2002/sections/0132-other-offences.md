@@ -8,7 +8,7 @@
 
   - **(c)** is a participant in any year and knowingly fails to comply with section 62 (requirement to collect data or other information, calculate emissions and removals, and keep records); or
 
-  - **(d)** knowingly fails to submit an emissions return when required to do so under section 65, 118, 189, 191, or 193; or
+  - **(d)** knowingly fails to submit an emissions return when required to do so; or
 
   - **(da)** knowingly fails to comply with the requirements relating to the calculation of, application for, or notification of an annual allocation adjustment or a closing allocation adjustment under section 83 or 84, including when required to comply with section 84(1)﻿(a) to (c) by the EPA under section 84(2)﻿(c); or
 
@@ -16,13 +16,13 @@
 
     - **(i)** under section 67 or 86D; or
 
-    - **(ii)** by a fishing allocation plan; or
+    - **(ii)**
 
-    - **(iii)** by a pre-1990 forest land allocation plan; or
+    - **(iii)** by the pre-1990 forest land allocation plan; or
 
-  - **(f)** knowingly provides altered, false, incomplete, or misleading information (including emissions returns) to the Minister or the EPA or any other person in respect of any matter in this Part or Part 5; or
+  - **(f)** knowingly provides altered, false, incomplete, or misleading information (including emissions returns) to the Minister or the EPA or any other person in respect of any matter in the ETS participant provisions; or
 
-  - **(g)** wilfully obstructs, hinders, resists, or deceives a person exercising a power conferred on that person under this Part or Part 5; or
+  - **(g)** wilfully obstructs, hinders, resists, or deceives a person exercising a power conferred on that person under the ETS participant provisions; or
 
   - **(h)** wilfully interferes with any survey, investigation, test, or measurement carried out by an enforcement officer or a person assisting an enforcement officer under section 100; or
 
@@ -37,9 +37,14 @@
 ## History
 
 - Section 132: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 132(1)﻿(d): amended, on 23 June 2020, by section 117(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(1)﻿(da): inserted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 132(1)﻿(da): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 132(1)﻿(e): substituted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 132(1)﻿(e)﻿(ii): repealed, on 23 June 2020, by section 117(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 132(1)﻿(e)﻿(iii): amended, on 23 June 2020, by section 117(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 132(1)﻿(f): amended, on 23 June 2020, by section 117(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(1)﻿(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 132(1)﻿(f): amended, on 8 December 2009, by section 43(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 132(1)﻿(g): amended, on 23 June 2020, by section 117(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

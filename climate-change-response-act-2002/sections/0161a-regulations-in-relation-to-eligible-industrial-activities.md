@@ -30,15 +30,11 @@
 
     - **(ii)** for the purpose of sections 81 to 84, which allocative baseline any person carrying out the activity must use when calculating an allocation entitlement under those sections (which may include an allocative baseline that a particular person must use):
 
-  - **(d)** prescribing—
+  - **(d)** prescribing an allocation factor or factors for—
 
-    - **(i)** an allocation factor or factors for—
+    - **(i)** electricity:
 
-      - **(A)** electricity:
-
-      - **(B)** natural gas feedstock:
-
-    - **(ii)** how each allocation factor must be used for the purpose of calculating allocative baselines in accordance with section 161B(3):
+    - **(ii)** natural gas feedstock:
 
   - **(e)** prescribing information that must be kept for the purposes of section 86D.
 
@@ -48,17 +44,13 @@
 
   - **(b)** 1 January or 1 July in a year before the year in which the regulation is made provided the regulation comes into force on or before 31 December 2012.
 
-- **(3)** The Minister may recommend that regulations be made under subsection (1)﻿(a) that prescribe an activity as an eligible industrial activity if the Minister is satisfied that the activity—
+- **(3)** The Minister may recommend the making of regulations under subsection (1)﻿(a) that prescribe an activity as an eligible industrial activity if the Minister is satisfied that the activity is—
 
-  - **(a)** is—
+  - **(a)** moderately emissions-intensive or highly emissions-intensive; and
 
-    - **(i)** moderately emissions-intensive or highly emissions-intensive; and
+  - **(b)** trade-exposed.
 
-    - **(ii)** trade-exposed; or
-
-  - **(b)** is an Australian eligible industrial activity.
-
-- **(4)** Despite anything in this section or section 161B or 161C, a regulation may not be made under subsection (1) that prescribes electricity generation as an eligible industrial activity.
+- **(4)** Despite anything in this section or section 161C, a regulation may not be made under subsection (1) that prescribes electricity generation as an eligible industrial activity.
 
 - **(5)** The following regulations made under subsection (1) come into force on the day 5 years after the date of their notification in the *Gazette* or any later date that may be set by the regulations:
 
@@ -69,4 +61,6 @@
 ## History
 
 - Section 161A: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 161A(3): replaced, on 1 January 2013, by section 63 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 161A(1)﻿(d): replaced, on 23 June 2020, by section 135(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161A(3): replaced, on 23 June 2020, by section 135(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 161A(4): amended, on 23 June 2020, by section 135(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

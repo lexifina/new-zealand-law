@@ -8,21 +8,21 @@
 
   - **(b)** have regard to the following matters:
 
-    - **(i)** the number of units that New Zealand has received, or that the Minister expects New Zealand to receive, under any international agreement; and
+    - **(i)**
 
-    - **(ii)** New Zealand's international obligations, including any obligation to retire units equal to the number of tonnes of emissions that are emitted in New Zealand; and
+    - **(ii)** international climate change obligations; and
 
-    - **(iii)** the proper functioning of the greenhouse gas emissions trading scheme established under this Act; and
+    - **(iii)** the proper functioning of the emissions trading scheme; and
 
     - **(iv)** any other matters that the Minister considers relevant; and
 
-  - **(c)** if the direction under subsection (1) relates to issuing New Zealand units into a Crown holding account on or after 1 January 2013, and if there is no subsequent commitment period specified or determined under the Protocol or no successor international agreement to the Protocol, have regard to the following matters:
+  - **(c)** if the direction under subsection (1) relates to issuing New Zealand units into a Crown holding account on or after 1 January 2031, and if the Paris Agreement does not provide for a commitment period that starts on that date, have regard to the following matters:
 
     - **(i)** New Zealand's annual emissions for the 5 years (on record) before the year of the direction under consideration; and
 
     - **(ii)** the report of the most recent review completed under section 160(1); and
 
-    - **(iii)** New Zealand's obligations under the Convention (if any); and
+    - **(iii)** international climate change obligations; and
 
     - **(iv)** New Zealand's anticipated future international obligations.
 
@@ -41,4 +41,9 @@
 ## History
 
 - Section 68: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 68(2)﻿(b)﻿(i): repealed, on 23 June 2020, by section 79(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 68(2)﻿(b)﻿(ii): replaced, on 23 June 2020, by section 79(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 68(2)﻿(b)﻿(iii): amended, on 23 June 2020, by section 79(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 68(2)﻿(c): amended, on 23 June 2020, by section 79(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 68(2)﻿(c)﻿(iii): replaced, on 23 June 2020, by section 79(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 68(4)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

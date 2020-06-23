@@ -16,21 +16,17 @@
 
     - **(ii)** the date on which the applicant’s name is to be removed in accordance with subsection (4); and
 
-  - **(b)** notify the applicant of the date on which the applicant’s name was, or is to be, removed from the register in accordance with subsection (4); and
+  - **(b)** notify the applicant of the date on which the applicant’s name was, or is to be, removed from the register in accordance with subsection (4).
 
-  - **(c)** notify, by notice issued on the same date as the notice to the applicant under paragraph (b), any other persons required to be notified under section 188(7)﻿(a)﻿(i), 198(3)﻿(a), or 209(3)﻿(a), as the case may require,—
+  - **(c)**
 
-    - **(i)** that the applicant has applied to have the applicant’s name removed from the register as a participant in respect of the activity; and
-
-    - **(ii)** the date that the applicant’s name was, or is to be, removed in accordance with subsection (4).
-
-- **(4)** The EPA must remove the name of an applicant under subsection (1) from the register in respect of the activity specified in the application immediately or on any later date required by section 188(7)﻿(a)﻿(ii), 198(3)﻿(b), or 209(3)﻿(b).
+- **(4)** The EPA must remove the name of an applicant under subsection (1) from the register in respect of the activity specified in the application immediately or on any later date required by section 188(7), 198(3), or 209(3).
 
 ## History
 
 - Section 58: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 58(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 58(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 58(3)﻿(c): amended, on 8 December 2009, by section 25(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 58(3)﻿(c): repealed, on 23 June 2020, by section 69(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 58(4): amended, on 23 June 2020, by section 69(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 58(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 58(4): amended, on 8 December 2009, by section 25(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020:
+(2020 No 22): subpart 1 Part 1
+
 Climate Change Response (Zero Carbon) Amendment Act 2019
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
@@ -62,8 +65,6 @@ Climate Change Response (Emissions Trading) Amendment Act 2008
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Climate Change Response Act Commencement Order 2007
-
-Property Law Act 2007 (2007 No 91): section 364(1)
 
 Climate Change Response Amendment Act 2006
 

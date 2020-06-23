@@ -40,6 +40,9 @@
 
 - **(3)** This section applies to land that was cleared before, on, or after the commencement of this section.
 
+- **(4)** If regulations prescribe any meaning for **New Zealand’s best practice forest management**, then that term has or includes that meaning in this section.
+
 ## History
 
 - Section 179A: inserted, on 1 January 2013, by section 73 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 179A(4): inserted, on 23 June 2020, by section 157 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

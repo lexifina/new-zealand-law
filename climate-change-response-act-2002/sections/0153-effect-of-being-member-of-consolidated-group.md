@@ -1,24 +1,36 @@
 # Section 153: Effect of being member of consolidated group
 
-- **(1)** The nominated entity of a consolidated group must—
+- **(1)** The nominated entity of a consolidated group—
 
-  - **(a)** have a holding account in the name of the consolidated group for the purposes of meeting the members’ obligations under this Part and Part 5; and
+  - **(a)** must have a holding account in the name of the consolidated group for the purposes of meeting the members’ obligations under the ETS participant provisions; and
 
-  - **(b)** record in that holding account the names of all the members of the consolidated group; and
+  - **(b)** must record in that holding account the names of all the members of the consolidated group; and
 
-  - **(c)** submit a single annual emissions return for the consolidated group in respect of a year, which must—
+  - **(c)** must submit a single annual emissions return for the consolidated group in respect of a year, which must—
 
     - **(i)** meet the requirements of section 65(2) in respect of the activities listed in the notice under section 150(4)﻿(a)﻿(ii) or 151(2)﻿(a)﻿(ii) carried out by each member of the consolidated group:
 
-    - **(ii)** be signed by the nominated entity in accordance with section 65(2)﻿(f) on behalf of the consolidated group.
+    - **(ii)** be signed by the nominated entity in accordance with section 65(2)﻿(f) on behalf of the consolidated group; and
 
-- **(2)** Each member of a consolidated group is jointly and severally liable to surrender the amount of units assessed in relation to the consolidated group in any year, and that joint and several liability is in substitution for any liability of those members under this Part or Part 5 individually in respect of units to be surrendered for that year (to the extent that the surrender obligation relates to a period when the entity is a member of the consolidated group).
+  - **(d)** is responsible for applying for any allocation of units under section 86 for an eligible activity, in place of the eligible person who is a member of the consolidated group.
 
-- **(3)** The liability of every member of the consolidated group to surrender units in respect of any year is met by the transfer of the units assessed in relation to the consolidated group from the consolidated group’s holding account to a surrender account designated by the EPA.
+- **(2)** Each member of a consolidated group is jointly and severally liable to surrender or repay the amount of units assessed for the consolidated group or its members in any year.
 
-- **(4)** Each member of a consolidated group is jointly entitled to any New Zealand units assessed in relation to the removal activities of the consolidated group in any year, and that joint entitlement is in substitution for any entitlement of those members under this Part or Part 5 individually in respect of units to be transferred for that year (to the extent that the entitlement relates to a period when the entity is a member of the consolidated group).
+- **(3)** Each member of a consolidated group is jointly entitled to be transferred, for removal activities or for allocations of New Zealand units, the amount of units assessed for the consolidated group or its members in any year.
 
-- **(5)** The entitlement of every member of the consolidated group to be transferred units for removal activities in respect of any year must be met by the transfer of the number of units assessed in relation to the consolidated group to the consolidated group’s holding account.
+- **(4)** The joint and several liability, or the joint entitlement,—
+
+  - **(a)** applies to a member only as it relates to a period when they were a member of the consolidated group; and
+
+  - **(b)** replaces the member’s sole liability or entitlement; and
+
+  - **(c)** must be met by transferring units from, or to, the consolidated group’s holding account.
+
+- **(5)** Despite this section, in calculating an allocation or provisional allocation of New Zealand units (including a related adjustment or repayment) for an eligible activity, only the member’s liabilities and entitlements must be used.
+
+- **(5A)** However, subsection (5) does not apply to any calculation of offset units under section 86BB, which must be done in accordance with this section.
+
+- **(5B)** Each member of a consolidated group is jointly and severally liable to pay any penalty or interest imposed on the consolidated group in relation to a period when they were a member of the consolidated group.
 
 - **(6)** This section—
 
@@ -35,6 +47,12 @@
 ## History
 
 - Section 153: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 153(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 153(1): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(2): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(3): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(4): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(5): replaced, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(5A): inserted, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(5B): inserted, on 23 June 2020, by section 126 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(6)﻿(a)﻿(ii): amended, on 8 December 2009, by section 51(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 153(7): added, on 8 December 2009, by section 51(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
