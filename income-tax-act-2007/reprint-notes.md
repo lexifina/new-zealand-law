@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): section 279
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10):

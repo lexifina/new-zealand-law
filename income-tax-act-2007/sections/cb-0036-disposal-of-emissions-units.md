@@ -46,7 +46,7 @@
 
   - **(a)** for emissions in relation to post-1989 forest land:
 
-  - **(b)** by a transfer to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949.
+  - **(b)** by a transfer to the Crown required by a permanent forestry scheme.
 
 ### Surrender of unit: free unit other than forest land unit
 
@@ -58,11 +58,27 @@
 
 ### Converted unit treated as sold
 
-- **(8)** If a person converts a New Zealand emissions unit, other than a forest land emissions unit, into a Kyoto unit as defined in section 4(1) of the Climate Change Response Act 2002, the person is treated as having sold the converted unit for an amount equal to—
+- **(8)** If a person converts a New Zealand emissions unit, other than a forest land emissions unit, into something else under the Climate Change Response Act 2002, the person is treated as having sold the converted unit for an amount equal to—
 
   - **(a)** the unit's value under section ED 1(7B), if that subsection applies; or
 
   - **(b)** the unit's cost, otherwise.
+
+### Cancellation of historic approved overseas unit and replacement with New Zealand emissions unit
+
+- **(8B)** If a person transfers an approved overseas unit as defined in section 4(1) of the Climate Change Response Act 2002 for cancellation under schedule 1AA, clause 14(2) of that Act and is transferred a New Zealand emissions unit under schedule 1AA, clause 14(3) of that Act, the person is treated as having sold the approved overseas unit for an amount equal to—
+
+  - **(a)** the unit’s value under section ED 1(7B), if that subsection applies; or
+
+  - **(b)** the unit’s cost, otherwise.
+
+### Surrender of forest sink emissions unit for entitlement to New Zealand emissions unit
+
+- **(8C)** If a person surrenders a forest sink emissions unit under schedule 1AA, clause 30(2) of the Climate Change Response Act 2002 and receives an entitlement to a New Zealand emissions unit under schedule 1AA, clause 30(4) of that Act, the person is treated as having sold the forest sink emissions unit for an amount equal to—
+
+  - **(a)** the unit’s value under section ED 1(7B), if that subsection applies; or
+
+  - **(b)** the unit’s cost, otherwise.
 
 ### Excluded income: pre-1990 forest land emissions unit
 
@@ -72,7 +88,7 @@
 
 - **(10)** Section CX 51C (Disposal of fishing quota emissions units) applies to the disposal to another person of a fishing quota emissions unit.
 
-*Defined in this Act: amount, convert, emissions unit, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, New Zealand emissions unit, pre-1990 forest land emissions unit, post-1989 forest land emissions unit, surrender*
+*Defined in this Act: amount, convert, emissions unit, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, New Zealand emissions unit, permanent forestry scheme, pre-1990 forest land emissions unit, post-1989 forest land emissions unit, surrender*
 
 ## History
 
@@ -82,10 +98,17 @@
 - Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6): substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(6)﻿(b): replaced, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section CB 36(7): substituted (with effect on 1 July 2010), on 21 December 2010, by section 27 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CB 36(8): amended, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(8B) heading: inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(8B): inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(8C) heading: inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(8C): inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section CB 36(9) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(10) heading: added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(10): added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36 list of defined terms *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 6(5)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36 list of defined terms *forest sink emissions unit*: inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(5)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36 list of defined terms *Kyoto emissions unit*: repealed (with effect on 1 January 2009), on 27 February 2014, by section 5 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CB 36 list of defined terms *permanent forestry scheme*: inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

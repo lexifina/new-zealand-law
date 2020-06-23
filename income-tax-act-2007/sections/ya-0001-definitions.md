@@ -1138,7 +1138,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 **controlling shareholder** is defined in section HD 15(9) (Asset stripping of companies) for the purposes of that section
 
-**convert**, for a New Zealand emissions unit, means convert as defined in section 4(1) of the Climate Change Response Act 2002
+**convert**, for a New Zealand emissions unit, means convert as defined in regulations made under section 30G of the Climate Change Response Act 2002
 
 **convertible credit**
 
@@ -4974,6 +4974,24 @@ Canterbury earthquake relief) for the purposes of that section
 
 **permanent establishment** is defined in section YD 4B (Meaning of permanent establishment)
 
+**permanent forestry business** means the forestry activities, as defined in the Climate Change Response Act 2002, carried on in relation to land by a person having entitlements and obligations relating to the land under a permanent forestry scheme
+
+**permanent forestry income**, for a person, means the income for a permanent forestry business—
+
+- **(a)** relating to a permanent forestry scheme; and
+
+- **(b)** derived by the person from—
+
+  - **(i)** receiving an emissions unit under the permanent forestry scheme; or
+
+  - **(ii)** entering into a transaction in relation to an emissions unit received under the permanent forestry scheme
+
+**permanent forestry scheme** means—
+
+- **(a)** the permanent forest sink initiative under which an owner of post-1989 forest land who entered into a forest sink covenant that was registered under section 67ZD of the Forests Act 1949 in relation to the land was entitled under the covenant to receive emissions units, other than under section 64 of the Climate Change Response Act 2002, for the land and was liable under the covenant to surrender emissions units to the Crown when required:
+
+- **(b)** the scheme under which a person who is registered under the Climate Change Response Act 2002 as a participant in permanent forestry relating to post-1989 forest land is entitled to receive emissions units for the land and is liable to surrender emissions units to the Crown when required by that Act
+
 **permit** is defined in section 2 of the Crown Minerals Act 1991
 
 **permit area** means an area of land, and may include more than 1 area, of, as applicable,—
@@ -5082,17 +5100,9 @@ Canterbury earthquake relief) for the purposes of that section
 
 **petroleum-related depreciable property** is defined in section EE 67 (Other definitions)
 
-**PFSI forestry business** means the forestry activities carried on by a person who, as landowner, is subject to obligations under a forest sink covenant referred to in section 67X of the Forests Act 1949 in relation to the land specified in the covenant
+**PFSI forestry business**
 
-**PFSI forestry income**, for a person, means the income from a PFSI forestry business—
-
-- **(a)** relating to a forest sink covenant entered into by the person; and
-
-- **(b)** derived by the person from—
-
-  - **(i)** receiving an emissions unit under the covenant; or
-
-  - **(ii)** entering into a transaction in relation to an emissions unit received under the covenant
+**PFSI forestry income**
 
 **physical cost of production** is defined in section DZ 11(3) (Film reimbursement scheme on or before 30 June 2001) for the purposes of that section
 
@@ -7565,6 +7575,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *control group*: inserted, on 1 July 2018, by section 49(5) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *controlled petroleum mining holding company* paragraph (b)﻿(i): replaced, on 1 April 2018, by section 243(10) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *convert*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 557(32) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *convert*: amended, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section YA 1 *convertible credit*: repealed, on 1 April 2017, by section 288(17) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *conveyancer*: inserted, on 1 July 2016, by section 50(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *core research and development activity*: inserted, on 1 April 2019, by section 21(6) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
@@ -8271,6 +8282,9 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *period of continuous work*: repealed (with effect on 1 April 2015), on 30 March 2017, by section 288(84) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *period of restriction*: repealed, on 29 March 2018, by section 243(56) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *permanent establishment*: inserted, on 1 July 2018, by section 49(20) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YA 1 *permanent forestry business*: inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section YA 1 *permanent forestry income*: inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section YA 1 *permanent forestry scheme*: inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section YA 1 *permit area*: replaced, on 1 April 2014, by section 127(42) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *permit area* paragraph (b): amended (with effect on 1 April 2014), on 24 February 2016, by section 235(43) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *personal injury by accident*: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by section 7(12) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -8284,8 +8298,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *petroleum mining development*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(149) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *petroleum mining operations*: substituted, on 1 April 2008, by section 550(39) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *petroleum permit*: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years except, for the purposes of applying section DT 2 (Arrangement for petroleum exploration expenditure and sale of property), for a person and for an arrangement to which the exception in section 235(68) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016, relating to the meaning of *petroleum exploration expenditure*, applies in relation to the person and a tax position; and for which the Commissioner has not issued to the person a binding ruling that is consistent with the definition of *petroleum permit* in section 235(45) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016), on 24 February 2016, by section 235(45) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section YA 1 *PFSI forestry business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(17) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section YA 1 *PFSI forestry income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(17) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *PFSI forestry business*: repealed, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section YA 1 *PFSI forestry income*: repealed, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section YA 1 *PIE*: inserted, on 1 April 2010, by section 557(150) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *PIE rules*: inserted, on 1 April 2010, by section 557(150) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *PIE rules* paragraph (a)﻿(v): amended, on 29 August 2011, by section 130(12)﻿(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
