@@ -30,13 +30,13 @@ The following heading and sections are inserted after section 30D:
 
   - **(b)** transfer to the account holder’s account an equivalent number of designated assigned amount units; and
 
-  - **(c)** subject to section 21(3), register the transaction applied for under subsection (2)(b).
+  - **(c)** subject to section 21(3), register the transaction applied for under subsection (2)﻿(b).
 
-- **(4)** If the Registrar receives notification from the international transaction log under section 21(3) that there are discrepancies in the transaction relating to the application submitted under subsection (2)(b), the Registrar must—
+- **(4)** If the Registrar receives notification from the international transaction log under section 21(3) that there are discrepancies in the transaction relating to the application submitted under subsection (2)﻿(b), the Registrar must—
 
   - **(a)** comply with section 21(3); and
 
-  - **(b)** reverse the transfers in subsection (3)(a) and (b).
+  - **(b)** reverse the transfers in subsection (3)﻿(a) and (b).
 
 - **(5)** For the purposes of this section, **designated assigned amount unit** means an assigned amount unit that—
 
@@ -46,7 +46,7 @@ The following heading and sections are inserted after section 30D:
 
 ## 30F: Restrictions on certain New Zealand units allocated to landowners of pre-1990 forest land
 
-- **(1)** This section applies to any New Zealand units referred to in section 71(2)(b)(ii) that are allocated in accordance with an allocation plan made under section 79 that relates to those units.
+- **(1)** This section applies to any New Zealand units referred to in section 71(2)﻿(b)﻿(ii) that are allocated in accordance with an allocation plan made under section 79 that relates to those units.
 
 - **(2)** Despite anything in section 18C or 30E, the Registrar may not transfer any New Zealand units to which this section applies to a surrender account or a conversion account until—
 
@@ -124,7 +124,7 @@ The following heading and sections are inserted after section 30D:
 
   - **(l)** prescribing procedures for transactions involving approved overseas units:
 
-  - **(m)** prescribing matters in respect of the taking of possession of an emissions unit for the purposes of section 18(1A)(b) of the Personal Property Securities Act 1999:
+  - **(m)** prescribing matters in respect of the taking of possession of an emissions unit for the purposes of section 18(1A)﻿(b) of the Personal Property Securities Act 1999:
 
   - **(n)** in respect of this Part, giving effect to the terms of the Convention and the Protocol, including any decisions, rules, guidelines, principles, measures, methodologies, modalities, procedures, mechanisms, or other matters adopted, agreed on, made, or approved in accordance with the Convention or the Protocol:
 
@@ -132,13 +132,13 @@ The following heading and sections are inserted after section 30D:
 
 - **(2)** Regulations made under subsection (1) may be made in respect of different units, transactions, persons, classes of units, subclasses of units, classes of transactions, or classes of persons.
 
-- **(3)** Any regulation made under subsection (1)(b)(i) or (c) does not apply to the transfer of units that are held in an account in the Registry at the time that the regulation comes into force.
+- **(3)** Any regulation made under subsection (1)﻿(b)﻿(i) or (c) does not apply to the transfer of units that are held in an account in the Registry at the time that the regulation comes into force.
 
 - **(4)** Any regulations made under subsection (1) must be consistent with the Convention and the Protocol.
 
 ## 30H: Procedure for certain regulations relating to units
 
-- **(1)** Before making a recommendation under section 30G(1) relating to regulations under section 30G(1)(b)(i), (c), (d), (j) or (k), the Minister must consult, or be satisfied that the chief executive has consulted, the persons (or representatives of those persons) that appear to the Minister or the chief executive likely to be substantially affected by any regulations made in accordance with the recommendation.
+- **(1)** Before making a recommendation under section 30G(1) relating to regulations under section 30G(1)﻿(b)﻿(i), (c), (d), (j) or (k), the Minister must consult, or be satisfied that the chief executive has consulted, the persons (or representatives of those persons) that appear to the Minister or the chief executive likely to be substantially affected by any regulations made in accordance with the recommendation.
 
 - **(2)** The process for consultation must, to the extent practicable in the circumstances, include—
 
@@ -152,7 +152,7 @@ The following heading and sections are inserted after section 30D:
 
 - **(4)** Subsections (1) and (3) do not apply in respect of any regulations if the Minister considers it is in the national interest that they be made urgently.
 
-- **(5)** A failure to comply with this section does not affect the validity of regulations made under section 30G(1)(b)(i), (c), (d), (j), or (k).
+- **(5)** A failure to comply with this section does not affect the validity of regulations made under section 30G(1)﻿(b)﻿(i), (c), (d), (j), or (k).
 
 ## 30I: Incorporation by reference in regulations made under section 30G
 

@@ -16,7 +16,7 @@ The following sections are inserted after section 18C:
 
 - **(4)** A New Zealand unit or an approved overseas unit that is transferred to a surrender account may be further transferred only in accordance with a direction from the Minister of Finance given on receipt of a notice from the chief executive under section 124 (which relates to reimbursement of New Zealand units or approved overseas units).
 
-- **(5)** A New Zealand unit that is transferred to a conversion account may not be surrendered, cancelled, or otherwise further transferred except as required by section 30E(4)(b).
+- **(5)** A New Zealand unit that is transferred to a conversion account may not be surrendered, cancelled, or otherwise further transferred except as required by section 30E(4)﻿(b).
 
 ## 18CB: Restriction on surrender of assigned amount units
 
@@ -48,4 +48,4 @@ The following sections are inserted after section 18C:
 
   - **(a)** the chief executive of the department responsible for the administration of Part 4 must treat the transfer as never taking place for the purpose of assessing whether a participant has surrendered the required number of units by the due date as required under any section of this Act; and
 
-  - **(b)** if the chief executive of the department responsible for the administration of Part 4 considers that the person has not surrendered the required number of units by the due date, give a notice to the participant under section 134(3)(a).
+  - **(b)** if the chief executive of the department responsible for the administration of Part 4 considers that the person has not surrendered the required number of units by the due date, give a notice to the participant under section 134(3)﻿(a).

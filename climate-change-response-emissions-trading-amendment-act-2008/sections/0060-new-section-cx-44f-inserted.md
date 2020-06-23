@@ -11,7 +11,3 @@ After section CX 44E, the following is inserted:
 ### Excluded income
 
 - **(2)** An amount of income derived by the person from the issue is excluded income, if the person is treated as deriving an amount of income from the issue.
-
-*Defined in this Act: amount, excluded income, income, post-1989 forest land unit*
-
-.

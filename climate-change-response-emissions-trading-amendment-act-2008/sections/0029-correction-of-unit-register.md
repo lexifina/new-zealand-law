@@ -10,10 +10,8 @@
 
 - **(2)** Section 25(3) is amended by omitting must and substituting may.
 
-- **(3)** Section 25(3)(c) is amended by repealing subparagraphs (ii) and (iii) and substituting the following subparagraphs:
+- **(3)** Section 25(3)﻿(c) is amended by repealing subparagraphs (ii) and (iii) and substituting the following subparagraphs:
 
   - **(ii)** the international transaction log (if required to do so); and
 
   - **(iii)** an overseas registry (if required to do so).
-
-  .

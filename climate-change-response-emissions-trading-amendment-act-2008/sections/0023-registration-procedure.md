@@ -22,7 +22,7 @@
 
 - **(5)** Section 21 is amended by repealing subsection (2) and substituting the following subsection:
 
-  - **(2)** If the Registrar sends a record of the proposed transaction to the international transaction log under subsection (1)(b) and receives notification back from the international transaction log that there are no discrepancies in the transaction, the Registrar must, as soon as practicable,—
+  - **(2)** If the Registrar sends a record of the proposed transaction to the international transaction log under subsection (1)﻿(b) and receives notification back from the international transaction log that there are no discrepancies in the transaction, the Registrar must, as soon as practicable,—
 
     - **(a)** record in the unit register the particulars of the transaction set out in the direction or the application; and
 

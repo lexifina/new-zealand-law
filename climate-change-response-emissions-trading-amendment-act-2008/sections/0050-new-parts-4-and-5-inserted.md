@@ -24,7 +24,7 @@ The following Parts are inserted after section 53:
 
 - **(2)** Any reference in this Part or Part 5 to a person or participant carrying out an activity must be read as referring to the person who is to be treated under section 180 or 204 as carrying out the activity, or if those sections do not apply, to the person or participant carrying out the activity.
 
-- **(3)** Subsection (1)(a) is subject to any exemption under an Order in Council made under section 60.
+- **(3)** Subsection (1)﻿(a) is subject to any exemption under an Order in Council made under section 60.
 
 - **(4)** A person who was a participant under subsection (1) continues to be a participant for the purposes of this Act in respect of any obligations, or entitlements under section 64, arising in respect of an activity listed in Schedule 3 or 4 that the person carried out while a participant.
 
@@ -60,7 +60,7 @@ The following Parts are inserted after section 53:
 
     - **(ii)** supply the account number of the holding account, or ensure that the account number of the holding account is supplied, to the chief executive within 10 working days of receiving the account number from the Registrar.
 
-- **(2)** A notice under subsection (1)(a) must—
+- **(2)** A notice under subsection (1)﻿(a) must—
 
   - **(a)** be submitted to the chief executive within 20 working days of the person becoming a participant in respect of the activity; and
 
@@ -76,7 +76,7 @@ The following Parts are inserted after section 53:
 
     - **(iv)** if the person already has 1 or more holding accounts, the account number of the holding account that the person wishes to use for the purpose of section 61(1).
 
-- **(3)** The chief executive must, as soon as practicable after receiving a notice under subsection (1)(a),—
+- **(3)** The chief executive must, as soon as practicable after receiving a notice under subsection (1)﻿(a),—
 
   - **(a)** enter on a register kept by the chief executive for the purpose of this section—
 
@@ -86,7 +86,7 @@ The following Parts are inserted after section 53:
 
   - **(b)** notify the person that the person’s name and the activity the person carries out have been entered on the register.
 
-- **(4)** If the chief executive receives a notice under subsection (1)(a) from a person whose name is already on the register kept in accordance with subsection (3), the chief executive need not re-enter the person’s name on the register, but must enter next to the person’s name the activity that is specified in the notice, and notify the person that the activity has been entered on the register next to the person's name.
+- **(4)** If the chief executive receives a notice under subsection (1)﻿(a) from a person whose name is already on the register kept in accordance with subsection (3), the chief executive need not re-enter the person’s name on the register, but must enter next to the person’s name the activity that is specified in the notice, and notify the person that the activity has been entered on the register next to the person's name.
 
 ## 57: Applications to be registered as participant in respect of activities listed in Schedule 4
 
@@ -132,7 +132,7 @@ The following Parts are inserted after section 53:
 
   - **(a)** the applicant; and
 
-  - **(b)** by notice issued on the same date as the notice to the applicant, any other persons required to be notified under section 188(6)(a), 198(2)(a), 209(2)(a), or 213(2)(a), as the case may require.
+  - **(b)** by notice issued on the same date as the notice to the applicant, any other persons required to be notified under section 188(6)﻿(a), 198(2)﻿(a), 209(2)﻿(a), or 213(2)﻿(a), as the case may require.
 
 - **(7)** If the chief executive receives an application under subsection (1) in respect of an activity listed in Part 2, 3, 4, or 5 of Schedule 4, then the chief executive must, within 20 working days of receiving the application,—
 
@@ -140,7 +140,7 @@ The following Parts are inserted after section 53:
 
   - **(b)** register the applicant under subsection (5), unless the chief executive requires further information from the applicant in order to satisfy himself or herself that the person is carrying out the activity specified in the application, in which case the chief executive must either register the person within 20 working days of receiving the further information or decline the application.
 
-- **(8)** The registration of a person takes effect from the date the person’s name is entered on the register under subsection (5) or any later date required by section 198(2)(b), 209(2)(b), or 213(2)(b).
+- **(8)** The registration of a person takes effect from the date the person’s name is entered on the register under subsection (5) or any later date required by section 198(2)﻿(b), 209(2)﻿(b), or 213(2)﻿(b).
 
 - **(9)** If the chief executive receives an application under subsection (1) from a person whose name is already on the register kept in accordance with subsection (5), and registers the person in respect of the activity specified in the application, the chief executive need not re-enter the person’s name on the register, but must enter next to the person’s name the activity that is specified in the application, and notify the person that the activity has been entered on the register next to the person's name.
 
@@ -164,13 +164,13 @@ The following Parts are inserted after section 53:
 
   - **(b)** notify the applicant of the date on which the applicant’s name was, or is to be, removed from the register in accordance with subsection (4); and
 
-  - **(c)** notify, by notice issued on the same date as the notice to the applicant under paragraph (b), any other persons required to be notified under section 188(7)(a)(i), 198(3)(a), 209(3)(a), or 213(3)(a), as the case may require,—
+  - **(c)** notify, by notice issued on the same date as the notice to the applicant under paragraph (b), any other persons required to be notified under section 188(7)﻿(a)﻿(i), 198(3)﻿(a), 209(3)﻿(a), or 213(3)﻿(a), as the case may require,—
 
     - **(i)** that the applicant has applied to have the applicant’s name removed from the register as a participant in respect of the activity; and
 
     - **(ii)** the date that the applicant’s name was, or is to be, removed in accordance with subsection (4).
 
-- **(4)** The chief executive must remove the name of an applicant under subsection (1) from the register in respect of the activity specified in the application immediately or on any later date required by section 188(7)(a)(ii), 198(3)(b), 209(3)(b), or 213(3)(b).
+- **(4)** The chief executive must remove the name of an applicant under subsection (1) from the register in respect of the activity specified in the application immediately or on any later date required by section 188(7)﻿(a)﻿(ii), 198(3)﻿(b), 209(3)﻿(b), or 213(3)﻿(b).
 
 ## 59: Removal from register of participants in respect of activities listed in Schedules 3 and 4
 
@@ -180,7 +180,7 @@ The following Parts are inserted after section 53:
 
   - **(a)** remove the name of the person from the register in respect of the activity immediately or, if the notice specifies that the person will cease the activity on a future date, on that date; and
 
-  - **(b)** notify the person, and any other person specified in section 188(7)(a)(i), 198(3)(a), 209(3)(a), or 213(3)(a), as the case may require, that the person’s name—
+  - **(b)** notify the person, and any other person specified in section 188(7)﻿(a)﻿(i), 198(3)﻿(a), 209(3)﻿(a), or 213(3)﻿(a), as the case may require, that the person’s name—
 
     - **(i)** has been removed from the register in respect of the activity; or
 
@@ -248,11 +248,11 @@ The following Parts are inserted after section 53:
 
   - **(b)** receiving New Zealand units to which the participant becomes entitled under this Part or Part 5.
 
-- **(2)** Despite anything in subsection (1), a person who does not have a holding account at the time the person becomes a participant complies with subsection (1) if the person complies with section 56(1)(b) or 57(3), as the case may require.
+- **(2)** Despite anything in subsection (1), a person who does not have a holding account at the time the person becomes a participant complies with subsection (1) if the person complies with section 56(1)﻿(b) or 57(3), as the case may require.
 
 - **(3)** Despite anything in this Act, the Registrar must, subject to section 18A(5), open a holding account in the name of a person—
 
-  - **(a)** who applies to open a holding account in accordance with section 56(1)(b) or 57(3); and
+  - **(a)** who applies to open a holding account in accordance with section 56(1)﻿(b) or 57(3); and
 
   - **(b)** whose name has been entered on a register kept for the purposes of section 56 or 57.
 
@@ -318,7 +318,7 @@ A participant must, in respect of each activity listed in Schedule 3 or 4 that i
 
 - **(3)** The participant must submit the annual emissions return under subsection (1) by submitting it in the prescribed manner and format.
 
-- **(4)** Following the submission of an annual emissions return under subsection (1), a participant must, by 30 April, surrender the number of units listed in the participant’s assessment under subsection (2)(c)(i).
+- **(4)** Following the submission of an annual emissions return under subsection (1), a participant must, by 30 April, surrender the number of units listed in the participant’s assessment under subsection (2)﻿(c)﻿(i).
 
 - **(5)** A participant who carries out an activity listed in Part 1 of Schedule 4 must submit emissions returns as set out in section 189(2).
 
@@ -382,7 +382,7 @@ A participant must, in respect of each activity listed in Schedule 3 or 4 that i
 
 In this subpart,—
 
-**determination** means a determination made by the Minister under section 82(7)(b)
+**determination** means a determination made by the Minister under section 82(7)﻿(b)
 
 **draft determination** means a draft determination made by the Minister under section 82(4)
 
@@ -440,7 +440,7 @@ In this subpart,—
 
   - **(c)** present a copy of the direction to the House of Representatives.
 
-- **(5)** The copies of the direction under subsection (4) must be accompanied by a statement setting out how the Minister has had regard to the matters specified in subsection (2)(b) and (c).
+- **(5)** The copies of the direction under subsection (4) must be accompanied by a statement setting out how the Minister has had regard to the matters specified in subsection (2)﻿(b) and (c).
 
 ## 70: Notification of intention regarding New Zealand units
 
@@ -478,7 +478,7 @@ In this subpart,—
 
     - **(i)** landowners, or former landowners, of eligible land who are eligible persons; or
 
-    - **(ii)** a person appointed in accordance with section 72 to hold any New Zealand units allocated in respect of the eligible land covered in paragraph (c)(i)(A); and
+    - **(ii)** a person appointed in accordance with section 72 to hold any New Zealand units allocated in respect of the eligible land covered in paragraph (c)﻿(i)﻿(A); and
 
   - **(b)** a total number of New Zealand units available for allocation free of charge under the allocation plan consisting of—
 
@@ -510,7 +510,7 @@ In this subpart,—
 
       - **(A)** is the number of units for each hectare of eligible land not covered in subparagraph (i) or (ii)
 
-      - **(B)** is the total number of New Zealand units available for allocation under subsection (2)(b)
+      - **(B)** is the total number of New Zealand units available for allocation under subsection (2)﻿(b)
 
       - **(C)** is the total number of New Zealand units to be allocated in accordance with subparagraph (i) and (ii)
 
@@ -518,13 +518,13 @@ In this subpart,—
 
 - **(3)** In addition to the matters provided for in subsection (2), an allocation plan—
 
-  - **(a)** must also specify the manner in which, and the extent to which, the ownership of any body corporate owning eligible land must have changed for the purposes of subsection (2)(c)(ii)(B); and
+  - **(a)** must also specify the manner in which, and the extent to which, the ownership of any body corporate owning eligible land must have changed for the purposes of subsection (2)﻿(c)﻿(ii)﻿(B); and
 
   - **(b)** may specify, for the purposes of subsection (7), a date or event other than the settlement date upon which any or all eligible land is to be treated as transferred for the purposes of this section.
 
-- **(4)** Despite subsection (2)(c), the allocation plan must treat any Crown forest licence land transferred pursuant to the Te Uri o Hau Claims Settlement Act 2002 as if it were eligible land covered by subsection (2)(c)(iii).
+- **(4)** Despite subsection (2)﻿(c), the allocation plan must treat any Crown forest licence land transferred pursuant to the Te Uri o Hau Claims Settlement Act 2002 as if it were eligible land covered by subsection (2)﻿(c)﻿(iii).
 
-- **(5)** For the purposes of subsection 2(b)(i) and (ii), the activities are—
+- **(5)** For the purposes of subsection 2(b)﻿(i) and (ii), the activities are—
 
   - **(a)** deforestation on exempt land; and
 
@@ -532,7 +532,7 @@ In this subpart,—
 
 - **(6)** An allocation plan that provides for the matters in this section may—
 
-  - **(a)** provide for the New Zealand units referred to in subsection (2)(b)(ii) to be allocated at any time; and
+  - **(a)** provide for the New Zealand units referred to in subsection (2)﻿(b)﻿(ii) to be allocated at any time; and
 
   - **(b)** specify dates before which some or all of those New Zealand units may not be surrendered or converted by any person.
 
@@ -542,7 +542,7 @@ In this subpart,—
 
 ## 72: Minister to appoint person to hold certain New Zealand units
 
-- **(1)** The Minister must, prior to making a determination in respect of eligible land covered by section 71(2)(c)(i)(A), by notice in the *Gazette*,—
+- **(1)** The Minister must, prior to making a determination in respect of eligible land covered by section 71(2)﻿(c)﻿(i)﻿(A), by notice in the *Gazette*,—
 
   - **(a)** appoint a person to—
 
@@ -556,7 +556,7 @@ In this subpart,—
 
     - **(ii)** the terms and conditions upon which the person is to hold the New Zealand units.
 
-- **(2)** If the Minister has not appointed a person in accordance with subsection (1) prior to issuing a notice under section 82(1) inviting persons to apply for an allocation of New Zealand units under an allocation plan providing for the matters in section 71, then the Minister must, by notice in the *Gazette*, appoint a person to apply for an allocation of New Zealand units in respect of the land covered by section 71(2)(c)(i)(A) on behalf of the person to be appointed under subsection (1).
+- **(2)** If the Minister has not appointed a person in accordance with subsection (1) prior to issuing a notice under section 82(1) inviting persons to apply for an allocation of New Zealand units under an allocation plan providing for the matters in section 71, then the Minister must, by notice in the *Gazette*, appoint a person to apply for an allocation of New Zealand units in respect of the land covered by section 71(2)﻿(c)﻿(i)﻿(A) on behalf of the person to be appointed under subsection (1).
 
 ## 73: Allocation to industry
 
@@ -614,7 +614,7 @@ In this subpart,—
 
       - **(B)** is unable to pass-on some or all of the person’s costs due to the competition the person faces.
 
-- **(3)** If, after 31 December 2018, a person becomes eligible for an allocation of New Zealand units in accordance with an allocation plan providing for the matters in this section, the allocation plan may provide for the matters in subsection (2)(c) as if the person had been eligible for an allocation of New Zealand units in accordance with an allocation plan providing for the matters in this section that was in force in 2018.
+- **(3)** If, after 31 December 2018, a person becomes eligible for an allocation of New Zealand units in accordance with an allocation plan providing for the matters in this section, the allocation plan may provide for the matters in subsection (2)﻿(c) as if the person had been eligible for an allocation of New Zealand units in accordance with an allocation plan providing for the matters in this section that was in force in 2018.
 
 - **(4)** Nothing in subsection (3) entitles a person who becomes an eligible person after 31 December 2018 to an allocation of New Zealand units free of charge in any year before the year in which the person becomes an eligible person.
 
@@ -650,13 +650,13 @@ In this subpart,—
 
 - **(6)** Grants under subsection (5) must be made available on a contestable basis—
 
-  - **(a)** to persons who meet the requirements of section 73(2)(a)(i) and—
+  - **(a)** to persons who meet the requirements of section 73(2)﻿(a)﻿(i) and—
 
-    - **(i)** meet the requirements of section 73(2)(a)(iii), but are not receiving an allocation of New Zealand units in accordance with an allocation plan; or
+    - **(i)** meet the requirements of section 73(2)﻿(a)﻿(iii), but are not receiving an allocation of New Zealand units in accordance with an allocation plan; or
 
     - **(ii)** carry out an activity listed in Part 4 of Schedule 3 or Part 4 of Schedule 4, but are not receiving an allocation of New Zealand units in accordance with an allocation plan in respect of that activity; or
 
-    - **(iii)** face cost increases in respect of the matters referred to in section 73(2)(a)(iii)(B), but are not receiving an allocation of New Zealand units in accordance with an allocation plan in respect of those costs; and
+    - **(iii)** face cost increases in respect of the matters referred to in section 73(2)﻿(a)﻿(iii)﻿(B), but are not receiving an allocation of New Zealand units in accordance with an allocation plan in respect of those costs; and
 
   - **(b)** in accordance with any criteria the Minister considers appropriate.
 
@@ -726,13 +726,13 @@ In this subpart,—
 
       - **(B)** subject to subsection (3), in any year or years specified in the allocation plan, are participants in respect of an activity listed in Part 5 of Schedule 3 or Part 5 of Schedule 4, or are not participants in respect of an activity listed in Part 5 of Schedule 3, but who farm, raise, grow, or keep ruminant animals, pigs, horses, or poultry for reward or for the purpose of trade in those animals or in animal material or animal products taken or derived from those animals, or who purchase, other than for on-selling, synthetic fertiliser containing nitrogen; or
 
-    - **(ii)** bodies corporate or trusts representing the persons specified in subparagraph (i)(B); and
+    - **(ii)** bodies corporate or trusts representing the persons specified in subparagraph (i)﻿(B); and
 
   - **(b)** if the allocation plan is in force in any year from 1 January 2013 to 31 December 2018, a total number of New Zealand units available for allocation free of charge under the allocation plan, in each year that the allocation plan is in force, consisting of 90 New Zealand units for each 100 tonnes of emissions that the Minister is satisfied resulted from the activities listed in Part 5 of Schedule 3 in 2005; and
 
   - **(c)** if the allocation plan is in force in any year from 1 January 2019 to 31 December 2029, a total number of New Zealand units available for allocation free of charge under the allocation plan that is equal to eleven-twelfths of N in 2019, and then declining in each subsequent year at a linear rate to reach a number equal to one-twelfth of N in 2029, where N equals the number of New Zealand units available for allocation under paragraph (b) in 2018.
 
-- **(3)** Despite subsection (2)(a)(i)(B), an allocation plan may only provide for an allocation of New Zealand units to one or the other, but not both, of the following persons:
+- **(3)** Despite subsection (2)﻿(a)﻿(i)﻿(B), an allocation plan may only provide for an allocation of New Zealand units to one or the other, but not both, of the following persons:
 
   - **(a)** persons who are participants in respect of an activity listed in Part 5 of Schedule 3 or Part 5 of Schedule 4; or
 
@@ -748,7 +748,7 @@ In this subpart,—
 
   - **(b)** the Minister, in making a determination, to allocate the total number of New Zealand units available for allocation under an allocation plan unless required to do so by the allocation plan.
 
-- **(3)** Despite section 71(2)(a), 73(2)(a), 75(2)(a), or 76(2)(a), a draft allocation plan, or an allocation plan,—
+- **(3)** Despite section 71(2)﻿(a), 73(2)﻿(a), 75(2)﻿(a), or 76(2)﻿(a), a draft allocation plan, or an allocation plan,—
 
   - **(a)** is not required to specify—
 
@@ -756,7 +756,7 @@ In this subpart,—
 
     - **(ii)** the amount of any person’s allocation; and
 
-  - **(b)** may, in accordance with section 78(2) or 79(2)(b), specify the criteria, methodologies, and other things that the Minister must apply to make a determination specifying—
+  - **(b)** may, in accordance with section 78(2) or 79(2)﻿(b), specify the criteria, methodologies, and other things that the Minister must apply to make a determination specifying—
 
     - **(i)** the identity of each eligible person; and
 
@@ -838,7 +838,7 @@ In this subpart,—
 
   - **(b)** section 73, 75, or 76 comes into force 15 sitting days after it is presented to the House of Representatives unless the House resolves, in that period, to disapply the allocation plan.
 
-- **(4)** If Parliament is dissolved or expires before the end of the period of sitting days within which the House of Representatives must resolve to disapply an allocation plan under subsection (3)(b), and the House has not, by that time, resolved to disapply the allocation plan, then the allocation plan comes into force on the day the House is dissolved or expires.
+- **(4)** If Parliament is dissolved or expires before the end of the period of sitting days within which the House of Representatives must resolve to disapply an allocation plan under subsection (3)﻿(b), and the House has not, by that time, resolved to disapply the allocation plan, then the allocation plan comes into force on the day the House is dissolved or expires.
 
 ## 80: Correction and publication of allocation plans
 
@@ -850,7 +850,7 @@ In this subpart,—
 
   - **(b)** must, for advisory purposes, be presented to the House of Representatives as soon as practicable after it is issued; and
 
-  - **(c)** to avoid doubt, may not be disapplied by the House of Representatives under section 79(3)(b).
+  - **(c)** to avoid doubt, may not be disapplied by the House of Representatives under section 79(3)﻿(b).
 
 - **(3)** The Minister must, as soon as practicable after an allocation plan or a corrected allocation plan comes into force, ensure that—
 
@@ -930,7 +930,7 @@ The Minister must, when considering the criteria and methodologies to be include
 
   - **(e)** of the date by which the person must supply the information (which date must not be earlier than 20 working days after the date on which notice is given).
 
-- **(6)** The Minister may consult further with any person the Minister thinks fit either before or after the expiry of the period specified in subsection (5)(e) for providing information.
+- **(6)** The Minister may consult further with any person the Minister thinks fit either before or after the expiry of the period specified in subsection (5)﻿(e) for providing information.
 
 - **(7)** Taking into account any information supplied under subsection (5), and any consultation under subsection (6), the Minister must—
 
@@ -938,7 +938,7 @@ The Minister must, when considering the criteria and methodologies to be include
 
   - **(b)** make a determination of the matters specified in subsection (4).
 
-- **(8)** As soon as practicable after making a determination under subsection (7)(b), the Minister must—
+- **(8)** As soon as practicable after making a determination under subsection (7)﻿(b), the Minister must—
 
   - **(a)** publish the determination in the *Gazette*; and
 
@@ -972,13 +972,13 @@ The Minister must, when considering the criteria and methodologies to be include
 
 - **(3)** A person who—
 
-  - **(a)** receives a notice issued under subsection (2)(a) must supply the records, data, or information requested within the time frame specified in the notice; and
+  - **(a)** receives a notice issued under subsection (2)﻿(a) must supply the records, data, or information requested within the time frame specified in the notice; and
 
   - **(b)** fails to respond within the specified time frame for supply of records, data, or information under subsection 2(a) may—
 
     - **(i)** not receive any further allocation of New Zealand units until the person supplies the information; and
 
-    - **(ii)** commit an offence under section 131(1)(a) or 133(1)(d) as if the reference to the chief executive in those sections were to the Minister, and the reference to section 94 in section 131(1)(a) was to this section.
+    - **(ii)** commit an offence under section 131(1)﻿(a) or 133(1)﻿(d) as if the reference to the chief executive in those sections were to the Minister, and the reference to section 94 in section 131(1)﻿(a) was to this section.
 
 ## 84: New determination made in accordance with allocation plan
 
@@ -1002,7 +1002,7 @@ The Minister must, when considering the criteria and methodologies to be include
 
     - **(ii)** applied to the Minister for an allocation in accordance with the applicable allocation plan.
 
-- **(2)** However, the Minister may only make a new determination in accordance with an allocation plan that provides for the matters in section 71 if subsection (1)(a) or (b) applies.
+- **(2)** However, the Minister may only make a new determination in accordance with an allocation plan that provides for the matters in section 71 if subsection (1)﻿(a) or (b) applies.
 
 - **(3)** In making a new determination, the Minister must,—
 
@@ -1010,11 +1010,11 @@ The Minister must, when considering the criteria and methodologies to be include
 
   - **(b)** if the Minister considers that he or she does not have sufficient information to make the new determination of the matters specified in section 82(4), follow the process in section 82, except that the reference to—
 
-    - **(i)** 40 working days in section 82(2)(c) must be read as 20 working days; and
+    - **(i)** 40 working days in section 82(2)﻿(c) must be read as 20 working days; and
 
-    - **(ii)** 20 working days in section 82(5)(e) must be read as 10 working days.
+    - **(ii)** 20 working days in section 82(5)﻿(e) must be read as 10 working days.
 
-- **(4)** If subsection (3)(a) applies, the Minister must—
+- **(4)** If subsection (3)﻿(a) applies, the Minister must—
 
   - **(a)** give notice of the matters specified in section 82(5) to the following persons:
 
@@ -1024,7 +1024,7 @@ The Minister must, when considering the criteria and methodologies to be include
 
   - **(b)** comply with section 82(6) to (8) as if the notice given under paragraph (a) had been given under section 82(5).
 
-- **(5)** If the Minister has provided notice of the matters specified in section 82(5) in accordance with subsection (4), the reference to 20 working days in section 82(5)(e) must be read as 10 working days.
+- **(5)** If the Minister has provided notice of the matters specified in section 82(5) in accordance with subsection (4), the reference to 20 working days in section 82(5)﻿(e) must be read as 10 working days.
 
 - **(6)** Any new determination made in accordance with subsection (3)—
 
@@ -1074,7 +1074,7 @@ The Minister must, when considering the criteria and methodologies to be include
 
   - **(a)** transferred to a conversion account in accordance with section 30E; or
 
-  - **(b)** allocated to pre-1990 forest land owners in accordance with section 71(2)(b)(ii) and that have not been transferred to a cancellation account; or
+  - **(b)** allocated to pre-1990 forest land owners in accordance with section 71(2)﻿(b)﻿(ii) and that have not been transferred to a cancellation account; or
 
   - **(c)** transferred to a cancellation account.
 
@@ -1090,7 +1090,7 @@ The Minister must, when considering the criteria and methodologies to be include
 
   - **(a)** transferred to a conversion account in accordance with section 30E; or
 
-  - **(b)** allocated to pre-1990 forest land owners in accordance with section 71(2)(b)(ii) and that have not been transferred to a cancellation account and are held subject to section 71(6)(b); or
+  - **(b)** allocated to pre-1990 forest land owners in accordance with section 71(2)﻿(b)﻿(ii) and that have not been transferred to a cancellation account and are held subject to section 71(6)﻿(b); or
 
   - **(c)** transferred to a cancellation account.
 
@@ -1176,7 +1176,7 @@ The Minister must, when considering the criteria and methodologies to be include
 
   - **(b)** may publish the information specified in subsection (1), in whole or in part, at any other time and in whatever manner and format that the chief executive considers appropriate.
 
-- **(3)** The chief executive is not required to publish the information required under subsection (1)(e) in respect of an activity if the chief executive is satisfied that publishing the information would result in the disclosure of a participant’s individual emissions, unless—
+- **(3)** The chief executive is not required to publish the information required under subsection (1)﻿(e) in respect of an activity if the chief executive is satisfied that publishing the information would result in the disclosure of a participant’s individual emissions, unless—
 
   - **(a)** the participant to whom the information relates has consented to the publication of the information; or
 
@@ -1392,7 +1392,7 @@ The chief executive may pay, or a District Court Judge may order the chief execu
 
 - **(5)** An enforcement officer who exercises the power of investigation under this section may be accompanied by any person or persons reasonably necessary to assist the enforcement officer with the investigation.
 
-- **(6)** A person who provides assistance under subsection (5) may exercise the powers provided to enforcement officers under subsection (2)(a) to (c).
+- **(6)** A person who provides assistance under subsection (5) may exercise the powers provided to enforcement officers under subsection (2)﻿(a) to (c).
 
 - **(7)** Nothing in this section limits the privilege against self-incrimination.
 
@@ -1420,7 +1420,7 @@ The chief executive may pay, or a District Court Judge may order the chief execu
 
 - **(3)** An enforcement officer may not enter a dwellinghouse or marae unless that enforcement officer is accompanied by a member of the police.
 
-- **(4)** A person who provides assistance under subsection (2)(d) may exercise the powers provided to enforcement officers under subsection (2)(a), (b), (c), and (f).
+- **(4)** A person who provides assistance under subsection (2)﻿(d) may exercise the powers provided to enforcement officers under subsection (2)﻿(a), (b), (c), and (f).
 
 ## 102: Proof of authority must be produced
 
@@ -1490,9 +1490,9 @@ No enforcement officer or person called upon to assist an enforcement officer wh
 
   - **(b)** whether the person is a participant in respect of an activity listed in Schedule 3 or is eligible to register as a participant in respect of an activity listed in Schedule 4:
 
-  - **(c)** the correct application of any provision contained in regulations made under section 163(1)(a) to (c) in respect of a particular matter specified in the person’s application:
+  - **(c)** the correct application of any provision contained in regulations made under section 163(1)﻿(a) to (c) in respect of a particular matter specified in the person’s application:
 
-  - **(d)** any other matters prescribed in regulations made under section 168(1)(b).
+  - **(d)** any other matters prescribed in regulations made under section 168(1)﻿(b).
 
 - **(2)** Every application under subsection (1) must—
 
@@ -1684,7 +1684,7 @@ At any time after an emissions ruling is made, the chief executive may, by notic
 
   - **(b)** be submitted in accordance with section 65(3).
 
-- **(5)** Following the submission of a final emissions return under this section, the person submitting the return must, within 20 working days, surrender the number of units in the assessment under section 65(2)(c)(i).
+- **(5)** Following the submission of a final emissions return under this section, the person submitting the return must, within 20 working days, surrender the number of units in the assessment under section 65(2)﻿(c)﻿(i).
 
 ## 119: Power to extend date for emissions returns
 
@@ -1722,7 +1722,7 @@ An amendment made to an emissions return under section 120, or an assessment mad
 
   - **(c)** the right of the person to seek a review of the decision under section 144.
 
-- **(2)** A notice under subsection (1) must, if relevant, be accompanied by a penalty notice under section 134(3)(b).
+- **(2)** A notice under subsection (1) must, if relevant, be accompanied by a penalty notice under section 134(3)﻿(b).
 
 - **(3)** If the amendment or assessment results in a liability for the person to surrender units or any additional units, the participant must surrender those units within 90 days after the date of the notice under subsection (1).
 
@@ -1768,7 +1768,7 @@ An amendment made to an emissions return under section 120, or an assessment mad
 
   - **(b)** if not all the units transferred in error are repaid under paragraph (a), repay, within 30 working days of the date of the notice, the outstanding number of units by transferring units to the Crown holding account designated in the notice.
 
-- **(3)** Units repaid by any person under subsection (2)(b) must be of a type that may be transferred to a surrender account at the time the unit is repaid.
+- **(3)** Units repaid by any person under subsection (2)﻿(b) must be of a type that may be transferred to a surrender account at the time the unit is repaid.
 
 ## 126: Obligation to surrender or repay units not suspended by review or appeal
 
@@ -1880,7 +1880,7 @@ Every person to whom section 99(1) applies who knowingly acts in contravention o
 
   - **(h)** wilfully interferes with any survey, investigation, test, or measurement carried out by an enforcement officer or a person assisting an enforcement officer under section 100; or
 
-  - **(i)** refuses to provide information that an enforcement officer has demanded from that person under section 100(2)(d).
+  - **(i)** refuses to provide information that an enforcement officer has demanded from that person under section 100(2)﻿(d).
 
 - **(2)** Every person who is convicted of an offence against subsection (1) is liable on summary conviction,—
 
@@ -1930,31 +1930,31 @@ Every person to whom section 99(1) applies who knowingly acts in contravention o
 
   - **(b)** pay to the chief executive an excess emissions penalty of $30 for each unit that,—
 
-    - **(i)** if subsection (1)(a) applies, the person fails to surrender by the due date; or
+    - **(i)** if subsection (1)﻿(a) applies, the person fails to surrender by the due date; or
 
-    - **(ii)** if subsection (1)(b) applies, the person is required to surrender under section 123(3) or repay under section 123(6); or
+    - **(ii)** if subsection (1)﻿(b) applies, the person is required to surrender under section 123(3) or repay under section 123(6); or
 
-    - **(iii)** if subsection (1)(c) applies, the person fails to repay by the due date.
+    - **(iii)** if subsection (1)﻿(c) applies, the person fails to repay by the due date.
 
 - **(3)** If a person is liable to an excess emissions penalty under subsection (2), the chief executive must give a notice to the person that,—
 
-  - **(a)** if subsection (1)(a) or (c) applies,—
+  - **(a)** if subsection (1)﻿(a) or (c) applies,—
 
     - **(i)** refers to the person’s failure to surrender units by the due date as required under section 65(4), 118(5), 189, 191, or 193, as applicable, or repay units by the due date under section 125; and
 
     - **(ii)** sets out the number of units required to be surrendered or repaid; and
 
-    - **(iii)** sets out the amount of the excess emissions penalty to which the person is liable under subsection (2)(b); and
+    - **(iii)** sets out the amount of the excess emissions penalty to which the person is liable under subsection (2)﻿(b); and
 
     - **(iv)** requires the person to surrender or repay the units specified in subparagraph (ii), and pay the penalty specified in subparagraph (iii) to the chief executive, within 20 working days of the date of the notice; and
 
     - **(v)** advises that, unless both the units are surrendered or repaid and the penalty paid in full by the due date, interest on the amount of the penalty will accrue in accordance with section 137; or
 
-  - **(b)** if subsection (1)(b) applies,—
+  - **(b)** if subsection (1)﻿(b) applies,—
 
     - **(i)** refers to the relevant notice under section 123(1); and
 
-    - **(ii)** sets out the amount of the excess emissions penalty to which the person is liable under subsection (2)(b); and
+    - **(ii)** sets out the amount of the excess emissions penalty to which the person is liable under subsection (2)﻿(b); and
 
     - **(iii)** requires the person to pay the penalty specified in subparagraph (ii) within the period in which the person must surrender units under section 123(3) or repay units under section 123(6); and
 
@@ -1964,9 +1964,9 @@ Every person to whom section 99(1) applies who knowingly acts in contravention o
 
 ## 135: Reductions in penalty
 
-- **(1)** The chief executive may reduce the excess emissions penalty imposed by section 134(2)(b)(i) or (iii) by up to 100%, if the person voluntarily discloses the failure to surrender or repay units before receiving a penalty notice under section 134.
+- **(1)** The chief executive may reduce the excess emissions penalty imposed by section 134(2)﻿(b)﻿(i) or (iii) by up to 100%, if the person voluntarily discloses the failure to surrender or repay units before receiving a penalty notice under section 134.
 
-- **(2)** The chief executive may reduce the excess emissions penalty imposed by section 134(2)(b)(ii) by up to 100%, if—
+- **(2)** The chief executive may reduce the excess emissions penalty imposed by section 134(2)﻿(b)﻿(ii) by up to 100%, if—
 
   - **(a)** the person voluntarily disclosed that an emissions return submitted by the person contained incorrect information, or that the person failed to file a return when required to do so, before the chief executive or an enforcement officer—
 
@@ -1984,7 +1984,7 @@ Every person to whom section 99(1) applies who knowingly acts in contravention o
 
   - **(a)** is or was liable following an amendment under section 120 or an assessment under section 121 to surrender units (or additional units) or to repay units, in respect of any period covered by, or that should have been covered by, an emissions return; and
 
-  - **(b)** is convicted of an offence against section 132(1)(c) to (f) or 133 in relation to that period.
+  - **(b)** is convicted of an offence against section 132(1)﻿(c) to (f) or 133 in relation to that period.
 
 - **(2)** If this section applies, the person is liable, in addition to any penalty imposed in respect of the offence, to—
 
@@ -2012,9 +2012,9 @@ Every person to whom section 99(1) applies who knowingly acts in contravention o
 
 - **(1)** This section applies if a person—
 
-  - **(a)** has failed to surrender or repay units when required to do so and is liable to pay an excess emissions penalty in relation to those units under section 134(2)(b)(i) or (iii); or
+  - **(a)** has failed to surrender or repay units when required to do so and is liable to pay an excess emissions penalty in relation to those units under section 134(2)﻿(b)﻿(i) or (iii); or
 
-  - **(b)** is required to surrender or repay units under section 123 and is liable to pay an excess emissions penalty in relation to those units under section 134(2)(b)(ii); or
+  - **(b)** is required to surrender or repay units under section 123 and is liable to pay an excess emissions penalty in relation to those units under section 134(2)﻿(b)﻿(ii); or
 
   - **(c)** is required to surrender units and pay an excess emissions penalty under section 136; or
 
@@ -2076,7 +2076,7 @@ Every person to whom section 99(1) applies who knowingly acts in contravention o
 
   - **(Y)** is the amount of penalty and interest that, having been paid, is caused to be refunded in accordance with the outcome of a successful appeal; and
 
-  - **(Z)** is the rate of interest specified by the Governor-General by Order in Council made under section 137(2)(a).
+  - **(Z)** is the rate of interest specified by the Governor-General by Order in Council made under section 137(2)﻿(a).
 
 ## 139: Liability of body corporate
 
@@ -2094,7 +2094,7 @@ If a body corporate is convicted of an offence under this Part, every director a
 
 - **(1)** Any act or omission on behalf of a body corporate or other person (the *principal*) by a director, agent, or employee of the principal is to be treated for the purposes of this Act as being also the act or omission of the principal.
 
-- **(2)** Despite subsection (1), if a principal is charged under this Part in relation to the act or omission of an agent for an offence against any of sections 132(1)(c) to (f) or 133, it is a defence to the charge if the principal proves that the principal took all reasonable steps to prevent the commission of the offence or the commission of offences of that kind.
+- **(2)** Despite subsection (1), if a principal is charged under this Part in relation to the act or omission of an agent for an offence against any of sections 132(1)﻿(c) to (f) or 133, it is a defence to the charge if the principal proves that the principal took all reasonable steps to prevent the commission of the offence or the commission of offences of that kind.
 
 ## 142: Limitation period for commencement of proceedings
 
@@ -2188,7 +2188,7 @@ If a party to any proceedings before the District Court under section 145 is dis
 
       - **(C)** any other address, if the person has notified the chief executive that the person accepts notices at the address.
 
-- **(3)** A notice given by post under subsection (2)(b)(iv) is to be treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+- **(3)** A notice given by post under subsection (2)﻿(b)﻿(iv) is to be treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
 
 ## 148: Giving of notices to chief executive
 
@@ -2210,7 +2210,7 @@ If a party to any proceedings before the District Court under section 145 is dis
 
       - **(C)** post to the post office box number for the office.
 
-- **(3)** A notice given by post under subsection (2)(b)(ii)(C) is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+- **(3)** A notice given by post under subsection (2)﻿(b)﻿(ii)﻿(C) is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
 
 ## 149: Sharing information
 
@@ -2318,9 +2318,9 @@ If a party to any proceedings before the District Court under section 145 is dis
 
   - **(c)** submit a single annual emissions return for the consolidated group in respect of a year, which must—
 
-    - **(i)** meet the requirements of section 65(2) in respect of the activities listed in the notice under section 150(4)(a)(ii) or 151(2)(a)(ii) carried out by each member of the consolidated group:
+    - **(i)** meet the requirements of section 65(2) in respect of the activities listed in the notice under section 150(4)﻿(a)﻿(ii) or 151(2)﻿(a)﻿(ii) carried out by each member of the consolidated group:
 
-    - **(ii)** be signed by the nominated entity in accordance with section 65(2)(f) on behalf of the consolidated group.
+    - **(ii)** be signed by the nominated entity in accordance with section 65(2)﻿(f) on behalf of the consolidated group.
 
 - **(2)** Each member of a consolidated group is jointly and severally liable to surrender the amount of units assessed in relation to the consolidated group in any year, and that joint and several liability is in substitution for any liability of those members under this Part or Part 5 individually in respect of units to be surrendered for that year (to the extent that the surrender obligation relates to a period when the entity is a member of the consolidated group).
 
@@ -2350,7 +2350,7 @@ If a party to any proceedings before the District Court under section 145 is dis
 
   - **(c)** must submit any emissions return required by section 191 or 193 on behalf of any member when a member is required to do so; and
 
-  - **(d)** must sign any emissions return referred to above in accordance with section 65(2)(f) on behalf of the consolidated group.
+  - **(d)** must sign any emissions return referred to above in accordance with section 65(2)﻿(f) on behalf of the consolidated group.
 
 - **(2)** Section 153(2) to (5) apply to the liability to surrender units or entitlement to be transferred units in relation to an emissions return referred to in this section as if the references to a year were a reference to the period covered by the emissions return.
 
@@ -2370,17 +2370,17 @@ If a party to any proceedings before the District Court under section 145 is dis
 
 - **(2)** An entity is treated as having ceased to be a member of a consolidated group,—
 
-  - **(a)** if subsection (1)(a) applies, with effect from the date of receipt by the chief executive of the notice of election to cease to be a member of the consolidated group; and
+  - **(a)** if subsection (1)﻿(a) applies, with effect from the date of receipt by the chief executive of the notice of election to cease to be a member of the consolidated group; and
 
-  - **(b)** if subsection (1)(b) applies, with effect from the date on which the entity ceased to be a member of the group in respect of which it is eligible to be a member of the consolidated group; and
+  - **(b)** if subsection (1)﻿(b) applies, with effect from the date on which the entity ceased to be a member of the group in respect of which it is eligible to be a member of the consolidated group; and
 
-  - **(c)** if subsection (1)(c) applies, with effect from the date the participant’s name is removed from the register of participants under section 58 or 59; and
+  - **(c)** if subsection (1)﻿(c) applies, with effect from the date the participant’s name is removed from the register of participants under section 58 or 59; and
 
-  - **(d)** if subsection (1)(d) applies, with effect from the date of receipt by the chief executive of the notice under section 152(3) notifying that the entity has ceased to be the nominated entity for the group; and
+  - **(d)** if subsection (1)﻿(d) applies, with effect from the date of receipt by the chief executive of the notice under section 152(3) notifying that the entity has ceased to be the nominated entity for the group; and
 
-  - **(e)** if subsection (1)(e) applies, with effect from the date on which the consolidated group ceased to have a nominated entity.
+  - **(e)** if subsection (1)﻿(e) applies, with effect from the date on which the consolidated group ceased to have a nominated entity.
 
-- **(3)** Subsection (1)(e) does not apply if—
+- **(3)** Subsection (1)﻿(e) does not apply if—
 
   - **(a)** the nominated entity ceases to be the nominated entity by reason of being liquidated; and
 
@@ -2392,11 +2392,11 @@ If a party to any proceedings before the District Court under section 145 is dis
 
   - **(a)** the chief executive receiving a notice under—
 
-    - **(i)** subsection (1)(a); or
+    - **(i)** subsection (1)﻿(a); or
 
     - **(ii)** section 152(3); or
 
-  - **(b)** the chief executive becoming aware that subsection (1)(b) or (e) applies; or
+  - **(b)** the chief executive becoming aware that subsection (1)﻿(b) or (e) applies; or
 
   - **(c)** the member being removed from the register of participants under section 58 or 59.
 
@@ -2420,7 +2420,7 @@ If an entity ceases to be a member of a consolidated group, the entity—
 
   - **(c)** may, if there are 25 or more persons (other than trustees) who jointly carry out an activity that relates to owning land, be described on the register of participants under section 56 or 57 in a manner prescribed in regulations.
 
-- **(3)** To avoid doubt, this section does not apply to persons who jointly carry out an activity listed in Schedule 3 but would not if they carried out that activity individually be a participant under section 54(1)(a).
+- **(3)** To avoid doubt, this section does not apply to persons who jointly carry out an activity listed in Schedule 3 but would not if they carried out that activity individually be a participant under section 54(1)﻿(a).
 
 ## 158: Compensation for participants where public works result in liability to surrender units
 
@@ -2632,9 +2632,9 @@ If an entity ceases to be a member of a consolidated group, the entity—
 
   - **(c)** generally or at any specified time of each year.
 
-- **(3)** A regulation made under subsection (1)(a) to (d) may have retrospective effect if the regulation is expressed to apply from the commencement of the year in which it is made, or in respect of a period after any particular date within the year in which it is made.
+- **(3)** A regulation made under subsection (1)﻿(a) to (d) may have retrospective effect if the regulation is expressed to apply from the commencement of the year in which it is made, or in respect of a period after any particular date within the year in which it is made.
 
-- **(4)** A regulation made under subsection (1)(b), and any associated regulations made under other paragraphs of subsection (1),—
+- **(4)** A regulation made under subsection (1)﻿(b), and any associated regulations made under other paragraphs of subsection (1),—
 
   - **(a)** may, without limiting subsection (1), relate to emissions or removals that—
 
@@ -2646,13 +2646,13 @@ If an entity ceases to be a member of a consolidated group, the entity—
 
   - **(c)** must not cover any emissions in respect of which another person is required to surrender units or any removals of greenhouse gases in respect of which another person is entitled to a transfer of New Zealand units under this Act.
 
-- **(5)** In making a recommendation in relation to a regulation under subsection (1)(a) or (b), the Minister must have regard to New Zealand’s international obligations (if any) in respect of the collection of data and information relating to, and the measurement of, emissions and removals from the activity.
+- **(5)** In making a recommendation in relation to a regulation under subsection (1)﻿(a) or (b), the Minister must have regard to New Zealand’s international obligations (if any) in respect of the collection of data and information relating to, and the measurement of, emissions and removals from the activity.
 
-- **(6)** Any guidelines or standards issued by the chief executive under regulations made under subsection (1)(d) are regulations for the purposes of the Regulations (Disallowance) Act 1989, but not for the purposes of the Acts and Regulations Publication Act 1989.
+- **(6)** Any guidelines or standards issued by the chief executive under regulations made under subsection (1)﻿(d) are regulations for the purposes of the Regulations (Disallowance) Act 1989, but not for the purposes of the Acts and Regulations Publication Act 1989.
 
 ## 164: Regulations relating to unique emissions factors
 
-If regulations made under section 163(1)(b) require emissions or removals to be calculated by reference to a default emissions factor, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+If regulations made under section 163(1)﻿(b) require emissions or removals to be calculated by reference to a default emissions factor, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
 - **(a)** providing for a process by which a participant may apply to the chief executive for approval to use a unique emissions factor:
 
@@ -2758,7 +2758,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
   - **(b)** prescribing matters in respect of which applications for emissions rulings may be made; and
 
-  - **(c)** prescribing the manner in which 25 or more owners of land may be described in the register of participants under section 56 or 57, for the purposes of section 157(2)(c); and
+  - **(c)** prescribing the manner in which 25 or more owners of land may be described in the register of participants under section 56 or 57, for the purposes of section 157(2)﻿(c); and
 
   - **(d)** prescribing forest species that are tree weeds for the purposes of section 184; and
 
@@ -2952,7 +2952,7 @@ Sections 169 to 176 do not affect the application of sections 22 to 25 of the St
 
   - **(b)** the landowner had no control over the decision.
 
-- **(2)** If the chief executive is satisfied that the criteria specified in subsection (1)(a) and (b) are met, the third party is to be treated as the person carrying out the activity.
+- **(2)** If the chief executive is satisfied that the criteria specified in subsection (1)﻿(a) and (b) are met, the third party is to be treated as the person carrying out the activity.
 
 - **(3)** To avoid doubt, for the purposes of this Act, no person, other than a landowner or, in the circumstances in subsection (2), a third party, is to be treated as carrying out an activity listed in Part 1 of Schedule 3.
 
@@ -3040,9 +3040,9 @@ Sections 169 to 176 do not affect the application of sections 22 to 25 of the St
 
   - **(b)** notify the applicant that the land has been declared exempt land.
 
-- **(5)** Despite subsection (3)(a), the chief executive may, at his or her discretion, accept applications after the date specified in that subsection.
+- **(5)** Despite subsection (3)﻿(a), the chief executive may, at his or her discretion, accept applications after the date specified in that subsection.
 
-- **(6)** The following rules apply for the purposes of determining, under subsection (2)(b), whether an area of pre-1990 forest land was owned on 1 September 2007 by a person or persons who, along with any associated persons, owned in total less than 50 hectares of pre-1990 forest land:
+- **(6)** The following rules apply for the purposes of determining, under subsection (2)﻿(b), whether an area of pre-1990 forest land was owned on 1 September 2007 by a person or persons who, along with any associated persons, owned in total less than 50 hectares of pre-1990 forest land:
 
   - **(a)** the chief executive must consider only pre-1990 forest land in respect of which the person or associated person was a landowner on 1 September 2007; and
 
@@ -3080,7 +3080,7 @@ Sections 169 to 176 do not affect the application of sections 22 to 25 of the St
 
 - **(4)** An application for an exemption under subsection (3) must—
 
-  - **(a)** be submitted to the chief executive before the date notified under subsection (2)(c); and
+  - **(a)** be submitted to the chief executive before the date notified under subsection (2)﻿(c); and
 
   - **(b)** be in the prescribed form and accompanied by the prescribed fee (if any); and
 
@@ -3146,7 +3146,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
 - **(2)** If this subsection applies, the participant must,—
 
-  - **(a)** for the purposes of sections 62(b) and 65(2)(b), apply any prescribed methodology and calculate and record the emissions from the activity as if the trees cleared from the pre-1990 forest land were trees of the age and species of the oldest trees of the predominant species (as determined by regulations made under section 163) cleared from the pre-1990 forest land during the previous 9 years; and
+  - **(a)** for the purposes of sections 62(b) and 65(2)﻿(b), apply any prescribed methodology and calculate and record the emissions from the activity as if the trees cleared from the pre-1990 forest land were trees of the age and species of the oldest trees of the predominant species (as determined by regulations made under section 163) cleared from the pre-1990 forest land during the previous 9 years; and
 
   - **(b)** surrender units under this Act based on emissions calculated and recorded in accordance with paragraph (a).
 
@@ -3186,7 +3186,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
     - **(iv)** is signed by the person submitting the application; and
 
-  - **(b)** has surrendered, within 20 working days of submission of the emissions return under paragraph (a), the number of units listed in the assessment under paragraph (a)(ii); and
+  - **(b)** has surrendered, within 20 working days of submission of the emissions return under paragraph (a), the number of units listed in the assessment under paragraph (a)﻿(ii); and
 
   - **(c)** complies with subsection (1), if applicable.
 
@@ -3226,11 +3226,11 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
 - **(6)** If the chief executive—
 
-  - **(a)** registers a person as a participant under section 57 in relation to an activity listed in Part 1 of Schedule 4, the chief executive must notify under section 57(6)(b),—
+  - **(a)** registers a person as a participant under section 57 in relation to an activity listed in Part 1 of Schedule 4, the chief executive must notify under section 57(6)﻿(b),—
 
-    - **(i)** if section 187(1)(a) applies, any person with a registered forestry right or registered lease in respect of the post-1989 forest land; or
+    - **(i)** if section 187(1)﻿(a) applies, any person with a registered forestry right or registered lease in respect of the post-1989 forest land; or
 
-    - **(ii)** if section 187(1)(b) applies, the landowner of the post-1989 forest land; or
+    - **(ii)** if section 187(1)﻿(b) applies, the landowner of the post-1989 forest land; or
 
   - **(b)** receives an application to add a carbon accounting area and is satisfied as to the matters specified in subsection (5), the chief executive must—
 
@@ -3246,7 +3246,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
   - **(a)** an application under section 58 for the removal of a person’s name from the register as a participant in relation to an activity listed in Part 1 of Schedule 4, or is satisfied under section 59(2) that the person has ceased to carry out the activity, the chief executive must—
 
-    - **(i)** notify under section 58(3)(c) or 59(2)(b),—
+    - **(i)** notify under section 58(3)﻿(c) or 59(2)﻿(b),—
 
       - **(A)** if the landowner is the participant, the holder of any registered forestry right or registered lease in respect of the post-1989 forest land; or
 
@@ -3254,7 +3254,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
     - **(ii)** remove the person’s name from the register—
 
-      - **(A)** 10 working days after the date of the notification under section 58(3)(c); or
+      - **(A)** 10 working days after the date of the notification under section 58(3)﻿(c); or
 
       - **(B)** as required under section 59(2):
 
@@ -3268,7 +3268,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
     - **(ii)** update the participant's record to reflect the changes made to the participant's carbon accounting areas and notify the participant accordingly.
 
-- **(8)** A change made to the participant’s record under subsection (6)(b)(ii) or (7)(b)(ii) has effect on and from the date of the relevant notice given under subsection (6)(b)(ii) or (7)(b)(ii), as the case may be.
+- **(8)** A change made to the participant’s record under subsection (6)﻿(b)﻿(ii) or (7)﻿(b)﻿(ii) has effect on and from the date of the relevant notice given under subsection (6)﻿(b)﻿(ii) or (7)﻿(b)﻿(ii), as the case may be.
 
 - **(9)** Despite section 57(8), a person who has terminated a forest sink covenant registered under section 67ZD of the Forests Act 1949 and then registers as a participant in respect of that land is to be treated as being a participant in respect of the post-1989 forest land from the date the covenant was registered on the land under section 67ZD of the Forests Act 1949.
 
@@ -3320,7 +3320,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
   - **(a)** must, in respect of each carbon accounting area covered by the return,—
 
-    - **(i)** contain the information specified in section 65(2)(a) to (d); and
+    - **(i)** contain the information specified in section 65(2)﻿(a) to (d); and
 
     - **(ii)** assess liability to surrender units, taking into account section 190; and
 
@@ -3328,7 +3328,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
   - **(b)** may contain an assessment of the participant’s net liability to surrender or repay units or net entitlement to receive New Zealand units as referred to in subsection (8); and
 
-  - **(c)** must comply with section 65(2)(e) and (f); and
+  - **(c)** must comply with section 65(2)﻿(e) and (f); and
 
   - **(d)** must be submitted in accordance with section 65(3).
 
@@ -3342,7 +3342,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
     - **(ii)** the net number of units assessed as the participant’s liability to surrender or entitlement to receive in respect of the carbon accounting area under the return submitted under subsection (4).
 
-- **(7)** If the assessment referred to in subsection (6)(b) shows that the person would be—
+- **(7)** If the assessment referred to in subsection (6)﻿(b) shows that the person would be—
 
   - **(a)** entitled to fewer units for removals from the carbon accounting area in respect of the return submitted under subsection (4) than the net units that have been transferred in respect of returns under subsection (3), the person is liable to repay the number of units transferred in excess of the entitlement in the return under subsection (4); or
 
@@ -3436,7 +3436,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
   - **(e)** be signed by the participant or former participant.
 
-- **(3)** A person required to submit an emissions return in accordance with this section must, by the same date by which a return is required to be submitted under subsection (1), surrender the total number of units that could be required to be surrendered for the post-1989 forest land covered by the return (calculated by adding together the figures for each carbon accounting area referred to in subsection (2)(c) together).
+- **(3)** A person required to submit an emissions return in accordance with this section must, by the same date by which a return is required to be submitted under subsection (1), surrender the total number of units that could be required to be surrendered for the post-1989 forest land covered by the return (calculated by adding together the figures for each carbon accounting area referred to in subsection (2)﻿(c) together).
 
 - **(4)** An emissions return under this section must be submitted in the prescribed manner and format.
 
@@ -3456,7 +3456,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
     - **(ii)** the holder of the registered forestry right or registered lease, or the other party to the Crown conservation contract, as applicable (the **new participant**), is, from the date of registration of the forestry right or lease or the date of entry into the contract, the participant in respect of the relevant activity listed in Part 1 of Schedule 4 in respect of the post-1989 forest land.
 
-- **(2)** If subsection (1)(a) or (b) applies,—
+- **(2)** If subsection (1)﻿(a) or (b) applies,—
 
   - **(a)** in the case of a transferor and transferee, the transferor and transferee must, within 10 working days of the date of transfer of the land, registered forestry right, or registered lease, or the Crown conservation contract (or, in the case of transmission, as soon as practicable), notify the chief executive of the transfer; and
 
@@ -3596,9 +3596,9 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
   - **(b)** must submit an emissions return in respect of the period commencing on 1 January 2008 and ending on 31 December 2009.
 
-- **(2)** Section 65 applies to the return submitted under subsection (1)(b) with all necessary modifications, as if each reference to a year were a reference to the period commencing on 1 January 2008 and ending on 31 December 2009.
+- **(2)** Section 65 applies to the return submitted under subsection (1)﻿(b) with all necessary modifications, as if each reference to a year were a reference to the period commencing on 1 January 2008 and ending on 31 December 2009.
 
-- **(3)** For all other purposes of this Act, the emissions return submitted under subsection (1)(b) is to be treated as an annual emissions return.
+- **(3)** For all other purposes of this Act, the emissions return submitted under subsection (1)﻿(b) is to be treated as an annual emissions return.
 
 - **(4)** Despite anything in this Act, a participant who carries out an activity listed in Part 1 of Schedule 3 may not submit an emissions return before 1 January 2010.
 
@@ -3618,15 +3618,15 @@ Despite anything in this Act, the first emissions return submitted by a person t
 
 - **(2)** If the chief executive registers a person as a participant under section 57 in respect of an activity listed in Part 3 of Schedule 4,—
 
-  - **(a)** the chief executive must notify, under section 57(6)(b), every person who is registered under section 56 in respect of an activity in Part 2 of Schedule 3; and
+  - **(a)** the chief executive must notify, under section 57(6)﻿(b), every person who is registered under section 56 in respect of an activity in Part 2 of Schedule 3; and
 
   - **(b)** the registration takes effect 12 months from the date of the notice issued under section 57(6).
 
 - **(3)** If the chief executive has received an application under section 58 for removal of a person’s name from the register as a participant in respect of an activity listed in Part 3 of Schedule 4, the chief executive must—
 
-  - **(a)** notify, under section 58(3)(c), every person who is registered under section 56 in respect of an activity listed in Part 2 of Schedule 3; and
+  - **(a)** notify, under section 58(3)﻿(c), every person who is registered under section 56 in respect of an activity listed in Part 2 of Schedule 3; and
 
-  - **(b)** remove, under section 58(4), the applicant’s name from the register on the date that is 48 months after the notice issued under section 58(3)(b) and (c).
+  - **(b)** remove, under section 58(4), the applicant’s name from the register on the date that is 48 months after the notice issued under section 58(3)﻿(b) and (c).
 
 ## 199: Historical information sufficient to satisfy chief executive
 
@@ -3752,7 +3752,7 @@ A participant who carries out the activity of mining coal, where the volume of c
 
 - **(2)** If the chief executive registers a person as a participant under section 57 in respect of an activity listed in Part 4 of Schedule 4,—
 
-  - **(a)** the chief executive must notify, under section 57(6)(b), every person who—
+  - **(a)** the chief executive must notify, under section 57(6)﻿(b), every person who—
 
     - **(i)** mines—
 
@@ -3766,7 +3766,7 @@ A participant who carries out the activity of mining coal, where the volume of c
 
 - **(3)** If the chief executive has received an application under section 58 for removal of a person’s name from the register as a participant in respect of an activity listed in Part 4 of Schedule 4, the chief executive must—
 
-  - **(a)** notify, under section 58(3)(c), every person who—
+  - **(a)** notify, under section 58(3)﻿(c), every person who—
 
     - **(i)** mines—
 
@@ -3776,9 +3776,9 @@ A participant who carries out the activity of mining coal, where the volume of c
 
     - **(ii)** is registered under section 56; and
 
-  - **(b)** remove, under section 58(4), the applicant’s name from the register on the date that is 48 months after the date of the notice issued under section 58(3)(b) and (c).
+  - **(b)** remove, under section 58(4), the applicant’s name from the register on the date that is 48 months after the date of the notice issued under section 58(3)﻿(b) and (c).
 
-- **(4)** Despite anything in subsection (2)(b), if the chief executive receives an application submitted under subsection (1) by 31 January 2009, registration of the applicant as a participant may take effect from 1 January 2010 if—
+- **(4)** Despite anything in subsection (2)﻿(b), if the chief executive receives an application submitted under subsection (1) by 31 January 2009, registration of the applicant as a participant may take effect from 1 January 2010 if—
 
   - **(a)** the applicant requests in the application that registration take effect from 1 January 2010; and
 
@@ -3814,7 +3814,7 @@ A participant who mines coal or mines natural gas is not required to comply with
 
 - **(2)** If the chief executive registers a person as a participant under section 57 in respect of an activity listed in Part 5 of Schedule 4,—
 
-  - **(a)** the chief executive must notify, under section 57(6)(b),—
+  - **(a)** the chief executive must notify, under section 57(6)﻿(b),—
 
     - **(i)** if the activity is listed in subpart 1 of Part 5 of Schedule 4, every person who is registered under section 56 in respect of an activity in subpart 1 of Part 5 of Schedule 3; or
 
@@ -3824,13 +3824,13 @@ A participant who mines coal or mines natural gas is not required to comply with
 
 - **(3)** If the chief executive has received an application under section 58 for removal of a person’s name from the register as a participant in respect of an activity listed in Part 5 of Schedule 4, the chief executive must—
 
-  - **(a)** notify, under section 58(3)(c),—
+  - **(a)** notify, under section 58(3)﻿(c),—
 
     - **(i)** if the activity is listed in subpart 1 of Part 5 of Schedule 4, every person who is registered under section 56 in respect of an activity in subpart 1 of Part 5 of Schedule 3; or
 
     - **(ii)** if the activity is listed in subpart 2 of Part 5 of Schedule 4, every person who is registered under section 56 in respect of an activity in subpart 3 of Part 5 of Schedule 3; and
 
-  - **(b)** remove, under section 58(4), the applicant’s name from the register on the date that is 12 months after the date of the notice issued under section 58(3)(b) and (c).
+  - **(b)** remove, under section 58(4), the applicant’s name from the register on the date that is 12 months after the date of the notice issued under section 58(3)﻿(b) and (c).
 
 ## 214: Historical information sufficient to satisfy chief executive
 
@@ -3874,7 +3874,7 @@ If a person is a participant in respect of an activity listed in Part 5 of Sched
 
 - **(2)** Despite anything in this Act,—
 
-  - **(a)** a participant to whom subsection (1)(a) applies is not liable under section 129(1)(a) for a failure to comply with section 62 in relation to the period before—
+  - **(a)** a participant to whom subsection (1)﻿(a) applies is not liable under section 129(1)﻿(a) for a failure to comply with section 62 in relation to the period before—
 
     - **(i)** section 62 comes into force; and
 
@@ -3884,9 +3884,9 @@ If a person is a participant in respect of an activity listed in Part 5 of Sched
 
     - **(i)** is liable to surrender any units or additional units required to be surrendered under section 123(3); but
 
-    - **(ii)** is not liable to pay an excess emissions penalty under section 134(2)(b)(ii) in relation to those units:
+    - **(ii)** is not liable to pay an excess emissions penalty under section 134(2)﻿(b)﻿(ii) in relation to those units:
 
-  - **(c)** if a participant to whom subsection (1) applies fails to surrender units or additional units as required under section 123(3), section 159(1)(a) applies as if the date of the notice given under section 123(3) were the date of the penalty notice given under section 134 or 136.
+  - **(c)** if a participant to whom subsection (1) applies fails to surrender units or additional units as required under section 123(3), section 159(1)﻿(a) applies as if the date of the notice given under section 123(3) were the date of the penalty notice given under section 134 or 136.
 
 ## 218: Transitional provision for voluntary reporting
 
@@ -3910,9 +3910,9 @@ If a person is a participant in respect of an activity listed in Part 5 of Sched
 
 - **(2)** Despite anything in this Act, a person to whom this section applies—
 
-  - **(a)** may (but is not required to), if the person carries out an activity in subsection (1)(a) during the relevant period, notify the chief executive under section 56 that the person is a participant in respect of the activity:
+  - **(a)** may (but is not required to), if the person carries out an activity in subsection (1)﻿(a) during the relevant period, notify the chief executive under section 56 that the person is a participant in respect of the activity:
 
-  - **(b)** may (but is not required to), if the person has notified the chief executive that the person carries out an activity in subsection (1)(a), or is a person to whom subsection (1)(b) applies, submit an annual emissions return under section 65 or an emissions return under section 66 or 118 in respect of the activity and the period in subsection (1):
+  - **(b)** may (but is not required to), if the person has notified the chief executive that the person carries out an activity in subsection (1)﻿(a), or is a person to whom subsection (1)﻿(b) applies, submit an annual emissions return under section 65 or an emissions return under section 66 or 118 in respect of the activity and the period in subsection (1):
 
   - **(c)** may not surrender units in relation to any emissions, and is not entitled to New Zealand units in relation to any removals, in respect of the relevant activity and period in subsection (1):
 
@@ -3920,7 +3920,7 @@ If a person is a participant in respect of an activity listed in Part 5 of Sched
 
   - **(e)** is not liable under the offence provisions in sections 129 to 133 for any acts or omissions in relation to the relevant activity and period in subsection (1).
 
-- **(3)** The chief executive must not include information obtained from an emissions return submitted in accordance with subsection (2)(b) in the information published under section 89.
+- **(3)** The chief executive must not include information obtained from an emissions return submitted in accordance with subsection (2)﻿(b) in the information published under section 89.
 
 ## 219: Transitional provision for mandatory reporting by certain participants
 
@@ -3954,7 +3954,7 @@ Despite anything in this Act, a person who is a participant in relation to an ac
 
 - **(1)** A person who purchases more than 10 million litres per year of obligation jet fuel from 1 or more persons who are likely to become participants in respect of an activity listed in Part 2 of Schedule 3 from 1 January 2010 is, during the period from the date of commencement of this section until 31 December 2009, to be treated for the purposes of this Act as a person carrying out an activity listed in Part 3 of Schedule 4.
 
-- **(2)** Despite section 198(2)(b), the registration of a person who registers as a participant in respect of the activity in Part 3 of Schedule 4 during the period from the date of commencement of this section until 31 December 2008 takes effect from the date of entry of the person's name as a participant in the register under section 57.
+- **(2)** Despite section 198(2)﻿(b), the registration of a person who registers as a participant in respect of the activity in Part 3 of Schedule 4 during the period from the date of commencement of this section until 31 December 2008 takes effect from the date of entry of the person's name as a participant in the register under section 57.
 
 - **(3)** A person who is a participant in relation to an activity listed in Part 3 of Schedule 4 during the period from the date of commencement of this section until 31 December 2008 may not submit an annual emissions return or an emissions return under section 118 in respect of that activity for the period up to 31 December 2008.
 

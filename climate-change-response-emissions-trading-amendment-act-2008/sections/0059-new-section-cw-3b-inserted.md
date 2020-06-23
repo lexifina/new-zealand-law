@@ -19,7 +19,3 @@ After section CW 3, the following is inserted:
 ### Exempt income: disposal
 
 - **(3)** An amount of income that the person derives from the disposal is exempt income if, at the time of the disposal, the person would not derive income, other than exempt income or excluded income, from a disposal, without timber, of the pre-1990 forest land to which the ETS unit relates.
-
-*Defined in this Act: amount, ETS unit, excluded income, exempt income, income, pre-1990 forest land, pre-1990 forest land unit, surrender*
-
-.

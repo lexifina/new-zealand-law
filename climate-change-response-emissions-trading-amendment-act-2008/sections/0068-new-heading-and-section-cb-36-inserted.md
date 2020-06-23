@@ -43,7 +43,3 @@ After section CB 35, the following is added:
 ### Disposal at below market value
 
 - **(8)** Section GC 4B (Disposals of ETS units at below market value) may apply to treat a disposal (other than a surrender) as being for market value.
-
-*Defined in this Act: amount, convert, ETS unit, excluded income, exempt income, forest land unit, income, Kyoto unit, New Zealand unit, pre-1990 forest land unit, post-1989 forest land unit, pre-1990 forest land, surrender*
-
-.

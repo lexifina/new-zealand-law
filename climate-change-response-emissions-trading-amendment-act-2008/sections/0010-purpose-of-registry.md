@@ -4,13 +4,13 @@
 
 - **(2)** Section 10(a) is amended by inserting , transparent, and efficient after accurate.
 
-- **(3)** Section 10(a)(i) is amended by inserting surrender, after retirement,.
+- **(3)** Section 10(a)﻿(i) is amended by inserting surrender, after retirement,.
 
-- **(4)** Section 10(a)(i) is amended by inserting Kyoto after cancellation of.
+- **(4)** Section 10(a)﻿(i) is amended by inserting Kyoto after cancellation of.
 
-- **(5)** Section 10(b)(ii) is amended by omitting independent and substituting international.
+- **(5)** Section 10(b)﻿(ii) is amended by omitting independent and substituting international.
 
-- **(6)** Section 10(b)(ii) is amended by omitting ; and and substituting ..
+- **(6)** Section 10(b)﻿(ii) is amended by omitting ; and and substituting ..
 
 - **(7)** Section 10(c) is repealed.
 

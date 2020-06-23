@@ -6,8 +6,6 @@
 
   **convert**, for a New Zealand unit, is defined in section 4(1) of the Climate Change Response Act 2002
 
-  .
-
 - **(3)** After the definition of **estimated useful life**, the following is inserted:
 
   **ETS unit** means:
@@ -18,25 +16,17 @@
 
   - **(c)** a Kyoto unit
 
-  .
-
 - **(4)** After the definition of **foreign withholding tax**, the following is inserted:
 
   **forest land unit** means a pre-1990 forest land unit or a post-1989 forest land unit
-
-  .
 
 - **(5)** After the definition of **KiwiSaver scheme**, the following is inserted:
 
   **Kyoto unit** is defined in section 4(1) of the Climate Change Response Act 2002
 
-  .
-
 - **(6)** After the definition of **New Zealand tax**, the following is inserted:
 
   **New Zealand unit** is defined in section 4(1) of the Climate Change Response Act 2002
-
-  .
 
 - **(7)** After the definition of **possession**, the following is inserted:
 
@@ -48,8 +38,6 @@
 
   - **(b)** held continuously by the person since the issue
 
-  .
-
 - **(8)** After the definition of **pre-1983 mortgage repayment insurance policy**, the following is inserted:
 
   **pre-1990 forest land** is defined in section 4(1) of the Climate Change Response Act 2002
@@ -59,8 +47,6 @@
   - **(a)** issued to the person under an allocation plan under section 73 of the Climate Change Response Act 2002; and
 
   - **(b)** held continuously by the person since the issue
-
-  .
 
 - **(9)** After the definition of **replaced area fraction**, the following is inserted:
 
@@ -74,16 +60,10 @@
 
   - **(d)** when paragraph (c) is applied, an acquisition following the disposal is treated as resulting in a replacement for the unit except to the extent treated as resulting in a replacement for another forest land ETS unit disposed of at the same time
 
-  .
-
 - **(10)** In the definition of **revenue account property**, paragraph (b), or event)) is replaced by or event)); or, and the following is added:
 
   - **(c)** an ETS unit of the person
 
-  .
-
 - **(11)** After the definition of **surplus refundable credits**, the following is inserted:
 
   **surrender**, for an ETS unit, is defined in section 4(1) of the Climate Change Response Act 2002
-
-  .

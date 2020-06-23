@@ -1,6 +1,6 @@
 # Section 72: Meaning of trading stock
 
-- **(1)** In section EB 2(3)(h), exchange. is replaced by exchange: and the following is added:
+- **(1)** In section EB 2(3)﻿(h), exchange. is replaced by exchange: and the following is added:
 
   - **(i)** an ETS unit.
 

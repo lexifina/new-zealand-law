@@ -4,7 +4,7 @@
 
 - **(2)** Section 4(1) is amended by inserting the following definitions in their appropriate alphabetical order:
 
-  **account number** means a unique account number assigned to a holding account by the Registrar under section 15(1)(a)
+  **account number** means a unique account number assigned to a holding account by the Registrar under section 15(1)﻿(a)
 
   **allocation plan** means an allocation plan issued under section 79 or 80
 
@@ -226,7 +226,7 @@
 
     - **(i)** has been deforested and in respect of which any liability to surrender units arising in respect of an activity listed in Part 1 of Schedule 3 has been satisfied; or
 
-    - **(ii)** was declared to be exempt land, has been deforested, and the number of units that would have been required to be surrendered in respect of an activity listed in Part 1 of Schedule 3 had the land not been exempt land have been surrendered under section 187(2)(b)
+    - **(ii)** was declared to be exempt land, has been deforested, and the number of units that would have been required to be surrendered in respect of an activity listed in Part 1 of Schedule 3 had the land not been exempt land have been surrendered under section 187(2)﻿(b)
 
   **primary representative** means an individual appointed by an account holder as a primary representative of the account holder in accordance with any regulations made under Part 2
 
@@ -280,15 +280,11 @@
 
   **year** means a calendar year ending on 31 December
 
-  .
-
 - **(3)** The definition of **assigned amount unit** in section 4(1) is amended by omitting (or AAU).
 
 - **(4)** The definition of **cancel** in section 4(1) is repealed and the following definition substituted:
 
   **cancel**, in relation to a unit, means the transfer of the unit to a cancellation account in the Registry with the effect specified in section 18CA(1)
-
-  .
 
 - **(5)** The definition of **carbon dioxide equivalent** in section 4(1) is amended by omitting metric in each place where it appears.
 
@@ -316,15 +312,11 @@
 
   **inventory agency** means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of Part 3
 
-  .
-
 - **(15)** The definition of **long-term certified emission reduction unit** in section 4(1) is amended by omitting (or lCER).
 
 - **(16)** The definition of **overseas registry** in section 4(1) is amended by adding the following paragraph:
 
   - **(c)** any other prescribed registry
-
-  .
 
 - **(17)** Paragraph (b) of the definition of **relevant commitment period** in section 4(1) is amended by inserting Kyoto after account or.
 
@@ -336,8 +328,6 @@
 
   **retire**, in relation to a Kyoto unit, means the transfer of that Kyoto unit to a retirement account in the Registry with the effect specified in section 18CA(2)
 
-  .
-
 - **(21)** The definition of **retirement account** in section 4(1) is amended by inserting Kyoto after of holding.
 
 - **(22)** The definition of **temporary certified emission reduction unit** in section 4(1) is amended by omitting (or tCER).
@@ -345,8 +335,6 @@
 - **(23)** The definition of **units** in section 4(1) is repealed and the following definition substituted:
 
   **unit** means a Kyoto unit, a New Zealand unit, or an approved overseas unit
-
-  .
 
 - **(24)** Section 4 is amended by adding the following subsections:
 

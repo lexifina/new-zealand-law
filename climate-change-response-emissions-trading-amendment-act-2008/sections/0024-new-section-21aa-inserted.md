@@ -20,7 +20,7 @@ The following section is inserted after section 21:
 
       - **(B)** in the case of an application, the account holder who submitted the application and the account holder specified in the application as the account holder to whose holding account New Zealand units or approved overseas units are to be transferred.
 
-- **(2)** If the Registrar sends a record of the proposed transaction to an overseas registry under subsection (1)(b) and receives notification back from the overseas registry that there are no discrepancies in the transaction, the Registrar must, as soon as practicable,—
+- **(2)** If the Registrar sends a record of the proposed transaction to an overseas registry under subsection (1)﻿(b) and receives notification back from the overseas registry that there are no discrepancies in the transaction, the Registrar must, as soon as practicable,—
 
   - **(a)** record in the unit register the particulars of the transaction set out in the direction or the application; and
 

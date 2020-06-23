@@ -21,7 +21,3 @@ After section GD 15, the following is inserted:
 ### Disposal treated as being for market value
 
 - **(2)** For the purposes of this Act, the consideration received by the transferor and provided by the transferee is treated as being equal to the market value at the time.
-
-*Defined in this Act: amount, convert, ETS unit, surrender*
-
-.

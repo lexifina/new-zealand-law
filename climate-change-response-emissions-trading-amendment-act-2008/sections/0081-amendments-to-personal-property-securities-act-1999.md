@@ -6,8 +6,6 @@
 
   **emissions unit** means a unit as defined in section 4(1) of the Climate Change Response Act 2002
 
-  .
-
 - **(3)** The definition of **investment security** in section 16(1) is amended by repealing paragraph (a) and substituting the following paragraph:
 
   - **(a)** means—
@@ -23,8 +21,6 @@
       - **(D)** an entry in the records maintained for that purpose by or on behalf of the nominee:
 
     - **(ii)** an emissions unit; but
-
-  .
 
 - **(4)** Section 18(1) is amended by omitting takes possession of an investment security and substitutes takes possession of an investment security, other than an emissions unit,.
 

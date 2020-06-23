@@ -30,15 +30,13 @@ After section DB 45, the following is added:
 
 - **(5)** The link between this section and subpart DA (General rules) is as follows:
 
-  - **(a)** subsections (2) and (4)(a) override the general permission:
+  - **(a)** subsections (2) and (4)﻿(a) override the general permission:
 
   - **(b)** subsection (3) overrides the capital limitation.
     The other general limitations still apply:
 
-  - **(c)** subsection (4)(b) supplements the general permission and overrides the capital limitation.
+  - **(c)** subsection (4)﻿(b) supplements the general permission and overrides the capital limitation.
     The other general limitations still apply.
-
-*Defined in this Act: capital limitation, convert, ETS unit, forest land unit, general limitation, general permission, Kyoto unit, loss, New Zealand unit*
 
 ## DB 47: Surrender of pre-1990 forest land units for post-1989 forest land deforestation
 
@@ -49,7 +47,3 @@ After section DB 45, the following is added:
 ### Treated as disposal and reacquisition
 
 - **(2)** The person is treated as having disposed of the pre-1990 forest land unit to an unrelated person and as having then reacquired it, in each case, immediately before the surrender and for an amount equal to the unit’s market value at the time.
-
-*Defined in this Act: amount, post-1989 forest land, pre-1990 forest land unit, surrender*
-
-.
