@@ -126,6 +126,8 @@
 
   - **(je)** section 96B of the Wine Act 2003; or
 
+  - **(jf)** section 30Q of the Climate Change Response Act 2002; or
+
   - **(k)** any provision of any other Act providing for the use of the infringement notice procedure under section 21
 
   **infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
@@ -179,9 +181,10 @@
 - Section 2(1) *infringement notice* paragraph (jb): inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *infringement notice* paragraph (jba): inserted, on 21 December 2017, by section 91(2) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 - Section 2(1) *infringement notice* paragraph (jc): inserted, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 2(1) *infringement notice* paragraph (jca): inserted, on 2 March 2018 by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 2(1) *infringement notice* paragraph (jd): inserted, on 2 March 2018 by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 2(1) *infringement notice* paragraph (je): inserted, on 2 March 2018 by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 2(1) *infringement notice* paragraph (jca): inserted, on 2 March 2018, by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 2(1) *infringement notice* paragraph (jd): inserted, on 2 March 2018, by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 2(1) *infringement notice* paragraph (je): inserted, on 2 March 2018, by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 2(1) *infringement notice* paragraph (jf): inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 2(1) *infringement notice* paragraph (k): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement offence*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) *medical practitioner*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
