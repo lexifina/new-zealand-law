@@ -100,7 +100,7 @@
 - [Section 91: Section 63 amended (Appeal to District Court Judge in respect of compensation)](sections/0091-section-63-amended-appeal-to-district-court-judge-in-respect-of-compen.md)
 - [Section 92: Section 64 amended (Appeal on a question of law)](sections/0092-section-64-amended-appeal-on-a-question-of-law.md)
 - [Section 93: Section 65 amended (Restoration of articles seized)](sections/0093-section-65-amended-restoration-of-articles-seized.md)
-- [Section 94: Cross-heading above section 66 replaced](sections/0094-cross-heading-above-section-66-replaced.md)
+- [Section 94: Cross-heading above section 65I replaced](sections/0094-cross-heading-above-section-65i-replaced.md)
 - [Section 95: New sections 66A to 66D inserted](sections/0095-new-sections-66a-to-66d-inserted.md)
 - [Section 96: Section 69 replaced (Forfeitures)](sections/0096-section-69-replaced-forfeitures.md)
 - [Section 97: Section 70 amended (Authorising disposal of firearms, etc, detained by Police)](sections/0097-section-70-amended-authorising-disposal-of-firearms-etc-detained-by-po.md)

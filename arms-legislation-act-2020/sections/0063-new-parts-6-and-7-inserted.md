@@ -318,7 +318,7 @@ In this Part,—
 
 **import and export information**, in relation to a licence holder, means details relating to—
 
-- **(a)** any permit to import issued to the licence holder under section 18(2) or (3):
+- **(a)** any permit to import issued to the licence holder under section 18(2) or (4):
 
 - **(b)** any class or classes of arms items exported by the licence holder
 

@@ -40,7 +40,7 @@ After section 66, insert:
 
 - **(1)** If any person who is not the holder of a firearms licence or a dealer’s licence is in possession of an airgun or antique firearm, a commissioned officer of Police may, by notice in writing served on that person, require that person to surrender the airgun or antique firearm to a member of the Police, if that officer is of the opinion that that person is not a fit and proper person to be in possession of the airgun or antique firearm.
 
-- **(2)** If any person is served with a notice under subsection (1), that person must, on demand, deliver the airgun or antique firearm to a member of the Police, and section 28(3) to (5) applies accordingly with all necessary modifications.
+- **(2)** If any person is served with a notice under subsection (1), that person must, on demand, deliver the airgun or antique firearm to a member of the Police, and section 28(4) to (7) applies accordingly with all necessary modifications.
 
 - **(3)** Any person required under this section to surrender an airgun or antique firearm may appeal under section 62B against the requirement, and that section applies accordingly with all necessary modifications.
 

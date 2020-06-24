@@ -232,7 +232,7 @@ The Governor-General may, by Order in Council on the recommendation of the Minis
 
   - **(a)** undergo the further assessment; or
 
-  - **(b)** surrender their licence under section 27(2).
+  - **(b)** surrender their licence under section 27(1).
 
 - **(4)** Regulations made under section 74(1)﻿(jb) (if any) apply in relation to any notice given for the purpose of this section and to any action required under subsection (3).
 

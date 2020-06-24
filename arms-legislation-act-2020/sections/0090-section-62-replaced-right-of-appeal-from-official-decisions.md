@@ -90,7 +90,7 @@ Replace section 62 with:
 
   - **(a)** an application for a firearms licence has been refused on the ground set out in section 24(2); or
 
-  - **(b)** a firearms licence has been revoked on the ground set out in section 27(1).
+  - **(b)** a firearms licence has been revoked on the ground set out in section 27(2).
 
 - **(5)** If this subsection applies, the District Court Judge may, even though the Judge finds that ground established, vary or reverse the decision appealed against if satisfied that, since the decision was given, adequate measures have been taken to deny access to the firearm to the person whose likelihood of access to it was the basis of the refusal or revocation.
 
@@ -102,6 +102,6 @@ Replace section 62 with:
 
 - **(3)** No person is excused from complying with any of the provisions of this Act on the ground that—
 
-  - **(a)** the person has applied for a review under section 62B and the review is pending; or
+  - **(a)** the person has applied for a review under section 62 and the review is pending; or
 
   - **(b)** the person has appealed under section 62B and the appeal or the decision on the appeal is pending.
