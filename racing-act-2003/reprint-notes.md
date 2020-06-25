@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Racing (Extension of Transition Period) Order 2020
+
 Racing Reform Act 2019
 
 District Court Act 2016 (2016 No 49): section 261

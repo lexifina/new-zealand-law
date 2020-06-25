@@ -126,7 +126,7 @@
 
   **totalisator racing betting** means a form of betting in which bets are made by means of a totalisator on horses or greyhounds competing in 1 or more races, and in which the dividends payable are determined in the manner prescribed by the relevant racing betting rules.
 
-  **transition period** means the period commencing on 1 July 2019 and ending with the close of 30 June 2020 or any later date specified by Order in Council made under section 68A.
+  **transition period** means the period commencing on 1 July 2019 and ending with the close of 30 June 2021 or any later date specified by Order in Council made under section 68A.
 
 - **(2)** A reference in this Act to a named body is a reference to the body in existence with that name immediately before the commencement of this Act, whether or not the body subsequently changes its name, and nothing in this Act prevents the body changing its name.
 
@@ -155,3 +155,4 @@
 - Section 5(1) *territorial authority district*: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 5(1) *totalisator racing betting*: amended, on 17 May 2005, by section 3 of the Racing Amendment Act 2005 (2005 No 66).
 - Section 5(1) *transition period*: inserted, on 1 July 2019, by section 5(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 5(1) *transition period*: the transition period is extended to 30 June 2021, on 25 June 2020, by clause 3 of the Racing (Extension of Transition Period) Order 2020 (LI 2020/104).
