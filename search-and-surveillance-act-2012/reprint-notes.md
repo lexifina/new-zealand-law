@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Arms Legislation Act 2020 (2020 No 23): section 109
+
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): section 276
 
 National Animal Identification and Tracing Amendment Act 2019 (2019 No 74): section 27
