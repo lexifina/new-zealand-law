@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires, **prohibited magazine**,—
 
 - **(a)** in relation to a shotgun, means a magazine, whether or not detachable, that is capable of holding more than 5 cartridges commensurate with that shotgun’s chamber size:
 
-- **(b)** in relation to any other firearm (except a pistol),—
+- **(b)** in relation to any other firearm (except a pistol described in section 2A(1)﻿(a)﻿(i)﻿(C) or (D)),—
 
   - **(i)** means any detachable magazine—
 
@@ -19,3 +19,4 @@ In this Act, unless the context otherwise requires, **prohibited magazine**,—
 ## History
 
 - Section 2B: inserted, on 12 April 2019, by section 5 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2B(b): amended, on 25 June 2020, by section 8 of the Arms Legislation Act 2020 (2020 No 23).

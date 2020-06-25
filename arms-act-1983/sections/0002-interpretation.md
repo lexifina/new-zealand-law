@@ -10,25 +10,77 @@
 
   - **(c)** any weapon from which, by the use of gas or compressed air (and not by force of explosive), any shot, bullet, missile, or other projectile can be discharged
 
+  **air pistol carbine conversion kit**—
+
+  - **(a)** means a frame or kit that may be used to convert an air pistol that is designed or adapted to be held and fired with 1 hand into an airgun that may be fired from the shoulder; but
+
+  - **(b)** does not include a pistol carbine conversion kit
+
+  **ammunition seller**—
+
+  - **(a)** means a person who is responsible for the day-to-day management of a business that includes selling or supplying ammunition; but
+
+  - **(b)** does not include—
+
+    - **(i)** a licensed dealer; and
+
+    - **(ii)** a member of a shooting club, if the member sells ammunition—
+
+      - **(A)** to a club member, or on club premises, with the approval of the management committee of the club or a majority vote of club members; and
+
+      - **(B)** the sales revenue is used for the benefit of the club
+
   **anti-personnel mine** has the meaning given to it by section 3 of the Anti-Personnel Mines Prohibition Act 1998
 
-  **antique firearm** means—
+  **antique firearm**—
 
-  - **(a)** any firearm that—
+  - **(a)** means—
 
-    - **(i)** is held in the possession of any person solely as an antique (but not as a copy or replica of an antique); and
+    - **(i)** any firearm that—
 
-    - **(ii)** is not designed for firing, and is not capable of firing, rimfire or centrefire cartridge ammunition; or
+      - **(A)** is held in the possession of any person solely as an antique (but not as a copy or replica of an antique); and
 
-  - **(b)** any firearm declared by regulations made under this Act to be an antique firearm for the purposes of this Act
+      - **(B)** is not designed for firing, and is not capable of firing, rimfire or centrefire cartridge ammunition; or
 
-  **arms office** means any Police station or Police office appointed as such by the Commissioner
+    - **(ii)** any firearm declared by regulations made under this Act to be an antique firearm for the purposes of this Act; but
+
+  - **(b)** does not include any firearm manufactured after 1899
+
+  **arms item** means an item of any of the following classes:
+
+  - **(a)** firearms (including prohibited firearms):
+
+  - **(b)** magazines (including prohibited magazines):
+
+  - **(c)** parts (including prohibited parts):
+
+  - **(d)** airguns:
+
+  - **(e)** pistols:
+
+  - **(f)** restricted weapons:
+
+  - **(g)** pistol carbine conversion kits
+
+  **blank-firing gun**—
+
+  - **(a)** means anything that—
+
+    - **(i)** has the shape of a firearm or restricted weapon, or otherwise resembles a firearm or restricted weapon; and
+
+    - **(ii)** is capable of firing blank cartridges, but incapable of discharging any shot, bullet, missile, or other projectile; and
+
+  - **(b)** includes a starting pistol that fires a blank cartridge or a cap
 
   **cluster munition** has the meaning given to it by section 6 of the Cluster Munitions Prohibition Act 2009
 
   **Commissioner** means the Commissioner of Police
 
-  **exempt person** means a person listed in section 4A(1)
+  **Customs officer** has the meaning given in section 5(1) of the Customs and Excise Act 2018
+
+  **dealer activity** means any activity of a kind specified in section 5(1)
+
+  **exempt person** means a person listed in section 4A(1) or described in section 4A(1A), (1B), or (1C)
 
   **explosive**—
 
@@ -56,25 +108,75 @@
 
   **firearms licence** means a firearms licence issued under section 24
 
+  **health practitioner** means a health practitioner registered with the Medical Council of New Zealand, a nurse practitioner registered with the Nursing Council of New Zealand, a psychologist registered with the New Zealand Psychologists Board, or a duly authorised officer under the Mental Health (Compulsory Assessment and Treatment) Act 1992
+
   **imitation firearm** means anything that has the appearance of being a firearm capable of discharging any shot, bullet, missile, or other projectile, whether or not it is capable of discharging any shot, bullet, missile, or other projectile
+
+  **improvement notice** means a notice issued under section 60
 
   **kea gun** means a single shot pistol that is chambered for a ﻿.﻿410 inch shot cartridge
 
   **licensed dealer** means a holder of a dealer's licence issued under this Act
 
+  **manufacture**, in relation to an item, includes the assembly of that item
+
   **member of the Police** means a Police employee within the meaning of section 4 of the Policing Act 2008
 
-  **part**—
+  **non-prohibited ammunition** means ammunition that is not prohibited ammunition
 
-  - **(a)** in relation to a pistol or a restricted weapon, includes any thing, such as a butt, stock, magazine, silencer, or sight, that, although not essential for the discharge by a pistol or a restricted weapon of any shot, bullet, missile, or other projectile, is designed to be, or is intended to be, an integral part of the pistol or restricted weapon; and
+  **non-prohibited firearm** means a firearm that is not—
 
-  - **(b)** in relation to a prohibited firearm, includes any thing, such as a butt, stock, magazine (other than a prohibited magazine), silencer, or sight, that, although not essential for the discharge by the prohibited firearm of any shot, bullet, missile, or other projectile, is designed to be, or is intended to be, an integral part of the prohibited firearm; and
+  - **(a)** a prohibited firearm; or
 
-  - **(c)** in relation to any firearm (other than a pistol, restricted weapon, or prohibited firearm), means the action for that firearm and, if relevant, includes the upper receiver and lower receiver, whether together or individually; and
+  - **(b)** a pistol; or
 
-  - **(d)** in relation to any firearm, includes any thing, such as bolt carrier group parts, trigger group parts, lower parts kits, barrel, gas block, gas tube, folding or telescoping stock, magazine loader, sub-calibre conversion kits, and carbine stock
+  - **(c)** a restricted weapon
 
-  **pistol** means any firearm that is designed or adapted to be held and fired with 1 hand; and includes any firearm that is less than 762 millimetres in length
+  **non-prohibited magazine** means a magazine that is not a prohibited magazine
+
+  **non-prohibited part** means a part that is not a prohibited part
+
+  **part**, in relation to any firearm or restricted weapon,—
+
+  - **(a)** means—
+
+    - **(i)** any component that, of itself, is essential to the discharge of any shot, bullet, missile, or other projectile from the firearm or restricted weapon; and
+
+    - **(ii)** any component that is exclusively designed to be, or is intended to be, an integral part of the firearm or restricted weapon (for example, a butt, stock, magazine, or other component that feeds or contributes to feeding ammunition to the firearm or restricted weapon); and
+
+  - **(b)** includes the following components or accessories that can be fitted to, or adapted to fit, a firearm or restricted weapon:
+
+    - **(i)** grips:
+
+    - **(ii)** frames:
+
+    - **(iii)** chassis systems:
+
+    - **(iv)** magazine adapters:
+
+    - **(v)** magazine couplers:
+
+    - **(vi)** magazine loaders:
+
+    - **(vii)** flash suppressors:
+
+    - **(viii)** silencers:
+
+    - **(ix)** folding or telescoping stocks; but
+
+  - **(c)** does not include the following:
+
+    - **(i)** pistol carbine conversion kits:
+
+    - **(ii)** air pistol carbine conversion kits
+
+  **pistol** means a firearm (other than a prohibited firearm or restricted weapon) that is designed or adapted to be held and fired with 1 hand, and includes any firearm (other than a prohibited firearm or restricted weapon) that is less than 762 millimetres in length
+
+  **pistol carbine conversion kit**—
+
+  - **(a)** means a frame or kit that may be used to convert a pistol (not being an air pistol) that is designed or adapted to be held and fired with 1 hand and that has an overall length of no more than 400 millimetres into a firearm that may be fired from the shoulder; and
+
+  - **(b)** includes a frame or kit described in paragraph (a) that is also capable of being used as an air pistol carbine conversion kit
 
   **prohibited ammunition** has the meaning given in section 2D
 
@@ -87,6 +189,8 @@
   **prohibited part** has the meaning given in section 2C
 
   **public place** has the meaning given to it by section 2 of the Summary Offences Act 1981
+
+  **registry** means the registry kept and operated under section 93
 
   **restricted airgun** means an airgun that,—
 
@@ -114,7 +218,39 @@
 
   - **(b)** (unless all cartridges loaded have been fired) chambers another cartridge
 
+  **semi-automatic pistol** means a firearm that is designed or adapted to be held and fired with 1 hand, including any firearm that is less than 762 millimetres in length and that when loaded, with each pull of the trigger,—
+
+  - **(a)** fires a cartridge and ejects the cartridge case; and
+
+  - **(b)** automatically loads another cartridge in the firearm’s chamber (unless all loaded cartridges have been fired)
+
+  **senior manager**, in relation to a body corporate, means a person who occupies a position that allows the person to exercise significant influence over the management or administration of the body corporate (for example, a chief executive)
+
+  **shooting club** has the meaning given in section 38A
+
+  **small semi-automatic pistol** means a semi-automatic pistol that—
+
+  - **(a)** has an overall length of 400 millimetres or less, excluding any silencer, pistol carbine conversion kit, or other muzzle-fitting attachment; and
+
+  - **(b)** has a barrel length of 101 millimetres or more; and
+
+  - **(c)** is capable of firing specified ammunition only at a muzzle velocity of 1,600 feet per second or less; and
+
+  - **(d)** is suitable for shooting on a certified pistol range
+
   **specially dangerous airgun** means any airgun declared by the Governor-General, by Order in Council made under section 4, to be a specially dangerous airgun
+
+  **specified ammunition** means ammunition of a type specified in the rules of the pistol target shooting disciplines that are administered by the national pistol target shooting controlling body known as Pistol New Zealand Incorporated and that are conducted on ranges approved by the Commissioner
+
+  **theatrical armourer** means a person who holds a firearms licence or dealer’s licence that bears a current endorsement under section 30(1)﻿(c) or 30B(3) allowing them to possess, use, or supervise the use of any of the following items in making a broadcast or in theatrical, cinematic, television film, or video recording productions:
+
+  - **(a)** firearms:
+
+  - **(b)** prohibited magazines:
+
+  - **(c)** restricted weapons
+
+  **visitor** means a visitor to New Zealand who intends to be in New Zealand for less than 1 year
 
   **working day** means any day of the week other than—
 
@@ -128,24 +264,49 @@
 
 ## History
 
+- Section 2(1) *air pistol carbine conversion kit*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *ammunition seller*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *anti-personnel mine*: inserted, on 9 December 1998, by section 28 of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
-- Section 2(1) *antique firearm*: substituted, on 1 November 1992, by section 2(1) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2(1) *antique firearm*: replaced, on 25 June 2020, by section 6(2) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *arms item*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *arms office*: repealed, on 25 June 2020, by section 6(3) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *blank-firing gun*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *cluster munition*: inserted, on 1 August 2010, by section 20(2) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+- Section 2(1) *Customs officer*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *dealer activity*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *exempt person*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *exempt person*: amended, on 25 June 2020, by section 6(4) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *explosive* paragraph (d): substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 2(1) *health practitioner*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *improvement notice*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *manufacture*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *member of the Police*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *military style semi-automatic firearm*: repealed, on 12 April 2019, by section 4(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 2(1) *part*: replaced, on 12 April 2019, by section 4(3) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *non-prohibited ammunition*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *non-prohibited firearm*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *non-prohibited magazine*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *non-prohibited part*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *part*: replaced, on 25 June 2020, by section 6(5) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *pistol*: replaced, on 25 June 2020, by section 6(6) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *pistol carbine conversion kit*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *prohibited ammunition*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *prohibited firearm*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *prohibited item*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *prohibited magazine*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *prohibited part*: inserted, on 12 April 2019, by section 4(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 2(1) *registry*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *restricted airgun*: inserted, on 11 December 2013, by section 4(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 2(1) *restricted airgun* paragraph (a): amended, on 12 April 2019, by section 4(4) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *restricted airgun* paragraph (b): amended, on 12 April 2019, by section 4(4) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 2(1) *semi-automatic firearm*: inserted, on 11 December 2013, by section 4(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 2(1) *semi-automatic pistol*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *senior manager*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *shooting club*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *small semi-automatic pistol*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *specified ammunition*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *sporting configuration*: repealed, on 11 December 2013, by section 4(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 2(1) *theatrical armourer*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) *visitor*: inserted, on 25 June 2020, by section 6(1) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) *working day*: added, on 1 November 1992, by section 2(3) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): inserted, on 11 December 2013, by section 4(2) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).

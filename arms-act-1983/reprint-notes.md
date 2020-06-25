@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Arms Legislation Act 2020 (2020 No 23):
+Part 1
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12):
@@ -63,8 +66,6 @@ Domestic Violence Act 1995 (1995 No 86): section 130(1)
 Arms Amendment Act 1992
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
-
-Arms Amendment Act 1987 (1987 No 166)
 
 Crimes Amendment Act (No 2) 1986 (1986 No 71): section 7
 

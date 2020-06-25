@@ -17,6 +17,20 @@
 - [Clause 6: Compensation for prohibited items delivered to Police](0006-compensation-for-prohibited-items-delivered-to-police.md)
 - [Clause 7: Regulations establishing compensation for delivery of prohibited items to Police](0007-regulations-establishing-compensation-for-delivery-of-prohibited-items.md)
 
+### Part 2: Provisions relating to Arms Legislation Act 2020
+
+> Schedule 1 Part 2: inserted, on 25 June 2020, by section 105 of the Arms Legislation Act 2020 (2020 No 23).
+
+- [Clause 8: Interpretation](0008-interpretation.md)
+- [Clause 9: Duration of firearms licences issued or applied for before commencement date](0009-duration-of-firearms-licences-issued-or-applied-for-before-commencemen.md)
+- [Clause 10: Disqualification from holding firearms licence](0010-disqualification-from-holding-firearms-licence.md)
+- [Clause 11: Kea guns](0011-kea-guns.md)
+- [Clause 15: Permits to import issued for purposes of section 16(1) of Act before commencement date revoked](0015-permits-to-import-issued-for-purposes-of-section-16-1-of-act-before-co.md)
+- [Clause 16: Specified prohibited firearms subject to the control of Customs at commencement date](0016-specified-prohibited-firearms-subject-to-the-control-of-customs-at-com.md)
+- [Clause 17: Temporary amnesty for persons possessing specified items before commencement date](0017-temporary-amnesty-for-persons-possessing-specified-items-before-commen.md)
+- [Clause 18: Compensation for specified items delivered to Police](0018-compensation-for-specified-items-delivered-to-police.md)
+- [Clause 19: Regulations establishing compensation for delivery of specified items to Police](0019-regulations-establishing-compensation-for-delivery-of-specified-items.md)
+
 ## History
 
 - Schedule 1: replaced, on 12 April 2019, by section 72 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).

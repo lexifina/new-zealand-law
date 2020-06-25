@@ -6,10 +6,10 @@
 
   - **(b)** he is between 16 years and 18 years of age and is the holder of a firearms licence.
 
-- **(2)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who acts in contravention of subsection (1).
+- **(2)** A person commits an offence and is liable on conviction to a fine not exceeding $1,000 if the person, without reasonable excuse, contravenes subsection (1).
 
 - **(3)** Nothing in this section applies in relation to the possession of specially dangerous airguns.
 
 ## History
 
-- Section 21(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 21(2): replaced, on 25 June 2020, by section 36 of the Arms Legislation Act 2020 (2020 No 23).

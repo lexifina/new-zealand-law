@@ -4,9 +4,11 @@
 
 - **(2)** A permit to possess a pistol or restricted weapon may be issued if the member of the Police to whom the application is made is satisfied—
 
-  - **(a)** that the person to whom it is issued is a licensed dealer; or
+  - **(a)** that the applicant holds a dealer’s licence that bears an endorsement made under section 30; or
 
-  - **(b)** that the person to whom it is issued is the holder of a firearms licence that bears an endorsement made under section 30 and that, by virtue of that licence and its endorsement, that person is permitted to have possession of the pistol or restricted weapon, as the case may be.
+  - **(b)** that the applicant holds a firearms licence that bears an endorsement made under section 30 and that, by virtue of that licence and endorsement, the applicant is permitted to have possession of the pistol or restricted weapon, as the case may be.
+
+- **(2A)** A permit may not be issued under this section to an applicant acting in their capacity as an employee of a licensed dealer.
 
 - **(3)** Every permit issued under this section shall, unless sooner revoked, remain in force for such period, not exceeding 1 month, as may be specified in the permit.
 
@@ -20,9 +22,7 @@
 - Section 35 heading: replaced, on 12 April 2019, by section 38(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 35(1): amended, on 12 April 2019, by section 38(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 35(1): amended, on 12 April 2019, by section 38(3) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 35(2): amended, on 12 April 2019, by section 38(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 35(2): amended, on 12 April 2019, by section 38(3) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 35(2)﻿(b): amended, on 12 April 2019, by section 38(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 35(2)﻿(b): amended, on 12 April 2019, by section 38(4) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Section 35(2): replaced, on 25 June 2020, by section 58 of the Arms Legislation Act 2020 (2020 No 23).
+- Section 35(2A): inserted, on 25 June 2020, by section 58 of the Arms Legislation Act 2020 (2020 No 23).
 - Section 35(5): added, on 9 December 1998, by section 30(4) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 35(5): amended, on 1 August 2010, by section 20(7) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
