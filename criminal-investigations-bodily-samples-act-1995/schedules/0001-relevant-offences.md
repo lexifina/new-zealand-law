@@ -67,7 +67,7 @@
 | Abduction of woman or girl |  | section 208 |
 | Abduction of child under 16 |  | section 210 |
 
-> Schedule Part 1: amended, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
+> Schedule 1 Part 1: amended, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
 
 ### Part 2
 
@@ -120,11 +120,11 @@
 | Recruiting members of terrorist groups |  | section 12 |
 | Participating in terrorist groups |  | section 13 |
 
-> Schedule Part 2: amended, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
+> Schedule 1 Part 2: amended, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
 
 ### Part 3
 
-> Schedule Part 3: added, on 6 September 2010, by section 30 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+> Schedule 1 Part 3: added, on 6 September 2010, by section 30 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 | *Offences* |  | *Provision of Act* |
 | --- | --- | --- |
@@ -132,6 +132,10 @@
 | Wilful ill-treatment of animals |  | section 28 |
 | Reckless ill-treatment of animals |  | section 28A |
 |  |  | *Arms Act 1983* |
+| Offence to import firearms, etc, without permit |  | section 16(4) |
+| Offence to import prohibited ammunition |  | section 16A |
+| Offence to sell or supply pistol or restricted weapon to person who does not hold permit to import or permit to possess |  | section 44 |
+| Offence to sell or supply prohibited firearm or prohibited magazine |  | section 44A |
 | Carrying or possessing firearms, etc, except for lawful, proper, and sufficient purpose |  | section 45 |
 | Unlawful possession of pistol or restricted weapon |  | section 50 |
 | Unlawful possession of prohibited firearm |  | section 50A |
@@ -142,6 +146,11 @@
 | Use or attempted use of firearm, etc, to resist or prevent arrest or commit offence |  | section 54(2) |
 | Carrying prohibited firearm with criminal intent |  | section 54A |
 | Carrying firearm, etc, with criminal intent |  | section 55 |
+| Offence to assemble prohibited firearm |  | section 55A |
+| Offences relating to illegal manufacturing of arms items |  | section 55D |
+| Offences relating to illegal trafficking of firearms, parts, or ammunition |  | section 55E |
+| Offences relating to falsifying firearm markings |  | section 55F |
+| Offences relating to removing or altering firearm markings |  | section 55G |
 |  |  | *Crimes Act 1961* |
 | Indecent act in public place |  | section 125 |
 | Indecent act with intent to insult or offend |  | section 126 |
@@ -161,9 +170,11 @@
 |  |  | *Summary Offences Act 1981* |
 | Peeping or peering into dwellinghouse |  | section 30 |
 
-> Schedule Part 3: amended, on 12 April 2019, by section 73 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+> Schedule 1 Part 3: amended, on 25 June 2020, by section 109 of the Arms Legislation Act 2020 (2020 No 23).
 
-> Schedule Part 3: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+> Schedule 1 Part 3: amended, on 12 April 2019, by section 73 of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+
+> Schedule 1 Part 3: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 ## History
 

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Arms Legislation Act 2020 (2020 No 23): section 109
+
 Oranga Tamariki Legislation Act 2019 (2019 No 30):
 Part 2 subpart 4
 
