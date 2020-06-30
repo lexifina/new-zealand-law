@@ -1,0 +1,21 @@
+# Section 15: New section 105A inserted (KiwiRail representation on regional transport committees)
+
+After section 105, insert:
+
+## 105A: KiwiRail representation on regional transport committees
+
+- **(1)** In this section, **regional transport committee** means—
+
+  - **(a)** the regional transport committee for Auckland; and
+
+  - **(b)** the regional transport committee for the Wellington region (or any joint committee that includes members for the Wellington region); and
+
+  - **(c)** a regional transport committee or joint committee named by the Minister, by notice in the *Gazette*.
+
+- **(2)** A regional transport committee must include 1 additional member to represent KiwiRail (the **KiwiRail member**).
+
+- **(3)** KiwiRail must appoint the KiwiRail member.
+
+- **(4)** The KiwiRail member has no voting rights at any meeting of the committee and must not be appointed as the chairperson or deputy chairperson (or by any other process preside at any meeting).
+
+- **(5)** The Minister may name a committee under subsection (1)﻿(c) only if the Minister considers that the consequence of doing so will contribute to the purpose of this Act.
