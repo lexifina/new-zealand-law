@@ -1,0 +1,21 @@
+# Section 78: Sports betting rules
+
+- **(1)** TAB NZ may, by notice in the *Gazette*, make, amend, and revoke rules providing for the establishment of a system (or systems) of sports betting, and providing for any matter relating to the conduct and operation of sports betting by TAB NZ.
+
+- **(2)** Without limiting subsection (1), the rules—
+
+  - **(a)** may state the kinds of betting that may be undertaken; and
+
+  - **(b)** may state the circumstances in which—
+
+    - **(i)** a bet may be refunded, and when it may be retained by TAB NZ; or
+
+    - **(ii)** any fixed-odds bets may be laid off on other betting systems by TAB NZ for the purpose of limiting TAB NZ’s exposure on any particular event or events; or
+
+    - **(iii)** TAB NZ may cancel any bet; and
+
+  - **(c)** must state the amounts described in section 84(2).
+
+- **(3)** TAB NZ must consult Sport and Recreation New Zealand before making, amending, or revoking any rules under subsection (1).
+
+- **(4)** However, subsection (3) does not apply if TAB NZ and Sport and Recreation New Zealand agree otherwise in any particular case.

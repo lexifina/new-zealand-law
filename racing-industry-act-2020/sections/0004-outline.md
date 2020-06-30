@@ -1,0 +1,29 @@
+# Section 4: Outline
+
+- **(1)** This Act replaces the Racing Act 2003.
+
+- **(2)** Part 1 states the purposes of the Act, defines certain terms used in the Act, and contains other preliminary provisions.
+
+- **(3)** Part 2 relates to the governance, administration, and conduct of New Zealand racing and contains provisions that—
+
+  - **(a)** establish Racing New Zealand as a consultative forum for the 3 racing codes; and
+
+  - **(b)** state the functions of the 3 racing codes in relation to racing clubs, racing venues, and participants; and
+
+  - **(c)** set out accountability requirements that apply to the racing codes; and
+
+  - **(d)** support the transfer of surplus venues of racing clubs to the racing codes with which they are registered by agreement and enable the vesting of surplus venues in the codes by Order in Council if agreement cannot be reached; and
+
+  - **(e)** provide for the dissolution of racing clubs that are no longer racing; and
+
+  - **(f)** require each racing code to have racing rules regulating the conduct of racing by the code and require racing clubs and participants registered with the codes to comply with those rules; and
+
+  - **(g)** establish the Racing Integrity Board to oversee the racing integrity system in respect of the conduct of racing; and
+
+  - **(h)** provide for the appointment of inspectors to inspect racecourses and premises of TAB NZ.
+
+- **(4)** Part 3 establishes TAB NZ and contains related provisions.
+
+- **(5)** Part 4 deals with betting conducted by TAB NZ and racing clubs under this Act and gambling conducted by TAB NZ at its venues.
+
+- **(6)** Part 5 provides for the payment of offshore betting charges by offshore betting operators and other matters, including the repeal of the Racing Act 2003, consequential amendments to other enactments, and miscellaneous matters.

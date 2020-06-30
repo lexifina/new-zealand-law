@@ -1,0 +1,23 @@
+# Section 76: Racing betting rules
+
+- **(1)** TAB NZ may, by notice in the *Gazette*, make, amend, and revoke rules providing for the establishment of a system (or systems) of racing betting, and providing for any matter relating to the conduct and operation of racing betting by TAB NZ.
+
+- **(2)** Without limiting subsection (1), the rules—
+
+  - **(a)** may state the kinds of betting that may be undertaken; and
+
+  - **(b)** may state the circumstances in which—
+
+    - **(i)** a bet may be refunded, and when it may be retained by TAB NZ; or
+
+    - **(ii)** any fixed-odds bets may be laid off on other betting systems by TAB NZ for the purpose of limiting TAB NZ’s exposure on any particular race or races; or
+
+    - **(iii)** TAB NZ may cancel any bet; and
+
+  - **(c)** must state the amounts described in section 84(1).
+
+- **(3)** Rules made by TAB NZ under this section may provide that, if there is racing betting on a race, bets may be placed up to 20 seconds after the race starts.
+
+- **(4)** TAB NZ must consult each racing code and the Racing Integrity Board before making, amending, or revoking rules under this section.
+
+- **(5)** However, subsection (4) does not apply if TAB NZ and a racing code or the Racing Integrity Board (as the case may be) agree otherwise in any particular case.
