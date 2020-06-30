@@ -8,7 +8,7 @@
 
   - **(a)** no earlier than the date on which the agreement is presented to the House of Representatives in accordance with section 139; and
 
-  - **(b)** no later than the close of 30 June 2021.
+  - **(b)** no later than the close of 30 June 2020.
 
 - **(4)** Any of the following may be a transferee for the purposes of subsection (1):
 
@@ -19,3 +19,7 @@
   - **(c)** Ōtākaro Limited:
 
   - **(d)** a department specified in Schedule 1 of the State Sector Act 1988.
+
+## History
+
+- Section 138(3)﻿(b): amended, on 30 June 2020, by section 14 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

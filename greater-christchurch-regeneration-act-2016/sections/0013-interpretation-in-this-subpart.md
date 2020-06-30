@@ -10,9 +10,9 @@ In this subpart,—
 
 - **(b)** the amendment of a Recovery Plan or Regeneration Plan:
 
-- **(c)** the revocation of all or part of a Recovery Plan or Regeneration Plan:
+- **(c)** the revocation of all or part of a Recovery Plan or Regeneration Plan
 
-- **(d)** the exercise of the power in section 71
+- **(d)**
 
 **publicly available** means available on an Internet site to which the public has free access
 
@@ -23,3 +23,7 @@ In this subpart,—
 - **(b)** in 1 or more newspapers circulating in greater Christchurch; and
 
 - **(c)** on an Internet site to which the public has free access.
+
+## History
+
+- Section 13 *proponent* paragraph (d): repealed, on 30 June 2020, by section 6 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

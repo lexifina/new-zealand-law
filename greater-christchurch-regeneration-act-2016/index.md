@@ -24,6 +24,8 @@
 
 #### Subpart 1: Development and implementation of planning instruments
 
+> Heading: repealed, on 30 June 2020, by section 8 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
 
 *Preliminary provisions*
 
@@ -101,15 +103,15 @@
 
 *Suspension, amendment, or revocation of RMA document, council plan, etc*
 
-- [Section 65: Proposal for exercise of power in section 71](sections/0065-proposal-for-exercise-of-power-in-section-71.md)
-- [Section 66: Proponent must seek views and finalise proposal](sections/0066-proponent-must-seek-views-and-finalise-proposal.md)
-- [Section 67: Minister may decide to proceed with proposal](sections/0067-minister-may-decide-to-proceed-with-proposal.md)
-- [Section 68: Minister must invite public comment](sections/0068-minister-must-invite-public-comment.md)
-- [Section 69: Approval of proposal for exercise of power](sections/0069-approval-of-proposal-for-exercise-of-power.md)
-- [Section 70: Minister must provide reasons for declining proposal to exercise power](sections/0070-minister-must-provide-reasons-for-declining-proposal-to-exercise-power.md)
-- [Section 71: Minister may suspend, amend, or revoke RMA document, council plan, etc](sections/0071-minister-may-suspend-amend-or-revoke-rma-document-council-plan-etc.md)
-- [Section 72: Contents of notice under section 71](sections/0072-contents-of-notice-under-section-71.md)
-- [Section 73: Status of notice under Legislation Act 2012](sections/0073-status-of-notice-under-legislation-act-2012.md)
+- [Section 65: Proposal for exercise of power in section 71](sections/0065-proposal-for-exercise-of-power-in-section-71.md) *(repealed)*
+- [Section 66: Proponent must seek views and finalise proposal](sections/0066-proponent-must-seek-views-and-finalise-proposal.md) *(repealed)*
+- [Section 67: Minister may decide to proceed with proposal](sections/0067-minister-may-decide-to-proceed-with-proposal.md) *(repealed)*
+- [Section 68: Minister must invite public comment](sections/0068-minister-must-invite-public-comment.md) *(repealed)*
+- [Section 69: Approval of proposal for exercise of power](sections/0069-approval-of-proposal-for-exercise-of-power.md) *(repealed)*
+- [Section 70: Minister must provide reasons for declining proposal to exercise power](sections/0070-minister-must-provide-reasons-for-declining-proposal-to-exercise-power.md) *(repealed)*
+- [Section 71: Minister may suspend, amend, or revoke RMA document, council plan, etc](sections/0071-minister-may-suspend-amend-or-revoke-rma-document-council-plan-etc.md) *(repealed)*
+- [Section 72: Contents of notice under section 71](sections/0072-contents-of-notice-under-section-71.md) *(repealed)*
+- [Section 73: Status of notice under Legislation Act 2012](sections/0073-status-of-notice-under-legislation-act-2012.md) *(repealed)*
 
 #### Subpart 2: Dealing with land and other property
 
@@ -235,6 +237,8 @@
 
 #### Subpart 7: Miscellaneous provisions
 
+> Heading: repealed, on 30 June 2020, by section 16 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
 - [Section 145: Protection from liability](sections/0145-protection-from-liability.md)
 
 *Repeal of Canterbury Earthquake Recovery Act 2011 and related matters*
@@ -246,7 +250,7 @@
 
 *Annual review*
 
-- [Section 150: Annual review of Act](sections/0150-annual-review-of-act.md)
+- [Section 150: Annual review of Act](sections/0150-annual-review-of-act.md) *(repealed)*
 
 *Repeal, amendments, and revocations*
 
@@ -258,6 +262,7 @@
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Description of greater Christchurch](schedules/0002-description-of-greater-christchurch.md)
 - [Schedule 3: Description of Christchurch residential red zone](schedules/0003-description-of-christchurch-residential-red-zone.md)
+- [Schedule 3A: Description of Ōtākaro Avon River Corridor](schedules/0003a-description-of-otakaro-avon-river-corridor/index.md)
 - [Schedule 4: Form](schedules/0004-form.md)
 - [Schedule 5: Provisions applying in relation to Regenerate Christchurch](schedules/0005-provisions-applying-in-relation-to-regenerate-christchurch/index.md)
 - [Schedule 6: Legislative instruments revoked](schedules/0006-legislative-instruments-revoked.md)

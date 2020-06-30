@@ -20,8 +20,12 @@
 
     - **(ii)** requiring councils to amend RMA documents if a Plan requires it (*see* section 61):
 
-  - **(h)** further provisions concerning Plans, their effect, and their status (*see* sections 62 to 64):
+  - **(h)** further provisions concerning Plans, their effect, and their status (*see* sections 62 to 64).
 
-  - **(i)** the Minister’s power to suspend, amend, or revoke all or part of an RMA document or other plan, strategy, or policy (*see* sections 65 to 73).
+  - **(i)**
 
 - **(2)** This section is only a guide to the general scheme and effect of this subpart.
+
+## History
+
+- Section 12(1)﻿(i): repealed, on 30 June 2020, by section 5 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

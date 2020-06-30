@@ -6,7 +6,7 @@
 
   - **(b)** facilitating the ongoing planning and regeneration of greater Christchurch:
 
-  - **(c)** enabling community input into decisions on the exercise of powers under section 71 and the development of Regeneration Plans:
+  - **(c)** enabling community input into the development of Regeneration Plans:
 
   - **(d)** recognising the local leadership of Canterbury Regional Council, Christchurch City Council, Regenerate Christchurch, Selwyn District Council, Te Rūnanga o Ngāi Tahu, and Waimakariri District Council and providing them with a role in decision making under this Act:
 
@@ -33,3 +33,7 @@
   - **(a)** rebuilding:
 
   - **(b)** the provision and enhancement of community facilities and public open space.
+
+## History
+
+- Section 3(1)﻿(c): amended, on 30 June 2020, by section 4 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

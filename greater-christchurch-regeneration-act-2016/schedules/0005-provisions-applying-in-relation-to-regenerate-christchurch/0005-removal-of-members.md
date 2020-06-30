@@ -18,4 +18,8 @@
 
 - **(7)** The Minister must notify the removal of the chairperson from that role in the *Gazette* as soon as practicable after giving the notice.
 
-- **(8)** A member is not entitled to any compensation or other payment or benefit relating to his or her ceasing, for any reason, to hold office as a member.
+- **(8)** A member is not entitled to any compensation or other payment or benefit relating to his or her ceasing, for any reason (including because of section 127(4A) or 128(3)), to hold office as a member.
+
+## History
+
+- Schedule 5 clause 5(8): amended, on 30 June 2020, by section 17(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

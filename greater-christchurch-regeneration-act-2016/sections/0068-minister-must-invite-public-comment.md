@@ -1,9 +1,7 @@
 # Section 68: Minister must invite public comment
 
-If the Minister decides to proceed with the proposal, the Minister must publish a notice that—
+*[repealed]*
 
-- **(a)** includes a summary of the matters contained in the proposal:
+## History
 
-- **(b)** advises where the full proposal can be inspected:
-
-- **(c)** invites written comments on the proposal in the manner and by the date specified in the notice.
+- Section 68: repealed, on 30 June 2020, by section 8 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
