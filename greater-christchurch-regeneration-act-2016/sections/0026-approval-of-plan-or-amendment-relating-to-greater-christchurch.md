@@ -4,7 +4,7 @@
 
 - **(2)** In making a decision, the Minister must—
 
-  - **(a)** seek and have particular regard to the views of the strategic partners and Regenerate Christchurch:
+  - **(a)** seek and have particular regard to the views of the strategic partners:
 
   - **(b)** seek and consider the views of the chief executive and, if section 23(2)﻿(d) applies, Lyttelton Port Company Limited:
 
@@ -23,3 +23,7 @@
   - **(b)** the date on which the Plan or amendment takes effect:
 
   - **(c)** where the Plan or amended Plan can be inspected.
+
+## History
+
+- Section 26(2)﻿(a): amended, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

@@ -1,7 +1,7 @@
 # Clause 42: Insurance for liability of member, office holder, or employee
 
-Regenerate Christchurch may effect insurance cover for a member, office holder, or employee in relation to his or her acts or omissions, except an act or omission that is—
+*[repealed]*
 
-- **(a)** in bad faith:
+## History
 
-- **(b)** not in the performance or intended performance of Regenerate Christchurch's functions.
+- Schedule 5 clause 42: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

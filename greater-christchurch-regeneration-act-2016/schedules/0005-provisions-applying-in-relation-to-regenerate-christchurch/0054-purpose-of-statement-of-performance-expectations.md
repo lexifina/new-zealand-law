@@ -1,9 +1,7 @@
 # Clause 54: Purpose of statement of performance expectations
 
-The purpose of a statement of performance expectations for Regenerate Christchurch is to—
+*[repealed]*
 
-- **(a)** enable Christchurch City Council and the Minister to participate in the process of setting annual performance expectations; and
+## History
 
-- **(b)** enable the House of Representatives, Christchurch City Council, and the public to be informed of those expectations; and
-
-- **(c)** provide a base against which actual performance can be assessed.
+- Schedule 5 clause 54: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

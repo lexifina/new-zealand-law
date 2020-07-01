@@ -1,7 +1,7 @@
 # Clause 1: Validity of acts
 
-Sections 19 to 24 of the Crown Entities Act 2004 apply to Regenerate Christchurch (as if Regenerate Christchurch were a Crown entity) subject to the following modifications:
+*[repealed]*
 
-- **(a)** the reference in section 21(a) of that Act to section 60 of that Act must be read as a reference to clause 19 of this schedule:
+## History
 
-- **(b)** the reference in section 21(e) of that Act to section 69 of that Act must be read as a reference to clause 28 of this schedule.
+- Schedule 5 clause 1: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

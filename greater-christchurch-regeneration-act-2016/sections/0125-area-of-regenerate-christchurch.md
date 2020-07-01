@@ -1,3 +1,7 @@
 # Section 125: Area of Regenerate Christchurch
 
-Regenerate Christchurch may perform and exercise its functions and powers in relation to the area of Christchurch district that falls within greater Christchurch.
+*[repealed]*
+
+## History
+
+- Section 125: repealed, on the close of 30 June 2020, by section 9 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

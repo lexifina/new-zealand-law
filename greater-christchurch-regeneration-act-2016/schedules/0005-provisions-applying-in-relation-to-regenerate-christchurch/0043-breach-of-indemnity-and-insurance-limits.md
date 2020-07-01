@@ -1,5 +1,7 @@
 # Clause 43: Breach of indemnity and insurance limits
 
-- **(1)** A member, office holder, or employee who is indemnified or insured by Regenerate Christchurch in breach of this Act must repay to Regenerate Christchurch the cost of providing or effecting that indemnity or insurance cover, to the extent that the indemnity or insurance cover exceeds that which could have been provided or effected under this Act.
+*[repealed]*
 
-- **(2)** Regenerate Christchurch may recover the amount as a debt due in a court of competent jurisdiction.
+## History
+
+- Schedule 5 clause 43: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

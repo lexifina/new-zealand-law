@@ -2,8 +2,6 @@
 
 In this subpart,—
 
-**Christchurch residential red zone** means the area described in Schedule 3
-
 **proponent** means a party that proposes—
 
 - **(a)** the development of a Regeneration Plan:
@@ -26,4 +24,5 @@ In this subpart,—
 
 ## History
 
+- Section 13 *Christchurch residential red zone*: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 13 *proponent* paragraph (d): repealed, on 30 June 2020, by section 6 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

@@ -10,6 +10,10 @@
 
   - **(c)** an explanation of how the proponent expects the revocation to meet 1 or more of the purposes of this Act; and
 
-  - **(d)** the time frame for the Minister to decide whether to approve the revocation under section 58; and
+  - **(d)** the time frame for the Minister to decide whether to approve the revocation under section 58.
 
-  - **(e)** if applicable, time frames for Regenerate Christchurch to perform the functions set out in sections 56 and 57.
+  - **(e)**
+
+## History
+
+- Section 49(2)﻿(e): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

@@ -1,5 +1,7 @@
 # Clause 30: Onus of proving fair value
 
-- **(1)** A person seeking to prevent an act being avoided, and who knew, or ought reasonably to have known, of the member's interest at the time the act was done, has the onus of establishing fair value.
+*[repealed]*
 
-- **(2)** In any other case, the board has the onus of establishing that Regenerate Christchurch did not receive fair value.
+## History
+
+- Schedule 5 clause 30: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

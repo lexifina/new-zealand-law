@@ -16,7 +16,7 @@
 
     - **(ii)** the time frame for the Minister to decide whether to approve the draft Plan or amendment under section 38:
 
-    - **(iii)** if applicable, time frames for Regenerate Christchurch to perform the functions set out in sections 36 and 37:
+    - **(iii)**
 
     - **(iv)** the opportunities for public engagement in relation to the draft Plan or amendment:
 
@@ -27,3 +27,7 @@
   - **(e)** a draft of the notice that would be published under section 31(3) if the outline were approved.
 
 - **(3)** The proposed opportunities for public engagement specified in the draft outline must include, as a minimum, the requirements set out in section 34(1).
+
+## History
+
+- Section 28(2)﻿(d)﻿(iii): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

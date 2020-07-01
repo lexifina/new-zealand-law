@@ -1,11 +1,7 @@
 # Clause 6: Vacancies
 
-- **(1)** If a member is removed, or resigns, or is disqualified under clause 2, or if the office of a member otherwise becomes vacant, there is a vacancy on the board.
+*[repealed]*
 
-- **(2)** A vacancy must be filled in the same manner as the appointment giving rise to the vacancy was made.
+## History
 
-- **(3)** The ability of the board to perform its functions is not affected by—
-
-  - **(a)** a vacancy; or
-
-  - **(b)** a failure by an appointer to make an appointment or a replacement appointment.
+- Schedule 5 clause 6: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

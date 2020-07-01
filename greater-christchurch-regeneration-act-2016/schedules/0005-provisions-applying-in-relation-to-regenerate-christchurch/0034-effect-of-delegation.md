@@ -1,9 +1,7 @@
 # Clause 34: Effect of delegation
 
-No delegation in accordance with this Act—
+*[repealed]*
 
-- **(a)** affects or prevents the performance of any function or the exercise of any power by the board; or
+## History
 
-- **(b)** affects the responsibility of the board for the actions of any delegate acting under the delegation; or
-
-- **(c)** is affected by any change in the membership of the board or of any committee or class of persons or by any change in an office holder, chief executive, or employee.
+- Schedule 5 clause 34: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

@@ -1,9 +1,7 @@
 # Clause 15: Duty to act with reasonable care, diligence, and skill
 
-A member of the board must, when acting as a member, exercise the care, diligence, and skill that a reasonable person would exercise in the same circumstances, taking into account (without limitation)—
+*[repealed]*
 
-- **(a)** the nature of Regenerate Christchurch; and
+## History
 
-- **(b)** the nature of the action; and
-
-- **(c)** the position of the member and the nature of the responsibilities undertaken by him or her.
+- Schedule 5 clause 15: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

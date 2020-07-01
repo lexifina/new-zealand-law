@@ -1,9 +1,7 @@
 # Clause 49: Obligation to prepare statement of intent
 
-- **(1)** Regenerate Christchurch must prepare statements of intent that comply with clause 50 as follows:
+*[repealed]*
 
-  - **(a)** a statement of intent that relates to the 2016/17 financial year and at least the following 3 financial years:
+## History
 
-  - **(b)** a statement of intent that relates to the 2019/20 financial year and at least the period beginning on 1 July 2020 and ending on the close of 30 June 2021.
-
-- **(2)** Regenerate Christchurch may prepare additional statements of intent.
+- Schedule 5 clause 49: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

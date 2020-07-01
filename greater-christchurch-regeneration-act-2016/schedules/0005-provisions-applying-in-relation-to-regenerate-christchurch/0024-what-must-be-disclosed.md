@@ -1,7 +1,7 @@
 # Clause 24: What must be disclosed
 
-The details that must be disclosed under clause 23 are—
+*[repealed]*
 
-- **(a)** the nature of the interest and the monetary value of the interest (if the monetary value can be quantified); or
+## History
 
-- **(b)** the nature and extent of the interest (if the monetary value cannot be quantified).
+- Schedule 5 clause 24: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

@@ -1,3 +1,7 @@
 # Clause 46: Power to request information
 
-The board must supply to the Minister or to Christchurch City Council any information relating to the operations and performance of Regenerate Christchurch that the Minister or Christchurch City Council requests.
+*[repealed]*
+
+## History
+
+- Schedule 5 clause 46: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

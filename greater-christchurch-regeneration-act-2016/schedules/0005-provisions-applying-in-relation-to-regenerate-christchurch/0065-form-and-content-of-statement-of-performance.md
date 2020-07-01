@@ -1,13 +1,7 @@
 # Clause 65: Form and content of statement of performance
 
-A statement of performance must, in relation to a financial year,—
+*[repealed]*
 
-- **(a)** be prepared in accordance with generally accepted accounting practice; and
+## History
 
-- **(b)** describe each reportable class of outputs for the financial year; and
-
-- **(c)** include, for each reportable class of outputs identified in the statement of performance expectations for the financial year,—
-
-  - **(i)** the standards of delivery performance achieved by Regenerate Christchurch, as compared with the forecast standards included in the statement of performance expectations for the financial year; and
-
-  - **(ii)** the actual revenue earned and output expenses incurred, as compared with the expected revenues and proposed output expenses included in the statement of performance expectations for the financial year.
+- Schedule 5 clause 65: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

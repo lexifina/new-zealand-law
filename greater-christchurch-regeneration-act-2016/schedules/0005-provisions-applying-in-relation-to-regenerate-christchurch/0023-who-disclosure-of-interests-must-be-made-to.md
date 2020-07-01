@@ -1,11 +1,7 @@
 # Clause 23: Who disclosure of interests must be made to
 
-The member must disclose details of the interest in an interests register kept by Regenerate Christchurch and to—
+*[repealed]*
 
-- **(a)** the chairperson; or
+## History
 
-- **(b)** if the chairperson is unavailable or interested,—
-
-  - **(i)** Christchurch City Council, if the member was appointed by Christchurch City Council; or
-
-  - **(ii)** the Minister, if the member was appointed by the Minister.
+- Schedule 5 clause 23: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

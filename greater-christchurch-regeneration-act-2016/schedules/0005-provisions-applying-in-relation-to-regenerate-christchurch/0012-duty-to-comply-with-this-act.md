@@ -1,3 +1,7 @@
 # Clause 12: Duty to comply with this Act
 
-A member of the board must not contravene, or cause the contravention of, or agree to Regenerate Christchurch contravening, this Act.
+*[repealed]*
+
+## History
+
+- Schedule 5 clause 12: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

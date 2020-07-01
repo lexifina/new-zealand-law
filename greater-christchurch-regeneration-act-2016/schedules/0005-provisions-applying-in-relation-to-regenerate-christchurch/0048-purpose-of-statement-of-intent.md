@@ -1,9 +1,7 @@
 # Clause 48: Purpose of statement of intent
 
-The purpose of a statement of intent is to promote the public accountability of Regenerate Christchurch by—
+*[repealed]*
 
-- **(a)** enabling Christchurch City Council and the Minister to participate in the process of setting Regenerate Christchurch’s strategic intentions and medium-term undertakings:
+## History
 
-- **(b)** setting out for the House of Representatives, Christchurch City Council, and the public those intentions and undertakings:
-
-- **(c)** providing a base against which Regenerate Christchurch’s actual performance can later be assessed.
+- Schedule 5 clause 48: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

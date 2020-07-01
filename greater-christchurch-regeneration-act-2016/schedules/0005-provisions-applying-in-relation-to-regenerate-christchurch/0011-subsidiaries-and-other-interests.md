@@ -1,3 +1,7 @@
 # Clause 11: Subsidiaries and other interests
 
-The board must ensure that Regenerate Christchurch acquires or forms a subsidiary only after it has given notice of its intention to do so to Christchurch City Council and the Minister.
+*[repealed]*
+
+## History
+
+- Schedule 5 clause 11: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

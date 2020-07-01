@@ -2,7 +2,7 @@
 
 - **(1)** Subsections (2) and (3) apply if—
 
-  - **(a)** Regenerate Christchurch declines to recommend an outline to the Minister for approval under section 51; or
+  - **(a)**
 
   - **(b)** the Minister declines an outline under section 52.
 
@@ -11,3 +11,7 @@
 - **(3)** If the proponent modifies the outline in accordance with subsection (2), sections 50 to 52 and this section apply accordingly.
 
 - **(4)** However, subsections (2) and (3) do not apply if the Minister, having declined a modified outline, indicates that he or she will not consider further modifications of that outline.
+
+## History
+
+- Section 53(1)﻿(a): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

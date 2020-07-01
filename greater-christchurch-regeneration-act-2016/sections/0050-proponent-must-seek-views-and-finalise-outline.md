@@ -8,7 +8,7 @@
 
   - **(c)** Te Rūnanga o Ngāi Tahu:
 
-  - **(d)** Regenerate Christchurch:
+  - **(d)**
 
   - **(e)** Ōtākaro Limited:
 
@@ -20,6 +20,12 @@
 
   - **(b)** submit the outline, together with a concise statement recording the views provided under subsection (1),—
 
-    - **(i)** to the Minister for approval under section 52 if the proponent is Regenerate Christchurch; or
+    - **(i)** to the Minister for approval under section 52.
 
-    - **(ii)** in every other case, to Regenerate Christchurch for review under section 51.
+    - **(ii)**
+
+## History
+
+- Section 50(1)﻿(d): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 50(2)﻿(b)﻿(i): amended, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 50(2)﻿(b)﻿(ii): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

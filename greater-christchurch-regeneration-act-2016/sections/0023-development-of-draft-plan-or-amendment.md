@@ -6,8 +6,12 @@
 
   - **(a)** the strategic partners:
 
-  - **(b)** Regenerate Christchurch:
+  - **(b)**
 
   - **(c)** the chief executive:
 
   - **(d)** in the case of a proposal to amend the Lyttelton Port Recovery Plan, Lyttelton Port Company Limited.
+
+## History
+
+- Section 23(2)﻿(b): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

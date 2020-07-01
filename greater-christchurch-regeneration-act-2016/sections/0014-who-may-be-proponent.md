@@ -4,19 +4,15 @@
 
   - **(a)** a strategic partner:
 
-  - **(b)** Regenerate Christchurch:
+  - **(b)**
 
   - **(c)** the chief executive.
 
-- **(2)** Subsection (1) is subject to subsections (3) to (6).
+- **(2)** Subsection (1) is subject to subsections (5) and (6).
 
-- **(3)** Regenerate Christchurch may not be a proponent in relation to a Plan unless the Plan relates to an area of Christchurch district.
+- **(3)**
 
-- **(4)** Only Regenerate Christchurch may be the proponent in relation to a Plan that—
-
-  - **(a)** relates to an area that includes any of the Christchurch residential red zone; and
-
-  - **(b)** does not relate to any area outside Christchurch district.
+- **(4)**
 
 - **(5)** A territorial authority may not be a proponent in relation to a Plan that relates to more than 1 district unless the territorial authority does so jointly with every other territorial authority to whose district the Plan relates.
 
@@ -28,6 +24,8 @@
 
 ## History
 
-- Section 14(3): amended, on 30 June 2020, by section 7(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 14(4): amended, on 30 June 2020, by section 7(2) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 14(1)﻿(b): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 14(2): amended, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 14(3): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 14(4): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 14(5): replaced, on 30 June 2020, by section 7(3) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

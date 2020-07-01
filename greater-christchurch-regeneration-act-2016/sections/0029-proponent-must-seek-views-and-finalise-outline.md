@@ -8,7 +8,7 @@
 
   - **(c)** Te Rūnanga o Ngāi Tahu:
 
-  - **(d)** Regenerate Christchurch:
+  - **(d)**
 
   - **(e)** Ōtākaro Limited:
 
@@ -20,10 +20,18 @@
 
   - **(b)** submit the outline, together with a concise statement recording the views provided under subsection (1),—
 
-    - **(i)** to the Minister for approval under section 31 if the proponent is Regenerate Christchurch; or
+    - **(i)** to the Minister for approval under section 31.
 
-    - **(ii)** in every other case, to Regenerate Christchurch for review under section 30.
+    - **(ii)**
 
-- **(3)** If section 14(4) applies, Regenerate Christchurch must not submit an outline to the Minister without Ōtākaro Limited’s consent.
+- **(3)**
 
-- **(4)** Ōtākaro Limited may not withhold its consent except for reasons that are consistent with 1 or more of the purposes of this Act.
+- **(4)**
+
+## History
+
+- Section 29(1)﻿(d): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 29(2)﻿(b)﻿(i): amended, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 29(2)﻿(b)﻿(ii): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 29(3): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 29(4): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

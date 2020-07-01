@@ -1,7 +1,7 @@
 # Section 126: Board’s role
 
-- **(1)** The board is the governing body of Regenerate Christchurch, with the authority, in Regenerate Christchurch’s name, to exercise the powers and perform the functions of Regenerate Christchurch.
+*[repealed]*
 
-- **(2)** All decisions relating to the operation of Regenerate Christchurch must be made by, or under the authority of, the board in accordance with this subpart and Schedule 5.
+## History
 
-- **(3)** Except as provided in this subpart or Schedule 5, the board may determine its own procedure.
+- Section 126: repealed, on the close of 30 June 2020, by section 9 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

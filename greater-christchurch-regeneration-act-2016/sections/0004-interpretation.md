@@ -46,8 +46,6 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes, on and from its notification in the *Gazette* in accordance with clause 4 of Schedule 1, the Waimakariri Residential Red Zone Recovery Plan
 
-**Regenerate Christchurch** means the entity established by section 121
-
 **regeneration** has the meaning given to it in section 3(2)
 
 **Regeneration Plan** means a Regeneration Plan approved under section 26 or 38
@@ -70,8 +68,6 @@ In this Act, unless the context otherwise requires,—
 
 **strategic partners** means Canterbury Regional Council, Christchurch City Council, Selwyn District Council, Te Rūnanga o Ngāi Tahu, and Waimakariri District Council
 
-**successor organisation** means the council-controlled organisation approved in accordance with section 134
-
 **urban renewal** has the meaning given to it in section 3(2)
 
 **working day** means a day of the week other than—
@@ -83,3 +79,8 @@ In this Act, unless the context otherwise requires,—
 - **(c)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
 - **(d)** a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
+
+## History
+
+- Section 4 *Regenerate Christchurch*: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 *successor organisation*: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

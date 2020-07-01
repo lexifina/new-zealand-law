@@ -1,3 +1,7 @@
 # Clause 71: Liability for debts
 
-Section 49 of the Public Finance Act 1989 applies to Regenerate Christchurch as if Regenerate Christchurch were a Crown entity.
+*[repealed]*
+
+## History
+
+- Schedule 5 clause 71: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

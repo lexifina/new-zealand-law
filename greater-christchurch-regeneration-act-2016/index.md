@@ -53,14 +53,14 @@
 
 - [Section 28: Outline for Plan or amendment relating to Christchurch district](sections/0028-outline-for-plan-or-amendment-relating-to-christchurch-district.md)
 - [Section 29: Proponent must seek views and finalise outline](sections/0029-proponent-must-seek-views-and-finalise-outline.md)
-- [Section 30: Regenerate Christchurch must review outline and may recommend outline to Minister](sections/0030-regenerate-christchurch-must-review-outline-and-may-recommend-outline.md)
+- [Section 30: Regenerate Christchurch must review outline and may recommend outline to Minister](sections/0030-regenerate-christchurch-must-review-outline-and-may-recommend-outline.md) *(repealed)*
 - [Section 31: Minister must approve outline for Plan or amendment if conditions in section 11 are met](sections/0031-minister-must-approve-outline-for-plan-or-amendment-if-conditions-in-s.md)
 - [Section 32: Proponent may modify outline for Plan or amendment if outline declined](sections/0032-proponent-may-modify-outline-for-plan-or-amendment-if-outline-declined.md)
 - [Section 33: Development of draft Plan or amendment](sections/0033-development-of-draft-plan-or-amendment.md)
-- [Section 34: Regenerate Christchurch must notify draft Plan or amendment and invite comment](sections/0034-regenerate-christchurch-must-notify-draft-plan-or-amendment-and-invite.md)
+- [Section 34: Proponent must notify draft Plan or amendment and invite comment](sections/0034-proponent-must-notify-draft-plan-or-amendment-and-invite-comment.md)
 - [Section 35: Proponent must finalise and submit draft Plan or amendment](sections/0035-proponent-must-finalise-and-submit-draft-plan-or-amendment.md)
-- [Section 36: Regenerate Christchurch must review draft Plan or amendment](sections/0036-regenerate-christchurch-must-review-draft-plan-or-amendment.md)
-- [Section 37: Regenerate Christchurch must provide recommendation to Minister](sections/0037-regenerate-christchurch-must-provide-recommendation-to-minister.md)
+- [Section 36: Regenerate Christchurch must review draft Plan or amendment](sections/0036-regenerate-christchurch-must-review-draft-plan-or-amendment.md) *(repealed)*
+- [Section 37: Regenerate Christchurch must provide recommendation to Minister](sections/0037-regenerate-christchurch-must-provide-recommendation-to-minister.md) *(repealed)*
 - [Section 38: Approval of Plan or amendment relating to Christchurch district](sections/0038-approval-of-plan-or-amendment-relating-to-christchurch-district.md)
 - [Section 39: Proponent may modify draft Plan or amendment](sections/0039-proponent-may-modify-draft-plan-or-amendment.md)
 
@@ -83,13 +83,13 @@
 
 - [Section 49: Outline for revocation of Plan relating to Christchurch district](sections/0049-outline-for-revocation-of-plan-relating-to-christchurch-district.md)
 - [Section 50: Proponent must seek views and finalise outline](sections/0050-proponent-must-seek-views-and-finalise-outline.md)
-- [Section 51: Regenerate Christchurch must review outline and may recommend outline to Minister](sections/0051-regenerate-christchurch-must-review-outline-and-may-recommend-outline.md)
+- [Section 51: Regenerate Christchurch must review outline and may recommend outline to Minister](sections/0051-regenerate-christchurch-must-review-outline-and-may-recommend-outline.md) *(repealed)*
 - [Section 52: Minister must approve outline for revocation if conditions in section 11 are met](sections/0052-minister-must-approve-outline-for-revocation-if-conditions-in-section.md)
 - [Section 53: Proponent may modify outline for revocation if outline declined](sections/0053-proponent-may-modify-outline-for-revocation-if-outline-declined.md)
 - [Section 54: Development of proposed revocation](sections/0054-development-of-proposed-revocation.md)
 - [Section 55: Proponent must finalise and submit proposed revocation](sections/0055-proponent-must-finalise-and-submit-proposed-revocation.md)
-- [Section 56: Regenerate Christchurch must review proposed revocation](sections/0056-regenerate-christchurch-must-review-proposed-revocation.md)
-- [Section 57: Regenerate Christchurch must provide recommendation to Minister](sections/0057-regenerate-christchurch-must-provide-recommendation-to-minister.md)
+- [Section 56: Regenerate Christchurch must review proposed revocation](sections/0056-regenerate-christchurch-must-review-proposed-revocation.md) *(repealed)*
+- [Section 57: Regenerate Christchurch must provide recommendation to Minister](sections/0057-regenerate-christchurch-must-provide-recommendation-to-minister.md) *(repealed)*
 - [Section 58: Approval of revocation of Plan relating to Christchurch district](sections/0058-approval-of-revocation-of-plan-relating-to-christchurch-district.md)
 - [Section 59: Minister must provide reasons for declining proposed revocation](sections/0059-minister-must-provide-reasons-for-declining-proposed-revocation.md)
 
@@ -195,35 +195,41 @@
 
 #### Subpart 5: Regenerate Christchurch
 
-- [Section 121: Establishment and status of Regenerate Christchurch](sections/0121-establishment-and-status-of-regenerate-christchurch.md)
-- [Section 122: Purpose and objectives of Regenerate Christchurch](sections/0122-purpose-and-objectives-of-regenerate-christchurch.md)
-- [Section 123: Functions of Regenerate Christchurch](sections/0123-functions-of-regenerate-christchurch.md)
-- [Section 124: Powers of Regenerate Christchurch](sections/0124-powers-of-regenerate-christchurch.md)
-- [Section 125: Area of Regenerate Christchurch](sections/0125-area-of-regenerate-christchurch.md)
+> Subpart 5: repealed, on the close of 30 June 2020, by section 9 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+> Heading: repealed, on the close of 30 June 2020, by section 9 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+> Heading: repealed, on the close of 30 June 2020, by section 9 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+
+- [Section 121: Establishment and status of Regenerate Christchurch](sections/0121-establishment-and-status-of-regenerate-christchurch.md) *(repealed)*
+- [Section 122: Purpose and objectives of Regenerate Christchurch](sections/0122-purpose-and-objectives-of-regenerate-christchurch.md) *(repealed)*
+- [Section 123: Functions of Regenerate Christchurch](sections/0123-functions-of-regenerate-christchurch.md) *(repealed)*
+- [Section 124: Powers of Regenerate Christchurch](sections/0124-powers-of-regenerate-christchurch.md) *(repealed)*
+- [Section 125: Area of Regenerate Christchurch](sections/0125-area-of-regenerate-christchurch.md) *(repealed)*
 
 *Board of Regenerate Christchurch*
 
-- [Section 126: Board’s role](sections/0126-boards-role.md)
-- [Section 127: Membership of board](sections/0127-membership-of-board.md)
-- [Section 128: Chairperson of board](sections/0128-chairperson-of-board.md)
+- [Section 126: Board’s role](sections/0126-boards-role.md) *(repealed)*
+- [Section 127: Membership of board](sections/0127-membership-of-board.md) *(repealed)*
+- [Section 128: Chairperson of board](sections/0128-chairperson-of-board.md) *(repealed)*
 
 *Further provisions relating to Regenerate Christchurch*
 
-- [Section 129: Further provisions relating to Regenerate Christchurch](sections/0129-further-provisions-relating-to-regenerate-christchurch.md)
-- [Section 130: Role of Christchurch City Council and Minister](sections/0130-role-of-christchurch-city-council-and-minister.md)
-- [Section 131: Letter of expectations](sections/0131-letter-of-expectations.md)
-- [Section 132: Direction to amend statement of intent or statement of performance expectations](sections/0132-direction-to-amend-statement-of-intent-or-statement-of-performance-exp.md)
-- [Section 133: Acts done before commencement](sections/0133-acts-done-before-commencement.md)
-- [Section 134: Successor organisation](sections/0134-successor-organisation.md)
-- [Section 135: Regenerate Christchurch’s income exempt from income tax](sections/0135-regenerate-christchurchs-income-exempt-from-income-tax.md)
-- [Section 136: Application of certain Acts](sections/0136-application-of-certain-acts.md)
+- [Section 129: Further provisions relating to Regenerate Christchurch](sections/0129-further-provisions-relating-to-regenerate-christchurch.md) *(repealed)*
+- [Section 130: Role of Christchurch City Council and Minister](sections/0130-role-of-christchurch-city-council-and-minister.md) *(repealed)*
+- [Section 131: Letter of expectations](sections/0131-letter-of-expectations.md) *(repealed)*
+- [Section 132: Direction to amend statement of intent or statement of performance expectations](sections/0132-direction-to-amend-statement-of-intent-or-statement-of-performance-exp.md) *(repealed)*
+- [Section 133: Acts done before commencement](sections/0133-acts-done-before-commencement.md) *(repealed)*
+- [Section 134: Successor organisation](sections/0134-successor-organisation.md) *(repealed)*
+- [Section 135: Regenerate Christchurch’s income exempt from income tax](sections/0135-regenerate-christchurchs-income-exempt-from-income-tax.md) *(repealed)*
+- [Section 136: Application of certain Acts](sections/0136-application-of-certain-acts.md) *(repealed)*
 
 #### Subpart 6: Transfer of assets, liabilities, and land
 
 - [Section 137: Interpretation in this subpart](sections/0137-interpretation-in-this-subpart.md)
-- [Section 138: Regenerate Christchurch may transfer assets and liabilities](sections/0138-regenerate-christchurch-may-transfer-assets-and-liabilities.md)
-- [Section 139: Notice of transfer](sections/0139-notice-of-transfer.md)
-- [Section 140: Residual assets and liabilities transferred to successor organisation](sections/0140-residual-assets-and-liabilities-transferred-to-successor-organisation.md)
+- [Section 138: Regenerate Christchurch may transfer assets and liabilities](sections/0138-regenerate-christchurch-may-transfer-assets-and-liabilities.md) *(repealed)*
+- [Section 139: Notice of transfer](sections/0139-notice-of-transfer.md) *(repealed)*
+- [Section 140: Residual assets and liabilities transferred to successor organisation](sections/0140-residual-assets-and-liabilities-transferred-to-successor-organisation.md) *(repealed)*
 - [Section 141: Transfer of Crown agreements, etc](sections/0141-transfer-of-crown-agreements-etc.md)
 - [Section 142: Transfer of Crown assets, liabilities, and land to Ōtākaro Limited](sections/0142-transfer-of-crown-assets-liabilities-and-land-to-otakaro-limited.md)
 
@@ -261,10 +267,10 @@
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Description of greater Christchurch](schedules/0002-description-of-greater-christchurch.md)
-- [Schedule 3: Description of Christchurch residential red zone](schedules/0003-description-of-christchurch-residential-red-zone.md)
+- [Schedule 3: Description of Christchurch residential red zone](schedules/0003-description-of-christchurch-residential-red-zone.md) *(repealed)*
 - [Schedule 3A: Description of Ōtākaro Avon River Corridor](schedules/0003a-description-of-otakaro-avon-river-corridor/index.md)
 - [Schedule 4: Form](schedules/0004-form.md)
-- [Schedule 5: Provisions applying in relation to Regenerate Christchurch](schedules/0005-provisions-applying-in-relation-to-regenerate-christchurch/index.md)
+- [Schedule 5: Provisions applying in relation to Regenerate Christchurch](schedules/0005-provisions-applying-in-relation-to-regenerate-christchurch/index.md) *(repealed)*
 - [Schedule 6: Legislative instruments revoked](schedules/0006-legislative-instruments-revoked.md)
 - [Schedule 7: Legislative instruments continued and amended](schedules/0007-legislative-instruments-continued-and-amended.md)
 - [Schedule 8: Consequential amendments and revocation](schedules/0008-consequential-amendments-and-revocation.md)

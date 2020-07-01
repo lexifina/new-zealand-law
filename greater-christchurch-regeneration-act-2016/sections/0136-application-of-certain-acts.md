@@ -1,9 +1,7 @@
 # Section 136: Application of certain Acts
 
-The following Acts apply to Regenerate Christchurch:
+*[repealed]*
 
-- **(a)** the Official Information Act 1982:
+## History
 
-- **(b)** the Ombudsmen Act 1975:
-
-- **(c)** the Public Audit Act 2001.
+- Section 136: repealed, on the close of 30 June 2020, by section 9 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

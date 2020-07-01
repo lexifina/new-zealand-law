@@ -1,5 +1,7 @@
 # Clause 70: Restrictions on acquisition of financial products, borrowing, guarantees, indemnities, and derivatives
 
-- **(1)** Sections 160 to 164 of the Crown Entities Act 2004 apply to Regenerate Christchurch as if Regenerate Christchurch were a Crown entity.
+*[repealed]*
 
-- **(2)** For the purposes of subclause (1), an approval under section 160(1)﻿(b) of that Act must be given jointly by the responsible Minister, the Minister of Finance, and Christchurch City Council.
+## History
+
+- Schedule 5 clause 70: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

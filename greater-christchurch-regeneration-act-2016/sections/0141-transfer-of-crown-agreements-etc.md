@@ -6,9 +6,9 @@
 
   - **(a)** a council:
 
-  - **(b)** a council organisation:
+  - **(b)** a council organisation.
 
-  - **(c)** Regenerate Christchurch.
+  - **(c)**
 
 - **(3)** Rights, obligations, or liabilities may be transferred under this section only if the transferee has agreed to accept the rights, obligations, or liabilities.
 
@@ -21,3 +21,7 @@
   - **(b)** become the rights, obligations, or liabilities of the transferee.
 
 - **(6)** Nothing in section 11 applies to a transfer under this section.
+
+## History
+
+- Section 141(2)﻿(c): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

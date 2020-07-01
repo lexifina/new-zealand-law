@@ -1,9 +1,7 @@
 # Clause 58: Forecast financial statements
 
-- **(1)** Each statement of performance expectations, in relation to a financial year, must contain forecast financial statements for the financial year, prepared in accordance with generally accepted accounting practice.
+*[repealed]*
 
-- **(2)** The forecast financial statements must include—
+## History
 
-  - **(a)** a statement of all significant assumptions underlying the forecast financial statements; and
-
-  - **(b)** any additional information and explanations needed to fairly reflect the forecast financial operations and financial position of Regenerate Christchurch.
+- Schedule 5 clause 58: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

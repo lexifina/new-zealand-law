@@ -1,9 +1,7 @@
 # Clause 45: Method of contracting, attorneys, and address for service
 
-The following provisions of the Crown Entities Act 2004 apply to Regenerate Christchurch as if it were a statutory entity (that is not a corporation sole):
+*[repealed]*
 
-- **(a)** section 127 (method of contracting):
+## History
 
-- **(b)** section 129 (attorneys):
-
-- **(c)** section 130 (address for service).
+- Schedule 5 clause 45: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

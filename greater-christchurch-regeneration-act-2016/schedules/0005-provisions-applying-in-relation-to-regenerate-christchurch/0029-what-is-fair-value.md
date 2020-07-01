@@ -1,5 +1,7 @@
 # Clause 29: What is fair value
 
-- **(1)** Regenerate Christchurch is presumed to receive fair value in respect of an act that is done by Regenerate Christchurch in the ordinary course of its business and on usual terms and conditions.
+*[repealed]*
 
-- **(2)** Whether Regenerate Christchurch receives fair value in respect of an act must be determined on the basis of the information known to Regenerate Christchurch and to the interested member at the time the act is done.
+## History
+
+- Schedule 5 clause 29: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

@@ -4,7 +4,7 @@
 
   - **(a)** the strategic partners:
 
-  - **(b)** Regenerate Christchurch:
+  - **(b)**
 
   - **(c)** the chief executive:
 
@@ -15,3 +15,7 @@
   - **(a)** finalise the draft outline, making any modifications that the proponent thinks appropriate; and
 
   - **(b)** submit the outline to the Minister for approval, together with a concise statement recording the views provided under subsection (1).
+
+## History
+
+- Section 20(1)﻿(b): repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

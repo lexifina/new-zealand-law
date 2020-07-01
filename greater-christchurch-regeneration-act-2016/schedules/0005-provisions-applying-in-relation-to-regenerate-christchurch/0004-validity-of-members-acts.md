@@ -1,7 +1,7 @@
 # Clause 4: Validity of members’ acts
 
-The acts of a person as a member or as the chairperson of the board are valid even though—
+*[repealed]*
 
-- **(a)** a defect existed in the appointment of the person; or
+## History
 
-- **(b)** the person is or was disqualified from being a member under clause 2.
+- Schedule 5 clause 4: repealed, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
