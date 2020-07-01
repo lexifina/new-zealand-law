@@ -2,13 +2,13 @@
 
 - **(1)** The Commissioner must conduct a preliminary examination of each complaint and form an opinion as to whether—
 
-  - **(a)** there are any grounds for exercising his or her power under section 15A to take no further action in respect of the complaint; or
+  - **(a)** there are any grounds for exercising his or her power under section 15A to take no further action in respect of the complaint; or
 
   - **(b)** there are any grounds for dismissing the complaint under section 16; or
 
   - **(c)** the subject matter of the complaint, if substantiated, could warrant referral of the complaint to the Head of Bench under section 17; or
 
-  - **(d)** the subject matter of the complaint, if substantiated, could warrant consideration of the removal of the Judge from office by way of a recommendation under section 18.
+  - **(d)** the subject matter of the complaint, if substantiated, could warrant consideration of the removal of the Judge from office by way of a recommendation under section 18.
 
 - **(2)** In the course of the preliminary examination, the Commissioner may seek the Judge's response to the complaint.
 

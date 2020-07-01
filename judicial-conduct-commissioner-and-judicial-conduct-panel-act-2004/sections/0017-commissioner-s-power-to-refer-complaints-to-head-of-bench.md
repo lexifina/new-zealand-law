@@ -2,7 +2,7 @@
 
 - **(1)** The Commissioner must refer a complaint to the Head of Bench unless the Commissioner—
 
-  - **(a)** exercises his or her power under section 15A to take no further action in respect of the complaint; or
+  - **(a)** exercises his or her power under section 15A to take no further action in respect of the complaint; or
 
   - **(b)** dismisses the complaint under section 16; or
 

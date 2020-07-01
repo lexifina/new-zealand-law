@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** in relation to the District Court, the Chief District Court Judge:
 
-- **(g)** in relation to the Environment Court, the Principal Environment Judge:
+- **(g)** in relation to the Environment Court, the Chief Environment Court Judge:
 
 - **(h)** in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
 
@@ -93,6 +93,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *Head of Bench* paragraph (e): substituted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 *Head of Bench* paragraph (ea): inserted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 5 *Head of Bench* paragraph (f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 5 *Head of Bench* paragraph (g): amended, on 1 July 2020, by section 109 of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 5 *Head of Bench* paragraph (h): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Head of Bench* paragraph (i): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Judge* paragraph (a)﻿(iva): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
