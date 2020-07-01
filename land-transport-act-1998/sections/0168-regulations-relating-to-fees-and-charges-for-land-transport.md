@@ -30,7 +30,9 @@
 
   - **(f)** fix, or enable the fixing of, discounts for early payment of any fee or charge, and penalties for late payment:
 
-  - **(g)** prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees, charges, or penalties are payable.
+  - **(g)** prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees, charges, or penalties are payable:
+
+  - **(h)** identify those fees and charges that are land transport revenue for the purposes of the Land Transport Management Act 2003.
 
 - **(5)**
 
@@ -51,5 +53,6 @@
 - Section 168(2): amended, on 1 October 2007, by section 79(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 168(4)﻿(aa): inserted, on 11 August 2017, by section 99 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 168(4)﻿(ab): inserted, on 11 August 2017, by section 99 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 168(4)﻿(h): inserted, on 1 July 2020, by section 18 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 168(5): repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 168(6): repealed, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).

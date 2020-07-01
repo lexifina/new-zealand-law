@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport (Rail) Legislation Act 2020 (2020 No 33): sections 18, 19
+
 Land Transport (Wheel Clamping) Amendment Act 2019
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
