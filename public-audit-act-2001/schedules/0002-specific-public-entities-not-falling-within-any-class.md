@@ -78,8 +78,6 @@ Poutama Trust
 
 Queen Elizabeth the Second National Trust
 
-Regenerate Christchurch
-
 Reserve Bank of New Zealand
 
 Riccarton Bush Trustees
@@ -148,7 +146,7 @@ Winston Churchill Memorial Trust
 
 > Schedule 2 Patriotic and Canteen Funds Board: repealed, on 17 May 2005, by section 22 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-> Schedule 2 Regenerate Christchurch: inserted, on 19 April 2016, by section 152(1) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+> Schedule 2 Regenerate Christchurch: repealed, on the close of 30 June 2020, by section 18(2) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 
 > Schedule 2 Royal New Zealand Foundation for the Blind: repealed, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 

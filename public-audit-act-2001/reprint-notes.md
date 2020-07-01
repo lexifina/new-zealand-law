@@ -19,13 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): section 18(2)
+
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 124
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
-
-Greater Christchurch Regeneration Act 2016 (2016 No 14): section 152(1)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
