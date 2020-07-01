@@ -50,3 +50,10 @@
 > Schedule 1 Part 2: inserted, on 14 November 2018, by section 23 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 - [Clause 38: Authorities appointed for more than 5 years continue in office](0038-authorities-appointed-for-more-than-5-years-continue-in-office.md)
+
+### Part 3: Provisions relating to Customs and Excise (Tobacco) Amendment Act 2020
+
+> Schedule 1 Part 3: inserted, on 1 July 2020, by section 15 of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
+- [Clause 39: Interpretation](0039-interpretation.md)
+- [Clause 40: Tobacco or tobacco products imported as at commencement date](0040-tobacco-or-tobacco-products-imported-as-at-commencement-date.md)

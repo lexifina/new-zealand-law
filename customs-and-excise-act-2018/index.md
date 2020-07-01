@@ -165,6 +165,7 @@
 #### Subpart 4: Prohibited imports and prohibited exports
 
 - [Section 95: Prohibition on importation and exportation of objectionable publications, other indecent or obscene articles, and goods for dishonest purpose](sections/0095-prohibition-on-importation-and-exportation-of-objectionable-publicatio.md)
+- [Section 95A: Prohibition on importation of tobacco and certain tobacco products](sections/0095a-prohibition-on-importation-of-tobacco-and-certain-tobacco-products.md)
 - [Section 96: Prohibition on other imports or exports by Order in Council](sections/0096-prohibition-on-other-imports-or-exports-by-order-in-council.md)
 - [Section 97: Prohibition on exports by *Gazette* notice: nuclear, biological, and chemical weapons, etc](sections/0097-prohibition-on-exports-by-gazette-notice-nuclear-biological-and-chemic.md)
 - [Section 98: Production of licence, permit, or consent for goods](sections/0098-production-of-licence-permit-or-consent-for-goods.md)
@@ -328,6 +329,8 @@
 
 #### Subpart 9: Forfeiture, seizure, and condemnation
 
+> Heading: inserted, on 1 July 2020, by section 11 of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+
 - [Section 175: Application of subpart](sections/0175-application-of-subpart.md)
 - [Section 176: Goods forfeited](sections/0176-goods-forfeited.md)
 - [Section 177: Forfeiture to relate back](sections/0177-forfeiture-to-relate-back.md)
@@ -348,10 +351,16 @@
 *Condemnation*
 
 - [Section 185: Condemnation of seized goods](sections/0185-condemnation-of-seized-goods.md)
+- [Section 185A: Condemnation of seized goods that are tobacco or tobacco products](sections/0185a-condemnation-of-seized-goods-that-are-tobacco-or-tobacco-products.md)
+- [Section 185B: Notice of seizure and condemnation of goods that are tobacco or tobacco products](sections/0185b-notice-of-seizure-and-condemnation-of-goods-that-are-tobacco-or-tobacc.md)
 - [Section 186: Condemnation of goods that are subject of appeal](sections/0186-condemnation-of-goods-that-are-subject-of-appeal.md)
 - [Section 187: Condemnation of goods where relief granted but condition of relief not met within time limit](sections/0187-condemnation-of-goods-where-relief-granted-but-condition-of-relief-not.md)
 - [Section 188: Goods forfeit on commission of offence](sections/0188-goods-forfeit-on-commission-of-offence.md)
 - [Section 189: Disposal of forfeited and condemned goods](sections/0189-disposal-of-forfeited-and-condemned-goods.md)
+
+*Compensation for incorrect disposal of certain goods*
+
+- [Section 189A: Application for compensation for incorrect disposal of tobacco and certain tobacco products](sections/0189a-application-for-compensation-for-incorrect-disposal-of-tobacco-and-cer.md)
 
 ### Part 4: Customs powers
 
@@ -780,6 +789,8 @@
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Application of Act to Defence Force](schedules/0002-application-of-act-to-defence-force/index.md)
 - [Schedule 3: Excise duty and excise-equivalent duty](schedules/0003-excise-duty-and-excise-equivalent-duty/index.md)
+- [Schedule 3A: Permit to import tobacco and tobacco products](schedules/0003a-permit-to-import-tobacco-and-tobacco-products/index.md)
+- [Schedule 3B: Application for compensation for incorrect disposal of tobacco and certain tobacco products](schedules/0003b-application-for-compensation-for-incorrect-disposal-of-tobacco-and-cer/index.md)
 - [Schedule 4: Valuation of goods for purposes of Tariff](schedules/0004-valuation-of-goods-for-purposes-of-tariff/index.md)
 - [Schedule 5: Review of seizure of goods](schedules/0005-review-of-seizure-of-goods/index.md)
 - [Schedule 5A: Powers for dealing with drugs smuggling outside New Zealand, etc](schedules/0005a-powers-for-dealing-with-drugs-smuggling-outside-new-zealand-etc/index.md)

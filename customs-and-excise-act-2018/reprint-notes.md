@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16):
+Part 1
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4

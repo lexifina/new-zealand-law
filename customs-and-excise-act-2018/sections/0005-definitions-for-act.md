@@ -478,7 +478,7 @@
 
   **prohibited imports**—
 
-  - **(a)** means goods whose importation is prohibited under section 95 or 96 (whether conditionally or unconditionally); and
+  - **(a)** means goods whose importation is prohibited under section 95, 95A, or 96 (whether conditionally or unconditionally); and
 
   - **(b)** includes goods whose importation is absolutely prohibited by a notice issued under section 22(1A) of the Misuse of Drugs Act 1975
 
@@ -536,6 +536,8 @@
 
   **tobacco** includes cigars, cigarettes, and snuff
 
+  **tobacco refuse** means any scraps, waste, chippings, stems, or deposits of tobacco resulting from the processing of tobacco
+
   **transport** includes carry or convey
 
   **uncustomed goods** means goods on which duty has become due and payable but is unpaid
@@ -559,3 +561,8 @@
 - **(3)** For the purposes of this Act, a contractor who does work on or in respect of any goods is treated as having manufactured them.
 
 - **(4)** In this Act, a reference to an item in the Excise and Excise-equivalent Duties Table includes any item that is subsequently included in the table and that, with or without modification, replaces or corresponds to the earlier item.
+
+## History
+
+- Section 5(1) *prohibited imports* paragraph (a): amended, on 1 July 2020, by section 5(2) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+- Section 5(1) *tobacco refuse*: inserted, on 1 July 2020, by section 5(1) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).

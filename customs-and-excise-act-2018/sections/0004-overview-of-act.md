@@ -40,7 +40,9 @@
 
     - **(ii)** goods that are designed, manufactured, or adapted for a dishonest purpose; and
 
-    - **(iii)** other goods prohibited by Order in Council or by the Secretary of Foreign Affairs and Trade (subpart 4):
+    - **(iia)** tobacco; and
+
+    - **(iii)** other goods prohibited by Order in Council or by the Secretary of Foreign Affairs and Trade (subpart 4 and Schedules 3A and 3B):
 
   - **(e)** matters relating to duty on imported goods, including the valuation of imported goods for the purposes of duty (subpart 5 (including Schedule 4)):
 
@@ -108,4 +110,6 @@
 
 ## History
 
+- Section 4(4)﻿(d)﻿(iia): inserted, on 1 July 2020, by section 4(1) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+- Section 4(4)﻿(d)﻿(iii): amended, on 1 July 2020, by section 4(2) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 - Section 4(5): amended, on 1 October 2018, by section 9 of the Maritime Powers Extension Act 2018 (2018 No 38).

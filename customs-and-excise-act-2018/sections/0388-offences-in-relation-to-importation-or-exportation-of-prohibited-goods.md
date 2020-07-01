@@ -10,10 +10,14 @@
 
   - **(d)** removes from any Customs-controlled area any prohibited imports; or
 
-  - **(e)** fails to comply with a term or condition of a licence, permit, or consent to import or export goods whose importation or exportation is otherwise prohibited under section 96 or 97.
+  - **(e)** fails to comply with a term or condition of a licence, permit, or consent to import or export goods whose importation or exportation is otherwise prohibited under section 95A, 96, or 97.
 
 - **(2)** A person who commits an offence under this section is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $5,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $25,000.
+
+## History
+
+- Section 388(1)﻿(e): amended, on 1 July 2020, by section 13 of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
