@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Resource Management Amendment Act 2020 (2020 No 30): section 109
+
 Remuneration Authority (COVID-19 Measures) Amendment Act 2020
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83):
@@ -98,8 +100,6 @@ Accident Insurance Act 1998 (1998 No 114): section 415(1)
 Disputes Tribunals Amendment Act 1998 (1998 No 84): section 10
 
 District Courts Amendment Act 1998 (1998 No 76): section 7
-
-Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(b)
 
 Government Superannuation Fund Amendment Act 1995 (1995 No 28): section 32
 
