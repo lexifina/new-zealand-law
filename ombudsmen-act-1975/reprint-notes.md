@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): section 18(2)
+
 Ombudsmen (Protection of Name) Amendment Act 2020
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
@@ -53,8 +55,6 @@ Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 Intelligence and Security Act 2017 (2017 No 10): section 335
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
-
-Greater Christchurch Regeneration Act 2016 (2016 No 14): section 152(1)
 
 Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015
 
