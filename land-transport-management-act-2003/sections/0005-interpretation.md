@@ -120,6 +120,8 @@
 
   **impact** means the contribution made to an objective or outcome, including by a specified activity class or activity classes
 
+  **KiwiRail** means KiwiRail Holdings Limited or any subsidiary of, or successor to, that company
+
   **land transport**—
 
   - **(a)** means—
@@ -186,7 +188,11 @@
 
   **Police** means the Police of New Zealand within the meaning of the Policing Act 2008
 
-  **procurement procedure** means a procurement procedure approved under section 25
+  **procurement procedure** means a procurement procedure—
+
+  - **(a)** approved by the Agency under section 25, in relation to money spent by the Agency or an approved organisation:
+
+  - **(b)** approved by KiwiRail under section 22H, in relation to the delivery of rail activities and combinations of rail activities funded under section 10(3)﻿(aa)
 
   **public organisation** means—
 
@@ -236,9 +242,19 @@
 
     - **(ii)** a shuttle service
 
+  **rail activity** has the meaning set out in section 5A
+
+  **rail network investment programme** means a rail network investment programme—
+
+  - **(a)** prepared by KiwiRail under section 22A; and
+
+  - **(b)** approved by the Minister under section 22B (and section 22D, if any variations are included)
+
   **rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
 
   **railway line access provider** means a person who controls the use of a railway line by rail operators (including that person if it is also a rail operator), whether or not that person engages rail personnel to exercise or assist in exercising that control on its behalf; but does not include those rail personnel
+
+  **region** has the same meaning as in section 5(1) of the Local Government Act 2002
 
   **regional council**—
 
@@ -293,6 +309,8 @@
   **Secretary** means the chief executive of the Ministry
 
   **service** includes an operation carried out on 1 occasion only
+
+  **shareholding Ministers** has the same meaning as in section 2 of the State-Owned Enterprises Act 1986
 
   **shuttle** means a motor vehicle that—
 
@@ -401,6 +419,7 @@
 - Section 5(1) *GPS on land transport*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *impact*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *interested*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *KiwiRail*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) *land transport*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *land transport programme*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *large passenger service vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -421,13 +440,17 @@
 - Section 5(1) *performance agreement*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *Police*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *Police*: amended, on 1 October 2008, pursuant to section 130(4) of the Policing Act 2008 (2008 No 72).
+- Section 5(1) *procurement procedure*: replaced, on 1 July 2020, by section 4(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) *public organisation* paragraph (c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *public organisation* paragraph (ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *public organisation* paragraph (cb): inserted, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 5(1) *public road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *public transport service*: replaced, on 13 June 2013, by section 6(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *rail activity*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 5(1) *rail network investment programme*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) *rail vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *railway line access provider*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *region*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) *regional council*: replaced, on 13 June 2013, by section 6(6) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *regional council* paragraph (b)﻿(iii): replaced, on 22 October 2019, by section 43 of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 5(1) *regional land transport committee*: repealed, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -444,6 +467,7 @@
 - Section 5(1) *safety administration*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *shareholding Ministers*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) *shuttle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *shuttle service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *small passenger service vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).

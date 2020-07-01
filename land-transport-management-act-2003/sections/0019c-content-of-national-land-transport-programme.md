@@ -12,6 +12,10 @@ A national land transport programme must include the following matters:
 
 - **(e)** any Police activities or combinations of Police activities approved under section 18L to be delivered by the Commissioner; and
 
+- **(ea)** a list of rail activities or combinations of rail activities included in the current rail network investment programme; and
+
+- **(eb)** a list of rail activities or combinations of rail activities approved under section 22F; and
+
 - **(f)** activities and combinations of activities that the Agency anticipates being funded from the national land transport fund if they are—
 
   - **(i)** included in a regional land transport plan; or
@@ -28,4 +32,6 @@ A national land transport programme must include the following matters:
 
 - Section 19C: inserted, on 1 August 2008, by section 17 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 19C(c): amended, on 13 June 2013, by section 30(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19C(ea): inserted, on 1 July 2020, by section 10 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 19C(eb): inserted, on 1 July 2020, by section 10 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 19C(f)﻿(i): amended, on 13 June 2013, by section 30(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).

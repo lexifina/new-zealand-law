@@ -32,6 +32,8 @@
 
   - **(a)** Police activities or combinations of Police activities approved under section 18L:
 
+  - **(aa)** rail activities or combinations of rail activities approved under section 22F:
+
   - **(b)** activities or combinations of activities (including those relating to State highways) approved under section 20 for which the Agency is responsible for delivery or managing delivery:
 
   - **(c)** regional councils’ activities or combinations of activities approved under section 20:
@@ -55,6 +57,7 @@
 - Section 10: substituted, on 1 August 2008, by section 14 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 10(1)﻿(b): amended, on 13 June 2013, by section 9(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 10(2)﻿(ba): inserted, on 13 June 2013, by section 9(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 10(3)﻿(aa): inserted, on 1 July 2020, by section 8 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 10(4): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 10(5): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 10(6): repealed, on 13 June 2013, by section 9(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).

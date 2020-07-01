@@ -86,9 +86,11 @@
 
 - **(13)**
 
-- **(14)** For the purposes of subsection (11), **region** has the same meaning as in section 5(1) of the Local Government Act 2002.
+- **(14)**
 
 - **(15)** Nothing in this section applies to the Auckland Council or Auckland.
+
+- **(16)** This section is subject to the requirements for additional membership under section 105A (if any).
 
 ## History
 
@@ -116,5 +118,6 @@
 - Section 105(10B): inserted, on 12 July 2013, by section 67(6) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 105(11): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 105(13): repealed, on 12 July 2013, by section 67(7) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(14): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 105(14): repealed, on 1 July 2020, by section 14(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 105(15): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 105(16): inserted, on 1 July 2020, by section 14(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).

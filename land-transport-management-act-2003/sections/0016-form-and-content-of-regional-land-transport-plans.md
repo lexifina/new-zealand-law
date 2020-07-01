@@ -66,10 +66,22 @@
 
   - **(g)** a summary of the policy relating to significance adopted by the regional transport committee under section 106(2); and
 
+  - **(ga)** in the case of the plan for Auckland, a list of any significant rail activities or combinations of rail activities proposed by KiwiRail for Auckland; and
+
+  - **(gb)** in the case of the plan for the Wellington region, any significant rail activities or combinations of rail activities proposed by KiwiRail for the Wellington region; and
+
+  - **(gc)** in the case of the plan for any other region that has a regional transport committee within the meaning of section 105A(1)﻿(c), any significant rail activities or combinations of rail activities proposed by KiwiRail for that region; and
+
   - **(h)** any other relevant matters.
+
+- **(6A)** Any matter included in a regional land transport plan under subsection (6)﻿(ga), (gb), or (gc) is for the purposes of co-ordinated planning and does not limit or affect the process by which any rail activities or combinations of rail activities may be included or excluded, as the case may be, from a rail network investment programme and its funding processes.
 
 - **(7)** For the purposes of this section, **existing public transport services** means the level of public transport services in place in the financial year before the commencement of the regional land transport plan, and any minor changes to those services.
 
 ## History
 
 - Section 16: replaced, on 13 June 2013, by section 16 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 16(6)﻿(ga): inserted, on 1 July 2020, by section 9(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 16(6)﻿(gb): inserted, on 1 July 2020, by section 9(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 16(6)﻿(gc): inserted, on 1 July 2020, by section 9(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 16(6A): inserted, on 1 July 2020, by section 9(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).

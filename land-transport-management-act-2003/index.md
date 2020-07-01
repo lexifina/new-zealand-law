@@ -12,6 +12,7 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Treaty of Waitangi](sections/0004-treaty-of-waitangi.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 5A: Meaning of rail activity](sections/0005a-meaning-of-rail-activity.md)
 - [Section 6: Meaning of land transport revenue](sections/0006-meaning-of-land-transport-revenue.md)
 - [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
 - [Section 7: Act binds the Crown](sections/0007-act-binds-the-crown.md)
@@ -36,6 +37,8 @@
 > Heading: inserted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > Heading: inserted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Heading: inserted, on 1 July 2020, by section 11 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 
 > Heading: repealed, on 1 December 2004, by section 17(a) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
@@ -99,6 +102,17 @@
 - [Section 20D: Funding decisions to be made available](sections/0020d-funding-decisions-to-be-made-available.md)
 - [Section 21: Funding for land transport research, education, or training](sections/0021-funding-for-land-transport-research-education-or-training.md) *(repealed)*
 - [Section 22: Funding for Māori roadways](sections/0022-funding-for-maori-roadways.md)
+
+*Rail network investment programme*
+
+- [Section 22A: KiwiRail must prepare rail network investment programme](sections/0022a-kiwirail-must-prepare-rail-network-investment-programme.md)
+- [Section 22B: Minister must decide whether to approve rail network investment programme](sections/0022b-minister-must-decide-whether-to-approve-rail-network-investment-progra.md)
+- [Section 22C: Agency must advise on rail network investment programme](sections/0022c-agency-must-advise-on-rail-network-investment-programme.md)
+- [Section 22D: Rail network investment programme may be varied during its currency](sections/0022d-rail-network-investment-programme-may-be-varied-during-its-currency.md)
+- [Section 22E: Rail network investment programmes to be available on Agency and KiwiRail Internet sites](sections/0022e-rail-network-investment-programmes-to-be-available-on-agency-and-kiwir.md)
+- [Section 22F: Minister may approve funding of rail network investment programme activities](sections/0022f-minister-may-approve-funding-of-rail-network-investment-programme-acti.md)
+- [Section 22G: Agency must advise on rail activities to be funded](sections/0022g-agency-must-advise-on-rail-activities-to-be-funded.md)
+- [Section 22H: KiwiRail must use specified procurement procedure for delivering certain activities](sections/0022h-kiwirail-must-use-specified-procurement-procedure-for-delivering-certa.md)
 
 *Public organisations*
 
@@ -498,6 +512,7 @@
 - [Section 100: Statement of intent](sections/0100-statement-of-intent.md)
 - [Section 101: Secretary may monitor and review specified activities and procedures](sections/0101-secretary-may-monitor-and-review-specified-activities-and-procedures.md)
 - [Section 102: Monitoring and reporting on delivery of approved Police activities or combinations of Police activities](sections/0102-monitoring-and-reporting-on-delivery-of-approved-police-activities-or.md)
+- [Section 102A: Monitoring and reporting on matters relating to rail network investment programme](sections/0102a-monitoring-and-reporting-on-matters-relating-to-rail-network-investmen.md)
 - [Section 103: Agency may declare State highways](sections/0103-agency-may-declare-state-highways.md)
 - [Section 104: Government Superannuation Fund](sections/0104-government-superannuation-fund.md)
 
@@ -506,6 +521,7 @@
 > Subpart 2 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 - [Section 105: Regional transport committees](sections/0105-regional-transport-committees.md)
+- [Section 105A: KiwiRail representation on regional transport committees](sections/0105a-kiwirail-representation-on-regional-transport-committees.md)
 - [Section 106: Functions of regional transport committees](sections/0106-functions-of-regional-transport-committees.md)
 - [Section 107: Procedure of committee](sections/0107-procedure-of-committee.md)
 

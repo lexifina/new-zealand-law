@@ -20,6 +20,10 @@
 
   - **(g)** to assist, advise, and co-operate with approved organisations:
 
+  - **(ga)** to assist, advise, and co-operate with KiwiRail in relation to KiwiRail’s role in preparing each rail network investment programme:
+
+  - **(gb)** to monitor and report to the Minister on the matters set out in section 102A:
+
   - **(h)** to co-operate with, or to provide advice and assistance to, any government agency or local government agency when requested to do so by the Minister, but only if the Minister and the Agency are satisfied that the performance of the Agency’s functions and duties will not be compromised:
 
   - **(i)** to provide the Minister with any advice relating to the Agency’s functions that the Minister may request:
@@ -56,4 +60,6 @@
 - Section 95(1)﻿(a): replaced, on 13 June 2013, by section 61(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 95(1)﻿(d): replaced, on 13 June 2013, by section 61(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 95(1)﻿(e)﻿(i): amended, on 13 June 2013, by section 61(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 95(1)﻿(ga): inserted, on 1 July 2020, by section 12 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 95(1)﻿(gb): inserted, on 1 July 2020, by section 12 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 95(1)﻿(ia): inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

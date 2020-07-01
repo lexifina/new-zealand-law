@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport (Rail) Legislation Act 2020 (2020 No 33):
+Part 1
+
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): sections 40, 43
 
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018

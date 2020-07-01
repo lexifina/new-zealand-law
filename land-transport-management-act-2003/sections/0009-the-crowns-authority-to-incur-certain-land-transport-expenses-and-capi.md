@@ -14,6 +14,8 @@
 
   - **(a)** Police activities or combinations of Police activities up to the amount approved by the responsible Minister under section 18L:
 
+  - **(aa)** rail activities or combinations of rail activities up to the amount approved by the Minister under section 22F:
+
   - **(b)** activities carried out by the Ministry or the Agency that are related to the protection of the land transport revenue base and the maintenance of the integrity of the revenue system (up to the amount approved by the responsible Minister and the Minister of Finance), including—
 
     - **(i)** the management of—
@@ -28,7 +30,13 @@
 
     - **(iv)** land transport revenue-related strategy and policy activities:
 
-    - **(v)** monitoring the performance of the land transport revenue system.
+    - **(v)** monitoring the performance of the land transport revenue system:
+
+  - **(c)** investment strategy and policy activities (up to the amount approved by the Minister and the Minister of Finance) that—
+
+    - **(i)** are carried out by the Ministry; and
+
+    - **(ii)** relate to matters that could have a significant impact on the national land transport fund.
 
 - **(3)** The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure up to an amount equal to the land transport revenue for that financial year less the amounts for the year that are referred to in subsections (1) and (2) for—
 
@@ -58,3 +66,5 @@
 
 - Section 9: substituted, on 1 August 2008, by section 12 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9(2): replaced, on 13 June 2013, by section 8 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 9(2)﻿(aa): inserted, on 1 July 2020, by section 7(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 9(2)﻿(c): inserted, on 1 July 2020, by section 7(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
