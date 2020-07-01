@@ -38,6 +38,7 @@
 | Forests Act 1949 |  | 67ZM |
 | Gambling Act 2003 |  | 319(1) |
 | KiwiSaver Act 2006 |  | 65(1) |
+| Land Transport Act 1998 |  | 167(1)﻿(j)—restriction: only if the regulations prescribe fees or charges that are identified as land transport revenue for the purposes of the Land Transport Management Act 2003 |
 | Land Transport Act 1998 |  | 269 and 270—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the Land Transport Management Act 2003 |
 | Land Transport Act 1998 |  | 269A and 270—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the Land Transport Management Act 2003 |
 | Land Transport Management Act 2003 |  | 65ZJ(1) |
@@ -61,6 +62,8 @@
 | Veterans' Support Act 2014 |  | 190(2) |
 | Waste Minimisation Act 2008 |  | 41(1)﻿(e) |
 | Wine Act 2003 |  | 89 |
+
+> Schedule 2: amended, on 1 July 2020, by section 20(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 
 > Schedule 2: amended, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
