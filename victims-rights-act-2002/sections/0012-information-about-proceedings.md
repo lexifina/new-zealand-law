@@ -36,7 +36,7 @@
 
   - **(e)** any hearings of appeals (if any) against conviction of the offence, or against the sentence imposed, or to be imposed, for the offence, or both:
 
-  - **(f)** any hearing of a question of conviction or sentence referred by the Governor-General under section 406(a) of the Crimes Act 1961 and any hearing of an appeal against the determination of that question.
+  - **(f)** any referral of the conviction or sentence by the Criminal Cases Review Commission under section 17 of the Criminal Cases Review Commission Act 2019.
 
 - **(3)** Nothing in this section prevents information of a kind that, under this section, must be given to a victim of an offence, from also being given to any other person (for example, to a person who was disadvantaged by the offence).
 
@@ -47,5 +47,5 @@
 - Section 12(1)﻿(ca): inserted, on 6 December 2014, by section 8(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 12(1)﻿(e): replaced, on 6 December 2014, by section 8(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 12(2)﻿(c): amended, on 1 July 2013, by section 8 of the Victims' Rights Amendment Act 2011 (2011 No 95).
-- Section 12(2)﻿(f): inserted, on 6 December 2014, by section 8(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 12(2)﻿(f): replaced, on 1 July 2020, by section 54 of the Criminal Cases Review Commission Act 2019 (2019 No 66).
 - Section 12(4): amended, on 1 July 2013, by section 8 of the Victims' Rights Amendment Act 2011 (2011 No 95).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Criminal Cases Review Commission Act 2019 (2019 No 66): section 54
+
 Oranga Tamariki Legislation Act 2019 (2019 No 30):
 Part 2 subpart 10
 
