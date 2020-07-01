@@ -1,13 +1,13 @@
-# Section MD 9: Fifth requirement: full-time earner
+# Section MD 9: Fifth requirement: earner
 
-### Normally full-time earner
+### Normally earner
 
-- **(1)** The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in section MD 4 and their spouse, civil union partner, or de facto partner, is normally a full-time earner (the *earner*).
+- **(1)** The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in section MD 4 and their spouse, civil union partner, or de facto partner, is normally an earner (the *earner*).
   Also, the earner must—
 
-  - **(a)** derive income as set out in subsections (2) and (3) as a full-time earner or derive an amount of compensation described in subsection (4); or
+  - **(a)** derive income as set out in subsections (2) and (3) as an earner or derive an amount of compensation described in subsection (4); or
 
-  - **(b)** if they are a full-time earner in relation to a close company, be a major shareholder in the close company, and the company must derive gross income in the income year.
+  - **(b)** if they are an earner in relation to a close company, be a major shareholder in the close company, and the company must derive gross income in the income year.
 
 ### Income
 
@@ -60,13 +60,18 @@
 - **(5)** Despite subsection (1), a person also meets the fifth requirement if they are normally a full-time earner as described in subsection (1)﻿(a) but, in a 1-week period, they do not work, or work less than, the number of hours required to be a full-time earner because of the birth of a child.
   However, this subsection applies only if the person is entitled to receive the parental tax credit for the child.
 
-*Defined in this Act: amount, business, child, child tax credit, civil union partner, close company, contract activity or service, contract payment, de facto partner, entitlement period, full-time earner, income, income from employment, income year, in-work tax credit, major shareholder, non-resident contractor, parental tax credit, pay, PAYE income payment, schedular payment, spouse, tax credit*
+*Defined in this Act: amount, business, child, child tax credit, civil union partner, close company, contract activity or service, contract payment, de facto partner, earner, entitlement period, income, income from employment, income year, in-work tax credit, major shareholder, non-resident contractor, parental tax credit, pay, PAYE income payment, schedular payment, spouse, tax credit*
 
 ## History
 
+- Section MD 9 heading: amended, on 1 July 2020, by section 19(1) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9(1) heading: replaced (with effect on 1 April 2011), on 2 November 2012, by section 126(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 9(1) heading: amended, on 1 July 2020, by section 19(2) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9(1): replaced (with effect on 1 April 2011), on 2 November 2012, by section 126(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 9(1): amended, on 1 July 2020, by section 19(3) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9(1): amended (with effect on 1 April 2008), on 2 November 2012, by section 126(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 9(1)﻿(a): amended, on 1 July 2020, by section 19(4) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section MD 9(1)﻿(b): amended, on 1 July 2020, by section 19(5) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 360(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)﻿(b): replaced, on 29 March 2018 (with effect on 30 March 2017), by section 163 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section MD 9(2)﻿(c): amended (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -79,6 +84,8 @@
 - Section MD 9(4)﻿(b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MD 9(4)﻿(c): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MD 9 list of defined terms *close company*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 126(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 9 list of defined terms *earner*: inserted, on 1 July 2020, by section 19(6)﻿(b) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section MD 9 list of defined terms *full-time earner*: repealed, on 1 July 2020, by section 19(6)﻿(a) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 9 list of defined terms *income year*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 126(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 474(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 9 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 474(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

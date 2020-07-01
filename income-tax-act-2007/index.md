@@ -4549,7 +4549,7 @@
 - [Section MA 4: Calculation of amounts of credit producing negative amounts](sections/ma-0004-calculation-of-amounts-of-credit-producing-negative-amounts.md)
 - [Section MA 5: Advice from outside agencies](sections/ma-0005-advice-from-outside-agencies.md)
 - [Section MA 6: Avoidance arrangements](sections/ma-0006-avoidance-arrangements.md)
-- [Section MA 7: Meaning of full-time earner for family scheme](sections/ma-0007-meaning-of-full-time-earner-for-family-scheme.md)
+- [Section MA 7: Meaning of full-time earner and earner for family scheme](sections/ma-0007-meaning-of-full-time-earner-and-earner-for-family-scheme.md)
 - [Section MA 8: Some definitions for family scheme](sections/ma-0008-some-definitions-for-family-scheme.md)
 
 #### Subpart MB: Adjustment of net income for family scheme
@@ -4612,7 +4612,7 @@
 - [Section MD 6: Second requirement: principal care](sections/md-0006-second-requirement-principal-care.md)
 - [Section MD 7: Third requirement: residence](sections/md-0007-third-requirement-residence.md)
 - [Section MD 8: Fourth requirement: person not receiving benefit](sections/md-0008-fourth-requirement-person-not-receiving-benefit.md)
-- [Section MD 9: Fifth requirement: full-time earner](sections/md-0009-fifth-requirement-full-time-earner.md)
+- [Section MD 9: Fifth requirement: earner](sections/md-0009-fifth-requirement-earner.md)
 - [Section MD 10: Calculation of in-work tax credit](sections/md-0010-calculation-of-in-work-tax-credit.md)
 
 *Parental tax credit*

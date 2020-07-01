@@ -1713,6 +1713,8 @@ GST) the sum of the following amounts, as applicable:
 
 **early-payment discount** is defined in section RC 40 (Some definitions) for the purposes of sections RC 37 to RC 39 (which relate to discounts of income tax)
 
+**earner** is defined in section MA 7 (Meaning of full-time earner and earner for family scheme) for the purposes of subparts MA to MG and MZ (which relate to tax credits for families)
+
 **economic rate** is defined in section EE 67 (Other definitions)
 
 **education grant** is defined in section CF 1(2) (Benefits, pensions, compensation, and government grants) for the purposes of that section
@@ -7680,6 +7682,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *dwelling* paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(5)﻿(b) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 *dwelling* paragraph (c): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 243(16)﻿(c) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *early life regime application day*: inserted, on 1 July 2010, by section 557(46) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *earner*: inserted, on 1 July 2020, by section 29(3) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 *effective look-through interest*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(12) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *election commencement year*: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 154(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *election day worker* paragraph (a)﻿(i): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
