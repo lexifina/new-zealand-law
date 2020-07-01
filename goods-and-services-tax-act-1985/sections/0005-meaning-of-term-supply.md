@@ -44,6 +44,8 @@
 
   - **(b)** the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011, if the levy is recovered under section 230 of that Act.
 
+- **(6AAB)** For the purposes of this Act, a fee or charge paid to a person pursuant to regulations made under section 167(1)﻿(j) of the Land Transport Act 1998 is treated as being consideration for a supply of services in the course or furtherance of a taxable activity carried on by the person.
+
 - **(6A)** For the purposes of this Act, any registration fee paid pursuant to section 243(1)﻿(b)﻿(i) of the Land Transport Act 1998 and any licence fees paid pursuant to section 244(2) of that Act are deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 - **(6AB)** For the purposes of this Act, a levy that is paid to Fire and Emergency New Zealand under subpart 2 of Part 3 of the Fire and Emergency New Zealand Act 2017 and is not a shortfall penalty (within the meaning of that Act) or interest payable under that Act is treated as being consideration for a supply of services to the levy payer or policyholder in the course or furtherance of a taxable activity carried on by the Commission.
@@ -319,6 +321,7 @@
 - Section 5(5)﻿(b)﻿(i): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 5(6AA): inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 5(6AAB): inserted, on 1 July 2020, by section 16(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(6A): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by section 155 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 5(6AB): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

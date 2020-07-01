@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport (Rail) Legislation Act 2020 (2020 No 33): section 16
+
 COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): section 35
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): sections 242–254
