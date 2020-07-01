@@ -1,7 +1,7 @@
 # Section 179: Section 222 amended (Completion certificates)
 
-In section 222(1),—
+*[repealed]*
 
-- **(a)** delete or on the making of a financial contribution (as defined in section 108(9)); and
+## History
 
-- **(b)** delete or make the financial contribution (as the case may be).
+- Section 179: repealed, on 1 July 2020, by section 107 of the Resource Management Amendment Act 2020 (2020 No 30).

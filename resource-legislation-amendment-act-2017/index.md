@@ -289,31 +289,43 @@
 
 #### Subpart 3: Amendments that commence 5 years after Royal assent
 
+> Subpart 3: repealed, on 1 July 2020, by section 107 of the Resource Management Amendment Act 2020 (2020 No 30).
+
+> Heading: repealed, on 1 July 2020, by section 107 of the Resource Management Amendment Act 2020 (2020 No 30).
+
+> Heading: repealed, on 1 July 2020, by section 107 of the Resource Management Amendment Act 2020 (2020 No 30).
+
+> Heading: repealed, on 1 July 2020, by section 107 of the Resource Management Amendment Act 2020 (2020 No 30).
+
+> Heading: repealed, on 1 July 2020, by section 107 of the Resource Management Amendment Act 2020 (2020 No 30).
+
+> Heading: repealed, on 1 July 2020, by section 107 of the Resource Management Amendment Act 2020 (2020 No 30).
+
 
 *Amendments to Part 6 of principal Act*
 
-- [Section 175: Section 108 amended (Conditions of resource consents)](sections/0175-section-108-amended-conditions-of-resource-consents.md)
-- [Section 176: Section 108AA amended (Requirements for conditions of resource consents)](sections/0176-section-108aa-amended-requirements-for-conditions-of-resource-consents.md)
-- [Section 177: Section 110 repealed (Refund of money and return of land where activity does not proceed)](sections/0177-section-110-repealed-refund-of-money-and-return-of-land-where-activity.md)
-- [Section 178: Section 111 repealed (Use of financial contributions)](sections/0178-section-111-repealed-use-of-financial-contributions.md)
+- [Section 175: Section 108 amended (Conditions of resource consents)](sections/0175-section-108-amended-conditions-of-resource-consents.md) *(repealed)*
+- [Section 176: Section 108AA amended (Requirements for conditions of resource consents)](sections/0176-section-108aa-amended-requirements-for-conditions-of-resource-consents.md) *(repealed)*
+- [Section 177: Section 110 repealed (Refund of money and return of land where activity does not proceed)](sections/0177-section-110-repealed-refund-of-money-and-return-of-land-where-activity.md) *(repealed)*
+- [Section 178: Section 111 repealed (Use of financial contributions)](sections/0178-section-111-repealed-use-of-financial-contributions.md) *(repealed)*
 
 *Amendments to Part 10 of principal Act*
 
-- [Section 179: Section 222 amended (Completion certificates)](sections/0179-section-222-amended-completion-certificates.md)
+- [Section 179: Section 222 amended (Completion certificates)](sections/0179-section-222-amended-completion-certificates.md) *(repealed)*
 
 *Amendments to Part 15 of principal Act*
 
-- [Section 180: Section 407 amended (Subdivision consent conditions)](sections/0180-section-407-amended-subdivision-consent-conditions.md)
-- [Section 181: Section 409 repealed (Financial contributions for developments)](sections/0181-section-409-repealed-financial-contributions-for-developments.md)
-- [Section 182: Section 411 repealed (Restriction on imposition of conditions as to financial contributions)](sections/0182-section-411-repealed-restriction-on-imposition-of-conditions-as-to-fin.md)
+- [Section 180: Section 407 amended (Subdivision consent conditions)](sections/0180-section-407-amended-subdivision-consent-conditions.md) *(repealed)*
+- [Section 181: Section 409 repealed (Financial contributions for developments)](sections/0181-section-409-repealed-financial-contributions-for-developments.md) *(repealed)*
+- [Section 182: Section 411 repealed (Restriction on imposition of conditions as to financial contributions)](sections/0182-section-411-repealed-restriction-on-imposition-of-conditions-as-to-fin.md) *(repealed)*
 
 *Amendment to Schedule 12 of principal Act*
 
-- [Section 183: Schedule 12 amended](sections/0183-schedule-12-amended.md)
+- [Section 183: Schedule 12 amended](sections/0183-schedule-12-amended.md) *(repealed)*
 
 *Consequential amendments*
 
-- [Section 184: Consequential amendments relating to financial contributions](sections/0184-consequential-amendments-relating-to-financial-contributions.md)
+- [Section 184: Consequential amendments relating to financial contributions](sections/0184-consequential-amendments-relating-to-financial-contributions.md) *(repealed)*
 
 ### Part 2: Amendments to Reserves Act 1977
 
@@ -434,8 +446,8 @@
 - [Schedule 1: Amendments to Schedule 1 of Resource Management Act 1991](schedules/0001-amendments-to-schedule-1-of-resource-management-act-1991.md)
 - [Schedule 2: Amendments to Schedule 12 of Resource Management Act 1991 commencing on day after Royal assent](schedules/0002-amendments-to-schedule-12-of-resource-management-act-1991-commencing-o.md)
 - [Schedule 3: Consequential amendments commencing on day after Royal assent](schedules/0003-consequential-amendments-commencing-on-day-after-royal-assent.md)
-- [Schedule 4: Amendments to Schedule 12 of Resource Management Act 1991 commencing 5 years after Royal assent](schedules/0004-amendments-to-schedule-12-of-resource-management-act-1991-commencing-5/index.md)
-- [Schedule 5: Consequential amendments commencing 5 years after Royal assent](schedules/0005-consequential-amendments-commencing-5-years-after-royal-assent.md)
+- [Schedule 4: Amendments to Schedule 12 of Resource Management Act 1991 commencing 5 years after Royal assent](schedules/0004-amendments-to-schedule-12-of-resource-management-act-1991-commencing-5.md) *(repealed)*
+- [Schedule 5: Consequential amendments commencing 5 years after Royal assent](schedules/0005-consequential-amendments-commencing-5-years-after-royal-assent.md) *(repealed)*
 - [Schedule 6: New Schedule 1AA of Public Works Act 1981 inserted](schedules/0006-new-schedule-1aa-of-public-works-act-1981-inserted.md)
 - [Schedule 7: New Schedule 1AA of Conservation Act 1987 inserted](schedules/0007-new-schedule-1aa-of-conservation-act-1987-inserted.md)
 - [Schedule 8: New Schedule 1 of Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 inserted](schedules/0008-new-schedule-1-of-exclusive-economic-zone-and-continental-shelf-enviro.md)
