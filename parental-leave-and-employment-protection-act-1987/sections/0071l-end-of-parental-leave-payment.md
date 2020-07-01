@@ -2,7 +2,7 @@
 
 - **(1)** A parental leave payment is payable to a person in respect of a child for a period that ends on the earlier of—
 
-  - **(a)** 22 weeks after the date on which parental leave payments began in accordance with section 71K; or
+  - **(a)** 26 weeks after the date on which parental leave payments began in accordance with section 71K; or
 
   - **(b)** the date on which the person returns to work as an employee or a self-employed person; or
 
@@ -19,5 +19,5 @@
 ## History
 
 - Section 71L: replaced, on 1 April 2016, by section 67 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71L(1)﻿(a): amended, on 1 July 2018, by section 14 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 71L(1)﻿(a): amended, on 1 July 2020, by section 25 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 71L(2): amended, on 1 June 2017, by section 11 of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).

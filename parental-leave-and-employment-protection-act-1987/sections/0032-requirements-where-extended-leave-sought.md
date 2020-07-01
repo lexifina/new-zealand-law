@@ -18,7 +18,7 @@
 
 - **(2)** The kinds of leave referred to in subsection (1)﻿(d) are—
 
-  - **(a)** all primary carer leave (other than primary carer leave in excess of 22 weeks taken under section 9(2)); and
+  - **(a)** all primary carer leave (other than primary carer leave in excess of 26 weeks taken under section 9(2)); and
 
   - **(b)** all extended leave under this Act; and
 
@@ -34,4 +34,4 @@
 - Section 32(1)﻿(c)﻿(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 32(1)﻿(d): replaced, on 1 April 2016, by section 36(2) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 32(2): inserted, on 1 April 2016, by section 36(3) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 32(2)﻿(a): amended, on 1 July 2018, by section 9 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 32(2)﻿(a): amended, on 1 July 2020, by section 20 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).

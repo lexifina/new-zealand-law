@@ -14,31 +14,31 @@
 
   - **(a)** for an employee who meets the 6-month employment test (*see* section 2BA),—
 
-    - **(i)** up to 22 weeks of primary carer leave (*see* Part 1); and
+    - **(i)** up to 26 weeks of primary carer leave (*see* Part 1); and
 
     - **(ii)** an extension to 26 weeks (*see* Part 3 (extended leave)), which may need to be shared with the person’s spouse or partner (*see* section 28); and
 
-    - **(iii)** if the employee is eligible to receive parental leave payments (*see* section 71CA), up to 22 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* Part 7A); and
+    - **(iii)** if the employee is eligible to receive parental leave payments (*see* section 71CA), up to 26 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* Part 7A); and
 
   - **(b)** for an employee who meets the 12-month employment test (*see* section 2BA),—
 
-    - **(i)** up to 22 weeks of primary carer leave (*see* Part 1); and
+    - **(i)** up to 26 weeks of primary carer leave (*see* Part 1); and
 
     - **(ii)** an extension to 52 weeks (*see* Part 3 (extended leave)), which may need to be shared with the person’s spouse or partner (*see* section 28); and
 
-    - **(iii)** if the employee is eligible to receive parental leave payments (*see* section 71CA), up to 22 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* Part 7A); and
+    - **(iii)** if the employee is eligible to receive parental leave payments (*see* section 71CA), up to 26 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* Part 7A); and
 
   - **(c)** for an employee who does not meet the 6-month employment test but who meets the parental leave payment threshold test (*see* section 2BA(4)),—
 
     - **(i)** if agreed to by the employee’s employer, a period of negotiated carer leave (*see* Part 3A); and
 
-    - **(ii)** up to 22 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* Part 7A); and
+    - **(ii)** up to 26 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* Part 7A); and
 
   - **(d)** for a self-employed person,—
 
     - **(i)** as much parental leave as the person wishes to take; and
 
-    - **(ii)** if the person meets the parental leave payment threshold test (*see* section 2BA(4)), up to 22 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* Part 7A).
+    - **(ii)** if the person meets the parental leave payment threshold test (*see* section 2BA(4)), up to 26 weeks of parental leave payments and up to 13 weeks of preterm baby payments (*see* Part 7A).
 
 ### Spouse/partner entitlements
 
@@ -71,11 +71,11 @@
 ## History
 
 - Section 1B: inserted, on 1 April 2016, by section 5 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 1B(3)﻿(a)﻿(i): amended, on 1 July 2018, by section 6 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 1B(3)﻿(a)﻿(iii): amended, on 1 July 2018, by section 6 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 1B(3)﻿(b)﻿(i): amended, on 1 July 2018, by section 6 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 1B(3)﻿(b)﻿(iii): amended, on 1 July 2018, by section 6 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 1B(3)﻿(c)﻿(ii): amended, on 1 July 2018, by section 6 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
-- Section 1B(3)﻿(d)﻿(ii): amended, on 1 July 2018, by section 6 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)﻿(a)﻿(i): amended, on 1 July 2020, by section 17 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)﻿(a)﻿(iii): amended, on 1 July 2020, by section 17 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)﻿(b)﻿(i): amended, on 1 July 2020, by section 17 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)﻿(b)﻿(iii): amended, on 1 July 2020, by section 17 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)﻿(c)﻿(ii): amended, on 1 July 2020, by section 17 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 1B(3)﻿(d)﻿(ii): amended, on 1 July 2020, by section 17 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 1B(5): amended, on 13 January 2020, by section 13(a) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 - Section 1B(5): amended, on 13 January 2020, by section 13(b) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
