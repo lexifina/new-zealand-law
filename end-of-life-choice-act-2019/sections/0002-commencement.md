@@ -21,3 +21,7 @@
   - **(a)** means a referendum providing electors with an opportunity to decide whether this Act should come into force; and
 
   - **(b)** includes any fresh referendum required to be held if the High Court, on a petition, declares the referendum under paragraph (a) to be void.
+
+## History
+
+- Section 2(1): this Act brought into force, on 6 November 2021, see the 2020 End of Life Choice Referendum Declaration of Official Results (*Gazette* 2020-au5132).
