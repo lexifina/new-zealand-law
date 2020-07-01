@@ -10,7 +10,7 @@ Airport authorities (other than airport companies (as defined in section 2 of th
 
 Community boards
 
-Community boards, boards of inquiry, public bodies, special tribunals, or any person given authority to conduct hearings under sections 33, 34, 34A, 117, 149J, or 202 of the Resource Management Act 1991
+Community boards, boards of inquiry, freshwater hearings panels, public bodies, special tribunals, or any person given authority to conduct hearings under section 33, 34, 34A, 117, 149J, or 202 or clause 58 of Schedule 1 of the Resource Management Act 1991
 
 Irrigation boards
 
@@ -24,17 +24,13 @@ Regional councils
 
 Territorial authorities within the meaning of the Local Government Act 2002
 
+> Schedule 1 Part 1: amended, on 1 July 2020, by section 109 of the Resource Management Amendment Act 2020 (2020 No 30).
+
 > Schedule 1 Part 1: amended, on 8 August 2014, by section 78 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-
-> Schedule 1 Part 1: amended, on 1 October 2009, by section 165 of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-
-> Schedule 1 Part 1: amended, on 1 August 2003, by section 100 of the Resource Management Amendment Act 2003 (2003 No 23).
 
 > Schedule 1 Part 1: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 1 Part 1: amended, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56)
-
-> Schedule 1 Part 1: amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 
 ### Part 2: Particular local authorities
 

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Resource Management Amendment Act 2020 (2020 No 30): section 109
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9):
@@ -51,8 +53,6 @@ Legislation Act 2012 (2012 No 119): section 77(3)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
-Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): section 165
-
 Criminal Disclosure Act 2008 (2008 No 38): section 37
 
 Health (Drinking Water) Amendment Act 2007 (2007 No 92): section 18
@@ -66,8 +66,6 @@ Local Government Official Information and Meetings Amendment Act 2004
 Local Government Official Information and Meetings Amendment Act 2003
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
-
-Resource Management Amendment Act 2003 (2003 No 23): section 100
 
 Local Government Act 2002 (2002 No 84): sections 262, 266
 
