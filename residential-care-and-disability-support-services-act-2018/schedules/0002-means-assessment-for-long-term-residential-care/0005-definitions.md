@@ -32,14 +32,14 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or any other amount or amounts as may be prescribed by regulations made under section 74):
 
-- **(a)** $1,005, if the person is single; or
+- **(a)** $1,027, if the person is single; or
 
-- **(b)** $2,009, if the person's spouse or partner is a resident assessed as requiring care; or
+- **(b)** $2,054, if the person's spouse or partner is a resident assessed as requiring care; or
 
-- **(c)** $3,013 if the person's spouse or partner is not a resident assessed as requiring care.
+- **(c)** $3,081 if the person's spouse or partner is not a resident assessed as requiring care.
 
 ## History
 
-- Schedule 2 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2019, by regulation 5(2) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
-- Schedule 2 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2019, by regulation 5(3) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
-- Schedule 2 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2019, by regulation 5(4) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
+- Schedule 2 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2020, by regulation 3(3)﻿(a) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
+- Schedule 2 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2020, by regulation 3(3)﻿(b) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
+- Schedule 2 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2020, by regulation 3(3)﻿(c) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020 (LI 2020/93).
