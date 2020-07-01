@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17):
+Part 2
+
 Terrorism Suppression (Control Orders) Act 2019 (2019 No 79): section 37(2)
 
 Criminal Cases Review Commission Act 2019 (2019 No 66): section 54
@@ -48,8 +51,6 @@ District Court Act 2016 (2016 No 49): section 261
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 142
 
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): section 25
-
-Legal Services Amendment Act (No 2) 2013
 
 Legal Services Amendment Act 2013
 

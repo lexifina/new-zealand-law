@@ -11,6 +11,7 @@
 
 - [Section 3: Purpose of Act](sections/0003-purpose-of-act.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
 
 ### Part 2: Legal aid
@@ -341,6 +342,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Definition of income and disposable capital](schedules/0001-definition-of-income-and-disposable-capital/index.md)
 - [Schedule 2: Specified enactments](schedules/0002-specified-enactments.md)
 - [Schedule 3: Further provisions that apply to Legal Aid Tribunal, selection committees, performance review committee, and Review Authority](schedules/0003-further-provisions-that-apply-to-legal-aid-tribunal-selection-committe/index.md)

@@ -64,37 +64,9 @@
 
 - **(3)** Paragraphs (o) and (p) of subsection (1) do not restrict any other paragraph of that subsection.
 
-- **(3A)** Despite subsection (1), legal aid is only available in proceedings under the Care of Children Act 2004 that are to be heard and determined in the Family Court if—
+- **(3A)**
 
-  - **(a)** a lawyer is acting in the proceedings as permitted by any of the following sections of that Act:
-
-    - **(i)** section 7A(2); or
-
-    - **(ii)** section 7A(4)﻿(b)﻿(ii) or (iii); or
-
-    - **(iii)** section 7A(4)﻿(c); or
-
-    - **(iv)** section 7A(6); or
-
-  - **(b)** a lawyer is acting in the proceedings as permitted by section 7A(4)﻿(a) or (b)﻿(i) of that Act, but the proceedings are not of a kind specified in subsection (3B); or
-
-  - **(c)** a lawyer is providing legal advice to a party who—
-
-    - **(i)** has indicated at a settlement conference an intention to consent to the making of an order settling 1 or more of the issues in dispute in the proceedings; and
-
-    - **(ii)** has been advised by the Judge to obtain legal advice before that order is made.
-
-- **(3B)** The kinds of proceedings referred to in subsection (3A)﻿(b) are—
-
-  - **(a)** proceedings commenced by an application that—
-
-    - **(i)** affects the applicant only; or
-
-    - **(ii)** is in respect of a routine matter; or
-
-    - **(iii)** is about a matter that does not affect the interests of any other person; or
-
-  - **(b)** proceedings where every person in respect of whom the order is sought has either died or cannot be found.
+- **(3B)**
 
 - **(4)** Despite subsection (1), but subject to subsection (5)﻿(e), legal aid is not available in proceedings under Part 4 of the Family Proceedings Act 1980 (which relates to proceedings relating to the status of marriage or civil union) unless the Commissioner is of the opinion—
 
@@ -120,7 +92,7 @@
 
   - **(h)** proceedings before a Commission of Inquiry under the Commissions of Inquiry Act 1908 (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908).
 
-- **(6)** Subsections (3A) and (3B) do not apply in respect of any proceedings commenced under the Care of Children Act 2004 before the date of commencement of section 5 of the Care of Children Amendment Act (No 2) 2013.
+- **(6)**
 
 ## History
 
@@ -131,7 +103,6 @@
 - Section 7(1)﻿(ia): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 7(1)﻿(ia): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(1)﻿(pa): inserted, on 10 June 2019, by section 69 of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
-- Section 7(3A): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
-- Section 7(3A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 7(3B): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
-- Section 7(6): inserted, on 31 March 2014, by section 4(2) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
+- Section 7(3A): repealed, on 1 July 2020, by section 9 of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+- Section 7(3B): repealed, on 1 July 2020, by section 9 of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+- Section 7(6): repealed, on 1 July 2020, by section 9 of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
