@@ -18,7 +18,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 Customs and Excise Act 2018
 
-—section 95
+—section 95 or 95A
 
 —any Order in Council, so far as relating to imports, made or deemed to have been made under section 96 and in force
 
@@ -91,6 +91,8 @@ Gaming Duties Act 1971
 Goods and Services Tax Act 1985
 
 Stamp and Cheque Duties Act 1971
+
+> Schedule 1: amended, on 1 July 2020, by section 17(2) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 
 > Schedule 1: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 
