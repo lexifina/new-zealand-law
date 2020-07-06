@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020
+
 Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020
 
 Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020
