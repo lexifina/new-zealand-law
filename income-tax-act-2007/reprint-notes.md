@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020
+
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): section 279
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
@@ -43,8 +45,6 @@ Partnership Law Act 2019 (2019 No 53): section 86
 Income Tax (Provincial Growth Fund Limited) Order 2019
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
-
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2018–19 Income Year) Order 2019
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): sections 43 to 80
 

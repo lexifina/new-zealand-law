@@ -126,6 +126,6 @@
 
 ## History
 
-- Section EX 55(4)﻿(b): 5.86% is the deemed rate applying for the 2018–19 income year, on 26 September 2019, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2018–19 Income Year) Order 2019 (LI 2019/204).
-- Section EX 55(6)﻿(c): 5.86% is the deemed rate applying for the 2018–19 income year, on 26 September 2019, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2018–19 Income Year) Order 2019 (LI 2019/204).
+- Section EX 55(4)﻿(b): 5.05% is the deemed rate applying for the 2019–20 income year, on 10 July 2020, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020 (LI 2020/151).
+- Section EX 55(6)﻿(c): 5.05% is the deemed rate applying for the 2019–20 income year, on 10 July 2020, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020 (LI 2020/151).
 - Section EX 55(8)﻿(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
