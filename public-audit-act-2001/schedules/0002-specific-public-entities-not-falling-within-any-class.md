@@ -50,8 +50,6 @@ New Zealand Defence Force
 
 New Zealand Horticulture Export Authority
 
-New Zealand Maori Arts and Crafts Institute
-
 New Zealand Registered Architects’ Board
 
 New Zealand Vice Chancellors’ Committee
@@ -137,6 +135,8 @@ Winston Churchill Memorial Trust
 > Schedule 2 Montfort Trimble Foundation: inserted, on 11 December 2003, by section 26 of the Masterton District Council (Montfort Trimble Foundation) Act 2003 (2003 No 5 (L)).
 
 > Schedule 2 New Zealand Historic Places Trust: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+> Schedule 2 New Zealand Maori Arts and Crafts Institute: repealed, on 25 July 2020, by section 17(c) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
 
 > Schedule 2 New Zealand Registered Architects’ Board: inserted, on 1 July 2005, by section 82(2) of the Registered Architects Act 2005 (2005 No 38).
 

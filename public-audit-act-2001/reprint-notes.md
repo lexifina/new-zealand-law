@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): section 17(c)
+
 Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): section 18(2)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
