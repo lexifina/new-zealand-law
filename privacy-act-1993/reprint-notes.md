@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy (Information Sharing Agreement Facilitating Customer Nominated Services) Order 2020 (LI 2020/133): clause 16
+
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): section 278
 
 Privacy (Information Sharing Agreement between Department of Internal Affairs and Registrar-General) Order 2019 (LI 2019/270): clause 16
