@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 10(1): repealed, on 15 December 1994, by section 2(3)(a) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
-- Section 10(2): amended, on 15 December 1994, by section 2(2)(b) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+- Section 10(1): repealed, on 15 December 1994, by section 2(3)﻿(a) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+- Section 10(2): amended, on 15 December 1994, by section 2(2)﻿(b) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).

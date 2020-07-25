@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 **Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act.
 
-> Section 2 *appointed member*: repealed, on 15 December 1994, by section 2(2)(a) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+> Section 2 *appointed member*: repealed, on 15 December 1994, by section 2(2)﻿(a) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
 
 > Section 2 *financial statements*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 

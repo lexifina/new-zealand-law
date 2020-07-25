@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 8(2) proviso: amended, on 15 December 1994, by section 2(2)(c) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+- Section 8(2) proviso: amended, on 15 December 1994, by section 2(2)﻿(c) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).

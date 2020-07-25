@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): section 16(1)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
