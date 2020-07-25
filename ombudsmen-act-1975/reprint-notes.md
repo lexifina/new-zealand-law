@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): section 17(b)
+
 Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): section 18(2)
 
 Ombudsmen (Protection of Name) Amendment Act 2020

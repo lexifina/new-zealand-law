@@ -452,8 +452,6 @@ New Zealand Infrastructure Commission/Te Waihanga
 
 New Zealand Lotteries Commission
 
-New Zealand Māori Arts and Crafts Institute
-
 New Zealand Post Limited
 
 New Zealand Productivity Commission
@@ -938,7 +936,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Lotteries Commission: inserted, on 1 June 1987, by section 12 of the Gaming and Lotteries Amendment Act 1987 (1987 No 76).
 
-> Schedule 1 Part 2 New Zealand Māori Arts and Crafts Institute: amended, on 24 October 2019, by section 102(2)﻿(e) of the Statutes Amendment Act 2019 (2019 No 56).
+> Schedule 1 Part 2 New Zealand Māori Arts and Crafts Institute: repealed, on 25 July 2020, by section 17(b) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
 
 > Schedule 1 Part 2 New Zealand Naval Board: repealed, on 1 July 1993, by section 5(2)﻿(c) of the Ombudsmen Amendment Act 1993 (1993 No 34).
 
