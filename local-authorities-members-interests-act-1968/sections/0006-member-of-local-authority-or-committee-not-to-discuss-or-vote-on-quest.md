@@ -87,11 +87,11 @@
 - Section 6(3)﻿(e): amended, on 1 October 1991, pursuant to section 373(1) of the Resource Management Act 1991 (1991 No 69).
 - Section 6(3)﻿(ea): inserted, on 8 November 1974, by section 3(2) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 6(3)﻿(eb): inserted, on 8 November 1974, by section 3(2) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
-- Section 6(3)﻿(eb): amended, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 6(3)﻿(eb): amended, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 6(3)﻿(f): amended, on 1 July 2001, by section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 6(4): amended, on 1 July 2001, by section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 6(6)﻿(gg): repealed (without coming into force), on 23 July 1990, by section 50(5) of the Education Amendment Act 1990 (1990 No 60).
-- Section 6(6)﻿(h): amended, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 6(6)﻿(h): amended, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 6(6)﻿(i): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 6(6)﻿(j): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 6(6)﻿(k): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

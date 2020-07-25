@@ -100,18 +100,18 @@
 - Section 3(2)﻿(c): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2)﻿(c): amended, on 8 November 1974, by section 2(1) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 3(2)﻿(d): added, on 8 November 1974, by section 2(1) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
-- Section 3(2)﻿(d): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 3(2) proviso: amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 3(2) proviso paragraph (i): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 3(2) proviso paragraph (ii): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 3(2) proviso paragraph (iii): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2)﻿(d): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2) proviso: amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2) proviso paragraph (i): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2) proviso paragraph (ii): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2) proviso paragraph (iii): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2) proviso paragraph (iii): amended, on 8 November 1974, by section 2(2)﻿(a) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 3(2) proviso paragraph (iii): amended, on 8 November 1974, by section 2(2)﻿(b) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 3(2A): inserted, on 26 October 1971, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
-- Section 3(2A): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 3(2A) proviso: amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2A): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2A) proviso: amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2A) proviso paragraph (a): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 3(2A) proviso paragraph (b): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2A) proviso paragraph (b): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(3)﻿(a): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 3(3)﻿(aa): inserted, on 5 November 1982, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - Section 3(3)﻿(aa): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).

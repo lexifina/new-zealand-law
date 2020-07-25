@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): section 17(a)
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99): section 35

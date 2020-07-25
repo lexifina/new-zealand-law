@@ -202,8 +202,6 @@
 |  |  |  |
 | The New Zealand Council for Educational Research |  | New Zealand Council for Educational Research Act 1972 (1972 No 35) |
 |  |  |  |
-| The New Zealand Maori Arts and Crafts Institute |  | New Zealand Maori Arts and Crafts Institute Act 1963 (1963 No 51) |
-|  |  |  |
 | The New Zealand Trades Certification Board |  | Trades Certification Act 1966 (1966 No 6) |
 |  |  |  |
 | The New Zealand Wheat Board |  | Wheat Board Act 1965 (1965 No 60) |
@@ -235,11 +233,13 @@
 | The Winston Churchill Memorial Trust Board |  | Winston Churchill Memorial Trust Board Act 1965 (1965 No 39) |
 |  |  |  |
 
+> Schedule 1 Part 2: amended, on 25 July 2020, by section 17(a) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
+
 > Schedule 1 Part 2: amended, on 13 December 2016, by section 35(2) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 > Schedule 1 Part 2: amended, on 1 June 2010, by section 12 of the Carter Observatory Act Repeal Act 2010 (2010 No 34).
 
-> Schedule 1 Part 2: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+> Schedule 1 Part 2: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 
 > Schedule 1 Part 2: amended, on 17 May 2005, by section 20 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
