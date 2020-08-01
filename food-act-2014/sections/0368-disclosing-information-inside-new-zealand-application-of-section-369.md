@@ -32,7 +32,7 @@
 
   - **(f)** the New Zealand Horticulture Export Authority Act 1987; or
 
-  - **(g)** the Education Act 1989; or
+  - **(g)** the Education and Training Act 2020; or
 
   - **(h)** the Commodity Levies Act 1990; or
 
@@ -98,4 +98,5 @@
 
 ## History
 
+- Section 368(3)﻿(g): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 368(3)﻿(l): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
