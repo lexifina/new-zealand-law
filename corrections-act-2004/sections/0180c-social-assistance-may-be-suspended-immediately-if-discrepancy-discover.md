@@ -14,7 +14,7 @@
 
   **adverse action** has the same meaning as in section 97 of the Privacy Act 1993
 
-  **allowance** means an allowance established (whether established for the first time or continued) by regulations made under section 303 of the Education Act 1989
+  **allowance** means an allowance established (whether established for the first time or continued) by regulations made under section 645 of the Education and Training Act 2020
 
   **benefit** has the same meaning as in Schedule 2 of the Social Security Act 2018
 
@@ -33,5 +33,6 @@
 ## History
 
 - Section 180C: inserted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180C(2) *allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 180C(2) *benefit*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 180C(2) *student loan*: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

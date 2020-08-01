@@ -16,10 +16,14 @@
 
 - **(2)** The Crown is not required to provide a prisoner with any of the education referred to in subsection (1)﻿(c) free of charge unless—
 
-  - **(a)** there is an entitlement to receive that education free of charge (whether under the Education Act 1989 or under another enactment); or
+  - **(a)** there is an entitlement to receive that education free of charge (whether under the Education and Training Act 2020 or under another enactment); or
 
   - **(b)** the education is—
 
     - **(i)** provided to a prisoner with poor literacy skills; and
 
     - **(ii)** designed to improve those skills.
+
+## History
+
+- Section 78(2)﻿(a): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
