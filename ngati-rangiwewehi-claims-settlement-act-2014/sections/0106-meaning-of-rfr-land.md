@@ -8,7 +8,7 @@
 
     - **(ii)** held in fee simple by the Crown; or
 
-  - **(b)** land obtained in exchange for a disposal of RFR land under section 119(1)(c) or 120.
+  - **(b)** land obtained in exchange for a disposal of RFR land under section 119(1)﻿(c) or 120.
 
 - **(2)** However, land ceases to be RFR land if—
 

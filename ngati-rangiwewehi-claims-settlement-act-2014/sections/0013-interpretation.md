@@ -28,11 +28,11 @@ In this Act, unless the context otherwise requires,—
 
 **Crown** has the meaning given in section 2(1) of the Public Finance Act 1989
 
-**cultural redress property** has the meaning given in section 51
+**cultural redress property** has the meaning given in section 51
 
 **deed of recognition**—
 
-- **(a)** means a deed of recognition issued under section 43(1) by the Minister of Conservation and the Director-General; and
+- **(a)** means a deed of recognition issued under section 43(1) by the Minister of Conservation and the Director-General; and
 
 - **(b)** includes any amendments made under section 43(3)
 
@@ -72,7 +72,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
-**member of Ngāti Rangiwewehi** means an individual referred to in section 14(1)(a)
+**member of Ngāti Rangiwewehi** means an individual referred to in section 14(1)﻿(a)
 
 **property redress schedule** means the property redress schedule of the deed of settlement
 
@@ -88,11 +88,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any person (including any trustee) acting for or on behalf of—
 
-  - **(i)** the collective group referred to in section 14(1)(a); or
+  - **(i)** the collective group referred to in section 14(1)﻿(a); or
 
   - **(ii)** 1 or more members of Ngāti Rangiwewehi; or
 
-  - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 14(1)(b)
+  - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 14(1)﻿(b)
 
 **reserve** has the meaning given in section 2(1) of the Reserves Act 1977
 

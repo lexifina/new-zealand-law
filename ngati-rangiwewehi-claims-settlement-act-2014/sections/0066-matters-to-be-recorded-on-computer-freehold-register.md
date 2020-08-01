@@ -38,4 +38,4 @@
 
   - **(b)** part of the property, the Registrar-General must ensure that the notifications referred to in paragraph (a) remain on any computer freehold register created under section 64, or derived from a computer freehold register created under section 64, for only the part of the property that remains a reserve.
 
-- **(5)** The Registrar-General must comply with an application received in accordance with subsection (3)(a) or (4)(a).
+- **(5)** The Registrar-General must comply with an application received in accordance with subsection (3)﻿(a) or (4)﻿(a).

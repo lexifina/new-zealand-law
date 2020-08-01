@@ -16,7 +16,7 @@
 
   - **(f)** the trustees of Te Kapu o Waitaha.
 
-- **(3)** Pūwhenua is declared a reserve and classified as a scenic reserve subject to section 19(1)(a) of the Reserves Act 1977.
+- **(3)** Pūwhenua is declared a reserve and classified as a scenic reserve subject to section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** The reserve is named Pūwhenua Scenic Reserve.
 

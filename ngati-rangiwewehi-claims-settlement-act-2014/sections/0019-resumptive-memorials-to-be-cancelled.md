@@ -8,7 +8,7 @@
 
 - **(2)** The chief executive of LINZ must issue a certificate as soon as is reasonably practicable after,—
 
-  - **(a)** for property described in section 18(1)(a) to (c), the settlement date; or
+  - **(a)** for property described in section 18(1)﻿(a) to (c), the settlement date; or
 
   - **(b)** for the deferred selection property, the date of its transfer to the trustees; or
 
