@@ -48,11 +48,9 @@
 
   **school board** means a board or body that is, or 1 or more managers who are,—
 
-  - **(a)** a board as defined in section 60, and for the purposes of Part 7 (control and management of State schools), of the Education Act 1989; or
+  - **(a)** a board as defined in section 10(1) of the Education and Training Act 2020; or
 
-  - **(b)**
-
-  - **(c)** the manager or managers of a private school that is registered under section 35A of that Act.
+  - **(b)** the manager or managers of a private school that is registered under section 214 of that Act.
 
 - **(2)** The Governor-General may, by Order in Council, prescribe, for the purposes of paragraph (c)﻿(ii) of the definition of children's services in subsection (1), classes, descriptions, or kinds of services—
 
@@ -71,4 +69,4 @@
 ## History
 
 - Section 15(1) *child*: replaced, on 14 July 2017, by section 7 of the Vulnerable Children Amendment Act 2017 (2017 No 32).
-- Section 15(1) *school board* paragraph (b): repealed, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
+- Section 15(1) *school board*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

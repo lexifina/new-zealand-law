@@ -4,7 +4,7 @@
 
 ### 1: General
 
-This is a reprint of the Vulnerable Children Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Children’s Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -19,9 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Children's Amendment Act 2018
+Education and Training Act 2020 (2020 No 38): section 668
 
-Education Amendment Act 2018 (2018 No 40): section 24
+Children's Amendment Act 2018
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 

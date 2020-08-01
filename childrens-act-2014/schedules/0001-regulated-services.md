@@ -62,21 +62,21 @@ The following are regulated services for the purposes of Part 3:
 
 ### Education services
 
-- **(25)** services provided at a registered school (as defined in section 2(1) of the Education Act 1989):
+- **(25)** services provided at a registered school (as defined in section 10(1) of the Education and Training Act 2020):
 
-- **(26)** services provided at an early childhood service (as defined in section 309 of the Education Act 1989):
+- **(26)** services provided at an early childhood service (as defined in section 10(1) of the Education and Training Act 2020):
 
 - **(27)** services provided by a trades academy, a service academy, or an alternative education provider for or on behalf of a school:
 
 - **(28)** services provided at any off-site location for or on behalf of a registered school or early childhood service, including teen parent units, school camps, and learning centres:
 
-- **(29)** services provided to ensure enrolment and attendance at school in accordance with sections 20 and 25 of the Education Act 1989:
+- **(29)** services provided to ensure enrolment and attendance at school in accordance with sections 35 and 36 of the Education and Training Act 2020:
 
-- **(30)** services provided at a playgroup (as defined in section 309 of the Education Act 1989):
+- **(30)** services provided at a playgroup (as defined in section 10(1) of the Education and Training Act 2020):
 
 - **(31)** services provided at any location on behalf of a limited child care centre (as defined in section 2(1) of the Health and Safety in Employment Act 1992):
 
-- **(31A)** services provided at a hostel (as defined in section 2(1) of the Education Act 1989):
+- **(31A)** services provided at a hostel (as defined in section 10(1) of the Education and Training Act 2020):
 
 ### Transport services
 
@@ -116,7 +116,11 @@ The following are regulated services for the purposes of Part 3:
 
 > Schedule 1 item 14: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
+> Schedule 1 item 25: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
 > Schedule 1 item 25: amended, on 1 May 2018, by regulation 4(1) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
+
+> Schedule 1 item 26: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 item 26: amended, on 1 May 2018, by regulation 4(2) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
 
@@ -124,7 +128,13 @@ The following are regulated services for the purposes of Part 3:
 
 > Schedule 1 item 28: amended, on 1 May 2018, by regulation 4(5) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
 
+> Schedule 1 item 29: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 1 item 30: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
 > Schedule 1 item 31A: inserted, on 1 May 2018, by regulation 4(6) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
+
+> Schedule 1 item 31A: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 item 34: inserted, on 1 September 2016, by regulation 6 of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
 
