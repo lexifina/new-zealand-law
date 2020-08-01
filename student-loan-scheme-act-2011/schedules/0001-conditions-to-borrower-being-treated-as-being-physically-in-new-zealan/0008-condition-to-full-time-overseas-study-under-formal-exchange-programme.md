@@ -8,7 +8,7 @@
 
     - **(ii)** if it is completed successfully, will count towards a qualification offered by a New Zealand tertiary education provider; and
 
-    - **(iii)** is assessed by the NZQA as being equivalent to level 7 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under section 253(1)﻿(c) of the Education Act 1989; and
+    - **(iii)** is assessed by the NZQA as being equivalent to level 7 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under section 452(1)﻿(c) of the Education and Training Act 2020; and
 
     - **(iv)** is full-time and undertaken overseas as part of either—
 
@@ -25,3 +25,7 @@
   - **(b)** is based in a country other than New Zealand; and
 
   - **(c)** is registered by an appropriate education authority in that country.
+
+## History
+
+- Schedule 1 clause 8(1)﻿(a)﻿(iii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
