@@ -6,4 +6,4 @@
 
   - **(b)** no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to Ngati Ruanui values than that person would give under the relevant statute, regulation, or bylaw if the site had not been declared a Taki Poipoia o Ngati Ruanui and Ngati Ruanui values had not been acknowledged.
 
-- **(2)** Subsection (1)(b) does not limit subsection (1)(a).
+- **(2)** Subsection (1)﻿(b) does not limit subsection (1)﻿(a).

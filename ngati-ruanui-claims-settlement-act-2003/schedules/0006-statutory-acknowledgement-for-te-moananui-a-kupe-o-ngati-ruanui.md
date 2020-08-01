@@ -48,7 +48,7 @@ Under section 89, and without limiting the rest of this schedule, the only purpo
 
 - **(3)** Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, Te Moananui A Kupe O Ngati Ruanui.
 
-- **(4)** Clause (1)(b) does not limit clause (1)(a).
+- **(4)** Clause (1)﻿(b) does not limit clause (1)﻿(a).
 
 ### *No limitation on the Crown*
 

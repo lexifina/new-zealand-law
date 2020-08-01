@@ -50,13 +50,13 @@
 
     - **(vii)** Wai 859 (Waimate Plain Block).
 
-- **(2)** Subsection (1)(a) is not limited by subsection (1)(b) or subsection (1)(c).
+- **(2)** Subsection (1)﻿(a) is not limited by subsection (1)﻿(b) or subsection (1)﻿(c).
 
 - **(3)** In this Act, **Ngati Ruanui historical claims** does not include—
 
-  - **(a)** a claim that an individual referred to in section 13(1)(b) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
+  - **(a)** a claim that an individual referred to in section 13(1)﻿(b) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
 
-  - **(b)** a claim that a hapu, group, family, or whanau referred to in section 13(1)(c) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
+  - **(b)** a claim that a hapu, group, family, or whanau referred to in section 13(1)﻿(c) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
 
   - **(c)** a claim that Ngati Ruanui may have as a result of loss of interest in land, or natural or physical resources, in the land area outside Taranaki; or
 
@@ -77,8 +77,8 @@
 
   - **(c)** a person (including a trust or trustees) acting for, or on behalf of,—
 
-    - **(i)** the iwi or collective group referred to in section 13(1)(a):
+    - **(i)** the iwi or collective group referred to in section 13(1)﻿(a):
 
-    - **(ii)** 1 or more of the individuals referred to in section 13(1)(b):
+    - **(ii)** 1 or more of the individuals referred to in section 13(1)﻿(b):
 
-    - **(iii)** 1 or more of the hapu, groups, families, or whanau referred to in section 13(1)(c).
+    - **(iii)** 1 or more of the hapu, groups, families, or whanau referred to in section 13(1)﻿(c).

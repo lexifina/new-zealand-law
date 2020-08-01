@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 94(2)(a): amended, on 1 August 2003, by section 108(2)(a) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 94(2)(b): amended, on 1 August 2003, by section 108(2)(b) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 94(4)(a): amended, on 1 August 2003, by section 108(3)(a) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 94(4)(b): amended, on 1 August 2003, by section 108(3)(b) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 94(2)﻿(a): amended, on 1 August 2003, by section 108(2)﻿(a) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 94(2)﻿(b): amended, on 1 August 2003, by section 108(2)﻿(b) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 94(4)﻿(a): amended, on 1 August 2003, by section 108(3)﻿(a) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 94(4)﻿(b): amended, on 1 August 2003, by section 108(3)﻿(b) of the Resource Management Amendment Act 2003 (2003 No 23).

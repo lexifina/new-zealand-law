@@ -32,7 +32,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown owned mineral** means a mineral (as that term is defined in section 2(1) of the Crown Minerals Act 1991) that is the property of the Crown under sections 10 and 11 of the Crown Minerals Act 1991 or over which the Crown has jurisdiction under the Continental Shelf Act 1964
 
-**cultural redress property** means a property listed in Schedule 1
+**cultural redress property** means a property listed in Schedule 1
 
 **Cultural Redress Schedule** means Schedule 2 set out in 15 Parts in the deed of settlement
 
@@ -104,7 +104,7 @@ In this Act, unless the context otherwise requires,—
 
 **MED protocol area** means the area shown on the map attached to the MED protocol, together with the adjacent waters
 
-**member of Ngati Ruanui** means every individual referred to in section 13(1)(b)
+**member of Ngati Ruanui** means every individual referred to in section 13(1)﻿(b)
 
 **national park management plan** has the same meaning as management plan in section 2 of the National Parks Act 1980
 
