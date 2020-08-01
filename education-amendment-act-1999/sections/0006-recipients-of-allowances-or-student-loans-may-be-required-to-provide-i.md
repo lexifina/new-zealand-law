@@ -4,9 +4,9 @@
 
 - **(2)** Section 307 of the principal Act is amended—
 
-  - **(a)** By inserting in subsections (3)(a)(i) and (c)(i), (4)(a), and (6)(b), after the word allowance, the words or student loan:
+  - **(a)** By inserting in subsections (3)﻿(a)﻿(i) and (c)﻿(i), (4)﻿(a), and (6)﻿(b), after the word allowance, the words or student loan:
 
-  - **(b)** By inserting in subsections (3)(a)(ii) and (c)(ii), and (4)(b), after the word rate, the words or any amount of a student loan.
+  - **(b)** By inserting in subsections (3)﻿(a)﻿(ii) and (c)﻿(ii), and (4)﻿(b), after the word rate, the words or any amount of a student loan.
 
 - **(3)** Section 307 of the principal Act is amended by repealing subsection (5), and substituting the following subsection:
 
