@@ -12,6 +12,6 @@
 
 - **(6)** The committee may, no later than 2 months after receiving the documents, provide written advice on the documents to the Conservation Board.
 
-- **(7)** The Conservation Board must, before doing anything under section 17F(k)(i) or (ii) of the Conservation Act 1987, have regard to any advice received from the committee under subsection (6) before the day that is 2 months after the day on which the committee received the documents.
+- **(7)** The Conservation Board must, before doing anything under section 17F(k)﻿(i) or (ii) of the Conservation Act 1987, have regard to any advice received from the committee under subsection (6) before the day that is 2 months after the day on which the committee received the documents.
 
 - **(8)** To avoid doubt, the committee may make submissions on a draft under section 17F(c) of the Conservation Act 1987.

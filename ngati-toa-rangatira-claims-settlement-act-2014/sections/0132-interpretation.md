@@ -6,4 +6,4 @@ In this subpart,—
 
 **Kapiti Island plan** has the meaning given by section 133(1)
 
-**summary of submissions** means a summary prepared under section 137(5)(a) of the submissions received, and any public opinion obtained, on a draft Kapiti Island plan.
+**summary of submissions** means a summary prepared under section 137(5)﻿(a) of the submissions received, and any public opinion obtained, on a draft Kapiti Island plan.

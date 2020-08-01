@@ -18,7 +18,7 @@
 
 - **(2)** Subsection (1) is subject to the completion of any survey necessary to create a computer freehold register.
 
-- **(3)** A notification made under subsection (1)(b)(i) that land is subject to Part 4A of the Conservation Act 1987 is to be treated as having been made in compliance with section 24D(1) of that Act.
+- **(3)** A notification made under subsection (1)﻿(b)﻿(i) that land is subject to Part 4A of the Conservation Act 1987 is to be treated as having been made in compliance with section 24D(1) of that Act.
 
 - **(4)** A computer freehold register must be created under this section as soon as is reasonably practicable after the settlement date, but no later than—
 

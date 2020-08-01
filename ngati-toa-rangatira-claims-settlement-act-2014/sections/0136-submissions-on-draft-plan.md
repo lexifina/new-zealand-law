@@ -6,6 +6,6 @@
 
 - **(3)** The Director-General must make the draft plan available for public inspection between 9 am and 5 pm on any working day—
 
-  - **(a)** on and from the date a notice was given under section 135(1)(a) until the date by which public opinion of the draft has been made known to the Director-General; and
+  - **(a)** on and from the date a notice was given under section 135(1)﻿(a) until the date by which public opinion of the draft has been made known to the Director-General; and
 
   - **(b)** in places and quantities that are likely to encourage public participation in the development of the plan.

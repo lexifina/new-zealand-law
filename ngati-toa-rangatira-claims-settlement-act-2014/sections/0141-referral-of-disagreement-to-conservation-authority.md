@@ -1,6 +1,6 @@
 # Section 141: Referral of disagreement to Conservation Authority
 
-- **(1)** If a disagreement is referred to the Conservation Authority under section 140(2)(b), the Conservation Authority must—
+- **(1)** If a disagreement is referred to the Conservation Authority under section 140(2)﻿(b), the Conservation Authority must—
 
   - **(a)** make a recommendation on each matter of disagreement; and
 

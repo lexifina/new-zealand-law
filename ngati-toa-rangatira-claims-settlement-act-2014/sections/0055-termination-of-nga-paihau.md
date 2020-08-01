@@ -12,7 +12,7 @@
 
 - **(3)** Subsection (4) applies if—
 
-  - **(a)** subsection (2)(c) applies; or
+  - **(a)** subsection (2)﻿(c) applies; or
 
   - **(b)** there is a change in the statutory management regime that applies to all or part of the nga paihau site.
 

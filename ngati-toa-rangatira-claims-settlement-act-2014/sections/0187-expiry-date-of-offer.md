@@ -16,7 +16,7 @@
 
     - **(iii)** the earlier offer was not withdrawn.
 
-- **(4)** For the purposes of subsection (3)(b),—
+- **(4)** For the purposes of subsection (3)﻿(b),—
 
   - **(a)** an offer to which section 185(4) applies must be treated as if it were an earlier offer to dispose of RFR land; and
 

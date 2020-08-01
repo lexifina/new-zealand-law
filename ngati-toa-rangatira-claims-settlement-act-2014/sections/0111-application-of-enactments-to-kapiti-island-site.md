@@ -10,7 +10,7 @@
 
   - **(b)** any matter incidental to, or required for the purpose of, the vesting.
 
-- **(4)** The vesting referred to in subsection (3)(a) does not—
+- **(4)** The vesting referred to in subsection (3)﻿(a) does not—
 
   - **(a)** limit section 10 or 11 of the Crown Minerals Act 1991; or
 

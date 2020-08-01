@@ -14,7 +14,7 @@
 
   - **(b)** no later than 4 months after receiving the draft plan and the summary, may together request the Director-General to revise the draft plan.
 
-- **(4)** If the Director-General receives a request under subsection (3)(b), he or she must—
+- **(4)** If the Director-General receives a request under subsection (3)﻿(b), he or she must—
 
   - **(a)** revise the draft plan in accordance with the request; and
 

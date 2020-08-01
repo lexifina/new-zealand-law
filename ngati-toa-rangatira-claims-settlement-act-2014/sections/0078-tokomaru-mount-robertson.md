@@ -6,9 +6,9 @@
 
   - **(a)** a share vests in the trustee of the Toa Rangatira Trust under this paragraph; and
 
-  - **(b)** a share vests in the trustees of the Ngāti Rārua Settlement Trust under section 117(2)(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014.
+  - **(b)** a share vests in the trustees of the Ngāti Rārua Settlement Trust under section 117(2)﻿(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014.
 
-- **(3)** Tokomaru / Mount Robertson is then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** Tokomaru / Mount Robertson is then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** The reserve is named Tokomaru / Mount Robertson Scenic Reserve.
 

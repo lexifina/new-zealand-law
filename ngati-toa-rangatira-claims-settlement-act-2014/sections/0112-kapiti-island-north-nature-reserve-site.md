@@ -18,7 +18,7 @@
 
   - **(b)** any interest that affected the Kapiti Island North Nature Reserve site immediately before the transfer continues to apply as if the reserve remained vested in the Crown.
 
-- **(6)** To avoid doubt, as a result of subsection (4)(a) or (5)(a),—
+- **(6)** To avoid doubt, as a result of subsection (4)﻿(a) or (5)﻿(a),—
 
   - **(a)** the reserve is not vested in, or managed and controlled by, an administering body; and
 

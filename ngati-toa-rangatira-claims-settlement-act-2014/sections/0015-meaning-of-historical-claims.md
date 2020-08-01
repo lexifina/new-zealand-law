@@ -60,7 +60,7 @@
 
 - **(4)** However, the historical claims do not include—
 
-  - **(a)** a claim that a member of Ngati Toa Rangatira, or a whānau, hapū, or group referred to in section 14(1)(c), had or may have that is, or is founded on, a right arising by virtue of being descended from an ancestor who is not referred to in section 14(1)(a); or
+  - **(a)** a claim that a member of Ngati Toa Rangatira, or a whānau, hapū, or group referred to in section 14(1)﻿(c), had or may have that is, or is founded on, a right arising by virtue of being descended from an ancestor who is not referred to in section 14(1)﻿(a); or
 
   - **(b)** a claim that a representative entity had or may have that is, or is founded on, a claim described in paragraph (a).
 

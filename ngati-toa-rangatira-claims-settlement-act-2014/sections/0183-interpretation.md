@@ -34,7 +34,7 @@ In this subpart and Schedule 5, unless the context requires another meaning,—
 
 **early RFR NZTA land** means early RFR NZTA land as defined by clauses 6.24.2 and 6.25 of the deed of settlement for Ngati Toa Rangatira
 
-**expiry date**, for an offer, means its expiry date under sections 186(2)(a) and 187
+**expiry date**, for an offer, means its expiry date under sections 186(2)﻿(a) and 187
 
 **general RFR land** means—
 

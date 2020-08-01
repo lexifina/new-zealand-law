@@ -10,7 +10,7 @@
 
 - **(3)** On and from the date of the notice,—
 
-  - **(a)** section 112(1), (3), (4)(a), and (5) to (10) apply to the balance land as if it were the Kapiti Island North Nature Reserve site; and
+  - **(a)** section 112(1), (3), (4)﻿(a), and (5) to (10) apply to the balance land as if it were the Kapiti Island North Nature Reserve site; and
 
   - **(b)** the reserve created by the application of section 112(1) to the balance land is to be treated as if it were part of the Kapiti Island North Nature Reserve named by section 112(2); and
 

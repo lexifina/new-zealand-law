@@ -40,13 +40,13 @@
 
   - **(c)** any other document required for registration of the transfer instrument.
 
-- **(8)** If the reserve land transfers as described in subsection (7)(a)(ii), from the time of registration of the transfer, the new owners—
+- **(8)** If the reserve land transfers as described in subsection (7)﻿(a)﻿(ii), from the time of registration of the transfer, the new owners—
 
   - **(a)** are the administering body of the reserve land; and
 
   - **(b)** hold the reserve land for the same reserve purposes as it was held by the administering body immediately before the transfer.
 
-- **(9)** If the reserve land transfers as described in subsection (7)(a)(i) or (10) and while the joint board is still the administering body, the joint board remains the administering body under section 151, despite the transfer.
+- **(9)** If the reserve land transfers as described in subsection (7)﻿(a)﻿(i) or (10) and while the joint board is still the administering body, the joint board remains the administering body under section 151, despite the transfer.
 
 - **(10)** However, subsections (3) to (8) do not apply to the transfer of the fee simple estate in the reserve land if—
 

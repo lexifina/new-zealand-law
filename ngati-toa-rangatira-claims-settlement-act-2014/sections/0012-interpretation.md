@@ -166,7 +166,7 @@
 
   **local authority** has the meaning given by section 5(1) of the Local Government Act 2002
 
-  **member**, for Ngati Toa Rangatira, means an individual referred to in section 14(1)(a)
+  **member**, for Ngati Toa Rangatira, means an individual referred to in section 14(1)﻿(a)
 
   **national park management plan** has the same meaning as management plan in section 2 of the National Parks Act 1980
 
@@ -192,11 +192,11 @@
 
   - **(b)** any person (including any trustees) acting for, or on behalf of,—
 
-    - **(i)** the collective group referred to in section 14(1)(a); or
+    - **(i)** the collective group referred to in section 14(1)﻿(a); or
 
     - **(ii)** 1 or more members of Ngati Toa Rangatira; or
 
-    - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 14(1)(c)
+    - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 14(1)﻿(c)
 
   **resource consent** has the meaning given by section 2(1) of the Resource Management Act 1991
 

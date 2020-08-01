@@ -1,6 +1,6 @@
 # Schedule 4: Kapiti Island redress
 
-*Made under ss 107(1), 112(4)(b)*
+*Made under ss 107(1), 112(4)﻿(b)*
 
 ### Kapiti Island site
 

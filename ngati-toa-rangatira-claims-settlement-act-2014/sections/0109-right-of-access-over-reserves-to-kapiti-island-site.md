@@ -18,4 +18,4 @@
 
   - **(d)** must not interfere with any person who is in a reserve under an authority granted under the Reserves Act 1977.
 
-- **(3)** The right of access may be exercised despite section 20(2)(c) of the Reserves Act 1977.
+- **(3)** The right of access may be exercised despite section 20(2)﻿(c) of the Reserves Act 1977.

@@ -6,7 +6,7 @@
 
   - **(b)** the processes described in clause 17.4 of the relevant Crown forestry licence have been completed.
 
-- **(2)** To the extent that the Crown has not completed the processes referred to in subsection (1)(b) before the settlement date, it must continue those processes—
+- **(2)** To the extent that the Crown has not completed the processes referred to in subsection (1)﻿(b) before the settlement date, it must continue those processes—
 
   - **(a)** on or after the settlement date; and
 
@@ -16,7 +16,7 @@
 
   - **(a)** for the period starting on the settlement date until the completion of the processes referred to in subsections (1) and (2) for the 1 or more licensed properties to which the licence applies; and
 
-  - **(b)** that is not part of the rental proceeds referred to in section 177(2)(a).
+  - **(b)** that is not part of the rental proceeds referred to in section 177(2)﻿(a).
 
 - **(4)** The licence fee payable is the amount calculated in the manner described in paragraphs 2.14 and 2.15 of the property redress schedule of the deed of settlement.
 
