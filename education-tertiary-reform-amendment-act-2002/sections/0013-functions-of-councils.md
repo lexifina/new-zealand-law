@@ -12,4 +12,4 @@
 
 - **(2)** Section 180 of the principal Act is amended by adding, as subsection (2), the following subsection:
 
-  - **(2)** If, at any time before 1 January 2004, an institution does not have a profile, the references in subsection (1) to a profile must be taken to refer instead to the statement of objectives required under section 41 of the Public Finance Act 1989.
+  - **(2)** If, at any time before 1 January 2004, an institution does not have a profile, the references in subsection (1) to a profile must be taken to refer instead to the statement of objectives required under section 41 of the Public Finance Act 1989.

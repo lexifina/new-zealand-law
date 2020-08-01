@@ -8,6 +8,6 @@
 
 - **(3)** Section 162(4) of the principal Act is amended by inserting, after the words a polytechnic,, the words a specialist college,.
 
-- **(4)** Section 162(4)(b) of the principal Act is amended by inserting, after subparagraph (ii), the following subparagraph:
+- **(4)** Section 162(4)﻿(b) of the principal Act is amended by inserting, after subparagraph (ii), the following subparagraph:
 
   - **(iia)** a specialist college is characterised by teaching and (if relevant) research of a specialist nature that maintains, enhances, disseminates, and assists in the application of knowledge and expertise:

@@ -20,7 +20,7 @@ The principal Act is amended by inserting, after section 255, the following sect
 
 - **(5)** An institution that receives a compliance notice must comply with it within the time or during the period specified in the notice.
 
-- **(6)** The Authority may, before the expiry of the time or period referred to in subsection (3)(b), extend that time or period, in which case the extended time or period is for all purposes the time or period within or during which the notice must be complied with.
+- **(6)** The Authority may, before the expiry of the time or period referred to in subsection (3)﻿(b), extend that time or period, in which case the extended time or period is for all purposes the time or period within or during which the notice must be complied with.
 
 - **(7)** If the institution does not comply with the compliance notice, the Authority may immediately,—
 
@@ -34,4 +34,4 @@ The principal Act is amended by inserting, after section 255, the following sect
 
   - **(a)** 10 days from the date of issue of the notice; and
 
-  - **(b)** the expiry of the time or period referred to in subsection (3)(b).
+  - **(b)** the expiry of the time or period referred to in subsection (3)﻿(b).

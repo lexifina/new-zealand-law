@@ -4,7 +4,7 @@ The principal Act is amended by inserting, after section 236, the following sect
 
 ## 236AA: Conditions on registration
 
-- **(1)** It is a condition of registration that the establishment will at all times comply with the relevant policies and criteria established by the Qualifications Authority under section 253(1)(ca) that are currently in force, except to the extent that the Authority exempts the establishment, by a condition on its registration, from compliance.
+- **(1)** It is a condition of registration that the establishment will at all times comply with the relevant policies and criteria established by the Qualifications Authority under section 253(1)﻿(ca) that are currently in force, except to the extent that the Authority exempts the establishment, by a condition on its registration, from compliance.
 
 - **(2)** When granting registration to an establishment, the Qualifications Authority may impose conditions on the registration that are specific to that establishment.
 

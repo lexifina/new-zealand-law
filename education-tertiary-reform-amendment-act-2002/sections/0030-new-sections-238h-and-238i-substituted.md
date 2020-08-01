@@ -20,7 +20,7 @@ The principal Act is amended by repealing section 238H, and substituting the fol
 
 - **(3)** The Minister must consult with providers before recommending that regulations be made under subsection (1) that prescribe or amend an export education levy.
 
-- **(4)** No regulations may be made under this section that impose a levy in respect of tuition fees received in respect of any period before 1 January 2003.
+- **(4)** No regulations may be made under this section that impose a levy in respect of tuition fees received in respect of any period before 1 January 2003.
 
 ## 238I: Purpose and administration of export education levy
 
@@ -44,11 +44,11 @@ The principal Act is amended by repealing section 238H, and substituting the fol
 
 - **(2)** The funds of the levy must be kept in a separate bank account that is used only for the purposes of the levy.
 
-- **(3)** As soon as practicable after 1 July in each year, the agency responsible for the administration of the levy must present to the Minister an annual report on the administration of the levy, which must include audited financial statements prepared in accordance with generally accepted accounting practice; and the Minister must present a copy of the report to the House of Representatives.
+- **(3)** As soon as practicable after 1 July in each year, the agency responsible for the administration of the levy must present to the Minister an annual report on the administration of the levy, which must include audited financial statements prepared in accordance with generally accepted accounting practice; and the Minister must present a copy of the report to the House of Representatives.
 
 - **(4)** The amount of levy payable by a provider under regulations made under this section is a debt due to the Crown and may be recovered in any court of competent jurisdiction.
 
-- **(5)** No later than 1 March 2006, the Minister must—
+- **(5)** No later than 1 March 2006, the Minister must—
 
   - **(a)** undertake, in consultation with providers, a review of the operation, administration, and effectiveness of the export education levy; and
 

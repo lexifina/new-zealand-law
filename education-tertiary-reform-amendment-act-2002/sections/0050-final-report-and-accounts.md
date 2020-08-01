@@ -4,7 +4,7 @@
 
 - **(2)** The report must—
 
-  - **(a)** describe Skill New Zealand's operations for the period beginning on 1 July 2002 and ending immediately before the commencement of this section; and
+  - **(a)** describe Skill New Zealand's operations for the period beginning on 1 July 2002 and ending immediately before the commencement of this section; and
 
   - **(b)** include—
 

@@ -192,15 +192,15 @@ An organisation's **charter** is a document that—
 
 ## 159N: Organisations that must or may have a charter
 
-- **(1)** After 1 January 2004, the following must have a charter prepared and approved under this Part:
+- **(1)** After 1 January 2004, the following must have a charter prepared and approved under this Part:
 
   - **(a)** all institutions:
 
   - **(b)** all other organisations that seek or receive funding from the Commission, unless exempt under subsection (4).
 
-- **(2)** At any time before 1 January 2004, the Commission may require, by notice in writing to the organisation, any organisation referred to in subsection (1) to prepare a charter under this Part within a specified reasonable period, and an organisation that receives such a notice must prepare a charter as required.
+- **(2)** At any time before 1 January 2004, the Commission may require, by notice in writing to the organisation, any organisation referred to in subsection (1) to prepare a charter under this Part within a specified reasonable period, and an organisation that receives such a notice must prepare a charter as required.
 
-- **(3)** Before 1 January 2004, any organisation that is not required under subsection (2) to have a charter, but that wishes to have one may, with the agreement of the Minister, prepare and seek approval for a charter.
+- **(3)** Before 1 January 2004, any organisation that is not required under subsection (2) to have a charter, but that wishes to have one may, with the agreement of the Minister, prepare and seek approval for a charter.
 
 - **(4)** The Minister may, on the advice of the Commission,—
 
@@ -222,7 +222,7 @@ An organisation's **charter** is a document that—
 
   - **(d)** consult with any other person or group of persons with whom the Minister requires the organisation to consult.
 
-- **(2)** After completing the consultation required under subsection (1)(c) and (d), the organisation must submit the proposed charter to the Commission for comment and consultation.
+- **(2)** After completing the consultation required under subsection (1)﻿(c) and (d), the organisation must submit the proposed charter to the Commission for comment and consultation.
 
 - **(3)** Following consultation with the Commission over, and (if necessary) modification of, the proposed charter, the organisation must submit the proposed charter to the Commission for approval by the Minister.
 
@@ -236,7 +236,7 @@ An organisation's **charter** is a document that—
 
 - **(4)** If the Minister rejects a proposed charter, he or she must give reasons for the rejection.
 
-- **(5)** An organisation may submit a revised proposed charter to the Minister as many times as is necessary, but only if, before resubmitting it, the organisation has consulted further with the Commission and, if the revisions are significant, with the people or groups with whom it is required to consult under section 159O(1)(c) and (d).
+- **(5)** An organisation may submit a revised proposed charter to the Minister as many times as is necessary, but only if, before resubmitting it, the organisation has consulted further with the Commission and, if the revisions are significant, with the people or groups with whom it is required to consult under section 159O(1)﻿(c) and (d).
 
 ## 159Q: Minister's special powers in relation to charters of institutions
 
@@ -312,7 +312,7 @@ An organisation's profile is a document that—
 
 - **(h)** identifies the information that the organisation will supply on an annual basis to the Commission; and
 
-- **(i)** includes the content prescribed under section 159X(1)(a), and is in the form prescribed under that section.
+- **(i)** includes the content prescribed under section 159X(1)﻿(a), and is in the form prescribed under that section.
 
 ## 159X: Content of profiles and criteria for approval
 
@@ -340,13 +340,13 @@ An organisation's profile is a document that—
 
 ## 159Y: Organisations that must have a profile
 
-- **(1)** After 1 January 2004, the following organisations must have a profile:
+- **(1)** After 1 January 2004, the following organisations must have a profile:
 
   - **(a)** all institutions:
 
   - **(b)** all other organisations that seek or receive funding from the Commission, unless exempt under subsection (3).
 
-- **(2)** At any time before 1 January 2004, the Commission may, by notice in writing to an organisation, require the organisation to prepare a profile within a specified reasonable period; and an organisation that receives such a notice must prepare a profile.
+- **(2)** At any time before 1 January 2004, the Commission may, by notice in writing to an organisation, require the organisation to prepare a profile within a specified reasonable period; and an organisation that receives such a notice must prepare a profile.
 
 - **(3)** Despite subsection (1), the Commission may,—
 
@@ -386,7 +386,7 @@ An organisation that has a profile must ensure that the profile is available for
 
 - **(5)** The Commission must develop the details of how to implement the Minister's determinations under this section.
 
-- **(6)** The Minister may not, under subsection (2)(e), specify conditions setting limits on the fees that organisations may charge domestic students until 2 months after the date on which the Minister has published a notice in the *Gazette* that—
+- **(6)** The Minister may not, under subsection (2)﻿(e), specify conditions setting limits on the fees that organisations may charge domestic students until 2 months after the date on which the Minister has published a notice in the *Gazette* that—
 
   - **(a)** states that the Minister proposes to specify such conditions; and
 
@@ -448,7 +448,7 @@ An organisation that has a profile must ensure that the profile is available for
 
   - **(c)** any information necessary to demonstrate compliance with any condition attached to any funding.
 
-- **(3)** The reports required under subsection (2)(a) must be prepared in accordance with generally accepted accounting practice and must be audited by an independent chartered accountant.
+- **(3)** The reports required under subsection (2)﻿(a) must be prepared in accordance with generally accepted accounting practice and must be audited by an independent chartered accountant.
 
 - **(4)** Section 203 sets out the accountability requirements for institutions.
 

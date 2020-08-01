@@ -8,11 +8,11 @@
 
   - **(b)** omitting all the words after paragraph (e).
 
-- **(3)** Section 236(1)(b) of the principal Act is amended by inserting, after the word has, the words , or will at the relevant time have,.
+- **(3)** Section 236(1)﻿(b) of the principal Act is amended by inserting, after the word has, the words , or will at the relevant time have,.
 
-- **(4)** Section 236(1)(d)(ii) of the principal Act is amended by inserting, after the words study or training, the words (other than a course of less than 3 months' duration).
+- **(4)** Section 236(1)﻿(d)﻿(ii) of the principal Act is amended by inserting, after the words study or training, the words (other than a course of less than 3 months' duration).
 
-- **(5)** Section 236(1)(d) of the principal Act is amended by adding the following subparagraph:
+- **(5)** Section 236(1)﻿(d) of the principal Act is amended by adding the following subparagraph:
 
   - **(iv)** allows, or will allow, every foreign student enrolled for a course of study or training that is of less than 3 months' duration to withdraw from it within a period (being less than 7 days) specified by the Authority, and refunds, or will refund, to any student who so withdraws a minimum amount or proportion, specified by the Authority, of any payments made by the student to the establishment in respect of the course; and
 

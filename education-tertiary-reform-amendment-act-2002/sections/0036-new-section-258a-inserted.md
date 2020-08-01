@@ -4,7 +4,7 @@ The principal Act is amended by inserting, after section 258, the following sect
 
 ## 258A: Conditions on course approvals
 
-- **(1)** Every course approval is subject to the condition that the institution will at all times comply with the relevant policies and criteria established by the Authority under section 253(1)(d) that are currently in force, except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
+- **(1)** Every course approval is subject to the condition that the institution will at all times comply with the relevant policies and criteria established by the Authority under section 253(1)﻿(d) that are currently in force, except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
 
 - **(2)** When approving a course, the Authority may impose conditions on the approval that are specific to the approval for that particular course.
 

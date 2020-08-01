@@ -2,9 +2,9 @@
 
 *Made under s 37*
 
-### 1: Acts amended
+### Part 1: Acts amended
 
-### Education Amendment Act 1990 (1990 No 60)
+### Education Amendment Act 1990 (1990 No 60)
 
 Repeal section 43.
 
@@ -14,11 +14,11 @@ Omit from Schedule 2 the item that inserts paragraph (cb) into the Government Su
 
 Omit from Schedule 2 the item that inserts the Education Training and Support Agency into Part 2 of Schedule 1 of the Ombudsmen Act 1975.
 
-### Education Amendment Act 1993 (1993 No 51)
+### Education Amendment Act 1993 (1993 No 51)
 
 Repeal section 19.
 
-### Government Superannuation Act 1956 (1956 No 47)
+### Government Superannuation Act 1956 (1956 No 47)
 
 Omit paragraph (cb) from the definition of *controlling authority* in section 2, and substitute the following paragraphs:
 
@@ -26,7 +26,7 @@ Omit paragraph (cb) from the definition of *controlling authority* in section 2,
 
 - **(cc)** a contributor employed by the Tertiary Education Commission established under Part 13A of the Education Act 1989 means the chief executive of the Commission:
 
-### Modern Apprenticeship Training Act 2000 (2000 No 94)
+### Modern Apprenticeship Training Act 2000 (2000 No 94)
 
 Repeal the definition of *Agency* in section 4.
 
@@ -44,7 +44,7 @@ Omit from the heading to section 9 and section 9 the word Agency in both places 
 
 Omit from section 10(1) the word Agency and substitute the word Commission.
 
-Omit from section 10(1)(a) the words the existence of other funding agreements, or funding agreements under the Industry Training Act 1992 and substitute the words the existence of other funding arrangements.
+Omit from section 10(1)﻿(a) the words the existence of other funding agreements, or funding agreements under the Industry Training Act 1992 and substitute the words the existence of other funding arrangements.
 
 Omit from section 11 the word Agency in both places where it appears and substitute in each case the word Commission.
 
@@ -66,19 +66,19 @@ Omit from section 25 the word Agency in both places where it appears and substit
 
 Omit from section 27 the word Agency wherever it appears and substitute in each case the word Commission.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 Insert in Part II of the First Schedule, in its appropriate alphabetical order, the item Tertiary Education Commission.
 
 Omit from Part II of the First Schedule the items relating to Skill New Zealand and the Tertiary Research Board.
 
-### Public Finance Act 1989 (1989 No 44)
+### Public Finance Act 1989 (1989 No 44)
 
 Insert in the Fourth, Fifth, Sixth, and Seventh Schedules, in its appropriate alphabetical order, the item Tertiary Education Commission.
 
 Omit from the Fourth, Fifth, Sixth, and Seventh Schedules the items relating to Skill New Zealand and the Tertiary Research Board.
 
-### 2: Regulations amended
+### Part 2: Regulations amended
 
 ### Education (Change of Name of Education Entities) Order 2000 (SR 2000/117)
 

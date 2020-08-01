@@ -10,4 +10,4 @@ The principal Act is amended by inserting, after section 201, the following sect
 
   - **(b)** create, maintain, or add to, out of income, a fund or funds for any 1 or more of the purposes for which the income may be applied.
 
-- **(2)** Subsection (1)(b) does not limit the generality of subsection (1)(a).
+- **(2)** Subsection (1)﻿(b) does not limit the generality of subsection (1)﻿(a).

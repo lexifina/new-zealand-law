@@ -12,6 +12,6 @@ The principal Act is amended by inserting, after section 184, the following sect
 
   - **(a)** the date on which a charter for the institution approved under Part 13A comes into force; or
 
-  - **(b)** 1 January 2004.
+  - **(b)** 1 January 2004.
 
 - **(4)** The Secretary may delegate to the Commission, and the Commission may exercise, any of the Secretary's functions and powers under this Part that relate to institutions' charters.

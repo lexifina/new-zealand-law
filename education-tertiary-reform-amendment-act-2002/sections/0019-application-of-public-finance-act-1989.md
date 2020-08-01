@@ -6,4 +6,4 @@
 
   - **(3)** Every institution must include in the financial statements required under section 41 of the Public Finance Act 1989 a statement of service performance reporting on the performance of the institution as compared with the institution's objectives and performance measures and targets specified in the institution's profile for that year.
 
-- **(2)** Despite subsection (1), section 203(2) of the principal Act, as it read immediately before 1 January 2003, continues to apply after that date to every institution that does not have a profile.
+- **(2)** Despite subsection (1), section 203(2) of the principal Act, as it read immediately before 1 January 2003, continues to apply after that date to every institution that does not have a profile.
