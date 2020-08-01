@@ -20,7 +20,7 @@
 
   - **(b)** any Ngāti Tūrangitukua RFR property; and
 
-  - **(c)** Part No 2 playing fields/Wairiki Bay of Plenty Polytechnic Limited Campus, Horomatangi Street, Taupo.
+  - **(c)** Part No 2 playing fields/Toi Ohomai Institute of Technology Limited Campus, Horomatangi Street, Taupo.
 
 - **(3)** Land ceases to be RFR land if—
 
@@ -48,9 +48,11 @@
 
   **Ngāti Tūrangitukua RFR property** means a property described in section 5 of the Deed of Settlement between Her Majesty the Queen in right of New Zealand and Ngāti Tūrangitukua dated 26 September 1998
 
-  **Part No 2 playing fields/Wairiki Bay of Plenty Polytechnic Campus, Horomatangi Street, Taupo** means the property being 1.6192 hectares, more or less, being Sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, and 16 Block XIX Town of Taupo.
+  **Part No 2 playing fields/Toi Ohomai Institute of Technology Limited Campus, Horomatangi Street, Taupo** means the property being 1.6192 hectares, more or less, being Sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, and 16 Block XIX Town of Taupo.
   All *Gazette* 1951, p 1840.
 
 ## History
 
-- Section 142(2)﻿(c): amended, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 142(2)﻿(c): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 142(4) *Part No 2 playing fields/Toi Ohomai Institute of Technology Limited Campus, Horomatangi Street, Taupo*: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 142(4) *Part No 2 playing fields/Wairiki Bay of Plenty Polytechnic Campus, Horomatangi Street, Taupo*: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

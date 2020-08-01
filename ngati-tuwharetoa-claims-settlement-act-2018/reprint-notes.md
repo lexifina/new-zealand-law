@@ -19,4 +19,4 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
+Education and Training Act 2020 (2020 No 38): section 668
