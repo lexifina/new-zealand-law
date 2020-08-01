@@ -44,7 +44,7 @@ Sections 159ZA to 159ZF and the heading above section 159ZA are repealed and the
 
   - **(c)** any information necessary to demonstrate compliance with any condition attached to the funding.
 
-- **(3)** A report required under subsection (2)(a) must be prepared in accordance with generally accepted accounting practice and must be audited by an independent chartered accountant.
+- **(3)** A report required under subsection (2)﻿(a) must be prepared in accordance with generally accepted accounting practice and must be audited by an independent chartered accountant.
 
 - **(4)** The Commission may exempt any organisation, group of organisations, or type of organisation from complying with 1 or more of the requirements set out in subsections (2) and (3).
 
@@ -84,7 +84,7 @@ Sections 159ZA to 159ZF and the heading above section 159ZA are repealed and the
 
 ## 159ZG: Extending suspension of funding
 
-- **(1)** The date on which a suspension ends under section 159ZF(4)(a) may be extended by the Commission.
+- **(1)** The date on which a suspension ends under section 159ZF(4)﻿(a) may be extended by the Commission.
 
 - **(2)** The Commission must advise an organisation of the following matters if it decides to extend the date on which a suspension will end:
 
@@ -94,9 +94,9 @@ Sections 159ZA to 159ZF and the heading above section 159ZA are repealed and the
 
 - **(3)** An extension of a suspension must be for a period that the Commission considers reasonable having considered—
 
-  - **(a)** the specific matters referred to in section 159ZF(2)(a); and
+  - **(a)** the specific matters referred to in section 159ZF(2)﻿(a); and
 
-  - **(b)** the action referred to in section 159ZF(4)(b).
+  - **(b)** the action referred to in section 159ZF(4)﻿(b).
 
 ## 159ZH: Review of decision made by delegate to suspend or revoke funding under section 159ZC
 

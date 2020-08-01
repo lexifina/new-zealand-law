@@ -20,15 +20,11 @@
 
     - **(viii)** building the capability of organisations; and
 
-  .
-
-- **(2)** Section 159F(1)(b) is amended by repealing subparagraphs (i) and (ii) and substituting the following subparagraphs:
+- **(2)** Section 159F(1)﻿(b) is amended by repealing subparagraphs (i) and (ii) and substituting the following subparagraphs:
 
   - **(i)** the tertiary education strategy; and
 
   - **(ii)** the activities and performance of the tertiary education sector generally; and
-
-  .
 
 - **(3)** Section 159F(1) is amended by inserting the following paragraphs after paragraph (b):
 
@@ -36,14 +32,10 @@
 
   - **(bb)** to implement funding mechanisms; and.
 
-  .
-
 - **(4)** Section 159F(1) is amended by repealing paragraph (d) and substituting the following paragraphs:
 
   - **(d)** to monitor the performance of organisations that receive funding from the Commission including by measuring performance against specified outcomes; and
 
   - **(da)** to undertake any functions that the Minister directs the Commission to undertake under section 159J; and
 
-  .
-
-- **(5)** Section 159F(1)(e) is amended by omitting section 159ZC and substituting section 159YA or 159ZC.
+- **(5)** Section 159F(1)﻿(e) is amended by omitting section 159ZC and substituting section 159YA or 159ZC.

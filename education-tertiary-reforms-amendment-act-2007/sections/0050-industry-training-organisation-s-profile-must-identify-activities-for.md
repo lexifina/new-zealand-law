@@ -4,7 +4,7 @@
 
 - **(2)** Section 10 is amended by repealing subsection (1) and substituting the following subsection:
 
-  - **(1)** An industry training organisation that seeks funding under a funding mechanism that provides for funding via plans (as indicated by the Minister under section 159L(2)(b) of the Education Act 1989) must—
+  - **(1)** An industry training organisation that seeks funding under a funding mechanism that provides for funding via plans (as indicated by the Minister under section 159L(2)﻿(b) of the Education Act 1989) must—
 
     - **(a)** prepare a proposed plan in accordance with section 159X of the Education Act 1989; and
 

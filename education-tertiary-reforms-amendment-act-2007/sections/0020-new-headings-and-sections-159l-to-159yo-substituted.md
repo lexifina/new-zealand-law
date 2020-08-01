@@ -38,7 +38,7 @@ In determining a design for a funding mechanism under section 159L, the Minister
 
 - **(a)** identify a specified organisation or organisations to which funding is to be provided or denied under any funding mechanism; or
 
-- **(b)** specify conditions under section 159L(3)(d) that set limits on the fees that organisations may charge domestic students until 2 months after the date on which the Minister has published a notice in the *Gazette* that—
+- **(b)** specify conditions under section 159L(3)﻿(d) that set limits on the fees that organisations may charge domestic students until 2 months after the date on which the Minister has published a notice in the *Gazette* that—
 
   - **(i)** states that the Minister proposes to specify conditions of that kind; and
 
@@ -78,7 +78,7 @@ A proposed plan must—
 
   - **(ii)** activities (including, without limitation, programmes and initiatives that will be undertaken by the organisation in order to build its capability) for which the organisation is seeking funding under section 159YA and specify the amount of funding sought in relation to those activities; and
 
-- **(e)** describe an organisation's proposed outcomes (including, without limitation, in relation to the tertiary education programmes and activities described in paragraph (d)(i) and (ii) in relation to which funding is sought) and the performance indicators that the organisation will use to measure whether those outcomes have been achieved; and
+- **(e)** describe an organisation's proposed outcomes (including, without limitation, in relation to the tertiary education programmes and activities described in paragraph (d)﻿(i) and (ii) in relation to which funding is sought) and the performance indicators that the organisation will use to measure whether those outcomes have been achieved; and
 
 - **(f)** set out a description of all tertiary education programmes run by the organisation other than those in relation to which funding is sought.
 
@@ -124,7 +124,7 @@ A proposed plan must—
 
   - **(b)** amended by the Commission.
 
-- **(4)** The Commission must give public notice of a significant amendment made under subsection (3)(b).
+- **(4)** The Commission must give public notice of a significant amendment made under subsection (3)﻿(b).
 
 ## 159S: Commission may exempt organisation from complying with certain matters
 
@@ -198,7 +198,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 
   - **(b)** amended by the Commission.
 
-- **(5)** The Commission must give public notice of a significant amendment made under subsection (4)(b).
+- **(5)** The Commission must give public notice of a significant amendment made under subsection (4)﻿(b).
 
 ## 159YA: Commission's assessment of proposed plans, giving of funding approval, and payment of funding
 
@@ -206,19 +206,19 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 
 - **(2)** After applying the assessment criteria, the Commission may decide to—
 
-  - **(a)** fund (in whole or in part) all of the tertiary education programmes and activities described in the proposed plan under section 159P(d)(i) and (ii) in relation to which funding is sought; or
+  - **(a)** fund (in whole or in part) all of the tertiary education programmes and activities described in the proposed plan under section 159P(d)﻿(i) and (ii) in relation to which funding is sought; or
 
-  - **(b)** fund (in whole or in part) some of the tertiary education programmes and activities described in the proposed plan under section 159P(d)(i) and (ii) in relation to which funding is sought; or
+  - **(b)** fund (in whole or in part) some of the tertiary education programmes and activities described in the proposed plan under section 159P(d)﻿(i) and (ii) in relation to which funding is sought; or
 
-  - **(c)** not fund any of the tertiary education programmes or activities described in the proposed plan under section 159P(d)(i) and (ii) in relation to which funding is sought.
+  - **(c)** not fund any of the tertiary education programmes or activities described in the proposed plan under section 159P(d)﻿(i) and (ii) in relation to which funding is sought.
 
-- **(3)** Before deciding not to fund some or any, or part of some or any, of the tertiary education programmes or activities described in the proposed plan under section 159P(d)(i) and (ii) in relation to which funding is sought, the Commission must—
+- **(3)** Before deciding not to fund some or any, or part of some or any, of the tertiary education programmes or activities described in the proposed plan under section 159P(d)﻿(i) and (ii) in relation to which funding is sought, the Commission must—
 
   - **(a)** notify the organisation of its proposed decision; and
 
   - **(b)** give the organisation a reasonable opportunity to be heard.
 
-- **(4)** The Commission must give its reasons to the affected organisation if it decides not to fund some or any, or part of some or any, of the tertiary education programmes or activities described in the proposed plan under section 159P(d)(i) and (ii) in relation to which funding is sought.
+- **(4)** The Commission must give its reasons to the affected organisation if it decides not to fund some or any, or part of some or any, of the tertiary education programmes or activities described in the proposed plan under section 159P(d)﻿(i) and (ii) in relation to which funding is sought.
 
 - **(5)** In deciding to give funding approval, the Commission must—
 
@@ -242,7 +242,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 
 - **(2)** The Commission may give funding approval subject to conditions, but only if the conditions are—
 
-  - **(a)** conditions the Minister has determined the Commission must attach to funding under section 159L(3)(d); or
+  - **(a)** conditions the Minister has determined the Commission must attach to funding under section 159L(3)﻿(d); or
 
   - **(b)** conditions that the Commission considers necessary to ensure that the specified outcomes in a plan that relate to tertiary education programmes and activities in relation to which funding is being given are being achieved or will be achieved.
 
@@ -270,7 +270,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 
   - **(c)** any information necessary to demonstrate compliance with any condition attached to the funding.
 
-- **(3)** A report required under subsection (2)(a) must be prepared in accordance with generally accepted accounting practice and must be audited by an independent chartered accountant.
+- **(3)** A report required under subsection (2)﻿(a) must be prepared in accordance with generally accepted accounting practice and must be audited by an independent chartered accountant.
 
 - **(4)** The Commission may exempt any organisation, group of organisations, or types of organisation from complying with 1 or more of the requirements set out in subsections (2) and (3).
 
@@ -336,13 +336,13 @@ The effect of the expiry of funding approval is that—
 
 - **(5)** A suspension must be for a period that the Commission considers reasonable, having considered—
 
-  - **(a)** the specific matters referred to in subsection (2)(a); and
+  - **(a)** the specific matters referred to in subsection (2)﻿(a); and
 
-  - **(b)** the action referred to in subsection (4)(b).
+  - **(b)** the action referred to in subsection (4)﻿(b).
 
 ## 159YH: Extending suspension of funding
 
-- **(1)** The date on which a suspension ends under section 159YG(4)(a) may be extended by the Commission.
+- **(1)** The date on which a suspension ends under section 159YG(4)﻿(a) may be extended by the Commission.
 
 - **(2)** The Commission must advise an organisation of the following matters if it decides to extend the date on which a suspension will end:
 
@@ -352,9 +352,9 @@ The effect of the expiry of funding approval is that—
 
 - **(3)** An extension of a suspension must be for a period that the Commission considers reasonable, having considered—
 
-  - **(a)** the specific matters referred to in section 159YG(2)(a); and
+  - **(a)** the specific matters referred to in section 159YG(2)﻿(a); and
 
-  - **(b)** the action referred to in section 159YG(4)(b).
+  - **(b)** the action referred to in section 159YG(4)﻿(b).
 
 ## 159YI: Effect of suspending or revoking funding given under section 159YA
 

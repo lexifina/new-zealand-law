@@ -9,5 +9,3 @@
   **plan** means a plan in relation to which funding approval has been given
 
   **proposed plan** means a proposed plan in relation to which an organisation is seeking funding for activities in section 10(2) under section 159YA of the Education Act 1989
-
-  .
