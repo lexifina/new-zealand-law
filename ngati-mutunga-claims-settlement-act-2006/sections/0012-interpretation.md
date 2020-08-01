@@ -36,7 +36,7 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of LINZ
 
-**coastal marine area** has the meaning given to it in section 2(1) of the Resource Management Act 1991
+**coastal marine area** has the meaning given to it in section 2(1) of the Resource Management Act 1991
 
 **commercial redress property** means a property listed in Part 1 of Schedule 2 of the deed of settlement
 
@@ -60,11 +60,11 @@ In this Act, unless the context otherwise requires,—
 
 **Crown owned mineral** means a mineral (as that term is defined in section 2(1) of the Crown Minerals Act 1991) that is the property of the Crown under sections 10 and 11 of the Crown Minerals Act 1991 or over which the Crown has jurisdiction under the Continental Shelf Act 1964
 
-**cultural redress property** means a property listed in Schedule 1
+**cultural redress property** means a property listed in Schedule 1
 
 **Cultural Redress Schedule** means Schedule 1 of the deed of settlement
 
-**deed of recognition** has the meaning given to it in section 56(2)
+**deed of recognition** has the meaning given to it in section 56(2)
 
 **deed of settlement** and **deed**—
 
@@ -80,7 +80,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** sets out how the Department of Conservation will interact with the trustees in relation to the matters specified in the protocol; and
 
-- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
+- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
 
 **DOC protocol area** means the area shown on the map attached to the DOC protocol
 
@@ -96,7 +96,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** sets out how the Ministry of Fisheries will interact with the trustees in relation to matters specified in the protocol; and
 
-- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
+- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
@@ -108,7 +108,7 @@ In this Act, unless the context otherwise requires,—
 
 **LINZ** means Land Information New Zealand
 
-**LINZ protocol** means a protocol issued under section 21 by the Minister for Land Information that—
+**LINZ protocol** means a protocol issued under section 21 by the Minister for Land Information that—
 
 - **(a)** sets out how LINZ will interact with the trustees before LINZ resumes ownership of unformed roads within the LINZ protocol area from a territorial authority or a regional council under section 323 of the Local Government Act 1974; and
 
@@ -118,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given to it in section 2(1) of the Resource Management Act 1991
 
-**MED protocol** means a protocol issued under section 21 by the Minister of Energy that—
+**MED protocol** means a protocol issued under section 21 by the Minister of Energy that—
 
 - **(a)** sets out how the Ministry of Economic Development will consult with the trustees in relation to the matters specified in the protocol; and
 
@@ -138,11 +138,11 @@ In this Act, unless the context otherwise requires,—
 
 **Ngapapa site** means the land described by that name in Part 1 of Schedule 1
 
-**Ngāti Mutunga** has the meaning set out in section 13(1)
+**Ngāti Mutunga** has the meaning set out in section 13(1)
 
-**Ngāti Mutunga historical claims** has the meaning set out in section 14
+**Ngāti Mutunga historical claims** has the meaning set out in section 14
 
-**Ngāti Mutunga Tupuna** has the meaning set out in section 13(3)
+**Ngāti Mutunga Tupuna** has the meaning set out in section 13(3)
 
 **Nohoanga entitlement** means an entitlement granted to the trustees—
 
@@ -160,7 +160,7 @@ In this Act, unless the context otherwise requires,—
 
 **Okoki Pā Historic Reserve** means the land described by that name in Part 2 of Schedule 1
 
-**Okoki Pā site** means the land described by that name in Part 1 of Schedule 1
+**Okoki Pā site** means the land described by that name in Part 1 of Schedule 1
 
 **Onaero Domain Recreation Reserve** means the land described by that name in Part 3 of Schedule 1
 
@@ -170,7 +170,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** sets out how the chief executive of the Ministry for Culture and Heritage will interact with the trustees in relation to the matters specified in that protocol; and
 
-- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
+- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
 
 **Pukemiro site** means the land described by that name in Part 1 of Schedule 1
 
@@ -188,7 +188,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** a person (including any trust or trustees) acting for, or on behalf of,—
 
-  - **(i)** the iwi or collective group referred to in section 13(1); or
+  - **(i)** the iwi or collective group referred to in section 13(1); or
 
   - **(ii)** any 1 or more members of Ngāti Mutunga; or
 
