@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
 
 Social Security Act 2018 (2018 No 32): section 459
