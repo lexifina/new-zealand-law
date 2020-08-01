@@ -32,7 +32,23 @@ In this Act, unless the context otherwise requires,—
 
 **land** includes any estate or interest in land
 
-**local authority** means any regional council, territorial authority, catchment authority or regional water board, harbour board, electric power board, education authority within the meaning of the Education Act 1964, council of any university within the meaning of the Education Act 1989, airport authority, and any other person or body, however designated, having authority, under any Act, to undertake the construction or execution of any public work
+**local authority** means—
+
+- **(a)** any regional council, territorial authority, catchment authority or regional water board, harbour board, or electric power board:
+
+- **(b)** any of the following as constituted, established, or continued by the Education and Training Act 2020:
+
+  - **(i)** a board:
+
+  - **(ii)** the council of a university:
+
+  - **(iii)** a wānanga:
+
+  - **(iv)** the New Zealand Institute of Skills and Technology or any of its subsidiaries that provide education or training (or both):
+
+- **(c)** an airport authority:
+
+- **(d)** any other person or body (however designated) having authority, under any Act, to undertake the construction or execution of any public work
 
 **local work** means a work constructed or intended to be constructed by or under the control of a local authority, or for the time being under the control of a local authority
 
@@ -48,9 +64,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** every Government work or local work that the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain, and every use of land for any Government work or local work which the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain by or under this or any other Act; and include anything required directly or indirectly for any such Government work or local work or use:
 
-- **(b)** every Government work or local work constructed, undertaken, established, managed, operated, or maintained by any education authority within the meaning of the Education Act 1964 and every use of land for any Government work or local work which such education authority constructs, undertakes, establishes, manages, operates, or maintains, and include anything required directly or indirectly for any such Government work or local work or use:
+- **(b)** every Government work or local work constructed, undertaken, established, managed, operated, or maintained by any board (as defined in section 10(1) of the Education and Training Act 2020) and every use of land for any Government work or local work that the board constructs, undertakes, establishes, manages, operates, or maintains, and includes anything required (whether directly or indirectly) for any such Government work or local work or use:
 
-- **(c)** any Government work or local work that is, or is required, for any university within the meaning of the Education Act 1989
+- **(c)** any Government work or local work that is, or is required, for—
+
+  - **(i)** a university or wānanga as defined in section 10(1) of the Education and Training Act 2020; or
+
+  - **(ii)** the New Zealand Institute of Skills and Technology (as continued by that Act) or any of its subsidiaries that provide education or training (or both)
 
 **railway** includes—
 
@@ -96,17 +116,15 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *intellectual property*: amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 *intellectual property*: amended, on 1 January 1995, by section 236(1) of the Copyright Act 1994 (1994 No 143).
 - Section 2 *intellectual property*: amended, on 16 June 1988, pursuant to section 41(1) of the Plant Variety Rights Act 1987 (1987 No 5).
-- Section 2 *local authority*: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *local authority*: amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2 *local authority*: amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2 *local authority*: amended, on 31 March 1987, by section 2(4) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 *local authority*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2 *Minister*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 *Ministry*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 *National Roads Board*: repealed, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
 - Section 2 *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 *public foreshore and seabed*: repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 *public work* and *work*: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 2 *public work* and *work* paragraph (c): amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2 *public work* and *work* paragraph (b): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 2 *public work* and *work* paragraph (c): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2 *railway* paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Registrar-General of Land*: inserted, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 *State highway*: amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment act 2013 (2013 No 35).

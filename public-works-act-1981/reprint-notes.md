@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Land Transfer Act 2017 (2017 No 30): section 250
@@ -80,8 +82,6 @@ Public Trust Act 2001 (2001 No 100): section 170(1)
 
 Local Electoral Act 2001 (2001 No 35): section 151
 
-New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
-
 Stamp Duty Abolition Act 1999 (1999 No 61): section 7
 
 Land Transport Act 1998 (1998 No 110): section 215(1)
@@ -117,8 +117,6 @@ Public Works Amendment Act 1991 (1991 No 87)
 Resource Management Act 1991 (1991 No 69): section 362
 
 New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105): section 35
-
-Education Amendment Act 1990 (1990 No 60): section 50(5)
 
 Irrigation Schemes Act 1990 (1990 No 52): sections 19, 20(1), 21(1)
 
