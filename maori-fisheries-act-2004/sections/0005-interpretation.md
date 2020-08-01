@@ -258,8 +258,9 @@ In this Act, unless the context otherwise requires,—
 
 **voting share** means a voting share in Aotearoa Fisheries Limited
 
-**wananga** has the meaning given to it in section 159 of the Education Act 1989.
+**wānanga** has the same meaning as in section 10(1) of the Education and Training Act 2020.
 
 ## History
 
 - Section 5 *settlement assets*: substituted, on 8 December 2009, by section 87(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 5 *wānanga*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

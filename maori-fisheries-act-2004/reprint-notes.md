@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
