@@ -34,7 +34,7 @@
 
   - **(aa)** in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on a hybrid basis,—
 
-    - **(ia)** any supply that is made by the registered person as a private training establishment granted registration by the Qualifications Authority under section 236 of the Education Act 1989 and for which consideration is held in trust on the day before that date, if the registered person includes such supplies in the form referred to in subsection (2); or
+    - **(ia)** any supply that is made by the registered person as a private training establishment granted registration by the Qualifications Authority under section 387 of the Education and Training Act 2020 and for which consideration is held in trust on the day before that date, if the registered person includes such supplies in the form referred to in subsection (2); or
 
     - **(i)** any taxable supply made to the registered person; or
 
@@ -42,7 +42,7 @@
 
   - **(b)** in relation to a person who, as at the date on which the new rate of tax comes into force, is required to account for tax payable on an invoice basis,—
 
-    - **(i)** any supply made by the registered person as a private training establishment granted registration by the Qualifications Authority under section 236 of the Education Act 1989 and for which consideration is held in trust on the day before that date, if the registered person includes such supplies in the form referred to in subsection (2); or
+    - **(i)** any supply made by the registered person as a private training establishment granted registration by the Qualifications Authority under section 387 of the Education and Training Act 2020 and for which consideration is held in trust on the day before that date, if the registered person includes such supplies in the form referred to in subsection (2); or
 
     - **(ii)** any supply made to the registered person that is a supply of secondhand goods to which section 3A(1)﻿(c) applies,—
 
@@ -76,7 +76,7 @@
 
 - **(2B)** For the purposes of this section, a taxable supply made by a registered person on or after the date on which the new rate of tax comes into force is treated as being made before that date if—
 
-  - **(a)** the registered person makes the supply as a private training establishment granted registration by the Qualifications Authority under section 236 of the Education Act 1989; and
+  - **(a)** the registered person makes the supply as a private training establishment granted registration by the Qualifications Authority under section 387 of the Education and Training Act 2020; and
 
   - **(b)** the consideration for the supply is held in trust on the day before that date; and
 
@@ -149,10 +149,13 @@
 - Section 78B(2A)﻿(a)﻿(iii): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 117(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 78B(2A)﻿(aa): inserted, on 1 April 1991, by section 6(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 78B(2A)﻿(aa)﻿(ia): inserted, on 7 September 2010, by section 194(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78B(2A)﻿(aa)﻿(ia): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 78B(2A)﻿(aa)﻿(ii): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 117(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 78B(2A)﻿(b): substituted, on 7 September 2010, by section 194(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78B(2A)﻿(b)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 78B(2A)﻿(e): substituted, on 7 September 2010, by section 194(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78B(2B): inserted, on 7 September 2010, by section 194(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78B(2B)﻿(a): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 78B(4): amended, on 20 May 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 78B(4)﻿(a): added, on 20 May 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 78B(4)﻿(b): added, on 20 May 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

@@ -123,7 +123,7 @@
 
 - **(8AB)** For the purposes of this Act, a unit title body corporate is treated as receiving, on the day when the body corporate becomes a registered person (the *registration day*), consideration for a service, supplied on the registration day by the body corporate in the course of its taxable activity, equal in value to the total value held by the body corporate on the registration day of money and of assets that are not common property and were received by the body corporate as exempt supplies.
 
-- **(8)** Despite any other provision of this Act, for the purposes of this Act, if any racing betting or sports betting (within the meaning of section 5 of the Racing Act 2003) is conducted by the Agency (as defined in section 5 of the Racing Act 2003), the betting must be regarded as a supply of services by the Agency.
+- **(8)** Despite any other provision of this Act, for the purposes of this Act, if any racing betting or sports betting (within the meaning of section 5(1) of the Racing Industry Act 2020) is conducted by TAB NZ (as defined in section 5(1) of that Act), the betting must be regarded as a supply of services by TAB NZ.
 
 - **(9)**
 
@@ -155,7 +155,7 @@
 
 - **(11CB)** For the purposes of this Act, if a registered person in the course of a taxable activity receives a prize from a racing club or racing code for the performance in a race of a horse or greyhound owned by the registered person, the prize is treated as being consideration for a service provided by the registered person to the racing club or racing code in the course of the taxable activity.
 
-- **(11CC)** For the purposes of subsection (11CB), **race**, **racing club**, and **racing code** have the meaning set out in section 5(1) of the Racing Act 2003.
+- **(11CC)** For the purposes of subsection (11CB), **race**, **racing club**, and **racing code** have the meaning set out in section 5(1) of the Racing Industry Act 2020.
 
 - **(11D)** Subsections (11E) to (11I) apply to a token, stamp or voucher that gives the recipient the right to receive goods and services, other than a token, stamp or voucher issued for no consideration.
 
@@ -348,8 +348,7 @@
 - Section 5(7E): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(8A): inserted (with effect on 1 October 1986), on 24 February 2016, by section 274(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 5(8AB): inserted (with effect on 26 February 2015), on 24 February 2016, by section 274(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 5(8): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 5(8): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 5(8): replaced, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 5(9): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 5(10): replaced, on 17 July 2013, by section 121(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 5(10B): inserted, on 1 October 2016, by section 53(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -360,6 +359,7 @@
 - Section 5(11C): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 5(11CB): inserted (with effect on 1 April 2012), on 30 March 2017, by section 347(3) (and see section 347(4)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 5(11CC): inserted (with effect on 1 April 2012), on 30 March 2017, by section 347(3) (and see section 347(4)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 5(11CC): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 5(11D): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(11D): amended, on 27 March 2001 (applying on and after 10 October 2000), by section 62(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 5(11E): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

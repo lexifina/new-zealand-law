@@ -143,13 +143,13 @@
 
 - **(12)** The consideration in money for the supply of services for—
 
-  - **(a)** racing betting or sports betting is treated as the amount received by the Racing Industry Transition Agency or its agents, plus the net return of bets laid off by the Board less the sum of all refunds and winning dividends; and
+  - **(a)** racing betting or sports betting is treated as the amount received by TAB NZ or its agents, plus the net return of bets laid off by TAB NZ less the sum of all refunds and winning dividends; and
 
   - **(b)** equalisator betting is treated as the amount received by a racing club.
 
 - **(12A)**
 
-- **(13)** In subsection (12), *equalisator betting*, *Racing Industry Transition Agency*, *racing club*, *racing betting*, and *sports betting* have the meanings set out in section 5 of the Racing Act 2003.
+- **(13)** In subsection (12), *equalisator betting*, **TAB NZ**, **racing club**, **racing betting**, and **sports betting** have the meanings set out in section 5(1) of the Racing Industry Act 2020.
 
 - **(14)** If a supply of services is treated as having been made under section 5(10), the consideration for the supply is calculated using the formula—
 
@@ -273,10 +273,10 @@
 - Section 10(8)﻿(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 8(7)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 10(10): substituted, on 10 April 1995, by section 5(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 10(12): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 10(12)﻿(a): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 10(12)﻿(a): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 10(12A): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 10(13): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 10(13): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 10(13): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 10(14): replaced, on 17 July 2013, by section 123 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 10(14)﻿(b): amended, on 30 March 2017 (with effect on 1 April 2012), by section 351 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 10(14B): inserted, on 1 October 2016, by section 57(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

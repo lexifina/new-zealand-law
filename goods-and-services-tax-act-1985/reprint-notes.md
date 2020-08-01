@@ -19,7 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Land Transport (Rail) Legislation Act 2020 (2020 No 33): section 16
+
+Racing Industry Act 2020 (2020 No 28): section 129
 
 COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): section 35
 
@@ -31,8 +35,6 @@ Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33):
 Part 2
-
-Racing Reform Act 2019 (2019 No 32): section 25(2)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): sections 295–306
 
