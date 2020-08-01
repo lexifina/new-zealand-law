@@ -19,7 +19,7 @@
 | Prohibited Marks Order 1957 (SR 1957/179) |  | Green Cross for Safety symbol |
 | Prohibited Marks Order 1961 (SR 1961/120) |  | Symbol of the International Olympic Committee |
 | Prohibited Marks Order 1982 (SR 1982/127) |  | TELARC |
-| Racing Act 2003: section 24 |  | Racing Industry Transition Agency, Totalisator Agency Board, TAB, Racing Conference, New Zealand Thoroughbred Racing, Trotting Conference, Harness Racing New Zealand, and New Zealand Greyhound Racing Association |
+| Racing Industry Act 2020: section 125 |  | TAB NZ, Totalisator Agency Board, TAB, New Zealand Racing Board, NZRB, Racing Industry Transition Agency, Racing Integrity Board, Racing New Zealand, Racing Conference, New Zealand Thoroughbred Racing, Trotting Conference, Harness Racing New Zealand, and New Zealand Greyhound Racing Association |
 | Returned Services Associations Badge Order 1950 (*Gazette* 1950, p 1870) |  | Badge of the Returned Services Associations |
 | Scout Association of New Zealand Amendment Act 1967: section 5 |  | Scout Association |
 | Sport and Recreation New Zealand Act 2002: section 12 |  | Sport and Recreation New Zealand |
@@ -71,9 +71,9 @@
 
 > Schedule 3 Racing Act 1971: section 29: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 
-> Schedule 3 Racing Act 2003: section 24: inserted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+> Schedule 3 Racing Act 2003: section 24: repealed, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 
-> Schedule 3 Racing Act 2003: section 24: amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+> Schedule 3 Racing Industry Act 2020: section 125: inserted, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 
 > Schedule 3 Rural Banking and Finance Corporation Act 1974: section 44: repealed, on 31 October 1989, by section 21(1) of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
 
