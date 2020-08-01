@@ -9,14 +9,14 @@
 | Approved organisations under the Hydatids Act 1959 |  | Hydatids Act 1959 (1959 No 93) |
 | Area electricity authorities |  | Electricity Distribution Commission Act 1967 (1967 No 160) |
 | Borough councils |  | Municipal Corporations Act 1954 (1954 No 76) |
-| Committees of management of secondary schools |  | Education Act 1964 (1964 No 135) |
+| Committees of management of secondary schools |  | Education and Training Act 2020 |
 | County councils |  | Counties Act 1956 (1956 No 64) (1957 Reprint, Vol 3, p 1) |
 | District noxious plants authorities |  | Noxious Plants Act 1978 (1978 No 15) |
-| Education boards |  | Education Act 1914 (1914 No 56) (1931 Reprint, Vol 2, p 1007) |
+| Education boards |  | Education and Training Act 2020 |
 | Fire boards |  | Fire Services Act 1949 (1949 No 18) (1957 Reprint, Vol 5, p 179) |
-| Governing bodies of community colleges |  | Education Act 1964 (1964 No 135) |
-| Governing bodies of teachers colleges |  | Education Act 1964 (1964 No 135) |
-| Governing bodies of technical institutes |  | Education Act 1964 (1964 No 135) |
+| Governing bodies of community colleges |  | Education and Training Act 2020 |
+| Governing bodies of teachers colleges |  | Education and Training Act 2020 |
+| Governing bodies of technical institutes |  | Education and Training Act 2020 |
 | Harbour boards |  | Harbours Act 1950 (1950 No 34) (1957 Reprint, Vol 5, p 813) |
 | Licensing trusts |  | Licensing Trusts Act 1949 (1949 No 43) |
 | Nassella tussock boards |  | Noxious Plants Act 1978 (1978 No 15) |
@@ -24,8 +24,8 @@
 | Railway boards |  | Local Railways Act 1914 (1914 No 32) (1931 Reprint, Vol 7, p 935) |
 | Regional water boards |  | Water and Soil Conservation Act 1967 (1967 No 135) |
 | Road boards |  | Counties Act 1956 (1956 No 64) (1957 Reprint, Vol 3, p 1) |
-| Secondary schools councils |  | Education Act 1964 (1964 No 135) |
-| Secondary schools governing bodies |  | Education Act 1914 (1914 No 56) (1931 Reprint, Vol 2, p 1007) and, in case of the secondary schools named in Schedule 9 of that Act, the several Acts constituting those schools |
+| Secondary schools councils |  | Education and Training Act 2020 |
+| Secondary schools governing bodies |  | Education and Training Act 2020 and, in case of the secondary schools named in Schedule 9 of that Act, the several Acts constituting those schools |
 | Town councils |  | Municipal Corporations Act 1954 (1954 No 76) |
 | United councils |  | Local Government Act 1974 (1974 No 66) |
 | Urban fire authorities |  | Fire Services Act 1949 (1949 No 18) (1957 Reprint, Vol 5, p 179) |
@@ -47,6 +47,8 @@
 
 > Schedule 1 Part 1 Committees of management of secondary schools: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 
+> Schedule 1 Part 1 Committees of management of secondary schools: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
 > Schedule 1 Part 1 District councils: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 1 Part 1 District milk boards: repealed, on 1 September 1968, by section 71(1) of the Milk Act 1967 (1967 No 53).
@@ -55,13 +57,21 @@
 
 > Schedule 1 Part 1 Drainage boards: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
+> Schedule 1 Part 1 Education boards: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
 > Schedule 1 Part 1 Electric power boards: repealed, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56).
 
 > Schedule 1 Part 1 Governing bodies of community colleges: inserted, on 8 November 1974, by section 10(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 
+> Schedule 1 Part 1 Governing bodies of community colleges: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
 > Schedule 1 Part 1 Governing bodies of teachers colleges: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 
+> Schedule 1 Part 1 Governing bodies of teachers colleges: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
 > Schedule 1 Part 1 Governing bodies of technical institutes: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
+
+> Schedule 1 Part 1 Governing bodies of technical institutes: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 1 Hospital boards: repealed, on 1 July 1993, by section 33 of the Hospitals Amendment Act 1993 (1993 No 26).
 
@@ -80,6 +90,10 @@
 > Schedule 1 Part 1 River boards: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 1 Part 1 Secondary schools councils: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
+
+> Schedule 1 Part 1 Secondary schools councils: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 1 Part 1 Secondary schools governing bodies: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 1 Technical schools governing bodies or boards of managers: repealed, on 8 November 1974, by section 2(2)﻿(b) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 
