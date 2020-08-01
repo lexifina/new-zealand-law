@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020:
 (2020 No 22): subpart 1 Part 1
 
