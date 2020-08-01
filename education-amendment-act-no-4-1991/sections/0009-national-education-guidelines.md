@@ -10,4 +10,4 @@
 
 - **(5)** All national education guidelines under section 60 of the principal Act that were in force immediately before the commencement of this Act shall continue in force as if they are national administration guidelines; but may be amended or revoked accordingly.
 
-- **(6)** Section 6(2)(c) of the Education Amendment Act 1991 is hereby consequentially repealed.
+- **(6)** Section 6(2)﻿(c) of the Education Amendment Act 1991 is hereby consequentially repealed.

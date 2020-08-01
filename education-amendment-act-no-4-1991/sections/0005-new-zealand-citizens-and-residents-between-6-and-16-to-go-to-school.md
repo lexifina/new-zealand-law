@@ -2,7 +2,7 @@
 
 - **(1)** *This subsection amended section 20(1) of the principal Act.*
 
-- **(2)** *This subsection amended sections 7A(1)(a), 16 to 18, 28(2)(b), 30 and 31(4) of the principal Act.*
+- **(2)** *This subsection amended sections 7A(1)﻿(a), 16 to 18, 28(2)﻿(b), 30 and 31(4) of the principal Act.*
 
 - **(3)**
 

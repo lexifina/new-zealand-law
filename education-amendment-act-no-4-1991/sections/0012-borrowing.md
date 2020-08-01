@@ -6,4 +6,4 @@
 
   - **(a)** Section 18 of the Education Amendment Act 1990:
 
-  - **(b)** Section 4 of the Education Amendment Act (No 2) 1991.
+  - **(b)** Section 4 of the Education Amendment Act (No 2) 1991.

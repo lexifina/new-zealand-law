@@ -1,4 +1,4 @@
-# Education Amendment Act (No 4) 1991
+# Education Amendment Act (No 4) 1991
 
 - Act 1991 No 136
 
