@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 18 May 1989, by section 24(6)(k) School Trustees Act 1989 (1989 No 3).
+- Subsection (1) was repealed, as from 18 May 1989, by section 24(6)﻿(k) School Trustees Act 1989 (1989 No 3).
