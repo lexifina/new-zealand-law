@@ -20,7 +20,7 @@
 
   - **(d)** in relation to a Crown entity company and Crown entity subsidiary, has the same meaning as in section 127 of the Companies Act 1993; and
 
-  - **(e)** means, in relation to a school board of trustees, the persons who comprise that board and who number not less than the required quorum acting together; and
+  - **(e)** means, in relation to a school board, the persons who comprise that board and who number not less than the required quorum acting together; and
 
   - **(f)** means, in relation to a tertiary education institution, the members of its Council who number not less than the required quorum acting together
 
@@ -62,7 +62,7 @@
 
   - **(c)** in relation to a Crown entity subsidiary, the entity's Act of its parent Crown entity; and
 
-  - **(d)** in relation to a school board of trustees or a tertiary education institution, the Education Act 1989 or the Education Act 1964
+  - **(d)** in relation to a school board or a tertiary education institution, the Education and Training Act 2020
 
   **excluded act or omission**, for the purposes of sections 120 to 126, has the meaning set out in section 126
 
@@ -102,7 +102,7 @@
 
   - **(d)** means, in relation to a Crown entity company and Crown entity subsidiary, a director within the meaning of section 126(1)﻿(a) of the Companies Act 1993; and
 
-  - **(e)** means, in relation to a school board of trustees, a trustee; and
+  - **(e)** means, in relation to a school board, a member of the board; and
 
   - **(f)** means, in relation to a tertiary education institution, a member of its Council; and
 
@@ -140,7 +140,7 @@
 
   - **(c)** in relation to a Crown entity subsidiary, a responsible Minister of the parent Crown entity of that Crown entity subsidiary
 
-  **school board of trustees** has the meaning set out in section 7(1)﻿(d)
+  **school board** has the meaning set out in section 7(1)﻿(d)
 
   **shareholding Ministers** means the Ministers who hold shares in a Crown entity company under section 79
 
@@ -158,7 +158,12 @@
 
 ## History
 
+- Section 10(1) *board* paragraph (e): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 10(1) *Crown entity subsidiary*: replaced, on 18 July 2013, by section 7(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(1) *entity’s Act* paragraph (d): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 10(1) *member* paragraph (e): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 10(1) *monitor*: inserted, on 18 July 2013, by section 7(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 10(1) *multi-parent subsidiary*: replaced, on 18 July 2013, by section 7(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 10(1) *parent Crown entity* or *parent*: amended, on 18 July 2013, by section 7(4) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(1) *school board*: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 10(1) *school board of trustees*: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

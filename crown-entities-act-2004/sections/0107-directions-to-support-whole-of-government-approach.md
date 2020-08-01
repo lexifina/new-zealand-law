@@ -18,7 +18,7 @@
 
 - **(2)** The direction may be given only—
 
-  - **(a)** to 1 or more categories of Crown entities (for example, to all statutory entities, all Crown entity companies, or all school boards of trustees); or
+  - **(a)** to 1 or more categories of Crown entities (for example, to all statutory entities, all Crown entity companies, or all school boards); or
 
   - **(b)** to 1 or more types of statutory entity (for example, to all Crown agents); or
 
@@ -36,6 +36,7 @@
 
 - Section 107 heading: replaced, on 18 July 2013, by section 21(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(1): replaced, on 18 July 2013, by section 21(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(2)﻿(a): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 107(2)﻿(b): amended, on 18 July 2013, by section 21(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(2)﻿(c): inserted, on 18 July 2013, by section 21(4) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(2A): inserted, on 18 July 2013, by section 21(5) of the Crown Entities Amendment Act 2013 (2013 No 51).

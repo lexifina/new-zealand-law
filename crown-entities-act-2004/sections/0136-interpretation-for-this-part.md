@@ -42,7 +42,7 @@
 
   **financial year** means,—
 
-  - **(a)** in relation to a school board of trustees or a tertiary education institution, an academic year as defined in section 159(1) of the Education Act 1989; and
+  - **(a)** in relation to a school board or a tertiary education institution, an academic year as defined in section 10(1) of the Education and Training Act 2020; and
 
   - **(b)** in relation to any other Crown entity, the 12 months ending on the close of 30 June or any other date determined for that entity by the Minister of Finance
 
@@ -89,6 +89,7 @@
 - Section 136(1) *derivative*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 136(1) *derivative transaction*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 136(1) *financial product*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 136(1) *financial year* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 136(1) *generally accepted accounting practice*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 136(1) *next Budget day*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) *pre-Budget period*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).

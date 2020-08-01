@@ -14,6 +14,10 @@
 
   - **(f)** omit the name of an entity or company in recognition of the entity's dissolution or the company's removal from the register under the Companies Act 1993.
 
-- **(2)** An Order in Council cannot be made under this section in relation to a school board of trustees or a tertiary education institution.
+- **(2)** An Order in Council cannot be made under this section in relation to a school board or a tertiary education institution.
 
 - **(3)** An Order in Council cannot be made under this section to add a Crown entity subsidiary to Schedule 1 or Schedule 2.
+
+## History
+
+- Section 9(2): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

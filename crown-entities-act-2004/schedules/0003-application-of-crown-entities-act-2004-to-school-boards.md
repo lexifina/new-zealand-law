@@ -1,4 +1,4 @@
-# Schedule 3: Application of Crown Entities Act 2004 to school boards of trustees
+# Schedule 3: Application of Crown Entities Act 2004 to school boards
 
 *Made under s 5*
 
@@ -32,6 +32,8 @@
 | Section 179 |  | Public Bodies Contracts Act 1959 does not apply |
 | Section 180 |  | Local Authorities (Members' Interests) Act 1968 does not apply |
 | Sections 181, 188, 191, 193, 194, 195, 196, 197, 198, 199, 200 |  | Transitional and savings provisions and associated consequential amendments |
+
+> Schedule 3 heading: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 3: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 

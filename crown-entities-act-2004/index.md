@@ -11,7 +11,7 @@
 
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Application of Acts to Crown entities](sections/0004-application-of-acts-to-crown-entities.md)
-- [Section 5: Application of this Act to school boards of trustees](sections/0005-application-of-this-act-to-school-boards-of-trustees.md)
+- [Section 5: Application of this Act to school boards](sections/0005-application-of-this-act-to-school-boards.md)
 - [Section 6: Application of this Act to tertiary education institutions](sections/0006-application-of-this-act-to-tertiary-education-institutions.md)
 - [Section 7: Meaning of Crown entity and categories of Crown entities](sections/0007-meaning-of-crown-entity-and-categories-of-crown-entities.md)
 - [Section 7A: Meaning of multi-parent subsidiary](sections/0007a-meaning-of-multi-parent-subsidiary.md)
@@ -332,7 +332,7 @@
 
 *Multi-parent subsidiaries: exemptions from reporting requirements under this subpart*
 
-- [Section 157: Multi-parent subsidiaries part-owned by school board of trustees](sections/0157-multi-parent-subsidiaries-part-owned-by-school-board-of-trustees.md)
+- [Section 157: Multi-parent subsidiaries part-owned by school board](sections/0157-multi-parent-subsidiaries-part-owned-by-school-board.md)
 - [Section 157A: Other multi-parent subsidiaries](sections/0157a-other-multi-parent-subsidiaries.md)
 
 #### Subpart 3: Other provisions for financial accountability
@@ -414,7 +414,7 @@
 - [Schedule 1AAA: Application, savings, and transitional provisions relating to amendments made to Act after 1 January 2013](schedules/0001aaa-application-savings-and-transitional-provisions-relating-to-amendments/index.md)
 - [Schedule 1: Statutory entities](schedules/0001-statutory-entities.md)
 - [Schedule 2: Crown entity companies](schedules/0002-crown-entity-companies.md)
-- [Schedule 3: Application of Crown Entities Act 2004 to school boards of trustees](schedules/0003-application-of-crown-entities-act-2004-to-school-boards-of-trustees.md)
+- [Schedule 3: Application of Crown Entities Act 2004 to school boards](schedules/0003-application-of-crown-entities-act-2004-to-school-boards.md)
 - [Schedule 4: Application of Crown Entities Act 2004 to tertiary education institutions](schedules/0004-application-of-crown-entities-act-2004-to-tertiary-education-instituti.md)
 - [Schedule 5: Appointment of chairperson, etc, and board procedure for statutory entities (other than corporations sole)](schedules/0005-appointment-of-chairperson-etc-and-board-procedure-for-statutory-entit/index.md)
 - [Schedule 6: Amendments to other Acts arising from Crown entity reforms](schedules/0006-amendments-to-other-acts-arising-from-crown-entity-reforms.md)

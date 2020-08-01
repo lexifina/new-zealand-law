@@ -8,7 +8,7 @@
 
     - **(ii)** a Crown entity company:
 
-    - **(iii)** a school board of trustees:
+    - **(iii)** a school board:
 
     - **(iv)** a Crown entity subsidiary that is wholly owned by 1 or more Crown entities referred to in subparagraphs (i) to (iii):
 
@@ -32,5 +32,6 @@
 
 ## History
 
+- Section 135(1)﻿(a)﻿(iii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 135(1A): inserted, on 18 July 2013, by section 34 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 135(1B): inserted, on 18 July 2013, by section 34 of the Crown Entities Amendment Act 2013 (2013 No 51).

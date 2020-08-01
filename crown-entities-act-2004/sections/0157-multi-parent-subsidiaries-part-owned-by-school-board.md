@@ -1,6 +1,6 @@
-# Section 157: Multi-parent subsidiaries part-owned by school board of trustees
+# Section 157: Multi-parent subsidiaries part-owned by school board
 
-- **(1)** This section applies to a multi-parent subsidiary if any of its parent Crown entities is a school board of trustees.
+- **(1)** This section applies to a multi-parent subsidiary if any of its parent Crown entities is a school board.
 
 - **(2)** The Minister of Finance may, by notice in writing, exempt the multi-parent subsidiary from the requirement to prepare a statement or report (as defined in section 156A(4)) if the Minister is satisfied that—
 
@@ -25,5 +25,7 @@
 ## History
 
 - Section 157: replaced, on 1 July 2014, by section 68 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 157 heading: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 157 heading: amended, on 29 October 2016, by section 109(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 157(1): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 157(1): amended, on 29 October 2016, by section 109(1) of the Education Legislation Act 2016 (2016 No 72).
