@@ -44,6 +44,6 @@
 
   - **(f)** Te Kahu Oranga Whanau Limited, incorporated under the company number 5245022
 
-  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007.
+  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007.
 
 - **(2)** Unless the context otherwise requires, terms and expressions used but not defined in this Part, but defined in the Inland Revenue Acts, have the meanings given in those Acts.
