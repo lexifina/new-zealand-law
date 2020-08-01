@@ -32,7 +32,7 @@
 
   - **(a)** means any place where people gather for the purpose of education or training; and
 
-  - **(b)** includes an early childhood education and care centre within the meaning of section 310(1) of the Education Act 1989
+  - **(b)** includes an early childhood education and care centre within the meaning of section 10(1) of the Education and Training Act 2020
 
   **environmental health officer** means an environmental health officer appointed under section 28 or a health protection officer
 
@@ -122,6 +122,7 @@
 - Section 2(1) *Director-General*: replaced, on 1 July 1993, by section 2(1) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) *educational institution*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 2(1) *educational institution* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *environmental health officer*: replaced, on 1 July 1993, by section 2(2) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) *epidemic management notice*: inserted, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) *epidemic notice*: inserted, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
