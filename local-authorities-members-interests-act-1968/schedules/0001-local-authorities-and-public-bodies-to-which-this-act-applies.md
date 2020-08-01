@@ -22,14 +22,6 @@
 |  |  |  |
 | Drainage Boards |  | Land Drainage Act 1908 (1908 No 96) |
 |  |  |  |
-| Education Boards |  | Education Act 1964 (1964 No 135) |
-|  |  |  |
-| Governing bodies of community colleges |  | Education Act 1964 (1964 No 135) |
-|  |  |  |
-| Governing bodies of teachers' colleges |  | Education Act 1964 (1964 No 135) |
-|  |  |  |
-| Governing bodies of technical institutes |  | Education Act 1964 (1964 No 135) |
-|  |  |  |
 | Harbour Boards |  | Harbours Act 1950 (1950 No 34), and special Acts constituting individual Boards |
 |  |  |  |
 | Industry Training Boards |  | Vocational Training Council Act 1982 (1982 No 54) |
@@ -58,12 +50,12 @@
 |  |  |  |
 | River Boards |  | River Boards Act 1908 (1908 No 165) |
 |  |  |  |
-| Secondary Schools Councils |  | Education Act 1964 (1964 No 135) |
-|  |  |  |
 | Territorial authorities |  | Local Government Act 2002 (2002 No 84) |
 |  |  |  |
 | Town Councils |  | Local Government Act 1974 (1974 No 66) |
 |  |  |  |
+
+> Schedule 1 Part 1: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 1: amended, on 8 August 2014, by section 78 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
@@ -226,12 +218,12 @@
 |  |  |  |
 | The Tourist Hotel Corporation of New Zealand |  | Tourist Hotel Corporation Act 1974 (1974 No 59) |
 |  |  |  |
-| The University Grants Committee |  | Universities Act 1961 (1961 No 54) |
-|  |  |  |
 | The Wellington Regional Water Board |  | Wellington Regional Water Board Act 1972 (1972 No 3 (L)) |
 |  |  |  |
 | The Winston Churchill Memorial Trust Board |  | Winston Churchill Memorial Trust Board Act 1965 (1965 No 39) |
 |  |  |  |
+
+> Schedule 1 Part 2: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 2: amended, on 25 July 2020, by section 17(a) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
 

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): section 17(a)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
