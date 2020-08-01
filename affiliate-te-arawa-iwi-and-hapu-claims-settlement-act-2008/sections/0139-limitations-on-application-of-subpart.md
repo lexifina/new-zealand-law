@@ -6,4 +6,4 @@
 
   - **(b)** the agreement referred to in clause 12.20 of the deed of settlement is cancelled.
 
-- **(2)** In subsection (1)(b), **cancelled** means cancelled in accordance with paragraph 11 of Part 5 of Schedule 5 of the deed of settlement.
+- **(2)** In subsection (1)﻿(b), **cancelled** means cancelled in accordance with paragraph 11 of Part 5 of Schedule 5 of the deed of settlement.

@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
 **collective group** means any group that is—
 
-- **(a)** listed in section 11(1)(a); and
+- **(a)** listed in section 11(1)﻿(a); and
 
 - **(b)** defined in Part 1 of Schedule 1
 
@@ -104,11 +104,11 @@ In this Act, unless the context otherwise requires,—
 
 **Director-General** means the Director-General of Conservation
 
-**DOC protocol** means a protocol issued by the Minister of Conservation under section 21(1)(a) that—
+**DOC protocol** means a protocol issued by the Minister of Conservation under section 21(1)﻿(a) that—
 
 - **(a)** sets out how the Department of Conservation and the trustees will interact in relation to matters specified in the protocol; and
 
-- **(b)** is in the form set out in Part 1 of Schedule 1 of the deed of settlement, or as the protocol is amended under section 21(1)(b)
+- **(b)** is in the form set out in Part 1 of Schedule 1 of the deed of settlement, or as the protocol is amended under section 21(1)﻿(b)
 
 **DOC protocol area** means the area shown on the map attached to the DOC protocol in Part 1 of Schedule 1 of the deed of settlement, but excludes the DOC protocol area as defined in section 11 of the Te Arawa Lakes Settlement Act 2006
 
@@ -118,11 +118,11 @@ In this Act, unless the context otherwise requires,—
 
 **esplanade land** has the meaning given to it in section 120
 
-**fisheries protocol** means a protocol issued by the Minister of Fisheries under section 21(1)(a) that—
+**fisheries protocol** means a protocol issued by the Minister of Fisheries under section 21(1)﻿(a) that—
 
 - **(a)** sets out how the Ministry of Fisheries and the trustees will interact in relation to matters specified in the protocol; and
 
-- **(b)** is in the form set out in Part 1 of Schedule 1 of the deed of settlement, or as the protocol is amended under section 21(1)(b)
+- **(b)** is in the form set out in Part 1 of Schedule 1 of the deed of settlement, or as the protocol is amended under section 21(1)﻿(b)
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol in Part 1 of Schedule 1 of the deed of settlement, together with the adjacent waters, but excludes the fisheries protocol area as defined in section 11 of the Te Arawa Lakes Settlement Act 2006
 
@@ -170,7 +170,7 @@ In this Act, unless the context otherwise requires,—
 
 **Matawhaura (part of the Lake Rotoiti Scenic Reserve)** has the meaning given to it in section 118
 
-**member of the Affiliate** means every individual referred to in section 11(1)(b)
+**member of the Affiliate** means every individual referred to in section 11(1)﻿(b)
 
 **national park management plan** means a management plan as defined in section 2 of the National Parks Act 1980
 
@@ -206,11 +206,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a person (including any trustees) acting for, or on behalf of,—
 
-  - **(i)** 1 or more of the collective groups referred to in section 11(1)(a); or
+  - **(i)** 1 or more of the collective groups referred to in section 11(1)﻿(a); or
 
-  - **(ii)** 1 or more of the individuals referred to in section 11(1)(b); or
+  - **(ii)** 1 or more of the individuals referred to in section 11(1)﻿(b); or
 
-  - **(iii)** 1 or more of the iwi, hapu, whanau, or groups of individuals that together form a collective group referred to in section 11(1)(a)
+  - **(iii)** 1 or more of the iwi, hapu, whanau, or groups of individuals that together form a collective group referred to in section 11(1)﻿(a)
 
 **reserve site** has the meaning given to it in section 112(1)
 
@@ -262,11 +262,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes ngā taonga tūturu (which has the meaning given to it in section 2(1) of that Act)
 
-**taonga tūturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 21(1)(a) that—
+**taonga tūturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 21(1)﻿(a) that—
 
 - **(a)** sets out how the chief executive of the Ministry for Culture and Heritage will interact with the trustees in relation to the matters specified in that protocol; and
 
-- **(b)** is in the form set out in Part 1 of Schedule 1 of the deed of settlement, or as the protocol is amended under section 21(1)(b)
+- **(b)** is in the form set out in Part 1 of Schedule 1 of the deed of settlement, or as the protocol is amended under section 21(1)﻿(b)
 
 **Te Arawa lakes** has the meaning given to it in section 11 of the Te Arawa Lakes Settlement Act 2006
 

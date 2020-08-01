@@ -48,4 +48,4 @@
 
     - **(ii)** that part is subject to section 112(5) of this Act.
 
-- **(5)** The Registrar-General must comply with an application received in accordance with subsection (3)(a) or (4).
+- **(5)** The Registrar-General must comply with an application received in accordance with subsection (3)﻿(a) or (4).

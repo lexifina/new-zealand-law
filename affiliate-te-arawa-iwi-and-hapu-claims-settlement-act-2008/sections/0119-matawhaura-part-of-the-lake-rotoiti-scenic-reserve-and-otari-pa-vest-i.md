@@ -6,7 +6,7 @@
 
 - **(3)** The fee simple estate in Matawhaura (part of the Lake Rotoiti Scenic Reserve) vests in the Pikiao entity.
 
-- **(4)** Matawhaura (part of the Lake Rotoiti Scenic Reserve) is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(4)** Matawhaura (part of the Lake Rotoiti Scenic Reserve) is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(5)** The fee simple estate in Otari Pa vests in the Pikiao entity.
 
@@ -28,6 +28,6 @@
 
     - **(ii)** the chief executive of LINZ, in the case of Otari Pa; and
 
-  - **(e)** Matawhaura (part of the Lake Rotoiti Scenic Reserve) were a reserve site, and the vesting of that reserve site were referred to in section 112(3)(a)(v).
+  - **(e)** Matawhaura (part of the Lake Rotoiti Scenic Reserve) were a reserve site, and the vesting of that reserve site were referred to in section 112(3)﻿(a)﻿(v).
 
 - **(9)** The Minister in Charge of Treaty of Waitangi Negotiations must, as soon as practicable after Matawhaura (part of the Lake Rotoiti Scenic Reserve) and Otari Pa vest in the Pikiao entity, notify the vesting and the date of vesting in the *Gazette*.

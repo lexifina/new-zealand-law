@@ -24,4 +24,4 @@
 
   - **(d)** the special classification of the esplanade land.
 
-- **(5)** Subsection (4)(a) and (c) does not apply if the Karamuramu Baths land is set aside under subsection (2) on the day specified in subsection (1)(b).
+- **(5)** Subsection (4)﻿(a) and (c) does not apply if the Karamuramu Baths land is set aside under subsection (2) on the day specified in subsection (1)﻿(b).

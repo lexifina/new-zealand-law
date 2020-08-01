@@ -30,7 +30,7 @@
 
 - **(2)** However, **Affiliate historical claims** does not include the claims listed in Part 3 of Schedule 2.
 
-- **(3)** Subsection (1)(a) is not limited by subsection (1)(b).
+- **(3)** Subsection (1)﻿(a) is not limited by subsection (1)﻿(b).
 
 - **(4)** To avoid doubt, **Affiliate historical claims** includes Wai 32 and Wai 94, but only the parts of those claims that—
 

@@ -14,7 +14,7 @@
 
       - **(A)** individuals descended from 1 or more Ngati Ngararanui Ancestors; and
 
-      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)(i); and
+      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)﻿(i); and
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
@@ -22,7 +22,7 @@
 
     - **(i)** Ngati Tamahika and Ngati Tuteaiti; and
 
-    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)(i)
+    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)﻿(i)
 
   **Ngati Kearoa Ngati Tuara**—
 
@@ -32,7 +32,7 @@
 
       - **(A)** individuals descended from 1 or more Ngati Kearoa Ngati Tuara Ancestors; and
 
-      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)(i); and
+      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)﻿(i); and
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
@@ -40,7 +40,7 @@
 
     - **(i)** Ngati Kearoa, Ngati Kokohu, and Ngati Tuara; and
 
-    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)(i)
+    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)﻿(i)
 
   **Ngati Tura–Ngati Te Ngakau**—
 
@@ -50,7 +50,7 @@
 
       - **(A)** individuals descended from 1 or more Ngati Tura–Ngati Te Ngakau Ancestors; and
 
-      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)(i); and
+      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)﻿(i); and
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
@@ -58,7 +58,7 @@
 
     - **(i)** Ngati Tura and Ngati Te Ngakau; and
 
-    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)(i)
+    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)﻿(i)
 
   **Ngati Te Roro o Te Rangi**—
 
@@ -68,7 +68,7 @@
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
-  - **(b)** includes any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)(i)
+  - **(b)** includes any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)﻿(i)
 
   **Ngati Tuteniu**—
 
@@ -78,7 +78,7 @@
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
-  - **(b)** includes any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)(i)
+  - **(b)** includes any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)﻿(i)
 
   **Ngati Uenukukopako**—
 
@@ -88,7 +88,7 @@
 
       - **(A)** individuals descended from 1 or more Ngati Uenukukopako Ancestors; and
 
-      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)(i); and
+      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)﻿(i); and
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
@@ -96,7 +96,7 @@
 
     - **(i)** Ngati Hauora and Ngati Te Kanawa; and
 
-    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)(i)
+    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)﻿(i)
 
   **Tuhourangi Ngati Wahiao**—
 
@@ -106,7 +106,7 @@
 
       - **(A)** individuals descended from 1 or more Tuhourangi Ngati Wahiao Ancestors; and
 
-      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)(i); and
+      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)﻿(i); and
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
@@ -114,7 +114,7 @@
 
     - **(i)** Ngati Apumoana, Ngati Hinemihi, Ngati Hinganoa, Ngati Huarere, Ngati Kahu Upoko, Ngati Puta, Ngati Taoi, Ngati Te Apiti, Ngati Tionga, Ngati Tukiterangi, Ngati Tumatawera, Ngati Tuohonoa, and Ngati Uruhina; and
 
-    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)(i)
+    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)﻿(i)
 
   **Ngati Tahu–Ngati Whaoa**—
 
@@ -124,7 +124,7 @@
 
       - **(A)** individuals descended from 1 or more Ngati Tahu–Ngati Whaoa Ancestors; and
 
-      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)(i); and
+      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)﻿(i); and
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
@@ -132,7 +132,7 @@
 
     - **(i)** Ngati Hinewai, Ngati Karaka, Ngati Maru, Ngati Mataarae, Ngati Ngarangi, Ngati Pareauru, Ngati Rahurahu, Ngati Ruha, and Ngati Te Rama; and
 
-    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)(i)
+    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)﻿(i)
 
   **Ngati Pikiao (excluding Ngati Makino)**—
 
@@ -142,7 +142,7 @@
 
       - **(A)** individuals descended from 1 or more Ngati Pikiao Ancestors; and
 
-      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)(i); and
+      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)﻿(i); and
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
@@ -150,7 +150,7 @@
 
     - **(i)** Ngati Tamateatutahi, Ngati Kawiti, Ngati Te Rangiunuora, Ngati Hinekura, Ngati Te Takinga, Ngati Tutaki-a-Hani, Ngati Tutaki-a-Koti, Ngati Paruaharanui, Ngati Hinerangi, and Ngati Whakahemo; and
 
-    - **(ii)** any whanau, hapu, or group of individuals composed of individuals referred to in paragraph (a)(i)
+    - **(ii)** any whanau, hapu, or group of individuals composed of individuals referred to in paragraph (a)﻿(i)
 
   **Ngati Rongomai**—
 
@@ -160,7 +160,7 @@
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
-  - **(b)** includes any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)(i)
+  - **(b)** includes any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)﻿(i)
 
   **Ngati Tarawhai**—
 
@@ -170,7 +170,7 @@
 
       - **(A)** individuals descended from 1 or more Ngati Tarawhai Ancestors; and
 
-      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)(i); and
+      - **(B)** individuals who are members of the subgroups referred to in paragraph (b)﻿(i); and
 
     - **(ii)** every individual referred to in subparagraph (i); and
 
@@ -178,7 +178,7 @@
 
     - **(i)** Ngati Hinemihi and Ngati Hinehua; and
 
-    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)(i).
+    - **(ii)** any iwi, hapu, whanau, or group of individuals to the extent that that iwi, hapu, whanau, or group of individuals is composed of individuals referred to in paragraph (a)﻿(i).
 
 ### 2: Definitions of Affiliate Ancestors
 

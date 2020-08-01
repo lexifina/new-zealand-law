@@ -1,6 +1,6 @@
 # Section 122: Karamuramu Baths land vests in trustees in fee simple
 
-- **(1)** If the Karamuramu Baths land is set aside under section 121(2) on the day specified in section 121(1)(a), then the chief executive of the Rotorua District Council may, at any time, give written notice to the Director-General—
+- **(1)** If the Karamuramu Baths land is set aside under section 121(2) on the day specified in section 121(1)﻿(a), then the chief executive of the Rotorua District Council may, at any time, give written notice to the Director-General—
 
   - **(a)** that the Karamuramu Baths land is to vest in fee simple in the trustees; and
 
@@ -36,6 +36,6 @@
 
   - **(c)** the vesting of the Karamuramu Baths land in the trustees.
 
-- **(9)** Subsection (8)(a) and (b) does not apply if the Karamuramu Baths land is set aside under section 121(2) on the day specified in section 121(1)(b).
+- **(9)** Subsection (8)﻿(a) and (b) does not apply if the Karamuramu Baths land is set aside under section 121(2) on the day specified in section 121(1)﻿(b).
 
 - **(10)** To avoid doubt, Part 4A of the Conservation Act 1987 does not apply to the vesting of the Karamuramu Baths land under subsection (5).

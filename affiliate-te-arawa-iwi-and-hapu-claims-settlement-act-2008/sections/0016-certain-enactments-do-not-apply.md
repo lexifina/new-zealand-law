@@ -18,7 +18,7 @@
 
   - **(b)** sections 27A to 27C of the State-Owned Enterprises Act 1986:
 
-  - **(c)** sections 211 to 213 of the Education Act 1989:
+  - **(c)** sections 568 to 570 of the Education and Training Act 2020:
 
   - **(d)** Part 3 of the Crown Forest Assets Act 1989:
 
@@ -35,3 +35,7 @@
   - **(b)** to Matawhaura (part of the Lake Rotoiti Scenic Reserve) or Otari Pa until the Pikiao vesting date; or
 
   - **(c)** to Roto-a-Tamaheke Reserve or Whakarewarewa Thermal Springs Reserve until the date specified in the Order in Council made under section 2(1).
+
+## History
+
+- Section 16(2)﻿(c): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

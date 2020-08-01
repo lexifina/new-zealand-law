@@ -34,6 +34,6 @@
 
   - **(c)** Part 4A of the Conservation Act 1987 does not apply to the vesting of the beds of Lakes Rotongata (Mirror Lake) and Rotoatua under section 101(2).
 
-- **(4)** If the reservation, under this Part, of a reserve site is revoked in relation to all or part of the site, then the site’s vesting referred to in subsection (3)(a)(v) is no longer exempt from the rest of section 24 of the Conservation Act 1987 in relation to all or that part of the site, as the case may be.
+- **(4)** If the reservation, under this Part, of a reserve site is revoked in relation to all or part of the site, then the site’s vesting referred to in subsection (3)﻿(a)﻿(v) is no longer exempt from the rest of section 24 of the Conservation Act 1987 in relation to all or that part of the site, as the case may be.
 
-- **(5)** If a lease referred to in section 109(2) (or a renewal of that lease) terminates, or expires without being renewed, in relation to all or part of a school site, then the site’s vesting referred to in subsection (3)(a)(vi) is no longer exempt from the rest of section 24 of the Conservation Act 1987 in relation to all or that part of the site, as the case may be.
+- **(5)** If a lease referred to in section 109(2) (or a renewal of that lease) terminates, or expires without being renewed, in relation to all or part of a school site, then the site’s vesting referred to in subsection (3)﻿(a)﻿(vi) is no longer exempt from the rest of section 24 of the Conservation Act 1987 in relation to all or that part of the site, as the case may be.
