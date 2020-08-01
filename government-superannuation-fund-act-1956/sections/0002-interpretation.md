@@ -40,11 +40,11 @@
 
   - **(c)**
 
-  - **(ca)** a contributor employed by the New Zealand Qualifications Authority established under Part 20 of the Education Act 1989, means the chief executive of that Authority:
+  - **(ca)** a contributor employed by the New Zealand Qualifications Authority continued by section 430 of the Education and Training Act 2020, means the chief executive of that Authority:
 
   - **(cb)**
 
-  - **(cc)** a contributor employed by the Tertiary Education Commission established under Part 13A of the Education Act 1989 means the chief executive of the Commission:
+  - **(cc)** a contributor employed by the Tertiary Education Commission continued by section 401 of the Education and Training Act 2020, means the chief executive of the Commission:
 
   - **(d)**
 
@@ -66,7 +66,7 @@
 
   **department** means any branch of the Government service that is administered separately
 
-  **education service** has the meaning given to it by section 2 of the State Sector Act 1988
+  **education service** has the meaning given to it by section 10(7) of the Education and Training Act 2020
 
   **endowed college or school** means any educational institution which is not established under the Education Act 1914, but is maintained wholly or partly by grants from public moneys or by the proceeds of public endowments granted by the Crown, and is for the time being approved by the Minister of Education for the purposes of this Act
 
@@ -161,8 +161,10 @@
 - Section 2(1) *controlling authority* paragraph (b): replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *controlling authority* paragraph (c): repealed, on 19 December 1989, by section 31(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 2(1) *controlling authority* paragraph (ca): inserted, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *controlling authority* paragraph (ca): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *controlling authority* paragraph (cb): repealed, on 1 July 2017, by section 161(2) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) *controlling authority* paragraph (cc): inserted, on 1 January 2003, by section 59 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(1) *controlling authority* paragraph (cc): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *controlling authority* paragraph (d): repealed, on 9 June 1995, by section 2(3) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 2(1) *controlling authority* paragraph (ea): inserted, on 1 August 1990, by section 2 of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
 - Section 2(1) *controlling authority* paragraph (eb): inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
@@ -172,6 +174,7 @@
 - Section 2(1) *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) *custodian*: replaced, on 2 October 2001, by section 4(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) *education service*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) *education service*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *financial year*: replaced, on 1 July 1992, by section 2(2) of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
 - Section 2(1) *Government service*: amended, on 1 July 2001, by section 5(1) of the Tokelau Amendment Act 1999 (1999 No 49).
 - Section 2(1) *Government service*: amended, on 29 March 1985, by section 2(2) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
