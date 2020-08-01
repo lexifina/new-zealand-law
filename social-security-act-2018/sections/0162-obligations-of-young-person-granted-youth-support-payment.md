@@ -48,8 +48,12 @@
 
   - **(a)** regulation 2(1) of the Student Allowances Regulations 1998; or
 
-  - **(b)** the corresponding provision of replacement regulations made under all or any of sections 303, 306, and 307 of the Education Act 1989.
+  - **(b)** the corresponding provision of replacement regulations made under all or any of sections 645 and 646 and clause 3 of Schedule 9 of the Education and Training Act 2020.
 
 - **(4)** In this section and in sections 164 to 167 and 200, **work-based learning**, in relation to any person, means a course or programme undertaken (or to be undertaken), in the course of or by virtue of his or her employment, that comprises, or includes a component of, practical or on-the-job vocational learning (for example, an industry training programme or apprenticeship).
 
 - **(5)** A failure without good and sufficient reason to comply with obligations under this section is subject to sanctions, as provided in Part 5.
+
+## History
+
+- Section 162(3) *full-time course* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

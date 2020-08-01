@@ -482,7 +482,7 @@
 
 *Special cases: variations on ordinary sanctions rules*
 
-- [Section 243: Exclusion of sanction if failure is subject of prosecution under Education Act 1989](sections/0243-exclusion-of-sanction-if-failure-is-subject-of-prosecution-under-educa.md)
+- [Section 243: Exclusion of sanction if failure is subject of prosecution under Education and Training Act 2020](sections/0243-exclusion-of-sanction-if-failure-is-subject-of-prosecution-under-educa.md)
 - [Section 244: Variation for failure to comply with work-test obligation to accept offer of suitable employment](sections/0244-variation-for-failure-to-comply-with-work-test-obligation-to-accept-of.md)
 - [Section 245: Variation for breach of work-test obligation by 1 spouse or partner](sections/0245-variation-for-breach-of-work-test-obligation-by-1-spouse-or-partner.md)
 - [Section 246: Variation for breach of work-test obligation by both partners or spouses](sections/0246-variation-for-breach-of-work-test-obligation-by-both-partners-or-spous.md)

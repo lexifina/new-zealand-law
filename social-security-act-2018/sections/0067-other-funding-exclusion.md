@@ -6,7 +6,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 - **(b)** P—
 
-  - **(i)** is receiving a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998 (or under other regulations made under section 303 of the Education Act 1989); or
+  - **(i)** is receiving a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998 (or under other regulations made under section 645 of the Education and Training Act 2020); or
 
   - **(ii)** would be eligible to receive one of those grants if P were to apply for the grant; or
 
@@ -21,3 +21,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
   - **(ii)** P’s care (other than care in P’s own home) is funded wholly or partly under that Act; or
 
 - **(e)** P is receiving New Zealand superannuation or a veteran’s pension and the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in Part 2 of Schedule 5.
+
+## History
+
+- Section 67(b)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

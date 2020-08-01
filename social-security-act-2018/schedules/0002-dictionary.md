@@ -352,7 +352,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** the Student Allowances Regulations 1998; or
 
-  - **(ii)** corresponding replacement regulations made under all or any of sections 303, 306, and 307 of the Education Act 1989; or
+  - **(ii)** corresponding replacement regulations made under all or any of sections 645 and 646 and clause 3 of Schedule 9 of the Education and Training Act 2020; or
 
 - **(c)** receiving payments under a Government-assisted scheme that MSD considers analogous to a main benefit under this Act; or
 
@@ -404,7 +404,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** the Student Allowances Regulations 1998; or
 
-  - **(ii)** corresponding replacement regulations made under all or any of sections 303, 306, and 307 of the Education Act 1989; or
+  - **(ii)** corresponding replacement regulations made under all or any of sections 645 and 646 and clause 3 of Schedule 9 of the Education and Training Act 2020; or
 
 - **(b)** who, during an academic year that has just ended or is about to end, was so enrolled, and who intends to so enrol in the next academic year
 
@@ -580,7 +580,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** acting under a delegation for the purposes of this Act (direct or indirect) from that chief executive
 
-**NCEA level 2**, in sections 50, 57, 162, 166, and 167, means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority established under Part 20 of the Education Act 1989
+**NCEA level 2**, in sections 50, 57, 162, 166, and 167, means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority continued by section 430 of the Education and Training Act 2020
 
 **necessary consents and authorisations** is defined in section 257(3) for the purposes of sections 257 and 258
 
@@ -894,7 +894,7 @@ In this Act, unless the context otherwise requires,—
 
 **strike** has the same meaning as in section 81 of the Employment Relations Act 2000
 
-**student allowance** means an allowance established by regulations made under section 303 (apart from, or with, either or both of sections 306 and 307) of the Education Act 1989
+**student allowance** means an allowance established by regulations made under section 645 (apart from, or with, either or both of section 646 and clause 3 of Schedule 9) of the Education and Training Act 2020
 
 **subsidy rate** is defined in section 452(6) for the purposes of section 452
 
@@ -1074,6 +1074,10 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *earner levies*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
+> Schedule 2 *financially independent* paragraph (b)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 2 *full-time student* paragraph (a)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
 > Schedule 2 *incentive payment*: amended, on 6 June 2019, by section 11(2) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 > Schedule 2 *Income Test 1* paragraph (a): amended, on 1 April 2020, by clause 3(1)﻿(a) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
@@ -1094,4 +1098,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *Income Test 4*: amended, on 1 April 2020, by clause 3(7) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 
+> Schedule 2 *NCEA level 2*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
 > Schedule 2 *standard tax*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+> Schedule 2 *student allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
