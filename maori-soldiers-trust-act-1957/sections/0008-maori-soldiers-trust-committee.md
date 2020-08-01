@@ -24,16 +24,17 @@
   Any such appointment shall be made in the same manner as the appointment of the vacating member.
   Every person so appointed shall hold office for the residue of the term for which his predecessor was appointed.
 
-- **(5)** For the purpose of advising the Trust Committee with respect to the expenditure of money from the Scholarship Fund, the Trust Committee may invite to any of its meetings the Director of Education and the chairman of the University Grants Committee or any person nominated by either of them for the purpose.
+- **(5)** For the purpose of advising the Trust Committee with respect to the expenditure of money from the Scholarship Fund, the Trust Committee may invite to any of its meetings the Secretary for Education and the chairman of the University Grants Committee or any person nominated by either of them for the purpose.
 
 - **(6)** The powers of the Trust Committee shall not be affected by any vacancy in the membership thereof.
 
 ## History
 
-- Section 8(2)(c): replaced, on 14 December 1962, by section 10 of the Maori Purposes Act 1962 (1962 No 119).
-- Section 8(2)(c): amended (with effect on 14 December 1962), on 27 November 1970, by section 15(1) of the Maori Purposes Act 1970 (1970 No 120).
+- Section 8(2)﻿(c): replaced, on 14 December 1962, by section 10 of the Maori Purposes Act 1962 (1962 No 119).
+- Section 8(2)﻿(c): amended (with effect on 14 December 1962), on 27 November 1970, by section 15(1) of the Maori Purposes Act 1970 (1970 No 120).
 - Section 8(4): replaced, on 22 October 1959, by section 35 of the Maori Purposes Act 1959 (1959 No 90).
 - Section 8(4A): inserted, on 22 October 1959, by section 35 of the Maori Purposes Act 1959 (1959 No 90).
 - Section 8(4B): inserted, on 22 October 1959, by section 35 of the Maori Purposes Act 1959 (1959 No 90).
 - Section 8(4B): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 8(5): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 8(5): amended, on 1 January 1962, by section 59(1) of the Universities Act 1961 (1961 No 54).

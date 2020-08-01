@@ -13,4 +13,4 @@
 - Section 5A: inserted, on 11 April 2001, by section 3 of the Maori Soldiers Trust Amendment Act 2001 (2001 No 14).
 - Section 5A heading: amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 5A(1): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 5A(2)(b): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 5A(2)﻿(b): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
