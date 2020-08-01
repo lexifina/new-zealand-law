@@ -10,9 +10,9 @@
 
 - **(5)** The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the Financial Markets Authority Act 2011, the Financial Markets Conduct Act 2013, and the Financial Advisers Act 2008.
 
-- **(6)** The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the Gambling Act 2003, the Racing Act 2003, and the Charities Act 2005 for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
+- **(6)** The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the Gambling Act 2003, the Racing Industry Act 2020, and the Charities Act 2005 for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
 
-- **(7)** The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the Gambling Act 2003, the Racing Act 2003, and the Charities Act 2005.
+- **(7)** The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the Gambling Act 2003, the Racing Industry Act 2020, and the Charities Act 2005.
 
 ## History
 
@@ -22,5 +22,7 @@
 - Section 137(4): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 137(5): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 137(5): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 137(6): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 137(6): amended, on 11 August 2017, by section 49(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 137(7): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 137(7): amended, on 11 August 2017, by section 49(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

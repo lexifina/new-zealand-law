@@ -42,7 +42,7 @@
 
   - **(q)** the Proceeds of Crime Act 1991:
 
-  - **(r)** the Racing Act 2003:
+  - **(r)** the Racing Industry Act 2020:
 
   - **(s)** the Real Estate Agents Act 2008:
 
@@ -64,3 +64,4 @@
 - Section 140(2)﻿(h): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 140(2)﻿(ha): inserted, on 24 October 2019, by section 5 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 140(2)﻿(pa): inserted, on 16 June 2020, by section 58 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 140(2)﻿(r): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

@@ -12,7 +12,7 @@
 
   - **(c)** does not apply to a real estate agent until 1 January 2019 or an earlier date set by the Governor-General by Order in Council:
 
-  - **(d)** does not apply to the Racing Industry Transition Agency or a high-value dealer until 1 August 2019 or an earlier date set by the Governor-General by Order in Council:
+  - **(d)** does not apply to TAB NZ or a high-value dealer until 1 August 2019 or an earlier date set by the Governor-General by Order in Council:
 
   - **(e)** in the case of a trust and company service provider that immediately before the commencement of this section was a reporting entity under regulation 17 of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011, applies on and after the date on which this section comes into force:
 
@@ -22,9 +22,9 @@
 
   - **(a)** in the case of a reporting entity that is a financial institution, the financial activities undertaken by that entity fall within the activities described in the definition of financial institution in section 5(1):
 
-  - **(b)** in the case of the Racing Industry Transition Agency, it carries out the following:
+  - **(b)** in the case of TAB NZ, it carries out the following:
 
-    - **(i)** the conduct of betting under section 50 of the Racing Act 2003:
+    - **(i)** the conduct of betting under section 74 of the Racing Industry Act 2020:
 
     - **(ii)** the operation of accounts or provision of vouchers:
 
@@ -59,5 +59,6 @@
 ## History
 
 - Section 6: replaced, on 11 August 2017, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 6(3)﻿(d): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
-- Section 6(4)﻿(b): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 6(3)﻿(d): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 6(4)﻿(b): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 6(4)﻿(b)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

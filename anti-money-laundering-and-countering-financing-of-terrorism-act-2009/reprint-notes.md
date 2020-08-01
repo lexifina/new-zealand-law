@@ -19,12 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Racing Industry Act 2020 (2020 No 28): section 129
+
 Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): section 58
 
 Statutes Amendment Act 2019 (2019 No 56):
 Part 1
-
-Racing Reform Act 2019 (2019 No 32): section 25(2)
 
 Statutes Amendment Act 2018 (2018 No 27):
 Part 2
