@@ -1,4 +1,4 @@
-# Section 20: Amendment as to lessees under section 7, The West Coast Settlement Reserves Act 1892
+# Section 20: Amendment as to lessees under section 7, the West Coast Settlement Reserves Act 1892
 
 *[repealed]*
 

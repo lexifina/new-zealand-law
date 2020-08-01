@@ -1,6 +1,6 @@
 # Schedule 2: Road at Kohukohu
 
-ALL that parcel of land in the Auckland Land District, containing by admeasurement 3 perches, more or less, being Lot C, Township of Kohukohu, situated in Block X, Mangamuka Survey District.
+All that parcel of land in the Auckland Land District, containing by admeasurement 3 perches, more or less, being Lot C, Township of Kohukohu, situated in Block X, Mangamuka Survey District.
 Bounded towards the south-west by a right line, 140 links; towards the west by a right line, 30 links, to a point where the western boundary of the main road intersects Mr Lester's dwelling; thence towards the north-east by a right line to and passing the north-east corner of Mr Lester's store, about 157 links; and towards the east by a right line running due south, about 15 links: as the same is delineated on the plan marked SG 28830A, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon coloured red.
 
 Also all that parcel of land in the Auckland Land District, containing by admeasurement 6 perches, more or less, being Lot B, Township of Kohukohu, situated in Block X, Mangamuka Survey District.

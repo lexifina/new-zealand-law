@@ -10,7 +10,7 @@
 - [Section 4: Reserve for Borough of Whangarei](sections/0004-reserve-for-borough-of-whangarei.md)
 - [Section 5: Amendment as to land wrongly included in road, Kohukohu](sections/0005-amendment-as-to-land-wrongly-included-in-road-kohukohu.md)
 - [Section 6: Public hall and library site, Omaha, may be vested in trustees](sections/0006-public-hall-and-library-site-omaha-may-be-vested-in-trustees.md) *(repealed)*
-- [Section 7: Renewals of leases under The Auckland Hospital Reserves Act 1883](sections/0007-renewals-of-leases-under-the-auckland-hospital-reserves-act-1883.md)
+- [Section 7: Renewals of leases under the Auckland Hospital Reserves Act 1883](sections/0007-renewals-of-leases-under-the-auckland-hospital-reserves-act-1883.md)
 - [Section 8: Lot 89, Suburbs of Auckland, declared a public domain](sections/0008-lot-89-suburbs-of-auckland-declared-a-public-domain.md)
 - [Section 9: Lot 4 Parish of Opaheke, Auckland, granted to trustees Wesleyan Methodist Church, Papakura](sections/0009-lot-4-parish-of-opaheke-auckland-granted-to-trustees-wesleyan-methodis.md) *(repealed)*
 - [Section 10: Power to exchange education and cemetery sections, Te Arai](sections/0010-power-to-exchange-education-and-cemetery-sections-te-arai.md)
@@ -23,7 +23,7 @@
 - [Section 17: Reserve for harbour purposes, New Plymouth](sections/0017-reserve-for-harbour-purposes-new-plymouth.md) *(repealed)*
 - [Section 18: Reserve for stock and agricultural purposes, Hawera](sections/0018-reserve-for-stock-and-agricultural-purposes-hawera.md) *(repealed)*
 - [Section 19: Change of reserve at Hawera](sections/0019-change-of-reserve-at-hawera.md) *(repealed)*
-- [Section 20: Amendment as to lessees under section 7, The West Coast Settlement Reserves Act 1892](sections/0020-amendment-as-to-lessees-under-section-7-the-west-coast-settlement-rese.md) *(repealed)*
+- [Section 20: Amendment as to lessees under section 7, the West Coast Settlement Reserves Act 1892](sections/0020-amendment-as-to-lessees-under-section-7-the-west-coast-settlement-rese.md) *(repealed)*
 - [Section 21: Grant to Native claimants of reserves at Rerewakaitu and Waipuna](sections/0021-grant-to-native-claimants-of-reserves-at-rerewakaitu-and-waipuna.md) *(repealed)*
 - [Section 22: Setting apart certain lands for purchase by Native owners out of proceeds of sale of Oruatamore Block](sections/0022-setting-apart-certain-lands-for-purchase-by-native-owners-out-of-proce.md) *(repealed)*
 - [Section 23: Chief Judge to settle in whose name titles to issue](sections/0023-chief-judge-to-settle-in-whose-name-titles-to-issue.md) *(repealed)*
@@ -33,7 +33,7 @@
 - [Section 27: Grant of certain lands to Nelson Institute](sections/0027-grant-of-certain-lands-to-nelson-institute.md) *(repealed)*
 - [Section 28: Reserve vested in Havelock Town Board](sections/0028-reserve-vested-in-havelock-town-board.md) *(repealed)*
 - [Section 29: Power to exchange bridge reserve for other land, Picton Suburban](sections/0029-power-to-exchange-bridge-reserve-for-other-land-picton-suburban.md) *(repealed)*
-- [Section 30: Lease of lands under The Omaka Recreation Reserve Sale Act 1890](sections/0030-lease-of-lands-under-the-omaka-recreation-reserve-sale-act-1890.md)
+- [Section 30: Lease of lands under the Omaka Recreation Reserve Sale Act 1890](sections/0030-lease-of-lands-under-the-omaka-recreation-reserve-sale-act-1890.md)
 - [Section 31: Reserve for road and harbour purposes vested in Kaikoura Country](sections/0031-reserve-for-road-and-harbour-purposes-vested-in-kaikoura-country.md) *(repealed)*
 - [Section 32: Exchange of Native reserve in Town of Kaikoura](sections/0032-exchange-of-native-reserve-in-town-of-kaikoura.md) *(repealed)*
 - [Section 33: Exchange of land for widening street, Kaiapoi, authorised](sections/0033-exchange-of-land-for-widening-street-kaiapoi-authorised.md) *(repealed)*

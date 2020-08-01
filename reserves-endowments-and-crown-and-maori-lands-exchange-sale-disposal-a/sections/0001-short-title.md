@@ -1,6 +1,6 @@
 # Section 1: Short Title
 
-The Short Title of this Act is The Reserves, Endowments, and Crown and Maori Lands Exchange, Sale, Disposal, and Enabling Act 1898.
+The Short Title of this Act is the Reserves, Endowments, and Crown and Maori Lands Exchange, Sale, Disposal, and Enabling Act 1898.
 
 ## History
 
