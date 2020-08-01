@@ -1,6 +1,6 @@
 # Section 3: Constitution of Education Boards
 
-- **(1)** *This subsection inserted section 15(2)(c) of the principal Act.*
+- **(1)** *This subsection inserted section 15(2)﻿(c) of the principal Act.*
 
 - **(2)** *This subsection inserted section 15(2A) of the principal Act.*
 
