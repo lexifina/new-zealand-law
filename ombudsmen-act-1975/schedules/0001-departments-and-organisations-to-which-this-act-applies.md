@@ -268,8 +268,6 @@ Treasury
 
 ### Part 2: Organisations other than local organisations
 
-A workforce development council established under section 479 of the Education Act 1989
-
 Accident Compensation Corporation
 
 Accreditation Council
@@ -296,7 +294,7 @@ Board of Māori Affairs
 
 Board of Trustees of the National Provident Fund
 
-Boards of Trustees constituted under Part 9 of the Education Act 1989
+Boards constituted under subpart 5 of Part 3 of the Education and Training Act 2020
 
 Broadcasting Commission
 
@@ -325,6 +323,8 @@ Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (o
 Crown Irrigation Investments Limited
 
 Crown Research Institutes
+
+Dispute resolution panels established under subpart 9 of Part 3 of the Education and Training Act 2020
 
 District health boards
 
@@ -378,7 +378,7 @@ Heritage New Zealand Pouhere Taonga
 
 Human Rights Commission
 
-Institutions established under Part 14 of the Education Act 1989
+Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020
 
 Kāinga Ora–Homes and Communities
 
@@ -449,6 +449,8 @@ New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
 New Zealand Horticulture Export Authority
 
 New Zealand Infrastructure Commission/Te Waihanga
+
+New Zealand Institute of Skills and Technology
 
 New Zealand Lotteries Commission
 
@@ -542,9 +544,11 @@ Veterans' Affairs New Zealand
 
 Vice-Chancellors Committee
 
+Workforce development councils established under section 363 of the Education and Training Act 2020
+
 WorkSafe New Zealand
 
-> Schedule 1 Part 2 A workforce development council established under section 479 of the Education Act 1989: inserted, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+> Schedule 1 Part 2 A workforce development council established under section 479 of the Education Act 1989: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 2 Accident Compensation Commission: repealed, on 1 April 1983, pursuant to section 122(8) of the Accident Compensation Act 1982 (1982 No 181).
 
@@ -596,7 +600,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Board of Trustees of the National Provident Fund: inserted, on 1 January 2003, by clause 4(3) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
-> Schedule 1 Part 2 Boards of Trustees constituted under Part 9 of the Education Act 1989: inserted, on 19 January 1994, by clause 2 of the Ombudsmen Act Schedule 1 Order 1993 (SR 1993/421).
+> Schedule 1 Part 2 Boards constituted under subpart 5 of Part 3 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 1 Part 2 Boards of trustees constituted under Part 9 of the Education Act 1989: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 2 Broadcasting Commission: inserted, on 1 July 1989, by section 88 of the Broadcasting Act 1989 (1989 No 25).
 
@@ -671,6 +677,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Crown Research Institutes: inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
 
 > Schedule 1 Part 2 Decimal Currency Board: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
+
+> Schedule 1 Part 2 Dispute resolution panels established under subpart 9 of Part 3 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 2 Dispute Resolution Services Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
@@ -792,7 +800,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 
-> Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: inserted, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+> Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 1 Part 2 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 2 Kāinga Ora–Homes and Communities: inserted, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
@@ -931,6 +941,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by section 64(4) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 
 > Schedule 1 Part 2 New Zealand Infrastructure Commission/Te Waihanga: inserted, on 26 September 2019, by section 27 of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51).
+
+> Schedule 1 Part 2 New Zealand Institute of Skills and Technology: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 2 New Zealand Liquid Fuels Investment Limited: repealed, on 20 July 1990, by section 4(1) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
 
@@ -1167,6 +1179,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Water Resources Council: repealed, on 1 April 1984, by section 2(4) of the Water and Soil Conservation Amendment Act 1983 (1983 No 151).
 
 > Schedule 1 Part 2 Waterfront Industry Restructuring Authority: repealed, on 1 October 1992, by section 51(d) of the Waterfront Industry Restructuring Act 1989 (1989 No 66).
+
+> Schedule 1 Part 2 Workforce development councils established under section 363 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Part 2 Works and Development Services Corporation (NZ) Limited: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 

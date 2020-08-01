@@ -19,13 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): section 17(b)
 
 Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): section 18(2)
 
 Ombudsmen (Protection of Name) Amendment Act 2020
-
-Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
 
 Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61): section 12
 
