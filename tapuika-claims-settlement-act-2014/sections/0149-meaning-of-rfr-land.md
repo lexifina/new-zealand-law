@@ -10,7 +10,7 @@
 
     - **(iii)** a reserve vested in an administering body that derived title from the Crown:
 
-  - **(b)** any land obtained in exchange for a disposal of RFR land under section 162(1)(c) or 163.
+  - **(b)** any land obtained in exchange for a disposal of RFR land under section 162(1)﻿(c) or 163.
 
 - **(2)** However, land ceases to be RFR land if—
 

@@ -4,9 +4,9 @@
 
 - **(2)** Subsection (1) takes effect, on and from the date of its transfer,—
 
-  - **(a)** in relation to Te Matai Forest (South) and Te Matai Forest (North), to the entities named in section 135(1)(a) and (b); and
+  - **(a)** in relation to Te Matai Forest (South) and Te Matai Forest (North), to the entities named in section 135(1)﻿(a) and (b); and
 
-  - **(b)** in relation to Pūwhenua Forest, to the entities named in section 136(2)(a); and
+  - **(b)** in relation to Pūwhenua Forest, to the entities named in section 136(2)﻿(a); and
 
   - **(c)** in relation to Kaharoa Forest, to the trustees.
 

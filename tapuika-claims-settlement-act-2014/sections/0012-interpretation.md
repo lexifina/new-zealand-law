@@ -76,7 +76,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
-**member of Tapuika** means an individual referred to in section 13(1)(a)
+**member of Tapuika** means an individual referred to in section 13(1)﻿(a)
 
 **national park management plan** has the meaning given to management plan in section 2 of the National Parks Act 1980
 
@@ -98,11 +98,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any person (including any trustee) acting for or on behalf of—
 
-  - **(i)** the collective group referred to in section 13(1)(b); or
+  - **(i)** the collective group referred to in section 13(1)﻿(b); or
 
   - **(ii)** 1 or more members of Tapuika; or
 
-  - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 13(1)(b)
+  - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 13(1)﻿(b)
 
 **reserve** has the meaning given in section 2(1) of the Reserves Act 1977
 

@@ -38,4 +38,4 @@
 
 - **(7)** Clauses 30(2), (3), (5), and (7) and 31(2) to (6) of Schedule 7 of the Local Government Act 2002 do not apply to the Authority.
 
-- **(8)** To avoid doubt, members of the Authority who are appointed under subsection (1)(a) to (d) are not, by virtue of that membership, members of a local authority.
+- **(8)** To avoid doubt, members of the Authority who are appointed under subsection (1)﻿(a) to (d) are not, by virtue of that membership, members of a local authority.

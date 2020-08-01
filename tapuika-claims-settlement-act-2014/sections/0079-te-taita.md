@@ -14,7 +14,7 @@
 
   - **(b)** the trustees of the Te Tāhuhu o Tawakeheimoa Trust.
 
-- **(4)** Te Taita is declared a reserve and classified as a scenic reserve subject to section 19(1)(a) of the Reserves Act 1977.
+- **(4)** Te Taita is declared a reserve and classified as a scenic reserve subject to section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(5)** The reserve is named Te Taita Scenic Reserve.
 

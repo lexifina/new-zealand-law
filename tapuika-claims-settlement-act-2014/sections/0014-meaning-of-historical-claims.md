@@ -44,7 +44,7 @@
 
 - **(4)** However, the historical claims do not include—
 
-  - **(a)** a claim that a member of Tapuika, or a whānau, hapū, or group referred to in section 13(1)(b), had or may have that is founded on a right arising by virtue of being descended from an ancestor who is not an ancestor of Tapuika; or
+  - **(a)** a claim that a member of Tapuika, or a whānau, hapū, or group referred to in section 13(1)﻿(b), had or may have that is founded on a right arising by virtue of being descended from an ancestor who is not an ancestor of Tapuika; or
 
   - **(b)** a claim that a representative entity had or may have that is based on a claim referred to in paragraph (a).
 

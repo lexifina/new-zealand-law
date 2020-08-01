@@ -18,7 +18,7 @@ In this Part,—
 
 - **(d)** the Te Pumautanga o Te Arawa Trust
 
-**joint committee** means a joint committee within the meaning of clause 30(1)(b) of Schedule 7 of the Local Government Act 2002
+**joint committee** means a joint committee within the meaning of clause 30(1)﻿(b) of Schedule 7 of the Local Government Act 2002
 
 **Kaituna River** or **river** means the Kaituna River, including its tributaries within the catchment areas shown on deed plan OTS-209-79
 

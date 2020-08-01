@@ -34,7 +34,7 @@
 
 - **(3)** The Authority may seek to obtain funds to enable it to perform its functions.
 
-- **(4)** To avoid doubt, except as provided for in subsection (2)(a), the Authority has discretion to determine in any particular circumstances—
+- **(4)** To avoid doubt, except as provided for in subsection (2)﻿(a), the Authority has discretion to determine in any particular circumstances—
 
   - **(a)** whether to perform any function specified in subsection (2); and
 

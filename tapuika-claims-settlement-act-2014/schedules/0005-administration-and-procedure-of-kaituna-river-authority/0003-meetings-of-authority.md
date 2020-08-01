@@ -18,4 +18,4 @@
 
   - **(c)** 2 members appointed by the local authority appointing organisations.
 
-- **(5)** Clauses 23(3) and 30(9)(b) of Schedule 7 of the Local Government Act 2002 do not apply to the Authority.
+- **(5)** Clauses 23(3) and 30(9)﻿(b) of Schedule 7 of the Local Government Act 2002 do not apply to the Authority.

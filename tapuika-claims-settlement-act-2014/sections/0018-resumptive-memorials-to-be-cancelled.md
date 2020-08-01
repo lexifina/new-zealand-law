@@ -8,7 +8,7 @@
 
 - **(2)** The chief executive of LINZ must issue a certificate as soon as is reasonably practicable after—
 
-  - **(a)** the settlement date, for a property described in section 17(1)(a) to (c); or
+  - **(a)** the settlement date, for a property described in section 17(1)﻿(a) to (c); or
 
   - **(b)** the date of transfer of the property to the trustees, for a Te Puke property; or
 
