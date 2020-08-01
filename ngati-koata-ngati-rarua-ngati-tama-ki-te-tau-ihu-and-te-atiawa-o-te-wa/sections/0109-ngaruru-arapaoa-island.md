@@ -4,7 +4,7 @@
 
 - **(2)** The fee simple estate in Ngaruru (Arapaoa Island) then vests in the trustees of the Te Ātiawa o Te Waka-a-Māui Trust.
 
-- **(3)** The parts of Ngaruru (Arapaoa Island) that are Sections 1 and 3 on SO 428534 are then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** The parts of Ngaruru (Arapaoa Island) that are Sections 1 and 3 on SO 428534 are then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** The reserve is named Te Ātiawa Arapaoa Scenic Reserve.
 

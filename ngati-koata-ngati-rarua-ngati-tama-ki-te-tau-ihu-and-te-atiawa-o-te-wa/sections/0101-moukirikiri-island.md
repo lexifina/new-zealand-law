@@ -4,6 +4,6 @@
 
 - **(2)** The fee simple estate in Moukirikiri Island then vests in the trustees of Te Pātaka a Ngāti Kōata.
 
-- **(3)** Moukirikiri Island is then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** Moukirikiri Island is then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** The reserve is named Moukirikiri Island Scenic Reserve.

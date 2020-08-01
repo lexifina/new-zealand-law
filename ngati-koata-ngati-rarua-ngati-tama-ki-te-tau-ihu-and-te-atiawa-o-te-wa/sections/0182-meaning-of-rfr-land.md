@@ -12,7 +12,7 @@
 
   - **(e)** the specified area RFR land; and
 
-  - **(f)** land obtained in exchange for a disposal of RFR land under section 195(1)(c) or 196.
+  - **(f)** land obtained in exchange for a disposal of RFR land under section 195(1)﻿(c) or 196.
 
 - **(2)** However, land ceases to be RFR land if—
 

@@ -4,7 +4,7 @@
 
 - **(2)** The fee simple estate in Pah Point (Whanganui Inlet) then vests in the trustees of the Ngāti Rārua Settlement Trust.
 
-- **(3)** Pah Point (Whanganui Inlet) is then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** Pah Point (Whanganui Inlet) is then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** The reserve is named Pah Point (Whanganui Inlet) Scenic Reserve.
 

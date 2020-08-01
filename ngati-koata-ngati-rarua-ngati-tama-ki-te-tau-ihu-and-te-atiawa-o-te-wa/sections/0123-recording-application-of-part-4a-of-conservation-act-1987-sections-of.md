@@ -58,4 +58,4 @@
 
   - **(b)** part of the site, then the Registrar-General must ensure that the notifications referred to in paragraph (a) remain only on any computer freehold register, created under section 121 or derived from a computer freehold register created under section 121, for the part of the site that remains a reserve.
 
-- **(8)** The Registrar-General must comply with an application received in accordance with subsection (6)(a) or (7)(a).
+- **(8)** The Registrar-General must comply with an application received in accordance with subsection (6)﻿(a) or (7)﻿(a).

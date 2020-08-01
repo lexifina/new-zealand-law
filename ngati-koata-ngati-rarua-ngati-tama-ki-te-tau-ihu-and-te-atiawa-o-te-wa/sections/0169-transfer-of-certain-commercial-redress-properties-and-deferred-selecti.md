@@ -12,7 +12,7 @@
 
 - **(3)** Immediately before the transfer, the property ceases to be a conservation area under the Conservation Act 1987.
 
-- **(4)** If the land, or any part of the land, in the property referred to in subsection (2)(a) or (b) is, immediately before the transfer, all or part of a Crown protected area, then upon transfer the official geographic name of the Crown protected area is discontinued in respect of the land, or the part of the land, and the Board must amend the Gazetteer accordingly.
+- **(4)** If the land, or any part of the land, in the property referred to in subsection (2)﻿(a) or (b) is, immediately before the transfer, all or part of a Crown protected area, then upon transfer the official geographic name of the Crown protected area is discontinued in respect of the land, or the part of the land, and the Board must amend the Gazetteer accordingly.
 
 - **(5)** Subsection (6) applies to the deferred selection property described as the Waitaria Bay School site in part 4 of the property redress schedule of the deed of settlement for Ngāti Kōata if the property transfers to the trustees of Te Pātaka a Ngāti Kōata in accordance with part 6 of that schedule.
 
@@ -26,7 +26,7 @@
 
 - **(8)** Immediately before the transfer, the reservation of the property as any class of reserve subject to the Reserves Act 1977 is revoked.
 
-- **(9)** If the land, or any part of the land, in the property referred to in subsection (7)(a) is, immediately before the transfer, all or part of a Crown protected area, then upon transfer the official geographic name of the Crown protected area is discontinued in respect of the land, or the part of the land, and the Board must amend the Gazetteer accordingly.
+- **(9)** If the land, or any part of the land, in the property referred to in subsection (7)﻿(a) is, immediately before the transfer, all or part of a Crown protected area, then upon transfer the official geographic name of the Crown protected area is discontinued in respect of the land, or the part of the land, and the Board must amend the Gazetteer accordingly.
 
 - **(10)** Sections 24 and 25 of the Reserves Act 1977 do not apply to the revocation of reserve status under subsection (6) or (8).
 

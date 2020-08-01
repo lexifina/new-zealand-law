@@ -4,7 +4,7 @@
 
   - **(a)** the trustees of the Ngāti Rārua Settlement Trust, the trustees of the Ngāti Tama ki Te Waipounamu Trust, and the trustees of the Te Ātiawa o Te Waka-a-Māui Trust under this paragraph; and
 
-  - **(b)** the trustees of the Ngāti Apa ki te Rā Tō Trust under section 113(1)(a) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014.
+  - **(b)** the trustees of the Ngāti Apa ki te Rā Tō Trust under section 113(1)﻿(a) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014.
 
 - **(2)** On the seventh day after the settlement date, the fee simple estate in Te Tai Tapu vests in the Crown as a gift back to the Crown by the trustees for the people of New Zealand.
 

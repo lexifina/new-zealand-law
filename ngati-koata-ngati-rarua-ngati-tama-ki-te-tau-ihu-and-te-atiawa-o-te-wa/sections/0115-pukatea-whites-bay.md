@@ -6,9 +6,9 @@
 
   - **(a)** a share vests in the trustees of the Ngāti Rārua Settlement Trust under this paragraph; and
 
-  - **(b)** a share vests in the trustees of the Rangitāne o Wairau Settlement Trust under section 96(2)(a) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014; and
+  - **(b)** a share vests in the trustees of the Rangitāne o Wairau Settlement Trust under section 96(2)﻿(a) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014; and
 
-  - **(c)** a share vests in the trustee of the Toa Rangatira Trust under section 76(2)(a) of the Ngati Toa Rangatira Claims Settlement Act 2014.
+  - **(c)** a share vests in the trustee of the Toa Rangatira Trust under section 76(2)﻿(a) of the Ngati Toa Rangatira Claims Settlement Act 2014.
 
 - **(3)** Pukatea / Whites Bay is then declared a reserve and classified as a recreation reserve subject to section 17 of the Reserves Act 1977.
 

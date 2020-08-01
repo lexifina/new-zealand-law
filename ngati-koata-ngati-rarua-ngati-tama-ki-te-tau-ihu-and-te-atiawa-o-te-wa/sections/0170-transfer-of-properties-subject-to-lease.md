@@ -20,9 +20,9 @@
 
 - **(5)** A notification made under subsection (4) that land is subject to Part 4A of the Conservation Act 1987 is to be treated as having been made in compliance with section 24D(1) of that Act.
 
-- **(6)** If the lease referred to in subsection (1)(c) (or a renewal of that lease) terminates, or expires without being renewed, in relation to all or part of the property, the transfer of the property is no longer exempt from the rest of section 24 of the Conservation Act 1987 in relation to all or that part of the property, as the case may be.
+- **(6)** If the lease referred to in subsection (1)﻿(c) (or a renewal of that lease) terminates, or expires without being renewed, in relation to all or part of the property, the transfer of the property is no longer exempt from the rest of section 24 of the Conservation Act 1987 in relation to all or that part of the property, as the case may be.
 
-- **(7)** If the lease referred to in subsection (1)(c) (or a renewal of that lease) terminates, or expires without being renewed, in relation to all or part of the property, then the registered proprietors of the property must apply in writing to the Registrar-General to,—
+- **(7)** If the lease referred to in subsection (1)﻿(c) (or a renewal of that lease) terminates, or expires without being renewed, in relation to all or part of the property, then the registered proprietors of the property must apply in writing to the Registrar-General to,—
 
   - **(a)** if none of the property remains subject to such a lease, remove from the computer freehold register for the property any notifications that—
 

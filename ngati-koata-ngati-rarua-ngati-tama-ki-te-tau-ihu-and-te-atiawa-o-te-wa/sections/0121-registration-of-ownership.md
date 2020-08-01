@@ -1,6 +1,6 @@
 # Section 121: Registration of ownership
 
-- **(1)** This section applies in relation to the fee simple estate in a cultural redress property vested in any trustees under subpart 4.
+- **(1)** This section applies in relation to the fee simple estate in a cultural redress property vested in any trustees under subpart 4.
 
 - **(2)** To the extent that a cultural redress property (other than Puketawai or a jointly vested site) is all of the land contained in a computer freehold register, the Registrar-General must, on written application by an authorised person,—
 

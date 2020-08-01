@@ -1,6 +1,6 @@
 # Section 227: Taxation in respect of transfer of assets and liabilities of charitable trust board
 
-- **(1)** On and from the date on which the assets and liabilities of the charitable trust board vest in the NTTW trustees under section 214(1),—
+- **(1)** On and from the date on which the assets and liabilities of the charitable trust board vest in the NTTW trustees under section 214(1),—
 
   - **(a)** the NTTW trustees are deemed to be the same person as the charitable trust board; and
 
@@ -20,7 +20,7 @@
 
   where—
 
-  - **(a)** is the total of the amounts derived by the charitable trust board that, but for the application of sections CW 41 and CW 42 of the Income Tax Act 2007, would have been taxable income derived by the charitable trust board before the commencement of this Act
+  - **(a)** is the total of the amounts derived by the charitable trust board that, but for the application of sections CW 41 and CW 42 of the Income Tax Act 2007, would have been taxable income derived by the charitable trust board before the commencement of this Act
 
   - **(b)** is the total of the amounts described in variable a that have been distributed before the commencement of this Act.
 

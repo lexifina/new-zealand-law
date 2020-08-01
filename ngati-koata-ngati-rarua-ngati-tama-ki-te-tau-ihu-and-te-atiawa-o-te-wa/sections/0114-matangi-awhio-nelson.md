@@ -14,7 +14,7 @@
 
     - **(iv)** a share vests in the trustees of the Te Ātiawa o Te Waka-a-Māui Trust; and
 
-  - **(b)** under section 95(2)(a) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014,—
+  - **(b)** under section 95(2)﻿(a) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014,—
 
     - **(i)** a share vests in the trustees of the Ngāti Apa ki te Rā Tō Trust; and
 
