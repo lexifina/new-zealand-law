@@ -28,9 +28,8 @@
 | Customs and Excise Act 2018 |  | Clause 20 of Schedule 3 |
 | Customs and Excise Act 2018 |  | Clause 21(1) of Schedule 3 |
 | Customs and Excise Act 2018 |  | Clause 23(1) of Schedule 3—restriction: only if the order increases a rate of duty |
-| Education Act 1989 |  | 2(4) |
-| Education Act 1989 |  | 159(4) |
-| Education Act 1989 |  | 501(1) |
+| Education and Training Act 2020 |  | 10(2) |
+| Education and Training Act 2020 |  | 382(1) |
 | Energy (Fuels, Levies, and References) Act 1989 |  | 33(1) |
 | Energy Resources Levy Act 1976 |  | 5(1) |
 | Fisheries Act 1996 |  | 74(7) |
@@ -62,6 +61,8 @@
 | Veterans' Support Act 2014 |  | 190(2) |
 | Waste Minimisation Act 2008 |  | 41(1)﻿(e) |
 | Wine Act 2003 |  | 89 |
+
+> Schedule 2: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 2: amended, on 1 July 2020, by section 20(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 

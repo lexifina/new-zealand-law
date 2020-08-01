@@ -16,7 +16,7 @@
 
   - **(a)** a government department named in Schedule 1 of the State Sector Act 1988, including any departmental agency that, under section 27A and Schedule 1A of that Act, is part of that department:
 
-  - **(b)** a Crown entity (as defined in section 7(1) of the Crown Entities Act 2004, but excluding a school board of trustees and a tertiary education institution):
+  - **(b)** a Crown entity (as defined in section 7(1) of the Crown Entities Act 2004, but excluding a school board and a tertiary education institution):
 
   - **(c)** the Reserve Bank of New Zealand:
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 36C: inserted, on 30 December 2018, by section 63 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 36C(2) *central government entity* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
