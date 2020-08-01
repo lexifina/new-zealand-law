@@ -1,6 +1,6 @@
 # Section 9: Transitional provision
 
-- **(1)** This section applies to any student who on 1 January 2012—
+- **(1)** This section applies to any student who on 1 January 2012—
 
   - **(a)** is enrolled at an institution or private training establishment; and
 
