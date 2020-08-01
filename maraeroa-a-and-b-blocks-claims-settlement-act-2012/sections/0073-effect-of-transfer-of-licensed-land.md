@@ -1,12 +1,12 @@
 # Section 73: Effect of transfer of licensed land
 
-- **(1)** Section 72 applies whether or not—
+- **(1)** Section 72 applies whether or not—
 
   - **(a)** the transfer of the fee simple estate in the licensed land has been registered; or
 
   - **(b)** the processes described in clause 17.4 of the Crown forestry licence have been completed.
 
-- **(2)** To the extent that the Crown has not completed the processes referred to in subsection (1)(b) before the settlement date, it must continue those processes—
+- **(2)** To the extent that the Crown has not completed the processes referred to in subsection (1)﻿(b) before the settlement date, it must continue those processes—
 
   - **(a)** after the settlement date; and
 

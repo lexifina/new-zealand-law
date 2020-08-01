@@ -8,7 +8,7 @@
 
 - **(2)** However, if a site vested under this Part comprises only part of a reserve or conservation area to which an official geographic name has been assigned,—
 
-  - **(a)** subsection (1)(a) applies only to the part of the site that is vested under this Part; and
+  - **(a)** subsection (1)﻿(a) applies only to the part of the site that is vested under this Part; and
 
   - **(b)** the Board must amend the Gazetteer so that the official geographic name applies only to the part of the reserve or conservation area that is not vested under this Part.
 

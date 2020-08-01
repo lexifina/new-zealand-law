@@ -8,4 +8,4 @@
 
 - **(2)** In exercising the powers under subsection (1), the Crown is not required to comply with any other enactment that would regulate or apply to a transfer of the licensed land.
 
-- **(3)** Subsection (2) is subject to section 70(3)(a) and (b)(i) and (ii).
+- **(3)** Subsection (2) is subject to section 70(3)﻿(a) and (b)﻿(i) and (ii).

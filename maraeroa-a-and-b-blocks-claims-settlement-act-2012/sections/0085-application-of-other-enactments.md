@@ -14,6 +14,6 @@
 
   - **(e)** section 30A of the Soil Conservation and Rivers Control Act 1941:
 
-  - **(f)** sections 18(1)(a) to (d), 19, 20, 26, 137, 138, 140, 141, 142, 342, 344, and 346 of Te Ture Whenua Maori Act 1993:
+  - **(f)** sections 18(1)﻿(a) to (d), 19, 20, 26, 137, 138, 140, 141, 142, 342, 344, and 346 of Te Ture Whenua Maori Act 1993:
 
   - **(g)** section 27 of the Walking Access Act 2008.

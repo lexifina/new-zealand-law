@@ -20,6 +20,6 @@
 
   - **(a)** is registrable under section 17ZA(2) of the Conservation Act 1987 as if it were a deed to which that provision applied; and
 
-  - **(b)** is enforceable in accordance with its terms despite Part 3B of that Act; and
+  - **(b)** is enforceable in accordance with its terms despite Part 3B of that Act; and
 
   - **(c)** is to be treated as having been granted in accordance with Part 3B of that Act.

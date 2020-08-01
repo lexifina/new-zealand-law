@@ -38,4 +38,4 @@
 
   - **(b)** describe the overlay site (*see* Schedule 2):
 
-  - **(c)** describe the cultural redress properties (*see* Schedule 3).
+  - **(c)** describe the cultural redress properties (*see* Schedule 3).

@@ -2,7 +2,7 @@
 
 In this subpart, unless the context otherwise requires,—
 
-**Conservation Board** means a board established under section 6L of the Conservation Act 1987
+**Conservation Board** means a board established under section 6L of the Conservation Act 1987
 
 **New Zealand Conservation Authority** means the authority established under section 6A of the Conservation Act 1987
 
@@ -12,7 +12,7 @@ In this subpart, unless the context otherwise requires,—
 
 - **(a)** means the site that is declared under section 38 to be subject to the overlay classification; but
 
-- **(b)** does not include an area that is declared under section 49(1) to be no longer subject to the overlay classification
+- **(b)** does not include an area that is declared under section 49(1) to be no longer subject to the overlay classification
 
 **protection principles**, for the overlay site, means the principles set out for the site in part 2 of the documents schedule at the settlement date, including the amendments made to the principles under section 40(3)
 

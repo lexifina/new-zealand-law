@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **attachments** means the attachments to the deed of settlement
 
-**authorised person** has the meaning given in section 64(5), 69(5), or 77(4), as the case may be
+**authorised person** has the meaning given in section 64(5), 69(5), or 77(4), as the case may be
 
 **business day** means a day of the week other than—
 
@@ -26,9 +26,9 @@ In this Act, unless the context otherwise requires,—
 
 **conservation document** means a conservation management plan, a conservation management strategy, a freshwater fisheries management plan, or a national park management plan
 
-**conservation management plan** has the meaning given in section 2(1) of the Conservation Act 1987
+**conservation management plan** has the meaning given in section 2(1) of the Conservation Act 1987
 
-**conservation management strategy** has the meaning given in section 2(1) of the Conservation Act 1987
+**conservation management strategy** has the meaning given in section 2(1) of the Conservation Act 1987
 
 **Crown** has the meaning given in section 2(1) of the Public Finance Act 1989
 
@@ -42,17 +42,17 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in relation to the licensed land, means the licence described in the third column of the table in part 4 of the property redress schedule
 
-**Crown forestry rental trust** means the forestry rental trust referred to in section 34 of the Crown Forest Assets Act 1989
+**Crown forestry rental trust** means the forestry rental trust referred to in section 34 of the Crown Forest Assets Act 1989
 
 **Crown forestry rental trust deed** means the trust deed made on 30 April 1990 establishing the Crown forestry rental trust under section 34 of the Crown Forest Assets Act 1989
 
-**cultural redress property** has the meaning given in section 56 and described in Schedule 3
+**cultural redress property** has the meaning given in section 56 and described in Schedule 3
 
 **date of the deed of settlement** means 12 March 2011
 
 **deed of settlement**—
 
-- **(a)** means the deed of settlement referred to in section 3; and
+- **(a)** means the deed of settlement referred to in section 3; and
 
 - **(b)** includes—
 
@@ -72,11 +72,11 @@ In this Act, unless the context otherwise requires,—
 
 **forestry right holder** means the holder of the forestry right and includes the successors and assignees of the forestry right holder
 
-**freshwater fisheries management plan** has the meaning given in section 2(1) of the Conservation Act 1987
+**freshwater fisheries management plan** has the meaning given in section 2(1) of the Conservation Act 1987
 
 **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-**historical claims** has the meaning given in section 12
+**historical claims** has the meaning given in section 12
 
 **licensed land**—
 
@@ -100,19 +100,19 @@ In this Act, unless the context otherwise requires,—
 
 **Maraeroa A and B Blocks Incorporation** means the body corporate established by section 5 of the Maraeroa A and B Blocks Incorporation Act 2012
 
-**member of the settling group** means every individual referred to in section 11(1)
+**member of the settling group** means every individual referred to in section 11(1)
 
-**national park management plan** has the same meaning as management plan in section 2 of the National Parks Act 1980
+**national park management plan** has the same meaning as management plan in section 2 of the National Parks Act 1980
 
-**overlay site** has the meaning given in section 37
+**overlay site** has the meaning given in section 37
 
 **property redress schedule** means the property redress schedule of the deed of settlement
 
-**protected site** has the meaning given in section 74
+**protected site** has the meaning given in section 74
 
-**protection principles** has the meaning given in section 37
+**protection principles** has the meaning given in section 37
 
-**Registrar-General** means the Registrar-General of Land appointed under section 4 of the Land Transfer Act 1952
+**Registrar-General** means the Registrar-General of Land appointed under section 4 of the Land Transfer Act 1952
 
 **relevant consent authority**, in relation to a statutory area, means the consent authority of a region or district that contains, or is adjacent to, the statutory area
 
@@ -124,7 +124,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** any person (including any trust or trustee) acting for, or on behalf of,—
 
-  - **(i)** the collective group referred to in section 11(1); or
+  - **(i)** the collective group referred to in section 11(1); or
 
   - **(ii)** 1 or more members of the settling group; or
 
@@ -148,15 +148,15 @@ In this Act, unless the context otherwise requires,—
 
 **Settlement Trust** means the Maraeroa A and B Trust established by the trust deed of the Settlement Trust
 
-**settling group** has the meaning given in section 11
+**settling group** has the meaning given in section 11
 
 **statement of values** has the meaning given in section 37
 
 **statements of association** has the meaning given in section 22
 
-**statutory acknowledgement** means the acknowledgement made by the Crown in section 23 in respect of each statutory area, on the terms set out in subpart 1 of Part 2
+**statutory acknowledgement** means the acknowledgement made by the Crown in section 23 in respect of each statutory area, on the terms set out in subpart 1 of Part 2
 
-**statutory area** means an area described in Schedule 1, the general location of which is indicated on the SO plan referred to in relation to that area in that schedule (but which does not establish the precise boundaries of the statutory area)
+**statutory area** means an area described in Schedule 1, the general location of which is indicated on the SO plan referred to in relation to that area in that schedule (but which does not establish the precise boundaries of the statutory area)
 
 **trust deed of the Settlement Trust** means the deed of trust dated 29 July 2011 as amended from time to time in accordance with that deed of trust and, for the avoidance of doubt, includes any schedules of that deed of trust as amended from time to time
 

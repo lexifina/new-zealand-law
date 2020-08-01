@@ -2,7 +2,7 @@
 
 - **(1)** The content of a statement of association is not, by virtue of the statutory acknowledgement, binding as fact on—
 
-  - **(a)** the bodies and the court referred to in section 30; or
+  - **(a)** the bodies and the court referred to in section 30; or
 
   - **(b)** parties to proceedings before those bodies or that court; or
 

@@ -20,4 +20,4 @@
 
 - **(5)** The Minister of Conservation must provide to the Maraeroa A and B Blocks Incorporation a registrable right of way easement over the areas shown as RC on SO 442816, A, AA, AB, AC, AD, C, and D on SO 441383, B, BA, and BB on SO 442898, and E and F on SO 311007 in favour of Waimiha Kei Runga, in the form set out in part 4.11 of the documents schedule.
 
-- **(6)** The covenant provided under subsection (3)(a) is to be treated as a conservation covenant for the purposes of section 77 of the Reserves Act 1977.
+- **(6)** The covenant provided under subsection (3)﻿(a) is to be treated as a conservation covenant for the purposes of section 77 of the Reserves Act 1977.

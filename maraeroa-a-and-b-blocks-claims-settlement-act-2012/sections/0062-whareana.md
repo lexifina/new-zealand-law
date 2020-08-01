@@ -14,4 +14,4 @@
 
 - **(5)** Subsections (1) to (3) are subject to subsection (4).
 
-- **(6)** The covenant provided under subsection (4)(a) is to be treated as a conservation covenant for the purposes of section 77 of the Reserves Act 1977.
+- **(6)** The covenant provided under subsection (4)﻿(a) is to be treated as a conservation covenant for the purposes of section 77 of the Reserves Act 1977.
