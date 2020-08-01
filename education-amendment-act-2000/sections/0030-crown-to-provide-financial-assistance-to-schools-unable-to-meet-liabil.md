@@ -4,7 +4,7 @@
 
 - **(2)** The Crown must provide an amount of financial assistance determined by the Minister if the Minister is satisfied that—
 
-  - **(a)** the employment contract relates to a permanent or fixed-term appointment to a teaching position at the school made before 18 June 1998; and
+  - **(a)** the employment contract relates to a permanent or fixed-term appointment to a teaching position at the school made before 18 June 1998; and
 
   - **(b)** the Board's financial disadvantage is solely and directly attributable to the cancellation by or under section 29 of an agreement to which that section applies.
 

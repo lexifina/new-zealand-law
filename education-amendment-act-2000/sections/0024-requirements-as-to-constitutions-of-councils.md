@@ -8,6 +8,4 @@
 
     - **(ii)** in any other case, following an election (conducted in accordance with statutes made by the Council) by the students at the institution:
 
-  .
-
 - **(2)** Section 171 of the principal Act is amended by repealing subsections (8) and (8A).

@@ -16,7 +16,7 @@ The principal Act is amended by inserting, after section 105, the following sect
 
   - **(b)** the Minister has consulted such persons or organisations as the Minister considers appropriate about whether an alternative constitution is in the best interests of the school or schools.
 
-- **(2)** In the case of an integrated school, the Minister must consult with the proprietor of the school when conducting the consultation required under subsection (1)(b).
+- **(2)** In the case of an integrated school, the Minister must consult with the proprietor of the school when conducting the consultation required under subsection (1)﻿(b).
 
 - **(3)** A constitution approved under this section applies instead of a constitution under section 94.
 

@@ -14,4 +14,4 @@
 
 - **(6)** Section 159(1) of the principal Act is amended by repealing the definition of *association of students*.
 
-- **(7)** Section 236A(1)(a)(i) of the principal Act is amended by omitting the words fees as provided in Part 16A for students who become members of associations of students, and substituting the words students association membership fees.
+- **(7)** Section 236A(1)﻿(a)﻿(i) of the principal Act is amended by omitting the words fees as provided in Part 16A for students who become members of associations of students, and substituting the words students association membership fees.

@@ -61,7 +61,7 @@ The meaning may vary as between different schools depending on such matters asâ€
 
   - **(c)** identify any special programmes offered by the school and the criteria on which students will be accepted onto any special programme.
 
-- **(2)** The procedures described in subsection (1)(b) must be consistent with section 11F and any relevant instructions issued by the Secretary under section 11G.
+- **(2)** The procedures described in subsection (1)ï»¿(b) must be consistent with section 11F and any relevant instructions issued by the Secretary under section 11G.
 
 ## 11D: Effect of home zone
 
@@ -143,7 +143,7 @@ The meaning may vary as between different schools depending on such matters asâ€
 
   - **(d)** may be amended or revoked, in which case notice of the amendment or revocation must be given in the *Gazette*, as described in paragraph (c).
 
-- **(3)** The Secretary may issue guidelines describing the basis on which the Secretary's powers in relation to enrolment schemes may be exercised (including, in particular, the power in section 11P(2)(a) relating to the determination of whether an applicant lives within a home zone or outside it).
+- **(3)** The Secretary may issue guidelines describing the basis on which the Secretary's powers in relation to enrolment schemes may be exercised (including, in particular, the power in section 11P(2)ï»¿(a) relating to the determination of whether an applicant lives within a home zone or outside it).
 
 ## 11H: Process for developing and adopting enrolment scheme
 
@@ -297,7 +297,7 @@ The meaning may vary as between different schools depending on such matters asâ€
 
   - **(b)** the consequences of not giving the direction would be so disadvantageous to the applicant that overriding the enrolment scheme in this case is justified.
 
-- **(3)** The Secretary must not give a direction about a person under subsection (1) or subsection (2)(b) unless he or she has taken all reasonable steps to consult the person's parents, the Board of the proposed school, and (if appropriate, having regard to the age and maturity of the person) the person.
+- **(3)** The Secretary must not give a direction about a person under subsection (1) or subsection (2)ï»¿(b) unless he or she has taken all reasonable steps to consult the person's parents, the Board of the proposed school, and (if appropriate, having regard to the age and maturity of the person) the person.
 
 - **(4)** The Secretary may not direct the Board of a Kura Kaupapa Maori, a designated character school, or an integrated school to enrol a person under this section unless the person's parents agree, and accept the special character of that school.
 
@@ -305,7 +305,7 @@ The meaning may vary as between different schools depending on such matters asâ€
 
 ## 11PA: Annual review of enrolment scheme
 
-- **(1)** The Board of a state school that has an enrolment scheme in place on 1 February in any year must, before 1 May of that year,â€”
+- **(1)** The Board of a state school that has an enrolment scheme in place on 1 February in any year must, before 1Â May of that year,â€”
 
   - **(a)** review the operation of the enrolment scheme, having regard to the purpose and principles of enrolment schemes; and
 
@@ -329,7 +329,7 @@ The meaning may vary as between different schools depending on such matters asâ€
 
     - **(ii)** subsection (2) applies as if paragraphs (a) to (c) were replaced with the words the likely number of places available and the significant pre-enrolment dates and procedures that will apply; and
 
-    - **(iii)** subsection (3)(b) does not apply; and
+    - **(iii)** subsection (3)ï»¿(b) does not apply; and
 
   - **(d)** in the case of a Kura Kaupapa Maori, the application of the sections must not result in inconsistency with section 155; and
 
