@@ -2,19 +2,19 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
+  **assisted student** means an international student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
 
-  **the Council** means the Council of Lincoln University constituted in accordance with Part 15 of the Education Act 1989
+  **the Council** means the Council of Lincoln University constituted in accordance with subpart 3 of Part 4 of the Education and Training Act 2020
 
-  **domestic student** means a person who is not a foreign student
+  **domestic student** means a person who is not an international student
 
-  **exempt student** means a foreign student who—
+  **exempt student** means an international student who—
 
   - **(a)** is in New Zealand to study under an exchange programme approved by the New Zealand Government; or
 
   - **(b)** is for the time being exempted under section 34B(2)
 
-  **foreign student** means a person who is not a New Zealand citizen and is—
+  **international student** means a person who is not a New Zealand citizen and is—
 
   - **(a)** a person to whom section 15 or 16 of the Immigration Act 2009 applies; or
 
@@ -45,22 +45,27 @@
 ## History
 
 - Section 2(1) *assisted student*: inserted, on 1 January 1990, by section 52(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *assisted student*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *the Chairman*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *the College*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *the Council*: replaced, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *the Council*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *the Deputy Chairman*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *domestic student*: inserted, on 1 January 1990, by section 52(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *domestic student*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *exempt student*: inserted, on 1 January 1990, by section 52(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *exempt student*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *financial year*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2(1) *foreign student*: replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 2(1) *foreign student*: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *general course of study*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *international student*: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *lecturer*: amended, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *Minister*: inserted, on 1 January 1990, by section 52(2) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *personal course of study*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *the Principal*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *professor*: amended, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *the Professorial Board*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2(1) *the Registrar*: amended, on 1 January 1990, by section 49(2)(b)(ii) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *the Registrar*: amended, on 1 January 1990, by section 49(2)﻿(b)﻿(ii) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *Secretary*: inserted, on 1 January 1990, by section 52(2) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *the University*: inserted, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(2): inserted, on 1 January 1990, by section 52(3) of the Education Amendment Act 1989 (1989 No 156).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 1(1): amended, on 1 January 1990, by section 49(2)(b)(i) of the Education Amendment Act 1989 (1989 No 156).
+- Section 1(1): amended, on 1 January 1990, by section 49(2)﻿(b)﻿(i) of the Education Amendment Act 1989 (1989 No 156).
