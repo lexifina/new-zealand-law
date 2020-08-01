@@ -30,9 +30,9 @@
 
   - **(j)** any gift to the Queen Elizabeth the Second National Trust for the purposes of the Queen Elizabeth the Second National Trust Act 1977:
 
-  - **(jb)** any gift to a board of trustees that is constituted under Part 9 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+  - **(jb)** any gift to a board that is constituted under subpart 5 of Part 3 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 
-  - **(jc)** any gift to a tertiary education institution that is established under Part 14 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+  - **(jc)** any gift to a tertiary education institution that is established under subpart 3 of Part 4 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 
   - **(jd)** any gift to an organisation that is—
 
@@ -83,7 +83,9 @@
 - Section 73(2)﻿(i): repealed, on 1 April 1987, by section 40(1)﻿(c) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
 - Section 73(2)﻿(j): inserted, on 21 December 1977, by section 30(4) of the Queen Elizabeth the Second National Trust Act 1977 (1977 No 102).
 - Section 73(2)﻿(jb): inserted, on 1 July 2008, by section 57(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 73(2)﻿(jb): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 73(2)﻿(jc): inserted, on 1 July 2008, by section 57(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 73(2)﻿(jc): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 73(2)﻿(jd): inserted, on 7 September 2010, by section 195(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 73(2)﻿(k): inserted, on 10 April 1995 (applying with respect to gifts made on or after that date), by section 2(1) of the Estate and Gift Duties Amendment Act 1995 (1995 No 23).
 - Section 73(2)﻿(ka): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
