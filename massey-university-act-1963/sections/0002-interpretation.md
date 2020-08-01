@@ -2,19 +2,19 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
+  **assisted student** means an international student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
 
-  **the Council** means the Council of Massey University constituted in accordance with Part 15 of the Education Act 1989
+  **the Council** means the Council of Massey University constituted in accordance with subpart 3 of Part 4 of the Education and Training Act 2020
 
-  **domestic student** means a person who is not a foreign student
+  **domestic student** means a person who is not an international student
 
-  **exempt student** means a foreign student who—
+  **exempt student** means an international student who—
 
   - **(a)** is in New Zealand to study under an assistance or exchange programme approved by the New Zealand Government; or
 
   - **(b)** is for the time being exempted under section 47B(2)
 
-  **foreign student** means a person who is not a New Zealand citizen and is—
+  **international student** means a person who is not a New Zealand citizen and is—
 
   - **(a)** a person to whom section 15 or 16 of the Immigration Act 2009 applies; or
 
@@ -46,14 +46,19 @@
 
 - Section 2(1) *academic staff*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *assisted student*: inserted, on 1 January 1990, by section 35(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *assisted student*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *the Chancellor*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *the Council*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *the Council*: amended, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *the Council*: amended, on 2 September 1966, by section 2(3) of the Massey University Amendment Act 1966 (1966 No 10).
 - Section 2(1) *domestic student*: inserted, on 1 January 1990, by section 35(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *domestic student*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *exempt student*: inserted, on 1 January 1990, by section 35(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *exempt student*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *financial year*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2(1) *foreign student*: replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 2(1) *foreign student*: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *general course of study*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *international student*: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *lecturer*: amended, on 2 September 1966, by section 2(3) of the Massey University Amendment Act 1966 (1966 No 10).
 - Section 2(1) *Minister*: inserted, on 1 January 1990, by section 35(2) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *personal course of study*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
@@ -65,4 +70,4 @@
 - Section 2(1) *the University*: amended, on 2 September 1966, by section 2(3) of the Massey University Amendment Act 1966 (1966 No 10).
 - Section 2(1) *the Vice-Chancellor*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(2): inserted, on 1 January 1990, by section 35(3) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(2)(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 2(2)﻿(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
