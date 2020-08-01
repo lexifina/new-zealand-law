@@ -106,7 +106,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** excludes any residential dwelling that is owned by, or is under the control of, Kāinga Ora–Homes and Communities or a local authority
 
-**integrated school** has the same meaning as in section 145(1) of the Education Act 1989
+**integrated school** has the same meaning as State integrated school in section 10(1) of the Education and Training Act 2020
 
 **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
@@ -124,14 +124,18 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** teachers' salaries:
 
-- **(d)** a licensed early childhood education and care centre within the meaning of section 309 of the Education Act 1989:
+- **(d)** a licensed early childhood education and care centre within the meaning of section 10(1) of the Education and Training Act 2020:
 
-- **(e)** a playgroup within the meaning of section 309 of the Education Act 1989 for which a certificate issued under regulations under that Act is held and in respect of which the Crown pays, or authorises the payment of, grants
+- **(e)** a playgroup within the meaning of section 10(1) of the Education and Training Act 2020 for which a certificate issued under regulations under that Act is held and in respect of which the Crown pays, or authorises the payment of, grants
 
-**State school** has the same meaning as in section 145(1) of the Education Act 1989
+**State school** has the same meaning as in section 10(1) of the Education and Training Act 2020
 
 **structure** includes a temporary structure, a movable structure, a structure for the storage of machinery or chattels, and a structure for the containment of animals.
 
 ## History
 
 - Section 4 *Government premises* paragraph (d): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 4 *integrated school*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 4 *school* paragraph (d): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 4 *school* paragraph (e): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 4 *State school*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
