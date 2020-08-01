@@ -2,7 +2,7 @@
 
 In this Act, unless the context requires another meaning,—
 
-**cultural redress property** means each of the following sites, and each site means the land described by that name in Schedule 3:
+**cultural redress property** means each of the following sites, and each site means the land described by that name in Schedule 3:
 
 - **(a)** the Mount Tamahunga summit site:
 

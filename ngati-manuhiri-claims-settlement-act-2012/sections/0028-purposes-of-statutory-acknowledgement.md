@@ -2,7 +2,7 @@
 
 The only purposes of the statutory acknowledgement are—
 
-- **(a)** to require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgement, as provided for in sections 29 to 31; and
+- **(a)** to require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgement, as provided for in sections 29 to 31; and
 
 - **(b)** to require relevant consent authorities to forward summaries of resource consent applications, or copies of notices of resource consent applications, to the trustees, as provided for in section 33; and
 

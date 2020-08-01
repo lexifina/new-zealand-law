@@ -20,4 +20,4 @@
 
   - **(b)** part of the site, then the Registrar-General must ensure that the notifications referred to in paragraph (a) remain only on any computer freehold register for the part of the site that remains a reserve.
 
-- **(5)** The Registrar-General must comply with an application received in accordance with subsection (4)(a).
+- **(5)** The Registrar-General must comply with an application received in accordance with subsection (4)﻿(a).

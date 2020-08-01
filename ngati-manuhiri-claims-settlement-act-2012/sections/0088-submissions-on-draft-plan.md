@@ -6,6 +6,6 @@
 
 - **(3)** The Director-General must make the draft plan available for public inspection between 9 am and 5 pm on any working day—
 
-  - **(a)** on and from the date the notice was given under section 87(1)(a) until the last date for written submissions specified in the notice; and
+  - **(a)** on and from the date the notice was given under section 87(1)﻿(a) until the last date for written submissions specified in the notice; and
 
   - **(b)** in places and quantities that are likely to encourage public participation in the development of the plan.

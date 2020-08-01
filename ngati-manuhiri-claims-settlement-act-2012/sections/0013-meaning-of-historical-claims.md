@@ -50,6 +50,6 @@
 
 - **(4)** However, the historical claims do not include—
 
-  - **(a)** a claim that a member of Ngāti Manuhiri, or a whānau, hapū, or group referred to in section 12(1)(c), had or may have that is, or is founded on, a right arising by virtue of being descended from a person other than an ancestor of Ngāti Manuhiri (as defined in section 12(2)); or
+  - **(a)** a claim that a member of Ngāti Manuhiri, or a whānau, hapū, or group referred to in section 12(1)﻿(c), had or may have that is, or is founded on, a right arising by virtue of being descended from a person other than an ancestor of Ngāti Manuhiri (as defined in section 12(2)); or
 
   - **(b)** a claim that a representative entity had or may have that is, or is founded on, a claim described in paragraph (a).

@@ -10,7 +10,7 @@
 
     - **(iii)** is RFR land; and
 
-  - **(b)** that is contained in a computer register that has a memorial recorded under any enactment listed in section 16(2).
+  - **(b)** that is contained in a computer register that has a memorial recorded under any enactment listed in section 16(2).
 
 - **(2)** The chief executive of LINZ must issue a certificate under subsection (1) as soon as is reasonably practicable after the settlement date.
 

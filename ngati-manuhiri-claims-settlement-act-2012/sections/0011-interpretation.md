@@ -24,7 +24,7 @@ In this Act, unless the context requires another meaning,—
 
 - **(a)** the Conservation Act 1987; and
 
-- **(b)** the enactments listed in Schedule 1 of that Act
+- **(b)** the enactments listed in Schedule 1 of that Act
 
 **conservation management plan** has the meaning given by section 2(1) of the Conservation Act 1987
 
@@ -32,9 +32,9 @@ In this Act, unless the context requires another meaning,—
 
 **conservation protocol**—
 
-- **(a)** means the protocol issued by the Minister of Conservation under section 20(1)(a); and
+- **(a)** means the protocol issued by the Minister of Conservation under section 20(1)﻿(a); and
 
-- **(b)** includes any amendments made to the protocol under section 20(1)(b)
+- **(b)** includes any amendments made to the protocol under section 20(1)﻿(b)
 
 **conservation protocol area** means the area shown on the map attached to the conservation protocol
 
@@ -78,9 +78,9 @@ In this Act, unless the context requires another meaning,—
 
 **Crown minerals protocol**—
 
-- **(a)** means the protocol issued by the Minister of Energy and Resources under section 20(1)(a); and
+- **(a)** means the protocol issued by the Minister of Energy and Resources under section 20(1)﻿(a); and
 
-- **(b)** includes any amendments made to the protocol under section 20(1)(b)
+- **(b)** includes any amendments made to the protocol under section 20(1)﻿(b)
 
 **Crown minerals protocol area** means the area shown on the map attached to the Crown minerals protocol, together with the adjacent waters
 
@@ -132,7 +132,7 @@ In this Act, unless the context requires another meaning,—
 
 **local authority** has the meaning given by section 5(1) of the Local Government Act 2002
 
-**member of Ngāti Manuhiri** means an individual referred to in section 12(1)(a)
+**member of Ngāti Manuhiri** means an individual referred to in section 12(1)﻿(a)
 
 **national park management plan** has the same meaning as management plan in section 2 of the National Parks Act 1980
 
@@ -144,9 +144,9 @@ In this Act, unless the context requires another meaning,—
 
 **protocol**—
 
-- **(a)** means a protocol issued under section 20(1)(a); and
+- **(a)** means a protocol issued under section 20(1)﻿(a); and
 
-- **(b)** includes any amendments made to the protocol under section 20(1)(b)
+- **(b)** includes any amendments made to the protocol under section 20(1)﻿(b)
 
 **public work** has the meaning given by section 2 of the Public Works Act 1981
 
@@ -162,11 +162,11 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** a person (including a trustee) acting for, or on behalf of,—
 
-  - **(i)** the collective group referred to in section 12(1)(a); or
+  - **(i)** the collective group referred to in section 12(1)﻿(a); or
 
   - **(ii)** 1 or more members of Ngāti Manuhiri; or
 
-  - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 12(1)(c)
+  - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 12(1)﻿(c)
 
 **resource consent** has the meaning given by section 2(1) of the Resource Management Act 1991
 
@@ -202,9 +202,9 @@ In this Act, unless the context requires another meaning,—
 
 **taonga tūturu protocol**—
 
-- **(a)** means the protocol issued by the Minister for Arts, Culture and Heritage under section 20(1)(a); and
+- **(a)** means the protocol issued by the Minister for Arts, Culture and Heritage under section 20(1)﻿(a); and
 
-- **(b)** includes any amendments made to the protocol under section 20(1)(b)
+- **(b)** includes any amendments made to the protocol under section 20(1)﻿(b)
 
 **Te Hauturu-o-Toi / Little Barrier Island gift area** means the area shown as A on deed plan OTS–125–02, comprising 2 815.7630 hectares, more or less, being Section 2 SO 440008 (balance of the land in *Gazette* notice 631196.1)
 

@@ -18,4 +18,4 @@
 
   - **(b)** may amend the Hauturu plan as proposed and approve the amended plan.
 
-- **(6)** Any approval under subsection (5)(b) must be given no later than 2 months after receiving the proposed amendment.
+- **(6)** Any approval under subsection (5)﻿(b) must be given no later than 2 months after receiving the proposed amendment.

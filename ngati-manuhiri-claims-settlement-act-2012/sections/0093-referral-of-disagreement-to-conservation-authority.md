@@ -1,6 +1,6 @@
 # Section 93: Referral of disagreement to Conservation Authority
 
-- **(1)** If a disagreement is referred to the Conservation Authority under section 92(2)(b), the Conservation Authority must—
+- **(1)** If a disagreement is referred to the Conservation Authority under section 92(2)﻿(b), the Conservation Authority must—
 
   - **(a)** make a recommendation on any matter of disagreement; and
 

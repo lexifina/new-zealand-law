@@ -12,4 +12,4 @@ In this subpart,—
 
 **statutory acknowledgement** means the acknowledgement made by the Crown in section 27 in respect of each statutory area, on the terms set out in this subpart
 
-**statutory area** means an area described in Schedule 1, with the general location (but not the precise boundaries) indicated on the deed plan referred to in relation to the area.
+**statutory area** means an area described in Schedule 1, with the general location (but not the precise boundaries) indicated on the deed plan referred to in relation to the area.

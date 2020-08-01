@@ -10,7 +10,7 @@
 
     - **(iii)** is a reserve vested in an administering body that derived title to the reserve from the Crown; and
 
-  - **(b)** includes land obtained in exchange for a disposal of RFR land under section 126(1)(c) or 127; but
+  - **(b)** includes land obtained in exchange for a disposal of RFR land under section 126(1)﻿(c) or 127; but
 
   - **(c)** does not include a commercial redress property.
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 112(1)(a)(ii): amended, on 26 March 2015, by section 4 of the Ngāti Manuhiri Claims Settlement Amendment Act 2015 (2015 No 28).
+- Section 112(1)﻿(a)﻿(ii): amended, on 26 March 2015, by section 4 of the Ngāti Manuhiri Claims Settlement Amendment Act 2015 (2015 No 28).

@@ -16,6 +16,6 @@
 
   - **(d)** the Crown retains all liability for the Te Hauturu-o-Toi / Little Barrier Island gift area as if the vestings had not occurred; and
 
-  - **(e)** the vestings are not affected by Part 4A of the Conservation Act 1987, section 11 and Part 10 of the Resource Management Act 1991, or any other enactment.
+  - **(e)** the vestings are not affected by Part 4A of the Conservation Act 1987, section 11 and Part 10 of the Resource Management Act 1991, or any other enactment.
 
 - **(5)** The whenua rāhui applies to the Te Hauturu-o-Toi / Little Barrier Island gift area only after the area vests back in the Crown.

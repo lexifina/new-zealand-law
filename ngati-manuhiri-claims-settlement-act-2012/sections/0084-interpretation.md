@@ -6,4 +6,4 @@ In this subpart,—
 
 **Hauturu plan** has the meaning given by section 85(1)
 
-**summary of submissions** means a summary prepared under section 89(5)(a) of the submissions received, and any public opinion obtained, on a draft Hauturu plan.
+**summary of submissions** means a summary prepared under section 89(5)﻿(a) of the submissions received, and any public opinion obtained, on a draft Hauturu plan.
