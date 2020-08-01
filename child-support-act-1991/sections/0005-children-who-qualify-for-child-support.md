@@ -12,7 +12,7 @@
 
 - **(2)** In subsection (1)﻿(a), **school** means—
 
-  - **(a)** a registered school (as defined in section 2(1) of the Education Act 1989); or
+  - **(a)** a registered school (as defined in section 10(1) of the Education and Training Act 2020); or
 
   - **(b)** an overseas school.
 
@@ -25,5 +25,6 @@
 - Section 5(1)﻿(a): replaced, on 1 April 2015, by section 9(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 5(1)﻿(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 5(2): inserted, on 1 April 2015, by section 9(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 5(2)﻿(a): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 5(3): inserted, on 1 April 2015, by section 9(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 5(4): inserted, on 1 April 2015, by section 9(2) of the Child Support Amendment Act 2013 (2013 No 12).
