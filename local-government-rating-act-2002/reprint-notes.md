@@ -19,12 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
 Part 6
-
-Education Amendment Act 2018 (2018 No 40): section 24
 
 Land Transfer Act 2017 (2017 No 30): section 250
 
@@ -47,8 +47,6 @@ Limitation Act 2010 (2010 No 110): section 58
 Local Government Act 2002 Amendment Act 2010: section 50
 
 Local Government (Rating) Amendment Act 2006
-
-Education Amendment Act 2006 (2006 No 19): section 60(1)
 
 Railways Act 2005 (2005 No 37): section 103(3)
 

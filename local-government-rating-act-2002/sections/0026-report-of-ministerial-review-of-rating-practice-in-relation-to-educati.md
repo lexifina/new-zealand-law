@@ -12,7 +12,7 @@ A report complies with this section if—
 
 - **(c)** in preparing the report, the Minister has consulted—
 
-  - **(i)** the Minister responsible for the administration of Part 8 of the Education Act 1989; and
+  - **(i)** the Minister responsible for the administration of Part 6 of the Education and Training Act 2020; and
 
   - **(ii)** New Zealand Local Government Association Incorporated; and
 
@@ -23,4 +23,4 @@ A report complies with this section if—
 ## History
 
 - Section 26(b): amended, on 22 October 2003, by section 4(1) of the Local Government (Rating) Amendment Act 2003 (2003 No 83).
-- Section 26(c)﻿(i): amended, on 22 October 2003, by section 4(2) of the Local Government (Rating) Amendment Act 2003 (2003 No 83).
+- Section 26(c)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

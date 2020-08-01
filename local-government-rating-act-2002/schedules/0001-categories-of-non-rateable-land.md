@@ -78,29 +78,23 @@ Land owned or used by, and for the purposes of,—
 
 ## *6*
 
-Land owned or used by, and for the purposes of,—
+Land owned or used by, and for the purposes of, any of the following as defined in section 10(1) of the Education and Training Act 2020:
 
-- **(a)** a special school established under section 98(1) of the Education Act 1964:
+- **(a)** a State school:
 
-- **(b)** an educational establishment defined as—
+- **(b)** a State integrated school:
 
-  - **(i)** a state school under section 2(1) of the Education Act 1989:
+- **(c)** a specialist school:
 
-  - **(ii)** an integrated school under section 2(1) of the Private Schools Conditional Integration Act 1975:
+- **(d)** a special institution:
 
-  - **(iii)** a special institution under section 92(1) of the Education Act 1989:
+- **(e)** an early childhood education and care centre, except an early childhood education and care centre that operates for profit:
 
-  - **(iv)** an early childhood education and care centre under section 309 of the Education Act 1989, excluding any early childhood centres that operate for profit:
+- **(f)** a private school, except a registered school that operates for profit:
 
-  - **(v)** a school under section 35A of the Education Act 1989, excluding any registered schools that operate for profit:
+- **(g)** an institution.
 
-  - **(vi)**
-
-- **(c)** an institution under section 159(1) of the Education Act 1989.
-
-> Schedule 1 Part 1 clause 6(b)﻿(iv): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-
-> Schedule 1 Part 1 clause 6(b)﻿(vi): repealed, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
+> Schedule 1 Part 1 clause 6: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 ## *7*
 
