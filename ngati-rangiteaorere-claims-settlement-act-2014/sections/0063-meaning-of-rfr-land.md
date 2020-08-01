@@ -8,7 +8,7 @@
 
     - **(ii)** held in fee simple by the Crown or the New Zealand Transport Agency; and
 
-  - **(b)** any land obtained in exchange for a disposal of RFR land under section 76(1)(c) or 77.
+  - **(b)** any land obtained in exchange for a disposal of RFR land under section 76(1)﻿(c) or 77.
 
 - **(2)** However, land ceases to be RFR land if—
 
