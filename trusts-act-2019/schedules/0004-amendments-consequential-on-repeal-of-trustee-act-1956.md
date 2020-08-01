@@ -169,8 +169,6 @@ In section 13(3), replace powers to carry on business set out in section 32 of t
 
 ### Education Act 1989 (1989 No 80)
 
-In section 201D(1), replace the provisions of the Trustee Act 1956 as to the investment of trust funds with the Trusts Act 2019.
-
 ### Energy Companies Act 1992 (1992 No 56)
 
 Replace section 14 with:
@@ -758,6 +756,8 @@ Replace section 17 with:
 - **(2)** The Board may invest money that is income of the Fund (within the meaning of section 16).
 
 - **(3)** Any investment under this section must be made in accordance with the Trusts Act 2019.
+
+> Schedule 4 Part 1 Education Act 1989: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 ### Part 2: Amendments to legislative instruments
 
