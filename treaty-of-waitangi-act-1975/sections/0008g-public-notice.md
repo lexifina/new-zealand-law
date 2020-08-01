@@ -18,7 +18,7 @@
 
     - **(i)** the land or interest in land has been or was transferred to a State enterprise under section 23 of the State-Owned Enterprises Act 1986 or vested in a State enterprise by a notice in the *Gazette* under section 24 of that Act or by an Order in Council made under section 28 of that Act; or
 
-    - **(ii)** the land or interest in land has been or was transferred to an institution within the meaning of section 159 of the Education Act 1989 under section 207 of that Act or vested in such an institution by an Order in Council made under section 215 of that Act—
+    - **(ii)** the land or interest in land has been or was transferred to an institution within the meaning of section 10(1) of the Education and Training Act 2020 under section 564 of that Act or vested in such an institution by an Order in Council made under section 572 of that Act—
 
     as the case may be; and
 
@@ -26,7 +26,7 @@
 
   - **(e)** describe briefly any claims already submitted under section 6 in respect of the land or interest in land; and
 
-  - **(f)** where no claim has been submitted under section 6 in respect of the land or interest in land, state that if no claim in relation to the land or interest in land is submitted to the Tribunal under section 6 before the date specified in the notice, the Tribunal may recommend that the land or interest in land be no longer liable to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989; and
+  - **(f)** where no claim has been submitted under section 6 in respect of the land or interest in land, state that if no claim in relation to the land or interest in land is submitted to the Tribunal under section 6 before the date specified in the notice, the Tribunal may recommend that the land or interest in land be no longer liable to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 569 of the Education and Training Act 2020; and
 
   - **(g)** contain such other information as the Tribunal directs.
 
@@ -34,4 +34,6 @@
 
 - Section 8G: inserted (with effect on 9 December 1987), on 30 June 1988, by section 4 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 - Section 8G(3)﻿(c): replaced, on 10 April 1992, by section 12(3) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 8G(3)﻿(c)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 8G(3)﻿(f): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 8G(3)﻿(f): amended, on 23 July 1990, pursuant to section 50(1) of the Education Amendment Act 1990 (1990 No 60).

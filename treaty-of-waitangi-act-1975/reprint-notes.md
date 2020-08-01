@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Ngāti Rangi Claims Settlement Act 2019 (2019 No 40): section 16
 
 Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55): section 16
