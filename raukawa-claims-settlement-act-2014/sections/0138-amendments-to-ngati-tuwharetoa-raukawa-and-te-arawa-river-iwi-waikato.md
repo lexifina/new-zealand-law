@@ -6,17 +6,13 @@
 
   **Te Arawa Lakes** has the meaning given to it by the Te Arawa Lakes Settlement Act 2006
 
-  .
-
-- **(3)** In section 7(2), definition of **Waikato River**, after paragraph (a)(ii) insert:
+- **(3)** In section 7(2), definition of **Waikato River**, after paragraph (a)﻿(ii) insert:
 
   - **(iii)** includes all tributaries, streams, and watercourses flowing into the rivers described in subparagraphs (i) and (ii), to the extent to which they are within the areas marked A and B on SO plan 409144:
 
   - **(iv)** includes lakes and wetlands within the areas marked A and B on SO plan 409144:
 
   - **(v)** includes the beds and banks of the water bodies described in subparagraphs (i) to (iv):
-
-  .
 
 - **(4)** In section 7(2), definition of **Waikato River**, replace paragraphs (b) and (c) with:
 
@@ -36,12 +32,10 @@
 
       - **(A)** the Waipā River is within the area marked C on SO plan 409144:
 
-      - **(B)** activities in the catchment of the Waipā River are included in a joint management agreement through the application of section 44(2)(a)(ii):
+      - **(B)** activities in the catchment of the Waipā River are included in a joint management agreement through the application of section 44(2)﻿(a)﻿(ii):
 
     - **(ii)** includes all tributaries, streams, and watercourses flowing into the part of the Waipā River described in subparagraph (i) to the extent to which they are within the area marked C on SO plan 409144:
 
     - **(iii)** includes lakes and wetlands associated with the part of the Waipā River described in subparagraph (i) to the extent to which they are within the area marked C on SO plan 409144:
 
     - **(iv)** includes the beds and banks of the water bodies described in subparagraphs (i) to (iii)
-
-  .

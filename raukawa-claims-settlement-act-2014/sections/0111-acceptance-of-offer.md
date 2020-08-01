@@ -10,4 +10,4 @@
 
 - **(2)** The trustees must accept all the RFR land offered, unless the offer permits them to accept less.
 
-- **(3)** In subsection (1)(c), **Maniapoto Maori Trust Board** means the board constituted under section 4 of the Maniapoto Trust Board Act 1988 and includes any entity that is named as the successor to the board by any enactment.
+- **(3)** In subsection (1)﻿(c), **Maniapoto Maori Trust Board** means the board constituted under section 4 of the Maniapoto Trust Board Act 1988 and includes any entity that is named as the successor to the board by any enactment.

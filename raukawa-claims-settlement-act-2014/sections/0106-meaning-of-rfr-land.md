@@ -8,7 +8,7 @@
 
     - **(ii)** held in fee simple by the Crown or Housing New Zealand Corporation or the Waikato District Health Board; and
 
-  - **(b)** any land obtained in exchange for a disposal of RFR land under section 119(1)(c) or 120.
+  - **(b)** any land obtained in exchange for a disposal of RFR land under section 119(1)﻿(c) or 120.
 
 - **(2)** Land ceases to be RFR land if—
 

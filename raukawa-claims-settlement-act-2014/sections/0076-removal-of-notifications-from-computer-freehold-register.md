@@ -6,13 +6,13 @@
 
   - **(b)** the property is subject to sections 75 and 79.
 
-- **(2)** If the reservation of Pureora is revoked for part of the property, and the operating easement has already been surrendered from that part, the Registrar-General must ensure that the notifications referred to in subsection (1)(a) and (b) remain only on the computer freehold register for the part of the property that remains a reserve.
+- **(2)** If the reservation of Pureora is revoked for part of the property, and the operating easement has already been surrendered from that part, the Registrar-General must ensure that the notifications referred to in subsection (1)﻿(a) and (b) remain only on the computer freehold register for the part of the property that remains a reserve.
 
 - **(3)** If the reservation of Pureora is revoked for all of the property, and the operating easement has not already been surrendered, the Director-General must apply in writing to the Registrar-General to remove from the computer freehold register for the property the notification that the property is subject to section 79.
 
 - **(4)** If the reservation of Pureora is revoked for a part of the property, and the operating easement has not already been surrendered from that part, the Registrar-General must—
 
-  - **(a)** ensure that the notifications referred to in subsection (1)(a) and (b) remain on the computer freehold register only for the part of the property that remains a reserve; and
+  - **(a)** ensure that the notifications referred to in subsection (1)﻿(a) and (b) remain on the computer freehold register only for the part of the property that remains a reserve; and
 
   - **(b)** ensure that the notifications that section 24 of the Conservation Act 1987 does not apply to the property and that the property is subject to section 75 (but not the notification that the property is subject to section 79) remain on the computer freehold register for the part of the property subject to the operating easement.
 
@@ -22,7 +22,7 @@
 
   - **(b)** the property is subject to section 75.
 
-- **(6)** If the operating easement is surrendered in part, and the reservation of Pureora has already been revoked, the Registrar-General must ensure that the notifications referred to in subsection (5)(a) and (b) remain only on the computer freehold register for the part of the property that remains subject to the operating easement.
+- **(6)** If the operating easement is surrendered in part, and the reservation of Pureora has already been revoked, the Registrar-General must ensure that the notifications referred to in subsection (5)﻿(a) and (b) remain only on the computer freehold register for the part of the property that remains subject to the operating easement.
 
 - **(7)** The Registrar-General must comply with an application received in accordance with subsection (1), (3), or (5).
 
