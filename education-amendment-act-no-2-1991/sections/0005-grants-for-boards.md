@@ -4,6 +4,6 @@
 
 - **(2)**
 
-> Subsection (2) was repealed by section 3(3)(b) of the Education Amendment Act (No 4) 1991.
+> Subsection (2) was repealed by section 3(3)﻿(b) of the Education Amendment Act (No 4) 1991.
 
 - **(3)** Section 13 of The Education Amendment Act 1989 is hereby consequentially repealed.
