@@ -40,7 +40,7 @@
 
   **reorganisation** means the changes provided for the governance arrangements of Ngati Porou in subpart 1
 
-  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007.
+  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007.
 
 - **(2)** In this subpart and subpart 2, unless the context requires another meaning, terms and expressions used and not defined in this subpart, but defined in—
 
