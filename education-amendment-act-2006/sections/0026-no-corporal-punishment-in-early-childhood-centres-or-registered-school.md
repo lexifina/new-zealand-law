@@ -8,12 +8,8 @@
 
   - **(d)** owns, manages, or controls an early childhood service (as so defined),—
 
-  .
-
 - **(3)** Section 139A(1) is amended by omitting centre where it appears after paragraph (d) and substituting service.
 
 - **(4)** Section 139A(2) is amended by repealing paragraph (c) and substituting the following paragraph:
 
   - **(c)** on behalf of the service provider of an early childhood service (as defined in section 309) any child enrolled at or attending the service,—
-
-  .

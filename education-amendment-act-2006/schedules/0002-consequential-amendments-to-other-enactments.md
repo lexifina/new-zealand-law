@@ -10,19 +10,15 @@ Paragraph (d) of the definition of *educational establishment* in section 2(1): 
 
 - **(d)** any early childhood service within the meaning of section 309 of the Education Act 1989:
 
-.
-
 ### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
 Paragraph (b) of the definition of *educational participation* in clause 12 of Schedule 1: repeal and substitute:
 
 - **(b)** attending a licensed early childhood service within the meaning of section 309 of the Education Act 1989; or
 
-.
-
 ### Local Government (Rating) Act 2002 (2002 No 6)
 
-Clause 6(b)(iv) of Schedule 1: omit early childhood centre under section 308(1) and substitute early childhood education and care centre under section 309.
+Clause 6(b)﻿(iv) of Schedule 1: omit early childhood centre under section 308(1) and substitute early childhood education and care centre under section 309.
 
 ### Smoke-free Environments Act 1990 (1990 No 108)
 
@@ -78,8 +74,6 @@ Definition of *home-based care* in clause 1 of the Schedule: revoke and substitu
 
 - **(c)** any other home nominated by the parents of the children
 
-.
-
 Schedule: omit an arranger wherever it appears and substitute in each case a service provider.
 
 Schedule: omit care wherever it appears and substitute in each case education and care.
@@ -119,8 +113,6 @@ For the purposes of these regulations, *teaching position*, as defined in sectio
 Paragraph (d) of the definition of *educational establishment* in regulation 2: revoke and substitute:
 
 - **(d)** any early childhood education and care centre within the meaning of section 309 of the Education Act 1989:
-
-.
 
 ### Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 (SR 2001/116)
 

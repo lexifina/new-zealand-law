@@ -40,7 +40,7 @@
 
   - **(b)** by written notice to the Board.
 
-- **(4)** Section 70(5) applies to a *Gazette* notice under subsection (3)(a).
+- **(4)** Section 70(5) applies to a *Gazette* notice under subsection (3)﻿(a).
 
 - **(5)** In relation to an integrated school, this section applies subject to the Private Schools Conditional Integration Act 1975 and to any integration agreement in force between the Minister and the proprietors of the school.
 
@@ -64,7 +64,7 @@
 
   - **(b)** specify conditions to which agreements, or specified types of agreements, are subject.
 
-- **(6)** Section 70(5) applies to a *Gazette* notice under subsection (5)(b).
+- **(6)** Section 70(5) applies to a *Gazette* notice under subsection (5)﻿(b).
 
 - **(7)** In relation to an integrated school, this section applies subject to the Private Schools Conditional Integration Act 1975 and to any integration agreement in force between the Minister and the proprietors of the school.
 
@@ -73,4 +73,4 @@
 - **(3)** An agreement to which section 70C of the principal Act applies that is in force immediately before that section comes into force is unaffected by section 70C until the end of the year in which that section comes into force.
   From the beginning of the following year, section 70C of the principal Act applies to the agreement.
 
-- **(4)** Section 205(1)(b)(i) of the Local Government Act 2002 is consequentially amended by inserting or section 70B of the Education Act 1989 after Education Lands Act 1949.
+- **(4)** Section 205(1)﻿(b)﻿(i) of the Local Government Act 2002 is consequentially amended by inserting or section 70B of the Education Act 1989 after Education Lands Act 1949.

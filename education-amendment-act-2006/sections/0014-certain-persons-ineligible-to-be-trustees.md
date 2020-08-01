@@ -1,6 +1,6 @@
 # Section 14: Certain persons ineligible to be trustees
 
-- **(1)** Section 103(1)(da) is repealed.
+- **(1)** Section 103(1)﻿(da) is repealed.
 
 - **(2)** Section 103 is amended by repealing subsections (2A), (3), and (4) and substituting the following subsections:
 

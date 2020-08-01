@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 2(2): sections 26, 53, 57 and 60 brought into force, on 1 December 2008, by the Education Amendment Act 2006 Commencement Order 2008 (SR 2008/203).
+- Section 2(2): sections 26, 53, 57 and 60 brought into force, on 1 December 2008, by clause 2 of the Education Amendment Act 2006 Commencement Order 2008 (SR 2008/203).

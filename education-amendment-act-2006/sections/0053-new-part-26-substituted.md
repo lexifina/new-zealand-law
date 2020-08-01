@@ -164,7 +164,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(a)** where a grant has been paid subject to conditions, the conditions are complied with; and
 
-  - **(b)** if a grant has been paid to be used only for purposes specified by the Minister under subsection (5)(b), the grant is used only for those purposes.
+  - **(b)** if a grant has been paid to be used only for purposes specified by the Minister under subsection (5)﻿(b), the grant is used only for those purposes.
 
 ## 312: Loans to licensed early childhood services
 
@@ -228,9 +228,9 @@ The service provider for every licensed early childhood service must keep, and m
 
 - **(3)** An offence against subsection (2) is punishable on summary conviction,—
 
-  - **(a)** in the case of an offence under subsection (2)(a), by a fine not exceeding $200 for every day or part of a day on which the offence took place; or
+  - **(a)** in the case of an offence under subsection (2)﻿(a), by a fine not exceeding $200 for every day or part of a day on which the offence took place; or
 
-  - **(b)** in the case of an offence under subsection (2)(b) or (c), by a fine not exceeding $200.
+  - **(b)** in the case of an offence under subsection (2)﻿(b) or (c), by a fine not exceeding $200.
 
 - **(4)** This section is subject to section 319O.
 
@@ -360,7 +360,7 @@ The parent or guardian of a child has a right of entry to a licensed early child
 
   - **(c)** remove any document described in paragraph (b), whether in its original form or as an electronic or paper copy.
 
-- **(2)** If any document is removed from premises under subsection (1)(c), the person who removes it must—
+- **(2)** If any document is removed from premises under subsection (1)﻿(c), the person who removes it must—
 
   - **(a)** leave at the premises a list of the documents removed; and
 
@@ -416,7 +416,7 @@ The parent or guardian of a child has a right of entry to a licensed early child
 
   - **(a)** the date when the purpose for which it was issued has been satisfied; or
 
-  - **(b)** the date specified as the date of expiry under subsection (3)(d).
+  - **(b)** the date specified as the date of expiry under subsection (3)﻿(d).
 
 ### Police vetting of employees
 
@@ -438,7 +438,7 @@ The parent or guardian of a child has a right of entry to a licensed early child
 
   - **(a)** within 2 weeks of the contractor first starting to work at the service; or
 
-  - **(b)** in the case of a contractor working at the service on 22 April 2002, as required by the New Zealand Teachers Council; or
+  - **(b)** in the case of a contractor working at the service on 22 April 2002, as required by the New Zealand Teachers Council; or
 
   - **(c)** in the case of a contractor on whom a police vet has been conducted within the last 3 years, on or about the third anniversary of the previous police vet.
 
@@ -524,7 +524,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 - **(1)** Subject to subsections (2), (3), and (6), every early childhood centre that, immediately before the commencement of this section, was licensed as an early childhood centre is deemed to be licensed as an early childhood education and care centre under this subsection, and continues to be so licensed—
 
-  - **(a)** for the relevant period, and in accordance with the regulations referred to in section 319N(1)(a) and (b); or
+  - **(a)** for the relevant period, and in accordance with the regulations referred to in section 319N(1)﻿(a) and (b); or
 
   - **(b)** if the service provider who operates that centre applies within the relevant period for a licence in accordance with regulations made under section 317, until that application is determined.
 
@@ -538,7 +538,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 - **(4)** The Secretary may give a notice under subsection (3) only if the Secretary is satisfied that the service provider or the centre—
 
-  - **(a)** does not comply with the regulations referred to in section 319N(1)(a) and (b); or
+  - **(a)** does not comply with the regulations referred to in section 319N(1)﻿(a) and (b); or
 
   - **(b)** does not comply with any conditions of the licence.
 
@@ -554,7 +554,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 - **(8)** Every early childhood centre must, while it is deemed to be licensed under subsection (1), be treated for the purposes of this Act as an early childhood centre licensed under regulations made under section 317 (as inserted by section 53 of the Education Amendment Act 2006).
 
-- **(9)** Subsections (1) to (6) do not limit any powers to cancel, suspend, or reclassify a licence conferred by the regulations referred to in section 319N(1)(a) and (b).
+- **(9)** Subsections (1) to (6) do not limit any powers to cancel, suspend, or reclassify a licence conferred by the regulations referred to in section 319N(1)﻿(a) and (b).
 
 - **(10)** In this section, **relevant period** means,—
 
@@ -562,7 +562,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
     - **(i)** the date specified in the probationary licence as the date on which it expires; or
 
-    - **(ii)** if a full licence is obtained under the regulations referred to in section 319N(1)(a) and (b) before the expiry of that probationary licence, the date that is 6 years after the commencement of this section:
+    - **(ii)** if a full licence is obtained under the regulations referred to in section 319N(1)﻿(a) and (b) before the expiry of that probationary licence, the date that is 6 years after the commencement of this section:
 
   - **(b)** in relation to an early childhood centre for which a provisional or full licence was in force immediately before the commencement of this section, the date that is 6 years after the commencement of this section.
 
@@ -582,9 +582,9 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 - **(3)** Despite subsection (1), if subsection (4) applies, the Secretary may by written notice to the service provider who provides the home-based education and care service that is deemed to be licensed under subsection (1), declare that the service is no longer licensed under subsection (1) and the notice has effect accordingly.
 
-- **(4)** The Secretary may give a notice under subsection (3) only if the Secretary is satisfied that the service is not provided in a way that complies with the code of practice set out in the order referred to in section 319N(1)(c).
+- **(4)** The Secretary may give a notice under subsection (3) only if the Secretary is satisfied that the service is not provided in a way that complies with the code of practice set out in the order referred to in section 319N(1)﻿(c).
 
-- **(5)** The Secretary may, despite the fact that the service provider or service concerned does not meet the minimum requirements for the issue of a licence under regulations made under section 317 or the service concerned is not provided in a way that complies with the code of practice set out in the order referred to in section 319N(1)(c), issue to the service provider providing the service a transitional licence under those regulations that—
+- **(5)** The Secretary may, despite the fact that the service provider or service concerned does not meet the minimum requirements for the issue of a licence under regulations made under section 317 or the service concerned is not provided in a way that complies with the code of practice set out in the order referred to in section 319N(1)﻿(c), issue to the service provider providing the service a transitional licence under those regulations that—
 
   - **(a)** expires on a date specified in the licence (being a date that is not later than 18 months after the date of issue); and
 
@@ -620,9 +620,9 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 - **(2)** Despite subsection (1), the regulations referred to in subsection (1) are not to be treated as regulations made under section 317 (as inserted by section 53 of the Education Amendment Act 2006) for the purposes of the following provisions:
 
-  - **(a)** section 319K(1)(b), (2), and (5); and
+  - **(a)** section 319K(1)﻿(b), (2), and (5); and
 
-  - **(b)** section 319L(1)(b), (2), and (5); and
+  - **(b)** section 319L(1)﻿(b), (2), and (5); and
 
   - **(c)** section 319O(1).
 

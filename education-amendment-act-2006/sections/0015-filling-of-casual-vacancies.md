@@ -20,7 +20,7 @@
 
   - **(8)** An election to fill a casual vacancy for an elected trustee must be held,—
 
-    - **(a)** if the Board resolved under subsection (4)(a) to hold an election, on the 15th Friday after the date on which the vacancy occurred, or on any earlier date fixed by the Board at least 6 weeks before the election date; or
+    - **(a)** if the Board resolved under subsection (4)﻿(a) to hold an election, on the 15th Friday after the date on which the vacancy occurred, or on any earlier date fixed by the Board at least 6 weeks before the election date; or
 
     - **(b)** if the Board holds an election as a result of a request under subsection (7), on the 10th Friday after receiving the request, or on any earlier date fixed by the Board at least 6 weeks before the election date.
 
