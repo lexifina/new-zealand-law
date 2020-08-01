@@ -4,17 +4,19 @@
 
 ### Part 1: Classes of local authorities
 
-Boards of Trustees constituted under Part 9 of the Education Act 1989
+Boards constituted under subpart 5 of Part 3 of the Education and Training Act 2020
 
 Conservation boards
 
-Councils of institutions established under Part 14 of the Education Act 1989
+Councils of institutions established under subpart 3 of Part 4 of the Education and Training Act 2020
 
 Fish and game councils
 
 Provincial Patriotic Councils
 
 Regional Co-ordinating Committees established under section 22 of the Noxious Plants Act 1978
+
+> Schedule 2 Part 1: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 2 Part 1: amended, on 1 April 2000, by section 7 of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 
@@ -30,11 +32,13 @@ National Animal Ethics Advisory Committee
 
 National Animal Welfare Advisory Committee
 
-New Zealand Institute of Skills and Technology established under Part 15A of the Education Act 1989 and its subsidiaries
+New Zealand Institute of Skills and Technology continued by section 314 of the Education and Training Act 2020 and its subsidiaries
 
 The New Zealand Conservation Authority
 
 The New Zealand Fish and Game Council
+
+> Schedule 2 Part 2: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 2 Part 2: amended, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
