@@ -4,7 +4,7 @@
 
   - **(a)** full-time study at a secondary school; or
 
-  - **(b)** full-time or part-time study at a tertiary institution.
+  - **(b)** full-time or part-time study at a tertiary education organisation.
 
 - **(2)** The children are—
 
@@ -16,4 +16,9 @@
 
 - **(4)** The rate of the children's bursary is to be prescribed in regulations made under section 265, and more than 1 rate may be specified for different circumstances.
 
-- **(5)** In this section, **secondary school** and **tertiary institution** have the same meaning as in the Education Act 1989.
+- **(5)** In this section, **secondary school** and **tertiary education organisation** have the same meanings as in section 10(1) of the Education and Training Act 2020.
+
+## History
+
+- Section 81(1)﻿(b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 81(5): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
