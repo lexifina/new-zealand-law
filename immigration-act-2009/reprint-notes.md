@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Immigration (COVID-19 Response) Amendment Act 2020
 
 Statutes Amendment Act 2019 (2019 No 56):
@@ -30,8 +32,6 @@ Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 8
-
-Education Amendment Act 2018 (2018 No 40): section 24
 
 Social Security Act 2018 (2018 No 32): section 459
 
@@ -52,8 +52,6 @@ Senior Courts Act 2016 (2016 No 48): section 183(b)
 Immigration Amendment Act 2015
 
 Immigration Amendment Act 2013
-
-Education Amendment Act 2013 (2013 No 34): section 45
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 

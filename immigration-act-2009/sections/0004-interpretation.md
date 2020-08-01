@@ -98,7 +98,7 @@ In this Act, unless the context otherwise requires,—
 
 **compulsory education** means education that is—
 
-- **(a)** provided at any primary, intermediate, composite, secondary, or special school (within the meaning of the Education Act 1989), whether state, private, or integrated (within the meaning of section 2(1) of that Act); and
+- **(a)** provided at any primary school, intermediate school, composite school, secondary school, or specialist school (within the meaning of the Education and Training Act 2020), whether at a State school, a private school, or an integrated school (within the meaning of section 10(1) of that Act); and
 
 - **(b)** provided to a person at any time during the period beginning on the person’s fifth birthday and ending on 1 January following the person’s 19th birthday
 
@@ -116,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means—
 
-  - **(i)** any course of tuition or instruction for people entitled to free enrolment and education under section 3 of the Education Act 1989, conducted by any primary, intermediate, composite, secondary, or special school, whether state, private, or integrated (within the meaning of section 2(1) of that Act); and
+  - **(i)** any course of tuition or instruction for people entitled to free enrolment and education under section 33 of the Education and Training Act 2020, conducted by any primary school, intermediate school, composite school, secondary school, or specialist school, whether at a State school, a private school, or an integrated school (within the meaning of section 10(1) of that Act); and
 
   - **(ii)** any other course of tuition or instruction conducted by any school, college, institute, university, or other body or person, and leading to any educational or vocational qualification the attainment of which by any person would be likely to enhance the employment prospects of that person, either generally or in respect of any particular profession or occupation; and
 
@@ -158,9 +158,9 @@ In this Act, unless the context otherwise requires,—
 
 **education provider** means a provider of a course of study, and—
 
-- **(a)** in relation to any institution controlled by a board of trustees constituted under Part 9 of the Education Act 1989, means that board:
+- **(a)** in relation to any institution controlled by a board constituted under subpart 5 of Part 3 of the Education and Training Act 2020, means that board:
 
-- **(b)** in relation to any institution controlled by the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of the Education Act 1989, means that chief executive:
+- **(b)** in relation to any institution controlled by the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of the Education and Training Act 2020, means that chief executive:
 
 - **(c)** in relation to any university, means the appropriate university council:
 
@@ -463,16 +463,16 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *arrival hall*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 *biometric information*: replaced, on 22 August 2017, by section 30 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4 *chief executive* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 4 *compulsory education* paragraph (a): amended, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
-- Section 4 *compulsory education* paragraph (a): amended, on 13 June 2013, by section 45(2) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 *compulsory education* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *conservation*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *contact address*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 4 *course of study* paragraph (a)﻿(i): amended, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
-- Section 4 *course of study* paragraph (a)﻿(i): amended, on 13 June 2013, by section 45(3) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 *course of study* paragraph (a)﻿(i): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 *departure hall*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 *deportation liability notice*: amended, on 7 May 2015, by section 4(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *deportation order*: replaced, on 24 October 2019, by section 65 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 4 *education provider* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 4 *education provider* paragraph (b): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *government agency* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *international visitor conservation and tourism levy*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
