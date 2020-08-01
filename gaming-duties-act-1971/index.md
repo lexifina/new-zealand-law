@@ -11,7 +11,7 @@
 ### Part 1: Totalisator duty
 
 - [Section 4: Totalisator duty](sections/0004-totalisator-duty.md)
-- [Section 5: Board must provide returns and pay duty](sections/0005-board-must-provide-returns-and-pay-duty.md)
+- [Section 5: TAB NZ must provide returns and pay duty](sections/0005-tab-nz-must-provide-returns-and-pay-duty.md)
 - [Section 6: Payment of totalisator duty by racing club](sections/0006-payment-of-totalisator-duty-by-racing-club.md) *(repealed)*
 - [Section 7: Payment of totalisator duty by the Totalisator Agency Board](sections/0007-payment-of-totalisator-duty-by-the-totalisator-agency-board.md) *(repealed)*
 - [Section 8: Interest on unpaid totalisator duty](sections/0008-interest-on-unpaid-totalisator-duty.md) *(repealed)*

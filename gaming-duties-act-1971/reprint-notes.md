@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Racing Industry Act 2020 (2020 No 28): section 129
+
 Racing Reform Act 2019 (2019 No 32):
 Part 2 subpart 1
 
