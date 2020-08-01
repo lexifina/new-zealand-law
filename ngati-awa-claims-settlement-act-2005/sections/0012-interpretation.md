@@ -32,7 +32,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown forestry licence** has the same meaning as in section 2(1) of the Crown Forest Assets Act 1989
 
-**cultural redress property** means a property listed in Schedule 1
+**cultural redress property** means a property listed in Schedule 1
 
 **deed of recognition** means a deed of recognition entered into by the Crown and the Ngāti Awa governance entity under section 48
 

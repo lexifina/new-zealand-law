@@ -6,7 +6,7 @@ In this Act,—
 
 **Kāpūterangi** means the land described by that name in Schedule 1
 
-**Otitapu Pā** means the land described by that name in Schedule 1
+**Otitapu Pā** means the land described by that name in Schedule 1
 
 **Te Ihukatia** means the land described by that name in Schedule 1
 
