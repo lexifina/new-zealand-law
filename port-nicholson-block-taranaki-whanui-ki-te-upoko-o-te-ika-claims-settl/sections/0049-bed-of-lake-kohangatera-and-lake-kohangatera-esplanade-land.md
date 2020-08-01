@@ -1,6 +1,6 @@
 # Section 49: Bed of Lake Kohangatera and Lake Kohangatera esplanade land
 
-- **(1)** The reservation of the Lake Kohangatera esplanade land as a local purpose (esplanade) reserve subject to section 23 of the Reserves Act 1977 is revoked.
+- **(1)** The reservation of the Lake Kohangatera esplanade land as a local purpose (esplanade) reserve subject to section 23 of the Reserves Act 1977is revoked.
 
 - **(2)** The fee simple estate in the Lake Kohangatera esplanade land vests in the Crown as Crown land subject to the Land Act 1948.
 
