@@ -58,6 +58,6 @@
 
 - **(2)** However, **historical claims** does not include any claim—
 
-  - **(a)** that a member of Rongowhakaata, or a whānau, hapū, or other group referred to in section 13(1)(b) may have that is founded on a right arising as a result of being descended from an ancestor not referred to in section 13(1)(a); or
+  - **(a)** that a member of Rongowhakaata, or a whānau, hapū, or other group referred to in section 13(1)﻿(b) may have that is founded on a right arising as a result of being descended from an ancestor not referred to in section 13(1)﻿(a); or
 
   - **(b)** that a representative entity may have, to the extent that the claim is, or is founded on, a claim referred to in paragraph (a).

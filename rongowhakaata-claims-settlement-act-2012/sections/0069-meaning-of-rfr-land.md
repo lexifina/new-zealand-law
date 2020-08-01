@@ -6,7 +6,7 @@
 
   - **(b)** an RFR deferred selection property; and
 
-  - **(c)** land obtained in exchange for a disposal of RFR land under section 82 or 83(1)(c).
+  - **(c)** land obtained in exchange for a disposal of RFR land under section 82 or 83(1)﻿(c).
 
 - **(2)** However, land ceases to be RFR land if—
 

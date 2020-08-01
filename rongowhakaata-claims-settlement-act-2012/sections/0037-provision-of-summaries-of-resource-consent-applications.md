@@ -6,7 +6,7 @@
 
   - **(b)** a copy of the notice, if the application is served on the consent authority under section 145(10) of the Resource Management Act 1991.
 
-- **(2)** A summary provided under subsection (1)(a) must—
+- **(2)** A summary provided under subsection (1)﻿(a) must—
 
   - **(a)** be the same as would be given to an affected person under section 95B of the Resource Management Act 1991, or as may be agreed between the trustees and the relevant consent authority; and
 
@@ -16,7 +16,7 @@
 
     - **(ii)** before the relevant consent authority decides under section 95 of the Resource Management Act 1991 whether to notify the application.
 
-- **(3)** A copy of the notice given under subsection (1)(b) must be provided not later than 10 business days after the day on which the consent authority receives the notice.
+- **(3)** A copy of the notice given under subsection (1)﻿(b) must be provided not later than 10 business days after the day on which the consent authority receives the notice.
 
 - **(4)** The trustees may, by notice in writing to a relevant consent authority,—
 

@@ -42,7 +42,7 @@ In this Act, unless the context requires another meaning,—
 
 **conservation management strategy** has the meaning given in section 2(1) of the Conservation Act 1987
 
-**conservation protocol** means a protocol issued by the responsible Minister under section 24(1)(a), including any amendments made under section 24(1)(b)
+**conservation protocol** means a protocol issued by the responsible Minister under section 24(1)﻿(a), including any amendments made under section 24(1)﻿(b)
 
 **conservation protocol area** means the area shown in the map attached to the conservation protocol
 
@@ -80,7 +80,7 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** over which the Crown has jurisdiction under the Continental Shelf Act 1964
 
-**Crown minerals protocol** means a protocol issued by the responsible Minister under section 24(1)(a), and includes amendments made under section 24(1)(b)
+**Crown minerals protocol** means a protocol issued by the responsible Minister under section 24(1)﻿(a), and includes amendments made under section 24(1)﻿(b)
 
 **Crown minerals protocol area** means the area shown on the map attached to the Crown minerals protocol, together with the adjacent waters
 
@@ -110,7 +110,7 @@ In this Act, unless the context requires another meaning,—
 
 **encumbrance**, in relation to a settlement property, means a covenant, easement, lease, licence, licence to occupy, tenancy, or other right or obligation affecting that property
 
-**fisheries protocol** means a protocol issued by the responsible Minister under section 24(1)(a), and includes any amendments made under section 24(1)(b)
+**fisheries protocol** means a protocol issued by the responsible Minister under section 24(1)﻿(a), and includes any amendments made under section 24(1)﻿(b)
 
 **fisheries protocol area** means the area subject to the fisheries protocol, as shown on the map attached to that protocol, together with the adjacent waters
 
@@ -148,7 +148,7 @@ In this Act, unless the context requires another meaning,—
 
 **property redress schedule** means the property redress schedule of the deed of settlement
 
-**protocol** means a protocol issued under section 24(1)(a), including any amendments made under section 24(1)(b)
+**protocol** means a protocol issued under section 24(1)﻿(a), including any amendments made under section 24(1)﻿(b)
 
 **regional council** has the meaning given in section 2(1) of the Resource Management Act 1991
 
@@ -164,9 +164,9 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** any person (including any trustees) acting for, or on behalf of,—
 
-  - **(i)** the collective groups referred to in section 13(1)(a); or
+  - **(i)** the collective groups referred to in section 13(1)﻿(a); or
 
-  - **(ii)** 1 or more of the whānau, hapū, or groups referred to in section 13(1)(b) that together form that collective group; or
+  - **(ii)** 1 or more of the whānau, hapū, or groups referred to in section 13(1)﻿(b) that together form that collective group; or
 
   - **(iii)** 1 or more members of Rongowhakaata
 
@@ -192,7 +192,7 @@ In this Act, unless the context requires another meaning,—
 
 **RFR redress** means the redress provided for in subpart 2 of Part 3
 
-**Rongowhakaata** and **member of Rongowhakaata** mean every individual referred to in section 13(1)(a)
+**Rongowhakaata** and **member of Rongowhakaata** mean every individual referred to in section 13(1)﻿(a)
 
 **Rongowhakaata Settlement Trust** means the trust of that name established by Rongowhakaata under the Rongowhakaata Settlement Trust deed
 
@@ -234,7 +234,7 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** includes ngā taonga tūturu (which has the meaning given in section 2(1) of that Act)
 
-**taonga tūturu protocol** means a protocol issued by the responsible Minister under section 24(1)(a), including any amendments made under section 24(1)(b)
+**taonga tūturu protocol** means a protocol issued by the responsible Minister under section 24(1)﻿(a), including any amendments made under section 24(1)﻿(b)
 
 **Te Ruruku** is the document of that name provided for in clause 6.44 of the deed of settlement and set out in part 7 of the documents schedule
 

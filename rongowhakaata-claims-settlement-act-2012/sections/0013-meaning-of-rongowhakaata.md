@@ -40,6 +40,6 @@
 
   - **(a)** Rongowhakaata and, in particular, his wives Turahiri, Uetupuke, and Moetai and their issue:
 
-  - **(b)** any other ancestor of the hapū named in subsection (1)(b)
+  - **(b)** any other ancestor of the hapū named in subsection (1)﻿(b)
 
   **tikanga** means customary values and practices.
