@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 669(3)﻿(f)
+
 Education Amendment Act 2019 (2019 No 18):
 Part 2 subpart 2
 
