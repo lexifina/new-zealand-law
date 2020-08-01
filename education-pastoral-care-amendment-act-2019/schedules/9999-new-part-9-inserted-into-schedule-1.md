@@ -14,7 +14,7 @@
 
 - **(2)** The Minister may, on or after the commencement of this clause and before 1 January 2021, issue an interim code for domestic tertiary students.
 
-- **(3)** An interim code issued under subclause (2) expires on 1 January 2021.
+- **(3)** An interim code issued under subclause (2) expires on 1 January 2021.
 
 - **(4)** Despite anything in this Act (as amended by the Education (Pastoral Care) Amendment Act 2019) or any other enactment, the Minister is not required to consult any interested or affected persons or bodies in respect of the content or issuing of an interim code.
 
