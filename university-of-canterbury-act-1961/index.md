@@ -28,7 +28,7 @@
 
 - [Section 17: Council to be governing body of university](sections/0017-council-to-be-governing-body-of-university.md) *(repealed)*
 - [Section 18: Appointment of professors, lecturers, etc](sections/0018-appointment-of-professors-lecturers-etc.md) *(repealed)*
-- [Section 18A: Council to consult staff organisation about conditions of employment of academic staff](sections/0018a-council-to-consult-staff-organisation-about-conditions-of-employment-o.md)
+- [Section 18A: Council to consult staff organisation about conditions of employment of academic staff](sections/0018a-council-to-consult-staff-organisation-about-conditions-of-employment-o.md) *(repealed)*
 - [Section 19: Conferment of degrees](sections/0019-conferment-of-degrees.md) *(repealed)*
 - [Section 20: Award of certificates, etc](sections/0020-award-of-certificates-etc.md)
 - [Section 21: Lectures to members of the public](sections/0021-lectures-to-members-of-the-public.md)
