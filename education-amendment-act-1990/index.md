@@ -52,9 +52,9 @@
 - [Section 40](sections/0040.md)
 - [Section 41](sections/0041.md)
 - [Section 42](sections/0042.md)
-- [Section 43](sections/0043.md)
+- [Section 43](sections/0043.md) *(repealed)*
 - [Section 44](sections/0044.md)
-- [Section 45](sections/0045.md)
+- [Section 45](sections/0045.md) *(repealed)*
 - [Section 46](sections/0046.md)
 - [Section 47](sections/0047.md)
 
@@ -72,9 +72,9 @@
 
 - [Schedule 1: New Schedules to the principal Act](schedules/0001-new-schedules-to-the-principal-act.md)
 - [Schedule 2: Amendments coming into force immediately](schedules/0002-amendments-coming-into-force-immediately.md)
-- [Schedule 3: Consequential amendments coming into force on 1 October 1990](schedules/0003-consequential-amendments-coming-into-force-on-1-october-1990.md)
-- [Schedule 4: Consequential amendments coming into force on 1 November 1990](schedules/0004-consequential-amendments-coming-into-force-on-1-november-1990.md)
-- [Schedule 5: Consequential amendments coming into force on 1 January 1991](schedules/0005-consequential-amendments-coming-into-force-on-1-january-1991.md)
+- [Schedule 3: Consequential amendments coming into force on 1 October 1990](schedules/0003-consequential-amendments-coming-into-force-on-1-october-1990.md)
+- [Schedule 4: Consequential amendments coming into force on 1 November 1990](schedules/0004-consequential-amendments-coming-into-force-on-1-november-1990.md)
+- [Schedule 5: Consequential amendments coming into force on 1 January 1991](schedules/0005-consequential-amendments-coming-into-force-on-1-january-1991.md)
 - [Schedule 6: Enactments repealed](schedules/0006-enactments-repealed.md)
 - [Schedule 7: Consequential amendments of regulations](schedules/0007-consequential-amendments-of-regulations.md)
 - [Schedule 8: Regulations revoked](schedules/0008-regulations-revoked.md)
