@@ -1,6 +1,6 @@
 # Schedule 4: Provisions relating to dissolution of Tainui Maori Trust Board
 
-*Made under s 28*
+*Made under s 28*
 
 ## Contents
 

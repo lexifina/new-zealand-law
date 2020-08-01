@@ -20,8 +20,6 @@ For the purposes of section 16 of this Act, section 23(1)﻿(b) of the Public Wo
 
 - **(ii)** a statement that the land is to be acquired under section 16 of the Waikato Raupatu Claims Settlement Act 1995; and
 
-.
-
 ## 3
 
 For the purposes of section 16 of this Act, section 26 of the Public Works Act 1981 shall have effect as if, for subsection (1), there were substituted the following subsection:

@@ -10,7 +10,7 @@
 
   - **(d)** the amendments made to the Treaty of Waitangi Act 1975 by Part 4 of the New Zealand Railways Corporation Restructuring Act 1990; or
 
-  - **(e)** sections 211 to 213 of the Education Act 1989; or
+  - **(e)** sections 568 to 570 of the Education and Training Act 2020:
 
   - **(f)** any enactment equivalent to any of the enactments specified in paragraphs (a) to (e),—
 
@@ -35,3 +35,7 @@
 - **(6)** Subject to subsection (7), the Governor-General may, by 1 or more Orders in Council, apply subsections (1) to (4) to the whole or part of the Maramarua land referred to in subsection (5)﻿(b).
 
 - **(7)** No Order in Council shall be made under subsection (6) in respect of any land unless the Minister is of the opinion that a final determination or a final recommendation has been made in respect of any relevant claims (including claims made by the Hauraki Maori Trust Board) in respect of the land to which the Order in Council relates.
+
+## History
+
+- Section 14(1)﻿(e): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

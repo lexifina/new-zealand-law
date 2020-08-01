@@ -6,7 +6,7 @@
 
 ## History
 
-- Section 1(2): Waikato Raupatu Claims Settlement Act 1995 (except sections 15, 25, 26(2), (3), 28, 29, 32(1), 37, 38, and Schedule 4) brought into force, on 15 November 1995, by the Waikato Raupatu Claims Settlement Act Commencement Order 1995 (SR 1995/247).
-- Section 1(2): section 32(1) brought into force, on 1 November 1996, by the Waikato Raupatu Claims Settlement Act Commencement Order 1996 (SR 1996/309).
-- Section 1(2): section 26(2) brought into force, on 28 August 1997, by the Waikato Raupatu Claims Settlement Act Commencement Order 1997 (SR 1997/169).
-- Section 1(2): sections 28, 29, and Schedule 4 brought into force, on 30 April 1999, by the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
+- Section 1(2): Waikato Raupatu Claims Settlement Act 1995 (except sections 15, 25, 26(2), (3), 28, 29, 32(1), 37, 38, and Schedule 4) brought into force, on 15 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Commencement Order 1995 (SR 1995/247).
+- Section 1(2): section 32(1) brought into force, on 1 November 1996, by clause 2 of the Waikato Raupatu Claims Settlement Act Commencement Order 1996 (SR 1996/309).
+- Section 1(2): section 26(2) brought into force, on 28 August 1997, by clause 2 of the Waikato Raupatu Claims Settlement Act Commencement Order 1997 (SR 1997/169).
+- Section 1(2): sections 28, 29, and Schedule 4 brought into force, on 30 April 1999, by clause 2 of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
