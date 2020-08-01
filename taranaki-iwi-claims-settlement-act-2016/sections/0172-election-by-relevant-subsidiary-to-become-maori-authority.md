@@ -4,7 +4,7 @@
 
   - **(a)** makes an election under section HF 11 of the Income Tax Act 2007 to become a Māori authority; and
 
-  - **(b)** at the time when the election is made, has an undistributed charitable amount arising from income that was exempt income under sections CW 41 and CW 42 of the Income Tax Act 2007 at the time when the income was derived.
+  - **(b)** at the time when the election is made, has an undistributed charitable amount arising from income that was exempt income under sections CW 41 and CW 42 of the Income Tax Act 2007 at the time when the income was derived.
 
 - **(2)** The undistributed charitable amount must be calculated on the date when the relevant subsidiary ceases to be a tax charity under section 151(1).
 

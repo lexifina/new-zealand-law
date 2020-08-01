@@ -24,7 +24,7 @@
 
   **tax charity** has the meaning given in section YA 1 of the Income Tax Act 2007
 
-  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007
+  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007
 
   **transferred employee** means an employee to whom section 162 applies.
 
