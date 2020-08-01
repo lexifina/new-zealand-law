@@ -4,8 +4,6 @@
 
   - **(ab)** the making of payments as set out in subsections (1A) and (1B):
 
-  .
-
 - **(2)** Section 238I is amended by inserting, after subsection (1), the following subsections:
 
   - **(1A)** Subsection (1B) applies if—
