@@ -14,4 +14,8 @@ Replace section 24B(3) and the heading above section 24B(3) with:
 
 ### Education allowances
 
-- **(3B)** The amount of tax for a payment of an allowance under regulations made under section 303 of the Education Act 1989 is determined under section RD 11(3B) of the Income Tax Act 2007.
+- **(3B)** The amount of tax for a payment of an allowance under regulations made under section 645 of the Education and Training Act 2020 is determined under section RD 11(3B) of the Income Tax Act 2007.
+
+## History
+
+- Section 48: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

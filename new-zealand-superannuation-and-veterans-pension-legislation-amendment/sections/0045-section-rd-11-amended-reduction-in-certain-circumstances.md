@@ -16,4 +16,8 @@
 
 ### Education allowances
 
-  - **(3B)** Despite section RD 10(1), the amount of tax for a PAYE income payment that is a payment of an allowance under regulations made under section 303 of the Education Act 1989 must be determined by the Commissioner in consultation with the Secretary for Education.
+  - **(3B)** Despite section RD 10(1), the amount of tax for a PAYE income payment that is a payment of an allowance under regulations made under section 645 of the Education and Training Act 2020 must be determined by the Commissioner in consultation with the Secretary for Education.
+
+## History
+
+- Section 45(2): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

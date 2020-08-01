@@ -2,9 +2,9 @@
 
 In Schedule 1, after Part 4, insert:
 
-### 5: Provision relating to New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
+### 6: Provision relating to New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
 
-## 22: Generally abolished rate for veterans with non-qualifying spouse or partner
+## 23: Generally abolished rate for veterans with non-qualifying spouse or partner
 
 - **(1)** The relationship (partner not receiving superannuation or pension) rate is the appropriate rate of veteran’s pension payable to a person only if—
 
