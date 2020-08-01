@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown owned minerals** means a mineral (as that term is defined in section 2(1) of the Crown Minerals Act 1991) that is the property of the Crown under sections 10 and 11 of the Crown Minerals Act 1991 or over which the Crown has jurisdiction under the Continental Shelf Act 1964
 
-**cultural redress property** means a property listed in Schedule 1
+**cultural redress property** means a property listed in Schedule 1
 
 **Cultural Redress Schedule** means Schedule 2 set out in 8 parts in the deed of settlement
 
