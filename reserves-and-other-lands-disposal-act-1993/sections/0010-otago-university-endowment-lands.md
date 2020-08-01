@@ -19,7 +19,7 @@ Be it therefore enacted as follows:
 
   - **(b)** vested in the University of Otago for an estate in fee simple as an endowment for the benefit of the University.
 
-- **(5)** The University of Otago may sell the land described in paragraph (e) of subsection (7) or any part thereof, and the proceeds of any sale shall be applied in accordance with the provisions of section 202 of the Education Act 1989.
+- **(5)** The University of Otago may sell the land described in paragraph (e) of subsection (7) or any part thereof, and the proceeds of any sale shall be applied in accordance with section 304 of the Education and Training Act 2020.
 
 - **(6)** The land to which this section relates is hereby released from the endowment for which it was vested in the University of Otago by the University of Otago Endowment Ordinance 1870 (Province of Otago).
 
@@ -34,3 +34,7 @@ Be it therefore enacted as follows:
   - **(d)** comprising 2.8862 hectares, more or less, being Section 1, SO Plan 11949, situated in Block XVI, Benmore Survey District, and being part of the land comprised and described in certificate of title No A1/1022 (Otago Registry); and
 
   - **(e)** comprising 8.7007 hectares, more or less, being Section 24, Block VI, Nenthorn Survey District, being Part Deeds Index L 656 (Otago Registry), and being part of the land comprised and described in the University of Otago Endowment Ordinance 1870 (SO Plan 1253).
+
+## History
+
+- Section 10(5): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

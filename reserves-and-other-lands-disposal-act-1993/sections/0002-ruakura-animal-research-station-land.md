@@ -1,7 +1,7 @@
 # Section 2: Ruakura Animal Research Station land
 
 Whereas the Crown land described in subsection (3) was, by Orders in Council made pursuant to section 10(1) of the Reserves and Other Lands Disposal Act 1952 (the *Gazette* 1961 at pages 207 and 675, and 1963 at page 1496), set apart for the purposes of the Ruakura Animal Research Station:
-And whereas it is desired that the land described in paragraph (a) of subsection (3) be set apart for a university and college of education:
+And whereas it is desired that the land described in paragraph (a) of subsection (3) be set apart for a university:
 And whereas it is desired to empower the Minister of Agriculture to grant leases or licences over the land described in paragraphs (b), (c), and (d) of subsection (3) for the purposes of agricultural research and any other research compatible with the purposes for which the Station has been established:
 And whereas it is desired to enable the land described in paragraphs (e) and (f) of subsection (3) to be declared to be road under section 114 of the Public Works Act 1981:
 And whereas the proposals are not permitted by the said section 10(1):
@@ -9,7 +9,7 @@ Be it therefore enacted as follows:
 
 - **(1)** Notwithstanding anything in section 10 of the Reserves and Other Lands Disposal Act 1952 or any other enactment,—
 
-  - **(a)** the land described in paragraph (a) of subsection (3) may be set apart under section 52 of the Public Works Act 1981 for a university and college of education, and when so set apart shall cease to be subject to section 10 of the Reserves and Other Lands Disposal Act 1952; and
+  - **(a)** the land described in paragraph (a) of subsection (3) may be set apart under section 52 of the Public Works Act 1981 for a university, and when so set apart shall cease to be subject to section 10 of the Reserves and Other Lands Disposal Act 1952; and
 
   - **(b)** the Minister of Agriculture may grant leases or licences in respect of any land described in paragraph (b) or paragraph (c) or paragraph (d) of subsection (3), for the purposes of agricultural research and other research that is compatible with the purposes for which the Ruakura Animal Research Station has been established; and
 
@@ -30,3 +30,8 @@ Be it therefore enacted as follows:
   - **(e)** Part Allotment 407, Parish of Kirikiriroa, situated in the South Auckland Land District, comprising 280 square metres, more or less, as shown marked A on SO Plan 58681:
 
   - **(f)** Part Allotment 415, Parish of Kirikiriroa, situated in the South Auckland Land District, comprising 815 square metres, more or less, as shown marked B on SO Plan 58681.
+
+## History
+
+- Section 2 preamble: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 2(1)﻿(a): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
