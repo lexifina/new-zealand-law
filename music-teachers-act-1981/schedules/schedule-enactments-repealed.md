@@ -1,6 +1,6 @@
 # Schedule: Enactments repealed
 
-*Made under s 32(l)*
+*Made under s 32(l)*
 
 ### Music Teachers Registration Act 1928 (1928 No 31) (1957 Reprint, Vol 10, p 605)
 
