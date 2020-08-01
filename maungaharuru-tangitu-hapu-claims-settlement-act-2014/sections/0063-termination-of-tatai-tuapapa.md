@@ -12,6 +12,6 @@
 
 - **(3)** The Crown must take reasonable steps to ensure that the trustees continue to have input into the management of a relevant area if—
 
-  - **(a)** subsection (2)(c) applies; or
+  - **(a)** subsection (2)﻿(c) applies; or
 
   - **(b)** there is a change in the statutory management regime that applies to all or part of the Tātai Tūāpapa area.

@@ -12,4 +12,4 @@
 
 - **(2)** Subsection (1) does not apply to the extent that any contamination is caused by an intentional, reckless, or negligent act or omission of the trustees.
 
-- **(3)** In subsection (1)(b), **natural and physical resources** has the meaning given in section 2(1) of the Resource Management Act 1991.
+- **(3)** In subsection (1)﻿(b), **natural and physical resources** has the meaning given in section 2(1) of the Resource Management Act 1991.

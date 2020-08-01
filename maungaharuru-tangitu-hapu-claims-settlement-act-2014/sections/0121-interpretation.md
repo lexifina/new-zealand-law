@@ -46,7 +46,7 @@ In this subpart and Schedule 6,—
 
   - **(iv)** remove an improvement, a fixture, or a fitting from the land
 
-**expiry date**, in relation to an offer, means its expiry date under sections 124(2)(a) and 125
+**expiry date**, in relation to an offer, means its expiry date under sections 124(2)﻿(a) and 125
 
 **notice** means a notice given under this subpart
 

@@ -4,13 +4,13 @@ In this subpart,—
 
 **protocol**—
 
-- **(a)** means each of the following protocols issued under section 32(1)(a):
+- **(a)** means each of the following protocols issued under section 32(1)﻿(a):
 
   - **(i)** the Crown minerals protocol:
 
   - **(ii)** the taonga tūturu protocol; and
 
-- **(b)** includes any amendments made under section 32(1)(b)
+- **(b)** includes any amendments made under section 32(1)﻿(b)
 
 **responsible Minister** means,—
 

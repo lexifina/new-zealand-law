@@ -6,4 +6,4 @@
 
   - **(b)** sign a transfer instrument or other document, or do anything else, as necessary to effect the transfer.
 
-- **(2)** To avoid doubt, subsection (1)(b) authorises the chief executive of the Ministry of Justice to accept, on behalf of Her Majesty the Queen, a transfer of Opouahi Station (as described in part 3 of the property redress schedule) from Landcorp Holdings Limited to Her Majesty the Queen.
+- **(2)** To avoid doubt, subsection (1)﻿(b) authorises the chief executive of the Ministry of Justice to accept, on behalf of Her Majesty the Queen, a transfer of Opouahi Station (as described in part 3 of the property redress schedule) from Landcorp Holdings Limited to Her Majesty the Queen.

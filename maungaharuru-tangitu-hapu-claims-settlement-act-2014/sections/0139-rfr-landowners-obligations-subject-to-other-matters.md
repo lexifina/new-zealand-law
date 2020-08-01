@@ -12,4 +12,4 @@
 
   - **(c)** the terms of a mortgage over, or security interest in, RFR land.
 
-- **(2)** For the purposes of subsection (1)(b)(ii), reasonable steps do not include steps to promote the passing of an enactment.
+- **(2)** For the purposes of subsection (1)﻿(b)﻿(ii), reasonable steps do not include steps to promote the passing of an enactment.

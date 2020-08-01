@@ -6,7 +6,7 @@
 
   - **(b)** the processes described in clause 17.4 of the Crown forestry licence have been completed.
 
-- **(2)** To the extent that the Crown has not completed the processes referred to in subsection (1)(b) before the settlement date, it must continue those processes—
+- **(2)** To the extent that the Crown has not completed the processes referred to in subsection (1)﻿(b) before the settlement date, it must continue those processes—
 
   - **(a)** on and after the settlement date; and
 

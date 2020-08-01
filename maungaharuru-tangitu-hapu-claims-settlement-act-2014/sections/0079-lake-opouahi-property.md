@@ -6,11 +6,11 @@
 
 - **(3)** The stratum above bed of Lake Opouahi vests in the trustees—
 
-  - **(a)** as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977; and
+  - **(a)** as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977; and
 
   - **(b)** as if it were vested under section 26 of the Reserves Act 1977.
 
-- **(4)** Bed of Lake Opouahi is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(4)** Bed of Lake Opouahi is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(5)** The reserve comprising bed of Lake Opouahi and the stratum above bed of Lake Opouahi is named Lake Opouahi Scenic Reserve.
 

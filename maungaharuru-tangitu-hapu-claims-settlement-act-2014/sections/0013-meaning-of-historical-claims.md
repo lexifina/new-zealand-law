@@ -44,7 +44,7 @@
 
   - **(b)** Wai 692—Napier Hospital and Health Services claim (negotiated by another Crown-approved mandated body on behalf of the Hapū); or
 
-  - **(c)** a claim that a member of the Maungaharuru-Tangitū Hapū, or a whānau, hapū, or group referred to in section 12(1)(b), had or may have that is founded on a right arising by virtue of being descended from a tipuna who is not a Maungaharuru-Tangitū Hapū tipuna; or
+  - **(c)** a claim that a member of the Maungaharuru-Tangitū Hapū, or a whānau, hapū, or group referred to in section 12(1)﻿(b), had or may have that is founded on a right arising by virtue of being descended from a tipuna who is not a Maungaharuru-Tangitū Hapū tipuna; or
 
   - **(d)** a claim that a representative entity had or may have that is based on a claim referred to in paragraph (c).
 

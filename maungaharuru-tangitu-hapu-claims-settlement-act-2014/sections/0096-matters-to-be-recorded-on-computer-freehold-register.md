@@ -30,4 +30,4 @@
 
   - **(b)** part of the stratum, the Registrar-General must ensure that the notifications referred to in paragraph (a) remain only on the computer freehold register for that part of the stratum that remains a reserve.
 
-- **(5)** The Registrar-General must comply with an application received in accordance with subsection (3)(a) or (4)(a) (as the case may be).
+- **(5)** The Registrar-General must comply with an application received in accordance with subsection (3)﻿(a) or (4)﻿(a) (as the case may be).
