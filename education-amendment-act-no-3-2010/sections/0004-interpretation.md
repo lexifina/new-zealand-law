@@ -53,5 +53,3 @@ Section 2(1) is amended by inserting the following definitions in their appropri
   - **(v)** a registered establishment; and
 
 - **(b)** may include work experience (other than work experience obtained by a student under section 71) as part of the programme that is approved by the provider of the secondary or tertiary component of the programme
-
-.

@@ -1,6 +1,6 @@
 # Section 28: Secretary may require information for proper administration of Act
 
-- **(1)** Section 144A(1)(c) is amended by omitting (within the meaning of section 35A(1)) of any private school registered under that section and substituting of any school registered under section 35A.
+- **(1)** Section 144A(1)﻿(c) is amended by omitting (within the meaning of section 35A(1)) of any private school registered under that section and substituting of any school registered under section 35A.
 
 - **(2)** Section 144A is amended by repealing subsection (2) and substituting the following subsection:
 

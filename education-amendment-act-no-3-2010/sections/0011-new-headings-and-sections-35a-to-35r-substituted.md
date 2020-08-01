@@ -182,7 +182,7 @@ The Secretary may at any time suspend the registration of a school registered un
 
 ## 35L: Duration of suspension
 
-- **(1)** Suspension under section 35J(2)(d) continues until the Secretary—
+- **(1)** Suspension under section 35J(2)﻿(d) continues until the Secretary—
 
   - **(a)** is satisfied that the managers of the school have complied with all requirements imposed by him or her under any of paragraphs (a) to (c) of section 35J(2); or
 
@@ -298,7 +298,7 @@ As soon as practicable after the end of each financial year during which a schoo
 
 - **(3)** The Secretary must not give a direction under subsection (2) unless he or she has also made all reasonable attempts to consult the student, the student's parents, the board, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or able to advise on or help with, the student's education or welfare.
 
-- **(4)** A direction under subsection (2)(b) overrides section 11M.
+- **(4)** A direction under subsection (2)﻿(b) overrides section 11M.
 
 - **(5)** To the extent that there is any inconsistency between this section and a contract of enrolment at the school, this section prevails.
 

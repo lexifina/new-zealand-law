@@ -1,8 +1,8 @@
 # Section 32: Information, withdrawals, and refunds
 
-- **(1)** Section 236A(1)(c) is amended by inserting domestic after every.
+- **(1)** Section 236A(1)﻿(c) is amended by inserting domestic after every.
 
-- **(2)** Section 236A(1)(d) is amended by—
+- **(2)** Section 236A(1)﻿(d) is amended by—
 
   - **(a)** inserting domestic after every; and
 
@@ -20,13 +20,13 @@
 
 - **(4)** Section 236A is amended by repealing subsection (2) and substituting the following subsection:
 
-  - **(2)** If a student has made any payment or payments to an establishment in respect of the student's enrolment or participation in a course of study or training before the expiry of the period for withdrawal from the course specified in subsection (1)(c), (e), or (g) (as the case may be),—
+  - **(2)** If a student has made any payment or payments to an establishment in respect of the student's enrolment or participation in a course of study or training before the expiry of the period for withdrawal from the course specified in subsection (1)﻿(c), (e), or (g) (as the case may be),—
 
     - **(a)** the establishment must ensure that there is paid to an independent person approved by the Qualifications Authority for the purpose out of that payment or those payments, to be held in trust to be available for refund to the student under paragraph (d), (f), or (h) of subsection (1) (as the case may be), an amount equal to the amount required to be refunded to the student under that paragraph; and
 
-    - **(b)** if satisfied that the student withdrew from the course within the period specified in subsection (1)(c), (e), or (g) (as the case may be), the person must pay the amount held to the student; and
+    - **(b)** if satisfied that the student withdrew from the course within the period specified in subsection (1)﻿(c), (e), or (g) (as the case may be), the person must pay the amount held to the student; and
 
-    - **(c)** if satisfied that the student did not withdraw from the course within the period specified in subsection (1)(c), (e), or (g) (as the case may be), the person must (as the case requires) pay the amount held to the establishment, or hold it for the establishment's creditors.
+    - **(c)** if satisfied that the student did not withdraw from the course within the period specified in subsection (1)﻿(c), (e), or (g) (as the case may be), the person must (as the case requires) pay the amount held to the establishment, or hold it for the establishment's creditors.
 
 - **(5)** Section 236A is amended by adding the following subsection:
 

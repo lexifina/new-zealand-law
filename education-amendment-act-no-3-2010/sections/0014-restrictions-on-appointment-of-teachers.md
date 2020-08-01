@@ -10,7 +10,7 @@ Section 120A is amended by repealing subsection (1) and substituting the followi
 
     - **(ii)** who has not since been registered again; or
 
-  - **(b)** any person whose practising certificate is suspended under section 139AU or 139AW(1)(d); or
+  - **(b)** any person whose practising certificate is suspended under section 139AU or 139AW(1)﻿(d); or
 
   - **(c)** any person whose authorisation has been cancelled, and who has not since—
 
@@ -18,4 +18,4 @@ Section 120A is amended by repealing subsection (1) and substituting the followi
 
     - **(ii)** been registered as a teacher; or
 
-  - **(d)** any person whose limited authority to teach is suspended under section 139AU or 139AW(1)(d).
+  - **(d)** any person whose limited authority to teach is suspended under section 139AU or 139AW(1)﻿(d).

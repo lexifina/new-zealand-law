@@ -4,7 +4,7 @@ The following section is inserted after section 236A:
 
 ## 236AB: Refund requirements set by *Gazette* notice
 
-- **(1)** The Minister must specify, by notice in the *Gazette*, for the purposes of refunds under section 236A(1)(f),—
+- **(1)** The Minister must specify, by notice in the *Gazette*, for the purposes of refunds under section 236A(1)﻿(f),—
 
   - **(a)** the period within which a foreign student may withdraw from a course of 3 months or more and be entitled to a refund under that section; and
 

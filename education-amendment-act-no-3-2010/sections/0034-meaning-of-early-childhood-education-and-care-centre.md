@@ -8,6 +8,4 @@
 
     - **(ii)** able to resume responsibility for the children at short notice:
 
-  .
-
 - **(2)** Section 310(3) is amended by inserting any of paragraphs (a) to (h) or paragraph (i) of after described in in each place where it appears.

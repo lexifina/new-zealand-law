@@ -66,7 +66,7 @@ A *secondary-tertiary programme* means a full-time programme for a participating
 
   - **(b)** provide the Secretary with a copy of the plan.
 
-- **(2)** A provider group that alters any plan provided to the Secretary under subsection (1)(b) must provide the Secretary with a copy of the changed plan as soon as practicable.
+- **(2)** A provider group that alters any plan provided to the Secretary under subsection (1)﻿(b) must provide the Secretary with a copy of the changed plan as soon as practicable.
 
 ## 31E: Report to Secretary by provider group
 
@@ -112,7 +112,7 @@ The Minister may, by notice in the *Gazette*, recognise as a lead provider of se
 
   - **(f)** an employer providing work experience under the programme.
 
-- **(3)** The Secretary may withdraw his or her agreement under subsection (1)(a), or his or her approval under subsection (1)(b), by giving at least 6 months' notice in writing to the lead provider.
+- **(3)** The Secretary may withdraw his or her agreement under subsection (1)﻿(a), or his or her approval under subsection (1)﻿(b), by giving at least 6 months' notice in writing to the lead provider.
 
 ## 31H: Government policies or priorities
 
