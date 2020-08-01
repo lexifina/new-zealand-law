@@ -46,21 +46,7 @@ In this Act, unless the context otherwise requires,—
 
 **Deputy Commissioner** means the Deputy State Services Commissioner appointed under section 12
 
-**education service** means—
-
-- **(a)** service in the employment of—
-
-  - **(i)** any State school; or
-
-  - **(ii)** any integrated school within the meaning of Part 33 of the Education Act 1989; or
-
-  - **(iii)** any tertiary institution; or
-
-  - **(iv)** any other educational institution for which a separate employer for the purposes of this Act is designated by any enactment or by the Minister:
-
-- **(b)** service as a registered teacher in the employment of any free kindergarten association that controls a free kindergarten within the meaning of section 120 of the Education Act 1989:
-
-- **(c)** service as a teacher in the employment of the Secretary under section 91N of the Education Act 1989
+**education service** has the same meaning as in section 10(7) of the Education and Training Act 2020
 
 **employee**, in relation to the State services,—
 
@@ -71,26 +57,6 @@ In this Act, unless the context otherwise requires,—
   - **(i)**
 
   - **(ii)**
-
-**employer**,—
-
-- **(a)** in relation to any institution that is subject to Part 9 of the Education Act 1989, means—
-
-  - **(i)** the Board of Trustees; or
-
-  - **(ii)** where a Commissioner has been appointed under the Education Act 1989 to act in place of the Board of Trustees, that Commissioner:
-
-- **(b)** in relation to any free kindergarten within the meaning of section 120 of the Education Act 1989, means the free kindergarten association by which that free kindergarten is controlled:
-
-- **(c)** in relation to any tertiary education institution, means the chief executive of that institution:
-
-- **(d)** in relation to any other institution, means—
-
-  - **(i)** the person or body designated by any enactment as the employer for the purposes of this Act in respect of that institution; and
-
-  - **(ii)** where no such person or body is so designated, means any person or body designated for that purpose by the Minister:
-
-- **(e)** in relation to the employment of a person as a teacher under section 91N of the Education Act 1989, means the Secretary (as defined in section 2(1) of that Act)
 
 **employment agreement** means a contract of service
 
@@ -162,7 +128,7 @@ In this Act, unless the context otherwise requires,—
 
 **strike** has the meaning given to it by section 81 of the Employment Relations Act 2000
 
-**tertiary education institution** means an institution within the meaning of section 159(1) of the Education Act 1989
+**tertiary education institution** has the same meaning as institution in section 10(1) of the Education and Training Act 2020
 
 **union** means a union registered under Part 4 of the Employment Relations Act 2000.
 
@@ -184,20 +150,11 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Crown Research Institute*: inserted, on 25 January 2005, by section 4(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 *department*: replaced, on 18 July 2013, by section 6(4) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 *departmental agency*: inserted, on 18 July 2013, by section 6(7) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 2 *education service*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *education service* paragraph (a)﻿(ii): amended, on 19 May 2017, by section 161(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
-- Section 2 *education service* paragraph (a)﻿(iii): replaced, on 29 October 2016, by section 107 of the Education Legislation Act 2016 (2016 No 72).
-- Section 2 *education service* paragraph (a)﻿(iii): amended, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
-- Section 2 *education service* paragraph (b): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
-- Section 2 *education service* paragraph (c): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+- Section 2 *education service*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2 *employee* paragraph (b): amended, on 18 July 2013, by section 6(5)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 *employee* paragraph (b)﻿(i): repealed, on 18 July 2013, by section 6(5)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 *employee* paragraph (b)﻿(ii): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *employer* paragraph (a)﻿(ii): amended, on 22 October 2003, by section 3 of the State Sector Amendment Act (No 2) 2003 (2003 No 98).
-- Section 2 *employer* paragraph (b): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *employer* paragraph (b): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
-- Section 2 *employer* paragraph (c): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *employer* paragraph (e): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+- Section 2 *employer*: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2 *employment agreement*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 *employment contract*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 *health service*: repealed, on 1 January 2001, by section 108(a) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -219,6 +176,6 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *State services* paragraph (c)﻿(vi): substituted, on 25 January 2005, by section 4(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 *stewardship*: inserted, on 18 July 2013, by section 6(7) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 *strike*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *tertiary education institution*: inserted, on 25 January 2005, by section 4(5) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *tertiary education institution*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2 *union*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 *university*: repealed, on 25 January 2005, by section 17(a) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

@@ -1,7 +1,7 @@
 # Section 77F: Duty to act independently
 
-In matters relating to decisions on individual employees (whether matters relating to the appointment, promotion, demotion, transfer, disciplining, or the cessation of the employment of any employee, or other matters), the employer shall act independently.
+*[repealed]*
 
 ## History
 
-- Section 77F: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+- Section 77F: repealed, on 1 August 2020, by section 669(3)﻿(g) of the Education and Training Act 2020 (2020 No 38).

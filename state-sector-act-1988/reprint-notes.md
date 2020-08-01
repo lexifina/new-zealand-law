@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): sections 668, 669(3)﻿(g)
+
 State Sector (Social Wellbeing Agency) Order 2020
 
 State Sector (Cancer Control Agency) Order 2019
@@ -29,10 +31,6 @@ Statutes Amendment Act 2019 (2019 No 56):
 Part 42
 
 State Sector (Office for Māori Crown Relations—Te Arawhiti) Order 2018
-
-Education Amendment Act 2018 (2018 No 40): section 24
-
-Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12(1)
 
 State Sector and Crown Entities Reform Act 2018 (2018 No 31):
 Part 2
@@ -45,8 +43,6 @@ State Sector (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency
 
 Statutes Repeal Act 2017 (2017 No 23): sections 3(2), 4(1)
 
-Education (Update) Amendment Act 2017 (2017 No 20): section 161(1)
-
 State Sector (Social Investment Agency) Order 2017 (LI 2017/67): clause 3
 
 Intelligence and Security Act 2017 (2017 No 10): sections 331, 332
@@ -54,16 +50,11 @@ Intelligence and Security Act 2017 (2017 No 10): sections 331, 332
 Statutes Amendment Act 2016 (2016 No 104):
 Part 27
 
-Education Legislation Act 2016 (2016 No 72):
-Part 2 subpart 5
-
 State Sector (Ministry for Women) Order 2015
 
 State Sector (Ministry for Pacific Peoples) Order 2015
 
 State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014
-
-Employment Relations Amendment Act 2014 (2014 No 61): section 78
 
 State Sector Amendment Act (No 2) 2013
 
@@ -89,8 +80,6 @@ State Sector (New Zealand Food Safety Authority) Order 2010
 
 State Sector (Department of Child, Youth and Family Services) Order 2006
 
-Education Amendment Act 2006 (2006 No 19): section 58
-
 Public Records Act 2005 (2005 No 40): section 67(1)
 
 State Sector Amendment Act (No 2) 2004
@@ -99,11 +88,7 @@ Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
 State Sector (Department of Building and Housing) Order 2004
 
-State Sector Amendment Act 2004
-
 State Sector (Ministry of Youth Affairs) Order 2003
-
-State Sector Amendment Act (No 2) 2003
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
@@ -116,8 +101,6 @@ Government Communications Security Bureau Act 2003 (2003 No 9): section 33
 Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): section 4(1)
 
 Public Trust Act 2001 (2001 No 100): section 170(1)
-
-Education Standards Act 2001 (2001 No 88): section 83
 
 Public Audit Act 2001 (2001 No 10): section 53
 

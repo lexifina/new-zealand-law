@@ -1,7 +1,7 @@
 # Section 77IC: Reappointment of chief executive
 
-A Council may reappoint its existing chief executive for a further term without first notifying the impending vacancy or examining other applicants.
+*[repealed]*
 
 ## History
 
-- Section 77IC: inserted, on 19 December 1989, by section 22 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 77IC: repealed, on 1 August 2020, by section 669(3)﻿(g) of the Education and Training Act 2020 (2020 No 38).

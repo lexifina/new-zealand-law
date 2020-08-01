@@ -1,7 +1,7 @@
 # Section 77: Immunity for education service chief executives and employees
 
-Education service chief executives and employees are immune from liability in civil proceedings for good-faith actions or omissions in pursuance or intended pursuance of their duties, functions, or powers.
+*[repealed]*
 
 ## History
 
-- Section 77: replaced, on 18 July 2013, by section 55 of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 77: repealed, on 1 August 2020, by section 669(3)﻿(g) of the Education and Training Act 2020 (2020 No 38).

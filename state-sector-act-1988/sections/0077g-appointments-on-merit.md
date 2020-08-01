@@ -1,7 +1,7 @@
 # Section 77G: Appointments on merit
 
-An employer in making an appointment under this Act shall give preference to the person who is best suited to the position.
+*[repealed]*
 
 ## History
 
-- Section 77G: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+- Section 77G: repealed, on 1 August 2020, by section 669(3)﻿(g) of the Education and Training Act 2020 (2020 No 38).

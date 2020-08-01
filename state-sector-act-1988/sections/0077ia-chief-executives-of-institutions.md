@@ -1,8 +1,7 @@
 # Section 77IA: Chief executives of institutions
 
-Notwithstanding anything to the contrary in any other enactment, the appointment and conditions of employment of every chief executive of a tertiary education institution shall be determined under this Act and not otherwise.
+*[repealed]*
 
 ## History
 
-- Section 77IA: inserted, on 19 December 1989, by section 22 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 77IA: amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77IA: repealed, on 1 August 2020, by section 669(3)﻿(g) of the Education and Training Act 2020 (2020 No 38).

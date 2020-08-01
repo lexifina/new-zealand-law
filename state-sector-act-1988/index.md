@@ -159,50 +159,50 @@
 
 ### Part 7: Education service
 
-> Part 7: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
+> Part 7: repealed, on 1 August 2020, by section 669(3)﻿(g) of the Education and Training Act 2020 (2020 No 38).
 
-- [Section 73: Application of Employment Relations Act 2000](sections/0073-application-of-employment-relations-act-2000.md)
-- [Section 74: Negotiation of conditions of employment](sections/0074-negotiation-of-conditions-of-employment.md)
-- [Section 74AA: Commissioner's powers when collective agreements are negotiated](sections/0074aa-commissioner-s-powers-when-collective-agreements-are-negotiated.md)
-- [Section 74AB: Boards of Trustees indemnified by Commissioner](sections/0074ab-boards-of-trustees-indemnified-by-commissioner.md)
-- [Section 74AC: Strikes in schools to be notified](sections/0074ac-strikes-in-schools-to-be-notified.md)
-- [Section 74AD: Employers to notify Commissioner about participation in strikes](sections/0074ad-employers-to-notify-commissioner-about-participation-in-strikes.md)
-- [Section 74A: Personal grievances and disputes](sections/0074a-personal-grievances-and-disputes.md)
-- [Section 74B: Delegation of Commissioner's powers](sections/0074b-delegation-of-commissioner-s-powers.md)
-- [Section 74C: Negotiation of conditions of employment for employees of tertiary education institutions](sections/0074c-negotiation-of-conditions-of-employment-for-employees-of-tertiary-educ.md)
-- [Section 74D: Senior positions at tertiary education institutions](sections/0074d-senior-positions-at-tertiary-education-institutions.md)
-- [Section 75: Actual conditions of employment](sections/0075-actual-conditions-of-employment.md)
-- [Section 76: Offence to attempt to influence employer](sections/0076-offence-to-attempt-to-influence-employer.md)
-- [Section 77: Immunity for education service chief executives and employees](sections/0077-immunity-for-education-service-chief-executives-and-employees.md)
+- [Section 73: Application of Employment Relations Act 2000](sections/0073-application-of-employment-relations-act-2000.md) *(repealed)*
+- [Section 74: Negotiation of conditions of employment](sections/0074-negotiation-of-conditions-of-employment.md) *(repealed)*
+- [Section 74AA: Commissioner's powers when collective agreements are negotiated](sections/0074aa-commissioner-s-powers-when-collective-agreements-are-negotiated.md) *(repealed)*
+- [Section 74AB: Boards of Trustees indemnified by Commissioner](sections/0074ab-boards-of-trustees-indemnified-by-commissioner.md) *(repealed)*
+- [Section 74AC: Strikes in schools to be notified](sections/0074ac-strikes-in-schools-to-be-notified.md) *(repealed)*
+- [Section 74AD: Employers to notify Commissioner about participation in strikes](sections/0074ad-employers-to-notify-commissioner-about-participation-in-strikes.md) *(repealed)*
+- [Section 74A: Personal grievances and disputes](sections/0074a-personal-grievances-and-disputes.md) *(repealed)*
+- [Section 74B: Delegation of Commissioner's powers](sections/0074b-delegation-of-commissioner-s-powers.md) *(repealed)*
+- [Section 74C: Negotiation of conditions of employment for employees of tertiary education institutions](sections/0074c-negotiation-of-conditions-of-employment-for-employees-of-tertiary-educ.md) *(repealed)*
+- [Section 74D: Senior positions at tertiary education institutions](sections/0074d-senior-positions-at-tertiary-education-institutions.md) *(repealed)*
+- [Section 75: Actual conditions of employment](sections/0075-actual-conditions-of-employment.md) *(repealed)*
+- [Section 76: Offence to attempt to influence employer](sections/0076-offence-to-attempt-to-influence-employer.md) *(repealed)*
+- [Section 77: Immunity for education service chief executives and employees](sections/0077-immunity-for-education-service-chief-executives-and-employees.md) *(repealed)*
 - [Section 77AA: Offence to attempt to influence employer](sections/0077aa-offence-to-attempt-to-influence-employer.md) *(repealed)*
 - [Section 77AB: Protection from liability](sections/0077ab-protection-from-liability.md) *(repealed)*
 
 ### Part 7A: Personnel provisions in relation to education service
 
-> Part 7A: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+> Part 7A: repealed, on 1 August 2020, by section 669(3)﻿(g) of the Education and Training Act 2020 (2020 No 38).
 
-- [Section 77A: General principles](sections/0077a-general-principles.md)
-- [Section 77B: Code of conduct](sections/0077b-code-of-conduct.md)
-- [Section 77C: Performance of teachers](sections/0077c-performance-of-teachers.md)
-- [Section 77D: Equal employment opportunities](sections/0077d-equal-employment-opportunities.md)
-- [Section 77E: Employees of institutions](sections/0077e-employees-of-institutions.md)
-- [Section 77F: Duty to act independently](sections/0077f-duty-to-act-independently.md)
-- [Section 77G: Appointments on merit](sections/0077g-appointments-on-merit.md)
-- [Section 77H: Obligation to notify vacancies](sections/0077h-obligation-to-notify-vacancies.md)
-- [Section 77HA: Restriction of compensation for technical redundancy arising from closure or merger of schools](sections/0077ha-restriction-of-compensation-for-technical-redundancy-arising-from-clos.md)
-- [Section 77HB: Appointment of employees following closure or merger of schools](sections/0077hb-appointment-of-employees-following-closure-or-merger-of-schools.md)
-- [Section 77I: Acting appointments](sections/0077i-acting-appointments.md)
+- [Section 77A: General principles](sections/0077a-general-principles.md) *(repealed)*
+- [Section 77B: Code of conduct](sections/0077b-code-of-conduct.md) *(repealed)*
+- [Section 77C: Performance of teachers](sections/0077c-performance-of-teachers.md) *(repealed)*
+- [Section 77D: Equal employment opportunities](sections/0077d-equal-employment-opportunities.md) *(repealed)*
+- [Section 77E: Employees of institutions](sections/0077e-employees-of-institutions.md) *(repealed)*
+- [Section 77F: Duty to act independently](sections/0077f-duty-to-act-independently.md) *(repealed)*
+- [Section 77G: Appointments on merit](sections/0077g-appointments-on-merit.md) *(repealed)*
+- [Section 77H: Obligation to notify vacancies](sections/0077h-obligation-to-notify-vacancies.md) *(repealed)*
+- [Section 77HA: Restriction of compensation for technical redundancy arising from closure or merger of schools](sections/0077ha-restriction-of-compensation-for-technical-redundancy-arising-from-clos.md) *(repealed)*
+- [Section 77HB: Appointment of employees following closure or merger of schools](sections/0077hb-appointment-of-employees-following-closure-or-merger-of-schools.md) *(repealed)*
+- [Section 77I: Acting appointments](sections/0077i-acting-appointments.md) *(repealed)*
 
 ### Part 7B: Senior appointments in education service
 
-> Part 7B: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+> Part 7B: repealed, on 1 August 2020, by section 669(3)﻿(g) of the Education and Training Act 2020 (2020 No 38).
 
-- [Section 77IA: Chief executives of institutions](sections/0077ia-chief-executives-of-institutions.md)
-- [Section 77IB: Appointment of chief executive](sections/0077ib-appointment-of-chief-executive.md)
-- [Section 77IC: Reappointment of chief executive](sections/0077ic-reappointment-of-chief-executive.md)
-- [Section 77ID: Conditions of employment of chief executive](sections/0077id-conditions-of-employment-of-chief-executive.md)
-- [Section 77IE: Removal from office](sections/0077ie-removal-from-office.md)
-- [Section 77IF: Acting chief executive](sections/0077if-acting-chief-executive.md)
+- [Section 77IA: Chief executives of institutions](sections/0077ia-chief-executives-of-institutions.md) *(repealed)*
+- [Section 77IB: Appointment of chief executive](sections/0077ib-appointment-of-chief-executive.md) *(repealed)*
+- [Section 77IC: Reappointment of chief executive](sections/0077ic-reappointment-of-chief-executive.md) *(repealed)*
+- [Section 77ID: Conditions of employment of chief executive](sections/0077id-conditions-of-employment-of-chief-executive.md) *(repealed)*
+- [Section 77IE: Removal from office](sections/0077ie-removal-from-office.md) *(repealed)*
+- [Section 77IF: Acting chief executive](sections/0077if-acting-chief-executive.md) *(repealed)*
 - [Section 77J: Appointments of senior staff](sections/0077j-appointments-of-senior-staff.md) *(repealed)*
 - [Section 77K: Conditions of employment of principals](sections/0077k-conditions-of-employment-of-principals.md) *(repealed)*
 - [Section 77L: Conditions of employment of senior staff (other than principals)](sections/0077l-conditions-of-employment-of-senior-staff-other-than-principals.md) *(repealed)*
