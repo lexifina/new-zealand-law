@@ -4,6 +4,6 @@
 
 - **(2)** The fee simple estate in the Tarakaipa Island urupā then vests in the trustees of the Te Runanga o Ngāti Kuia Trust.
 
-- **(3)** The Tarakaipa Island urupā is then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** The Tarakaipa Island urupā is then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** The reserve is named Oaie Scenic Reserve.

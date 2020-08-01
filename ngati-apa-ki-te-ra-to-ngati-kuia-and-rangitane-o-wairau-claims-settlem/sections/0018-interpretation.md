@@ -30,9 +30,9 @@
 
   **conservation protocol**—
 
-  - **(a)** means a protocol issued by the Minister of Conservation under section 30(1)(a); and
+  - **(a)** means a protocol issued by the Minister of Conservation under section 30(1)﻿(a); and
 
-  - **(b)** includes any amendments made to the protocol under section 30(1)(b)
+  - **(b)** includes any amendments made to the protocol under section 30(1)﻿(b)
 
   **conservation protocol area** means the area shown on the map attached to a conservation protocol
 
@@ -116,9 +116,9 @@
 
   **fisheries protocol**—
 
-  - **(a)** means a protocol issued by the Minister for Primary Industries under section 30(1)(a); and
+  - **(a)** means a protocol issued by the Minister for Primary Industries under section 30(1)﻿(a); and
 
-  - **(b)** includes any amendments made to the protocol under section 30(1)(b)
+  - **(b)** includes any amendments made to the protocol under section 30(1)﻿(b)
 
   **fisheries protocol area** means the area shown on the map attached to a fisheries protocol, together with the adjacent waters
 
@@ -150,9 +150,9 @@
 
   **minerals protocol**—
 
-  - **(a)** means a protocol issued by the Minister of Energy and Resources under section 30(1)(a); and
+  - **(a)** means a protocol issued by the Minister of Energy and Resources under section 30(1)﻿(a); and
 
-  - **(b)** includes any amendments made to the protocol under section 30(1)(b)
+  - **(b)** includes any amendments made to the protocol under section 30(1)﻿(b)
 
   **minerals protocol area** means the area shown on the map attached to a minerals protocol, together with the adjacent waters
 
@@ -164,9 +164,9 @@
 
   **protocol**—
 
-  - **(a)** means a protocol issued under section 30(1)(a); and
+  - **(a)** means a protocol issued under section 30(1)﻿(a); and
 
-  - **(b)** includes any amendments made to the protocol under section 30(1)(b)
+  - **(b)** includes any amendments made to the protocol under section 30(1)﻿(b)
 
   **public work** has the meaning given by section 2 of the Public Works Act 1981
 
@@ -232,9 +232,9 @@
 
   **taonga tūturu protocol**—
 
-  - **(a)** means a protocol issued by the Minister for Arts, Culture and Heritage under section 30(1)(a); and
+  - **(a)** means a protocol issued by the Minister for Arts, Culture and Heritage under section 30(1)﻿(a); and
 
-  - **(b)** includes any amendments made to the protocol under section 30(1)(b)
+  - **(b)** includes any amendments made to the protocol under section 30(1)﻿(b)
 
   **trustees** means the trustees of a trust acting in their capacity as trustees
 

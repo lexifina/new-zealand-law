@@ -1,6 +1,6 @@
 # Section 141: Council must invite and have regard to advice
 
-- **(1)** A relevant council must comply with this section before performing any action referred to in section 140(1)(a) to (c).
+- **(1)** A relevant council must comply with this section before performing any action referred to in section 140(1)﻿(a) to (c).
 
 - **(2)** The council must provide a written invitation to the advisory committee to provide written advice in relation to the action.
 

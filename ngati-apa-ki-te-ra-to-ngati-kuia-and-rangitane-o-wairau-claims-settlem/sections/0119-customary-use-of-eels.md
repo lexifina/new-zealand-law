@@ -12,7 +12,7 @@
 
 - **(3)** If the Minister of Conservation is deciding whether to grant a consent, and information about the eel population or the adverse effects of the proposed taking of eels is absent, uncertain, unreliable, or inadequate, the Minister—
 
-  - **(a)** must be cautious in deciding whether the requirement in subsection (2)(c) is met; and
+  - **(a)** must be cautious in deciding whether the requirement in subsection (2)﻿(c) is met; and
 
   - **(b)** must not use the absence, uncertainty, unreliability, or inadequacy of the information as a reason for granting the consent.
 

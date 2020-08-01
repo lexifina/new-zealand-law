@@ -6,9 +6,9 @@
 
   - **(a)** a person may exercise a right under section 122 or 123 despite not having any authorisation required by the conservation legislation; and
 
-  - **(b)** a permit is not required under section 8(1)(a) of the Crown Minerals Act 1991 to exercise a right under section 122(1).
+  - **(b)** a permit is not required under section 8(1)﻿(a) of the Crown Minerals Act 1991 to exercise a right under section 122(1).
 
-- **(3)** To avoid doubt, an activity that is not performed by exercising a right under section 122(1) may require a permit under section 8(1)(a) of the Crown Minerals Act 1991.
+- **(3)** To avoid doubt, an activity that is not performed by exercising a right under section 122(1) may require a permit under section 8(1)﻿(a) of the Crown Minerals Act 1991.
 
 - **(4)** The rights under sections 122 and 123 do not apply in relation to any part of a riverbed that is—
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 125(4)(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 125(4)﻿(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

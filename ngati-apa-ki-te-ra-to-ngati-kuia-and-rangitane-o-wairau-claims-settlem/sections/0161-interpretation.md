@@ -30,7 +30,7 @@ In this subpart and Schedule 4, unless the context requires another meaning,—
 
   - **(iv)** remove an improvement, a fixture, or a fitting from the land
 
-**expiry date**, for an offer, means its expiry date under sections 164(2)(a) and 165
+**expiry date**, for an offer, means its expiry date under sections 164(2)﻿(a) and 165
 
 **general RFR land** means land described in part 3 of the attachments schedule of the deed of settlement for a settlement iwi if, on the settlement date, the land is—
 

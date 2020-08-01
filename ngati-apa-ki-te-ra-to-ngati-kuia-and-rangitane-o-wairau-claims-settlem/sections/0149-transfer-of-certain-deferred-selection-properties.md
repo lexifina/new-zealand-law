@@ -26,4 +26,4 @@
 
   - **(b)** the reservation of any part of the property as any class of reserve subject to the Reserves Act 1977 is revoked.
 
-- **(3)** Sections 24 and 25 of the Reserves Act 1977 do not apply to the revocation of reserve status under subsection (2)(b).
+- **(3)** Sections 24 and 25 of the Reserves Act 1977 do not apply to the revocation of reserve status under subsection (2)﻿(b).

@@ -8,7 +8,7 @@
 
   - **(c)** the specified area RFR land; and
 
-  - **(d)** land obtained in exchange for a disposal of RFR land under section 175(1)(c) or 176.
+  - **(d)** land obtained in exchange for a disposal of RFR land under section 175(1)﻿(c) or 176.
 
 - **(2)** However, land ceases to be RFR land if—
 

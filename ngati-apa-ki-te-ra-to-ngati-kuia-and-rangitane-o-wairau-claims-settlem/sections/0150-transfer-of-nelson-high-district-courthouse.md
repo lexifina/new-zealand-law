@@ -22,18 +22,18 @@
 
   - **(a)** sections 48A, 114, and 115 of the Reserves Act 1977 apply to the courthouse site, despite sections 48A(6), 114(5), and 115(6) of that Act; and
 
-  - **(b)** sections 78(1)(a), 79 to 81, and 88 of the Reserves Act 1977 do not apply in relation to the courthouse site; and
+  - **(b)** sections 78(1)﻿(a), 79 to 81, and 88 of the Reserves Act 1977 do not apply in relation to the courthouse site; and
 
   - **(c)** if the reservation under subsection (4) is revoked under section 24 of the Reserves Act 1977 in relation to all or part of the courthouse site, section 25 (except subsection (2)) of that Act does not apply to the revocation; and
 
   - **(d)** section 107 applies to the courthouse site as if it were a reserve site that vested in trustees under subpart 4 of Part 2.
 
-- **(9)** The Registrar-General must, upon the registration of the transfer of the courthouse site, record on any computer freehold register for the site that the land is subject to subsection (8)(d).
+- **(9)** The Registrar-General must, upon the registration of the transfer of the courthouse site, record on any computer freehold register for the site that the land is subject to subsection (8)﻿(d).
 
 - **(10)** If the reservation under subsection (4) is revoked in relation to—
 
-  - **(a)** all of the courthouse site, then the Director-General must apply in writing to the Registrar-General to remove from any computer freehold register for the site the notification that the site is subject to subsection (8)(d); or
+  - **(a)** all of the courthouse site, then the Director-General must apply in writing to the Registrar-General to remove from any computer freehold register for the site the notification that the site is subject to subsection (8)﻿(d); or
 
   - **(b)** part of the courthouse site, then the Registrar-General must ensure that the notification referred to in paragraph (a) remains only on any computer freehold register for the part of the site that remains a reserve.
 
-- **(11)** The Registrar-General must comply with an application received in accordance with subsection (10)(a).
+- **(11)** The Registrar-General must comply with an application received in accordance with subsection (10)﻿(a).

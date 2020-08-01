@@ -4,7 +4,7 @@
 
 - **(2)** The fee simple estate in Aorere Scenic Reserve then vests in the trustees of the Ngāti Apa ki te Rā Tō Trust.
 
-- **(3)** Aorere Scenic Reserve is then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** Aorere Scenic Reserve is then declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** The reserve is named Aorere Scenic Reserve.
 

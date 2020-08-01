@@ -12,7 +12,7 @@
 
     - **(iii)** a share vests in the trustees of the Rangitāne o Wairau Settlement Trust; and
 
-  - **(b)** under section 114(2)(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014,—
+  - **(b)** under section 114(2)﻿(a) of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014,—
 
     - **(i)** a share vests in the trustees of Te Pātaka a Ngāti Kōata; and
 
