@@ -10,9 +10,9 @@
 
   - **(d)** the Local Government Official Information and Meetings Act 1987.
 
-- **(2)** Clauses 6(1)(b), 12, 30(3) and (7), and 31(1) and (2) of Schedule 7 of the Local Government Act 2002 apply only to the members of the LLB appointed by the Council.
+- **(2)** Clauses 6(1)﻿(b), 12, 30(3) and (7), and 31(1) and (2) of Schedule 7 of the Local Government Act 2002 apply only to the members of the LLB appointed by the Council.
 
-- **(3)** Clauses 23(3)(b), 26(1), (3), and (4), 27, 30(5) and (9)(b), and 31(3), (4), and (6) of Schedule 7 of the Local Government Act 2002 do not apply to the LLB.
+- **(3)** Clauses 23(3)﻿(b), 26(1), (3), and (4), 27, 30(5) and (9)﻿(b), and 31(3), (4), and (6) of Schedule 7 of the Local Government Act 2002 do not apply to the LLB.
 
 - **(4)** To the extent that the rest of Schedule 7 of the Local Government Act 2002 is applicable, it applies to the LLB subject to all references to—
 

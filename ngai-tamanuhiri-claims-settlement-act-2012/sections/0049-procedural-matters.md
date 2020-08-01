@@ -6,7 +6,7 @@
 
   - **(a)** appoint a chairperson or co-chairpersons and a deputy chairperson of the LLB and state the terms of those appointments; and
 
-  - **(b)** state the terms of the appointments of the members appointed under section 44(1)(a) to (c); and
+  - **(b)** state the terms of the appointments of the members appointed under section 44(1)﻿(a) to (c); and
 
   - **(c)** adopt a quorum for meetings of the LLB; and
 

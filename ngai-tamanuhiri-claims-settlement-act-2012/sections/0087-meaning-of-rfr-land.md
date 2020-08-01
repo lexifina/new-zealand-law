@@ -8,7 +8,7 @@
 
   - **(c)** deferred Muriwai School RFR land; and
 
-  - **(d)** land obtained in exchange for a disposal of RFR land under section 100(1)(c) or 101.
+  - **(d)** land obtained in exchange for a disposal of RFR land under section 100(1)﻿(c) or 101.
 
 - **(2)** However, land ceases to be RFR land if—
 

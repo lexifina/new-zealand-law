@@ -42,6 +42,6 @@
 
 - **(2)** However, **historical claims** does not include any claim that—
 
-  - **(a)** a member of Ngai Tāmanuhiri, or a whānau, hapū, or other group referred to in section 11(1)(c) may have that is founded on a right arising as a result of being descended from an ancestor not referred to in section 11(1)(a); or
+  - **(a)** a member of Ngai Tāmanuhiri, or a whānau, hapū, or other group referred to in section 11(1)﻿(c) may have that is founded on a right arising as a result of being descended from an ancestor not referred to in section 11(1)﻿(a); or
 
   - **(b)** a representative entity may have, to the extent that the claim is, or is based on, a claim referred to in paragraph (a).

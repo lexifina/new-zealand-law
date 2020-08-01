@@ -28,6 +28,6 @@ In this Part, unless the context otherwise requires,—
 
 **relevant subsidiary** means the Ngai Tāmanuhiri Asset Holding Company incorporated under company number 1766684
 
-**taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007
+**taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007
 
 **TTPT trustees** has the meaning given to **trustees** in section 10.

@@ -22,4 +22,4 @@
 
 - **(4)** In exercising the powers conferred by this subpart, the Crown is not required to comply with any other enactment that would otherwise regulate or apply to the transfer of a relevant property.
 
-- **(5)** Subsection (4) is subject to subsection (2)(a) and (b)(i) and (ii).
+- **(5)** Subsection (4) is subject to subsection (2)﻿(a) and (b)﻿(i) and (ii).

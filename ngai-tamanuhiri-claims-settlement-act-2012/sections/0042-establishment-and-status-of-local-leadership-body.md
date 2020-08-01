@@ -2,7 +2,7 @@
 
 - **(1)** The LLB is established as a statutory body.
 
-- **(2)** Despite the membership of the LLB provided for by section 44(1)(a) to (c), the LLB is a joint committee of the Council for the purposes of clause 30(1)(b) of Schedule 7 of the Local Government Act 2002.
+- **(2)** Despite the membership of the LLB provided for by section 44(1)﻿(a) to (c), the LLB is a joint committee of the Council for the purposes of clause 30(1)﻿(b) of Schedule 7 of the Local Government Act 2002.
 
 - **(3)** Despite Schedule 7 of the Local Government Act 2002, the LLB—
 

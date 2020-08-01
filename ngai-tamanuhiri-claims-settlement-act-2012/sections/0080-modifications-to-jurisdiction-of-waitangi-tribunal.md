@@ -4,7 +4,7 @@
 
 - **(2)** The Crown must advise the Waitangi Tribunal of any change to the Crown interest in order to inform the Tribunal of the extent of the Tribunal's jurisdiction for the purpose of subsection (1).
 
-- **(3)** The recommendations that the Waitangi Tribunal may make under section 8HB(1)(a) of the Treaty of Waitangi Act 1975—
+- **(3)** The recommendations that the Waitangi Tribunal may make under section 8HB(1)﻿(a) of the Treaty of Waitangi Act 1975—
 
   - **(a)** are limited to recommendations on the transfer of the Crown interest; but
 

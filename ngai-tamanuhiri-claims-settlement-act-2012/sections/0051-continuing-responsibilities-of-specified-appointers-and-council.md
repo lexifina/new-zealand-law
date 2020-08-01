@@ -8,4 +8,4 @@
 
   - **(c)** may agree to extend that time frame by a period that does not exceed a further 6 months after the date of the first meeting of the LLB.
 
-- **(2)** In subsection (1)(b), **agreement** is the same as an agreement referred to in clause 28I of the deed of settlement.
+- **(2)** In subsection (1)﻿(b), **agreement** is the same as an agreement referred to in clause 28I of the deed of settlement.

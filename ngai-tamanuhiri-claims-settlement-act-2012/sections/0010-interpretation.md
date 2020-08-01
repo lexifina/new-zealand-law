@@ -40,7 +40,7 @@ In this Act, unless the context requires another meaning,—
 
 **conservation management strategy** has the meaning given in section 2(1) of the Conservation Act 1987
 
-**conservation protocol** means a protocol issued by the Minister of Conservation under section 21(1)(a), and includes any amendments made under section 21(1)(b)
+**conservation protocol** means a protocol issued by the Minister of Conservation under section 21(1)﻿(a), and includes any amendments made under section 21(1)﻿(b)
 
 **conservation protocol area** means the area shown in the map attached to the conservation protocol
 
@@ -82,7 +82,7 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** over which the Crown has jurisdiction under the Continental Shelf Act 1964
 
-**Crown minerals protocol** means a protocol issued by the Minister of Energy and Resources under section 21(1)(a), and includes any amendments made under section 21(1)(b)
+**Crown minerals protocol** means a protocol issued by the Minister of Energy and Resources under section 21(1)﻿(a), and includes any amendments made under section 21(1)﻿(b)
 
 **Crown minerals protocol area** means the area shown on the map attached to the Crown minerals protocol, together with the adjacent waters
 
@@ -110,7 +110,7 @@ In this Act, unless the context requires another meaning,—
 
 **encumbrance** means a lease, tenancy, licence, licence to occupy, easement, covenant, or other right or obligation affecting a property
 
-**fisheries protocol** means a protocol issued under section 21(1)(a) by the Minister within the meaning of the Fisheries Act 1996, and includes any amendments made under section 21(1)(b)
+**fisheries protocol** means a protocol issued under section 21(1)﻿(a) by the Minister within the meaning of the Fisheries Act 1996, and includes any amendments made under section 21(1)﻿(b)
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
@@ -152,7 +152,7 @@ In this Act, unless the context requires another meaning,—
 
 **property redress schedule** means the schedule of that name in the deed of settlement
 
-**protocol** means a protocol issued under section 21(1)(a), including any amendments made under section 21(1)(b)
+**protocol** means a protocol issued under section 21(1)﻿(a), including any amendments made under section 21(1)﻿(b)
 
 **regional council** has the meaning given in section 2(1) of the Resource Management Act 1991
 
@@ -238,7 +238,7 @@ In this Act, unless the context requires another meaning,—
 
 **taonga tūturu** and **ngā taonga tūturu** have the meanings given in section 2(1) of the Protected Objects Act 1975
 
-**taonga tūturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 21(1)(a), and includes any amendments under section 21(1)(b)
+**taonga tūturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 21(1)﻿(a), and includes any amendments under section 21(1)﻿(b)
 
 **Te Wherowhero** means the property of that name described in Part 2 of Schedule 2
 

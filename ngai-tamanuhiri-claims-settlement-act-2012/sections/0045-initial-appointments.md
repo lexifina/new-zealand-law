@@ -2,7 +2,7 @@
 
 - **(1)** The trustees may, on or after the settlement date, notify the Crown of the initial members of the LLB appointed in accordance with—
 
-  - **(a)** section 44(1)(a) to (c) and (2); and
+  - **(a)** section 44(1)﻿(a) to (c) and (2); and
 
   - **(b)** clauses 5.28D to 5.28H of the deed of settlement.
 
@@ -14,7 +14,7 @@
 
     - **(i)** appoint 6 initial members of the LLB in accordance with—
 
-      - **(A)** section 44(1)(d); and
+      - **(A)** section 44(1)﻿(d); and
 
       - **(B)** clause 31 of Schedule 7 of the Local Government Act 2002; and
 

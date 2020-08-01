@@ -14,7 +14,7 @@
 
   - **(d)** every individual referred to in paragraph (a).
 
-- **(2)** In subsection (1)(a),—
+- **(2)** In subsection (1)﻿(a),—
 
   - **(a)** a person is **descended** from another person if the first person is descended from the other by—
 
