@@ -1,4 +1,4 @@
-# Schedule 110: Attachment 13.9 of deed of settlementProcess for developing management plans for Crown Tītī Islands
+# Schedule 110: Attachment 13.9 of deed of settlement Process for developing management plans for Crown Tītī Islands
 
 *Made under s 336*
 

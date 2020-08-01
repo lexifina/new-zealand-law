@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 1(2): Ngāi Tahu Claims Settlement Act 1998 brought into force, on 1 October 1998, by the Ngāi Tahu Claims Settlement Act Commencement Order 1998 (SR 1998/295).
+- Section 1(2): Ngāi Tahu Claims Settlement Act 1998 brought into force, on 1 October 1998, by clause 2 of the Ngāi Tahu Claims Settlement Act Commencement Order 1998 (SR 1998/295).

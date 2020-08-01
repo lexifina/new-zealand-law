@@ -8,7 +8,7 @@ Section 49 does not apply to the disposal or attempted disposal of relevant land
 
 - **(c)** a person who is entitled to receive an offer made pursuant to:
 
-  - **(i)** section 207(4) of the Education Act 1989; or
+  - **(i)** section 564(3) of the Education and Training Act 2020; or
 
   - **(ii)** section 23(1) or section 24(4) of the New Zealand Railways Corporation Restructuring Act 1990; or
 
@@ -62,4 +62,5 @@ Section 49 does not apply to the disposal or attempted disposal of relevant land
 
 ## History
 
+- Section 50(c)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 50(j): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

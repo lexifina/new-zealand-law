@@ -1,4 +1,4 @@
-# Schedule 109: Attachment 13.8 of deed of settlementTerms and conditions of administering body controlling and managing Crown Tītī Islands
+# Schedule 109: Attachment 13.8 of deed of settlement Terms and conditions of administering body controlling and managing Crown Tītī Islands
 
 *Made under s 336*
 

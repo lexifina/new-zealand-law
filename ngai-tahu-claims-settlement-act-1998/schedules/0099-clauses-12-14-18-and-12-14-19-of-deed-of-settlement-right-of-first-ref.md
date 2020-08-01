@@ -1,4 +1,4 @@
-# Schedule 99: Clauses 12.14.18 and 12.14.19 of deed of settlementRight of first refusal to purchase shellfish quota
+# Schedule 99: Clauses 12.14.18 and 12.14.19 of deed of settlement Right of first refusal to purchase shellfish quota
 
 *Made under s 307*
 

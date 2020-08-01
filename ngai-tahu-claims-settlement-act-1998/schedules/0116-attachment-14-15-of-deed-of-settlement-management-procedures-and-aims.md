@@ -1,4 +1,4 @@
-# Schedule 116: Attachment 14.15 of deed of settlementManagement procedures and aims for Taiaroa Head Sites
+# Schedule 116: Attachment 14.15 of deed of settlement Management procedures and aims for Taiaroa Head Sites
 
 *Made under ss 437, 438*
 

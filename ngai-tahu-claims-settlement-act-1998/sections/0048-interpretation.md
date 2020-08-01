@@ -84,7 +84,7 @@
 
     - **(ii)** a Crown research institute; or
 
-    - **(iii)** an institution established under Part 14 of the Education Act 1989; or
+    - **(iii)** an institution established under subpart 3 of Part 4 of the Education and Training Act 2020; or
 
     - **(iv)** Landcorp Farming Limited or a company that is wholly-owned by Landcorp Farming Limited; or
 
@@ -119,6 +119,7 @@
 - Section 48(1) *dispose of relevant land* paragraph (a)﻿(iv): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Section 48(1) *Crown body* paragraph (a): amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 48(1) *mixed ownership model company*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 48(1) *relevant land* paragraph (c)﻿(iii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 48(1) *relevant land* paragraph (c)﻿(iv): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Section 48(1) *relevant land* paragraph (c)﻿(vi): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 48(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

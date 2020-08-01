@@ -1,4 +1,4 @@
-# Schedule 107: Attachment 13.1 of deed of settlementSpecial conditions and restrictions subject to which Waitaiki Historic Reserve is vested
+# Schedule 107: Attachment 13.1 of deed of settlement Special conditions and restrictions subject to which Waitaiki Historic Reserve is vested
 
 *Made under s 326*
 

@@ -8,7 +8,7 @@
 
     - **(ii)** make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this Part; or
 
-  - **(b)** land other than land registered under the Land Transfer Act 1952, the Registrar must, on written application by any person authorised by the chief executive, issue a certificate of title for the fee simple estate in that specified settlement property, in form 1 of Schedule 1 of the Land Transfer Act 1952, amended as appropriate.
+  - **(b)** land other than land registered under the Land Transfer Act 1952, the Registrar must, on written application by any person authorised by the chief executive, issue a certificate of title for the fee simple estate in that specified settlement property, in form 1 of Schedule 1 of the Land Transfer Act 1952, amended as appropriate.
 
 - **(2)** An application made in accordance with subsection (1) must—
 

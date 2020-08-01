@@ -16,8 +16,6 @@
 
   - **(ii)** a statement that the land is to be acquired under section 21 of the Ngāi Tahu Claims Settlement Act 1998; and
 
-  .
-
 - **(3)** For the purposes of section 21, section 26 of the Public Works Act 1981 has effect as if, for subsection (1), the following subsection were substituted:
 
   - **(1)** After the expiration of the period of 20 working days specified in the notice served under section 23(1)﻿(c) of this Act, the land intended to be taken must be taken in the following manner:

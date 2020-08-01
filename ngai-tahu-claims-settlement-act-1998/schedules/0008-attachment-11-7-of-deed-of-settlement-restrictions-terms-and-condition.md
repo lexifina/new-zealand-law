@@ -1,4 +1,4 @@
-# Schedule 8: Attachment 11.7 of deed of settlementRestrictions, terms, and conditions on which Banks Peninsula District Council is to manage and control Ōkeina (Okains Bay)
+# Schedule 8: Attachment 11.7 of deed of settlement Restrictions, terms, and conditions on which Banks Peninsula District Council is to manage and control Ōkeina (Okains Bay)
 
 *Made under s 129*
 

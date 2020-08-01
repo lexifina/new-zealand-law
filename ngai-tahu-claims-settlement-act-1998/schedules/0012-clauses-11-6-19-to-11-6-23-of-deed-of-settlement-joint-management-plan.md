@@ -1,4 +1,4 @@
-# Schedule 12: Clauses 11.6.19 to 11.6.23 of deed of settlementJoint Management Plan for Te Waihora (Lake Ellesmere)
+# Schedule 12: Clauses 11.6.19 to 11.6.23 of deed of settlement Joint Management Plan for Te Waihora (Lake Ellesmere)
 
 *Made under ss 181, 182*
 

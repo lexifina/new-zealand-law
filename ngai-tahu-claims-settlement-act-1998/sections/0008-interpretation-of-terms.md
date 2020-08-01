@@ -200,7 +200,7 @@ In this Act, unless the context otherwise requires,—
 
 **Māwhera Incorporation** means the Proprietors of Māwhera constituted as a Māori incorporation pursuant to and subject to Part 4 of the Maori Affairs Amendment Act 1967 by clause 3(1) of the Māwhera Incorporation Order 1976 and continued pursuant to section 357 of Te Ture Whenua Maori Act 1993
 
-**memorials** means resumptive memorials imposed on land under the State-Owned Enterprises Act 1986, the Education Act 1989, or the New Zealand Railways Corporation Restructuring Act 1990
+**memorials** means resumptive memorials imposed on land under the State-Owned Enterprises Act 1986, the Education and Training Act 2020, or the New Zealand Railways Corporation Restructuring Act 1990
 
 **Minister**,—
 
@@ -403,5 +403,6 @@ to which any redress is provided, or any property is transferred, pursuant to th
 - Section 8 *Crown body*: amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 *District Land Registrar*: repealed, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 - Section 8 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 8 *memorials*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 8 *mixed ownership model company*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 *Registrar*: inserted, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
