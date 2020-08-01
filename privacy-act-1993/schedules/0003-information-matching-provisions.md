@@ -10,7 +10,7 @@
 | Citizenship Act 1977 |  | Section 26A |
 | Corrections Act 2004 |  | Sections 180 to 180D, 181, 182, and 204 |
 | Customs and Excise Act 2018 |  | Sections 306 to 310 |
-| Education Act 1989 |  | Sections 128A, 226A, 238B, and 307D |
+| Education and Training Act 2020 |  | clauses 7 and 8 of Schedule 9 |
 | Electoral Act 1993 |  | Sections 263A and 263B |
 | Electronic Identity Verification Act 2012 |  | Section 39 |
 | Public and Community Housing Management Act 1992 |  | Section 68 |
@@ -20,6 +20,8 @@
 | Social Welfare (Transitional Provisions) Act 1990 |  | Section 19D(3)﻿(b) |
 | Student Loan Scheme Act 2011 |  | Section 208 |
 | Tax Administration Act 1994 |  | Clauses 41 to 43 and 45 of schedule 7 |
+
+> Schedule 3: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 3: amended (with effect on 18 March 2019), on 23 March 2020, by section 278 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 

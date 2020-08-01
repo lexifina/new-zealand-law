@@ -84,11 +84,11 @@ In this Part, unless the context otherwise requires,—
 
 - **(ia)** WorkSafe New Zealand:
 
-- **(j)** any tertiary institution, secondary school, or private training establishment (as those terms are defined in the Education Act 1989) to which section 226A or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the Social Security Act 2018:
+- **(j)** a tertiary education organisation, a secondary school, or a private training establishment (as those terms are defined in section 10(1) of the Education and Training Act 2020) to which clause 8 of Schedule 9 of that Act applies, as notified to the Commissioner by the department for the time being responsible for the administration of the Social Security Act 2018:
 
 - **(k)** the Ministry of Education:
 
-- **(l)** the Teaching Council of Aotearoa New Zealand continued under Part 32 of the Education Act 1989:
+- **(l)** the Teaching Council of Aotearoa New Zealand continued under section 474 of the Education and Training Act 2020:
 
 - **(m)** the agency or agencies appointed under section 100 of the Public and Community Housing Management Act 1992.
 
@@ -118,9 +118,10 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (gd): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (ha): inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 97 *specified agency* paragraph (ia): inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 97 *specified agency* paragraph (j): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 97 *specified agency* paragraph (j): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 97 *specified agency* paragraph (k): inserted, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 97 *specified agency* paragraph (l): inserted, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).
+- Section 97 *specified agency* paragraph (l): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 97 *specified agency* paragraph (l): amended, on 29 September 2018, by section 12(1) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 97 *specified agency* paragraph (m): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 97 *specified agency* paragraph (m): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
