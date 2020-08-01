@@ -6,6 +6,4 @@
 
   **partnership school kura hourua** has the meaning given by section 2(1) of the Education Act 1989
 
-  .
-
 - **(3)** In section 125(2), after public school, insert , partnership school kura hourua,.

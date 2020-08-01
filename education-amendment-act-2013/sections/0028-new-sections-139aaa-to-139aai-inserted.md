@@ -24,11 +24,11 @@ After section 139A, insert:
 
   - **(b)** dispose of the item (if appropriate).
 
-- **(5)** A teacher or an authorised staff member may retain a computer or other electronic device surrendered under subsection (3)(b) for a reasonable period.
+- **(5)** A teacher or an authorised staff member may retain a computer or other electronic device surrendered under subsection (3)﻿(b) for a reasonable period.
 
 - **(6)** If an item or a computer or other electronic device is retained under this section, it must be stored in an appropriate manner.
 
-- **(7)** At the end of any period of retention, any computer or other electronic device, or any item that is not disposed of under subsection (4)(b), must be—
+- **(7)** At the end of any period of retention, any computer or other electronic device, or any item that is not disposed of under subsection (4)﻿(b), must be—
 
   - **(a)** returned to the student; or
 
@@ -168,11 +168,11 @@ Nothing in section 139AAA or 139AAB limits or affects any power to search any lo
 
   - **(c)** prescribing the procedure for authorising staff members to exercise powers or carry out functions under sections 139AAA to 139AAI; and
 
-  - **(d)** specifying the circumstances in which items may be disposed of under section 139AAA(4)(b); and
+  - **(d)** specifying the circumstances in which items may be disposed of under section 139AAA(4)﻿(b); and
 
   - **(e)** setting out requirements for the storage of items and computers and other electronic devices under section 139AAA(6); and
 
-  - **(f)** making provision for the return of items and computers and other electronic devices under section 139AAA(7)(a).
+  - **(f)** making provision for the return of items and computers and other electronic devices under section 139AAA(7)﻿(a).
 
 - **(2)** Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 

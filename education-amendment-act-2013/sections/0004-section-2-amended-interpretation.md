@@ -14,16 +14,10 @@
 
   **sponsor** means a body approved by the Minister under section 158B to operate a partnership school kura hourua
 
-  .
-
 - **(2)** In section 2(1), replace the definition of **principal** with:
 
   **principal** means the chief executive of a State school; and, in relation to a school, a person enrolled at the school, or the enrolment of a person at a school, means the principal of the school
 
-  .
-
 - **(3)** In section 2(1), replace the definition of **registered school** with:
 
   **registered school** means a school that is a State school, a partnership school kura hourua, or a school registered under section 35A
-
-  .

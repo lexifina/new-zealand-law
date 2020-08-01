@@ -84,7 +84,7 @@ In this Part, unless the context otherwise requires,—
 
     - **(i)** the objectives and performance standards of the sponsor under the contract; and
 
-    - **(ii)** any relevant national standards published under section 60A(1)(ba); and
+    - **(ii)** any relevant national standards published under section 60A(1)﻿(ba); and
 
   - **(c)** the maximum roll of the school; and
 
@@ -146,7 +146,7 @@ A sponsor of a partnership school kura hourua must—
 
 - **(a)** provide a safe physical and emotional environment for students; and
 
-- **(b)** ensure that the school delivers a curriculum that is in line with any foundation curriculum policy statements published under section 60A(1)(aa); and
+- **(b)** ensure that the school delivers a curriculum that is in line with any foundation curriculum policy statements published under section 60A(1)﻿(aa); and
 
 - **(c)** assign the functions of the principal under the sections specified in section 158U(1) to an appropriately qualified person or to appropriately qualified persons; and
 
@@ -208,7 +208,7 @@ A sponsor of a partnership school kura hourua must—
 
 - **(8)** A delegation may be revoked at will by written notice to the delegate.
 
-- **(9)** A delegation under subsection (5)(b) may be revoked at will by written notice of the delegate to the subdelegate.
+- **(9)** A delegation under subsection (5)﻿(b) may be revoked at will by written notice of the delegate to the subdelegate.
 
 ## 158K: Annual financial statements of partnership schools kura hourua
 
@@ -312,7 +312,7 @@ Despite sections 5 and 6 (as applied by section 158U), if the Secretary and the 
 
 ## 158R: Secretary's powers when student younger than 16 is excluded from partnership school kura hourua
 
-- **(1)** If the Secretary is satisfied that the sponsor of a partnership school kura hourua has excluded a student who is younger than 16 from the school under section 15(1)(c) (as applied by section 158U), and that no person to whom the sponsor has assigned the functions of the principal under section 15(5) (as so applied) has arranged for the student to attend another school, the Secretary must,—
+- **(1)** If the Secretary is satisfied that the sponsor of a partnership school kura hourua has excluded a student who is younger than 16 from the school under section 15(1)﻿(c) (as applied by section 158U), and that no person to whom the sponsor has assigned the functions of the principal under section 15(5) (as so applied) has arranged for the student to attend another school, the Secretary must,—
 
   - **(a)** if satisfied that it is appropriate for the student to return to the school from which the student has been excluded, lift the exclusion; or
 
@@ -322,25 +322,25 @@ Despite sections 5 and 6 (as applied by section 158U), if the Secretary and the 
 
   - **(d)** direct a parent of the student to enrol the student at a correspondence school.
 
-- **(2)** The Secretary may not give a direction under subsection (1)(b), or lift an exclusion under subsection (1)(a), unless the Secretary has also made all reasonable attempts to consult the student, the student's parents, the board, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or be able to advise on or help with, the student's education or welfare.
+- **(2)** The Secretary may not give a direction under subsection (1)﻿(b), or lift an exclusion under subsection (1)﻿(a), unless the Secretary has also made all reasonable attempts to consult the student, the student's parents, the board, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or be able to advise on or help with, the student's education or welfare.
 
-- **(3)** The Secretary may not give a direction under subsection (1)(c) unless—
+- **(3)** The Secretary may not give a direction under subsection (1)﻿(c) unless—
 
   - **(a)** the student's parents agree; and
 
   - **(b)** the Secretary has made all reasonable attempts to consult the student, the sponsor, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or be able to advise on or help with, the student's education or welfare.
 
-- **(4)** If the sponsor of the school from which the student has been excluded is also the sponsor of another school, the Secretary (in exercising the power conferred by subsection (1)(c)) may direct the sponsor to enrol the student at that other school.
+- **(4)** If the sponsor of the school from which the student has been excluded is also the sponsor of another school, the Secretary (in exercising the power conferred by subsection (1)﻿(c)) may direct the sponsor to enrol the student at that other school.
 
-- **(5)** A board must comply with a direction under subsection (1)(b), and the direction overrides the provisions of any enrolment scheme the school may have in place.
+- **(5)** A board must comply with a direction under subsection (1)﻿(b), and the direction overrides the provisions of any enrolment scheme the school may have in place.
 
-- **(6)** A sponsor must comply with a direction under subsection (1)(c), and the direction overrides the provisions of any enrolment scheme the school may have in place.
+- **(6)** A sponsor must comply with a direction under subsection (1)﻿(c), and the direction overrides the provisions of any enrolment scheme the school may have in place.
 
 ## 158S: Re-enrolment by partnership school kura hourua of student excluded or expelled
 
-- **(1)** The sponsor of a partnership school kura hourua from which a student has ever been excluded or expelled (whether under section 15 or 17 as applied by section 158U) may refuse to enrol the student at the school (unless, in the case of an exclusion, the Secretary has lifted the exclusion under section 158R(1)(a)).
+- **(1)** The sponsor of a partnership school kura hourua from which a student has ever been excluded or expelled (whether under section 15 or 17 as applied by section 158U) may refuse to enrol the student at the school (unless, in the case of an exclusion, the Secretary has lifted the exclusion under section 158R(1)﻿(a)).
 
-- **(2)** Subject to sections 16(1)(ba) and 158R(1)(c), the sponsor of a partnership school kura hourua may refuse to enrol a student who is for the time being excluded or expelled (whether under section 15 or 17 as applied by section 158U) from a State school or another partnership school kura hourua.
+- **(2)** Subject to sections 16(1)﻿(ba) and 158R(1)﻿(c), the sponsor of a partnership school kura hourua may refuse to enrol a student who is for the time being excluded or expelled (whether under section 15 or 17 as applied by section 158U) from a State school or another partnership school kura hourua.
 
 - **(3)** The Secretary may, in the case of a student who has turned 16, direct the sponsor of another partnership school kura hourua to enrol the student at the school if—
 
@@ -372,9 +372,9 @@ A sponsor of a partnership school kura hourua may authorise any students to do a
 
 ## 158U: Application of this Act to partnership schools kura hourua
 
-- **(1)** Sections 4 to 6, 13 to 15, 17 to 17C, 18 to 19, 25A (except subsection (1B)), 25AA, 25B, 27, 33, 78C to 78CD, and 139AAA to 139AAI (except section 139AAE(1)(a)) apply to partnership schools kura hourua with any necessary modifications.
+- **(1)** Sections 4 to 6, 13 to 15, 17 to 17C, 18 to 19, 25A (except subsection (1B)), 25AA, 25B, 27, 33, 78C to 78CD, and 139AAA to 139AAI (except section 139AAE(1)﻿(a)) apply to partnership schools kura hourua with any necessary modifications.
 
-- **(2)** In their application to partnership schools kura hourua under subsection (1), sections 4 to 6, 13 to 15, 17 to 17C, 18 to 19, 25A (except subsection (1B)), 25AA, 25B, 27, 33, 78C to 78CD, and 139AAA to 139AAI (except section 139AAE(1)(a)) must be read as if—
+- **(2)** In their application to partnership schools kura hourua under subsection (1), sections 4 to 6, 13 to 15, 17 to 17C, 18 to 19, 25A (except subsection (1B)), 25AA, 25B, 27, 33, 78C to 78CD, and 139AAA to 139AAI (except section 139AAE(1)﻿(a)) must be read as if—
 
   - **(a)** any references to a State school were references to a partnership school kura hourua; and
 

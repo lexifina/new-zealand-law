@@ -14,7 +14,7 @@ Replace section 319J with:
 
   - **(d)** an occupancy document notified to the service provider who operates the centre by the Secretary.
 
-- **(2)** If subsection (1)(d) applies to an early childhood education and care centre, the following provisions also apply:
+- **(2)** If subsection (1)﻿(d) applies to an early childhood education and care centre, the following provisions also apply:
 
   - **(a)** the Secretary may direct the building of any capital works on that land that are intended for the centre's use:
 

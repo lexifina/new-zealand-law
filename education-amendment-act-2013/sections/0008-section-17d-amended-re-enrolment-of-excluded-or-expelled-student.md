@@ -2,9 +2,9 @@
 
 - **(1)** Replace section 17D(2) with:
 
-  - **(2)** Subject to sections 16(1)(b) and 158R(1)(b), the board of a State school may refuse to enrol a student who is for the time being excluded or expelled (whether under section 15 or 17) from another State school or a partnership school kura hourua.
+  - **(2)** Subject to sections 16(1)﻿(b) and 158R(1)﻿(b), the board of a State school may refuse to enrol a student who is for the time being excluded or expelled (whether under section 15 or 17) from another State school or a partnership school kura hourua.
 
-- **(2)** In section 17D(3)(a), after expelled, insert from a State school.
+- **(2)** In section 17D(3)﻿(a), after expelled, insert from a State school.
 
 - **(3)** After section 17D(3), insert:
 

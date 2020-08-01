@@ -24,4 +24,4 @@ Replace section 105A(1) with:
 
   - **(b)** the alternative constitution is approved for a combined board before the date specified in a notice under section 110(1); or
 
-  - **(c)** the alternative constitution is for the board of a continuing school and the Minister has given notice under section 156A(4)(b).
+  - **(c)** the alternative constitution is for the board of a continuing school and the Minister has given notice under section 156A(4)﻿(b).
