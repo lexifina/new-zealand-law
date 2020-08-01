@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 2(2): sections 8 to 21 and 26 to 28 brought into force, on 21 November 2016, by the Harmful Digital Communications Act Commencement Order (No 2) 2016 (LI 2016/226).
-- Section 2(2): sections 3, 4, 5, and 6 brought into force, on 27 November 2015, by the Harmful Digital Communications Act Commencement Order 2015 (LI 2015/248).
-- Section 2(2): section 7 brought into force, on 20 May 2016, by the Harmful Digital Communications Act Commencement Order 2016 (LI 2016/90).
+- Section 2(2): sections 8 to 21 and 26 to 28 brought into force, on 21 November 2016, by clause 2 of the Harmful Digital Communications Act Commencement Order (No 2) 2016 (LI 2016/226).
+- Section 2(2): sections 3, 4, 5, and 6 brought into force, on 27 November 2015, by clause 2 of the Harmful Digital Communications Act Commencement Order 2015 (LI 2015/248).
+- Section 2(2): section 7 brought into force, on 20 May 2016, by clause 2 of the Harmful Digital Communications Act Commencement Order 2016 (LI 2016/90).

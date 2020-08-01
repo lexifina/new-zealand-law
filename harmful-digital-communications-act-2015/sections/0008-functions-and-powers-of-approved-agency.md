@@ -12,7 +12,7 @@
 
   - **(e)** to provide education and advice on policies for online safety and conduct on the Internet:
 
-  - **(f)** to perform the other functions conferred on it by or under this Act, including functions prescribed by Order in Council made under section 7.
+  - **(f)** to perform the other functions conferred on it by or under this Act, including functions prescribed by Order in Council made under section 7.
 
 - **(2)** The Agency may, subject to any other enactment, seek and receive any information that the Agency considers will assist it in the performance of its functions.
 

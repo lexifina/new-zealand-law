@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Harmful Digital Communications Act Commencement Order (No 2) 2016
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24

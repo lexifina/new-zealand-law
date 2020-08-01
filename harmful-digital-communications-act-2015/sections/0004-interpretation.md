@@ -62,10 +62,12 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes an attempt to do anything referred to in paragraph (a)
 
-**professional leader** has the same meaning as in section 120 of the Education Act 1989
+**professional leader** has the same meaning as in section 10(1) of the Education and Training Act 2020
 
-**registered school** has the same meaning as in section 2(1) of the Education Act 1989.
+**registered school** has the same meaning as in section 10(1) of the Education and Training Act 2020.
 
 ## History
 
 - Section 4 *application*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 4 *professional leader*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 4 *registered school*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
