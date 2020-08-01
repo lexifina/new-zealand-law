@@ -68,7 +68,7 @@
 - [Section 30: Meaning of class 4 gambling](sections/0030-meaning-of-class-4-gambling.md)
 - [Section 31: Requirements for class 4 gambling](sections/0031-requirements-for-class-4-gambling.md)
 - [Section 32: Existing gaming machine licences and site approvals](sections/0032-existing-gaming-machine-licences-and-site-approvals.md)
-- [Section 33: Status of Racing Industry Transition Agency and racing clubs](sections/0033-status-of-racing-industry-transition-agency-and-racing-clubs.md)
+- [Section 33: Status of TAB NZ and racing clubs](sections/0033-status-of-tab-nz-and-racing-clubs.md)
 - [Section 34: Meaning of casino gambling](sections/0034-meaning-of-casino-gambling.md)
 
 #### Subpart 3: Licensing of class 3 gambling
@@ -660,6 +660,6 @@
 - [Schedule 4: New Zealand Lotteries Commission](schedules/0004-new-zealand-lotteries-commission/index.md)
 - [Schedule 5: New Zealand Lottery Grants Board and distribution committees](schedules/0005-new-zealand-lottery-grants-board-and-distribution-committees/index.md)
 - [Schedule 6: Infringement offences](schedules/0006-infringement-offences.md)
-- [Schedule 7: Amendments to Casino Control Act 1990 and Gaming and Lotteries Act 1977](schedules/0007-amendments-to-casino-control-act-1990-and-gaming-and-lotteries-act-197.md)
-- [Schedule 8: Amendments to Racing Act 2003](schedules/0008-amendments-to-racing-act-2003.md)
+- [Schedule 7: Amendments to Casino Control Act 1990 and Gaming and Lotteries Act 1977](schedules/0007-amendments-to-casino-control-act-1990-and-gaming-and-lotteries-act-197.md) *(repealed)*
+- [Schedule 8: Amendments to Racing Act 2003](schedules/0008-amendments-to-racing-act-2003.md) *(repealed)*
 - [Schedule 9: Amendments to other Acts](schedules/0009-amendments-to-other-acts.md)

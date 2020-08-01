@@ -4,13 +4,13 @@
 
   - **(a)** holders of class 3 operators’ licences, class 4 operators’ licences, class 4 venue licences, casino licences, licensed promoters’ licences, and certificates of approval; and
 
-  - **(b)** any other person who conducts gambling authorised by this Act or the Racing Act 2003.
+  - **(b)** any other person who conducts gambling authorised by this Act or the Racing Industry Act 2020.
 
 - **(2)** The Secretary may require the information necessary to calculate, administer, and collect levies and fees under this Act from the following persons:
 
   - **(a)** holders of venue licences and operators’ licences; and
 
-  - **(b)** any other person who conducts gambling authorised by this Act or the Racing Act 2003.
+  - **(b)** any other person who conducts gambling authorised by this Act or the Racing Industry Act 2020.
 
 - **(3)** A person who is required by the Secretary to provide information under subsection (1) or subsection (2) must provide that information within 10 working days, or any longer time frame that the Secretary may allow.
 
@@ -26,4 +26,6 @@
 
 ## History
 
+- Section 365(1)﻿(b): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 365(2)﻿(b): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 365(4): inserted, on 3 March 2015, by section 119 of the Gambling Amendment Act 2015 (2015 No 3).

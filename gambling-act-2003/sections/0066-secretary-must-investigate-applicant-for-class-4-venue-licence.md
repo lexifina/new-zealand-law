@@ -18,9 +18,9 @@
 
 - **(4)** If a racing code is required to provide information about a person, then it must provide any information that it holds that relates to—
 
-  - **(a)** breaches, within the last 7 years, by the person of any rules of racing made under the Racing Act 2003 or the Racing Act 1971; or
+  - **(a)** breaches, within the last 7 years, by the person of any rules of racing made under the Racing Industry Act 2020 or the previous racing Acts; or
 
-  - **(b)** the conviction, within the last 7 years, of the person for an offence against the Racing Act 2003 or the Racing Act 1971.
+  - **(b)** the conviction, within the last 7 years, of the person for an offence against the Racing Industry Act 2020 or the previous racing Acts.
 
 - **(5)** A person required to provide information under this section must provide the information as promptly as is reasonable in the circumstances.
 
@@ -28,6 +28,8 @@
 
 ## History
 
+- Section 66(4)﻿(a): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 66(4)﻿(a): amended, on 3 March 2015, by section 37(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 66(4)﻿(b): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 66(4)﻿(b): amended, on 3 March 2015, by section 37(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 66(6): amended, on 3 March 2015, by section 37(2) of the Gambling Amendment Act 2015 (2015 No 3).

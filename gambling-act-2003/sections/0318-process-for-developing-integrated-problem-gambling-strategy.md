@@ -24,7 +24,7 @@
 
     - **(iii)** at least 1 representative of casino licence holders; and
 
-    - **(iv)** the Racing Industry Transition Agency; and
+    - **(iv)** TAB NZ; and
 
     - **(v)** the New Zealand Lotteries Commission; and
 
@@ -55,4 +55,4 @@
 ## History
 
 - Section 318(1)﻿(e): replaced, on 3 March 2015, by section 106 of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 318(1)﻿(h)﻿(iv): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 318(1)﻿(h)﻿(iv): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

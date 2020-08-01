@@ -20,4 +20,8 @@
 
   - **(b)** authorises sales promotion schemes; and
 
-  - **(c)** recognises gambling authorised by or under the Racing Act 2003.
+  - **(c)** recognises gambling authorised by or under the Racing Industry Act 2020.
+
+## History
+
+- Section 20(2)﻿(c): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

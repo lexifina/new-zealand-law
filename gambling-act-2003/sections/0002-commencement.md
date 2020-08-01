@@ -28,7 +28,7 @@
 
   - **(m)** section 372 as far as it relates to section 314; and
 
-  - **(n)** section 374 as far as it relates to the items in Schedule 8 relating to the Racing Act 2003 (except new section 61); and
+  - **(n)**
 
   - **(o)** section 376(2); and
 
@@ -44,6 +44,7 @@
 
 ## History
 
+- Section 2(1)﻿(n): repealed, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 2(3): sections 16 and 376(3), and section 4(1), so far as it relates to those sections, brought into force, on 15 January 2004, by clause 2(1) of the Gambling Act Commencement Order 2003 (SR 2003/384).
 - Section 2(3): sections 220–223, 224(1)﻿(o), 224(2), 225–234, and 235(5), and section 4(1), so far as it relates to those sections, brought into force, on 1 March 2004, by clause 2(2) of the Gambling Act Commencement Order 2003 (SR 2003/384).
 - Section 2(3): the rest of the Act, except for section 374 so far as it relates to the items in Schedule 9 relating to the Tax Administration Act 1994, brought into force, on 1 July 2004, by clause 2(3) of the Gambling Act Commencement Order 2003 (SR 2003/384).

@@ -22,7 +22,7 @@
 
     - **(i)** this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
 
-    - **(ii)** the Racing Act 2003 or the Racing Act 1971 (and any rules of racing made under either of those Acts); and
+    - **(ii)** the Racing Industry Act 2020 or the previous racing Acts (and any rules of racing made under any of those Acts); and
 
     - **(iii)** previous gaming Acts, and regulations made under previous gaming Acts; and
 
@@ -38,5 +38,6 @@
 - Section 68(1)﻿(a)﻿(iv): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 68(1)﻿(a)﻿(v): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 68(1)﻿(a)﻿(vi): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 68(1)﻿(c)﻿(ii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 68(1)﻿(c)﻿(iv): amended, on 21 October 2015, by section 15(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 68(1)﻿(d): inserted, on 21 October 2015, by section 15(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).

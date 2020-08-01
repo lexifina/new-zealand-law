@@ -4,7 +4,7 @@
 
   - **(a)** authorised by or under this Act and complies with this Act and any relevant licence, game rules, and minimum standards; or
 
-  - **(b)** authorised by or under the Racing Act 2003 and complies with that Act and any regulations made under it; or
+  - **(b)** authorised by or under the Racing Industry Act 2020 and complies with that Act and any regulations made under it; or
 
   - **(c)** private gambling.
 
@@ -13,3 +13,7 @@
   - **(a)** bookmaking:
 
   - **(b)** remote interactive gambling.
+
+## History
+
+- Section 9(1)﻿(b): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

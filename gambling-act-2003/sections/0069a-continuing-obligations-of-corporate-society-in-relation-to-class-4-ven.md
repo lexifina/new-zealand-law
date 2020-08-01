@@ -12,11 +12,11 @@ A corporate society that holds a class 4 venue licence must, in relation to clas
 
 - **(e)** the venue is not used mainly for operating gaming machines; and
 
-- **(f)** if the Racing Industry Transition Agency is the licensee, the venue is used mainly for racing betting or sports betting; and
+- **(f)** if TAB NZ is the licensee, the venue is used mainly for racing betting or sports betting; and
 
 - **(g)** the risk of problem gambling is minimised.
 
 ## History
 
 - Section 69A: inserted, on 3 March 2015, by section 40 of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 69A(f): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 69A(f): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

@@ -6,7 +6,7 @@
 
   - **(b)** a key person in relation to the class 4 venue licence is placed in receivership, goes into liquidation, or is adjudged bankrupt:
 
-  - **(c)** a key person in relation to a class 4 venue licence breaches a rule of racing made under section 29 of the Racing Act 2003:
+  - **(c)** a key person in relation to a class 4 venue licence breaches a rule of racing made under section 37 of the Racing Industry Act 2020:
 
   - **(d)** the venue manager ceases to be the venue manager or is incapable of performing the duties of his or her position:
 
@@ -26,5 +26,6 @@
 
 ## History
 
+- Section 71(1)﻿(c): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 71(1)﻿(da): inserted, on 3 March 2015, by section 42(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 71(1)﻿(g): amended, on 3 March 2015, by section 42(2) of the Gambling Amendment Act 2015 (2015 No 3).

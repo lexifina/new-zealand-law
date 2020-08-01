@@ -30,7 +30,7 @@
 
     - **(ii)** a non-commercial purpose that is beneficial to the whole or a section of the community:
 
-    - **(iii)** promoting, controlling, and conducting race meetings under the Racing Act 2003, including the payment of stakes:
+    - **(iii)** promoting, controlling, and conducting race meetings under the Racing Industry Act 2020, including the payment of stakes:
 
     - **(iv)** an electioneering purpose:
 
@@ -58,7 +58,7 @@
 
   - **(b)** does not include—
 
-    - **(i)** the activities of the Racing Industry Transition Agency or a racing club under the Racing Act 2003; or
+    - **(i)** the activities of TAB NZ or a racing club under the Racing Industry Act 2020; or
 
     - **(ii)** private gambling; or
 
@@ -426,6 +426,8 @@
 
   **previous gaming Acts** means the Gaming and Lotteries Act 1977 and the Casino Control Act 1990
 
+  **previous racing Acts** means the Racing Act 2003 and the Racing Act 1971
+
   **private gambling** means gambling by persons at a private residence in the following circumstances:
 
   - **(a)** all the stakes placed are distributed as reward to the winners; and
@@ -492,9 +494,9 @@
 
   - **(k)** bring to the notice of the public in New Zealand in any other manner
 
-  **racing club** has the same meaning as in section 5(1) of the Racing Act 2003
+  **racing club** has the same meaning as in section 5(1) of the Racing Industry Act 2020
 
-  **racing code** has the same meaning as in section 5(1) of the Racing Act 2003
+  **racing code** has the same meaning as in section 5(1) of the Racing Industry Act 2020
 
   **registered bank** has the meaning given by section 2(1) of the Reserve Bank of New Zealand Act 1989
 
@@ -504,9 +506,9 @@
 
   - **(b)** an offence considered by the Secretary or the Gambling Commission (as the case may be) to be relevant; or
 
-  - **(c)** an offence against this Act, the previous gaming Acts, the Racing Act 2003, or the Racing Act 1971; or
+  - **(c)** an offence against this Act, the previous gaming Acts, the Racing Industry Act 2020 or the previous racing Acts; or
 
-  - **(d)** an offence against a regulation made under the previous gaming Acts, the Racing Act 2003, or the Racing Act 1971
+  - **(d)** an offence against a regulation made under the previous gaming Acts, the Racing Industry Act 2020 or the previous racing Acts
 
   **remote interactive gambling**—
 
@@ -520,7 +522,7 @@
 
     - **(i)** gambling conducted by the Lotteries Commission; or
 
-    - **(ii)** gambling authorised under the Racing Act 2003; or
+    - **(ii)** gambling authorised under the Racing Industry Act 2020; or
 
     - **(iii)** gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
 
@@ -604,7 +606,8 @@
 - Section 4(1) *allocation*: repealed, on 3 March 2015, by section 5(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *apply*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *approved evidence of age document*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 4(1) *bookmaking* paragraph (b)﻿(i): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 4(1) *authorised purpose* paragraph (a)﻿(iii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) *bookmaking* paragraph (b)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *class 4 venue*: amended, on 3 March 2015, by section 5(3) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *distribute*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *EFTPOS device*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -628,9 +631,15 @@
 - Section 4(1) *management services provider*: inserted, on 21 October 2015, by section 4(3) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *net proceeds*: replaced, on 21 October 2015, by section 4(4) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *New Zealand lottery* paragraph (a): amended, on 3 March 2015, by section 5(11) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *previous racing Acts*: inserted, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) *racing club*: amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) *racing code*: amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *relevant offence* paragraph (b): replaced, on 3 March 2015, by section 5(12) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *relevant offence* paragraph (c): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) *relevant offence* paragraph (d): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *remote interactive gambling* paragraph (a): replaced, on 3 March 2015, by section 5(13) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *remote interactive gambling* paragraph (b)﻿(i): amended, on 3 March 2015, by section 5(14) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *remote interactive gambling* paragraph (b)﻿(ii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) *responsible gambling*: replaced, on 3 March 2015, by section 5(15) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *sales promotion scheme*: amended, on 3 March 2015, by section 5(16) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *sales promotion scheme* paragraph (c): replaced, on 3 March 2015, by section 5(17) of the Gambling Amendment Act 2015 (2015 No 3).

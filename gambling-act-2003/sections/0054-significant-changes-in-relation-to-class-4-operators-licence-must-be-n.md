@@ -6,7 +6,7 @@
 
   - **(b)** the corporate society or a key person is placed in receivership, goes into liquidation, or is adjudged bankrupt:
 
-  - **(c)** the corporate society or a key person breaches a rule of racing made under the Racing Act 2003:
+  - **(c)** the corporate society or a key person breaches a rule of racing made under the Racing Industry Act 2020:
 
   - **(d)** a key person ceases to be a key person or is incapable of performing the duties of his or her position:
 
@@ -17,3 +17,7 @@
 - **(3)** The powers and obligations in section 51 apply to a notification as if the notification were an application for a class 4 operator’s licence.
 
 - **(4)** The Secretary may require the corporate society to apply for an amendment under section 57, or may invoke the suspension or cancellation provisions under sections 58 and 59, as a result of the notification.
+
+## History
+
+- Section 54(1)﻿(c): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

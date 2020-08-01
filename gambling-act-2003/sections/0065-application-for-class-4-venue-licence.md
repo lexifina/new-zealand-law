@@ -34,7 +34,7 @@
 
   - **(b)** is mainly for the use of club members.
 
-- **(4)** Despite subsection (3), an application by the Racing Industry Transition Agency or a racing club is not required to be accompanied by a venue agreement.
+- **(4)** Despite subsection (3), an application by TAB NZ or a racing club is not required to be accompanied by a venue agreement.
 
 - **(5)** The Secretary may return an incomplete application, and the accompanying documents and any fee, to an applicant.
 
@@ -45,4 +45,4 @@
 - Section 65(2)﻿(d): amended, on 3 March 2015, by section 36(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 65(2)﻿(e): amended, on 3 March 2015, by section 36(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 65(2)﻿(k): amended, on 3 March 2015, by section 36(3) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 65(4): amended, on 1 July 2019, by section 25(2) of the Racing Reform Act 2019 (2019 No 32).
+- Section 65(4): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
