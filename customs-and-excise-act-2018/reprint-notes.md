@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16):
 Part 1
 
