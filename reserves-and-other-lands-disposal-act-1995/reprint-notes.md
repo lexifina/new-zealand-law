@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125

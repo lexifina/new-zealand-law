@@ -1,6 +1,6 @@
 # Schedule : Ngati Whakaue Education Endowment
 
-*Made under s 7(2)*
+*Made under s 7(2)*
 
 All the land containing 1012 square metres, more or less, being Section 1, Block XLIII, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 120 (South Auckland Registry) and subject to leases H. 065073 and H. 048587.
 

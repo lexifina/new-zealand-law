@@ -14,14 +14,22 @@
 
   - **(b)** 1 member appointed by the Trustees of Pukeroa-Oruawhata who shall be the Chairperson:
 
-  - **(c)** 1 member appointed by the Board of Trustees of Rotorua Boys High School:
+  - **(c)** 1 member appointed by the Board of Rotorua Boys High School:
 
-  - **(d)** 1 member appointed by the Board of Trustees of Rotorua Girls High School:
+  - **(d)** 1 member appointed by the Board of Rotorua Girls High School:
 
-  - **(e)** 1 member appointed by the Board of Trustees of Western Heights High School:
+  - **(e)** 1 member appointed by the Board of Western Heights High School:
 
-  - **(f)** 1 member appointed by the Board of Trustees of Rotorua Lakes High School:
+  - **(f)** 1 member appointed by the Board of Rotorua Lakes High School:
 
-  - **(g)** 1 member appointed by the Board of Trustees of John Paul College.
+  - **(g)** 1 member appointed by the Board of John Paul College.
 
 - **(4)** The members of the Board shall from time to time appoint one of their number to be the Deputy Chairperson.
+
+## History
+
+- Section 6(3)﻿(c): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 6(3)﻿(d): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 6(3)﻿(e): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 6(3)﻿(f): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 6(3)﻿(g): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
