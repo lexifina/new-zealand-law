@@ -24,10 +24,14 @@
 
 - **(5)** To avoid doubt, a notice given under this section does not, of itself, mean that an obligation has arisen under—
 
-  - **(a)** section 207(4) of the Education Act 1989 (concerning the application of sections 40 to 42 of the Public Works Act 1981 to transfers of land under the Education Act 1989); or
+  - **(a)** section 564(3) of the Education and Training Act 2020 (concerning the application of sections 40 to 42 of the Public Works Act 1981 to transfers of land under the Education and Training Act 2020); or
 
   - **(b)** sections 23(1) and 24(4) of the New Zealand Railways Corporation Restructuring Act 1990 (concerning the disposal of land of the Corporation); or
 
   - **(c)** section 40 of the Public Works Act 1981 (concerning the requirement to offer back surplus land to a previous owner), or that section as applied by another enactment.
 
 - **(6)** In this section, **dispose of** means to transfer the fee simple estate in the land.
+
+## History
+
+- Section 135(5)﻿(a): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
