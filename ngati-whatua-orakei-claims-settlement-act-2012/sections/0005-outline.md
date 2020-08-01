@@ -43,7 +43,7 @@
 
 - **(4)** Part 3 provides for commercial redress and authorises the Crown to transfer commercial properties to give effect to the deed of settlement, including the Narrow Neck property.
 
-- **(5)** Part 4 relates to the Ōrākei Block (as described in Schedule 3).
+- **(5)** Part 4 relates to the Ōrākei Block (as described in Schedule 3).
   Parliament has previously partly addressed Ngāti Whātua Ōrākei grievances in relation to this block through the enactment of the Orakei Block (Vesting and Use) Act 1978 and the Orakei Act 1991.
   Those Acts—
 

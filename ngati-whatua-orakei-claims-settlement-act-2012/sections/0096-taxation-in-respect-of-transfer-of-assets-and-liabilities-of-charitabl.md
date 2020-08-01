@@ -1,6 +1,6 @@
 # Section 96: Taxation in respect of transfer of assets and liabilities of Charitable Trust Board
 
-- **(1)** On and from the date on which the assets and liabilities of the Charitable Trust Board vest in the trustee under section 82(1),—
+- **(1)** On and from the date on which the assets and liabilities of the Charitable Trust Board vest in the trustee under section 82(1),—
 
   - **(a)** the trustee is deemed to be the same person as the Charitable Trust Board; and
 
@@ -20,7 +20,7 @@
 
   where—
 
-  - **(a)** is the total of the amounts derived by the Charitable Trust Board that, but for the application of sections CW 41 and CW 42 of the Income Tax Act 2007, would have been taxable income derived by the Charitable Trust Board before the commencement of this Act
+  - **(a)** is the total of the amounts derived by the Charitable Trust Board that, but for the application of sections CW 41 and CW 42 of the Income Tax Act 2007, would have been taxable income derived by the Charitable Trust Board before the commencement of this Act
 
   - **(b)** is the total of the amounts described in variable a that have been distributed before the commencement of this Act.
 

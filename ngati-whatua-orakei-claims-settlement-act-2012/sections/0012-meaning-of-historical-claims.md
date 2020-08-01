@@ -80,7 +80,7 @@
 
 - **(4)** However, the historical claims do not include—
 
-  - **(a)** a claim that a member of Ngāti Whātua Ōrākei, or a whānau, hapū, or group referred to in section 11(1)(c), had or may have that is founded on—
+  - **(a)** a claim that a member of Ngāti Whātua Ōrākei, or a whānau, hapū, or group referred to in section 11(1)﻿(c), had or may have that is founded on—
 
     - **(i)** being descended from an ancestor other than Tuperiri; or
 
@@ -94,5 +94,5 @@
 
 ## History
 
-- Section 12(3)(c)(ii): amended, on 1 August 2014, by section 167(2) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
-- Section 12(3)(d): inserted, on 1 August 2014, by section 167(3) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 12(3)﻿(c)﻿(ii): amended, on 1 August 2014, by section 167(2) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 12(3)﻿(d): inserted, on 1 August 2014, by section 167(3) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).

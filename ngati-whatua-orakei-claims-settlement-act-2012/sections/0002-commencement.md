@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 2(2): sections 54 and 55 brought into force, on 8 February 2013, by the Ngāti Whātua Ōrākei Claims Settlement Act Commencement Order 2013 (SR 2013/3).
+- Section 2(2): sections 54 and 55 brought into force, on 8 February 2013, by clause 2 of the Ngāti Whātua Ōrākei Claims Settlement Act Commencement Order 2013 (SR 2013/3).

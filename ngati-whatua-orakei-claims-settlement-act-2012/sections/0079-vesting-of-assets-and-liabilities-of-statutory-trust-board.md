@@ -6,4 +6,4 @@
 
   - **(a)** means the assets and liabilities owned, controlled, or held by the Statutory Trust Board immediately before the commencement of this Act; but
 
-  - **(b)** does not include the land vested in the trustee by Part 4.
+  - **(b)** does not include the land vested in the trustee by Part 4.

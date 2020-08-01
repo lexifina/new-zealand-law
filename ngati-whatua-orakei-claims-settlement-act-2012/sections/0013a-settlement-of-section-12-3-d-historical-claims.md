@@ -1,4 +1,4 @@
-# Section 13A: Settlement of section 12(3)(d) historical claims
+# Section 13A: Settlement of section 12(3)﻿(d) historical claims
 
 - **(1)** In this section,—
 
@@ -6,7 +6,7 @@
 
   **effective date** has the same meaning as in section 8(1) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014
 
-  **historical claims** means the claims described in section 12(3)(d) of this Act.
+  **historical claims** means the claims described in section 12(3)﻿(d) of this Act.
 
 - **(2)** The historical claims are settled.
 

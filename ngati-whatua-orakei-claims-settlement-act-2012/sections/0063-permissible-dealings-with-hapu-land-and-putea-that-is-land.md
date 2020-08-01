@@ -24,8 +24,8 @@
 
     - **(ii)** on the terms it thinks fit.
 
-- **(4)** However, at any time, no more than one-fifth of the development land may be leased by the trustee under subsection (3)(c).
+- **(4)** However, at any time, no more than one-fifth of the development land may be leased by the trustee under subsection (3)﻿(c).
 
-- **(5)** The trustee must transfer to the Auckland Council any road formed as part of a subdivision and development under subsection (3)(b).
+- **(5)** The trustee must transfer to the Auckland Council any road formed as part of a subdivision and development under subsection (3)﻿(b).
 
-- **(6)** To avoid doubt, land used or subdivided in accordance with subsection (3)(a) or (b) is not development land for the purposes of subsection (4) regardless of whether any improvements on the land are leased, tenanted, or otherwise occupied.
+- **(6)** To avoid doubt, land used or subdivided in accordance with subsection (3)﻿(a) or (b) is not development land for the purposes of subsection (4) regardless of whether any improvements on the land are leased, tenanted, or otherwise occupied.

@@ -6,6 +6,6 @@
 
 - **(3)** To avoid doubt, the whenua rangatira continues to be—
 
-  - **(a)** deemed to be set apart as a Maori reservation for the common use and benefit of Ngāti Whātua Ōrākei and the citizens of Auckland (but exempt from sections 338(3) and (5) to (14), 340, and 341 of Te Ture Whenua Maori Act 1993); and
+  - **(a)** deemed to be set apart as a Maori reservation for the common use and benefit of Ngāti Whātua Ōrākei and the citizens of Auckland (but exempt from sections 338(3) and (5) to (14), 340, and 341 of Te Ture Whenua Maori Act 1993); and
 
   - **(b)** treated as if it were a recreation reserve under the Reserves Act 1977.

@@ -1,6 +1,6 @@
-# Section 13: Settlement of section 12(2) and (3)(a) to (c) historical claims final
+# Section 13: Settlement of section 12(2) and (3)﻿(a) to (c) historical claims final
 
-- **(1AA)** In this section, **historical claims** means the claims described in section 12(2) and (3)(a) to (c).
+- **(1AA)** In this section, **historical claims** means the claims described in section 12(2) and (3)﻿(a) to (c).
 
 - **(1)** The historical claims are settled.
 

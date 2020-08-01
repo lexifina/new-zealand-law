@@ -34,9 +34,9 @@ In this Act, unless the context requires another meaning,—
 
 **conservation protocol**—
 
-- **(a)** means the protocol issued by the Minister of Conservation under section 22(1)(a); and
+- **(a)** means the protocol issued by the Minister of Conservation under section 22(1)﻿(a); and
 
-- **(b)** includes any amendments made to the protocol under section 22(1)(b)
+- **(b)** includes any amendments made to the protocol under section 22(1)﻿(b)
 
 **conservation protocol area** means the area shown on the map attached to the conservation protocol
 
@@ -44,9 +44,9 @@ In this Act, unless the context requires another meaning,—
 
 **Crown minerals protocol**—
 
-- **(a)** means the protocol issued by the Minister of Energy and Resources under section 22(1)(a); and
+- **(a)** means the protocol issued by the Minister of Energy and Resources under section 22(1)﻿(a); and
 
-- **(b)** includes any amendments made to the protocol under section 22(1)(b)
+- **(b)** includes any amendments made to the protocol under section 22(1)﻿(b)
 
 **deed of settlement**—
 
@@ -72,7 +72,7 @@ In this Act, unless the context requires another meaning,—
 
 **LINZ** means Land Information New Zealand
 
-**Narrow Neck property** means the land described in Schedule 2
+**Narrow Neck property** means the land described in Schedule 2
 
 **Ngāti Whātua Ōrākei** has the meaning given in section 11
 
@@ -92,9 +92,9 @@ In this Act, unless the context requires another meaning,—
 
 **protocol**—
 
-- **(a)** means a protocol issued under section 22(1)(a); and
+- **(a)** means a protocol issued under section 22(1)﻿(a); and
 
-- **(b)** includes any amendments made to the protocol under section 22(1)(b)
+- **(b)** includes any amendments made to the protocol under section 22(1)﻿(b)
 
 **Registrar-General** means the Registrar-General of Land appointed under section 4 of the Land Transfer Act 1952
 
@@ -104,11 +104,11 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** a person (including the trustee) acting for, or on behalf of,—
 
-  - **(i)** the collective group referred to in section 11(1)(a); or
+  - **(i)** the collective group referred to in section 11(1)﻿(a); or
 
   - **(ii)** 1 or more members of Ngāti Whātua Ōrākei; or
 
-  - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 11(1)(c)
+  - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 11(1)﻿(c)
 
 **resource consent** has the meaning given by section 2(1) of the Resource Management Act 1991
 
@@ -126,7 +126,7 @@ In this Act, unless the context requires another meaning,—
 
 **statutory acknowledgement** has the meaning given by section 28(1)
 
-**Statutory Trust Board** has the meaning given by section 77(1)
+**Statutory Trust Board** has the meaning given by section 77(1)
 
 **taonga tūturu**—
 
@@ -136,9 +136,9 @@ In this Act, unless the context requires another meaning,—
 
 **taonga tūturu protocol**—
 
-- **(a)** means the protocol issued by the Minister for Arts, Culture and Heritage under section 22(1)(a); and
+- **(a)** means the protocol issued by the Minister for Arts, Culture and Heritage under section 22(1)﻿(a); and
 
-- **(b)** includes any amendments made to the protocol under section 22(1)(b)
+- **(b)** includes any amendments made to the protocol under section 22(1)﻿(b)
 
 **trustee** means the trustee or trustees of the Ngāti Whātua Ōrākei Trust in its or their capacity as trustee or trustees of the Ngāti Whātua Ōrākei Trust.
 

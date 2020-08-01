@@ -4,7 +4,7 @@
 
   - **(a)** that is all or part of the Pourewa Creek site or all or part of a commercial property; and
 
-  - **(b)** that is contained in a computer register that has a memorial recorded under any enactment listed in section 15(2).
+  - **(b)** that is contained in a computer register that has a memorial recorded under any enactment listed in section 15(2).
 
 - **(2)** The chief executive of LINZ must issue a certificate under subsection (1)—
 
