@@ -878,7 +878,7 @@
 
   **status ruling** means a ruling made under section 91GA
 
-  **student allowance** means an allowance paid under regulations made under section 303 of the Education Act 1989
+  **student allowance** means an allowance paid under regulations made under section 645 of the Education and Training Act 2020
 
   **tax**—
 
@@ -1551,6 +1551,7 @@
 - Section 3(1) *START tax type* paragraph (ac): inserted, on 1 April 2019, by section 5(61) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *status ruling*: inserted, on 20 May 1999 (applying on or after 20 May 1999), by section 62(1)﻿(g) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *student allowance*: inserted, on 21 December 2004, by section 88(9) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 3(1) *student allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 3(1) *tax*: replaced, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(60) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(B): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(f) of the Taxation (Core Provisions) Act 1996 (1996 No 67).

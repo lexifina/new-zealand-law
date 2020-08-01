@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
+Racing Industry Act 2020 (2020 No 28): section 129
+
 Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21):
 Part 2 subpart 3
 
