@@ -396,7 +396,7 @@ The Education Council must deregister a person if—
 
   - **(b)** if the person was the professional leader of a school, early childhood service, or other educational institution, the views of his or her employer.
 
-- **(3)** Subsection (2) does not affect the generality of subsection (1).
+- **(3)** Subsection (2) does not affect the generality of subsection (1).
 
 ## 364: Fees and costs for registration and practising certificates
 
