@@ -2,8 +2,6 @@
 
 *Made under s 5(1)﻿(d)*
 
-A workforce development council established under section 479 of the Education Act 1989
-
 Armed Forces Canteen Council
 
 Auckland Aotea Centre Board of Management
@@ -108,7 +106,9 @@ West Coast Development Trust
 
 Winston Churchill Memorial Trust
 
-> Schedule 2 A workforce development council established under section 479 of the Education Act 1989: inserted, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+Workforce development councils established under section 363 of the Education and Training Act 2020
+
+> Schedule 2 A workforce development council established under section 479 of the Education Act 1989: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by section 85(c) of the Registered Architects Act 2005 (2005 No 38).
 
@@ -167,3 +167,5 @@ Winston Churchill Memorial Trust
 > Schedule 2 War Pensions Advisory Board: repealed, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 
 > Schedule 2 West Coast Development Trust: inserted, on 21 March 2002, by clause 3 of the Public Audit (West Coast Development Trust) Order 2002 (SR 2002/17).
+
+> Schedule 2 Workforce development councils established under section 363 of the Education and Training Act 2020: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

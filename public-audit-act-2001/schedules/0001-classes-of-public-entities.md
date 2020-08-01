@@ -18,7 +18,7 @@ Crown entities as defined in section 7 of the Crown Entities Act 2004.
 
 Departments of the public service as listed in Schedule 1 of the State Sector Act 1988.
 
-Educational bodies funded under the Education Act 1989 in respect of 1 or more Rural Education Activities Programmes.
+Educational bodies funded under the Education and Training Act 2020 in respect of 1 or more Rural Education Activities Programmes.
 
 Energy companies which are public entities under section 45(1) of the Energy Companies Act 1992.
 
@@ -57,6 +57,8 @@ Trustees as defined in section 2 of the Burial and Cremation Act 1964.
 > Schedule 1 Crown entities: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 > Schedule 1 Educational bodies: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Schedule 1 Educational bodies: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 1 Electricity trusts: repealed, on 8 August 2001, by section 22(1) of the Electricity Amendment Act 2001 (2001 No 40).
 
