@@ -26,7 +26,7 @@
 
   where—
 
-  - **(x)** is the total of the amounts derived by Ngā Hapū o Ngāruahine Iwi Incorporated that, but for the application of sections CW 41 and CW 42 of the Income Tax Act 2007, would have been taxable income derived by Ngā Hapū o Ngāruahine Iwi Incorporated before the commencement of this Act
+  - **(x)** is the total of the amounts derived by Ngā Hapū o Ngāruahine Iwi Incorporated that, but for the application of sections CW 41 and CW 42 of the Income Tax Act 2007, would have been taxable income derived by Ngā Hapū o Ngāruahine Iwi Incorporated before the commencement of this Act
 
   - **(y)** is the total of the amounts described in item x that have been distributed before the commencement of this Act.
 

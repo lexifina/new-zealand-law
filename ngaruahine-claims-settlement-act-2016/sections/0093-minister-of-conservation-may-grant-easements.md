@@ -4,7 +4,7 @@
 
 - **(2)** Any such easement is—
 
-  - **(a)** enforceable in accordance with its terms, despite Part 3B of the Conservation Act 1987; and
+  - **(a)** enforceable in accordance with its terms, despite Part 3B of the Conservation Act 1987; and
 
   - **(b)** to be treated as having been granted in accordance with Part 3B of that Act; and
 

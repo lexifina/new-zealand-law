@@ -80,7 +80,7 @@ In this Act, unless the context otherwise requires,—
 
 **iwi of Taranaki** has the meaning given in section 85
 
-**kaitiaki plan** means the kaitiaki plan provided for by subpart 5 of Part 2
+**kaitiaki plan** means the kaitiaki plan provided for by subpart 5 of Part 2
 
 **LINZ** means Land Information New Zealand
 
@@ -118,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 
 **resource consent** has the meaning given in section 2(1) of the Resource Management Act 1991
 
-**RFR** means the right of first refusal provided for by subpart 2 of Part 3
+**RFR** means the right of first refusal provided for by subpart 2 of Part 3
 
 **RFR land** has the meaning given in section 98
 

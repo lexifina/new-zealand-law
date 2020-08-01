@@ -1,6 +1,6 @@
 # Section 151: Election by subsidiary to be Māori authority
 
-- **(1)** This section applies if the subsidiary is a Māori authority (having made an election under section HF 11 of the Income Tax Act 2007).
+- **(1)** This section applies if the subsidiary is a Māori authority (having made an election under section HF 11 of the Income Tax Act 2007).
 
 - **(2)** To the extent that the undistributed charitable amount referred to in section 150 is distributed in an income year, that distribution will be—
 

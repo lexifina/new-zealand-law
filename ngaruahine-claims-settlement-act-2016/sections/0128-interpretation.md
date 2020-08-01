@@ -26,7 +26,7 @@
 
   **tax charity** has the meaning given in section YA 1 of the Income Tax Act 2007
 
-  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007.
+  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007.
 
 - **(2)** A reference to an employee, a member of the Board, or a member of any sub-committee of the Board, of Ngā Hapū o Ngāruahine Iwi Incorporated is a reference to that person in that capacity.
 

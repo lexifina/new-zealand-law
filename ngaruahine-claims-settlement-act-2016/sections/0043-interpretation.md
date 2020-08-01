@@ -2,7 +2,7 @@
 
 In this subpart,—
 
-**Conservation Board** means a board established under section 6L of the Conservation Act 1987
+**Conservation Board** means a board established under section 6L of the Conservation Act 1987
 
 **New Zealand Conservation Authority** means the Authority established by section 6A of the Conservation Act 1987
 
@@ -26,4 +26,4 @@ In this subpart,—
 
 - **(a)** means an area that is declared under section 44(1) to be subject to Whāriki o Ngāruahine; but
 
-- **(b)** does not include an area that is declared under section 55(1) to be no longer subject to Whāriki o Ngāruahine.
+- **(b)** does not include an area that is declared under section 55(1) to be no longer subject to Whāriki o Ngāruahine.
