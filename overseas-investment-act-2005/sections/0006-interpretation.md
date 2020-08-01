@@ -200,7 +200,7 @@
 
     - **(i)** a retirement village or rest home; or
 
-    - **(ii)** a hostel within the meaning of section 2 of the Education Act 1989, or other facility used or intended to be used to provide accommodation to students in accordance with the requirements of section 5B of the Residential Tenancies Act 1986; but
+    - **(ii)** a hostel within the meaning of section 10(1) of the Education and Training Act 2020, or other facility used or intended to be used to provide accommodation to students in accordance with the requirements of section 5B of the Residential Tenancies Act 1986; but
 
   - **(b)** does not include any facility to the extent that it is, or is part of, an excluded accommodation facility
 
@@ -580,6 +580,7 @@
 - Section 6(1) *involved*: replaced, on 16 June 2020, by section 6(5) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *listed issuer*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *long-term accommodation facility*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) *long-term accommodation facility* paragraph (a)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 6(1) *managed investment scheme*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *marine and coastal area*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *media business with significant impact*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
