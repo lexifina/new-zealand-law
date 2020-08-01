@@ -24,7 +24,7 @@
 
   - **(d)**
 
-  - **(e)** any person whose rate of remuneration is fixed pursuant to regulations made under section 22 of the Education Act 1964 or under section 60A of that Act (as inserted by section 8(1) of the Education Amendment Act 1976)
+  - **(e)**
 
   **employer** means any person employing an employee or employees
 
@@ -40,7 +40,7 @@
 
   **industrial agreement** means an industrial agreement made under the Industrial Conciliation and Arbitration Act 1954 and includes a collective agreement made under the Industrial Relations Act 1973 and a collective agreement made under the Employment Relations Act 2000
 
-  **Inspector** means a Labour Inspector designated under section 223 of the Employment Relations Act 2000
+  **Inspector** means a Labour Inspector designated under section 223 of the Employment Relations Act 2000
 
   **instrument** means—
 
@@ -76,14 +76,14 @@
 - Section 2(1) *court*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *employee*: amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *employee* paragraph (a): replaced, on 1 April 1988, by section 87 of the State Sector Act 1988 (1988 No 20).
-- Section 2(1) *employee* paragraph (b): repealed, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *employee* paragraph (b): repealed, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *employee* paragraph (c): amended, on 1 December 1976, pursuant to section 4(1) of the Hospitals Amendment Act 1976 (1976 No 54).
 - Section 2(1) *employee* paragraph (d): repealed, on 1 April 1988, by section 87 of the State Sector Act 1988 (1988 No 20).
-- Section 2(1) *employee* paragraph (e): amended, on 1 November 1976, pursuant to section 8(1) of the Education Amendment Act 1976 (1976 No 42).
+- Section 2(1) *employee* paragraph (e): repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *employer*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *Employment Relations Authority*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) *Employment Tribunal*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) *industrial agreement*: amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) *Employment Tribunal*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) *industrial agreement*: amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *industrial agreement*: amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
 - Section 2(1) *Inspector*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *instrument* paragraph (b): amended, on 8 March 1974, pursuant to section 234(c) of the Industrial Relations Act 1973 (1973 No 19).

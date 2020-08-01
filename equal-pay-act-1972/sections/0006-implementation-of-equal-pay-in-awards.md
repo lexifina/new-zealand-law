@@ -68,7 +68,7 @@
 
 - Section 6(2): replaced, on 2 October 1973, by section 4(1) of the Equal Pay Amendment Act 1973 (1973 No 23).
 - Section 6(5): amended, on 2 October 1973, by section 4(2) of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 6(7)(b): amended, on 2 October 1973, by section 4(2) of the Equal Pay Amendment Act 1973 (1973 No 23).
+- Section 6(7)﻿(b): amended, on 2 October 1973, by section 4(2) of the Equal Pay Amendment Act 1973 (1973 No 23).
 - Section 6(7) proviso: amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 6(8): amended, on 2 October 1973, by section 4(2) of the Equal Pay Amendment Act 1973 (1973 No 23).
 - Section 6(9): inserted (with effect on 20 October 1972), on 14 November 1976, by section 4(1) of the Equal Pay Amendment Act 1976 (1976 No 49).

@@ -15,8 +15,8 @@
 ## History
 
 - Section 17(1): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 17(1)(a): amended, on 14 November 1976, by section 6(1) of the Equal Pay Amendment Act 1976 (1976 No 49).
-- Section 17(1)(b): amended, on 14 November 1976, by section 6(1) of the Equal Pay Amendment Act 1976 (1976 No 49).
+- Section 17(1)﻿(a): amended, on 14 November 1976, by section 6(1) of the Equal Pay Amendment Act 1976 (1976 No 49).
+- Section 17(1)﻿(b): amended, on 14 November 1976, by section 6(1) of the Equal Pay Amendment Act 1976 (1976 No 49).
 - Section 17(2): inserted, on 14 November 1976, by section 6(2) of the Equal Pay Amendment Act 1976 (1976 No 49).
 - Section 17(3): inserted, on 14 November 1976, by section 6(2) of the Equal Pay Amendment Act 1976 (1976 No 49).
 - Section 17(4): inserted, on 14 November 1976, by section 6(2) of the Equal Pay Amendment Act 1976 (1976 No 49).

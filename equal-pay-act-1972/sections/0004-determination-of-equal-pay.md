@@ -4,7 +4,7 @@
 
   - **(a)** the classifications of the work performed by those female employees in relation to work performed by male employees, those classifications being determined in accordance with the criteria set out in section 3; and
 
-  - **(b)** the rates of remuneration that would represent equal pay for each such classification, those rates being determined in accordance with the criteria set out in section 3; and
+  - **(b)** the rates of remuneration that would represent equal pay for each such classification, those rates being determined in accordance with the criteria set out in section 3; and
 
   - **(c)** the minimum percentage, determined,—
 
@@ -32,9 +32,9 @@
 
   - **(f)** in the case of any agreement (not being an agreement to which any of the foregoing provisions of this subsection apply), the determinations shall be made by the parties to the agreement.
 
-- **(2A)** Where the remuneration for any employee or group of employees is payable pursuant to any instrument specified in paragraph (f) of the definition of the term instrument in section 2(1), the employer shall, at the request of the employee, or, as the case may be, of any employee who is a member of the group to which the instrument applies, supply to the employee all information that is relevant for the purpose of implementing this Act as to any right or benefit provided for the employee by the instrument.
+- **(2A)** Where the remuneration for any employee or group of employees is payable pursuant to any instrument specified in paragraph (f) of the definition of the term instrument in section 2(1), the employer shall, at the request of the employee, or, as the case may be, of any employee who is a member of the group to which the instrument applies, supply to the employee all information that is relevant for the purpose of implementing this Act as to any right or benefit provided for the employee by the instrument.
 
-- **(3)** If the provisions of subsection (1) are not complied with before the first increment date (as so defined), then, subject to section 5, the court, on the application of any party to the instrument, or his representative, or, as the case may be, of the appropriate authority, or of an Inspector, shall make the determinations specified in subsection (1).
+- **(3)** If the provisions of subsection (1) are not complied with before the first increment date (as so defined), then, subject to section 5, the court, on the application of any party to the instrument, or his representative, or, as the case may be, of the appropriate authority, or of an Inspector, shall make the determinations specified in subsection (1).
 
 - **(4)** For the purpose of giving effect to the provisions of this Act in relation to any instrument other than an award, the court, on the application of any party to the instrument or his representative, or, as the case may be, of the appropriate authority, or of an Inspector, may, notwithstanding anything in any other enactment or in any rule of law, amend the instrument to the extent necessary, and the instrument as so amended shall have effect accordingly.
 
@@ -56,19 +56,19 @@
 
 ## History
 
-- Section 4(2)(a): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 4(2)(a): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 4(2)(d): amended, on 1 August 1987, by section 2(3) of the Waterfront Industry Commission Amendment Act 1987 (1987 No 82).
-- Section 4(2)(d): amended, on 1 April 1977, pursuant to section 62(a) of the Waterfront Industry Commission Act 1976 (1976 No 72).
+- Section 4(2)﻿(a): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Section 4(2)﻿(a): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
+- Section 4(2)﻿(d): amended, on 1 August 1987, by section 2(3) of the Waterfront Industry Commission Amendment Act 1987 (1987 No 82).
+- Section 4(2)﻿(d): amended, on 1 April 1977, pursuant to section 62(a) of the Waterfront Industry Commission Act 1976 (1976 No 72).
 - Section 4(2A): inserted, on 14 November 1976, by section 3 of the Equal Pay Amendment Act 1976 (1976 No 49).
 - Section 4(3): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 4(4): replaced, on 2 October 1973, by section 2 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 4(4): amended, on 17 April 1978, by section 6(3)(a) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Section 4(4): amended, on 17 April 1978, by section 6(3)﻿(a) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - 
 - Section 4(4A): inserted, on 2 October 1973, by section 2 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 4(4A): amended, on 8 March 1974, pursuant to section 234(2)(a) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 4(4A): amended, on 8 March 1974, by section 4(4C)(b).
+- Section 4(4A): amended, on 8 March 1974, pursuant to section 234(2)﻿(a) of the Industrial Relations Act 1973 (1973 No 19).
+- Section 4(4A): amended, on 8 March 1974, by section 4(4C)﻿(b).
 - Section 4(4B): inserted, on 2 October 1973, by section 2 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 4(4B): amended, on 8 March 1974, by section 4(4C)(c).
-- Section 4(4B): amended, on 8 March 1974, by section 4(4C)(d).
+- Section 4(4B): amended, on 8 March 1974, by section 4(4C)﻿(c).
+- Section 4(4B): amended, on 8 March 1974, by section 4(4C)﻿(d).
 - Section 4(4C): inserted, on 2 October 1973, by section 2 of the Equal Pay Amendment Act 1973 (1973 No 23).

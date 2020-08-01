@@ -12,11 +12,11 @@
 
 - Section 11 heading: amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 11(1): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 11(1): amended, on 17 April 1978, pursuant to section 6(3)(b) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Section 11(1): amended, on 17 April 1978, pursuant to section 6(3)﻿(b) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 11(1): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 11(1): amended, on 8 March 1974, pursuant to section 234(2)(a) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 11(1): amended, on 8 March 1974, pursuant to section 234(2)(f) of the Industrial Relations Act 1973 (1973 No 19).
+- Section 11(1): amended, on 8 March 1974, pursuant to section 234(2)﻿(a) of the Industrial Relations Act 1973 (1973 No 19).
+- Section 11(1): amended, on 8 March 1974, pursuant to section 234(2)﻿(f) of the Industrial Relations Act 1973 (1973 No 19).
 - Section 11(2): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 11(2): amended, on 8 March 1974, pursuant to section 234(2)(a) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 11(2)(a): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 11(2)(b): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Section 11(2): amended, on 8 March 1974, pursuant to section 234(2)﻿(a) of the Industrial Relations Act 1973 (1973 No 19).
+- Section 11(2)﻿(a): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Section 11(2)﻿(b): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).

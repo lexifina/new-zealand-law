@@ -11,7 +11,7 @@
 - Section 5(1): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 5(2): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 5(2): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 5(2): amended, on 8 March 1974, pursuant to section 234(2)(f) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 5(2): amended, on 8 March 1974, pursuant to section 234(2)(g) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 5(2): amended, on 8 March 1974, pursuant to section 234(2)(h) of the Industrial Relations Act 1973 (1973 No 19).
+- Section 5(2): amended, on 8 March 1974, pursuant to section 234(2)﻿(f) of the Industrial Relations Act 1973 (1973 No 19).
+- Section 5(2): amended, on 8 March 1974, pursuant to section 234(2)﻿(g) of the Industrial Relations Act 1973 (1973 No 19).
+- Section 5(2): amended, on 8 March 1974, pursuant to section 234(2)﻿(h) of the Industrial Relations Act 1973 (1973 No 19).
 - Section 5(3): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).

@@ -8,4 +8,4 @@ The provisions of section 6 shall, with the necessary modifications, apply with 
 
 ## History
 
-- Section 7: amended, on 8 March 1974, pursuant to section 234(2)(a) of the Industrial Relations Act 1973 (1973 No 19).
+- Section 7: amended, on 8 March 1974, pursuant to section 234(2)﻿(a) of the Industrial Relations Act 1973 (1973 No 19).
