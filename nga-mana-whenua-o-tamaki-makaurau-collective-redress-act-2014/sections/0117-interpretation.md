@@ -60,6 +60,11 @@
 
   **subsidiary** has the meaning given in section 5 of the Companies Act 1993
 
-  **tertiary education institution** means an institution as that term is defined in section 159(1) of the Education Act 1989
+  **tertiary education institution** means an institution as that term is defined in section 10(1) of the Education and Training Act 2020
 
-  **Unitec** means the Unitec Institute of Technology.
+  **Unitec** means Unitec New Zealand Limited.
+
+## History
+
+- Section 117(2) *tertiary education institution*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 117(2) *Unitec*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

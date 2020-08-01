@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Authorisation Under Section 38(1) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (*Gazette* 2018-ln6487)
 
 Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): section 38(1)
