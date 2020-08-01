@@ -8,7 +8,7 @@
 
   - **(a)** Sections 75 and 84 of the Education Act 1964:
 
-  - **(b)** Section 5 of the Education Amendment Act (No 2) 1982.
+  - **(b)** Section 5 of the Education Amendment Act (No 2) 1982.
 
 - **(4)** The following regulations are revoked:
 

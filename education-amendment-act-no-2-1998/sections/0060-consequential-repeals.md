@@ -8,6 +8,6 @@ The following enactments are consequentially repealed:
 
 - **(c)** Sections 8 and 9 of the Education Amendment Act 1990:
 
-- **(d)** Section 6(2)(b) of the Education Amendment Act 1991:
+- **(d)** Section 6(2)﻿(b) of the Education Amendment Act 1991:
 
 - **(e)** Section 18 of the Education Amendment Act 1993.

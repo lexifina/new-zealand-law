@@ -1,4 +1,4 @@
-# Education Amendment Act (No 2) 1998
+# Education Amendment Act (No 2) 1998
 
 - Act 1998 No 118
 
@@ -20,14 +20,14 @@
 
 ### Part : Special Education Service
 
-> The heading above section 14 was repealed, as from the effective date (being 28 February 2002) by section 86(3) Education Standards Act 2001 (2001 No 88).
+> The heading above section 14 was repealed, as from the effective date (being 28 February 2002) by section 86(3) Education Standards Act 2001 (2001 No 88).
 
 - [Section 14: Interpretation](sections/0014-interpretation.md) *(repealed)*
 - [Section 15: New sections substituted](sections/0015-new-sections-substituted.md) *(repealed)*
 
 ### Part : Early Childhood Development Unit
 
-> This heading was repealed, as from 6 April 2004, by section 5(3)(c) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
+> This heading was repealed, as from 6 April 2004, by section 5(3)﻿(c) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
 
 - [Section 16: Interpretation](sections/0016-interpretation.md) *(repealed)*
 - [Section 17: New sections substituted](sections/0017-new-sections-substituted.md) *(repealed)*

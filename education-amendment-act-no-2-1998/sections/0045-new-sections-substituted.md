@@ -2,7 +2,7 @@
 
 - **(1)** This subsection substituted ss 270 to 272 of the principal Act.
 
-- **(2)** This subsection amended s 253(c)(i) of the principal Act.
+- **(2)** This subsection amended s 253(c)﻿(i) of the principal Act.
 
 - **(3)** This subsection amended Schedule 16 of the principal Act.
 
