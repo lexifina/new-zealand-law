@@ -12,7 +12,7 @@ Section 292 is repealed and the following sections are substituted:
 
     - **(ii)** is a registered establishment that has the Minister's consent under section 253C to use the term; or
 
-    - **(iii)** was a university but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a university as set out in section 162(4)(a) and (b)(iii):
+    - **(iii)** was a university but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a university as set out in section 162(4)﻿(a) and (b)﻿(iii):
 
   - **(b)** uses the term college of education to describe an educational establishment or facility unless the educational establishment or facility—
 
@@ -20,7 +20,7 @@ Section 292 is repealed and the following sections are substituted:
 
     - **(ii)** is a registered establishment that has the Minister's consent under section 253C to use the term; or
 
-    - **(iii)** was a college of education but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a college of education as set out in section 162(4)(b)(i):
+    - **(iii)** was a college of education but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a college of education as set out in section 162(4)﻿(b)﻿(i):
 
   - **(c)** uses the term polytechnic to describe an educational establishment or facility unless the educational establishment or facility—
 
@@ -28,7 +28,7 @@ Section 292 is repealed and the following sections are substituted:
 
     - **(ii)** is a registered establishment that has the Minister's consent under section 253C to use the term; or
 
-    - **(iii)** was a polytechnic or institute of technology but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a polytechnic as set out in section 162(4)(b)(ii):
+    - **(iii)** was a polytechnic or institute of technology but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a polytechnic as set out in section 162(4)﻿(b)﻿(ii):
 
   - **(d)** uses the term institute of technology to describe an educational establishment or facility unless the educational establishment or facility—
 
@@ -36,7 +36,7 @@ Section 292 is repealed and the following sections are substituted:
 
     - **(ii)** is a registered establishment that has the Minister's permission under section 253C to use the term; or
 
-    - **(iii)** was an institute of technology or a polytechnic but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a polytechnic as set out in section 162(4)(b)(ii).
+    - **(iii)** was an institute of technology or a polytechnic but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a polytechnic as set out in section 162(4)﻿(b)﻿(ii).
 
 - **(2)** A person (other than a university) commits an offence who grants or purports to grant an award that is described as a degree, or the description of which includes the word bachelor, master, doctor, or postgraduate, unless—
 
@@ -175,5 +175,3 @@ Section 292 is repealed and the following sections are substituted:
   - **(b)** for the purpose of ensuring that the person does not engage in that conduct.
 
 - **(2)** The court may grant an injunction or make an order under subsection (1) on any terms that it considers appropriate.
-
-.

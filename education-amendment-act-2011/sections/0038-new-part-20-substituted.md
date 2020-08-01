@@ -78,11 +78,11 @@ In this Part, unless the context otherwise requires,—
 
 - **(3)** The Authority must consider the appeal and,—
 
-  - **(a)** if it is satisfied that the person meets the criteria established by the universities, as mentioned in subsection (1)(b), must allow the appeal and direct the council of the university concerned to admit the person as a student and, where appropriate, to grant the person such status as the Authority determines; or
+  - **(a)** if it is satisfied that the person meets the criteria established by the universities, as mentioned in subsection (1)﻿(b), must allow the appeal and direct the council of the university concerned to admit the person as a student and, where appropriate, to grant the person such status as the Authority determines; or
 
   - **(b)** if it is not so satisfied, must dismiss the appeal.
 
-- **(4)** The council of a university must comply with a direction given to it by the Authority under subsection (3)(a).
+- **(4)** The council of a university must comply with a direction given to it by the Authority under subsection (3)﻿(a).
 
 - **(5)** Before establishing standards for entrance to universities, the Authority must consult the council of each university and the Vice-Chancellors Committee.
 
@@ -240,7 +240,7 @@ In this Part, unless the context otherwise requires,—
 
 ## 250A: Conditions on accreditation
 
-- **(1)** Every accreditation is subject to the condition that the institution will at all times comply with the rules made under section 253(1)(d) and (e), except to the extent that the Authority exempts the institution, by a condition on the accreditation, from compliance.
+- **(1)** Every accreditation is subject to the condition that the institution will at all times comply with the rules made under section 253(1)﻿(d) and (e), except to the extent that the Authority exempts the institution, by a condition on the accreditation, from compliance.
 
 - **(2)** When granting accreditation to an institution to provide an approved programme, the Authority may impose conditions on the accreditation that are—
 
@@ -272,7 +272,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(d)** the status of the qualification to which the accreditation relates is discontinued on the Qualifications Framework.
 
-- **(2)** Despite subsection (1), the Authority may, if it considers that the circumstances so require, extend the time specified in subsection (1)(a) or (b).
+- **(2)** Despite subsection (1), the Authority may, if it considers that the circumstances so require, extend the time specified in subsection (1)﻿(a) or (b).
 
 - **(3)** The Authority must give written notice of the lapse of an accreditation to the institution concerned.
 
@@ -320,7 +320,7 @@ In this Part, unless the context otherwise requires,—
 
 ## 251A: Conditions of training scheme approval
 
-- **(1)** Every training scheme approval is subject to the condition that the institution will at all times comply with the rules made under section 253(1)(c) except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
+- **(1)** Every training scheme approval is subject to the condition that the institution will at all times comply with the rules made under section 253(1)﻿(c) except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
 
 - **(2)** The Authority may impose conditions on a training scheme approval, and for that purpose, section 250A(2) to (5) apply as if each reference to accreditation were a reference to a training scheme approval under this section.
 
@@ -332,7 +332,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(b)** giving the institution a reasonable period to make submissions on the matter.
 
-- **(2)** After the period referred to in subsection (1)(b), and having considered any submission made by the institution, the Authority—
+- **(2)** After the period referred to in subsection (1)﻿(b), and having considered any submission made by the institution, the Authority—
 
   - **(a)** may, on reasonable grounds, withdraw the training scheme approval; and
 
@@ -350,7 +350,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(b)** 12 months have passed since the institution last provided all or part of the training scheme to which the approval relates.
 
-- **(2)** Despite subsection (1), the Authority may, if it considers that the circumstances so require, extend the time specified in subsection (1)(a) or (b).
+- **(2)** Despite subsection (1), the Authority may, if it considers that the circumstances so require, extend the time specified in subsection (1)﻿(a) or (b).
 
 - **(3)** The Authority must give written notice of the lapse of a training scheme approval to the institution concerned.
 
@@ -380,7 +380,7 @@ In this Part, unless the context otherwise requires,—
 
 ## 252A: Conditions
 
-- **(1)** Every consent to assess against standards is subject to the condition that the institution will at all times comply with the rules made under section 253(1)(c) except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
+- **(1)** Every consent to assess against standards is subject to the condition that the institution will at all times comply with the rules made under section 253(1)﻿(c) except to the extent that the Authority exempts the institution, by a condition on the approval, from compliance.
 
 - **(2)** The Authority may impose conditions on a consent to assess against standards, and for that purpose section 250A(2) to (5) apply as if each reference to accreditation were a reference to a consent to assess against standards.
 
@@ -460,7 +460,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(q)** providing for any other matters contemplated by this Part or Part 18, necessary for their administration, or necessary for giving them full effect.
 
-- **(2)** Without limiting any power to make rules under this section, restrictions on the use of standards may be included in any rules made under subsection (1)(b) that—
+- **(2)** Without limiting any power to make rules under this section, restrictions on the use of standards may be included in any rules made under subsection (1)﻿(b) that—
 
   - **(a)** prescribe criteria that the Authority must apply when considering applications for approval of a programme leading to a degree or postgraduate qualification:
 
@@ -468,7 +468,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(c)** prescribe criteria that the Authority must apply when considering applications for the listing of a standard on the Directory of Assessment Standards that relates to any programme leading to a degree or postgraduate qualification.
 
-- **(3)** Rules made under subsection (1)(n) may specify different requirements for different qualifications.
+- **(3)** Rules made under subsection (1)﻿(n) may specify different requirements for different qualifications.
 
 - **(4)** Before making rules under this section that apply to a class of institutions, the Authority must consult,—
 
@@ -478,7 +478,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(c)** if the rules relate to a class of institutions in respect of which there is a body whose function is to set up programme approval and moderation procedures, the representative bodies of those institutions, and any other bodies as the Authority considers appropriate.
 
-- **(5)** Any proposed rules under this section must be approved by the board of the Authority and the Minister before being made, but, if the rules relate to any matter described in subsection (1)(j), the approval of the Minister is not required.
+- **(5)** Any proposed rules under this section must be approved by the board of the Authority and the Minister before being made, but, if the rules relate to any matter described in subsection (1)﻿(j), the approval of the Minister is not required.
 
 - **(6)** Any rules made under this section must be—
 
@@ -492,7 +492,7 @@ In this Part, unless the context otherwise requires,—
 
 ## 253A: Exercise of certain powers of Authority by Vice-Chancellors Committee
 
-- **(1)** In this section, **the powers of the Authority** means the Authority's powers under sections 249 to 251C, 254A(2)(b), and 255.
+- **(1)** In this section, **the powers of the Authority** means the Authority's powers under sections 249 to 251C, 254A(2)﻿(b), and 255.
 
 - **(2)** The powers of the Authority as far as they are applicable to universities may, subject to this section, be exercised by the Vice-Chancellors Committee in relation to universities.
   References to the Authority in the relevant sections must be read as references to the Vice-Chancellors Committee.
@@ -587,13 +587,13 @@ In this Part, unless the context otherwise requires,—
 
     - **(x)** consent for the use by a registered establishment of certain terms in its name:
 
-    - **(xi)** reporting credits for the purposes of rules made under section 253(1)(o) and (p):
+    - **(xi)** reporting credits for the purposes of rules made under section 253(1)﻿(o) and (p):
 
   - **(b)** charge fees to any person or institution for any services provided by the Authority, including fees in relation to sitting for an examination conducted by the Authority, in relation to the making of any assessment by the Authority, or in relation to the granting to any person of an award certifying that the person had passed such an examination or been so assessed:
 
   - **(c)** charge fees to any person or institution for any quality assurance activities undertaken by the Authority.
 
-- **(3)** A fee may not be charged under subsection (2)(b) to a person who is a student at a relevant school unless the Minister has consented to the charging of the fee.
+- **(3)** A fee may not be charged under subsection (2)﻿(b) to a person who is a student at a relevant school unless the Minister has consented to the charging of the fee.
 
 - **(4)** All fees that are to be charged under subsection (2) must be—
 
@@ -629,7 +629,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(d)** any quality assurance conditions on workplace training; or
 
-  - **(e)** any notice issued under section 254A(2)(b).
+  - **(e)** any notice issued under section 254A(2)﻿(b).
 
 - **(3)** Every compliance notice must be in writing and must—
 
@@ -643,7 +643,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(5)** An institution that receives a compliance notice must comply with it within the time or during the period stated in the notice.
 
-- **(6)** The Authority may, before the expiry of the time or period referred to in subsection (3)(b), extend that time or period, in which case the extended time or period is for all purposes the time or period within or during which the notice must be complied with.
+- **(6)** The Authority may, before the expiry of the time or period referred to in subsection (3)﻿(b), extend that time or period, in which case the extended time or period is for all purposes the time or period within or during which the notice must be complied with.
 
 - **(7)** If the institution does not comply with the compliance notice, the Authority may immediately,—
 
@@ -661,7 +661,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(a)** 10 days from the date of issue of the notice; or
 
-  - **(b)** the expiry of the time or period referred to in subsection (3)(b).
+  - **(b)** the expiry of the time or period referred to in subsection (3)﻿(b).
 
 - **(9)** If the Authority withdraws programme approval it must also withdraw any consent to assess against standards or any accreditation in respect of the programme approval.
 
@@ -756,5 +756,3 @@ A member may be paid any allowances in respect of child care that the Authority 
   - **(a)** the payment of goods and services tax under the Goods and Services Tax Act 1985; or
 
   - **(b)** any obligation imposed by that Act.
-
-.

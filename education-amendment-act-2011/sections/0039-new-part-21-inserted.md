@@ -178,7 +178,7 @@ The chief executive is responsible for—
 
   - **(b)** the employee is offered and accepts employment in Education New Zealand.
 
-- **(2)** In subsection (1)(a), **employment in an equivalent position** means employment that is—
+- **(2)** In subsection (1)﻿(a), **employment in an equivalent position** means employment that is—
 
   - **(a)** in substantially the same position; and
 

@@ -4,9 +4,9 @@
 
   - **(a)** do the following things within 6 months of the commencement of this Act:
 
-    - **(i)** give the Authority a statutory declaration from each governing member of the establishment that satisfies the requirements of section 232D(2)(c)(i) and (ii); and
+    - **(i)** give the Authority a statutory declaration from each governing member of the establishment that satisfies the requirements of section 232D(2)﻿(c)﻿(i) and (ii); and
 
-    - **(ii)** satisfy the Authority that it complies with the requirements of section 233(1)(h) relating to the provision of certain information; and
+    - **(ii)** satisfy the Authority that it complies with the requirements of section 233(1)﻿(h) relating to the provision of certain information; and
 
   - **(b)** provide, within 6 months of receiving a request from the Authority, any application or information required by the Authority for the purpose of determining whether each governing member of the establishment is a fit and proper person; and
 

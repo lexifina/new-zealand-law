@@ -7,5 +7,3 @@
   **domestic student** has the same meaning as in section 2(1)
 
   **international student** has the same meaning as in section 2(1)
-
-  .

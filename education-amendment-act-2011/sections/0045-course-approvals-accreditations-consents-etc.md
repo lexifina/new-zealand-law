@@ -18,7 +18,7 @@
 
   - **(a)** the institution must, within 12 months of commencement, apply for training scheme approval for the study or training; and
 
-  - **(b)** if it fails to apply for training scheme approval within that period, the consent to assess against standards that it holds by the operation of subsection (1)(d) lapses on the date that is 12 months after commencement.
+  - **(b)** if it fails to apply for training scheme approval within that period, the consent to assess against standards that it holds by the operation of subsection (1)﻿(d) lapses on the date that is 12 months after commencement.
 
 - **(3)** Subsection (2) does not apply where the institution had a course approval or an accreditation to provide the study or training.
 

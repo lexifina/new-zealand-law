@@ -1,6 +1,6 @@
 # Section 17: Interpretation
 
-- **(1)** The definitions of *accreditation, approval, approved nationally recognised course, assisted student, award, course of study or training, exempt student, foreign student,* and*nationally recognised award*in section 159(1) are repealed.
+- **(1)** The definitions of *accreditation, approval, approved nationally recognised course, assisted student, award, course of study or training, exempt student, foreign student,* and *nationally recognised award*in section 159(1) are repealed.
 
 - **(2)** Section 159(1) is amended by inserting the following definitions in their appropriate alphabetical order:
 
@@ -31,7 +31,5 @@
   - **(a)** leads to an award; but
 
   - **(b)** does not, of itself, lead to an award of a qualification listed on the Qualifications Framework
-
-  .
 
 - **(3)** The definition of **domestic student** in section 159(1) is amended by omitting foreign and substituting international.

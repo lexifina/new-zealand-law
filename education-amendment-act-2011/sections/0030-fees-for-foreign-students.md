@@ -6,4 +6,4 @@
 
 - **(3)** Section 228(1), (2), (2A), (3), (4), and (7) are amended by omitting a foreign in each place where it appears and substituting in each case an international.
 
-- **(4)** Section 228(2) and (7)(c) are amended by omitting foreign and substituting in each case international.
+- **(4)** Section 228(2) and (7)﻿(c) are amended by omitting foreign and substituting in each case international.

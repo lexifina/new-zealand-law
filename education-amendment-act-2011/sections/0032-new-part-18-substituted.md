@@ -68,9 +68,9 @@ In this Part, unless the context otherwise requires,—
 
 - **(1)** The Authority may, by notice in the *Gazette*,—
 
-  - **(a)** exempt programmes for the purposes of section 232A(1)(b)(ii); or
+  - **(a)** exempt programmes for the purposes of section 232A(1)﻿(b)﻿(ii); or
 
-  - **(b)** exempt training schemes for the purposes of section 232A(2)(b)(ii).
+  - **(b)** exempt training schemes for the purposes of section 232A(2)﻿(b)﻿(ii).
 
 - **(2)** A notice under subsection (1)—
 
@@ -108,13 +108,13 @@ A private training establishment must be registered before it can provide an app
 
     - **(ii)** any interests that the person has in organisations in the education or immigration sector that provide goods or services to tertiary students; and
 
-  - **(d)** contain a statutory declaration from each governing member of the establishment in respect of the matters described in section 233A(1)(a) to (g); and
+  - **(d)** contain a statutory declaration from each governing member of the establishment in respect of the matters described in section 233A(1)﻿(a) to (g); and
 
   - **(e)** describe the arrangements that the establishment has in place to manage conflicts of interest that may arise; and
 
   - **(f)** be in a form and contain any other information that the Authority requires; and
 
-  - **(g)** be accompanied by an amount that the Authority requires as a deposit on the fee charged under section 254(2)(a)(vii).
+  - **(g)** be accompanied by an amount that the Authority requires as a deposit on the fee charged under section 254(2)﻿(a)﻿(vii).
 
 - **(3)** The Authority must not consider an application for registration if the applicant does not provide all the information required under subsection (2).
 
@@ -140,7 +140,7 @@ A private training establishment must be registered before it can provide an app
 
   - **(c)** no governing member of the establishment has a material conflict of interest that the Authority considers is or is likely to be unmanageable; and
 
-  - **(d)** no governing member of the establishment has an interest of a kind described in section 232D(2)(c)(ii) that the Authority considers is or is likely to be unmanageable; and
+  - **(d)** no governing member of the establishment has an interest of a kind described in section 232D(2)﻿(c)﻿(ii) that the Authority considers is or is likely to be unmanageable; and
 
   - **(e)** the establishment has, or will at the relevant time have, adequate staff, equipment, and premises to provide its programmes or training schemes; and
 
@@ -158,7 +158,7 @@ A private training establishment must be registered before it can provide an app
 
     - **(ii)** any material conflicts of interest of any of the governing members of the establishment; and
 
-    - **(iii)** any interests of a kind described in section 232D(2)(c)(ii); and
+    - **(iii)** any interests of a kind described in section 232D(2)﻿(c)﻿(ii); and
 
   - **(i)** in the case of an establishment that intends to enrol international students, the establishment will become a signatory to the code before enrolling any international students.
 
@@ -166,7 +166,7 @@ A private training establishment must be registered before it can provide an app
 
 - **(3)** The grant of registration does not entitle the establishment or any of its students to receive financial assistance out of public money appropriated by Parliament.
 
-- **(4)** The Authority may refuse to grant registration to a private training establishment or withdraw the establishment's registration (if already granted) if the Authority is satisfied that a governing member of the establishment has provided a false or misleading declaration under section 232D(2)(c).
+- **(4)** The Authority may refuse to grant registration to a private training establishment or withdraw the establishment's registration (if already granted) if the Authority is satisfied that a governing member of the establishment has provided a false or misleading declaration under section 232D(2)﻿(c).
 
 - **(5)** The Authority must give written notice to a private training establishment—
 
@@ -176,7 +176,7 @@ A private training establishment must be registered before it can provide an app
 
 ## 233A: Criteria for determining whether governing member of private training establishment is fit and proper person
 
-- **(1)** For the purpose of determining under section 233(1)(a) whether a governing member of a private training establishment is a fit and proper person for that position, the Authority must give any weight that it considers appropriate to all of the following matters:
+- **(1)** For the purpose of determining under section 233(1)﻿(a) whether a governing member of a private training establishment is a fit and proper person for that position, the Authority must give any weight that it considers appropriate to all of the following matters:
 
   - **(a)** the person's experience in the provision of education services (for example, any previous involvement in a registered private training establishment); and
 
@@ -190,7 +190,7 @@ A private training establishment must be registered before it can provide an app
 
   - **(f)** whether the person is prohibited from being a director or promoter of, or from being concerned or taking part in the management of, a company under any of sections 382, 383, 385, and 386A of the Companies Act 1993; and
 
-  - **(g)** whether the person has failed to disclose any material conflict of interest as required under section 232D(2)(c)(i); and
+  - **(g)** whether the person has failed to disclose any material conflict of interest as required under section 232D(2)﻿(c)﻿(i); and
 
   - **(h)** any other matter that the Authority considers relevant.
 
@@ -202,13 +202,13 @@ A private training establishment must be registered before it can provide an app
 
 - **(1)** It is a condition of registration of a private training establishment that it will at all times comply with the requirements in the rules made under section 253, except to the extent that the Authority exempts the establishment, by a condition on its registration, from compliance.
 
-- **(2)** It is a condition of registration that a registered establishment will keep the written statement required under section 232D(2)(a) up to date.
+- **(2)** It is a condition of registration that a registered establishment will keep the written statement required under section 232D(2)﻿(a) up to date.
 
 - **(3)** It is a condition of registration that a registered establishment will ensure that—
 
-  - **(a)** existing governing members keep the declarations required under section 232D(2)(c) and (d) up to date; and
+  - **(a)** existing governing members keep the declarations required under section 232D(2)﻿(c) and (d) up to date; and
 
-  - **(b)** any new governing member submits the declarations required under section 232D(2)(c) and (d) before commencing as a governing member of the establishment.
+  - **(b)** any new governing member submits the declarations required under section 232D(2)﻿(c) and (d) before commencing as a governing member of the establishment.
 
 - **(4)** The Authority may impose conditions on the registration of an establishment that are specific to the establishment or a group or class of establishments.
 
@@ -258,7 +258,7 @@ Every registered private training establishment must pay the Authority an annual
 
   - **(b)** a governing member of the establishment is convicted of any serious criminal activity or any offence referred to in paragraph (a), and the establishment fails to comply with a written notice issued by the Authority on reasonable grounds requiring that the person be removed, within 2 months of receipt of the notice, from his or her position as a governing member and from every other position in the establishment.
 
-- **(3)** Before cancelling a registration under subsection (1)(a) or (b), the Authority must—
+- **(3)** Before cancelling a registration under subsection (1)﻿(a) or (b), the Authority must—
 
   - **(a)** notify the establishment that it is considering cancelling the establishment's registration, and give reasons; and
 
@@ -268,7 +268,7 @@ Every registered private training establishment must pay the Authority an annual
 
 - **(4)** If the Authority cancels a registration, it must give notice of its decision to both the establishment and the Commission, with reasons.
 
-- **(5)** Nothing in this section limits the Authority's powers under section 255(7)(a) to cancel an establishment's registration.
+- **(5)** Nothing in this section limits the Authority's powers under section 255(7)﻿(a) to cancel an establishment's registration.
 
 ## 233E: Effect of cancellation
 
@@ -342,7 +342,7 @@ Every private training establishment must—
 
   - **(iii)** any material conflicts of interest of any of the governing members of the establishment; and
 
-  - **(iv)** any interests of a kind described in any statement required under section 232D(2)(c)(ii); and
+  - **(iv)** any interests of a kind described in any statement required under section 232D(2)﻿(c)﻿(ii); and
 
 - **(c)** give every prospective student a written statement of his or her entitlements under sections 235 and 235A, in the event that the student withdraws from a programme or training scheme.
 
@@ -418,7 +418,7 @@ Every private training establishment must—
 
   - **(d)** refund to every international student who so withdraws a minimum amount or proportion, specified by the Authority, of any payments made by the student to the establishment in respect of the programme or training scheme.
 
-- **(2)** For the purposes of subsection (1)(c), a programme or training scheme is of less than 3 months' duration if the period starting on the day on which the programme or scheme starts and ending on the day on which it ends (or is likely to end) is less than 3 calendar months, irrespective of the number of days during that period on which the programme or training scheme is, or is proposed to be, provided.
+- **(2)** For the purposes of subsection (1)﻿(c), a programme or training scheme is of less than 3 months' duration if the period starting on the day on which the programme or scheme starts and ending on the day on which it ends (or is likely to end) is less than 3 calendar months, irrespective of the number of days during that period on which the programme or training scheme is, or is proposed to be, provided.
 
 - **(3)** When the refund period, in relation to any fees paid by or on behalf of an international student, has expired,—
 
@@ -426,7 +426,7 @@ Every private training establishment must—
 
   - **(b)** the private training establishment may, if the Authority approves, make alternative arrangements in relation to the fees paid.
 
-- **(4)** In this section, **refund period** means the period referred to in section 235B(1)(a) as specified in the notice made under section 235B.
+- **(4)** In this section, **refund period** means the period referred to in section 235B(1)﻿(a) as specified in the notice made under section 235B.
 
 ## 235B: Refund requirements set by *Gazette* notice
 
@@ -464,9 +464,9 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
   - **(c)** requires the establishment or establishments to establish adequate arrangements for decisions to be made jointly or in consultation with the students enrolled at the establishment, or their representatives, on all or any of the following matters:
 
-    - **(i)** the types of student services that, subject to subsection (2)(a), are to be made available to students:
+    - **(i)** the types of student services that, subject to subsection (2)﻿(a), are to be made available to students:
 
-    - **(ii)** the categories of student services that, subject to subsection (2)(b), are to be made available to students:
+    - **(ii)** the categories of student services that, subject to subsection (2)﻿(b), are to be made available to students:
 
     - **(iii)** the maximum amount that students may be charged for the student services that are to be made available (the **student services fee**):
 
@@ -476,11 +476,11 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
   - **(d)** requires the establishment or establishments to provide each year to students a written report describing the services that have been funded out of the student services fee and a statement of the fee income and expenditure on each type of student service.
 
-- **(2)** If the Minister lists under subsection (1)(a) categories of student services that may be made available to students (*listed categories*),—
+- **(2)** If the Minister lists under subsection (1)﻿(a) categories of student services that may be made available to students (*listed categories*),—
 
-  - **(a)** the types of student services described in subsection (1)(c)(i) must fall within the listed categories; and
+  - **(a)** the types of student services described in subsection (1)﻿(c)﻿(i) must fall within the listed categories; and
 
-  - **(b)** the categories of student services described in subsection (1)(c)(ii) must be listed categories.
+  - **(b)** the categories of student services described in subsection (1)﻿(c)﻿(ii) must be listed categories.
 
 - **(3)** A direction given under subsection (1)—
 
@@ -582,7 +582,7 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 - **(8)** Information supplied by a private training establishment under subsection (7) must be in a form previously agreed between the private training establishment and the chief executive under the Privacy Act 1993 (or, where they are unable to agree, in a form settled by the Privacy Commissioner appointed under the Privacy Act 1993), and may include coded information.
 
-- **(9)** Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in section 226A of this Act, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 1964.
+- **(9)** Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in section 226A of this Act, the Commissioner, before seeking a report on any of the matters in section 104(2)﻿(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 1964.
 
 ## 236: Offences concerning information requests
 
@@ -608,7 +608,7 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
   - **(a)** keep accurate enrolment and academic records for each student enrolled in a programme or training scheme provided by the establishment; and
 
-  - **(b)** comply with rules made under section 253(1)(n) in respect of those records; and
+  - **(b)** comply with rules made under section 253(1)﻿(n) in respect of those records; and
 
   - **(c)** ensure that the enrolment records required to be kept under this section are up to date; and
 

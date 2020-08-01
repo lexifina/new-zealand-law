@@ -8,6 +8,4 @@
 
   **international student**, at any time, means a person who is not then a domestic student
 
-  .
-
 - **(4)** Section 2(3) is repealed.

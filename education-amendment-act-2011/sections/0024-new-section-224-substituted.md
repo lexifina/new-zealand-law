@@ -26,7 +26,7 @@ Section 224 is repealed and the following section substituted:
 
     - **(ii)** if the institution has fixed a minimum age for enrolment in the programme or scheme, the age so fixed.
 
-- **(3)** Subsection (2)(b) and (c) do not apply to a person if—
+- **(3)** Subsection (2)﻿(b) and (c) do not apply to a person if—
 
   - **(a)** the person has attained the age of 20 years; or
 

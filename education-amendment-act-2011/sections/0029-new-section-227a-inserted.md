@@ -12,9 +12,9 @@ The following section is inserted after section 227:
 
   - **(c)** requires the institution or institutions to establish adequate arrangements for decisions to be made jointly or in consultation with the students enrolled at the institution, or their representatives, on all or any of the following matters:
 
-    - **(i)** the types of student services that, subject to subsection (2)(a), are to be made available to students:
+    - **(i)** the types of student services that, subject to subsection (2)﻿(a), are to be made available to students:
 
-    - **(ii)** the categories of student services that, subject to subsection (2)(b), are to be made available to students:
+    - **(ii)** the categories of student services that, subject to subsection (2)﻿(b), are to be made available to students:
 
     - **(iii)** the maximum amount that students may be charged for the student services that are to be made available (the **student services fee**):
 
@@ -24,11 +24,11 @@ The following section is inserted after section 227:
 
   - **(d)** requires the institution or institutions to include in the institution’s annual report (under section 220) a description of the services funded out of the student services fee and a statement of the fee income and expenditure for each type of student service.
 
-- **(2)** If the Minister lists under subsection (1)(a) categories of student services that may be made available to students (*listed categories*),—
+- **(2)** If the Minister lists under subsection (1)﻿(a) categories of student services that may be made available to students (*listed categories*),—
 
-  - **(a)** the types of student services described in subsection (1)(c)(i) must fall within the listed categories; and
+  - **(a)** the types of student services described in subsection (1)﻿(c)﻿(i) must fall within the listed categories; and
 
-  - **(b)** the categories of student services described in subsection (1)(c)(ii) must be listed categories.
+  - **(b)** the categories of student services described in subsection (1)﻿(c)﻿(ii) must be listed categories.
 
 - **(3)** A direction given under subsection (1)—
 
