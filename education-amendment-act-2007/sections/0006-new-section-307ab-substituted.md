@@ -10,4 +10,4 @@ Section 307AB is repealed and the following section substituted:
 
   - **(b)** any money paid under any agreement entered into under section 139E.
 
-- **(2)** Subsection (1) applies whether the allowance or money referred to in that subsection first became payable before or after 17 May 2006.
+- **(2)** Subsection (1) applies whether the allowance or money referred to in that subsection first became payable before or after 17 May 2006.
