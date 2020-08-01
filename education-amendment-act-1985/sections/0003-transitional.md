@@ -38,8 +38,8 @@
 
 - **(8)** Forthwith after the Director-General receives the report commissioned by him from the University of Otago and agreed to be made to him by the university under a contract embodied in—
 
-  - **(a)** The letter of 23 May 1985 headed EVALUATION OF THE TRIAL COURSE ON CHANGES IN PUBERTY, from him to the Vice-Chancellor of the university; and
+  - **(a)** The letter of 23 May 1985 headed EVALUATION OF THE TRIAL COURSE ON CHANGES IN PUBERTY, from him to the Vice-Chancellor of the university; and
 
-  - **(b)** The letter of 13 June 1985 from the Registrar of the university to him,—
+  - **(b)** The letter of 13 June 1985 from the Registrar of the university to him,—
 
   he shall give 2 copies to the Minister; and within 8 sitting days of being given those copies, the Minister shall lay a copy before Parliament for reference to a select committee.
