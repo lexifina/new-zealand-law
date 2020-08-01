@@ -6,9 +6,9 @@
 
   - **(a)** the defendant is—
 
-    - **(i)** a Board (within the meaning of section 2(1) of the Education Act 1989), or an employee of a Board; or
+    - **(i)** a Board (within the meaning of section 10(1) of the Education and Training Act 2020), or an employee of a Board; or
 
-    - **(ii)** the governing body of a tertiary education provider (within the meaning of section 159(1) of the Education Act 1989), or an employee of a tertiary education provider; and
+    - **(ii)** the governing body of a tertiary education provider (within the meaning of section 10(1) of the Education and Training Act 2020), or an employee of a tertiary education provider; and
 
   - **(b)** when the spraycan was sold, the buyer was enrolled at a school or institution managed by the Board or tertiary education provider; and
 
@@ -47,3 +47,5 @@
 ## History
 
 - Section 14A: inserted, on 26 June 2008, by section 5(1) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+- Section 14A(2)﻿(a)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 14A(2)﻿(a)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
