@@ -34,8 +34,9 @@
 
 - **(2)** The Authority may, where it considers it appropriate to do so, consult with representatives of the real estate industry about any matter that relates to the functions of the Authority.
 
-- **(3)** To avoid doubt, nothing in subsection (1) affects the role of a workforce development council established under section 479 of the Education Act 1989 for the real estate industry.
+- **(3)** To avoid doubt, nothing in subsection (1) affects the role of a workforce development council established under section 363 of the Education and Training Act 2020 for the real estate industry.
 
 ## History
 
 - Section 12(3): replaced, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 12(3): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
