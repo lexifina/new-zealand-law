@@ -14,6 +14,6 @@
 
   - **(b)** appoint one of the 3 persons appointed by Te Uri o Hau governance entity as chairperson of the joint administering body and with a casting vote.
 
-- **(6)** The joint administering body appointed under subsection (5) is to be named Pou Tu o Te Rangi joint management committee and is an administering body as defined in section 2(1) of the Reserves Act 1977 .
+- **(6)** The joint administering body appointed under subsection (5) is to be named Pou Tu o Te Rangi joint management committee and is an administering body as defined in section 2(1) of the Reserves Act 1977.
 
 - **(7)** In this section, **Pou Tu o Te Rangi** means the land described by that name in Schedule 2.
