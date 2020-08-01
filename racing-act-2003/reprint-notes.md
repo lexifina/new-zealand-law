@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Racing Industry Act 2020 (2020 No 28): section 130(1)
+
 Racing (Extension of Transition Period) Order 2020
 
 Racing Reform Act 2019
