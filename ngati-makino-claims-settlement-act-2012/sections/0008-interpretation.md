@@ -72,7 +72,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** over which the Crown has jurisdiction under the Continental Shelf Act 1964
 
-**Crown minerals protocol** means a protocol issued by the Minister of Energy and Resources under section 18(1)(a), and includes any amendments made under section 18(1)(b)
+**Crown minerals protocol** means a protocol issued by the Minister of Energy and Resources under section 18(1)﻿(a), and includes any amendments made under section 18(1)﻿(b)
 
 **Crown minerals protocol area** means the area shown on the map attached to the Crown minerals protocol
 
@@ -144,7 +144,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
-**member of Ngāti Mākino** means an individual referred to in section 9(1)(a)
+**member of Ngāti Mākino** means an individual referred to in section 9(1)﻿(a)
 
 **Moutoroi Pā site** has the meaning given in section 78(1)
 
@@ -164,7 +164,7 @@ In this Act, unless the context otherwise requires,—
 
 **protection principles** has the meaning given in section 37
 
-**protocol** means a protocol issued under section 18(1)(a), including any amendments made under section 18(1)(b)
+**protocol** means a protocol issued under section 18(1)﻿(a), including any amendments made under section 18(1)﻿(b)
 
 **regional council** has the meaning given in section 2(1) of the Resource Management Act 1991
 
@@ -232,7 +232,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes ngā taonga tūturu (which has the meaning given in section 2(1) of that Act)
 
-**taonga tūturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 18(1)(a), and includes any amendments made to the protocol under section 18(1)(b)
+**taonga tūturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 18(1)﻿(a), and includes any amendments made to the protocol under section 18(1)﻿(b)
 
 **trustees** means the trustees of the Ngāti Mākino Iwi Authority
 

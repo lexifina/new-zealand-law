@@ -8,7 +8,7 @@
 
 - **(2)** The chief executive of LINZ must issue a certificate under subsection (1) as soon as is reasonably practicable after—
 
-  - **(a)** the settlement date, in the case of land described in section 13(1)(a), (b), (c), and (e); and
+  - **(a)** the settlement date, in the case of land described in section 13(1)﻿(a), (b), (c), and (e); and
 
   - **(b)** the Ōtamarākau School site settlement date, in the case of the Ōtamarākau School site.
 

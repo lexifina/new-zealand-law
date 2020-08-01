@@ -4,7 +4,7 @@
 
 - **(2)** The fee simple estate in Ngā Pōrōtai-o-Waitaha-a-Hei site vests in the trustees.
 
-- **(3)** Ngā Pōrōtai-o-Waitaha-a-Hei site is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** Ngā Pōrōtai-o-Waitaha-a-Hei site is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** The name of the reserve created under subsection (3) is Ngā Pōrōtai-o-Waitaha-a-Hei Scenic Reserve.
 

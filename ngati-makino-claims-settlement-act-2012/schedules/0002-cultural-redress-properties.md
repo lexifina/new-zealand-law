@@ -21,9 +21,9 @@
 
 | *Name of site* |  | *Description* |  | *Encumbrances* |
 | --- | --- | --- | --- | --- |
-| Ngā Pōrōtai-o-Waitaha-a-Hei site |  | South Auckland Land District–Western Bay of Plenty District.23 hectares, approximately, being part Section 1 SO 60652. Part *Gazette* 1940 page 2595. Subject to survey. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977. |
+| Ngā Pōrōtai-o-Waitaha-a-Hei site |  | South Auckland Land District–Western Bay of Plenty District.23 hectares, approximately, being part Section 1 SO 60652. Part *Gazette* 1940 page 2595. Subject to survey. |  | Scenic reserve subject to section 19(1)﻿(a) of the Reserves Act 1977. |
 |  |  | As shown on OTS-275-08. |  | Together with the right of way easement referred to in section 65(5). |
-| Lake Rotoehu Scenic Reserve site |  | South Auckland Land District–Rotorua District.41.2779 hectares, more or less, being Section 20 Block VI Rotoma Survey District. All *Gazette* 1973page 1693. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977.Subject to a water supply easement held in computer interest register SA 48C/94 (affecting Section 20 Block VI Rotoma Survey District). |
+| Lake Rotoehu Scenic Reserve site |  | South Auckland Land District–Rotorua District.41.2779 hectares, more or less, being Section 20 Block VI Rotoma Survey District. All *Gazette* 1973page 1693. |  | Scenic reserve subject to section 19(1)﻿(a) of the Reserves Act 1977.Subject to a water supply easement held in computer interest register SA 48C/94 (affecting Section 20 Block VI Rotoma Survey District). |
 |  |  | 33.5000 hectares, more or less, being Section 27 Block VI Rotoma Survey District.All *Gazette* 1977 page 2638. |  |  |
 |  |  | 26.0560 hectares, more or less, being Sections 28, 29, and 30 Block VI Rotoma Survey District.All *Gazette* 1978page 2532. |  |  |
 |  |  | 18.9700 hectares, more or less, being Section 31 Block VI Rotoma Survey District.All *Gazette* 1978 page 2532. |  |  |
@@ -31,7 +31,7 @@
 |  |  | 0.2800 hectares, more or less, being Sections 1, 3, 5, 6, 7, and 8 SO 47354. |  |  |
 |  |  | 0.6194 hectares, more or less, being Sections 3 and 5 SO 47355. |  |  |
 |  |  | 0.1077 hectares, more or less, being Sections 1 and 2 SO 47356. |  |  |
-| Balance of Matawhāura site |  | South Auckland Land District–Rotorua District.53 hectares, approximately, being part Section 2 SO 382301. Part Proclamation 5125. Subject to survey. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977. |
+| Balance of Matawhāura site |  | South Auckland Land District–Rotorua District.53 hectares, approximately, being part Section 2 SO 382301. Part Proclamation 5125. Subject to survey. |  | Scenic reserve subject to section 19(1)﻿(a) of the Reserves Act 1977. |
 |  |  | As shown on OTS-275-02. |  |  |
 
 ### Site that vests in fee simple to be administered as local purpose (conservation and education) reserve

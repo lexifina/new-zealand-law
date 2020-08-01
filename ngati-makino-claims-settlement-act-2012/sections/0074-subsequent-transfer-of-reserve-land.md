@@ -38,4 +38,4 @@
 
   - **(a)** subsection (3) does not apply to the transfer of the fee simple estate in the Balance of Matawhāura site to the joint entity in accordance with clause 5.18 of the deed of settlement; and
 
-  - **(b)** subsection (4) applies to the transfer as if subsection (5)(b) had not been enacted.
+  - **(b)** subsection (4) applies to the transfer as if subsection (5)﻿(b) had not been enacted.

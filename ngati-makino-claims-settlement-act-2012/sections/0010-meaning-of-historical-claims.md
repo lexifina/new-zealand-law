@@ -40,6 +40,6 @@
 
 - **(4)** However, **historical claims** does not include—
 
-  - **(a)** a claim that a member of Ngāti Mākino, or a whānau, hapū, or group referred to in section 9(1)(c), had or may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not referred to in section 9(1)(a); or
+  - **(a)** a claim that a member of Ngāti Mākino, or a whānau, hapū, or group referred to in section 9(1)﻿(c), had or may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not referred to in section 9(1)﻿(a); or
 
   - **(b)** a claim that a representative entity had or may have to the extent that it is founded on a claim referred to in paragraph (a).

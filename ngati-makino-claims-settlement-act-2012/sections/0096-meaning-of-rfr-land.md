@@ -4,7 +4,7 @@
 
   - **(a)** land described in attachment 5 of the deed of settlement if, on the settlement date, the land is vested in the Crown or the Crown holds the fee simple estate in the land; and
 
-  - **(b)** land obtained in exchange for RFR land disposed of under section 109(1)(c) or 110.
+  - **(b)** land obtained in exchange for RFR land disposed of under section 109(1)﻿(c) or 110.
 
 - **(2)** However, land ceases to be RFR land if—
 

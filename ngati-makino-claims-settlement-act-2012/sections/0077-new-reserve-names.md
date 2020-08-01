@@ -8,7 +8,7 @@
 
 - **(2)** However, if a site vested under subpart 5 comprises only part of a reserve or conservation area,—
 
-  - **(a)** subsection (1)(a) applies only to the part of the site that is vested under subpart 5; and
+  - **(a)** subsection (1)﻿(a) applies only to the part of the site that is vested under subpart 5; and
 
   - **(b)** the Board must amend the Gazetteer so that the official geographic name applies only to the part of the reserve or conservation area that is not vested under subpart 5.
 

@@ -1,6 +1,6 @@
 # Section 69: Registration of ownership
 
-- **(1)** This section applies in relation to the fee simple estate in a cultural redress property vested in the trustees under subpart 5.
+- **(1)** This section applies in relation to the fee simple estate in a cultural redress property vested in the trustees under subpart 5.
 
 - **(2)** The Registrar-General must, on written application by an authorised person, comply with subsections (3) and (4).
 

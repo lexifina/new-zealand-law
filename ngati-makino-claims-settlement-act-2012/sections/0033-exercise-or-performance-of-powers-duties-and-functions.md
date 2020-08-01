@@ -6,4 +6,4 @@
 
   - **(b)** no person, in considering a matter or making a decision or recommendation under legislation or a bylaw, may give greater or lesser weight to the association of Ngāti Mākino with a statutory area than that person would give if there were no statutory acknowledgement or deed of recognition for the statutory area.
 
-- **(2)** Subsection (1)(b) does not affect the operation of subsection (1)(a).
+- **(2)** Subsection (1)﻿(b) does not affect the operation of subsection (1)﻿(a).

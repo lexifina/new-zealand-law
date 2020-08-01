@@ -4,7 +4,7 @@
 
 ### 1: General
 
-This is a reprint of the Heritage New Zealand Pouhere Taonga Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Ngāti Mākino Claims Settlement Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -18,6 +18,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): section 668
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
