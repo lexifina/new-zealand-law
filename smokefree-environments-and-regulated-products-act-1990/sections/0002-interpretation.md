@@ -48,7 +48,7 @@
 
   **distributor** means a person engaged in the business of selling tobacco products, or (as the case may be) herbal smoking products, otherwise than at retail only
 
-  **early childhood education and care centre** has the meaning given to it by section 309 of the Education Act 1989
+  **early childhood education and care centre** has the meaning given to it by section 10(1) of the Education and Training Act 2020
 
   **employee** means any person of any age employed under a contract of service by an employer to do any work for hire or reward
 
@@ -160,7 +160,7 @@
 
   - **(i)** bring to the notice of the public in New Zealand in any other manner
 
-  **registered school** has the meaning given to it by section 2(1) of the Education Act 1989
+  **registered school** has the meaning given to it by section 10(1) of the Education and Training Act 2020
 
   **residential disability care institution** has the meaning given to that term by section 58(4) of the Health and Disability Services (Safety) Act 2001
 
@@ -318,6 +318,7 @@
 - Section 2(1) *distributor*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *early childhood centre*: repealed, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 2(1) *early childhood education and care centre*: inserted, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 2(1) *early childhood education and care centre*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *employer*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *enforcement officer*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *face*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
@@ -351,6 +352,7 @@
 - Section 2(1) *prison*: repealed, on 5 March 2013, by section 48(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 2(1) *publish* paragraph (ha): inserted, on 29 July 1997, by section 2(2) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) *registered school*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) *registered school*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) *residential disability care institution*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *rest home*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *retailer*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

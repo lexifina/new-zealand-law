@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
