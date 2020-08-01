@@ -702,7 +702,7 @@
 - [Section CW 44: Friendly societies](sections/cw-0044-friendly-societies.md)
 - [Section CW 45: Funeral trusts](sections/cw-0045-funeral-trusts.md)
 - [Section CW 46: Bodies promoting amateur games and sports](sections/cw-0046-bodies-promoting-amateur-games-and-sports.md)
-- [Section CW 47: TAB and racing clubs](sections/cw-0047-tab-and-racing-clubs.md)
+- [Section CW 47: TAB NZ and racing clubs](sections/cw-0047-tab-nz-and-racing-clubs.md)
 - [Section CW 48: Income from conducting gaming-machine gambling](sections/cw-0048-income-from-conducting-gaming-machine-gambling.md)
 - [Section CW 49: Bodies promoting scientific or industrial research](sections/cw-0049-bodies-promoting-scientific-or-industrial-research.md)
 - [Section CW 50: Veterinary services bodies](sections/cw-0050-veterinary-services-bodies.md)

@@ -19,7 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): section 668
+
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020
+
+Racing Industry Act 2020 (2020 No 28): section 129
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): section 279
 
@@ -34,8 +38,6 @@ Part 1
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5):
 Part 3
 
-Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
-
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): section 17
 
 Income Tax (Minimum Family Tax Credit) Order 2019
@@ -48,8 +50,6 @@ Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): sections 43 to 80
 
-Racing Reform Act 2019 (2019 No 32): section 25(2)
-
 Income Tax (New Zealand Green Investment Finance Limited) Order 2019
 
 Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): sections 4–22, 40, 41
@@ -60,8 +60,6 @@ Part 3
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): section 65
 
 Family Violence Act 2018 (2018 No 46): section 259(1)
-
-Education Amendment Act 2018 (2018 No 40): section 24
 
 Social Security Act 2018 (2018 No 32): section 459
 

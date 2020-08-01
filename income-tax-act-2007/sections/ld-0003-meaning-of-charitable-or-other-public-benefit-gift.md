@@ -36,7 +36,7 @@
 
   - **(b)** a public institution maintained exclusively for any 1 or more of the purposes within New Zealand set out in paragraph (a):
 
-  - **(bb)** a Board of Trustees that is constituted under Part 9 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+  - **(bb)** a board that is constituted under subpart 5 of Part 3 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 
   - **(bc)** a tertiary education institution:
 
@@ -66,6 +66,7 @@
 - Section LD 3(2)﻿(ac): inserted (with effect on 14 April 2014), on 30 June 2014, by section 131(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LD 3(2)﻿(ac): amended, on 29 March 2018 (with effect on 14 April 2014), by section 157 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LD 3(2)﻿(bb): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LD 3(2)﻿(bb): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section LD 3(2)﻿(bc): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 201(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(3) heading: inserted, on 1 April 2020, by section 231(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LD 3(3): inserted, on 1 April 2020, by section 231(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

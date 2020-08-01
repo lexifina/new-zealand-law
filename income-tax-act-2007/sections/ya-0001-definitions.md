@@ -6605,7 +6605,7 @@ PIE investments and retirement scheme contributions)
 
 - **(c)** New Zealand superannuation; or
 
-- **(d)** a basic grant or an independent circumstances grant, made under regulations made under section 193 of the Education Act 1964, section 303 of the Education Act 1989, or an enactment substituted for those sections; or
+- **(d)** a basic grant or an independent circumstances grant, made under regulations made under section 645 of the Education and Training Act 2020 or an enactment substituted for that section; or
 
 - **(e)** compensation described in section RD 5(1)﻿(b)﻿(iii) (Salary or wages) if the compensation relates to a day forming part of a continuous period of eligibility for such compensation and the day falls after the earlier of—
 
@@ -7000,7 +7000,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **tertiary education institution** means an institution that is—
 
-- **(a)** established under Part 14 or 15A, or subpart 1 of Part 10 of Schedule 1 of the Education Act 1989 and has not been disestablished under that Act; and
+- **(a)** established or continued under subpart 3 or 4 of Part 4 of the Education and Training Act 2020 and has not been disestablished under that Act; and
 
 - **(b)** not carried on for the private pecuniary profit of any individual
 
@@ -8602,6 +8602,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *specified activity*: repealed, on 1 April 2018, by section 243(80) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *specified activity net income*: repealed, on 1 April 2018, by section 243(80) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *specified activity net loss*: repealed, on 1 April 2018, by section 243(80) (and see section 243(90) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 *specified living allowance* paragraph (d): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section YA 1 *specified mineral*: repealed, on 1 April 2014, by section 127(52) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *specified period* paragraph (b): repealed, on 18 March 2019, by section 278(36) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *spouse*: amended, on 1 July 2018, by section 23(25) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -8655,7 +8656,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *telecommunications service*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(211) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *temporary building* paragraph (a): repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by section 96(9) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *tertiary education institution*: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 235(63) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section YA 1 *tertiary education institution* paragraph (a): amended, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section YA 1 *tertiary education institution* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section YA 1 *tertiary education subsidiary*: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 235(63) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *tertiary institution*: repealed, on 1 October 2009, by section 20(7) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *timber*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(33) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

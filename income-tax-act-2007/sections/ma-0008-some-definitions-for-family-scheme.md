@@ -52,7 +52,7 @@ In subparts MB to MG and MZ,—
 
 - **(c)** New Zealand superannuation; or
 
-- **(d)** a basic grant or an independent circumstances grant, made under regulations made under section 193 of the Education Act 1964, section 303 of the Education Act 1989, or a substituted provision; or
+- **(d)** a basic grant or an independent circumstances grant, made under regulations made under section 645 of the Education and Training Act 2020, or a substituted provision; or
 
 - **(e)** an accident compensation earnings-related payment, when the compensation relates to a day forming part of a continuous period of eligibility for the compensation and the day falls after the earlier of—
 
@@ -91,6 +91,7 @@ In subparts MB to MG and MZ,—
 - Section MA 8 *net family scheme income*: repealed, on 1 April 2008, by section 455(1)﻿(j) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 *New Zealand resident*: substituted, on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section MA 8 *parental tax credit*: amended, on 1 April 2008, by section 455(1)﻿(k) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *social assistance payment* paragraph (d): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section MA 8 *WFF tax credit*: replaced, on 1 July 2018, by section 10(4) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 8 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms *entitlement period*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

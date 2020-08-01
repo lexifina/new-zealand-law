@@ -6,15 +6,7 @@
 
   - **(a)** younger than 15:
 
-  - **(b)** younger than 18, and attends—
-
-    - **(i)** a private primary school, state primary school, private secondary school, or state secondary school, in each case as defined in the Education Act 1964:
-
-    - **(ia)**
-
-    - **(ii)** an integrated school as defined in section 2 of the Private Schools Conditional Integration Act 1975:
-
-    - **(iii)** a school providing special education as defined in the Education Act 1964 and the Education Act 1989:
+  - **(b)** younger than 18, and attends a registered school as defined in section 10(1) of the Education and Training Act 2020:
 
   - **(c)** younger than 19, and—
 
@@ -47,7 +39,7 @@
 ## History
 
 - Section CW 55BB: inserted, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 4(1) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section CW 55BB(1)﻿(b)﻿(ia): repealed, on 24 October 2018, by section 24 of the Education Amendment Act 2018 (2018 No 40).
+- Section CW 55BB(1)﻿(b): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section CW 55BB(2)﻿(a)﻿(i): replaced (with effect on 29 May 2012 and applying for the 2012–13 and later tax years), on 17 July 2013, by section 17(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms *employer*: inserted (with effect on 29 May 2012), on 17 July 2013, by section 17(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms *PAYE rules*: inserted (with effect on 29 May 2012), on 17 July 2013, by section 17(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -144,9 +144,9 @@ For the purposes of the old financial arrangements rules, each of the following 
 
 - **(i)** a bet on any—
 
-  - **(i)** race, as defined in section 5 of the Racing Act 2003; or
+  - **(i)** race, as defined in section 5(1) of the Racing Industry Act 2020; or
 
-  - **(ii)** sporting event under a sports-betting system administered under Part 6 of the Racing Act 2003; or
+  - **(ii)** sporting event under a sports-betting system administered under Part 4 of the Racing Industry Act 2020; or
 
   - **(iii)** gambling, including a New Zealand lottery, as those terms are defined in section 4(1) of the Gambling Act 2003:
 
@@ -367,3 +367,8 @@ but does not include any financial arrangement
 - **(b)** where the rights and obligations of the person under the financial arrangement are expressed in a currency other than New Zealand currency, require the return of sums advanced to the issuer—
 
 in either case upon demand or call, and where all such sums form part of that bank deposit account or other instrument.
+
+## History
+
+- Section EZ 48 *excepted financial arrangement* paragraph (i)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section EZ 48 *excepted financial arrangement* paragraph (i)﻿(ii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).

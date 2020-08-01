@@ -88,7 +88,7 @@
 
   - **(bh)** the amount of an honorarium that is paid by Fire and Emergency New Zealand to a volunteer as defined in section CW 62B(4) (Voluntary activities):
 
-  - **(c)** a basic grant and independent circumstances grant made under regulations made under section 193 of the Education Act 1964, section 303 of the Education Act 1989, or an enactment substituted for those sections.
+  - **(c)** a basic grant and independent circumstances grant made under regulations made under section 645 of the Education and Training Act 2020 or an enactment substituted for that section.
 
 ### Parental leave and preterm baby payments
 
@@ -135,6 +135,7 @@
 - Section RD 5(6)﻿(bg): inserted, on 31 March 2015, by section 14(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)﻿(bh): replaced (with effect on 1 April 2019), on 23 March 2020, by section 179 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section RD 5(6)﻿(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 122(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RD 5(6)﻿(c): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section RD 5(7) heading: replaced, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section RD 5(7): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section RD 5(8) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 504(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

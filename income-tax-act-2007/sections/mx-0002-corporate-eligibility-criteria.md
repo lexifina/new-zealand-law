@@ -8,7 +8,7 @@ For the purposes of section MX 1(1)﻿(b), a person meets the corporate eligibil
 
 - **(c)** the person is not an entity established by or subject to—
 
-  - **(i)** the Education Act 1989:
+  - **(i)** the Education and Training Act 2020:
 
   - **(ii)** the New Zealand Public Health and Disability Act 2000:
 
@@ -31,3 +31,4 @@ For the purposes of section MX 1(1)﻿(b), a person meets the corporate eligibil
 ## History
 
 - Section MX 2: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 213(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MX 2(c)﻿(i): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

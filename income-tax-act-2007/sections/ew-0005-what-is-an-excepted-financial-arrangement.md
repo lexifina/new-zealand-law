@@ -21,9 +21,9 @@
 
 - **(3)** A bet on any of the following is an excepted financial arrangement:
 
-  - **(a)** a race, as defined in section 5 of the Racing Act 2003:
+  - **(a)** a race, as defined in section 5(1) of the Racing Industry Act 2020:
 
-  - **(b)** a sporting event under a sports betting system administered under Part 6 of the Racing Act 2003:
+  - **(b)** a sporting event under a sports betting system administered under Part 4 of the Racing Industry Act 2020:
 
   - **(c)** gambling, including a New Zealand lottery, as those terms are defined in section 4(1) of the Gambling Act 2003.
 
@@ -181,6 +181,8 @@
 ## History
 
 - Section EW 5(2): amended, on 1 July 2010, by section 132(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5(3)﻿(a): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
+- Section EW 5(3)﻿(b): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section EW 5(3B) heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3B): substituted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3C) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
