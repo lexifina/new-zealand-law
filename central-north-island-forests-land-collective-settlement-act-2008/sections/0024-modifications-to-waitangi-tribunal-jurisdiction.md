@@ -6,7 +6,7 @@ The modifications to sections 8HA to 8HD of the Treaty of Waitangi Act 1975 refe
 
 - **(b)** the Crown must advise the Waitangi Tribunal of any change to the Crown agreed proportion in order to inform the Tribunal of the extent of its jurisdiction for the purposes of paragraph (a); and
 
-- **(c)** any recommendation under section 8HB(1)(a) of the Treaty of Waitangi Act 1975 for the return of land to the ownership of the claimant must be taken to apply only to CNI forests land comprised in part or all of the Crown agreed proportion; and
+- **(c)** any recommendation under section 8HB(1)﻿(a) of the Treaty of Waitangi Act 1975 for the return of land to the ownership of the claimant must be taken to apply only to CNI forests land comprised in part or all of the Crown agreed proportion; and
 
 - **(d)** despite section 8HD of that Act, any iwi of the CNI Iwi Collective is entitled to appear and be heard by the Waitangi Tribunal on the question of the historical claim of the other CNI claimant to CNI forests land; and
 

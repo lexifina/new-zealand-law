@@ -6,7 +6,7 @@
 
   - **(b)** any matter incidental to, or required for the purpose of, that vesting.
 
-- **(2)** The vesting of the CNI forests land referred to in subsection (1)(a)—
+- **(2)** The vesting of the CNI forests land referred to in subsection (1)﻿(a)—
 
   - **(a)** does not limit section 10 or 11 of the Crown Minerals Act 1991; and
 

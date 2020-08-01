@@ -1,6 +1,6 @@
 # Section 10: Public access to continue
 
-- **(1)** Despite clause 16.5 of each Crown forestry licence, clause 6.2 of each Crown forestry licence (which relates to public entry for recreational purposes) must continue to apply even though the Crown is no longer the licensor under the licence because the CNI forests land has been vested in the company under section 6(1)(b).
+- **(1)** Despite clause 16.5 of each Crown forestry licence, clause 6.2 of each Crown forestry licence (which relates to public entry for recreational purposes) must continue to apply even though the Crown is no longer the licensor under the licence because the CNI forests land has been vested in the company under section 6(1)﻿(b).
 
 - **(2)** A notification to the same effect as described in subsection (1) must—
 

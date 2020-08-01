@@ -6,7 +6,7 @@
 
   - **(b)** vests in the company.
 
-- **(2)** The vesting referred to in subsection (1)(b) and the subsequent administration of the CNI forests land are subject to—
+- **(2)** The vesting referred to in subsection (1)﻿(b) and the subsequent administration of the CNI forests land are subject to—
 
   - **(a)** the terms of the deed of trust; and
 
@@ -16,7 +16,7 @@
 
   - **(d)** the rights of the licensees under the Crown forestry licences listed in the third column of Schedule 1.
 
-- **(3)** The Crown (acting through the chief executive of LINZ) is authorised to sign any document, or do any other thing necessary or reasonably incidental, to give effect to the vesting referred to in subsection (1)(b).
+- **(3)** The Crown (acting through the chief executive of LINZ) is authorised to sign any document, or do any other thing necessary or reasonably incidental, to give effect to the vesting referred to in subsection (1)﻿(b).
 
 - **(4)** The Registrar-General must, on written application by an authorised person, comply with subsections (5) and (6).
 

@@ -32,6 +32,6 @@
 - **(6)** Areas of CNI forests land that may be subject to the Crown agreed proportion cannot proceed through the resolution process or be included in the Collective’s final allocation agreement unless and until the Crown has confirmed that the area of land is not part of the Crown agreed proportion.
   If the Crown does so confirm, the CNI forests land will be subject to the resolution process provided for in this schedule, with any appropriate modifications to the time lines and process determined by the board of the company.
 
-- **(7)** Subject to subclause (6), the company will record in its draft final allocation agreement the agreed allocations under subclause (5)(a) and (b).
+- **(7)** Subject to subclause (6), the company will record in its draft final allocation agreement the agreed allocations under subclause (5)﻿(a) and (b).
 
 - **(8)** Subject to subclause (6), all CNI forests land for which allocation is not agreed will be the subject of the Stage 2 process of negotiation between iwi kanohi ki te kanohi.
