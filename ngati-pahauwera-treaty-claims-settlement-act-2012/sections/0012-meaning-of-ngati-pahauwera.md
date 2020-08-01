@@ -10,7 +10,7 @@
 
 - **(2)** In this section, **Ngāti Pāhauwera ancestor** means a recognised ancestor of any of the Ngāti Pāhauwera hapū who exercised the customary rights predominantly in relation to the core area of interest at any time after 6 February 1840.
 
-- **(3)** For the purposes of subsection (1)(a), a person is descended from another person if descended from that other person by—
+- **(3)** For the purposes of subsection (1)﻿(a), a person is descended from another person if descended from that other person by—
 
   - **(a)** birth; or
 

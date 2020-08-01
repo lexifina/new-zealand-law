@@ -8,13 +8,13 @@
 
 - **(2)** The information provided in a summary of an application must be the same as would be given to an affected person by limited notification under section 95B of the Resource Management Act 1991, or as may be agreed between the trustees of the Ngāti Pāhauwera Development Trust and the relevant consent authority.
 
-- **(3)** A summary of an application must be provided under subsection (1)(a)—
+- **(3)** A summary of an application must be provided under subsection (1)﻿(a)—
 
   - **(a)** as soon as is reasonably practicable after the consent authority receives the application; and
 
   - **(b)** before the consent authority decides under section 95 of the Resource Management Act 1991 whether to notify the application.
 
-- **(4)** A copy of a notice of an application must be provided under subsection (1)(b) no later than 10 business days after the date on which the consent authority receives the notice.
+- **(4)** A copy of a notice of an application must be provided under subsection (1)﻿(b) no later than 10 business days after the date on which the consent authority receives the notice.
 
 - **(5)** This section does not affect a relevant consent authority's obligation,—
 

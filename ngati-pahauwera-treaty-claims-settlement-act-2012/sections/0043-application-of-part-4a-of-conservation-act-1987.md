@@ -8,4 +8,4 @@
 
   - **(b)** Kuwatawata under section 31(2), the bed of Lake Rotongaio under section 34(2), and the bed of part of Lake Rotoroa under section 35(2).
 
-- **(3)** If the reservation under subpart 1 or 2 of a reserve site is revoked in relation to all or part of the site, then the sites referred to in subsection (2)(a) are no longer exempt from the rest of section 24 of the Conservation Act 1987 in relation to all or that part of the site.
+- **(3)** If the reservation under subpart 1 or 2 of a reserve site is revoked in relation to all or part of the site, then the sites referred to in subsection (2)﻿(a) are no longer exempt from the rest of section 24 of the Conservation Act 1987 in relation to all or that part of the site.

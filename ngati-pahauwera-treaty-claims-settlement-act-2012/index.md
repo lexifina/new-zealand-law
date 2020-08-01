@@ -260,9 +260,6 @@
 - [Section 119: Removal of memorials when land to be transferred or vested](sections/0119-removal-of-memorials-when-land-to-be-transferred-or-vested.md)
 - [Section 120: Removal of memorials when RFR period ends](sections/0120-removal-of-memorials-when-rfr-period-ends.md)
 
-#### Subpart
-
-
 *General provisions*
 
 - [Section 121: Waiver and variation](sections/0121-waiver-and-variation.md)

@@ -1,6 +1,6 @@
 # Clause : Nga hapū o Ngāti Pāhauwera
 
-For the purposes of section 12(1)(a), the hapū of Ngāti Pāhauwera are—
+For the purposes of section 12(1)﻿(a), the hapū of Ngāti Pāhauwera are—
 
 - **(1)** Ngā Uri-ō-Māmangu:
 

@@ -6,9 +6,9 @@
 
   - **(b)** the waters to be protected fall partly within the core area of interest.
 
-- **(2)** If subsection (1)(a) applies, the trustees of the Ngāti Pāhauwera Development Trust may nominate for appointment up to half of the members of the special tribunal.
+- **(2)** If subsection (1)﻿(a) applies, the trustees of the Ngāti Pāhauwera Development Trust may nominate for appointment up to half of the members of the special tribunal.
 
-- **(3)** If subsection (1)(b) applies, the trustees of the Ngāti Pāhauwera Development Trust may nominate for appointment 1 member of the special tribunal.
+- **(3)** If subsection (1)﻿(b) applies, the trustees of the Ngāti Pāhauwera Development Trust may nominate for appointment 1 member of the special tribunal.
 
 - **(4)** The Minister for the Environment must not refuse to accept any nomination under subsection (2) or (3) unless the Minister is satisfied on reasonable grounds that—
 

@@ -130,7 +130,7 @@
 
   **local authority** has the meaning given to it in section 5(1) of the Local Government Act 2002
 
-  **member of Ngāti Pāhauwera** means every individual referred to in section 12(1)(a)
+  **member of Ngāti Pāhauwera** means every individual referred to in section 12(1)﻿(a)
 
   **Ngāti Pāhauwera Development Trust** means the trust established by the Ngāti Pāhauwera Development Trust deed
 
@@ -174,9 +174,9 @@
 
   - **(b)** any person (including any trustee) acting for, or on behalf of,—
 
-    - **(i)** the collective group referred to in section 12(1)(a); or
+    - **(i)** the collective group referred to in section 12(1)﻿(a); or
 
-    - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 12(1)(a); or
+    - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 12(1)﻿(a); or
 
     - **(iii)** 1 or more members of Ngāti Pāhauwera
 

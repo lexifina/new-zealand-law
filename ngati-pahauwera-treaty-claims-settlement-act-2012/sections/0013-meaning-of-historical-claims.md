@@ -44,4 +44,4 @@
 
   - **(f)** an application under subpart 1 or 2 of Part 4 of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
-- **(4)** Subsection (3)(f) is to avoid doubt.
+- **(4)** Subsection (3)﻿(f) is to avoid doubt.

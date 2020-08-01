@@ -10,7 +10,7 @@
 
     - **(iii)** a reserve vested in an administering body that derived title from the Crown; and
 
-  - **(b)** includes land obtained in exchange for a disposal of RFR land under section 109(1)(c) or 110; but
+  - **(b)** includes land obtained in exchange for a disposal of RFR land under section 109(1)﻿(c) or 110; but
 
   - **(c)** does not include a commercial redress property.
 

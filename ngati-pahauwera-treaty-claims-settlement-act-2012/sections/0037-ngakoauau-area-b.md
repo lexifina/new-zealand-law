@@ -4,6 +4,6 @@
 
 - **(2)** The fee simple estate in Ngākōauau (Area B) vests in the trustees of the Ngāti Pāhauwera Tiaki Trust.
 
-- **(3)** Ngākōauau (Area B) is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** Ngākōauau (Area B) is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** The reserve created by subsection (3) is named Ngākōauau Scenic Reserve.
