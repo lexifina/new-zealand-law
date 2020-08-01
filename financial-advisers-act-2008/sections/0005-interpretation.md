@@ -128,8 +128,6 @@ In this Act, unless the context otherwise requires,—
 
 **code** means the code of professional conduct brought into force under section 94
 
-**college of education** has the same meaning as in section 159 of the Education Act 1989
-
 **conduct obligation** means,—
 
 - **(a)** in relation to a financial adviser, a QFE, or a member of a QFE group, an obligation described in section 32:
@@ -222,8 +220,6 @@ In this Act, unless the context otherwise requires,—
 
 **FSP Act** means the Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-**general education system** has the same meaning as in section 120 of the Education Act 1989
-
 **incorporated law firm** has the meaning given by section 6 of the Lawyers and Conveyancers Act 2006
 
 **individual** means a natural person
@@ -240,7 +236,7 @@ In this Act, unless the context otherwise requires,—
 
 **lawyer** has the same meaning as in section 6 of the Lawyers and Conveyancers Act 2006
 
-**lecturer** means a person who is employed by a university, the New Zealand Institute of Skills and Technology and its subsidiaries, or a college of education to teach or instruct students of the university, New Zealand Institute of Skills and Technology and its subsidiaries, or college of education
+**lecturer** means a person who is employed by a university, the New Zealand Institute of Skills and Technology (**NZIST**), or an NZIST subsidiary to teach or instruct students of the university, NZIST, or NZIST subsidiary
 
 **licensed market** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
@@ -258,7 +254,7 @@ In this Act, unless the context otherwise requires,—
 
 **non-profit organisation** means any organisation, whether incorporated or not, that is carried on other than for the purposes of profit or gain to an owner, member, or shareholder
 
-**NZIST** means the New Zealand Institute of Skills and Technology established by section 222A of the Education Act 1989, and includes its Crown entity subsidiaries
+**NZIST** means the New Zealand Institute of Skills and Technology continued by section 314 of the Education and Training Act 2020, and includes its Crown entity subsidiaries
 
 **offeror** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
@@ -360,7 +356,7 @@ In this Act, unless the context otherwise requires,—
 
 **teacher** means a person in a teaching position in the general education system
 
-**teaching position** has the same meaning as in section 120 of the Education Act 1989
+**teaching position** has the same meaning as in section 10(1) of the Education and Training Act 2020
 
 **trust account records**—
 
@@ -370,7 +366,7 @@ In this Act, unless the context otherwise requires,—
 
 **trustee corporation** means Public Trust, the Māori Trustee, or any corporation authorised by an Act to administer the estates of deceased persons and other trust estates (and any wholly owned subsidiary of that corporation that is guaranteed by the corporation)
 
-**university** has the same meaning as in section 159 of the Education Act 1989
+**university** has the same meaning as in section 10(1) of the Education and Training Act 2020
 
 **wholesale client** has the meaning set out in section 5C.
 
@@ -404,6 +400,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *client*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *client money*: replaced, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *client property*: replaced, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *college of education*: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 5 *Commission*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *Commissioner for Financial Advisers* or *Commissioner*: repealed, on 1 May 2011, by section 5 of the Financial Advisers Amendment Act 2011 (2011 No 9).
 - Section 5 *conduct obligation*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -424,6 +421,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *FMCA financial product*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *futures contract*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *general education system*: repealed, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 5 *incorporated law firm*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *information*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *investment authority*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -432,7 +430,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *investment statement*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *investment transaction*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *issuer*: replaced, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5 *lecturer*: replaced, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 5 *lecturer*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 5 *licensed market*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *life insurance policy*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *local authority*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -440,6 +438,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *nominated representative*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *non-profit organisation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *NZIST*: inserted, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 5 *NZIST*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 5 *offeror*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *on behalf of the business of another person* or *on behalf of another person's business*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *overseas regulator*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -471,6 +470,8 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *standard conditions*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *statutory officer*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *tax agent*: amended, on 18 March 2019, by section 367 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 5 *teaching position*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 5 *trust account*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *trustee corporation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *university*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 5 *wholesale client*: added, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
