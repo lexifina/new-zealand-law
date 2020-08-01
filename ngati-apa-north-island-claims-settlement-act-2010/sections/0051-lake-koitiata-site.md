@@ -4,7 +4,7 @@
 
 - **(2)** The fee simple estate in the Lake Koitiata site vests in the trustees.
 
-- **(3)** The Lake Koitiata site is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** The Lake Koitiata site is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** Despite section 16(10) of the Reserves Act 1977, the name of the reserve created under subsection (3) is Lake Koitiata Scenic Reserve.
 

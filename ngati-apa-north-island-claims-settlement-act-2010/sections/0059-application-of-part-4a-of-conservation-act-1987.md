@@ -12,4 +12,4 @@
 
   - **(d)** the Lake Ngaruru site.
 
-- **(3)** If the reservation, under subpart 4 of this Part of a reserve site is revoked in relation to all or part of the site, then the vesting of the site referred to in subsection (2)(a) is no longer exempt from the rest of section 24 of the Conservation Act 1987 in relation to all or that part of the site, as the case may be.
+- **(3)** If the reservation, under subpart 4 of this Part of a reserve site is revoked in relation to all or part of the site, then the vesting of the site referred to in subsection (2)﻿(a) is no longer exempt from the rest of section 24 of the Conservation Act 1987 in relation to all or that part of the site, as the case may be.

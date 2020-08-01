@@ -86,7 +86,7 @@ In this Act, unless the context otherwise requires,—
 
 **Director-General** means the Director-General of Conservation
 
-**DOC protocol** means a protocol issued by the Minister of Conservation under section 20(1)(a), including any amendments made under section 20(1)(b)
+**DOC protocol** means a protocol issued by the Minister of Conservation under section 20(1)﻿(a), including any amendments made under section 20(1)﻿(b)
 
 **DOC protocol area** means the area shown on the map attached to the DOC protocol
 
@@ -94,7 +94,7 @@ In this Act, unless the context otherwise requires,—
 
 **encumbrance** means a lease, tenancy, licence, licence to occupy, easement, covenant, or other right affecting a property
 
-**fisheries protocol** means a protocol issued by the Minister of Fisheries under section 20(1)(a), including any amendments made under section 20(1)(b)
+**fisheries protocol** means a protocol issued by the Minister of Fisheries under section 20(1)﻿(a), including any amendments made under section 20(1)﻿(b)
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
@@ -116,13 +116,13 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given to it in section 5(1) of the Local Government Act 2002
 
-**member of Ngāti Apa (North Island)** means every individual referred to in section 11(1)(a)
+**member of Ngāti Apa (North Island)** means every individual referred to in section 11(1)﻿(a)
 
 **national park management plan** has the same meaning as **management plan** in section 2 of the National Parks Act 1980
 
 **protected site** has the meaning given to it in section 83
 
-**protocol** means a protocol issued under section 20(1)(a), including any amendments made under section 20(1)(b)
+**protocol** means a protocol issued under section 20(1)﻿(a), including any amendments made under section 20(1)﻿(b)
 
 **regional council** has the meaning given to it in section 2(1) of the Resource Management Act 1991
 
@@ -136,9 +136,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any person (including any trustees) acting for, or on behalf of,—
 
-  - **(i)** the collective group referred to in section 11(1)(a); or
+  - **(i)** the collective group referred to in section 11(1)﻿(a); or
 
-  - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 11(1)(a); or
+  - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 11(1)﻿(a); or
 
   - **(iii)** 1 or more members of Ngāti Apa (North Island)
 
@@ -210,7 +210,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes ngā taonga tūturu (which has the meaning given to it in section 2(1) of that Act)
 
-**taonga tūturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 20(1)(a), including any amendments made under section 20(1)(b)
+**taonga tūturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 20(1)﻿(a), including any amendments made under section 20(1)﻿(b)
 
 **Taukoro** means the land as shown on SO 402249 for which a deed of recognition applies
 

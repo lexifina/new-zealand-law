@@ -30,9 +30,9 @@
 
 - **(2)** However, historical claims does not include the following claims:
 
-  - **(a)** a claim that a member of Ngāti Apa (North Island), or a whānau, hapū, or group referred to in section 11(1)(c) may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not a Ngāti Apa (North Island) ancestor; or
+  - **(a)** a claim that a member of Ngāti Apa (North Island), or a whānau, hapū, or group referred to in section 11(1)﻿(c) may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not a Ngāti Apa (North Island) ancestor; or
 
-  - **(b)** a claim that a member of Ngāti Apa (North Island), or a whānau, hapū, or group referred to in section 11(1)(c), may have to the South Island; or
+  - **(b)** a claim that a member of Ngāti Apa (North Island), or a whānau, hapū, or group referred to in section 11(1)﻿(c), may have to the South Island; or
 
   - **(c)** a claim that a representative entity for Ngāti Apa (North Island) may have to the extent that the claim is, or is based on, a claim referred to in paragraph (a) or (b).
 
