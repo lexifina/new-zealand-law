@@ -2,7 +2,7 @@
 
 - **(1)** This section amends the Income Tax Act 2007.
 
-- **(2)** After section CH 10, insert:
+- **(2)** After section CH 10, insert:
 
 ### Expenditure other than for entities’ purposes
 
@@ -16,7 +16,7 @@
 
 - **(2)** Te Pou Tupua derives income in the income year equal to the amount of the expenditure.
 
-- **(3)** After section CW 40B, insert:
+- **(3)** After section CW 40B, insert:
 
 ## CW 40C: Te Pou Tupua
 

@@ -4,7 +4,7 @@
 
   **assets** means assets of any kind, whether real or personal property, money, rights, or interests
 
-  **exempt income** has the meaning given in section YA 1 of the Income Tax Act 2007
+  **exempt income** has the meaning given in section YA 1 of the Income Tax Act 2007
 
   **liabilities** includes debts, charges, duties, and other obligations, whether present, future, actual, contingent, payable, or to be observed or performed in New Zealand or elsewhere
 
@@ -12,7 +12,7 @@
 
   **subsidiary** means Whanganui Iwi Fisheries Limited, a subsidiary of Te Whiringa Muka Trust immediately before the commencement of this Act
 
-  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007
+  **taxable income** has the meaning given in section YA 1 of the Income Tax Act 2007
 
   **Te Whiringa Muka Trust** means the trust of that name established by a trust deed dated 1 October 2006
 

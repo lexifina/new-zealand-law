@@ -20,7 +20,7 @@
 
   where—
 
-  - **(a)** is the total of the amounts derived by a Whanganui Iwi trust that, but for the application of sections CW 41 and CW 42 of the Income Tax Act 2007, would have been taxable income derived by the Whanganui Iwi trust before the commencement of this Act
+  - **(a)** is the total of the amounts derived by a Whanganui Iwi trust that, but for the application of sections CW 41 and CW 42 of the Income Tax Act 2007, would have been taxable income derived by the Whanganui Iwi trust before the commencement of this Act
 
   - **(b)** is the total of the amounts described in item a that have been distributed before the commencement of this Act.
 
