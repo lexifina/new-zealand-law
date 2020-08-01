@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 6(1)(a): amended, on 12 December 1983, by section 2 of the Kitchener Memorial Scholarship Trust Amendment Act 1983 (1983 No 78).
-- Section 6(1)(b): amended, on 12 December 1983, by section 2 of the Kitchener Memorial Scholarship Trust Amendment Act 1983 (1983 No 78).
+- Section 6(1)﻿(a): amended, on 12 December 1983, by section 2 of the Kitchener Memorial Scholarship Trust Amendment Act 1983 (1983 No 78).
+- Section 6(1)﻿(b): amended, on 12 December 1983, by section 2 of the Kitchener Memorial Scholarship Trust Amendment Act 1983 (1983 No 78).

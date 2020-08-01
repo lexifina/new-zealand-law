@@ -1,6 +1,6 @@
 # Section 4: Advisory trustees
 
-- **(1)** Subject to the provisions of this section, the New Zealand Vice-Chancellors Committee (established by section 240(1) of the Education Act 1989) and the donor shall be advisory trustees for the purposes of this Act.
+- **(1)** Subject to the provisions of this section, the New Zealand Vice-Chancellors Committee (continued by section 311(1) of the Education and Training Act 2020) and the donor shall be advisory trustees for the purposes of this Act.
 
 - **(2)** The donor may at any time and from time to time, by writing under his hand, nominate any person to act as an advisory trustee in his stead.
 
@@ -16,4 +16,5 @@
 ## History
 
 - Section 4(1): replaced, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 4(1): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4(4): replaced, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
