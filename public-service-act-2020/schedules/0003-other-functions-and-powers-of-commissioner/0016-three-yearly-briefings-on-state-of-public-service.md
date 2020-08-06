@@ -1,0 +1,27 @@
+# Clause 16: Three-yearly briefings on state of public service
+
+- **(1)** The Commissioner must give a briefing to the Minister on the state of the public service at least once every 3 years.
+
+- **(2)** The purpose of a briefing is to promote stewardship of the public service.
+
+- **(3)** The subject matter must be selected by the Commissioner and take into account the issues that the Commissioner considers are of significant public interest.
+
+- **(4)** The briefing may include an assessment of—
+
+  - **(a)** whether and the extent to which—
+
+    - **(i)** the public service is achieving its purpose:
+
+    - **(ii)** public service chief executives, public service agencies, and Crown agents are upholding the public service principles:
+
+    - **(iii)** public service chief executives, public service agencies, and Crown agents are promoting stewardship of the public service, in particular its long-term capability:
+
+    - **(iv)** people working in the public service are meeting the required standards of integrity and conduct:
+
+    - **(v)** public service agencies are achieving workforce diversity and inclusiveness:
+
+  - **(b)** the risks and opportunities that are affecting the context in which the public service operates:
+
+  - **(c)** any other matter that the Commissioner thinks is relevant.
+
+- **(5)** The Minister must present a copy of a briefing to the House of Representatives as soon as reasonably practicable after receiving it.

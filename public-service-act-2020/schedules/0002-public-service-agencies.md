@@ -1,0 +1,94 @@
+# Schedule 2: Public service agencies
+
+*Made under ss 23, 26, 33*
+
+### Part 1: Departments
+
+Crown Law Office
+
+Department of Conservation
+
+Department of Corrections
+
+Department of Internal Affairs
+
+Department of the Prime Minister and Cabinet
+
+Education Review Office
+
+Government Communications Security Bureau
+
+Inland Revenue Department
+
+Land Information New Zealand
+
+Ministry for Culture and Heritage
+
+Ministry for Pacific Peoples
+
+Ministry for Primary Industries
+
+Ministry for the Environment
+
+Ministry for Women
+
+Ministry of Business, Innovation, and Employment
+
+Ministry of Defence
+
+Ministry of Education
+
+Ministry of Foreign Affairs and Trade
+
+Ministry of Health
+
+Ministry of Housing and Urban Development
+
+Ministry of Justice
+
+Ministry of Māori Development—Te Puni Kōkiri
+
+Ministry of Social Development
+
+Ministry of Transport
+
+New Zealand Customs Service
+
+New Zealand Security Intelligence Service
+
+Oranga Tamariki—Ministry for Children
+
+Public Service Commission
+
+Serious Fraud Office
+
+Statistics New Zealand
+
+Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency
+
+The Treasury
+
+### Part 2: Departmental agencies and host departments
+
+*Note:* A tick in the third or fourth column alongside the name of a departmental agency means that the working arrangement referred to above the tick applies to the departmental agency.
+
+| *Departmental agency* |  | *Host department* |  | *Chief executive may operate outside strategic and policy framework of host department**(*see* section 24(2)﻿(a))* | *Chief executive may manage assets and liabilities**(*see* section 24(2)﻿(b))* |
+| --- | --- | --- | --- | --- | --- |
+| Cancer Control Agency |  | Ministry of Health |  |  |  |
+| National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |  |  |  |
+| Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |  |  |  |
+| Social Wellbeing Agency |  | Public Service Commission |  |  |  |
+
+### Part 3: Interdepartmental executive boards and servicing departments
+
+| *Interdepartmental executive board* |  | *Departments in board’s remit (*see* section 26(2)﻿(b))* |  | *Servicing department* |
+| --- | --- | --- | --- | --- |
+
+No interdepartmental executive boards have been established as at the date of enactment.
+
+### Part 4: Interdepartmental ventures
+
+| *Interdepartmental venture* |  | *Relevant departments (*see* section 33(2)﻿(b))* |
+| --- | --- | --- |
+
+No interdepartmental ventures have been established as at the date of enactment.
