@@ -449,7 +449,7 @@ Sections 13Q to 13S and 13V apply to employers who have entered a multi-employer
 
   - **(d)** be given as soon as is reasonably practicable and not later than 20 working days after the date on which the employer decides that the claim is arguable.
 
-- **(4)** Despite subsection (3)﻿(c), the employer may, by notice to the claimant, extend the time limit for notifying affected employees if the employer has reasonable grounds for requiring the extension.
+- **(4)** Despite subsection (3)﻿(d), the employer may, by notice to the claimant, extend the time limit for notifying affected employees if the employer has reasonable grounds for requiring the extension.
 
 - **(5)** A notice extending the time limit must not extend the time limit by more than 25 working days, and must—
 
