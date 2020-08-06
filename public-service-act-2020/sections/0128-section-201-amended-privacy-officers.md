@@ -1,5 +1,5 @@
 # Section 128: Section 201 amended (Privacy officers)
 
-In section 201, insert as subsection (2):
+After section 201(2), insert:
 
-- **(2)** In relation to the functions of a departmental agency, the responsibility under this section lies with the departmental agency.
+- **(3)** In relation to the functions of a departmental agency, the responsibility under this section lies with the departmental agency.

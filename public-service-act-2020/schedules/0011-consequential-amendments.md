@@ -662,7 +662,7 @@ In section 166(1)﻿(b), replace State Sector Act 1988 with Public Service Act 2
 
 Replace section 166(1)﻿(c) with:
 
-- **(b)** a public service employee as defined in section 65 of the Public Service Act 2020:
+- **(c)** a public service employee as defined in section 65 of the Public Service Act 2020:
 
 ### Fisheries Act 1996 (1996 No 88)
 
@@ -1422,7 +1422,7 @@ In the heading to section 7A, replace *section 41 of State Sector Act 1988* with
 
 In section 7A(1), replace section 41 of the State Sector Act 1988 with clauses 2 and 3 of Schedule 6 of the Public Service Act 2020.
 
-In section 7A(2), replace section 41(2) with clause 2(3).
+In section 7A(2), replace section 41(2) of that Act with clause 2(3) of that schedule.
 
 In the heading to section 7B, replace *section 41 of State Sector Act 1988* with *clauses 2 and 3 of Schedule 6 of Public Service Act 2020*.
 
@@ -1752,7 +1752,7 @@ In section 29(1), replace section 28 of the State Sector Act 1988 with clause 5 
 
 In section 29(2), replace section 41 of the State Sector Act 1988 with clauses 2 and 3 of Schedule 6 of the Public Service Act 2020.
 
-In section 29(2), replace section 28 with clause 5 of Schedule 6.
+In section 29(2), replace section 28 of that Act with clause 5 of that schedule.
 
 In section 29(3), replace section 29 or section 42 of the State Sector Act 1988 with clause 4 or 6 of Schedule 6 of the Public Service Act 2020.
 
