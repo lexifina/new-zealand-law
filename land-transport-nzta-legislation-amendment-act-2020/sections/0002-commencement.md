@@ -4,7 +4,7 @@
 
   - **(a)** Part 1: sections 3, 4(2), 5, 6, 14, 19, 20, and 21; and
 
-  - **(b)** Part 2: sections 23, 24(2), (4), (5), (7), (8), (11), (12), and (8), 28, 35, 53, 54, 102, 113, 116, 118(2) and (3), 120, 123, and 125.
+  - **(b)** Part 2: sections 23, 24(2), (4), (5), (7), (8), (11), (12), and (13), 28, 35, 53, 54, 102, 113, 116, 118(2) and (3), 120, 123, and 125.
 
 - **(2)** The rest of this Act comes into force on the earlier of—
 
