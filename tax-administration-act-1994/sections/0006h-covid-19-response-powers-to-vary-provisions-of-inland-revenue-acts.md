@@ -2,7 +2,7 @@
 
 ### Commissioner’s discretionary power
 
-- **(1)** Section 6I provides the Commissioner with a discretionary power to extend a due date, deadline, time period, or timeframe set out in an Inland Revenue Act, or to vary a procedural or administrative requirement of an Inland Revenue Act, to apply in certain circumstances and for a limited time.
+- **(1)** Section 6I provides the Commissioner with a discretionary power to extend or otherwise modify a due date, deadline, time period, or timeframe set out in an Inland Revenue Act, or to vary a procedural or administrative requirement of an Inland Revenue Act, to apply in certain circumstances and for a limited time.
 
 ### Purpose of section 6I
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 6H: inserted (with effect on 17 March 2020), on 30 April 2020, by section 18 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 6H(1): amended (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).

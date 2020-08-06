@@ -4,7 +4,7 @@
 
 - **(1)** The Commissioner may vary the application of a provision in an Inland Revenue Act by—
 
-  - **(a)** extending a due date, deadline, time period, or timeframe by, within, or in relation to which—
+  - **(a)** extending or otherwise modifying a due date, deadline, time period, or timeframe by, within, or in relation to which—
 
     - **(i)** a person must comply with a requirement set out in the provision:
 
@@ -13,6 +13,10 @@
     - **(iii)** a person’s entitlements, rights, or obligations are affected:
 
   - **(b)** modifying a procedural or administrative requirement that a person must meet under the provision, *for example*, modifying the nature or form of information or action required under the provision.
+
+### Meaning of modifying
+
+- **(1B)** For the purposes of subsection (1), modifying a due date, deadline, time period, or timeframe may include shortening or reducing it if the Commissioner considers it would be advantageous for persons generally or for a particular class of persons.
 
 ### Person treated as meeting requirements
 
@@ -38,3 +42,6 @@
 ## History
 
 - Section 6I: inserted (with effect on 17 March 2020), on 30 April 2020, by section 18 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 6I(1)﻿(a): amended (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 6I(1B) heading: inserted (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 6I(1B): inserted (with effect on 17 March 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
