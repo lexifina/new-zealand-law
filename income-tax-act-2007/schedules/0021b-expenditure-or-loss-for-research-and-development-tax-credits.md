@@ -62,12 +62,15 @@
 - **(20)** Expenditure or loss for plant, machinery, or materials to commercialise research and development activities’ results, including preproduction expenditure or loss.
 
 - **(21)** Expenditure or loss that is a precondition to, subject to the terms of, required by, or otherwise related to a grant made by the Crown or a local authority.
+  However, this expenditure does not include an amount funded through a loan made under the research and development loan scheme.
 
 - **(22)** Expenditure or loss incurred in acquiring or producing goods, including expenditure or loss for energy (*inputs*), to the extent to which the expenditure or loss does not exceed the market value of goods that result from the total inputs being used in, or subject to, a process or transformation.
 
 - **(23)** Expenditure or loss to the extent to which a country or territory outside New Zealand allows a credit of tax (a *foreign credit*) of a similar nature to the research and development tax credit for the expenditure or loss, and the person receives the foreign credit for the expenditure or loss.
 
 - **(24)** Expenditure or loss that is not for an approved research provider performing a research and development activity on behalf of the person, if section LY 4(1)﻿(b) applies, and section LY 4(1)﻿(a) does not apply.
+
+> Schedule 21B Part B clause 21: amended (with effect on 1 July 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 ## History
 

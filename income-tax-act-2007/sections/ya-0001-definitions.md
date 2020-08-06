@@ -5908,6 +5908,8 @@ PAYE, RWT, and certain other items)
 
 - **(b)** does not include a levy body researcher
 
+**research and development loan scheme** means the research and development loan scheme established by Ministerial direction to Callaghan Innovation under section 112 of the Crown Entities Act 2004, notice number 2020–go2811
+
 **research and development project**
 
 **research and development tax credit** means a tax credit under section LY 1 (Research and development tax credits)
@@ -8482,6 +8484,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *research and development activity*: inserted, on 1 April 2019, by section 21(15) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 *research and development contractor*: inserted, on 1 April 2019, by section 21(16) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 *research and development contractor* paragraph (b): replaced, on 1 April 2020, by section 185(18) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 *research and development loan scheme*: inserted (with effect on 1 July 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section YA 1 *research and development project*: repealed, on 1 October 2009, by section 20(6) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *research and development tax credit*: inserted, on 1 April 2019, by section 21(17) (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 *resident group member*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(183) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
