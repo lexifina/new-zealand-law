@@ -146,8 +146,6 @@ If there is anything in these notes you do not understand, you should consult a 
 
 Section 31
 
-2020
-
 Reminder notice No:
 
 Date of notice:

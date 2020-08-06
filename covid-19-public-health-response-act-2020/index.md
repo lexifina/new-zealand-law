@@ -18,30 +18,34 @@
 ### Part 2: Provisions to limit the risk of outbreak or spread of COVID-19
 
 
-#### Subpart 1: Section 11 orders
+#### Subpart 1: COVID-19 orders
 
-- [Section 8: Prerequisites for all section 11 orders](sections/0008-prerequisites-for-all-section-11-orders.md)
-- [Section 9: Minister may make section 11 orders](sections/0009-minister-may-make-section-11-orders.md)
-- [Section 10: Director-General may make section 11 orders](sections/0010-director-general-may-make-section-11-orders.md)
+> Subpart 1 heading: amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+- [Section 8: Prerequisites for all COVID-19 orders](sections/0008-prerequisites-for-all-covid-19-orders.md)
+- [Section 9: Minister may make COVID-19 orders](sections/0009-minister-may-make-covid-19-orders.md)
+- [Section 10: Director-General may make COVID-19 orders](sections/0010-director-general-may-make-covid-19-orders.md)
 - [Section 11: Orders that can be made under this Act](sections/0011-orders-that-can-be-made-under-this-act.md)
-- [Section 12: General provisions relating to section 11 orders](sections/0012-general-provisions-relating-to-section-11-orders.md)
-- [Section 13: Effect of section 11 orders](sections/0013-effect-of-section-11-orders.md)
+- [Section 12: General provisions relating to COVID-19 orders](sections/0012-general-provisions-relating-to-covid-19-orders.md)
+- [Section 13: Effect of COVID-19 orders](sections/0013-effect-of-covid-19-orders.md)
 
-#### Subpart 2: Further provisions relating to section 11 orders
+#### Subpart 2: Further provisions relating to COVID-19 orders
+
+> Subpart 2 heading: amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 
 
 *Form of orders, etc*
 
-- [Section 14: Form, publication, and duration of section 11 orders](sections/0014-form-publication-and-duration-of-section-11-orders.md)
-- [Section 15: Amendment or extension of section 11 orders](sections/0015-amendment-or-extension-of-section-11-orders.md)
+- [Section 14: Form, publication, and duration of COVID-19 orders](sections/0014-form-publication-and-duration-of-covid-19-orders.md)
+- [Section 15: Amendment or extension of COVID-19 orders](sections/0015-amendment-or-extension-of-covid-19-orders.md)
 
 *Parliamentary approval*
 
-- [Section 16: Section 11 order made by Minister revoked if not approved by House of Representatives](sections/0016-section-11-order-made-by-minister-revoked-if-not-approved-by-house-of.md)
+- [Section 16: COVID-19 order made by Minister revoked if not approved by House of Representatives](sections/0016-covid-19-order-made-by-minister-revoked-if-not-approved-by-house-of-re.md)
 
 *Application of Legislation Act 2012*
 
-- [Section 17: Section 11 orders to be disallowable instruments](sections/0017-section-11-orders-to-be-disallowable-instruments.md)
+- [Section 17: COVID-19 orders to be disallowable instruments](sections/0017-covid-19-orders-to-be-disallowable-instruments.md)
 
 #### Subpart 3: Enforcement, offences, and penalties
 
@@ -73,9 +77,24 @@
 - [Section 31: Reminder notices](sections/0031-reminder-notices.md)
 - [Section 32: Payment of infringement fees](sections/0032-payment-of-infringement-fees.md)
 
+#### Subpart 3A: Cost recovery
+
+> Subpart 3A: inserted, on 6 August 2020, by section 8 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+- [Section 32A: Purpose of subpart](sections/0032a-purpose-of-subpart.md)
+- [Section 32B: MIQF costs subject to recovery](sections/0032b-miqf-costs-subject-to-recovery.md)
+- [Section 32C: Criteria for cost recovery](sections/0032c-criteria-for-cost-recovery.md)
+- [Section 32D: Methods of cost recovery](sections/0032d-methods-of-cost-recovery.md)
+- [Section 32E: Persons in respect of whom prescribed charges payable](sections/0032e-persons-in-respect-of-whom-prescribed-charges-payable.md)
+- [Section 32F: Exemptions, waivers, and refunds](sections/0032f-exemptions-waivers-and-refunds.md)
+- [Section 32G: Payment of charge](sections/0032g-payment-of-charge.md)
+- [Section 32H: Express authorisation for purpose of section 65K of Public Finance Act 1989](sections/0032h-express-authorisation-for-purpose-of-section-65k-of-public-finance-act.md)
+- [Section 32I: Prescribed charges to constitute debt due to Crown](sections/0032i-prescribed-charges-to-constitute-debt-due-to-crown.md)
+
 #### Subpart 4: Miscellaneous provisions
 
 - [Section 33: Regulations](sections/0033-regulations.md)
+- [Section 33A: Regulations relating to cost recovery](sections/0033a-regulations-relating-to-cost-recovery.md)
 - [Section 34: Protection of persons acting under authority of this Act](sections/0034-protection-of-persons-acting-under-authority-of-this-act.md)
 
 ### Part 3: Amendments to Civil Defence Emergency Management Act 2002

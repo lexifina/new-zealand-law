@@ -1,6 +1,6 @@
-# Section 12: General provisions relating to section 11 orders
+# Section 12: General provisions relating to COVID-19 orders
 
-- **(1)** A section 11 order may—
+- **(1)** A COVID-19 order may—
 
   - **(a)** impose different measures for different circumstances and different classes of persons or things:
 
@@ -26,7 +26,7 @@
 
   - **(e)** if any thing can be prohibited under section 11, permit that thing but only subject to specified conditions.
 
-- **(2)** However, a section 11 order—
+- **(2)** However, a COVID-19 order—
 
   - **(a)** may not apply only to a specific individual:
 
@@ -45,3 +45,9 @@
     - **(ii)** any premises whose principal or only use is as a courtroom or Judge’s chambers or a court registry.
 
 - **(3)** A breach of a condition of an exemption or a condition of an authorisation is a breach of the provision of the order to which that exemption or authorisation relates.
+
+## History
+
+- Section 12 heading: amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 12(1): amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 12(2): amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
