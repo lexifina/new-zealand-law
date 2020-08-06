@@ -66,7 +66,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
 
-- **(b)** a department named in Schedule 1 of the State Sector Act 1988:
+- **(b)** a department named in Part 1 of Schedule 2 of the Public Service Act 2020:
 
 - **(c)** the New Zealand Defence Force
 
@@ -86,6 +86,6 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation that operates a wastewater network:
 
-- **(b)** a department named in Schedule 1 of the State Sector Act 1988:
+- **(b)** a department named in Part 1 of Schedule 2 of the Public Service Act 2020:
 
 - **(c)** the New Zealand Defence Force.
