@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
@@ -32,8 +34,6 @@ Arbitration Act 1996 (1996 No 99): section 18
 Judicature Amendment Act 1991 (1991 No 60): section 3(4)
 
 Regulations (Disallowance) Act 1989 (1989 No 143): section 11
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Public Works Act 1981 (1981 No 35): section 248(1)
 
