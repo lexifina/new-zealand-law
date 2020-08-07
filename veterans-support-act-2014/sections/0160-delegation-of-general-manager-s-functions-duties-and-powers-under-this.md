@@ -8,9 +8,10 @@
 
 - **(2)** Subsection (1) applies to any of the functions, duties, and powers that are the general manager's functions, duties, and powers in accordance with section 201.
 
-- **(3)** Sections 41 and 42 of the State Sector Act 1988 apply to a delegation under subsection (1) as if the delegation were made under section 41 of that Act.
+- **(3)** Clauses 2 to 4 of Schedule 6 of the Public Service Act 2020 apply to a delegation under subsection (1) as if the delegation were made under clause 2 of that schedule.
 
 ## History
 
 - Section 160(1): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 160(1)﻿(b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 160(3): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
