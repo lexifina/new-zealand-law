@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Resource Management Amendment Act 2020 (2020 No 30): section 109
 
 Remuneration Authority (COVID-19 Measures) Amendment Act 2020
@@ -130,8 +132,6 @@ Treaty of Waitangi Amendment Act 1988 (1988 No 233): section 9
 Higher Salaries Commission (Jurisdiction) Order 1988
 
 Higher Salaries Commission Amendment 1988 (1988 No 24)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Economic Stabilisation Act Repeal Act 1987 (1987 No 126): section 3(2)
 

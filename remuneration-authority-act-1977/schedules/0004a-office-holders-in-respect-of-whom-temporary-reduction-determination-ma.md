@@ -68,11 +68,13 @@ The Parliamentary Commissioner for the Environment
 
 The Privacy Commissioner and the Deputy Privacy Commissioner
 
+The Public Service Commissioner and the Deputy Public Service Commissioners
+
 The Retirement Commissioner
 
 The Solicitor-General
 
-The State Services Commissioner and the Deputy State Services Commissioner
+> Schedule 4A: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 ## History
 
