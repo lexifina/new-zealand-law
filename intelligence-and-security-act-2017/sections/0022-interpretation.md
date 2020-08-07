@@ -52,9 +52,11 @@
 
   **government agency** means—
 
-  - **(a)** a Crown entity within the meaning of section 7 of the Crown Entities Act 2004; and
+  - **(a)** a Crown entity within the meaning of section 7 of the Crown Entities Act 2004:
 
-  - **(b)** a department
+  - **(b)** a department:
+
+  - **(c)** an interdepartmental venture
 
   **maintain**, in relation to an assumed identity, includes taking steps towards maintaining the identity
 
@@ -71,3 +73,9 @@
   - **(a)** a record is **publicly available** if an agency, in the ordinary course of its activities, makes the record available to the public for inspection or searching; but
 
   - **(b)** a record is not to be treated as publicly available merely because it is or may be required to be made available under the Official Information Act 1982.
+
+## History
+
+- Section 22(1) *government agency* paragraph (a): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 22(1) *government agency* paragraph (b): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 22(1) *government agency* paragraph (c): inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

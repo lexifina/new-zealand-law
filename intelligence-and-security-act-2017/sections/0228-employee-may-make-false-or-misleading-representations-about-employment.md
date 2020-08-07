@@ -26,6 +26,8 @@
 
   - **(h)** a chief executive of a department:
 
+  - **(ha)** the board of an interdepartmental venture:
+
   - **(i)** the Chief of Defence Force:
 
   - **(j)** the Commissioner of Police:
@@ -35,3 +37,7 @@
   - **(l)** a Human Rights Commissioner:
 
   - **(m)** the Independent Police Conduct Authority.
+
+## History
+
+- Section 228(3)﻿(ha): inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

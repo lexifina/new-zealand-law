@@ -12,9 +12,11 @@ In this Act, unless the context otherwise requires,—
 
 **department**—
 
-- **(a)** means a department specified in Schedule 1 of the State Sector Act 1988; and
+- **(a)** means a department as defined in section 5 of the Public Service Act 2020; and
 
-- **(b)** includes a departmental agency as defined in section 27A of the State Sector Act 1988
+- **(b)** includes a departmental agency (as defined in that section) hosted by the department; and
+
+- **(c)** includes an interdepartmental executive board (as defined in that section) serviced by the department
 
 **Deputy Inspector-General** means the Deputy Inspector-General of Intelligence and Security appointed under section 164
 
@@ -82,6 +84,8 @@ In this Act, unless the context otherwise requires,—
 
 **intelligence warrant** has the meaning given to it by section 47
 
+**interdepartmental venture** means an interdepartmental venture as defined in section 5 of the Public Service Act 2020
+
 **ministerial policy statement** means a ministerial policy statement issued under section 206, 207, or 208, and includes any amendments made to a statement under section 212
 
 **New Zealand citizen** means a person who has New Zealand citizenship as provided in—
@@ -138,6 +142,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** a foreign public agency
 
+**Public Service Commissioner** means the Public Service Commissioner appointed under the Public Service Act 2020
+
 **security records**—
 
 - **(a)** means papers, documents, and records of any kind, and whether bearing a security classification or not, that are officially made or received—
@@ -152,8 +158,13 @@ In this Act, unless the context otherwise requires,—
 
 **signals intelligence** means intelligence gathered or derived from communications and information infrastructures
 
-**State Services Commissioner** means the State Services Commissioner appointed under section 3 of the State Sector Act 1988
-
 **Type 1 intelligence warrant** has the meaning given to it by section 47
 
 **Type 2 intelligence warrant** has the meaning given to it by section 47.
+
+## History
+
+- Section 4 *department*: replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *interdepartmental venture*: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *Public Service Commissioner*: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *State Services Commissioner*: repealed, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

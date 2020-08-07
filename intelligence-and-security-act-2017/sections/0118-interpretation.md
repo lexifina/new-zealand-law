@@ -6,7 +6,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** means any person, whether in the public sector or the private sector; and
 
-- **(b)** includes a department
+- **(b)** includes a department and an interdepartmental venture
 
 **database**—
 
@@ -37,3 +37,7 @@ In this Part, unless the context otherwise requires,—
   - **(i)** the Minister responsible for the intelligence and security agencies, if the same Minister is responsible for each agency; and
 
   - **(ii)** the Ministers responsible for the intelligence and security agencies, if a different Minister is responsible for each agency.
+
+## History
+
+- Section 118 *agency* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

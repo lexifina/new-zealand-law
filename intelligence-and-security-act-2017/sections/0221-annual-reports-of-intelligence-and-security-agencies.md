@@ -74,6 +74,10 @@
 
 - **(7)** In this section,—
 
-  **equal employment opportunities programme** has the meaning given to it by section 58(3) of the State Sector Act 1988
+  **equal employment opportunities programme** has the meaning given to it by section 74(2) of the Public Service Act 2020
 
   **working day** has the meaning given to it by section 2(1) of the Public Finance Act 1989.
+
+## History
+
+- Section 221(7) *equal employment opportunities programme*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

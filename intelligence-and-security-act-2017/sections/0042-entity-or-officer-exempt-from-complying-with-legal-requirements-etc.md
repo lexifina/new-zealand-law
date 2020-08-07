@@ -8,7 +8,7 @@
 
     - **(i)** the agency responsible for ensuring compliance with, or enforcing, that requirement or duty; or
 
-    - **(ii)** the agency that is the department responsible for the administration of the enactment referred to in subsection (1); and
+    - **(ii)** the agency that is the department or interdepartmental venture responsible for the administration of the enactment referred to in subsection (1); and
 
   - **(b)** on a request made by the Director-General of an intelligence and security agency.
 
@@ -45,3 +45,7 @@
   - **(a)** a director within the meaning of section 6(1) of the Financial Markets Conduct Act 2013; and
 
   - **(b)** a person who is not a director but who occupies a position that allows the person to exercise significant influence over the management or administration of the entity (for example, a chief executive or a chief financial officer).
+
+## History
+
+- Section 42(2)﻿(a)﻿(ii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

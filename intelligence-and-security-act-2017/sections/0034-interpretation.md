@@ -16,6 +16,10 @@
 
   - **(b)** a department:
 
+  - **(ba)** the board of an interdepartmental venture:
+
+  - **(bb)** an interdepartmental venture:
+
   - **(c)** a Registrar or Deputy Registrar appointed under, or in accordance with, any enactment:
 
   - **(d)** a Board established under section 8 of the Charities Act 2005:
@@ -53,3 +57,8 @@
   - **(a)** a record is **publicly available** if an agency, in the ordinary course of its activities, makes the record available to the public for inspection or searching; but
 
   - **(b)** a record is not to be treated as publicly available merely because it is or may be required to be made available under the Official Information Act 1982.
+
+## History
+
+- Section 34(1) *agency* paragraph (ba): inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 34(1) *agency* paragraph (bb): inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
