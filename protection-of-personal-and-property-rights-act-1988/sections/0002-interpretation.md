@@ -42,7 +42,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** a nephew or niece of that person, or of the spouse or other person referred to in paragraph (a)
 
-**social worker** means a person employed under Part 5 of the State Sector Act 1988 in the department for the time being responsible for the administration of the Oranga Tamariki Act 1989 as a social worker
+**social worker** means a person employed in the department for the time being responsible for the administration of the Oranga Tamariki Act 1989 as a social worker
 
 **trustee corporation** means the Māori Trustee, Public Trust, and every trustee company within the meaning of the Trustee Companies Act 1967
 
@@ -61,6 +61,8 @@ In this Act, unless the context otherwise requires,—
 > Section 2 *relative* paragraph (a): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 > Section 2 *social worker*: substituted, on 1 April 1990, by section 36(5) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+> Section 2 *social worker*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 > Section 2 *social worker*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
