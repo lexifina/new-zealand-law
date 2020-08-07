@@ -1,6 +1,6 @@
 # Section 30: Commissioner, Assistant Commissioners, and officers
 
-- **(1)** There may from time to time be appointed under the State Sector Act 1988—
+- **(1)** There may from time to time be appointed under the Public Service Act 2020—
 
   - **(a)** a Commissioner of Plant Variety Rights:
 
@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 30(1): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).
+- Section 30(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 30(3): amended, on 1 August 1990, by section 2(2) of the Plant Variety Rights Amendment Act 1990 (1990 No 82).

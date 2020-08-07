@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): sections 112, 113
 
 District Court Act 2016 (2016 No 49): section 261
@@ -42,5 +44,3 @@ Ministry of Agriculture and Fisheries Amendment Act 1990 (1990 No 53): section 
 Public Finance Act 1989 (1989 No 44): section 83(7)
 
 Plant Variety Rights (Commencement) Order 1988
-
-State Sector Act 1988 (1988 No 20): section 88(2)

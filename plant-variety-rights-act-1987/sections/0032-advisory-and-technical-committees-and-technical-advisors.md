@@ -2,7 +2,7 @@
 
 - **(1)** The Secretary may from time to time appoint advisory or technical committees of 1 or more persons as the Secretary thinks fit to advise or assist the Commissioner for such purposes and during such periods as the Secretary thinks desirable.
 
-- **(2)** A person may be appointed to be a member of any committee appointed under this section whether or not that person is an officer or employee of the Ministry or otherwise holds an appointment under the State Sector Act 1988.
+- **(2)** A person may be appointed to be a member of any committee appointed under this section whether or not that person is an officer or employee of the Ministry or otherwise holds an appointment under the Public Service Act 2020.
 
 - **(3)** Any person appointed under subsection (1) who has an interest directly or indirectly connected with any application or matter to be considered by the committee of which that person is a member shall, as soon as is possible after the relevant facts have come to that person's knowledge, disclose the nature of that interest to the Commissioner and, except as otherwise allowed by the Commissioner, shall not take part after the disclosure in any deliberation or decision relating to that application or matter.
 
@@ -13,6 +13,6 @@
 ## History
 
 - Section 32(1): amended, on 1 August 1990, by section 2(2) of the Plant Variety Rights Amendment Act 1990 (1990 No 82).
-- Section 32(2): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).
+- Section 32(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 32(4): amended, on 1 August 1990, by section 2(2) of the Plant Variety Rights Amendment Act 1990 (1990 No 82).
 - Section 32(5): amended, on 1 August 1990, by section 2(2) of the Plant Variety Rights Amendment Act 1990 (1990 No 82).
