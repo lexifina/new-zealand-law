@@ -18,9 +18,9 @@
 
   - **(b)** subject to paragraph (c), if the Director-General to whom it was made ceases to hold office, it shall continue to have effect as if made to the Director-General for the time being:
 
-  - **(c)** if there is no Director-General for the time being, or if the Director-General is absent from duty, it shall continue to have effect as if made to the person for the time being directed under the State Sector Act 1988 to act in place of the Director-General or to a Deputy Director-General (as the case requires).
+  - **(c)** if there is no Director-General for the time being, or if the Director-General is absent from duty, it shall continue to have effect as if made to the person for the time being directed under the Public Service Act 2020 to act in place of the Director-General or to a Deputy Director-General (as the case requires).
 
-- **(4)** In the absence of proof to the contrary, where the Director-General, a Deputy Director-General, or any person directed under the State Sector Act 1988 to act in place of the Director-General purports to act pursuant to a delegation under subsection (1), the action concerned shall be presumed to be in accordance with the delegation.
+- **(4)** In the absence of proof to the contrary, where the Director-General, a Deputy Director-General, or any person directed under the Public Service Act 2020 to act in place of the Director-General purports to act pursuant to a delegation under subsection (1), the action concerned shall be presumed to be in accordance with the delegation.
 
 - **(5)** No delegation under subsection (1) shall affect or prevent the exercise of any power by the Minister.
 
@@ -29,5 +29,5 @@
 - Section 57(1): substituted (with effect on 1 April 1987), on 10 April 1990, by section 30(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 57(1A): inserted (with effect on 1 April 1987), on 10 April 1990, by section 30(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 57(2): amended (with effect on 1 April 1987), on 10 April 1990, by section 30(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 57(3)﻿(c): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
-- Section 57(4): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 57(3)﻿(c): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 57(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

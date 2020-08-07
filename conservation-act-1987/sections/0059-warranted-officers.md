@@ -1,6 +1,6 @@
 # Section 59: Warranted officers
 
-- **(1)** There may from time to time be appointed under the State Sector Act 1988 suitable persons to be warranted officers for the purposes of this Act.
+- **(1)** There may from time to time be appointed under the Public Service Act 2020 suitable persons to be warranted officers for the purposes of this Act.
 
 - **(2)** The Director-General may from time to time appoint suitable persons to be warranted officers in an honorary capacity for the purposes of this Act; and every person so appointed shall be deemed to be a warranted officer for the purposes of this Act having the powers specified in the warrant issued to the person.
 
@@ -14,7 +14,7 @@
 
 - **(6)** Every person shall, on ceasing to be a warranted officer, surrender to the Director-General the warrant of appointment, and any badge of office, issued to the person.
 
-- **(7)** No warranted officer appointed under subsection (2) shall, by virtue of the appointment, be deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 or of the Government Superannuation Fund Act 1956.
+- **(7)** No warranted officer appointed under subsection (2) shall, by virtue of the appointment, be deemed to be employed in the service of Her Majesty for the purposes of the Public Service Act 2020 or of the Government Superannuation Fund Act 1956.
 
 - **(8)** The Director-General shall give every warranted officer a written warrant, signed by or on behalf of the Director-General, evidencing the appointment; and the production of the warrant shall, in the absence of proof to the contrary, be conclusive evidence of the appointment.
 
@@ -24,9 +24,9 @@
 
 ## History
 
-- Section 59(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 59(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 59(3A): inserted, on 10 April 1990, by section 31(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 59(7): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 59(7): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 59(9): amended, on 13 March 2017, by section 12(2) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 59(9): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 59(9): amended, on 10 April 1990, by section 31(2) of the Conservation Law Reform Act 1990 (1990 No 31).

@@ -10,7 +10,7 @@
 
   - **(b)** without the written consent of the Minister delegate any power delegated to the Director-General by the Minister; or
 
-  - **(c)** without the written consent of the State Services Commission, delegate any power delegated to the Director-General under the State Sector Act 1988.
+  - **(c)** without the written consent of the Public Service Commission, delegate any power delegated to the Director-General under the Public Service Act 2020.
 
 - **(4)** Subject to—
 
@@ -34,7 +34,7 @@
 
   - **(a)** by the Director-General for the time being; or
 
-  - **(b)** if there is no Director-General for the time being, by the person for the time being directed under the State Sector Act 1988 to act in place of the Director-General, or by a Deputy Director-General (as the case requires).
+  - **(b)** if there is no Director-General for the time being, by the person for the time being directed under the Public Service Act 2020 to act in place of the Director-General, or by a Deputy Director-General (as the case requires).
 
 - **(7)** Where the Director-General or a delegate of the Director-General uses a written document to inform any other person of an action taken by a delegate of the Director-General, the document—
 
@@ -50,5 +50,5 @@
 
 ## History
 
-- Section 58(3)﻿(c): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
-- Section 58(6)﻿(b): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 58(3)﻿(c): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 58(6)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

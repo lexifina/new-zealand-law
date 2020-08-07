@@ -80,7 +80,7 @@
 
 - **(8)** The appointment of any person by the Minister to be a member of a Board shall be made by notice published in the *Gazette*, and shall take effect from the date of such notice or such later date as may be specified in the notice.
 
-- **(9)** No person employed by the Department under the State Sector Act 1988 shall be eligible to be a member of any Board.
+- **(9)** No person employed by the Department under the Public Service Act 2020 shall be eligible to be a member of any Board.
 
 ## History
 
@@ -99,3 +99,4 @@
 - Section 6P(7B): inserted, on 22 October 1998, by section 273(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 6P(7C): inserted, on 22 October 1998, by section 273(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 6P(7D): inserted, on 22 October 1998, by section 273(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 6P(9): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

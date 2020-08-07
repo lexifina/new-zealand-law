@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Conservation (Indigenous Freshwater Fish) Amendment Act 2019
 
 Conservation (Infringement System) Act 2018 (2018 No 61):
@@ -186,7 +188,5 @@ Trade in Endangered Species Act 1989 (1989 No 18): section 55
 Conservation Amendment Act (No 2) 1988 (1988 No 237)
 
 Conservation Amendment Act 1988 (1988 No 131)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)

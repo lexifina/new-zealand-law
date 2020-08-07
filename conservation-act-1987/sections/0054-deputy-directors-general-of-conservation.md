@@ -1,6 +1,6 @@
 # Section 54: Deputy Directors-General of Conservation
 
-- **(1)** There shall from time to time be appointed under the State Sector Act 1988 1 or more Deputy Directors-General of Conservation, as may be necessary or desirable for the effective and efficient carrying out of the functions of the Department.
+- **(1)** There shall from time to time be appointed under the Public Service Act 2020 1 or more Deputy Directors-General of Conservation, as may be necessary or desirable for the effective and efficient carrying out of the functions of the Department.
 
 - **(2)** Subject to the control of the Director-General, a Deputy Director-General shall have and may exercise all of the powers, duties, and functions of the Director-General (including any powers delegated by the Minister under section 57) and shall perform any other duties the Director-General thinks fit.
 
@@ -8,7 +8,7 @@
 
   - **(a)** the Deputy Director-General if there is only 1; or
 
-  - **(b)** a Deputy Director-General authorised in writing in that behalf by the State Services Commission (before, on, or after the occurrence of the vacancy or absence) in every other case,—
+  - **(b)** a Deputy Director-General authorised in writing in that behalf by the Public Service Commission (before, on, or after the occurrence of the vacancy or absence) in every other case,—
 
   shall have and may exercise and perform all the powers, functions, and duties of the Director-General (including any powers delegated by the Minister under section 57).
 
@@ -16,4 +16,5 @@
 
 ## History
 
-- Section 54(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 54(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 54(3)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
