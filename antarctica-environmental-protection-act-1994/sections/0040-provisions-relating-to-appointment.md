@@ -10,4 +10,8 @@
 
 - **(5)** Any inspector shall, on the expiration of the term of the appointment, or on removal from office, surrender his or her warrant to the Minister.
 
-- **(6)** No inspector shall, by virtue of appointment as an inspector under this Act, be deemed to be employed in the service of Her Majesty for the purpose of the State Sector Act 1988.
+- **(6)** No inspector shall, by virtue of appointment as an inspector under this Act, be deemed to be employed in the service of Her Majesty for the purpose of the Public Service Act 2020.
+
+## History
+
+- Section 40(6): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
