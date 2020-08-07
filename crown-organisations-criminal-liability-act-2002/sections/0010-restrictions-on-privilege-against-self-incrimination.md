@@ -16,7 +16,7 @@
 
     - **(v)** section 133 of the Crown Entities Act 2004; or
 
-    - **(vi)** section 9 or section 10 of the State Sector Act 1988; or
+    - **(vi)** clauses 3 and 4 of Schedule 3 of the Public Service Act 2020; or
 
     - **(vii)** section 22 of the Resource Management Act 1991; or
 
@@ -34,4 +34,5 @@
 
 - Section 10(1)﻿(b)﻿(i): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 10(1)﻿(b)﻿(v): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 10(1)﻿(b)﻿(vi): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 10(1)﻿(b)﻿(vii): added, on 1 October 2009, by section 163(6) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).

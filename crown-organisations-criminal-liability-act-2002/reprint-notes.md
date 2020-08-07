@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): sections 110, 135
+
 Children's Amendment Act 2018 (2018 No 58): section 10(1)
 
 Health and Safety at Work Act 2015 (2015 No 70): section 232
