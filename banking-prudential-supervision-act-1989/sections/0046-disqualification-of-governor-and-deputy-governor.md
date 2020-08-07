@@ -8,7 +8,7 @@
 
   - **(c)**
 
-  - **(d)** is a chief executive of a Government department or an employee of a Government department, appointed under the State Sector Act 1988; or
+  - **(d)** is a chief executive of a Government department or an employee of a Government department, appointed under the Public Service Act 2020; or
 
   - **(e)** is an undischarged bankrupt; or
 
@@ -39,6 +39,7 @@
 - Section 46(1)﻿(b): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 46(1)﻿(b): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 46(1)﻿(c): repealed, on 1 April 2019, by section 35 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 46(1)﻿(d): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 46(1)﻿(d): amended, on 25 January 2005, by section 19(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 46(1)﻿(e): replaced, on 1 April 2019, by section 14(3) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(1)﻿(h): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
