@@ -20,8 +20,9 @@
 
   - **(a)** in the case of a person specified in subsection (2)﻿(a) or (b), commits an offence and is liable on conviction to a fine not exceeding $5,000; and
 
-  - **(b)** in the case of a person specified in subsection (2)﻿(c) or (d), must be treated as having breached the code of conduct (if any) issued under section 57 of the State Sector Act 1988.
+  - **(b)** in the case of a person specified in subsection (2)﻿(c) or (d), must be treated as having breached the relevant minimum standards (if any) under section 17 of the Public Service Act 2020.
 
 ## History
 
 - Section 347(3)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 347(3)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

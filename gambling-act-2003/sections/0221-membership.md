@@ -20,4 +20,8 @@
 
 - **(7)** Unless the Gambling Commissioner sooner vacates office under section 223, a Gambling Commissioner continues in office until a successor is appointed, despite the expiry of the Gambling Commissioner’s term of office.
 
-- **(8)** A Gambling Commissioner is not employed in the Government service for the purposes of the Government Superannuation Fund Act 1956 or the State services for the purposes of the State Sector Act 1988 only because the person is a Gambling Commissioner.
+- **(8)** A Gambling Commissioner is not employed in the Government service for the purposes of the Government Superannuation Fund Act 1956 or the State services for the purposes of the Public Service Act 2020 only because the person is a Gambling Commissioner.
+
+## History
+
+- Section 221(8): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

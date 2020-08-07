@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Racing Industry Act 2020 (2020 No 28): section 129
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
