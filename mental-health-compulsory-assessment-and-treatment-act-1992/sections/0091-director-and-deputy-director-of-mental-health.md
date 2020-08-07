@@ -1,6 +1,6 @@
 # Section 91: Director and Deputy Director of Mental Health
 
-- **(1)** There shall from time to time be appointed under the State Sector Act 1988 the following officers in the Ministry of Health:
+- **(1)** There shall from time to time be appointed under the Public Service Act 2020 the following officers in the Ministry of Health:
 
   - **(a)** a Director of Mental Health, who shall be responsible for the general administration of this Act under the direction of the Minister and the Director-General of Health:
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 91(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 91(1): amended, on 1 July 1993, pursuant to section 38(3)﻿(a) of the Health Amendment Act 1993 (1993 No 24).
 - Section 91(4): amended, on 31 January 2018, by section 16 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 91(4): amended, on 1 July 1993, pursuant to section 38(3)﻿(a) of the Health Amendment Act 1993 (1993 No 24).
