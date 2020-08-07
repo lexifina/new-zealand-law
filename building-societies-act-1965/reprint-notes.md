@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62):
 Part 1
 
@@ -64,8 +66,6 @@ Building Societies Amendment Act 1993
 Building Societies Amendment Act 1989 (1989 No 111)
 
 Trustee Amendment Act 1988 (1988 No 119): section 16(1)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Building Societies Amendment Act 1987
 
