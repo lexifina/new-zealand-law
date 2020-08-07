@@ -8,11 +8,21 @@ In this Part, unless the context otherwise requires,—
 
 **code of practice** means a code of practice issued under section 46
 
-**department** has the meaning given to it by section 2(1) and also includes—
+**department**—
 
-- **(a)** the New Zealand Police:
+- **(a)** means—
 
-- **(b)** the New Zealand Transport Agency
+  - **(i)** a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975:
+
+  - **(ii)** an interdepartmental venture:
+
+  - **(iii)** a departmental agency hosted by a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975; and
+
+- **(b)** includes—
+
+  - **(i)** the New Zealand Police:
+
+  - **(ii)** the New Zealand Transport Agency
 
 **information sharing agreement** or **agreement** means an agreement between or within agencies that enables the sharing of personal information (whether or not the sharing also includes information that is not personal information) to facilitate the provision of a public service
 
@@ -63,3 +73,4 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 96C: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 96C *department*: replaced, on 7 August 2020, by section 122 of the Public Service Act 2020 (2020 No 40).

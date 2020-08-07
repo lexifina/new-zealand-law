@@ -343,6 +343,7 @@
 - [Section 118: Corrupt use of official information](sections/0118-corrupt-use-of-official-information.md) *(repealed)*
 - [Section 119: Exclusion of public interest immunity](sections/0119-exclusion-of-public-interest-immunity.md)
 - [Section 120: Adverse comment](sections/0120-adverse-comment.md)
+- [Section 120A: Responsibility under Parts 5 and 8 for interdepartmental executive board](sections/0120a-responsibility-under-parts-5-and-8-for-interdepartmental-executive-boa.md)
 
 *Delegations*
 
