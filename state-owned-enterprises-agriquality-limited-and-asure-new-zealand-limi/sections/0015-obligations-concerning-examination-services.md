@@ -6,4 +6,8 @@
 
   - **(a)** competitive tendering for the provision of examination services to occur; and
 
-  - **(b)** examination services to be provided by persons who are not employed under the State Sector Act 1988.
+  - **(b)** examination services to be provided by persons who are not employed under the Public Service Act 2020.
+
+## History
+
+- Section 15(2)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
