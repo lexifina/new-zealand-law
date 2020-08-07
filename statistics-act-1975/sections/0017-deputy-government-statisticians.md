@@ -1,6 +1,6 @@
 # Section 17: Deputy Government Statisticians
 
-- **(1)** There shall from time to time be appointed under the State Sector Act 1988 as many Deputy Government Statisticians as may be necessary for the effective and efficient carrying out of the functions and duties of the department.
+- **(1)** There shall from time to time be appointed under the Public Service Act 2020 as many Deputy Government Statisticians as may be necessary for the effective and efficient carrying out of the functions and duties of the department.
 
 - **(2)** Subject to the control of the Statistician, each Deputy Government Statistician shall perform such general official duties (including the exercise of functions, duties, and powers of the Statistician) as are for the time being assigned to him by the Statistician.
 
@@ -11,4 +11,5 @@
 ## History
 
 - Section 17: replaced, on 19 October 1978, by section 2 of the Statistics Amendment Act 1978 (1978 No 126).
+- Section 17(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 17(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
