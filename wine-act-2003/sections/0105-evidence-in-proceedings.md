@@ -24,7 +24,7 @@
 
     - **(x)** a specified document was a copy of an extract from a register kept under this Act:
 
-  - **(b)** a certificate purporting to be signed by any person authorised by this Act or the State Sector Act 1988 to delegate to any person, or to persons of any kind or description, the exercise or performance of any power or function under this Act, stating that—
+  - **(b)** a certificate purporting to be signed by any person authorised by this Act or the Public Service Act 2020 to delegate to any person, or to persons of any kind or description, the exercise or performance of any power or function under this Act, stating that—
 
     - **(i)** the person has delegated the exercise or performance of the power or function specified in the certificate to the person specified in the certificate; or
 
@@ -55,6 +55,7 @@
 ## History
 
 - Section 105(1)﻿(a)﻿(i): amended, on 2 March 2018, by section 241(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 105(1)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 105(1)﻿(c): amended, on 31 August 2012, by section 11(1) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 105(3): amended, on 2 March 2018, by section 241(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 105(3): amended, on 31 August 2012, by section 11(2) of the Wine Amendment Act 2012 (2012 No 70).
