@@ -14,7 +14,7 @@
 
   - **(bb)** the Police Staff Tribunal:
 
-  - **(c)** the State Services Commission:
+  - **(c)** the Public Service Commission:
 
   - **(d)** every person or authority responsible for fixing the salaries or wages of Government employees.
 
@@ -23,4 +23,4 @@
 ## History
 
 - Section 2(1) *wage-fixing authority* paragraph (bb): inserted, on 19 October 1965, by section 6 of the Police Amendment Act 1965 (1965 No 57).
-- Section 2(1) *wage-fixing authority* paragraph (c): amended, on 1 January 1963, pursuant to section 3(10) of the State Services Act 1962 (1962 No 132).
+- Section 2(1) *wage-fixing authority* paragraph (c): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
