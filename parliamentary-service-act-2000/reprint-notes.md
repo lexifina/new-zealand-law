@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): sections 117, 135
+
 Parliamentary Agencies Delegations Legislation Act 2019 (2019 No 69):
 Part 2
 

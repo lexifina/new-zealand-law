@@ -8,7 +8,7 @@
 
   - **(c)** a member of the Parliamentary Service Commission appointed for the purpose by the Leader of the Opposition:
 
-  - **(d)** the State Services Commissioner:
+  - **(d)**
 
   - **(e)** not more than 2 additional members appointed by the members specified in paragraphs (a) to (d), if those members decide, in a particular case, that the exercise of the power conferred by this paragraph is appropriate.
 
@@ -30,3 +30,4 @@
 
 - Schedule 1 clause 1 heading: amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 clause 1(1): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 1(1)﻿(d): repealed, on 7 August 2020, by section 117(2) of the Public Service Act 2020 (2020 No 40).

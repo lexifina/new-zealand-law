@@ -16,7 +16,7 @@
 
 *Employment in Parliamentary Service*
 
-- [Clause 7: Application of State Sector Act 1988](0007-application-of-state-sector-act-1988.md)
+- [Clause 7: Application of Public Service Act 2020](0007-application-of-public-service-act-2020.md)
 - [Clause 8: Delegation of powers by Chief Executive](0008-delegation-of-powers-by-chief-executive.md)
 - [Clause 9: Status of delegations](0009-status-of-delegations.md)
 - [Clause 10: Superannuation](0010-superannuation.md)
@@ -30,7 +30,7 @@
 *Audits and reviews of Parliamentary Service*
 
 - [Clause 14: Audit](0014-audit.md)
-- [Clause 15: Functions of State Services Commissioner in relation to Parliamentary Service](0015-functions-of-state-services-commissioner-in-relation-to-parliamentary.md)
+- [Clause 15: Functions of Public Service Commissioner in relation to Parliamentary Service](0015-functions-of-public-service-commissioner-in-relation-to-parliamentary.md)
 
 *Assets of Parliamentary Corporation notionally owned by Parliamentary Service*
 

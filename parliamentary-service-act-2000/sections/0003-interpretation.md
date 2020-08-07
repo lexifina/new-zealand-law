@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Executive** means the Chief Executive of the Parliamentary Service
 
-**department** has the same meaning as in section 2 of the State Sector Act 1988
+**department** has the same meaning as in section 5 of the Public Service Act 2020
 
 **Deputy Speaker** means—
 
@@ -48,7 +48,7 @@ In this Act, unless the context otherwise requires,—
 
 **Parliamentary Service Commission** or **Commission** means the Parliamentary Service Commission established by section 13
 
-**Public Service** has the same meaning as in section 2 of the State Sector Act 1988
+**public service** has the same meaning as in section 10 of the Public Service Act 2020
 
 **qualifying electoral candidate** has the same meaning as in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
 
@@ -75,11 +75,13 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 3 *Chief Executive*: inserted, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 3 *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 3 *election advertisement*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 *electioneering*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 *funding entitlements for parliamentary purposes*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 *General Manager*: repealed, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 3 *government initiated referendum*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *public service*: replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 3 *qualifying electoral candidate*: inserted, on 16 December 2013, by section 48 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 3 *referendum advertisement*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 *regulated period* (in relation to a general election): inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
