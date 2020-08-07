@@ -4,7 +4,7 @@
 
   - **(a)** ensure that there are a minimum of 3 and a maximum of 7 members; and
 
-  - **(b)** ensure that the majority of the members are not employees under the State Sector Act 1988; and
+  - **(b)** ensure that the majority of the members are not employees under the Public Service Act 2020; and
 
   - **(c)** consider whether the members have, in the Minister's opinion, the appropriate knowledge, skill, and experience to conduct the review, including knowledge, skill, and experience of—
 
@@ -39,6 +39,7 @@
 - Section 161: substituted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 161(1): amended, on 1 January 2013, by section 62(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 161(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 161(1)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 161(1)﻿(c)﻿(ii): replaced, on 23 June 2020, by section 134(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161(1)﻿(c)﻿(iii): amended, on 23 June 2020, by section 134(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161(3): replaced, on 1 January 2013, by section 62(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

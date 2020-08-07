@@ -6,7 +6,7 @@
 
   - **(b)** prescribing agencies whose employees may act as inspectors under section 36, being—
 
-    - **(i)** a Department of the Public Service listed in Schedule 1 of the State Sector Act 1988; or
+    - **(i)** a department as defined in section 5 of the Public Service Act 2020; or
 
     - **(ii)** a Crown Research Institute within the meaning of the Crown Research Institutes Act 1992:
 
@@ -77,6 +77,7 @@
 ## History
 
 - Section 50(1)﻿(a): repealed, on 26 September 2008, by section 47(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)﻿(b)﻿(i): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 50(1)﻿(c): repealed, on 26 September 2008, by section 47(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(1)﻿(ca): repealed, on 26 September 2008, by section 47(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(1)﻿(d): repealed, on 26 September 2008, by section 47(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

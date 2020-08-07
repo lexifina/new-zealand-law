@@ -4,7 +4,7 @@
 
   - **(a)** ensure that there is no fewer than 3 but not more than 7 members; and
 
-  - **(b)** ensure that the majority of the members are not employees under the State Sector Act 1988; and
+  - **(b)** ensure that the majority of the members are not employees under the Public Service Act 2020; and
 
   - **(c)** consider whether the members have, in the Minister's opinion, the appropriate knowledge, skill, and experience to conduct the review, including knowledge, skill, and experience of—
 
@@ -39,4 +39,5 @@
 ## History
 
 - Section 270: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 270(1)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 270(1)﻿(c)﻿(ii): replaced, on 23 June 2020, by section 197 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

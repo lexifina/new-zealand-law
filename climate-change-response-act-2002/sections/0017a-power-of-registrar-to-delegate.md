@@ -12,9 +12,10 @@
 
 - **(6)** Every delegation under this section, until revoked, continues in force according to its tenor, even if the Registrar by whom it was made has ceased to hold office.
 
-- **(7)** For the purposes of this section, **State services** has the same meaning as in section 2 of the State Sector Act 1988.
+- **(7)** For the purposes of this section, **State services** has the same meaning as in section 5 of the Public Service Act 2020.
 
 ## History
 
 - Section 17A: inserted, on 8 December 2009, by section 11 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 17A(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 17A(7): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
