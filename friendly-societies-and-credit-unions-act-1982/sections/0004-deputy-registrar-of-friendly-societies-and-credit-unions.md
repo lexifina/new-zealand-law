@@ -1,6 +1,6 @@
 # Section 4: Deputy Registrar of Friendly Societies and Credit Unions
 
-- **(1)** There may from time to time be appointed, pursuant to the State Sector Act 1988, 1 or more Deputy Registrars of Friendly Societies and Credit Unions.
+- **(1)** There may from time to time be appointed, pursuant to the Public Service Act 2020, 1 or more Deputy Registrars of Friendly Societies and Credit Unions.
 
 - **(2)**
 
@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 4(1): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).
+- Section 4(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4(2): repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

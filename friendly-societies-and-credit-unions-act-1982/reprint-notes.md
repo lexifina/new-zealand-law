@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 Partnership Law Act 2019 (2019 No 53): section 86
@@ -90,8 +92,6 @@ Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21): sectio
 Trustee Amendment Act 1988 (1988 No 119): section 14(1)
 
 Disputes Tribunals Act 1988 (1988 No 110): section 82(2)
-
-State Sector Act 1988 (1988 No 20): section 88(2)
 
 Protection of Personal and Property Rights Act 1988 (1988 No 4): section 117(3)
 
