@@ -70,9 +70,9 @@ In this Act, unless the context otherwise requires,—
 
 **State services superannuation scheme** means any superannuation scheme to which Police employees may belong or are required to belong, being a superannuation scheme—
 
-- **(a)** established under section 84A(a) of the State Sector Act 1988 by the Commissioner; or
+- **(a)** established under clause 13(a) of Schedule 8 of the Public Service Act 2020 by the Commissioner; or
 
-- **(b)** arranged under section 84A(b) or (c) of the State Sector Act 1988 by the Commissioner
+- **(b)** arranged under clause 13(b) or (c) of Schedule 8 of the Public Service Act 2020 by the Commissioner
 
 **supervisor** means, in relation to a Police employee,—
 
@@ -83,3 +83,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *criminal court process*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 4 *State services superannuation scheme* paragraph (a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *State services superannuation scheme* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

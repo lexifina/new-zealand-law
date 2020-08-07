@@ -128,7 +128,7 @@
 
 *Special provisions concerning terms and conditions of employment*
 
-- [Section 66: Consultation with, and participation by, State Services Commissioner](sections/0066-consultation-with-and-participation-by-state-services-commissioner.md)
+- [Section 66: Consultation with, and participation by, Public Service Commissioner](sections/0066-consultation-with-and-participation-by-public-service-commissioner.md)
 - [Section 67: Referral of negotiations for terms and conditions of employment applying to constables to arbitration procedure](sections/0067-referral-of-negotiations-for-terms-and-conditions-of-employment-applyi.md)
 
 *Superannuation schemes*
@@ -220,7 +220,7 @@
 - [Section 97: When policing powers cease](sections/0097-when-policing-powers-cease.md)
 - [Section 98: Evidentiary provisions](sections/0098-evidentiary-provisions.md)
 - [Section 99: Police involvement in elections](sections/0099-police-involvement-in-elections.md)
-- [Section 100: Scope of review by State Services Commissioner](sections/0100-scope-of-review-by-state-services-commissioner.md)
+- [Section 100: Scope of review by Public Service Commissioner](sections/0100-scope-of-review-by-public-service-commissioner.md)
 - [Section 101: Annual report](sections/0101-annual-report.md)
 - [Section 102: Regulations](sections/0102-regulations.md)
 - [Section 102A: Regulations relating to cost recovery](sections/0102a-regulations-relating-to-cost-recovery.md)
