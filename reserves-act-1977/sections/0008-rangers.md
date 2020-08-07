@@ -1,6 +1,6 @@
 # Section 8: Rangers
 
-- **(1)** There may from time to time be appointed under the State Sector Act 1988 suitable persons to be rangers for the purposes of this Act.
+- **(1)** There may from time to time be appointed under the Public Service Act 2020 suitable persons to be rangers for the purposes of this Act.
 
 - **(2)** The Minister may from time to time appoint—
 
@@ -18,7 +18,7 @@
 
 - **(7)** Any ranger appointed under subsection (2) may at any time be removed from office by the Minister for incapacity, neglect of duty, or misconduct, or may at any time resign his or her office by writing addressed to the Director-General.
 
-- **(8)** No person appointed under subsection (2) to be a ranger shall by virtue of that appointment be deemed to be employed in the service of the Sovereign for the purposes of the State Sector Act 1988 or of the Government Superannuation Fund Act 1956.
+- **(8)** No person appointed under subsection (2) to be a ranger shall by virtue of that appointment be deemed to be employed in the service of the Sovereign for the purposes of the Public Service Act 2020 or of the Government Superannuation Fund Act 1956.
 
 - **(9)** The administering body of any reserve may from time to time appoint any officer or servant of that body, or, if the administering body is a local authority, then any suitable person, whether an officer or servant of that body or not, to be a ranger for the purposes of this Act to exercise his or her duties in that reserve, and with respect to every such ranger the following provisions shall apply:
 
@@ -42,8 +42,8 @@
 
 ## History
 
-- Section 8(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
-- Section 8(8): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 8(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 8(8): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 8(9)﻿(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 8(9)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 8(9)﻿(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

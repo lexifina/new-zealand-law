@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Conservation (Infringement System) Act 2018 (2018 No 61):
 Part 5
 
@@ -108,8 +110,6 @@ Public Finance Act 1989 (1989 No 44): sections 65R(3), 86(1)
 Reserves Amendment Act 1988 (1988 No 137)
 
 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): section 52(1)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
 
