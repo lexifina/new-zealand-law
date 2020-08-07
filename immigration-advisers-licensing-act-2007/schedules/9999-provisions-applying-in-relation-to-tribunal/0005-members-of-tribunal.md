@@ -1,3 +1,7 @@
 # Clause 5: Members of Tribunal
 
-No person holding office as a member of the Tribunal is deemed by reason of his or her holding of that office to be employed in the Government service for the purposes of the Government Superannuation Fund Act 1956 or in the State services for the purposes of the State Sector Act 1988.
+No person holding office as a member of the Tribunal is deemed by reason of his or her holding of that office to be employed in the Government service for the purposes of the Government Superannuation Fund Act 1956 or in the State services for the purposes of the Public Service Act 2020.
+
+## History
+
+- Schedule clause 5: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
