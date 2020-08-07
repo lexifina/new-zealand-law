@@ -20,9 +20,9 @@
 
 ## 5: Superannuation or retiring allowances
 
-- **(1)** The Commission may, for the purpose of providing retirement benefits to its members, contribute to any superannuation scheme that complies with the requirements of section 84B of the State Sector Act 1988.
+- **(1)** The Commission may, for the purpose of providing retirement benefits to its members, contribute to any superannuation scheme that complies with the requirements of clause 14 of Schedule 8 of the Public Service Act 2020.
 
-- **(2)** Subclause (1) does not limit the powers of the Commission under sections 84 to 84B of the State Sector Act 1988 in relation to its employees and officers.
+- **(2)** Subclause (1) does not limit the powers of the Commission under clauses 12 to 14 of Schedule 8 of the Public Service Act 2020 in relation to its employees and officers.
 
 - **(3)** Notwithstanding anything in this Act, any person who immediately before becoming an officer or employee of the Commission or member of the Commission is a contributor to the Government Superannuation Fund under Part 2 or Part 2A of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to be an officer or employee of the Commission or to hold office as a member of the Commission; and that Act shall apply to that person in all respects as if that person's service as such an officer or employee or as such a member were Government service.
 
@@ -32,7 +32,11 @@
 
 > Schedule 1 clause 5(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
+> Schedule 1 clause 5(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+
 > Schedule 1 clause 5(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Schedule 1 clause 5(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 ## 6: Crown may provide services for Commission
 

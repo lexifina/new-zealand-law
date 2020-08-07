@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 5(1)(c): amended, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1)(d): amended, on 19 December 2002, by section 4 of the Law Commission Amendment Act 2002 (2002 No 69).
+- Section 5(1)﻿(c): amended, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1)﻿(d): amended, on 19 December 2002, by section 4 of the Law Commission Amendment Act 2002 (2002 No 69).
 - Section 5(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

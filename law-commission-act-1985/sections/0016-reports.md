@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 16(1)(a): amended, on 19 December 2002, by section 4 of the Law Commission Amendment Act 2002 (2002 No 69).
-- Section 16(1)(b): amended, on 19 December 2002, by section 4 of the Law Commission Amendment Act 2002 (2002 No 69).
+- Section 16(1)﻿(a): amended, on 19 December 2002, by section 4 of the Law Commission Amendment Act 2002 (2002 No 69).
+- Section 16(1)﻿(b): amended, on 19 December 2002, by section 4 of the Law Commission Amendment Act 2002 (2002 No 69).
 - Section 16(2): amended, on 19 December 2002, by section 4 of the Law Commission Amendment Act 2002 (2002 No 69).
