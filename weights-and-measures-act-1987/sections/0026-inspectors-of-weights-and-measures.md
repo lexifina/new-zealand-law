@@ -1,10 +1,10 @@
 # Section 26: Inspectors of Weights and Measures
 
-- **(1)** Subject to subsection (2), there shall be appointed from time to time under the State Sector Act 1988 such number of persons to be Inspectors of Weights and Measures as may be necessary for the purposes of this Act.
+- **(1)** Subject to subsection (2), there shall be appointed from time to time under the Public Service Act 2020 such number of persons to be Inspectors of Weights and Measures as may be necessary for the purposes of this Act.
 
 - **(2)** No person shall be appointed to be an Inspector unless that person has passed such examinations to test that person's knowledge of the provisions of this Act and any regulations made under this Act and the powers, duties, and functions of Inspectors as the Secretary requires.
 
-- **(3)** There may from time to time be appointed under the State Sector Act 1988, for periods not exceeding 2 years from the date of their appointment, such number of persons to be trainee Inspectors of Weights and Measures as may be necessary for the purposes of this Act.
+- **(3)** There may from time to time be appointed under the Public Service Act 2020, for periods not exceeding 2 years from the date of their appointment, such number of persons to be trainee Inspectors of Weights and Measures as may be necessary for the purposes of this Act.
 
 - **(4)** It shall not be necessary for any person to pass the examinations referred to in subsection (2) to be appointed to be a trainee Inspector.
 
@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 26(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 26(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 26(2): amended, on 1 July 1991, by section 10(a) of the Weights and Measures Amendment Act 1991 (1991 No 9).
-- Section 26(3): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 26(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 26(7): repealed, on 1 July 1991, by section 10(b) of the Weights and Measures Amendment Act 1991 (1991 No 9).
