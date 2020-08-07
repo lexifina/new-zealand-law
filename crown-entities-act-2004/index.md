@@ -232,7 +232,7 @@
 - [Section 116: Employment of employees](sections/0116-employment-of-employees.md)
 - [Section 117: Employment of chief executive](sections/0117-employment-of-chief-executive.md)
 - [Section 118: Crown entity to be good employer](sections/0118-crown-entity-to-be-good-employer.md)
-- [Section 119: Application of sections 84 to 84B of the State Sector Act 1988](sections/0119-application-of-sections-84-to-84b-of-the-state-sector-act-1988.md)
+- [Section 119: Application of clauses 12 to 14 of Schedule 8 of the Public Service Act 2020](sections/0119-application-of-clauses-12-to-14-of-schedule-8-of-the-public-service-ac.md)
 
 #### Subpart 2: Statutory entities
 

@@ -12,7 +12,7 @@
 | Section 113 |  | Safeguarding independence of Crown entities |
 | Section 114 |  | Crown entity must comply with directions given under statutory power of direction |
 | Section 115 |  | Procedure for all Ministerial directions |
-| Section 119 |  | Cross reference to State Sector Act 1988, ss 84–84B |
+| Section 119 |  | Cross reference to Public Service Act 2020, clauses 12 to 14 of Schedule 8 |
 | Section 131(2) |  | Application of Ombudsmen Act 1975 and Official Information Act 1982 |
 | Section 133 |  | Minister's power to request information |
 | Section 134 |  | Reasons for refusing to supply information |
@@ -34,6 +34,8 @@
 | Sections 181, 188, 191, 193, 194, 195, 196, 197, 198, 199, 200 |  | Transitional and savings provisions and associated consequential amendments |
 
 > Schedule 3 heading: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 3: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 > Schedule 3: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 

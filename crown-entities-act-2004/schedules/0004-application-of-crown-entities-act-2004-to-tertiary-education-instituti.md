@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | Section 3 to 8 |  | Crown entities and categories |
 | Section 10 |  | Interpretation |
-| Section 119 |  | Cross reference to State Sector Act 1988, ss 84–84B |
+| Section 119 |  | Cross reference to Public Service Act 2020, clauses 12 to 14 of Schedule 8 |
 | Section 131(2) |  | Application of Official Information Act 1982 and Ombudsmen Act 1975 |
 | Section 135 (but only in respect of office holders and employees of tertiary education institutions and Crown entity subsidiaries) |  | Officials for the purposes of sections of the Crimes Act 1961 |
 | Section 136 |  | Interpretation for Part 4 |
@@ -29,6 +29,8 @@
 | Section 176 |  | Application of provisions of the Public Finance Act 1989 |
 | Section 178 |  | Application of Archives Act 1957 |
 | Sections 181, 188, 191, 193, 194, 198, 199, 200 |  | Transitional and savings provisions and associated consequential amendments |
+
+> Schedule 4 Part 1: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 > Schedule 4 Part 1: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
