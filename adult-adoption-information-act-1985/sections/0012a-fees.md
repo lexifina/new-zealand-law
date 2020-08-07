@@ -4,7 +4,7 @@
 
   - **(a)** the making of any application or request under this Act to the Registrar-General, the chief executive, or a social worker; or
 
-  - **(b)** the approval of any person or organisation under section 12; or
+  - **(b)** the approval of any person or organisation under section 12; or
 
   - **(c)** the doing of any other act under this Act by the Registrar-General, the chief executive, or a social worker.
 

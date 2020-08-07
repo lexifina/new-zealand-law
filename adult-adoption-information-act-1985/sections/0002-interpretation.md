@@ -30,7 +30,7 @@ In this Act, unless the context otherwise requires,—
 
 **Registrar-General** means the Registrar-General appointed under the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-**social worker** means a social worker employed as such under Part 5 of the State Sector Act 1988 in the Department; and, in relation to any matter undertaken by one social worker, includes any other social worker dealing with that matter.
+**social worker** means a social worker employed in the Department; and, in relation to any matter undertaken by one social worker, includes any other social worker dealing with that matter.
 
 ## History
 
@@ -40,7 +40,8 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Department*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2 *Director-General*: repealed, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *original birth certificate*: substituted, on 1 September 1995, by section 95 of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
-- Section 2 *original birth certificate*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *original birth certificate*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *Registrar-General*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *social worker*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2 *social worker*: amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *social worker*: amended, on 1 April 1990, by section 36(2) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
