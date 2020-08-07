@@ -740,7 +740,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 **chief executive of the administering department**—
 
-- **(a)** means the chief executive, appointed under the State Sector Act 1988, of the department responsible for administering the Social Security Act 2018; and
+- **(a)** means the chief executive, appointed under the Public Service Act 2020, of the department responsible for administering the Social Security Act 2018; and
 
 - **(b)** includes any person authorised to perform any of the functions of the chief executive
 
@@ -7523,6 +7523,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *charitable purpose* paragraph (b)﻿(i): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *charitable purpose* paragraph (b)﻿(ii): amended, on 29 March 2018 (with effect on 1 April 2008), by section 243(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *chief executive*: amended, on 1 July 2018, by section 23(5) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 *chief executive of the administering department* paragraph (a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section YA 1 *chief executive of the administering department* paragraph (a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 *child*: amended, on 1 July 2018, by section 23(6) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 *child*: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
