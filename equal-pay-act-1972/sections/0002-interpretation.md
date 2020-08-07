@@ -16,7 +16,7 @@
 
   **employee** has the same meaning as in the Employment Relations Act 2000; but does not include—
 
-  - **(a)** any person whose rate of remuneration is fixed under the State Sector Act 1988:
+  - **(a)** any person whose rate of remuneration is fixed under the Public Service Act 2020:
 
   - **(b)**
 
@@ -76,6 +76,7 @@
 - Section 2(1) *court*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *employee*: amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *employee* paragraph (a): replaced, on 1 April 1988, by section 87 of the State Sector Act 1988 (1988 No 20).
+- Section 2(1) *employee* paragraph (a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *employee* paragraph (b): repealed, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *employee* paragraph (c): amended, on 1 December 1976, pursuant to section 4(1) of the Hospitals Amendment Act 1976 (1976 No 54).
 - Section 2(1) *employee* paragraph (d): repealed, on 1 April 1988, by section 87 of the State Sector Act 1988 (1988 No 20).
