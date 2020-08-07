@@ -36,7 +36,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** does not include atmospheric water or water that forms part of the marine domain
 
-**Government Statistician** means the Government Statistician appointed under the State Sector Act 1988
+**Government Statistician** means the Government Statistician appointed under the Public Service Act 2020
 
 **impact category** means the matters that may be impacted upon by the state of the environment or changes to the state of the environment, as listed in sections 8(1)﻿(c) and 11(1)﻿(c)
 
@@ -77,3 +77,7 @@ In this Act, unless the context otherwise requires,—
 **te ao Māori** means Māori world view
 
 **topic** means a topic prescribed for a synthesis report or a domain report in regulations made under section 19.
+
+## History
+
+- Section 4 *Government Statistician*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

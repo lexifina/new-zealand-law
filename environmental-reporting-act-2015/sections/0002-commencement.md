@@ -8,4 +8,4 @@ This Act comes into force on the earlier of the following:
 
 ## History
 
-- Section 2(a): this Act brought into force, on 27 June 2016, by the Environmental Reporting Act Commencement Order 2016 (LI 2016/126).
+- Section 2(a): this Act brought into force, on 27 June 2016, by clause 2 of the Environmental Reporting Act Commencement Order 2016 (LI 2016/126).
