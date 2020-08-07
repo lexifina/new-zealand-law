@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Land Transfer Act 2017 (2017 No 30): section 250
