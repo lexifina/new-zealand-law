@@ -16,6 +16,8 @@
 
   - **(c)** serve a notice on the owner of, and persons with a registered interest in, the land of the intention to take the land in the form set out in Schedule 1.
 
+- **(1A)** If the land to be taken is within a project area under the Urban Development Act 2020, the Minister or local authority must not do anything described in subsection (1) without the consent of the responsible Minister within the meaning of section 9 of that Act.
+
 - **(2)** The provisions of this section requiring the names of the owners of the land to be shown on the plan of the land shall have no application in respect of any Maori land unless title to the land is registered under the Land Transfer Act 2017, but instead the plan shall be endorsed with the advice that the names of the owners may be obtained at the appropriate Maori Land Court.
 
 - **(2A)** For the purposes of subsection (2), land that is registered with a qualified record of title is not land that is registered under the Land Transfer Act 2017.
@@ -38,13 +40,17 @@
 
 - **(8)** Any notice under this section may be withdrawn by the Minister or local authority and, if it is withdrawn, a notice to that effect shall be lodged with the Registrar-General of Land who shall register it without fee against the title to the land.
 
+- **(9)** No power in this section may be used to take protected Māori land for the purposes of a local SPV work.
+
 ## History
 
 - Section 23(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 23(1)﻿(b)﻿(iii): amended, on 31 March 1987, by section 7 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 23(1A): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 23(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(2A): inserted, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(3): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 23(4)﻿(c): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 23(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(8): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(9): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).

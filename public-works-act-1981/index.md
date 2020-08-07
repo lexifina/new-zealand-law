@@ -34,6 +34,8 @@
 
 ### Part 2: Acquisition of land for public works
 
+> Heading: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
 - [Section 15A: Interpretation](sections/0015a-interpretation.md)
 - [Section 16: Empowering acquisition of land](sections/0016-empowering-acquisition-of-land.md)
 
@@ -53,6 +55,10 @@
 - [Section 25: Environment Judge may conduct inquiry alone by agreement](sections/0025-environment-judge-may-conduct-inquiry-alone-by-agreement.md)
 - [Section 26: When Proclamation may issue](sections/0026-when-proclamation-may-issue.md)
 - [Section 27: Natural material on land may be acquired or taken for public work](sections/0027-natural-material-on-land-may-be-acquired-or-taken-for-public-work.md)
+
+*Land required under Infrastructure Funding and Financing Act 2020*
+
+- [Section 27A: Transfer of land taken for construction of eligible infrastructure](sections/0027a-transfer-of-land-taken-for-construction-of-eligible-infrastructure.md)
 
 *Extending estates in land that may be acquired or taken*
 

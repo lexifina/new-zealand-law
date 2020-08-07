@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
+
+Urban Development Act 2020 (2020 No 42): section 300
+
 Education and Training Act 2020 (2020 No 38): section 668
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
