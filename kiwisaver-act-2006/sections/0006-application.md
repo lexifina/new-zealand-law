@@ -2,7 +2,7 @@
 
 - **(1)** This Act applies to an employee or other natural person only if, at the time when the person becomes subject to the automatic enrolment rules or opts in, the person—
 
-  - **(a)** is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the State Sector Act 1988) who is—
+  - **(a)** is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the Public Service Act 2020) who is—
 
     - **(i)** serving outside New Zealand; and
 
@@ -24,6 +24,7 @@
 
 ## History
 
+- Section 6(1)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 6(1)﻿(a): amended, on 1 April 2008, by section 29(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 6(1)﻿(a): amended, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 6(1)﻿(a)﻿(i): added, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
