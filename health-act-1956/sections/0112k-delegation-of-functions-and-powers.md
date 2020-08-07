@@ -22,8 +22,9 @@
 
 - **(7)** A delegation under this section does not affect or prevent the performance or exercise of any function or power by the delegator, and does not affect the responsibility of the delegator for the actions of any person acting under that delegation.
 
-- **(8)** Subsection (1) does not limit the Director-General's power to delegate any of his or her functions under this Part in accordance with section 41 of the State Sector Act 1988.
+- **(8)** Subsection (1) does not limit the Director-General's power to delegate any of his or her functions under this Part in accordance with clauses 2 and 3 of Schedule 6 of the Public Service Act 2020.
 
 ## History
 
 - Section 112K: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112K(8): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

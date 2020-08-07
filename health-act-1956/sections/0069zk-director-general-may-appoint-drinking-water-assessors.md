@@ -12,7 +12,7 @@
 
 - **(3)**
 
-- **(4)** No individual appointed by the Director-General under subsection (1) to be a drinking-water assessor is, because of that appointment, employed in the Public Service for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
+- **(4)** No individual appointed by the Director-General under subsection (1) to be a drinking-water assessor is, because of that appointment, employed in the public service for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956.
 
 ## History
 
@@ -22,4 +22,5 @@
 - Section 69ZK(2): amended, on 1 August 2019, by section 13(3) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69ZK(2)﻿(b): repealed, on 1 August 2019, by section 13(4) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69ZK(3): repealed, on 1 August 2019, by section 13(4) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69ZK(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 69ZK(4): amended, on 1 August 2019, by section 13(5) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).

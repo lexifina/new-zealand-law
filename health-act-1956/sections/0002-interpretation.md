@@ -22,7 +22,7 @@
 
   - **(b)** on or under water
 
-  **Director-General** means the chief executive under the State Sector Act 1988 of the Ministry of Health; and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
+  **Director-General** means the chief executive under the Public Service Act 2020 of the Ministry of Health; and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
 
   **district health board** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
 
@@ -66,7 +66,7 @@
 
   **Minister** means the Minister of Health
 
-  **Ministry of Health** means the department of the Public Service referred to by that name; and **Ministry** has a corresponding meaning
+  **Ministry of Health** means the department of the public service referred to by that name; and **Ministry** has a corresponding meaning
 
   **notifiable disease** means any notifiable infectious disease, and any disease for the time being specified in Schedule 2
 
@@ -120,6 +120,8 @@
 - Section 2(1) *contact*: amended, on 4 January 2017, by section 4(2) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *craft*: inserted, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) *Director-General*: replaced, on 1 July 1993, by section 2(1) of the Health Amendment Act 1993 (1993 No 24).
+- Section 2(1) *Director-General*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- 
 - Section 2(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) *educational institution*: inserted, on 4 January 2017, by section 4(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *educational institution* paragraph (b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
@@ -139,6 +141,7 @@
 - Section 2(1) *medical officer of health*: amended, on 26 November 1982, by section 2(a) of the Health Amendment Act 1982 (1982 No 34).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *Ministry of Health*: inserted, on 1 July 1993, by section 2(7) of the Health Amendment Act 1993 (1993 No 24).
+- Section 2(1) *Ministry of Health*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *noxious or offensive gas*: repealed, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
 - Section 2(1) *owner*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) *passenger*: inserted, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).

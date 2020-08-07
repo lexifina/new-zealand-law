@@ -28,8 +28,9 @@
 
     - **(ii)** in a daily newspaper circulating in the affected area.
 
-- **(5)** Despite section 28 of the State Sector Act 1988, the Minister may not delegate any of the powers conferred by subsection (1) or (2).
+- **(5)** Despite clause 5 of Schedule 6 of the Public Service Act 2020, the Minister may not delegate any of the powers conferred by subsection (1) or (2).
 
 ## History
 
 - Section 69ZZA: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZA(5): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
