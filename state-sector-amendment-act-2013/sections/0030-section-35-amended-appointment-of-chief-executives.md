@@ -4,9 +4,9 @@
 
 - **(2)** In section 35(2), after of a department, insert or departmental agency.
 
-- **(3)** In section 35(4)(a), after the Commissioner, insert or Deputy Commissioner.
+- **(3)** In section 35(4)﻿(a), after the Commissioner, insert or Deputy Commissioner.
 
-- **(4)** In section 35(4)(b), after the Deputy Commissioner, insert or an employee of the Commissioner.
+- **(4)** In section 35(4)﻿(b), after the Deputy Commissioner, insert or an employee of the Commissioner.
 
 - **(5)** After section 35(4), insert:
 
@@ -14,7 +14,7 @@
 
 - **(6)** In section 35(4A), delete as constituted under subsection (4).
 
-- **(7)** In section 35(4B), (5), (9), (10), and (11)(a), replace the Commissioner with the chairperson.
+- **(7)** In section 35(4B), (5), (9), (10), and (11)﻿(a), replace the Commissioner with the chairperson.
 
 - **(8)** In section 35(5) and (6), replace The Commissioner with The chairperson.
 

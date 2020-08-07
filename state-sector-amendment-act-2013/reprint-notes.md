@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 132(1)
+
 State Sector Amendment Act 2013 Commencement Order 2014

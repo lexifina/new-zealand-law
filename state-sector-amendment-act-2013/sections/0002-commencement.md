@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 2(1)(a): section 60 and the Schedule brought into force, on 1 February 2015, by the State Sector Amendment Act 2013 Commencement Order 2014 (LI 2014/371).
+- Section 2(1)﻿(a): section 60 and the Schedule brought into force, on 1 February 2015, by clause 2 of the State Sector Amendment Act 2013 Commencement Order 2014 (LI 2014/371).

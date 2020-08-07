@@ -6,19 +6,13 @@
 
   - **(aa)** in relation to a departmental agency, means the person holding office under section 31 as the chief executive of the departmental agency:
 
-  .
-
 - **(3)** In section 2, replace the definition of **Crown entity** with:
 
   **Crown entity** has the meaning given to it by section 7 of the Crown Entities Act 2004
 
-  .
-
 - **(4)** In section 2, replace the definition of **department** with:
 
   **department** has the meaning given to it by section 27A
-
-  .
 
 - **(5)** In section 2, definition of **employee**, paragraph (b),—
 
@@ -29,8 +23,6 @@
 - **(6)** In section 2, definition of **State services**, after paragraph (ab), insert:
 
   - **(aba)** organisations named or described in Schedule 4, and companies named in Schedule 4A, of the Public Finance Act 1989; and
-
-  .
 
 - **(7)** In section 2, insert in their appropriate alphabetical order:
 
@@ -59,5 +51,3 @@
   - **(b)** includes a change in that state or condition
 
   **stewardship** means active planning and management of medium- and long-term interests, along with associated advice
-
-  .

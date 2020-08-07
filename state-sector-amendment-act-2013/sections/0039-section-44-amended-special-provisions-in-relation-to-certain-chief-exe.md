@@ -6,7 +6,7 @@
 
   - **(b)** replace apply with applies.
 
-- **(2)** Repeal section 44(1)(a), (b), and (c).
+- **(2)** Repeal section 44(1)﻿(a), (b), and (c).
 
 - **(3)** After section 44(1), insert:
 
@@ -16,4 +16,4 @@
 
     - **(b)** must not pertain to the performance of the independent and constitutional functions of the Solicitor-General or the performance of persons assisting the Solicitor-General in the performance of those functions.
 
-- **(4)** Repeal section 44(2)(d).
+- **(4)** Repeal section 44(2)﻿(d).

@@ -21,5 +21,3 @@ After section 61C, insert:
 - **(4)** This section limits which employees may be bound by collective agreements (including collective employment contracts), and the coverage of those agreements, under Part 6 of this Act and sections 56(1), 57, 62(3), 63(3), and 243 of the Employment Relations Act 2000.
 
 - **(5)** This section does not apply to a collective agreement to the extent that the parties agree otherwise.
-
-.

@@ -65,5 +65,3 @@ The Commissioner has the following functions in relation to this subpart:
   - **(b)** determine or alter the content of the law applying to employees or chief executives or the Commissioner.
 
 ### 2: Personnel provisions
-
-.

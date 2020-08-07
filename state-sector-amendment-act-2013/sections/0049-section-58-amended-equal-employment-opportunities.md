@@ -7,5 +7,3 @@
 - **(2)** In section 58(3), after For the purposes of, insert this section and.
 
 - **(3)** After section 58(3), insert:
-
-  .

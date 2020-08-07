@@ -59,5 +59,3 @@ Replace sections 61A and 61B with:
   - **(a)** as if any reference to Department A in those sections were a reference to that Crown entity or department; and
 
   - **(b)** with all other necessary modifications.
-
-.

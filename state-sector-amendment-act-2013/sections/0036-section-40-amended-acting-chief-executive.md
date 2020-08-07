@@ -2,9 +2,9 @@
 
 - **(1)** In section 40(1), replace functions, powers, and duties with functions, duties, and powers.
 
-- **(2)** In section 40(1)(c), after another department, insert or departmental agency.
+- **(2)** In section 40(1)﻿(c), after another department, insert or departmental agency.
 
-- **(3)** In section 40(1)(e), replace an employee with any person.
+- **(3)** In section 40(1)﻿(e), replace an employee with any person.
 
 - **(4)** In section 40(1),—
 

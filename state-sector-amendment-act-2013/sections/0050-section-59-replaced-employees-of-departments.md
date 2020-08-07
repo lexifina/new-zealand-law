@@ -16,7 +16,7 @@ Replace section 59 with:
 
   - **(a)** to have delegated to the chief executive of the departmental agency the following rights, duties, and powers:
 
-    - **(i)** those described in subsection (1)(a), (b), and (c) and section 69(a) and (c); and
+    - **(i)** those described in subsection (1)﻿(a), (b), and (c) and section 69(a) and (c); and
 
     - **(ii)** those described in sections 60 to 64; and
 
@@ -26,6 +26,6 @@ Replace section 59 with:
 
 - **(3)** The chief executive of a departmental agency may exercise the rights, duties, and powers deemed to have been delegated to him or her under subsection (2) in the same manner, subject to the same restrictions, and with the same effect as if they had been conferred on him or her directly by this Act and not by delegation.
 
-- **(4)** Appointments under subsection (1)(a) or (2)(a)(i) (except of ministerial staff) are provisional pending the outcome of any review under section 65.
+- **(4)** Appointments under subsection (1)﻿(a) or (2)﻿(a)﻿(i) (except of ministerial staff) are provisional pending the outcome of any review under section 65.
 
 - **(5)** The chief executive of the department that is responsible for the employment of ministerial staff across all Ministers' offices must have regard to the wishes of the relevant Minister in relation to ministerial staff.
