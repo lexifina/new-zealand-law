@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 100: substituted, on 23 July 2011, by section 5 of the Railways Amendment Act 2011 (2011 No 45).
+- Section 100: substituted, on 23 July 2011, by section 5 of the Railways Amendment Act 2011 (2011 No 45).

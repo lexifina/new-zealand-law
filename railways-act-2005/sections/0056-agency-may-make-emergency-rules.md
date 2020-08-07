@@ -6,7 +6,7 @@
 
 - **(3)** The Minister may revoke any emergency rule made under subsection (1), and the revocation must be notified as if it were an emergency rule.
 
-- **(4)** An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

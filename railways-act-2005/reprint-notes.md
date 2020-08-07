@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(c)
@@ -33,7 +35,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Railways Amendment Act 2011
 
-Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): section 26
+Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): section 26
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(vii), (d)
 
