@@ -46,7 +46,7 @@
 
   - **(b)** imposed by regulations made under section 34
 
-  **government department** means a department named in Schedule 1 of the State Sector Act 1988
+  **government department** means a public service agency as defined in section 5 of the Public Service Act 2020
 
   **herd of special interest** means a species of game animals in a specified area designated by the Minister as a herd of special interest under section 16
 
@@ -106,3 +106,4 @@
 
 - Section 4(1) *Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4(1) *government department*: replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

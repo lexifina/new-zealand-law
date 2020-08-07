@@ -16,7 +16,7 @@
 
   - **(b)** subsequently approves those expenses.
 
-- **(4)** An honorary enforcement officer is not to be treated as employed in the service of the Crown for the purposes of the Government Superannuation Fund Act 1956 or the State Sector Act 1988, or for any other purpose, just because he or she is an honorary enforcement officer.
+- **(4)** An honorary enforcement officer is not to be treated as employed in the service of the Crown for the purposes of the Government Superannuation Fund Act 1956 or the Public Service Act 2020, or for any other purpose, just because he or she is an honorary enforcement officer.
 
 - **(5)** The Director-General must issue to an honorary enforcement officer a written warrant—
 
@@ -29,3 +29,7 @@
     - **(ii)** the officer may exercise the powers in relation to a defined area or defined areas.
 
 - **(6)** The Council may recommend to the Director-General persons to be appointed as honorary enforcement officers in respect of herds for which the Minister has delegated powers to the Council under section 20.
+
+## History
+
+- Schedule 1 clause 2(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
