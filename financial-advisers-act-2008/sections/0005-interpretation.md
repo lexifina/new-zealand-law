@@ -338,7 +338,7 @@ In this Act, unless the context otherwise requires,—
 
 **standard conditions** means standard terms and conditions for the time being approved by the FMA under section 147A or 147C and in force under section 147D
 
-**State services** has the meaning given to it in section 2 of the State Sector Act 1988
+**State services** has the meaning given to it in section 5 of the Public Service Act 2020
 
 **State services employee** means an employee or chief executive in any part of the State services, whether paid by salary, wages, or otherwise
 
@@ -468,6 +468,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *security*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *standard conditions*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *standard conditions*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 5 *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5 *statutory officer*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *tax agent*: amended, on 18 March 2019, by section 367 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5 *teaching position*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
