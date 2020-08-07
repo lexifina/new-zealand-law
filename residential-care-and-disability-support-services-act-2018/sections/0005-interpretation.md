@@ -52,7 +52,7 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
   - **(i)** the chief executive of the responsible department; or
 
-  - **(ii)** a Public Service employee, or other person, acting under a delegation (direct or indirect) from that chief executive
+  - **(ii)** a public service employee, or other person, acting under a delegation (direct or indirect) from that chief executive
 
 **partner**, in the phrase spouse or partner and in related contexts, means a civil union partner or de facto partner
 
@@ -70,7 +70,7 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 
 - **(a)** the department of State that, with the Prime Minister’s authority, is for the time being responsible for the administration of this Act; or
 
-- **(b)** a departmental agency that, under the State Sector Act 1988, is part of that department of State, and has duties, functions, or powers relating to that administration
+- **(b)** a departmental agency that, under the Public Service Act 2020, is part of that department of State, and has duties, functions, or powers relating to that administration
 
 **rest home** means premises used to provide rest home care—
 
@@ -95,3 +95,9 @@ In this Act and in Schedules 1 to 3, unless the context otherwise requires,—
 **special case person** has the meaning given in section 11
 
 **spouse**, of a person, means the person’s husband or wife.
+
+## History
+
+- Section 5 *MSD* paragraph (b)﻿(ii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 5 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+-
