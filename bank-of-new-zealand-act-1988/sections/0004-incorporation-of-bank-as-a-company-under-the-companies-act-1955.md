@@ -12,7 +12,7 @@
 
 - **(3)** Nothing in sections 14, 15, and 25 of the Act shall apply in respect of the memorandum.
 
-- **(4)** Nothing in sections 20 and 23(1)(c) of the Act shall require the articles to be signed or attested.
+- **(4)** Nothing in sections 20 and 23(1)﻿(c) of the Act shall require the articles to be signed or attested.
 
 - **(5)** The memorandum and articles of association of the Bank shall be the memorandum and articles delivered to the Registrar under this section.
 
@@ -26,4 +26,4 @@
 
   - **(a)** nothing in subsection (4) of that section shall be construed to require the return containing the particulars of the directors and secretary to have endorsed on it or be accompanied by, a written consent to act as a director by any person who holds office as a director of the Bank on the appointed day by virtue of this Act; and
 
-  - **(b)** subsection (5)(a) of that section shall apply as if those directors had been appointed as directors of the Bank on the appointed day.
+  - **(b)** subsection (5)﻿(a) of that section shall apply as if those directors had been appointed as directors of the Bank on the appointed day.
