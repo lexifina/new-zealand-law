@@ -12,11 +12,11 @@
 
 - **(3)** The Minister may specify that a board is to make funding decisions on proposals for specified RS&T funding in relation to 1 or more areas of research, science, or technology, or related activities, specified in—
 
-  - **(a)** the notice establishing the board under subsection (1)(a); or
+  - **(a)** the notice establishing the board under subsection (1)﻿(a); or
 
   - **(b)** a notice given to the board for the purpose and published in the *Gazette*.
 
-- **(4)** The functions of a board established under subsection (1)(a) are,—
+- **(4)** The functions of a board established under subsection (1)﻿(a) are,—
 
   - **(a)** in relation to the areas of research, science, or technology, or related activities (if any) specified under subsection (3), to make funding decisions on proposals for specified RS&T funding referred to it by the chief executive; and
 
@@ -28,13 +28,13 @@
 
 - **(5)** In performing its functions, a board must act,—
 
-  - **(a)** in relation to its functions under subsection (4)(a), in accordance with—
+  - **(a)** in relation to its functions under subsection (4)﻿(a), in accordance with—
 
     - **(i)** the purposes in section 7; and
 
     - **(ii)** section 8(2); and
 
-  - **(b)** in relation to its functions under subsection (4)(b), in accordance with criteria specified by the referring Minister or, as the case requires, the referring chief executive; and
+  - **(b)** in relation to its functions under subsection (4)﻿(b), in accordance with criteria specified by the referring Minister or, as the case requires, the referring chief executive; and
 
   - **(c)** on information presented to the board by the chief executive or, as the case requires, by the referring Minister or referring chief executive; and
 

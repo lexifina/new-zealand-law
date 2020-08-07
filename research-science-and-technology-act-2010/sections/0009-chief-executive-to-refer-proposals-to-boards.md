@@ -1,6 +1,6 @@
 # Section 9: Chief executive to refer proposals to boards
 
-- **(1)** On any occasion when decisions on the allocation of specified RS&T funding are to be made, the chief executive must refer the proposals concerned to the appropriate board to make funding decisions in accordance with section 10(4)(a) and (5).
+- **(1)** On any occasion when decisions on the allocation of specified RS&T funding are to be made, the chief executive must refer the proposals concerned to the appropriate board to make funding decisions in accordance with section 10(4)﻿(a) and (5).
 
 - **(2)** A board may request that the chief executive provide the board with all information, or any specified information, that relates to the proposal.
 

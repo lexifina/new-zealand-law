@@ -10,4 +10,4 @@
 
 - **(3)** A board may, by resolution, discharge or reconstitute any subcommittee appointed by it.
 
-- **(4)** A subcommittee to whom a board delegates its functions under subclause (1)(b) may perform those functions in the like manner and to the same effect as if the board had performed them.
+- **(4)** A subcommittee to whom a board delegates its functions under subclause (1)﻿(b) may perform those functions in the like manner and to the same effect as if the board had performed them.

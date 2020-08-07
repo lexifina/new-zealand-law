@@ -56,8 +56,6 @@ Section CV 6: repeal and substitute:
 
   - **(c)** that may be of benefit to New Zealand, but is unlikely to be funded, or adequately funded, from non-governmental sources.
 
-.
-
 ### Land Transport Act 1998 (1998 No 110)
 
 Definition of **Science Minister** in section 2(1): omit the Foundation for Research, Science, and Technology Act 1990 and substitute the Research, Science, and Technology Act 2010.

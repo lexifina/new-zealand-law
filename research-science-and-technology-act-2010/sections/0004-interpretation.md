@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Ministry
 
-**employee** has the same meaning as in section 2 of the State Sector Act 1988
+**employee** has the same meaning as in section 5 of the Public Service Act 2020
 
 **former department** means the Ministry of Research, Science, and Technology
 
@@ -28,4 +28,9 @@ In this Act, unless the context otherwise requires,—
 
 **specified RS&T funding** has the meaning set out in section 5
 
-**State services** has the same meaning as it has in section 2 of the State Sector Act 1988.
+**State services** has the same meaning as it has in section 5 of the Public Service Act 2020.
+
+## History
+
+- Section 4 *employee*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

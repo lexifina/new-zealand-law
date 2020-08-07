@@ -10,4 +10,4 @@
 
   - **(b)** does not include RS&T funding in a vote administered by the Ministry that is subject to a separate decision-making process.
 
-- **(2)** For the purpose of subsection (1)(b), the Minister must, by notice published in the *Gazette*, identify any RS&T funding in a vote administered by the Ministry that is subject to a separate decision-making process.
+- **(2)** For the purpose of subsection (1)﻿(b), the Minister must, by notice published in the *Gazette*, identify any RS&T funding in a vote administered by the Ministry that is subject to a separate decision-making process.

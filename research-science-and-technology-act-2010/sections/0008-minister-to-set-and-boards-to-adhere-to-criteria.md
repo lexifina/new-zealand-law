@@ -2,7 +2,7 @@
 
 - **(1)** The Minister must from time to time, by notice given to each board and published in the *Gazette*, set criteria for the assessment of proposals for specified RS&T funding.
 
-- **(2)** A board must carry out its functions under section 10(4)(a) in accordance with the criteria set under subsection (1).
+- **(2)** A board must carry out its functions under section 10(4)﻿(a) in accordance with the criteria set under subsection (1).
 
 - **(3)** Nothing in subsection (1) authorises the Minister to—
 
