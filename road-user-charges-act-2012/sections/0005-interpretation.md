@@ -218,7 +218,7 @@
 
   **sale** has the same meaning as in section 233(1) of the Land Transport Act 1998
 
-  **State services** has the same meaning as in section 2 of the State Sector Act 1988
+  **State services** has the same meaning as in section 5 of the Public Service Act 2020
 
   **trailer** has the same meaning as in section 233(1) of the Land Transport Act 1998
 
@@ -257,3 +257,4 @@
 - Section 5(1) *motor spirits*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *permit*: amended, on 5 December 2013, by section 4 of the Road User Charges Amendment Act 2013 (2013 No 130).
 - Section 5(1) *petrol* paragraph (a): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 5(1) *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
