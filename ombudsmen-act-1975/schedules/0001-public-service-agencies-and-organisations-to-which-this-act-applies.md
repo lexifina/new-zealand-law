@@ -1,4 +1,4 @@
-# Schedule 1: Departments and organisations to which this Act applies
+# Schedule 1: Public service agencies and organisations to which this Act applies
 
 *Made under s 13*
 
@@ -58,9 +58,9 @@ Oranga Tamariki—Ministry for Children
 
 Parliamentary Counsel Office
 
-Serious Fraud Office
+Public Service Commission
 
-State Services Commission
+Serious Fraud Office
 
 Statistics New Zealand
 
@@ -248,6 +248,8 @@ Treasury
 
 > Schedule 1 Part 1 Prime Minister's Department: repealed, on 1 January 2003, by clause 3 of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
+> Schedule 1 Part 1 Public Service Commission: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+
 > Schedule 1 Part 1 Public Trust Office: repealed, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 
 > Schedule 1 Part 1 Rural Banking and Finance Corporation of New Zealand: repealed, on 31 October 1989, by section 21(1) of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
@@ -256,7 +258,7 @@ Treasury
 
 > Schedule 1 Part 1 State Insurance Office: repealed, on 28 June 1990, by section 21(2)﻿(a) of the State Insurance Act 1990 (1990 No 36).
 
-> Schedule 1 Part 1 State Services Commission: inserted, on 24 October 2019, by section 102(1)﻿(e) of the Statutes Amendment Act 2019 (2019 No 56).
+> Schedule 1 Part 1 State Services Commission: repealed, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 > Schedule 1 Part 1 Statistics New Zealand: inserted, on 15 December 1994, by section 2(5) of the Statistics Amendment Act 1994 (1994 No 159).
 
@@ -265,6 +267,32 @@ Treasury
 > Schedule 1 Part 1 Tourist and Publicity Department: repealed, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 
 > Schedule 1 Part 1 Valuation Department: repealed, on 1 July 1998, by section 14(1)﻿(a) of the Valuation Department (Restructuring) Act 1998 (1998 No 70).
+
+### Part 1A: Departmental agencies and host departments
+
+> Schedule 1 Part 1A: inserted, on 7 August 2020, by section 116(2) of the Public Service Act 2020 (2020 No 40).
+
+| *Departmental agency* |  | *Host department* |
+| --- | --- | --- |
+| Cancer Control Agency |  | Ministry of Health |
+| National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |
+| Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |
+| Social Wellbeing Agency |  | Public Service Commission |
+
+### Part 1B: Interdepartmental executive boards and servicing departments
+
+> Schedule 1 Part 1B: inserted, on 7 August 2020, by section 116(2) of the Public Service Act 2020 (2020 No 40).
+
+|  | *Interdepartmental executive board* |  | *Servicing department* |
+| --- | --- | --- | --- |
+
+No interdepartmental executive boards have been established as at the date on which this schedule was inserted into this Act by section 116 of the Public Service Act 2020.
+
+### Part 1C: Interdepartmental ventures
+
+> Schedule 1 Part 1C: inserted, on 7 August 2020, by section 116(2) of the Public Service Act 2020 (2020 No 40).
+
+No interdepartmental ventures have been established as at the date on which this schedule was inserted into this Act by section 116 of the Public Service Act 2020.
 
 ### Part 2: Organisations other than local organisations
 
@@ -513,6 +541,8 @@ Retirement Commissioner
 Social Workers Registration Board
 
 Sport and Recreation New Zealand
+
+SPVs (special purpose vehicles) within the meaning of section 7(1) of the Infrastructure Funding and Financing Act 2020, in their role under that Act and under a levy order made under that Act
 
 Takeovers Panel
 
@@ -1098,6 +1128,8 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 
+> Schedule 1 Part 2 SPVs (special purpose vehicles): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
 > Schedule 1 Part 2 Standards Council: repealed, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 State Insurance Investment Board: repealed, on 28 June 1990, by section 21(2)﻿(b) of the State Insurance Act 1990 (1990 No 36).
@@ -1407,3 +1439,7 @@ Wellington Regional Water Board
 > Schedule 1 Part 3 Waikato Electricity Authority and any electricity company as defined in section 2 of the Waikato Electricity Authority Act 1988: repealed, on 26 October 1993, by section 79(2) of the Energy Companies Act 1992 (1992 No 56).
 
 > Schedule 1 Part 3 Waikato Valley Authority: repealed, on 1 April 1988, by section 2(c) of the Ombudsmen Amendment Act 1988 (1988 No 77).
+
+## History
+
+- Schedule 1 heading: replaced, on 7 August 2020, by section 116(1) of the Public Service Act 2020 (2020 No 40).

@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
+
+Public Service Act 2020 (2020 No 40): sections 113–116, 135
+
 Education and Training Act 2020 (2020 No 38): section 668
 
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): section 17(b)

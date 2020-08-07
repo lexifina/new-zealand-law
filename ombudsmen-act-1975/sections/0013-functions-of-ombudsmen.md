@@ -1,8 +1,8 @@
 # Section 13: Functions of Ombudsmen
 
-- **(1)** Subject to section 14, it shall be a function of the Ombudsmen to investigate any decision or recommendation made, or any act done or omitted, whether before or after the passing of this Act, relating to a matter of administration and affecting any person or body of persons in his or its personal capacity, in or by any of the departments or organisations named or specified in Parts 1 and 2 of Schedule 1, or by any committee (other than a committee of the whole) or subcommittee of any organisation named or specified in Part 3 of Schedule 1, or by any officer, employee, or member of any such department or organisation in his capacity as such officer, employee, or member.
+- **(1)** Subject to section 14, it shall be a function of the Ombudsmen to investigate any decision or recommendation made, or any act done or omitted, whether before or after the passing of this Act, relating to a matter of administration and affecting any person or body of persons in his or its personal capacity, in or by any of the public service agencies or organisations named in Parts 1 to 1C and 2 of Schedule 1, or by any committee (other than a committee of the whole) or subcommittee of any organisation named or specified in Part 3 of Schedule 1, or by any officer, employee, or member of any such public service agency or organisation in his capacity as such officer, employee, or member.
 
-- **(2)** Subject to section 14, and without limiting the generality of subsection (1), it is hereby declared that the power conferred by that subsection includes the power to investigate a recommendation made, whether before or after the passing of this Act, by any such department, organisation, committee, subcommittee, officer, employee, or member to a Minister of the Crown or to any organisation named or specified in Part 3 of Schedule 1, as the case may be.
+- **(2)** Subject to section 14, and without limiting the generality of subsection (1), it is hereby declared that the power conferred by that subsection includes the power to investigate a recommendation made, whether before or after the passing of this Act, by any such public service agency, organisation, committee, subcommittee, officer, employee, or member to a Minister of the Crown or to any organisation named or specified in Part 3 of Schedule 1, as the case may be.
 
 - **(3)** Each Ombudsman may make any such investigation either on a complaint made to an Ombudsman by any person or of his own motion; and where a complaint is made he may investigate any decision, recommendation, act, or omission to which the foregoing provisions of this section relate, notwithstanding that the complaint may not appear to relate to that decision, recommendation, act, or omission.
 
@@ -38,6 +38,9 @@
 
 ## History
 
+- Section 13(1): amended, on 7 August 2020, by section 114(1) of the Public Service Act 2020 (2020 No 40).
+- Section 13(1): amended, on 7 August 2020, by section 114(2) of the Public Service Act 2020 (2020 No 40).
+- Section 13(2): amended, on 7 August 2020, by section 114(2) of the Public Service Act 2020 (2020 No 40).
 - Section 13(7)﻿(d): replaced, on 1 April 1989, by section 39(1) of the Independent Police Conduct Authority Act 1988 (1988 No 2).
 - Section 13(7)﻿(d): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 13(9): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

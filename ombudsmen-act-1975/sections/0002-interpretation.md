@@ -4,6 +4,12 @@
 
   **Ombudsman**, in relation to any function, power, or duty under this Act, means the Ombudsman for the time being investigating the complaint in respect of which the function, power, or duty is being exercised
 
+  **public service agencies** means the departments, departmental agencies, interdepartmental executive boards, and interdepartmental ventures named in Parts 1 to 1C of Schedule 1, and **public service agency** means any one of those agencies, but for the purposes of this Act—
+
+  - **(a)** a departmental agency listed in the first column of the table in Part 1A of Schedule 1 is part of its host department listed in the second column of that table:
+
+  - **(b)** an interdepartmental executive board listed in the first column of the table in Part 1B of Schedule 1 is to be treated as part of its servicing department listed in the second column of that table
+
   **State enterprise** means—
 
   - **(a)** an organisation that is a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 and that is named in Part 2 of Schedule 1 of this Act:
@@ -27,6 +33,7 @@
 ## History
 
 - Section 2: replaced, on 10 April 1992, by section 2 of the Ombudsmen Amendment Act 1992 (1992 No 25).
+- section 2(1) *public service agencies*: inserted, on 7 August 2020, by section 113 of the Public Service Act 2020 (2020 No 40).
 - Section 2(2): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(3): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(4): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

@@ -1,11 +1,11 @@
 # Section 19: Evidence
 
 - **(1)** Subject to the provisions of this section and of section 20, an Ombudsman may from time to time require any person who in his opinion is able to give any information relating to any matter that is being investigated by the Ombudsman to furnish to him any such information, and to produce any documents or papers or things which in the Ombudsman's opinion relate to any such matter as aforesaid and which may be in the possession or under the control of that person.
-  This subsection shall apply whether or not the person is an officer, employee, or member of any department or organisation, and whether or not such documents, papers, or things are in the custody or under the control of any department or organisation.
+  This subsection shall apply whether or not the person is an officer, employee, or member of any public service agency or organisation, and whether or not such documents, papers, or things are in the custody or under the control of any public service agency or organisation.
 
 - **(2)** An Ombudsman may summon before him and examine on oath—
 
-  - **(a)** any person who is an officer or employee or member of any department or organisation named or specified in Schedule 1 and who in the Ombudsman's opinion is able to give any such information as aforesaid; or
+  - **(a)** any person who is an officer or employee or member of any public service agency or organisation named or specified in Schedule 1 and who in the Ombudsman's opinion is able to give any such information as aforesaid; or
 
   - **(b)** any complainant; or
 
@@ -51,6 +51,8 @@
 
 ## History
 
+- Section 19(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 19(2)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 19(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 19(4): replaced, on 1 April 1987, by section 24(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 19(5A): inserted, on 17 September 1997, by section 2 of the Ombudsman Amendment Act 1997 (1997 No 72).

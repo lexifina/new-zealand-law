@@ -10,7 +10,7 @@
 
 - **(2)** The Minister may only give permission under subsection (1)﻿(c) to—
 
-  - **(a)** a department named in Part 1 of Schedule 1:
+  - **(a)** a department named in Part 1 of Schedule 1 or an interdepartmental venture named in Part 1C of Schedule 1:
 
   - **(b)** an organisation named in Part 2 of Schedule 1.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 28A: replaced, on 11 March 2020, by section 5 of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).
+- Section 28A(2)﻿(a): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

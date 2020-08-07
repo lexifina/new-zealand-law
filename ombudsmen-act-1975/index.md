@@ -60,5 +60,5 @@
 ### Schedules
 
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
-- [Schedule 1: Departments and organisations to which this Act applies](schedules/0001-departments-and-organisations-to-which-this-act-applies.md)
+- [Schedule 1: Public service agencies and organisations to which this Act applies](schedules/0001-public-service-agencies-and-organisations-to-which-this-act-applies.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
