@@ -62,7 +62,7 @@
 
 - **(8)** So far as the bylaws of any local authority are inconsistent with or repugnant to any ordinary rule made under this Act in force in the same locality, the bylaws shall be construed subject to the rules.
 
-- **(9)** Notwithstanding section 28 of the State Sector Act 1988, the Minister shall not delegate his or her power to make ordinary rules under this Act.
+- **(9)** Notwithstanding clause 5 of Schedule 6 of the Public Service Act 2020, the Minister shall not delegate his or her power to make ordinary rules under this Act.
 
 ## History
 
@@ -76,3 +76,4 @@
 - Section 28(5): substituted, on 1 August 2010, by section 5 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 28(5A): inserted, on 1 August 2010, by section 5 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 28(7): replaced, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 28(9): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
