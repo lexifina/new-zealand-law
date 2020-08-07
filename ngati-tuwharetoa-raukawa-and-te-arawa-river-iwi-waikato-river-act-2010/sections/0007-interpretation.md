@@ -56,7 +56,7 @@
 
   - **(c)** for Te Arawa River Iwi, the deed in relation to a co-management framework for the Waikato River between the Crown and Te Arawa River Iwi and the trustees of Te Arawa River Iwi Trust dated 9 March 2010
 
-  **department** has the meaning given to it by the State Sector Act 1988
+  **department** has the meaning given to it by the Public Service Act 2020
 
   **financial year** has the meaning given to it by the Public Finance Act 1989
 
@@ -183,6 +183,7 @@
 ## History
 
 - Section 7(2) *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 7(2) *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 7(2) *Te Arawa Lakes*: inserted, on 20 March 2014, by section 138(2) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Section 7(2) *Waikato River* paragraph (a)﻿(iii): inserted, on 20 March 2014, by section 138(3) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Section 7(2) *Waikato River* paragraph (a)﻿(iv): inserted, on 20 March 2014, by section 138(3) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
