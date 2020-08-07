@@ -28,7 +28,7 @@
 
     - **(iv)** registering an interest in property
 
-  **department** has the same meaning as in section 2(1) of the State Sector Act 1988
+  **department** has the same meaning as in section 5 of the Public Service Act 2020
 
   **document**—
 
@@ -168,6 +168,7 @@
 
 ## History
 
+- Section 5(1) *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) *financial institution*: substituted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 5(1) *lawyer*: replaced, on 25 February 2012, by section 4 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
 - Section 5(1) *prosecutor* paragraph (b)﻿(ii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
