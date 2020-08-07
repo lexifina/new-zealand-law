@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): section 3
+
+Public Service Act 2020 (2020 No 40): section 135
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Companies Amendment Act 2013 (2013 No 111): section 14
