@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Wildlife Order 2019
 
 Conservation (Infringement System) Act 2018 (2018 No 61):
@@ -100,8 +102,6 @@ Regulations (Disallowance) Act 1989 (1989 No 143): section 11
 
 Public Finance Act 1989 (1989 No 44): section 83(7)
 
-State Sector Act 1988 (1988 No 20): section 88(1)
-
 Conservation Act 1987 (1987 No 65): section 65(1)
 
 Wildlife Order (No 2) 1986
@@ -151,8 +151,6 @@ Wildlife Order 1970
 Wildlife Amendment Act 1968 (1968 No 120)
 
 Wildlife Amendment Act 1964 (1964 No 63)
-
-State Services Act 1962 (1962 No 132): section 3(10)
 
 Animals Protection Act 1960 (1960 No 30): section 21(1)
 
