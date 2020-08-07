@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 **State** means any State, country, or territory; but does not include New Zealand
 
-**State services** has the meaning given to it by section 2(1) of the State Sector Act 1988.
+**State services** has the meaning given to it by section 5 of the Public Service Act 2020.
 
 ## History
 
@@ -30,3 +30,4 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *head of mission* paragraph (aa): inserted, on 1 July 1993, by section 3(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 2 *Ministry*: substituted, on 1 July 1993, by section 3(3) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 2 *Secretary*: substituted, on 1 July 1993, by section 3(4) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 2 *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
