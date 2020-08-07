@@ -8,9 +8,9 @@
 
 - **(2)** Every application under this section shall—
 
-  - **(a)** be made on a form provided for the purpose by the Secretary for Local Government; and
+  - **(a)** be made on a form approved for the purpose by the Secretary for Local Government; and
 
-  - **(b)** be verified by the declaration of the applicant; and
+  - **(b)** be verified in writing by the applicant; and
 
   - **(c)** be accompanied by a certificate in writing signed by the person appearing in the rate records as the occupier of the rateable property of which the owner-occupier flat forms part and specifying—
 
@@ -32,6 +32,7 @@
 
 ## History
 
-- Section 7(2)﻿(b): amended, on 1 April 1977, by section 3(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 7(2)﻿(a): amended, on 7 August 2020, by section 6(1) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
+- Section 7(2)﻿(b): amended, on 7 August 2020, by section 6(2) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
 - Section 7(2)﻿(d): replaced, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 7(5): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

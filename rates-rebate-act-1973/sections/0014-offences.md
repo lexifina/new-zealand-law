@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence who,—
 
-  - **(a)** for the purpose of obtaining any rates rebate under this Act, for himself or for any other person, makes any statement or declaration knowing it to be false in any particular, or wilfully misleads or attempts to mislead any person concerned in the administration of this Act or any other person whatsoever; or
+  - **(a)** for the purpose of obtaining any rates rebate under this Act, for himself or for any other person, makes any statement or verification knowing it to be false in any particular, or wilfully misleads or attempts to mislead any person concerned in the administration of this Act or any other person whatsoever; or
 
   - **(b)** refuses or fails to comply with any requirement under section 11, or refuses or fails to answer any question put to him pursuant to that section, or knowingly gives any false or misleading answer to any such question.
 
@@ -13,6 +13,7 @@
 ## History
 
 - Section 14(1): amended, on 1 April 1977, by section 4(1)﻿(a) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 14(1)﻿(a): amended, on 7 August 2020, by section 10 of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
 - Section 14(1)﻿(a): amended, on 1 April 1977, by section 4(1)﻿(b) of the Rates Rebate Amendment Act 1976 (1976 No 32).
 - Section 14(2): replaced, on 1 April 1977, by section 4(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
 - Section 14(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

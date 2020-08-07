@@ -18,5 +18,5 @@
 - [Section 11: Information to be supplied and books and documents to be produced](sections/0011-information-to-be-supplied-and-books-and-documents-to-be-produced.md)
 - [Section 11A: Advice of Secretary for Local Government as to applications for rebates or refunds](sections/0011a-advice-of-secretary-for-local-government-as-to-applications-for-rebate.md)
 - [Section 12: Secrecy](sections/0012-secrecy.md)
-- [Section 13: Declarations](sections/0013-declarations.md)
+- [Section 13: Form of verification](sections/0013-form-of-verification.md)
 - [Section 14: Offences](sections/0014-offences.md)

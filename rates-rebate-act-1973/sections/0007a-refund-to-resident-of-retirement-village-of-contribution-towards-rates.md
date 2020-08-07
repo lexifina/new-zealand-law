@@ -16,9 +16,9 @@
 
 - **(4)** An application for a refund must—
 
-  - **(a)** be made on a form provided for the purpose by the Secretary for Local Government; and
+  - **(a)** be made on a form approved for the purpose by the Secretary for Local Government; and
 
-  - **(b)** be verified by the declaration of the resident; and
+  - **(b)** be verified in writing by the resident; and
 
   - **(c)** be accompanied by a certificate in writing signed by the operator of the retirement village specifying—
 
@@ -54,3 +54,5 @@
 
 - Section 7A: inserted (with effect from 1 July 2018), on 3 February 2018, by section 5 of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 7A(1)﻿(a): replaced, on 21 March 2019, by section 35 of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 7A(4)﻿(a): amended, on 7 August 2020, by section 7(1) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
+- Section 7A(4)﻿(b): amended, on 7 August 2020, by section 7(2) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).

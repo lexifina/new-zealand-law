@@ -4,7 +4,7 @@
 
 - **(2)** The ratepayer in respect of any residential property may in any rating year apply to that territorial authority for a rebate in accordance with section 3 of the rates due and payable in respect of that property for that rating year.
 
-- **(3)** Every such application shall be made on a form provided for the purpose by the Secretary for Local Government, shall be verified by the declaration of the applicant, and shall be left at the public office of the territorial authority or sent by post addressed to that office.
+- **(3)** Every such application shall be made on a form approved for the purpose by the Secretary for Local Government, shall be verified in writing by the applicant, and shall be left at the public office of the territorial authority or sent by post addressed to that office.
 
 - **(4)** Where the amount of any water charges payable to the territorial authority, or of any rates payable to a local authority other than the territorial authority, in respect of the property for the rating year in which the application is made is not known at the time when the application is made, then, for the purpose of determining the amount of the rebate to which the ratepayer is entitled, the amount of those water charges or rates, as the case may be, payable in respect of the property for the rating year shall be deemed to be the same amount as the amount that was payable for the immediately preceding rating year.
 
@@ -22,7 +22,8 @@
 
 ## History
 
-- Section 5(3): amended, on 1 April 1977, by section 3(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 5(3): amended, on 7 August 2020, by section 4(a) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
+- Section 5(3): amended, on 7 August 2020, by section 4(b) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
 - Section 5(4): replaced, on 1 April 1979, by section 4 of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 5(5): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(5) proviso: amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
