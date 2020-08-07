@@ -32,7 +32,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** the foetus has issued completely from its mother
 
-**Director-General** means the chief executive under the State Sector Act 1988 of the Ministry of Health
+**Director-General** means the chief executive under the Public Service Act 2020 of the Ministry of Health
 
 **donor analysis**, in relation to human tissue, means analysis for the purpose of providing information (including genetic information) about an actual or potential condition or trait of the individual whose tissue was collected
 
@@ -158,6 +158,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 6 *Director-General*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 6 *exportation*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6 *importation*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6 *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
