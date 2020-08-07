@@ -6,7 +6,7 @@
 
   - **(b)** a person engaged by the authority under a contract for services providing for the person to exercise that power.
 
-- **(2)** Despite subsection (1), if the authority is a department it may, in accordance with section 41 of the State Sector Act 1988, delegate any power under this Part to the chief executive of another department, or to an employee of the department.
+- **(2)** Despite subsection (1), if the authority is a department it may, in accordance with clauses 2 and 3 of Schedule 6 of the Public Service Act 2020, delegate any power under this Part to the chief executive of another department, or to an employee of the department.
 
 - **(3)** A power delegated by the authority in accordance with subsection (1) or (2) may, with the consent of the authority, be further delegated,—
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 189: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 189(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

@@ -10,7 +10,7 @@
 
     - **(ii)** engaged by the agency under a contract for services providing for the person to exercise that power.
 
-- **(2)** Despite subsection (1), if the agency is a department, it may delegate any power under this Part to the chief executive of another department or Kāinga Ora–Homes and Communities, or to an employee of the department, in accordance with section 41 of the State Sector Act 1988.
+- **(2)** Despite subsection (1), if the agency is a department, it may delegate any power under this Part to the chief executive of another department or Kāinga Ora–Homes and Communities, or to an employee of the department, in accordance with clauses 2 and 3 of Schedule 6 of the Public Service Act 2020.
 
 - **(3)** A power that has been delegated in accordance with subsection (2) may, with the consent of the agency, be delegated,—
 
@@ -33,6 +33,7 @@
 ## History
 
 - Section 137: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 137(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 137(2): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 137(3)﻿(b): replaced, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 137(3)﻿(c): repealed, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
