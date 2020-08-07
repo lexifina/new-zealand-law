@@ -2,7 +2,7 @@
 
 - **(1)** The chief executive may provide court security officers by doing one or both of the following:
 
-  - **(a)** appointing persons as court security officers from time to time under the State Sector Act 1988:
+  - **(a)** appointing persons as court security officers from time to time under the Public Service Act 2020:
 
   - **(b)** making court security contracts from time to time.
 
@@ -13,3 +13,7 @@
   - **(b)** any particular number of court security officers; or
 
   - **(c)** any court security officers at any particular court.
+
+## History
+
+- Section 4(1)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

@@ -10,7 +10,7 @@
 
   - **(d)** require the contractor to employ a sufficient number of suitable persons as contracted court security officers; and
 
-  - **(e)** require the contractor to comply with sections 56(1), 56(2), 58(1), and 58(3) of the State Sector Act 1988 (which relate to personnel and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act; and
+  - **(e)** require the contractor to comply with sections 73 and 74(2) of the Public Service Act 2020 (which relate to personnel and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act; and
 
   - **(f)** require the contractor to ensure that contracted court security officers, when exercising any of the powers and duties in sections 12 to 23 or 26 or 28, comply with—
 
@@ -39,3 +39,7 @@
   - **(l)** provide for the termination of the contract for breach of contract.
 
 - **(2)** A court security contract may make any other provision that the chief executive and the contractor agree on, as long as the provision is not inconsistent with this Act or any regulations made under this Act.
+
+## History
+
+- Section 7(1)﻿(e): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
