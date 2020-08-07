@@ -14,8 +14,11 @@ The functions of the EPA are—
 
   - **(iia)** to provide secretarial and support services to a person appointed under an Act to make a decision requiring the application of provisions of the Resource Management Act 1991 as applied or modified by the Act under which the person is appointed:
 
+  - **(iib)** to provide support services to an IHP established under Schedule 3 of the Urban Development Act 2020:
+
   - **(iii)** to contribute to and co-operate with international forums and carry out international obligations related to its functions under an environmental Act.
 
 ## History
 
 - Section 13(c)﻿(iia): inserted, on 19 April 2017, by section 123 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 13(c)﻿(iib): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).

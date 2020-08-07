@@ -4,9 +4,9 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Environmental Protection Authority appointed under section 15
 
-**collective agreement** has the meaning given to it by section 22
+**collective agreement** has the meaning given to it by section 22
 
-**employee** has the meaning given to it by section 22
+**employee** has the meaning given to it by section 22
 
 **employment agreement** has the meaning given to it by section 22
 

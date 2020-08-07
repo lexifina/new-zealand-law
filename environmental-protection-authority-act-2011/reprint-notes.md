@@ -19,10 +19,14 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Urban Development Act 2020 (2020 No 42): section 300
+
+Public Service Act 2020 (2020 No 40): section 135
+
 Resource Legislation Amendment Act 2017 (2017 No 15): sections 123, 285
 
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): section 174
 
-Environmental Protection Authority Act Commencement Order (No 2) 2011
+Environmental Protection Authority Act Commencement Order (No 2) 2011
 
 Environmental Protection Authority Act Commencement Order 2011
