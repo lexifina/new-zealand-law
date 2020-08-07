@@ -48,17 +48,17 @@ Omit from regulation 11A(1) the words the Department for and substitute the word
 
 Omit from regulation 11C(1), (3), and (5) the words Department of Social Welfare in each place where they occur and substitute in each case the words responsible department.
 
-Omit from regulation 14(5), (6)(b), (7)(b), and (9) the words Department of Social Welfare in each place where they occur and substitute in each case the words responsible department.
+Omit from regulation 14(5), (6)﻿(b), (7)﻿(b), and (9) the words Department of Social Welfare in each place where they occur and substitute in each case the words responsible department.
 
-Omit from regulation 14(5), (6)(b), and (7)(b) the words that Department in each place where they occur and substitute in each case the words that department.
+Omit from regulation 14(5), (6)﻿(b), and (7)﻿(b) the words that Department in each place where they occur and substitute in each case the words that department.
 
 ### Family Proceedings Rules 1981 (SR 1981/261)
 
 Omit from regulation 80(1) the words Department of Social Welfare and substitute the words the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964.
 
-Omit from form F.P.34 in Schedule 1 the words Department of Social Welfare and substitute the words Ministry of Social Development.
+Omit from form F.P﻿.﻿34 in Schedule 1 the words Department of Social Welfare and substitute the words Ministry of Social Development.
 
-Omit from form F.P.71 in the Schedule 1 the words Department of Social Welfare in each place where they occur and substitute in each case the words Ministry of Social Development.
+Omit from form F.P﻿.﻿71 in the Schedule 1 the words Department of Social Welfare in each place where they occur and substitute in each case the words Ministry of Social Development.
 
 ### Income Tax (Social Assistance Suspensory Loans) Order 1995 (SR 1995/79)
 

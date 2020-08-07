@@ -6,7 +6,7 @@
 
 ### District Courts Act 1947 (1947 No 16)
 
-Repeal section 11B(2)(c)(iii).
+Repeal section 11B(2)﻿(c)﻿(iii).
 
 ### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
@@ -14,7 +14,7 @@ Omit from section 3(8) the words the Minister of Justice and the Minister of the
 
 ### Juries Act 1981 (1981 No 23)
 
-Repeal section 8(h)(iii).
+Repeal section 8(h)﻿(iii).
 
 ### Ombudsmen Act 1975 (1975 No 9)
 
