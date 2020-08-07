@@ -38,7 +38,7 @@ In this Act, unless the context otherwise requires,—
 
 **Director** means the Director of Addiction Services appointed under section 86(1)
 
-**Director-General of Health** means the chief executive under the State Sector Act 1988 of the Ministry of Health, and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
+**Director-General of Health** means the chief executive under the Public Service Act 2020 of the Ministry of Health, and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
 
 **district inspector** means a person appointed under section 90 to be a district inspector
 
@@ -117,4 +117,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *chief executive*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 4 *Director-General of Health*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *medical practitioner*: replaced, on 12 April 2019, by section 50 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
