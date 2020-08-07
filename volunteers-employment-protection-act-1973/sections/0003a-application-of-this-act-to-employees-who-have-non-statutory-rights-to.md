@@ -12,7 +12,7 @@
 
   - **(a)** the conditions of eligibility for volunteers leave under Part 1 and volunteers leave under Part 2 and volunteers leave under Part 3:
 
-  - **(b)** the duration of volunteers leave under Part 1 and volunteers leave under Part 2 and volunteers leave under Part 3:
+  - **(b)** the duration of volunteers leave under Part 1 and volunteers leave under Part 2 and volunteers leave under Part 3:
 
   - **(c)** the degree of protection for the employee's position in the employment of the employer during and subsequent to any absence on volunteers leave:
 

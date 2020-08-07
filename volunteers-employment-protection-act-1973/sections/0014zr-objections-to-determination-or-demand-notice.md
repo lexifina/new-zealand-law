@@ -4,7 +4,7 @@
 
 - **(2)** An objection must be lodged with the Authority within 28 days after the determination or demand notice is served on the employer or employee who makes the objection.
 
-- **(3)** A demand notice has the consequences specified in section 14ZS—
+- **(3)** A demand notice has the consequences specified in section 14ZS—
 
   - **(a)** if no objection is lodged before the close of the period specified in subsection (2); or
 

@@ -1,6 +1,6 @@
 # Section 14D: Obligation to notify employer in relation to service in time of war or emergency
 
-- **(1)** Where an employee becomes aware that he or she is, as a consequence of a Proclamation made under section 39 or section 40 of the Defence Act 1990, called out, or is liable to be called out, for continuous service, either in New Zealand or elsewhere, that employee must, as soon as practicable, give written notice to the employee's employer that the employee has been so called out or is liable to be so called out.
+- **(1)** Where an employee becomes aware that he or she is, as a consequence of a Proclamation made under section 39 or section 40 of the Defence Act 1990, called out, or is liable to be called out, for continuous service, either in New Zealand or elsewhere, that employee must, as soon as practicable, give written notice to the employee's employer that the employee has been so called out or is liable to be so called out.
 
 - **(2)** The notice must state, in addition, whether or not the employee wishes to take leave under this Part.
 

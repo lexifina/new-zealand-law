@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 District Court Act 2016 (2016 No 49): section 261
 
 Policing Act 2008 (2008 No 72): section 130(1)
@@ -32,7 +34,5 @@ Volunteers Employment Protection Amendment Act 2004
 Holidays Act 2003 (2003 No 129): section 91(2)
 
 Defence Amendment Act (No 2) 1988 (1988 No 88): section 10(2)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Labour Department Amendment Act 1979 (1979 No 95): section 2(3)

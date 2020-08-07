@@ -1,6 +1,6 @@
 # Section 14ZG: Procedures for settlement of volunteers leave complaints
 
-- **(1)** The procedures for the settlement of a volunteers leave complaint must be in accordance with this section and sections 14ZH to 14ZL.
+- **(1)** The procedures for the settlement of a volunteers leave complaint must be in accordance with this section and sections 14ZH to 14ZL.
 
 - **(2)** As soon as practicable after a volunteers leave complaint arises, the employee must submit the complaint to the employee's immediate supervisor, affording the immediate supervisor an opportunity to remedy the cause of the complaint, the intent being that it is desirable, if the circumstances permit it, to settle the complaint rapidly and as near as possible to the point of origin.
 

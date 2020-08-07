@@ -6,7 +6,7 @@ The consequences of a demand notice are that it—
 
 - **(b)** is prima facie evidence that the employee has the entitlement specified in the notice; and
 
-- **(c)** may be enforced by the making by the Employment Relations Authority of a compliance order under section 137 of the Employment Relations Act 2000.
+- **(c)** may be enforced by the making by the Employment Relations Authority of a compliance order under section 137 of the Employment Relations Act 2000.
 
 ## History
 

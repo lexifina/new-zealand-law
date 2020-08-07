@@ -18,9 +18,9 @@
 
     - **(ii)** that the employer will, for the period of 26 weeks beginning with the day on which the leave under this Part ends, give the employee preference over other applicants for any position which is vacant and which is substantially similar to the position held by the employee at the beginning of the leave under this Part; and
 
-  - **(e)** informing the employee of the substance of sections 14G, 14H, 14I, 14J, 14T, and 14U.
+  - **(e)** informing the employee of the substance of sections 14G, 14H, 14I, 14J, 14T, and 14U.
 
-- **(2)** Where an employee receives a notice given under subsection (1) and the employee disputes any statement given in that notice, that employee may invoke any procedure set out in Part 6.
+- **(2)** Where an employee receives a notice given under subsection (1) and the employee disputes any statement given in that notice, that employee may invoke any procedure set out in Part 6.
 
 ## History
 

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsection (2), the employer of an employee who takes leave under Part 2 or Part 3 is not obliged to pay that employee any remuneration for—
 
-  - **(a)** any period of the employee's leave under Part 2 or Part 3; or
+  - **(a)** any period of the employee's leave under Part 2 or Part 3; or
 
   - **(b)** any period during which the employee is entitled under this Act, following any period of leave under Part 2 or Part 3, to preference in obtaining employment with the employer.
 
