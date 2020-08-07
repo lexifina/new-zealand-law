@@ -52,7 +52,7 @@
 
 - **(7)** Without limiting subsection (6)﻿(b), it is declared that where an approved organisation informs the Minister in writing that an inspector who was appointed on the recommendation of that approved organisation is no longer acting for that approved organisation or for an incorporated society that is a branch or member of that approved organisation in that capacity or in the particular district or part or parts of New Zealand for which the inspector was appointed, the Minister may, by written notice to that inspector, invite that inspector to both resign his or her office in accordance with subsection (6)﻿(c) and surrender his or her instrument of appointment in accordance with subsection (6)﻿(d) by a date specified in the notice, and, if that inspector fails to do so by that date, the Minister may revoke that inspector's appointment.
 
-- **(8)** No person appointed by the Minister under subsection (2) to be an inspector is by virtue of that appointment employed in the Public Service for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
+- **(8)** No person appointed by the Minister under subsection (2) to be an inspector is by virtue of that appointment employed in the public service for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956.
 
 - **(9)** The Director-General may from time to time establish performance standards and technical standards for inspectors appointed under subsection (1).
 
@@ -66,3 +66,4 @@
 - Section 124(6)﻿(aa): inserted, on 10 May 2015, by section 46(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 124(6A): inserted, on 10 May 2015, by section 46(4) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 124(7): amended, on 27 September 2001, by section 4 of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 124(8): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
