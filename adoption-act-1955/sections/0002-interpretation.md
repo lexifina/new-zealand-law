@@ -38,13 +38,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** In relation to any application or proposed application by a Maori, whether jointly or singly, for an adoption order in respect of a Maori child, means—
 
-  - **(i)** any Maori person employed as a social worker under Part 5 of the State Sector Act 1988 in the department; or
+  - **(i)** any Maori person employed as a social worker in the department; or
 
   - **(ii)** any member of the Maori community nominated, after consultation with the Maori community, by the chief executive to carry out the duties of a social worker under this Act in respect of the adoption:
 
 - **(b)** in relation to any other application or proposed application for an adoption order, means—
 
-  - **(i)** any person employed as a social worker under Part 5 of the State Sector Act 1988 in the department; or
+  - **(i)** any person employed as a social worker in the department; or
 
   - **(ii)** if the court so directs, any member of the Maori community nominated, after consultation with the Maori community, by the chief executive to carry out the duties of a social worker under this Act in respect of the adoption.
 
@@ -66,8 +66,10 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Registrar*: amended (with effect on 27 October 1955), on 24 September 1965, by section 2(2) of the Adoption Amendment Act 1965 (1965 No 32).
 - Section 2 *relative*: replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
 - Section 2 *social worker*: replaced, on 23 March 1995, by section 2(2) of the Adoption Amendment Act 1995 (1995 No 4).
+- Section 2 *social worker* paragraph (a)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2 *social worker* paragraph (a)﻿(i): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *social worker* paragraph (a)﻿(ii): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *social worker* paragraph (b)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2 *social worker* paragraph (b)﻿(i): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *social worker* paragraph (b)﻿(ii): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *Superintendent of Child Welfare*: repealed, on 1 April 1972, by section 23(2) of the Department of Social Welfare Act 1971 (1971 No 60).
