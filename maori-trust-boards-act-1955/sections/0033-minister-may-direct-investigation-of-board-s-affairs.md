@@ -21,7 +21,7 @@
 
   - **(c)** require the Board to exercise any power or do any act which it may lawfully exercise or do.
 
-- **(8)** If within 1 month after the receipt by the Board of a requisition in writing by the Minister under paragraph (b) or paragraph (c) of subsection (7), the Board fails or neglects to comply with the requisition, or, having commenced any action required, at any time thereafter fails or neglects to complete the action to the satisfaction of the Minister, the Minister may, by writing under his hand, authorise some officer of the Public Service to take action in the name of the Board to fulfil the requisition.
+- **(8)** If within 1 month after the receipt by the Board of a requisition in writing by the Minister under paragraph (b) or paragraph (c) of subsection (7), the Board fails or neglects to comply with the requisition, or, having commenced any action required, at any time thereafter fails or neglects to complete the action to the satisfaction of the Minister, the Minister may, by writing under his hand, authorise some officer of the public service to take action in the name of the Board to fulfil the requisition.
 
 - **(9)** Every act done pursuant to an authority given by the Minister under subsection (8) shall have the same force and effect as if it had been done by the Board concerned, and every instrument of alienation executed pursuant to any such authority shall have the same force and effect and may be registered in the same manner as if it had been lawfully executed by the Board.
 
@@ -31,3 +31,4 @@
 
 - Section 33(2): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
 - Section 33(5): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 33(8): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
