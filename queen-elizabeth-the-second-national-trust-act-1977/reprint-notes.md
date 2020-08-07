@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
@@ -46,8 +48,6 @@ Queen Elizabeth the Second National Trust Amendment Act 1991
 Land Tax Amendment Act 1989 (1989 No 50): section 10
 
 Trustee Amendment Act 1988 (1988 No 119): section 14(1)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Conservation Act 1987 (1987 No 65): section 65(1)
 
