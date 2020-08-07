@@ -1,4 +1,4 @@
-# State Sector Amendment Act (No 2) 2013
+# State Sector Amendment Act (No 2) 2013
 
 - Act 2013 No 133
 
