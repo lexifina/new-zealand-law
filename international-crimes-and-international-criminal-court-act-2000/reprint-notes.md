@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+International Crimes and International Criminal Court Amendment Act 2020
+
 Courts Matters Act 2018 (2018 No 50): section 101
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
