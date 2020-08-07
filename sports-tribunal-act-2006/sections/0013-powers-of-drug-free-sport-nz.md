@@ -1,6 +1,6 @@
 # Section 13: Powers of Drug Free Sport NZ
 
-- **(1)** Without limiting Drug Free Sport NZ’s powers under sections 16 and 17 of the Crown Entities Act 2004, it may—
+- **(1)** Without limiting Drug Free Sport NZ’s powers under sections 16 and 17 of the Crown Entities Act 2004, it may—
 
   - **(a)** take all steps necessary to comply with and implement the rules; and
 

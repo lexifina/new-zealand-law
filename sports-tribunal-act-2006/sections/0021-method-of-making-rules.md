@@ -2,7 +2,7 @@
 
 - **(1)** Rules may be made under section 16 by the chief executive of Drug Free Sport NZ publishing a notice in the *Gazette* that states the following:
 
-  - **(a)** that Drug Free Sport NZ has made rules under section 16; and
+  - **(a)** that Drug Free Sport NZ has made rules under section 16; and
 
   - **(b)** if there is material incorporated by reference in the rules, a description of that material; and
 

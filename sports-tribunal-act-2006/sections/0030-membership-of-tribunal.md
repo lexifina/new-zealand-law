@@ -6,4 +6,8 @@
 
 - **(3)** In recommending a person for appointment as a member of the Tribunal, the Minister must have regard to the person’s personal attributes, qualifications, and skills.
 
-- **(4)** A member is not employed in the State services for the purposes of the State Sector Act 1988 or the Government service for the purposes of the Government Superannuation Fund Act 1956 only because the person is a member of the Tribunal.
+- **(4)** A member is not employed in the State services for the purposes of the Public Service Act 2020 or the Government service for the purposes of the Government Superannuation Fund Act 1956 only because the person is a member of the Tribunal.
+
+## History
+
+- Section 30(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
