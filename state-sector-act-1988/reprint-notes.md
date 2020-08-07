@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 132(1)
+
 Education and Training Act 2020 (2020 No 38): sections 668, 669(3)﻿(g)
 
 State Sector (Social Wellbeing Agency) Order 2020
