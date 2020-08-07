@@ -18,7 +18,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 
 - **(g)** employees of the Police, and traffic officers:
 
-- **(h)** an employee of the Public Service who is employed—
+- **(h)** an employee of the public service who is employed—
 
   - **(i)** in the Ministry of Justice; or
 
@@ -53,6 +53,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 8(f): replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 8(g): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 8(h): replaced, on 30 July 2000, by section 6(2) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 8(h): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 8(h)﻿(iii): repealed, on 1 October 2003, by section 12(2) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 8(h)﻿(iv): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8(haa): repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
