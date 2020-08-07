@@ -10,8 +10,12 @@
 
   - **(a)** a Minister of the Crown:
 
-  - **(b)** a department specified in Schedule 1 of the State Sector Act 1988:
+  - **(b)** a public service agency as defined in section 5 of the Public Service Act 2020:
 
   - **(c)** a Crown entity described in section 7 of the Crown Entities Act 2004 and any other entity declared to be a Crown entity for the purposes of that section:
 
   - **(d)** the Armed Forces as defined in section 2(1) of the Defence Act 1990.
+
+## History
+
+- Section 97(2)﻿(b): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
