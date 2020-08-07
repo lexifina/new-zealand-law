@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
@@ -78,8 +80,6 @@ Telecommunications Amendment Act 1988 (1988 No 164): section 25(2)
 Rating Powers Act 1988 (1988 No 97): section 209(1)
 
 New Zealand Railways Corporation Amendment Act 1988 (1988 No 76)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 New Zealand Railways Corporation Amendment Act 1987 (1987 No 80)
 
