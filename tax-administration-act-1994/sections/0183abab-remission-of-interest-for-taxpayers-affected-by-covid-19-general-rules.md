@@ -1,4 +1,4 @@
-# Section 183ABAB: Remission for taxpayers affected by COVID-19
+# Section 183ABAB: Remission of interest for taxpayers affected by COVID-19: general rules
 
 - **(1)** This section applies for a taxpayer if—
 
@@ -49,5 +49,6 @@
 ## History
 
 - Section 183ABAB: inserted, on 25 March 2020, by section 33 of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section 183ABAB heading: replaced, on 7 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 183ABAB(1)﻿(c): amended (with effect on 15 April 2020), on 30 April 2020, by section 22(1)﻿(a) (and see section 22(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 183ABAB(1)﻿(d): inserted (with effect on 15 April 2020), on 30 April 2020, by section 22(1)﻿(b) (and see section 22(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).

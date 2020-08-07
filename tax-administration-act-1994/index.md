@@ -1204,7 +1204,7 @@
 - [Section 157A: Application of Parts 7 and 9 to defaulters](sections/0157a-application-of-parts-7-and-9-to-defaulters.md)
 - [Section 158: Procedure in High Court where defendant absent from New Zealand](sections/0158-procedure-in-high-court-where-defendant-absent-from-new-zealand.md)
 - [Section 159: Procedure in District Court where defendant absent from New Zealand](sections/0159-procedure-in-district-court-where-defendant-absent-from-new-zealand.md)
-- [Section 160: Commissioner may appear in legal proceedings by officer of Public Service](sections/0160-commissioner-may-appear-in-legal-proceedings-by-officer-of-public-serv.md)
+- [Section 160: Commissioner may appear in legal proceedings by officer of public service](sections/0160-commissioner-may-appear-in-legal-proceedings-by-officer-of-public-serv.md)
 - [Section 161: Costs against Commissioner](sections/0161-costs-against-commissioner.md)
 - [Section 162: Proceedings not affected by vacancy or change in office of Commissioner](sections/0162-proceedings-not-affected-by-vacancy-or-change-in-office-of-commissione.md)
 - [Section 163: No limitation of action to recover tax](sections/0163-no-limitation-of-action-to-recover-tax.md)
@@ -1298,7 +1298,8 @@
 - [Section 183AA: Remission for GST transitional taxable periods](sections/0183aa-remission-for-gst-transitional-taxable-periods.md)
 - [Section 183A: Remission for reasonable cause](sections/0183a-remission-for-reasonable-cause.md)
 - [Section 183ABA: Remission in circumstances of emergency event](sections/0183aba-remission-in-circumstances-of-emergency-event.md)
-- [Section 183ABAB: Remission for taxpayers affected by COVID-19](sections/0183abab-remission-for-taxpayers-affected-by-covid-19.md)
+- [Section 183ABAB: Remission of interest for taxpayers affected by COVID-19: general rules](sections/0183abab-remission-of-interest-for-taxpayers-affected-by-covid-19-general-rules.md)
+- [Section 183ABAC: Remission of interest on terminal tax for 2020–21 tax year for provisional taxpayers affected by COVID-19](sections/0183abac-remission-of-interest-on-terminal-tax-for-202021-tax-year-for-provisio.md)
 - [Section 183AB: Cancellation of late payment penalties imposed before 1 April 2002](sections/0183ab-cancellation-of-late-payment-penalties-imposed-before-1-april-2002.md)
 - [Section 183B: Cancellation of late payment penalties under instalment arrangement](sections/0183b-cancellation-of-late-payment-penalties-under-instalment-arrangement.md) *(repealed)*
 - [Section 183C: Cancellation of interest](sections/0183c-cancellation-of-interest.md)

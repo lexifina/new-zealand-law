@@ -2,7 +2,7 @@
 
 ### Order for directions
 
-- **(1)** The Governor-General may, by Order in Council and with due regard to this subpart and the provisions of the State Sector Act 1988 and the Public Finance Act 1989, issue directions to the Commissioner in relation to the administration of the Inland Revenue Acts.
+- **(1)** The Governor-General may, by Order in Council and with due regard to this subpart and the provisions of the Public Service Act 2020 and the Public Finance Act 1989, issue directions to the Commissioner in relation to the administration of the Inland Revenue Acts.
 
 ### Limitations
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 6B: replaced, on 26 June 2019, by section 85 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 6B(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

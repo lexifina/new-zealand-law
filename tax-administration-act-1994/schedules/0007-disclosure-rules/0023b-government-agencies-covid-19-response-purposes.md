@@ -40,7 +40,7 @@
 
 - **(6)** In this clause, **government agency** means—
 
-  - **(a)** a department named in schedule 1 of the State Sector Act 1988:
+  - **(a)** a department named in Part 1 of Schedule 2 of the Public Service Act 2020:
 
   - **(b)** the New Zealand Police:
 
@@ -53,4 +53,5 @@
 ## History
 
 - Schedule 7 clause 23B: inserted (with effect on 17 March 2020), on 25 March 2020, by section 34 of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Schedule 7 clause 23B(6)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Schedule 7 clause 23B(6)﻿(e): inserted (with effect on 1 July 2020), on 6 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
