@@ -246,7 +246,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the Accident Compensation Corporation (continued by section 259 of the Accident Compensation Act 2001) or an accredited employer (as defined in section 6(1) of that Act) in respect of weekly compensation payable to the debtor under that Act:
 
-- **(c)** a department (of the Public Service) specified in Schedule 1 of the State Sector Act 1988 in respect of salary or wages payable to the debtor as an employee of the department
+- **(c)** a department (as defined in section 5 of the Public Service Act 2020) or an interdepartmental venture (as defined in section 5 of that Act) in respect of salary or wages payable to a debtor as an employee of the department or interdepartmental venture
 
 **de facto partner** and **de facto relationship** have the same meanings as in sections 29 and 29A of the Interpretation Act 1999
 
@@ -570,7 +570,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** the chief executive of the responsible department; or
 
-  - **(ii)** a Public Service employee, or other person, acting under a delegation (direct or indirect) from that chief executive; and
+  - **(ii)** a public service employee, or other person, acting under a delegation (direct or indirect) from that chief executive; and
 
 - **(c)** in clause 2 of Schedule 6 (power to obtain information by notice), includes (*see* clause 2(2) of Schedule 6) an MSD employee who is identified in a notice given under that clause
 
@@ -800,7 +800,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the department of State (for example, a service of the department of State) that, with the Prime Minister’s authority, is for the time being responsible for the administration of those provisions; or
 
-- **(b)** a departmental agency that, under the State Sector Act 1988, is part of that department of State, and has duties, functions, or powers relating to that administration
+- **(b)** a departmental agency that, under the Public Service Act 2020, is part of that department of State, and has duties, functions, or powers relating to that administration
 
 **rest home** means premises used to provide rest home care—
 
@@ -1072,6 +1072,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *COVID-19 Income Relief Payment Programme*: inserted, on 8 June 2020, by section 4 of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
 
+> Schedule 2 *debtor’s payer* paragraph (c): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+
 > Schedule 2 *earner levies*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 > Schedule 2 *financially independent* paragraph (b)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
@@ -1098,7 +1100,11 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *Income Test 4*: amended, on 1 April 2020, by clause 3(7) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 
+> Schedule 2 *MSD* paragraph (b)﻿(ii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+
 > Schedule 2 *NCEA level 2*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 2 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 > Schedule 2 *standard tax*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 

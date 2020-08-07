@@ -44,8 +44,12 @@
 
 - **(6)** The Minister must not recommend the making of an Order in Council referred to in subsection (5) unless satisfied adequate consultation about the privacy and security of the information to be contained in the microchip has taken place (to ensure privacy and personal information are fully protected) with—
 
-  - **(a)** the State Services Commission; and
+  - **(a)** the Public Service Commission; and
 
   - **(b)** the Privacy Commissioner; and
 
   - **(c)** any other State agency, department, or organisation the Minister thinks relevant.
+
+## History
+
+- Section 437(6)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

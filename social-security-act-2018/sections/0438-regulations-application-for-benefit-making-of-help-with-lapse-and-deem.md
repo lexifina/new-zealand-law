@@ -18,7 +18,7 @@
 
   - **(e)** provide for a duly completed and timely application to be taken for commencement of benefit purposes and stand-down period purposes to have been received on the date of first contact by or on behalf of the applicant:
 
-  - **(f)** provide for all reasonable help in te reo Māori to be given by an employee of the State Services (as defined in section 2 of the State Sector Act 1988), without fee or other consideration, in connection with an application for a benefit, if—
+  - **(f)** provide for all reasonable help in te reo Māori to be given by an employee of the State services (as defined in section 5 of the Public Service Act 2020), without fee or other consideration, in connection with an application for a benefit, if—
 
     - **(i)** the applicant is a Maori (within the meaning of section 4 of the Maori Land Act 1993), and asks for help of that kind; and
 
@@ -39,3 +39,7 @@
   - **(m)** provide for MSD, in any special case, and despite other regulations, to authorise payment of travelling expenses in respect of any applicant or beneficiary, or applicants or beneficiaries of any description, at rates and subject to conditions determined by MSD:
 
   - **(n)** provide for receipt and deadline requirements for claims for refunds, and allow MSD to extend the deadline in any special circumstances.
+
+## History
+
+- Section 438(2)﻿(f): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
