@@ -33,7 +33,7 @@ Be it therefore enacted as follows:
 
 - **(5)** The District Land Registrar for the Auckland Land Registration District and the appropriate Mining Registrar in the Hauraki Mining District shall, on the issue of any Proclamation pursuant to this section, make such entries in any relevant register or other record book and do all such other things as may be necessary to give effect to any such Proclamation.
 
-- **(6)** Notwithstanding anything to the contrary in any Act or rule of law, the Land Settlement Board may delegate all necessary powers and functions for the purpose of administering the said section to a person to be known as the Coromandel Land Claims Authority (in this section referred to as the **Authority**) whether that person is an officer of the Public Service or otherwise.
+- **(6)** Notwithstanding anything to the contrary in any Act or rule of law, the Land Settlement Board may delegate all necessary powers and functions for the purpose of administering the said section to a person to be known as the Coromandel Land Claims Authority (in this section referred to as the **Authority**) whether that person is an officer of the public service or otherwise.
   Any delegation pursuant to this section may, in the sole discretion of the Land Settlement Board, extend to all such acts, things, and matters as are necessary to confer on the Authority the powers required to carry out the provisions of this section and of the Land Act 1948 as if the delegation had been made pursuant to and in accordance with section 15 of the Land Act 1948.
 
 - **(7)**
@@ -50,6 +50,7 @@ Be it therefore enacted as follows:
 - Section 24(4): replaced, on 2 October 1958, by section 12(2) of the Reserves and Other Lands Disposal Act 1958 (1958 No 108).
 - Section 24(5): inserted, on 2 October 1958, by section 12(3) of the Reserves and Other Lands Disposal Act 1958 (1958 No 108).
 - Section 24(6): inserted, on 2 October 1958, by section 12(3) of the Reserves and Other Lands Disposal Act 1958 (1958 No 108).
+- Section 24(6): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 24(7): repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 24(8): inserted, on 2 October 1958, by section 12(3) of the Reserves and Other Lands Disposal Act 1958 (1958 No 108).
 - Section 24(9): inserted, on 2 October 1958, by section 12(3) of the Reserves and Other Lands Disposal Act 1958 (1958 No 108).
