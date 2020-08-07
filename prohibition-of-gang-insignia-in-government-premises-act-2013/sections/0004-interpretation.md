@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown entity** has the same meaning as in section 7 of the Crown Entities Act 2004
 
-**department** means any department specified in Schedule 1 of the State Sector Act 1988
+**department** means any public service agency as defined in section 5 of the Public Service Act 2020
 
 **district health board** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
 
@@ -134,6 +134,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *Government premises* paragraph (d): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 4 *integrated school*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *school* paragraph (d): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
