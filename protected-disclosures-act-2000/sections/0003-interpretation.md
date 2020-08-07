@@ -22,7 +22,7 @@
 
     - **(viii)** the Solicitor-General:
 
-    - **(ix)** the State Services Commissioner:
+    - **(ix)** the Public Service Commissioner:
 
     - **(x)** the Health and Disability Commissioner; and
 
@@ -117,6 +117,7 @@
 ## History
 
 - Section 3(1) *appropriate authority* paragraph (a)﻿(vii): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) *appropriate authority* paragraph (a)﻿(ix): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 3(1) *classified information*: inserted, on 28 September 2017, by section 319 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) *employee* paragraph (b): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) *employee* paragraph (e): amended, on 6 May 2009, by section 4(1) of the Protected Disclosures Amendment Act 2009 (2009 No 11).
