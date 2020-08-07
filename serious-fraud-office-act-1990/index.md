@@ -59,8 +59,10 @@
 
 ### Part 4: Miscellaneous provisions
 
+> Heading: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
-*Provisions relating to State Sector Act 1988 and other matters*
+
+*Provisions relating to Public Service Act 2020 and other matters*
 
 - [Section 29: Responsible Minister](sections/0029-responsible-minister.md)
 - [Section 30: Independence in matters relating to investigations](sections/0030-independence-in-matters-relating-to-investigations.md)
