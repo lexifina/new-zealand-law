@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of MBIE
 
-**collective agreement** has the same meaning as in section 2 of the State Sector Act 1988
+**collective agreement** has the same meaning as in section 5 of the Public Service Act 2020
 
 **employment agreement** has the same meaning as in section 5 of the Employment Relations Act 2000
 
@@ -30,6 +30,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 3 *collective agreement*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 3 *EPA*: inserted, on 4 April 2016, by section 4(4) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 *PCBU*: inserted, on 4 April 2016, by section 4(4) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 *relevant health and safety legislation*: replaced, on 4 April 2016, by section 4(1) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).

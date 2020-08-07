@@ -4,7 +4,7 @@
 
   - **(a)** a collective agreement to which WorkSafe New Zealand has become a party under section 13; and
 
-  - **(b)** a contract transferred to WorkSafe New Zealand under section 15.
+  - **(b)** a contract transferred to WorkSafe New Zealand under section 15.
 
 - **(2)** On and after the commencement of this Act,—
 
