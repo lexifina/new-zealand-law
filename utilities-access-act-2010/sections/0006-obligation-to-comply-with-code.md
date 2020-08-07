@@ -4,7 +4,7 @@
 
   - **(a)** co-ordinate work done in transport corridors by complying with the processes and rules set out in the Code; and
 
-  - **(b)** before applying to the court for an order under section 7, use any appropriate dispute resolution procedures set out in the Code.
+  - **(b)** before applying to the court for an order under section 7, use any appropriate dispute resolution procedures set out in the Code.
 
 - **(2)** In setting reasonable conditions relating to access to the transport corridor, corridor managers must comply with the Code (but only to the extent that the Code is not inconsistent with any applicable criteria for reasonable conditions that are published under an enactment).
 
