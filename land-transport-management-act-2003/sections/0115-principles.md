@@ -26,6 +26,9 @@
 
   - **(c)** the Minister when the Minister considers making a recommendation under section 150.
 
+- **(3)** In this section, **territorial authority** includes Kāinga Ora–Homes and Communities if there are any specified development projects in the region.
+
 ## History
 
 - Section 115: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 115(3): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).

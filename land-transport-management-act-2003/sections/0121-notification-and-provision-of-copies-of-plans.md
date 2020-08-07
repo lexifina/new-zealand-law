@@ -20,6 +20,8 @@
 
       - **(E)** territorial authorities in the region:
 
+      - **(EA)** if there are any specified development projects in the region, Kāinga Ora–Homes and Communities:
+
       - **(F)** the relevant regional transport committee:
 
       - **(G)** in the case of a plan or a variation adopted by Auckland Transport, the Auckland Council; and
@@ -35,3 +37,4 @@
 ## History
 
 - Section 121: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 121(1)﻿(c)﻿(i)﻿(EA): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).

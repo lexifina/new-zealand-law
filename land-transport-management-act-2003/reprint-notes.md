@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
+
+Urban Development Act 2020 (2020 No 42): section 300
+
 Land Transport (Rail) Legislation Act 2020 (2020 No 33):
 Part 1
 

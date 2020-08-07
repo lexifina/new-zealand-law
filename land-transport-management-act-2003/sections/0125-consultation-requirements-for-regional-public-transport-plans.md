@@ -14,7 +14,9 @@
 
   - **(f)** the territorial authorities in the region; and
 
-  - **(g)** the relevant railway line access provider.
+  - **(g)** the relevant railway line access provider; and
+
+  - **(h)** if there are any specified development projects in the region, Kāinga Ora–Homes and Communities.
 
 - **(2)** Before adopting a regional public transport plan, a regional council or Auckland Transport (as the case may be)—
 
@@ -29,3 +31,4 @@
 ## History
 
 - Section 125: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 125(1)﻿(h): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).

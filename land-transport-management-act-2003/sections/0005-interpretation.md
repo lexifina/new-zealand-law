@@ -120,6 +120,8 @@
 
   **impact** means the contribution made to an objective or outcome, including by a specified activity class or activity classes
 
+  **Kāinga Ora–Homes and Communities** means the Crown entity established under section 8 of the Kāinga Ora–Homes and Communities Act 2019
+
   **KiwiRail** means KiwiRail Holdings Limited or any subsidiary of, or successor to, that company
 
   **land transport**—
@@ -210,7 +212,9 @@
 
   - **(e)** a local authority:
 
-  - **(f)** a council-controlled organisation
+  - **(f)** a council-controlled organisation:
+
+  - **(g)** a responsible SPV (as defined in section 7 of the Infrastructure Funding and Financing Act 2020)
 
   **public road controlling authority**, in relation to a concession road or a toll road, means the following persons, regardless of whether any other person is also a controlling authority for the road:
 
@@ -322,6 +326,8 @@
 
   **small passenger service vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
+  **specified development project** has the same meaning as in section 9 of the Urban Development Act 2020
+
   **State highway** means a road, whether or not constructed or vested in the Crown, that is declared to be a State highway under section 11 of the National Roads Act 1953, section 60 of the Government Roading Powers Act 1989 (formerly known as the Transit New Zealand Act 1989), or under section 103; and includes—
 
   - **(a)** all land along or contiguous with its route that is the road; and
@@ -419,6 +425,7 @@
 - Section 5(1) *GPS on land transport*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *impact*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *interested*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *Kāinga Ora–Homes and Communities*: inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 5(1) *KiwiRail*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) *land transport*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *land transport programme*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -444,6 +451,7 @@
 - Section 5(1) *public organisation* paragraph (c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *public organisation* paragraph (ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *public organisation* paragraph (cb): inserted, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 5(1) *public organisation* paragraph (g): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) *public road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *public transport service*: replaced, on 13 June 2013, by section 6(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *rail activity*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
@@ -471,6 +479,7 @@
 - Section 5(1) *shuttle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *shuttle service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *small passenger service vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *specified development project*: inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 5(1) *State highway*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *State highway* paragraph (c): amended, on 13 June 2013, by section 6(12) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *State highway* paragraph (c): amended, on 13 June 2013, by section 6(13) of the Land Transport Management Amendment Act 2013 (2013 No 35).
