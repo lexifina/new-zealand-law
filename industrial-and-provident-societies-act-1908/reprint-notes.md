@@ -12,6 +12,8 @@ This reprint is not an official version of the legislation under section 18 of t
 
 ### 3: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 Land Transfer Act 2017 (2017 No 30): section 250
