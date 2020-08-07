@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a Crown entity under section 7 of the Crown Entities Act 2004:
 
-- **(b)** a department under section 27A(1) and (2) of the State Sector Act 1988:
+- **(b)** a department under section 5 of the Public Service Act 2020:
 
 - **(c)** the New Zealand Defence Force:
 
@@ -76,4 +76,5 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 *entity* paragraph (e): amended, on 21 April 2020, by section 86 of the Partnership Law Act 2019 (2019 No 53).
 - Section 5 *entity* paragraph (g): amended, on 1 April 2019, by section 59(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 5 *government agency* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5 *government agency* paragraph (e): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
