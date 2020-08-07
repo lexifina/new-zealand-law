@@ -6,7 +6,7 @@
 
 - **(2A)** Despite subsection (2), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a warrant issued to a named constable or to every constable.
 
-- **(3)** In this section a **designated person** means a person (being an auditor or a person employed in the Public Service) who is for the time being—
+- **(3)** In this section a **designated person** means a person (being an auditor or a person employed in the public service) who is for the time being—
 
   - **(a)** designated by a Minister as a person who may exercise powers of search under this Act; or
 
@@ -22,3 +22,4 @@
 - Section 19(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 19(2): replaced, on 1 October 2012, by section 211(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 19(2A): inserted, on 1 October 2012, by section 211(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 19(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
