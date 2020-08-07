@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **certificate of competency** (*tohu whakatau i te mōhio ki te reo Māori*) and **certificate** (*tohu*) mean a certificate of competency in the Māori language issued under this Act by Te Taura Whiri
 
-**department of State** (*tari Kāwanatanga*) means a department named in Schedule 1 of the State Sector Act 1988
+**department of State** (*tari Kāwanatanga*) means a department named in Part 1 of Schedule 2 of the Public Service Act 2020
 
 **iwi and Māori** (*ngā iwi me ngāi Māori*) means either or both of the following:
 
@@ -55,3 +55,7 @@ In this Act, unless the context otherwise requires,—
 **Te Reo Whakapuaki Irirangi** means the autonomous Crown entity, also known as Te Māngai Pāho, continued by section 38
 
 **Te Taura Whiri i te Reo Māori** and **Te Taura Whiri** mean the autonomous Crown entity continued by section 37.
+
+## History
+
+- Section 13 *department of State*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

@@ -50,8 +50,12 @@ ko **Te Reo Whakapuaki Irirangi** te hinonga Karauna whai mana motuhake, e mōhi
 
 ko te **rōpū kōwhiri** (*selection group)* tētahi rōpū ka whakawhāitihia e ai ki te rārangi 1 o te Āpitihanga 5 hei kopou tangata hei mema mō Te Mātāwai
 
-ko te **tari Kāwanatanga** (*department of State*) tētahi tari Kāwanatanga ka whakahuatia i roto i te Āpitihanga 1 o te State Sector Act 1988
+ko te **tari Kāwanatanga** (*department of State*) tētahi tari Kāwanatanga ka whakahuatia i roto i te Te Wāhanga 1 o Āpitihanga 2 o te Public Service Act 2020
 
 ko **Te Taura Whiri i te Reo Māori** me **Te Taura Whiri** te hinonga Karauna whai mana motuhake, ka tū tonu i te wehenga 37
 
 ko te **tohu whakatau i te mōhio** (*certificate of competency*) me te **tohu** (*certificate*) tētahi tohu whakatau i te mōhio ki te reo Māori ka tukuna i raro i tēnei Ture e Te Taura Whiri.
+
+## History
+
+- Wehenga 13 *tari Kāwanatanga*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

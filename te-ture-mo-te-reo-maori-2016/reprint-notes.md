@@ -4,7 +4,7 @@
 
 ### 1: General
 
-This is a reprint of Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of Te Ture mō Te Reo Māori 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -18,5 +18,7 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): section 135
 
 District Court Act 2016 (2016 No 49): section 261

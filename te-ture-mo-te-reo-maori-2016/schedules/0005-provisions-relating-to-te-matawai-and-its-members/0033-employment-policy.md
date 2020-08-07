@@ -8,7 +8,7 @@
 
   - **(c)** comply with that policy (including its equal employment opportunities programme) and report in its annual report on the extent of its compliance.
 
-- **(2)** Te Mātāwai must, after consulting with the State Services Commissioner, set the terms and conditions of employment for its chief executive.
+- **(2)** Te Mātāwai must, after consulting with the Public Service Commissioner, set the terms and conditions of employment for its chief executive.
 
 - **(3)** For the purposes of this clause, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
 
@@ -33,3 +33,7 @@
   - **(h)** recognition of the employment requirements of persons with disabilities.
 
 - **(4)** For the purposes of this clause, an equal **employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+
+## History
+
+- Schedule 5 clause 33(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
