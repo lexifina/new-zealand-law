@@ -32,7 +32,7 @@
 
 - **(7)** So far as the bylaws of any local authority are inconsistent with or repugnant to any rule in force in the same locality, the bylaws shall be construed subject to the rule.
 
-- **(8)** Notwithstanding section 28 of the State Sector Act 1988, the Minister shall not delegate his or her power to make rules under this Act.
+- **(8)** Notwithstanding clause 5 of Schedule 6 of the Public Service Act 2020, the Minister shall not delegate his or her power to make rules under this Act.
 
 ## History
 
@@ -43,3 +43,4 @@
 - Section 451(5): amended, on 9 June 1999, by section 36(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 451(5A): repealed, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 451(6): replaced, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 451(8): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
