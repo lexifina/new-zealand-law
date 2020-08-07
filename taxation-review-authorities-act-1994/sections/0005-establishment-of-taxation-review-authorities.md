@@ -8,4 +8,8 @@
 
 - **(4)** Every Authority shall be appointed by the Governor-General on the recommendation of the Minister of Justice.
 
-- **(5)** No person shall be deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of the person being an Authority.
+- **(5)** No person shall be deemed to be employed in the service of Her Majesty for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956 by reason only of the person being an Authority.
+
+## History
+
+- Section 5(5): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
