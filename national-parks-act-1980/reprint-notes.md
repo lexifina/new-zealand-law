@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Conservation (Infringement System) Act 2018 (2018 No 61):
 Part 4
 
@@ -88,8 +90,6 @@ Ministry of Energy (Abolition) Act 1989 (1989 No 140): section 4(a)
 Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130): section 21(2)
 
 Public Finance Act 1989 (1989 No 44): sections 83(7), 86(1)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Local Government Official Information and Meetings Act 1987 (1987 No 174): section 58(1)
 
