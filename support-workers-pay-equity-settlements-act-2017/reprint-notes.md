@@ -1,10 +1,10 @@
-# Care and Support Workers (Pay Equity) Settlement Act 2017: reprint notes
+# Support Workers (Pay Equity) Settlements Act 2017: reprint notes
 
 ### Reprints notes
 
 ### 1: General
 
-This is a reprint of the Care and Support Workers (Pay Equity) Settlement Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Support Workers (Pay Equity) Settlements Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -18,6 +18,10 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Support Workers (Pay Equity) Settlements Amendment Act 2020
+
+Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 

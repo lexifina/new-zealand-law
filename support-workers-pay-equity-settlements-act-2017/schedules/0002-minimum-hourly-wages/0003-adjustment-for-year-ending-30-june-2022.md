@@ -10,9 +10,9 @@
 
   - **(b)** is the Labour Cost Index at 30 June 2017.
 
-- **(2)** If this clause applies, the hourly wage for a care and support worker for the period beginning on 1 July 2021 and ending on 30 June 2022 is calculated as follows:
+- **(2)** If this clause applies, the hourly wage for a support worker for the period beginning on 1 July 2021 and ending on 30 June 2022 is calculated as follows:
 
-> a × (((b − c) ÷ c) + 1)
+> a × (((b ÷ c) − 1.0174) + 1)
 
   where—
 
@@ -23,3 +23,8 @@
   - **(c)** is the Labour Cost Index at 30 June 2017.
 
 - **(3)** In this clause, **Labour Cost Index** means the Labour Cost Index (all sectors, salary and wage rates, including overtime) published by Statistics New Zealand.
+
+## History
+
+- Schedule 2 clause 3(2): amended, on 7 August 2020, by section 22(1) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Schedule 2 clause 3(2) formula: amended, on 7 August 2020, by section 22(2) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).

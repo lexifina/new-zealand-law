@@ -1,10 +1,10 @@
 # Section 9: Minimum hourly wage rates
 
-- **(1)** An employer must pay a care and support worker no less than the greater of—
+- **(1)** An employer must pay a support worker no less than the greater of—
 
   - **(a)** the applicable hourly wage set out in Schedule 2; and
 
-  - **(b)** the ordinary hourly wage that the employer was required to pay the worker under the terms and conditions of employment in place between the employer and the worker immediately before the commencement of this Act.
+  - **(b)** the ordinary hourly wage that the employer was required to pay the worker under the terms and conditions of employment in place between the employer and the worker immediately before the relevant date.
 
 - **(2)** This section does not apply in respect of—
 
@@ -24,14 +24,19 @@
 
   **excluded services** means—
 
-  - **(a)** mental health services; and
+  - **(a)**
 
-  - **(b)** services for which the employer receives funding from a funder other than funding under a funding agreement or under section 18; and
+  - **(b)** services for which the employer receives funding from a funder other than funding under a funding agreement or under section 18
 
-  - **(c)** services for which the employer receives funding from the Ministry of Social Development or the Ministry for Vulnerable Children, Oranga Tamariki
-
-  **Ministry for Vulnerable Children, Oranga Tamariki** means the department of the Public Service referred to by that name
-
-  **Ministry of Social Development** means the department of the Public Service referred to by that name
+  - **(c)**
 
   **workplace** has the same meaning as in section 5 of the Employment Relations Act 2000.
+
+## History
+
+- Section 9(1): amended, on 7 August 2020, by section 11(1) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 9(1)﻿(b): amended, on 7 August 2020, by section 11(2) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 9(3) *excluded services* paragraph (a): repealed, on 7 August 2020, by section 11(3) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 9(3) *excluded services* paragraph (c): repealed, on 7 August 2020, by section 11(3) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 9(3) *Ministry for Vulnerable Children, Oranga Tamariki*: repealed, on 7 August 2020 (after being amended by section 135 of the Public Service Act 2020 (2020 No 40) on that date), by section 11(4) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 9(3) *Ministry of Social Development*: repealed (after being amended by section 135 of the Public Service Act 2020 (2020 No 40) on that date), on 7 August 2020, by section 11(4) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
