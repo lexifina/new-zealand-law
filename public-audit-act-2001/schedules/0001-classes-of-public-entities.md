@@ -16,7 +16,7 @@ Council-controlled organisations means council-controlled organisations as defin
 
 Crown entities as defined in section 7 of the Crown Entities Act 2004.
 
-Departments of the public service as listed in Schedule 1 of the State Sector Act 1988.
+Departments as defined in section 2(1) of the Public Finance Act 1989
 
 Educational bodies funded under the Education and Training Act 2020 in respect of 1 or more Rural Education Activities Programmes.
 
@@ -57,6 +57,10 @@ Trustees as defined in section 2 of the Burial and Cremation Act 1964.
 > Schedule 1 Crown entities: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 > Schedule 1 Educational bodies: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Schedule 1 Departments: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+
+> Schedule 1 Departments of the public service: repealed, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 > Schedule 1 Educational bodies: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 

@@ -24,6 +24,8 @@ In this Act, unless the context otherwise requires,—
 
 **Crown entity** has the same meaning as in section 2(1) of the Public Finance Act 1989
 
+**department** has the same meaning as in section 2(1) of the Public Finance Act 1989
+
 **Deputy Auditor-General** means the Deputy Controller and Auditor-General appointed under section 11
 
 **document** means any record of information; and includes—
@@ -60,6 +62,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *approved financial reporting standard*: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 4 ***auditing and assurance standard***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *department*: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 ***financial reporting standard***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 ***FMC reporting entity***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 ***issuer***: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
