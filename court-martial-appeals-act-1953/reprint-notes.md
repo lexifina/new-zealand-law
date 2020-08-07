@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Military Justice Legislation Amendment Act 2018 (2018 No 36) :
 Part 3
 
@@ -49,8 +51,6 @@ Courts Martial Appeals Amendment Act 1997
 Defence Act 1990 (1990 No 28): section 105(1)
 
 Armed Forces Discipline Amendment Act 1988 (1988 No 89): section 22
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Courts Martial Appeals Amendment Act 1985 (1985 No 200)
 
