@@ -48,7 +48,7 @@
 
   - **(a)** the Minister; and
 
-  - **(b)** any department listed in Schedule 1 of the State Sector Act 1988 and any Crown entity which, in the opinion of the Authority, is likely to have an interest in the application; and
+  - **(b)** any department as defined in section 5 of the Public Service Act 2020 and any Crown entity which, in the opinion of the Authority, is likely to have an interest in the application; and
 
   - **(c)** if the application is an application for approval of a new organism,—
 
@@ -70,6 +70,7 @@
 - Section 53(2): substituted, on 20 April 2010, by section 14(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 53(3)﻿(b): amended, on 7 May 1999, by section 5 of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 53(3)﻿(c)﻿(ii): amended, on 7 May 1999, by section 15(b) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 53(4)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 53(4)﻿(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 53(4)﻿(c)﻿(ii): substituted, on 30 October 2003, by section 32(5) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 53(4)﻿(c)﻿(ii): amended, on 5 September 2015, by section 12(3) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

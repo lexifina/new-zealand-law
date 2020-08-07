@@ -72,7 +72,7 @@
 
   **Customs place** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
-  **department** has the same meaning as in section 2 of the State Sector Act 1988
+  **department** has the same meaning as in section 5 of the Public Service Act 2020
 
   **develop**,—
 
@@ -443,6 +443,7 @@
 - Section 2(1) *Customs officer*: amended, on 1 October 1996, pursuant to section 294(2) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *Customs place*: inserted, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *department*: inserted, on 9 April 2008, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 2(1) *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *develop*: substituted, on 9 April 2008, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) *document*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *ecotoxic control*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

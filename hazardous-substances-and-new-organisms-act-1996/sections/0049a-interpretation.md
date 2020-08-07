@@ -8,7 +8,7 @@ In sections 49B to 49K,—
 
 **government agency** means—
 
-- **(a)** a department specified in Schedule 1 of the State Sector Act 1988:
+- **(a)** a department as defined in section 5 of the Public Service Act 2020:
 
 - **(b)** a Crown entity specified in Schedule 4 or 4A of the Public Finance Act 1989
 
@@ -37,4 +37,5 @@ In sections 49B to 49K,—
 ## History
 
 - Section 49A: inserted, on 30 October 2003, by section 29 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 49A *government agency* paragraph (a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 49A *government agency* paragraph (b): amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).

@@ -18,7 +18,7 @@
 
   - **(a)** any information held by the Authority; and
 
-  - **(b)** any information held by any department listed in Schedule 1 of the State Sector Act 1988 and any Crown entity; and
+  - **(b)** any information held by any department as defined in section 5 of the Public Service Act 2020 and any Crown entity; and
 
   - **(c)** any information provided by the applicant.
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 26: replaced, on 1 July 2016, by section 10 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 26(5)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
