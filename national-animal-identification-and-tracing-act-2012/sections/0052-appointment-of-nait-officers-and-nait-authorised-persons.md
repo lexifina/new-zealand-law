@@ -8,7 +8,7 @@
 
 - **(2)** Persons appointed under this section must have the appropriate experience, qualifications, and technical competence relevant to the functions of a NAIT officer or NAIT authorised person, as the case may be.
 
-- **(3)** Persons appointed under this section as NAIT officers or as NAIT authorised persons may (but need not) be employed by the Director-General under the State Sector Act 1988.
+- **(3)** Persons appointed under this section as NAIT officers or as NAIT authorised persons may (but need not) be employed by the Director-General under the Public Service Act 2020.
 
 - **(4)** Subject to subsection (2), the following may be appointed as a NAIT officer:
 
@@ -18,4 +18,9 @@
 
 - **(5)** Without limiting the discretion of the Director-General under subsection (1), the NAIT organisation may recommend suitable persons for appointment as NAIT authorised persons.
 
-- **(6)** To avoid doubt, if the Director-General delegates the power of appointment of NAIT officers or NAIT authorised persons to another Director-General under section 41 of the State Sector Act 1988, references in this section to the Director-General must be read as references to the Director-General to whom the power of appointment is delegated.
+- **(6)** To avoid doubt, if the Director-General delegates the power of appointment of NAIT officers or NAIT authorised persons to another Director-General under clauses 2 and 3 of Schedule 6 of the Public Service Act 2020, references in this section to the Director-General must be read as references to the Director-General to whom the power of appointment is delegated.
+
+## History
+
+- Section 52(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 52(6): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
