@@ -128,7 +128,7 @@
 
   **Minister** means the Minister of Health
 
-  **Ministry** means the Ministry of Health, being the department of the Public Service referred to by that name
+  **Ministry** means the Ministry of Health, being the department of the public service referred to by that name
 
   **services** means health services and disability services or both
 
@@ -161,6 +161,8 @@
 - Section 2(1) *health services* paragraph (b)﻿(iv): repealed, on 24 March 2020, by section 17 of the Abortion Legislation Act 2020 (2020 No 6).
 - Section 2(1) *health treatment*: inserted, on 1 November 2008, by section 90(2) of the Human Tissue Act 2008 (2008 No 28).
 - Section 2(1) *Human Rights Review Tribunal* or *Tribunal*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) *Ministry*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- 
 - Section 2(1) *purchaser*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) *registered health professional*: repealed, on 18 September 2004, by section 3(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(2): added, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
