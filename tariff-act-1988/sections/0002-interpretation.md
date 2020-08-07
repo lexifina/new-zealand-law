@@ -78,7 +78,7 @@
 
   **TPP** means the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016
 
-  **Working Tariff Document** means the document maintained under that name by the person holding office under the State Sector Act 1988 as the Chief Executive of the New Zealand Customs Service.
+  **Working Tariff Document** means the document maintained under that name by the person holding office under the Public Service Act 2020 as the Chief Executive of the New Zealand Customs Service.
 
 - **(2)**
 
@@ -118,4 +118,5 @@
 - Section 2(1) *TPA*: added, on 1 May 2006, by section 5 of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) *TPP*: inserted, on 30 December 2018, by section 79 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) *Working Tariff Document*: added, on 8 December 2009, by section 6(2) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 2(1) *Working Tariff Document*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(2): repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
