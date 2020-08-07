@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Intelligence and Security Act 2017 (2017 No 10): section 335
 
 District Court Act 2016 (2016 No 49): section 261
@@ -27,6 +29,6 @@ Harmful Digital Communications Act 2015 (2015 No 63): section 28
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
 
-Public Records Amendment Act (No 2) 2010
+Public Records Amendment Act (No 2) 2010
 
-Public Records Amendment Act 2010
+Public Records Amendment Act 2010

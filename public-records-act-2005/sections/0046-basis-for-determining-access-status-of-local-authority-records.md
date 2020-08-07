@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 46(2): amended, on 7 July 2010, by section 4 of the Public Records Amendment Act 2010 (2010 No 79).
+- Section 46(2): amended, on 7 July 2010, by section 4 of the Public Records Amendment Act 2010 (2010 No 79).

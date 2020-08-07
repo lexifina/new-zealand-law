@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 65(2)﻿(b): amended, on 7 July 2010, by section 5 of the Public Records Amendment Act 2010 (2010 No 79).
+- Section 65(2)﻿(b): amended, on 7 July 2010, by section 5 of the Public Records Amendment Act 2010 (2010 No 79).

@@ -130,7 +130,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** includes (without limiting the agencies or instruments)—
 
-  - **(i)** departments as defined in section 2 of the State Sector Act 1988; and
+  - **(i)** departments as defined in section 5 of the Public Service Act 2020 including a departmental agency (as defined in that section) hosted by a department and an interdepartmental executive board (as defined in that section) serviced by a department; and
+
+  - **(ia)** interdepartmental ventures as defined in section 5 of the Public Service Act 2020; and
 
   - **(ii)** Offices of Parliament as defined in section 2(1) of the Public Finance Act 1989; and
 
@@ -208,5 +210,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *chief executive*: inserted, on 1 February 2011, by section 4(3) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 4 *department*: inserted, on 1 February 2011, by section 4(3) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 4 *Minister*: substituted, on 1 February 2011, by section 4(2) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 *public office* paragraph (c)﻿(i): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *public office* paragraph (c)﻿(ia): inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *public office* paragraph (c)﻿(x): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *public office* paragraph (c)﻿(xa): inserted, on 21 November 2016, by section 28 of the Harmful Digital Communications Act 2015 (2015 No 63).
