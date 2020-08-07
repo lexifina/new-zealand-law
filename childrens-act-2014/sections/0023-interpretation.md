@@ -44,7 +44,7 @@
 
   **specified organisation** has the meaning given in section 24
 
-  **State services** has the meaning given in section 2 of the State Sector Act 1988
+  **State services** has the meaning given in section 5 of the Public Service Act 2020
 
   **work** means work that is—
 
@@ -73,3 +73,4 @@
 ## History
 
 - Section 23(1) *key agency* paragraph (e): inserted, on 14 July 2017, by section 8 of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Section 23(1) *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
