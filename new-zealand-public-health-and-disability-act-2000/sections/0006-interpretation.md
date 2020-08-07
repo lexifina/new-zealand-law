@@ -26,7 +26,7 @@
 
   **DHB** means an organisation established as a DHB by or under section 19
 
-  **Director-General** means the chief executive or acting chief executive under the State Sector Act 1988 of the Ministry of Health
+  **Director-General** means the chief executive or acting chief executive under the Public Service Act 2020 of the Ministry of Health
 
   **disability support advisory committee** means a committee established under section 35
 
@@ -66,7 +66,7 @@
 
   **Minister** means the Minister of Health
 
-  **Ministry of Health** means the department of the Public Service referred to by that name
+  **Ministry of Health** means the department of the public service referred to by that name
 
   **monitor**, in relation to a Crown funding agreement and in relation to the functions specified in section 23(1)﻿(i) and in section 25,—
 
@@ -164,6 +164,7 @@
 - Section 6(1) *conflict of interest* paragraph (c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *Crown entity subsidiary*: amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 6(1) *Director-General*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 6(1) *district strategic plan*: repealed, on 24 February 2011, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *eligible people*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *good employer*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
@@ -171,6 +172,7 @@
 - Section 6(1) *health professional body*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) *HPA*: inserted, on 1 July 2012, by section 5(3) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) *HQSC*: inserted, on 9 November 2010, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 6(1) *Ministry of Health*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 6(1) *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) *publicly-owned health and disability organisation*: amended, on 9 November 2010, by section 5(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

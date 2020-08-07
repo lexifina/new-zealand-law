@@ -1,6 +1,6 @@
 # Clause 44: Employees of DHBs
 
-- **(1)** The terms and conditions of employment of a chief executive of a DHB appointed by its board are to be determined by agreement between the board and the chief executive, except that the board must not finalise those terms and conditions, or agree to any amendments to any or all of those terms and conditions once they have been finalised, without first obtaining the consent of the State Services Commissioner.
+- **(1)** The terms and conditions of employment of a chief executive of a DHB appointed by its board are to be determined by agreement between the board and the chief executive, except that the board must not finalise those terms and conditions, or agree to any amendments to any or all of those terms and conditions once they have been finalised, without first obtaining the consent of the Public Service Commissioner.
 
 - **(2)** The individual for the time being acting in the position of chief executive of a DHB may enter into a collective agreement on behalf of the DHB with any or all employees of the DHB, except that that individual must not finalise any such collective agreement without first consulting the Director-General on the terms and conditions of any such collective agreement.
 
@@ -18,5 +18,6 @@
 
 ## History
 
+- Schedule 3 clause 44(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Schedule 3 clause 44(5): replaced, on 31 October 2018, by section 19 of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Schedule 3 clause 44(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
