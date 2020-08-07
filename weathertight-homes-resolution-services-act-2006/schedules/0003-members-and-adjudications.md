@@ -8,9 +8,11 @@
 
 - **(1)** Every member takes office from the date stated in the notice of appointment.
 
-- **(2)** A person is not an employee (as defined in section 2 of the State Sector Act 1988) as a result of being appointed as a member.
+- **(2)** A person is not an employee (as defined in section 5 of the Public Service Act 2020) as a result of being appointed as a member.
 
 - **(3)** A person appointed as a member may hold that office concurrently with any other office.
+
+> Schedule 3 clause 1(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 ## 2: Term of office
 
