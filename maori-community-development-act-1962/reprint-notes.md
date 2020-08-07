@@ -19,13 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
@@ -38,8 +40,6 @@ Ministry of Maori Development Act 1991 (1991 No 145): section 9(1)
 Maori Affairs Restructuring Act 1989 (1989 No 68): section 10
 
 Sale of Liquor Act 1989 (1989 No 63): section 230(1)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Maori Purposes Act 1981 (1981 No 112): section 9
 
