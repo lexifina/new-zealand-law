@@ -2,7 +2,7 @@
 
 A **government agency** is any of the following:
 
-- **(a)** a government department named in Schedule 1 of the State Sector Act 1988:
+- **(a)** a public service agency as defined in section 5 of the Public Service Act 2020:
 
 - **(b)** a Crown entity under section 7 of the Crown Entities Act 2004:
 
@@ -13,3 +13,7 @@ A **government agency** is any of the following:
 - **(e)** the Reserve Bank:
 
 - **(f)** the Board of Trustees of the National Provident Fund continued under the National Provident Fund Restructuring Act 1990 (and a company appointed under clause 3(1)﻿(b) of Schedule 4 of that Act).
+
+## History
+
+- Schedule 1 clause 40(a): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

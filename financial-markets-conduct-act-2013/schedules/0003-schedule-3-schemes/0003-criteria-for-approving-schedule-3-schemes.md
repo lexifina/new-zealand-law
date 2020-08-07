@@ -18,7 +18,7 @@
 
 - **(2)** The New Zealand criteria are that the person, at the time of becoming a participant,—
 
-  - **(a)** is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the State Sector Act 1988) who is—
+  - **(a)** is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the Public Service Act 2020) who is—
 
     - **(i)** serving outside New Zealand; and
 
@@ -27,3 +27,7 @@
     - **(iii)** serving in a jurisdiction where offers of superannuation scheme membership are lawful; and
 
   - **(b)** is a New Zealand citizen or is entitled, in terms of the Immigration Act 2009, to be in New Zealand indefinitely.
+
+## History
+
+- Schedule 3 clause 3(2)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

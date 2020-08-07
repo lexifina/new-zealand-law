@@ -22,7 +22,7 @@
 
 - **(2)** The New Zealand criteria are that the person, at the time of becoming a scheme participant,—
 
-  - **(a)** is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the State Sector Act 1988) who is—
+  - **(a)** is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the Public Service Act 2020) who is—
 
     - **(i)** serving outside New Zealand; and
 
@@ -43,3 +43,7 @@
   - **(a)** subsection (1)﻿(g) does not apply; but
 
   - **(b)** at least 1 of the trustees or 1 of the directors of the corporate trustee of the scheme must be a New Zealand resident for tax purposes.
+
+## History
+
+- Section 128(2)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
