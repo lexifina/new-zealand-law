@@ -34,4 +34,8 @@
 
 - **(5)** A chief executive of a relevant agency must not delegate to any person the ability to certify information as classified information under subsection (1).
 
-- **(6)** Subsection (5) does not limit section 40 of the State Sector Act 1988.
+- **(6)** Subsection (5) does not limit clause 9 of Schedule 7 of the Public Service Act 2020.
+
+## History
+
+- Section 7(6): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

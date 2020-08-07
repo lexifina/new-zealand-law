@@ -190,7 +190,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means—
 
-  - **(i)** a government department named in Schedule 1 of the State Sector Act 1988; or
+  - **(i)** a public service agency as defined in section 5 of the Public Service Act 2020; or
 
   - **(ii)** a Crown entity (within the meaning of section 7(1) of the Crown Entities Act 2004); and
 
@@ -473,6 +473,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *deportation order*: replaced, on 24 October 2019, by section 65 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4 *education provider* paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 4 *education provider* paragraph (b): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 4 *government agency* paragraph (a)﻿(i): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *government agency* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *international visitor conservation and tourism levy*: inserted, on 1 July 2019, by section 5(1) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
