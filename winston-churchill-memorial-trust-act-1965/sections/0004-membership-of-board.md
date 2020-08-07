@@ -4,9 +4,9 @@
 
   provided that the Minister, after the first members are appointed, shall consult with the Board before recommending the appointment or reappointment of any person as a member.
 
-- **(2)** No person, by reason only of his being a member of the Board or of any committee appointed by the Board, shall be deemed to be employed in the State services for the purposes of the State Sector Act 1988, or in the Government service for the purposes of the Government Superannuation Fund Act 1956.
+- **(2)** No person, by reason only of his being a member of the Board or of any committee appointed by the Board, shall be deemed to be employed in the State services for the purposes of the Public Service Act 2020, or in the Government service for the purposes of the Government Superannuation Fund Act 1956.
 
 ## History
 
-- Section 4(2): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 4(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4(2): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).

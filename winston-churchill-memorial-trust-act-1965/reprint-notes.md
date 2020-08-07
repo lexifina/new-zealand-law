@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Statutes Amendment Act 2019 (2019 No 56):
 Part 47
 
@@ -35,8 +37,6 @@ National Provident Fund Restructuring Act 1990 (1990 No 126): section 80
 Winston Churchill Memorial Trust Amendment Act 1988 (1988 No 220)
 
 Trustee Amendment Act 1988 (1988 No 119): section 14(1)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Winston Churchill Memorial Trust Amendment Act 1985 (1985 No 47)
 
