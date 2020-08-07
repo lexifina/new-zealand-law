@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1), (2)﻿(a)
