@@ -6,7 +6,7 @@
 
   - **(a)** a lawyer, incorporated law firm, conveyancing practitioner, qualified statutory accountant, tax agent, or real estate agent providing a service in the ordinary course of business of the relevant kind:
 
-  - **(b)** a government department listed in Schedule 1 of the State Sector Act 1988:
+  - **(b)** a public service agency as defined in section 5 of the Public Service Act 2020:
 
   - **(c)** the Reserve Bank of New Zealand (and any subsidiaries):
 
@@ -34,6 +34,7 @@
 
 - Section 7: replaced, on 1 July 2010, by section 9 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 7(2)﻿(a): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 7(2)﻿(b): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 7(2)﻿(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)﻿(g): repealed, on 1 July 2014, by section 8 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 7(2)﻿(j): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
