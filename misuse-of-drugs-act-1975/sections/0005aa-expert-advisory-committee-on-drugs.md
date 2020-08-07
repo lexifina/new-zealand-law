@@ -30,7 +30,7 @@
 
     - **(v)** community medicine; and
 
-  - **(b)** up to 3 people employed in the Public Service (as defined in section 27 of the State Sector Act 1988) who between them have appropriate expertise in—
+  - **(b)** up to 3 people employed in the public service (as defined in section 10 of the Public Service Act 2020) who between them have appropriate expertise in—
 
     - **(i)** public health:
 
@@ -53,5 +53,6 @@
 - Section 5AA: inserted, on 15 November 2000, by section 5 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Section 5AA(2)﻿(b)﻿(ii): replaced, on 22 June 2005, by section 7(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 5AA(2)﻿(b)﻿(iii): inserted, on 22 June 2005, by section 7(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 5AA(3)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5AA(3)﻿(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 5AA(3)﻿(ca): inserted, on 22 June 2005, by section 7(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
