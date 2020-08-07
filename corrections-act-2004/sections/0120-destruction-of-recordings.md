@@ -22,7 +22,7 @@
 
   - **(b)** been finally disposed of.
 
-- **(3)** The Commissioner of Police or, as the case may be, the chief executive of a department of State specified in Schedule 1 of the State Sector Act 1988 (except an intelligence and security agency) must take all practicable steps to ensure that every recording of a prisoner call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings or disciplinary proceedings (or no further proceedings or disciplinary proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
+- **(3)** The Commissioner of Police or, as the case may be, the chief executive or board of a public service agency (except an intelligence or security agency) must take all practicable steps to ensure that every recording of a prisoner call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings or disciplinary proceedings (or no further proceedings or disciplinary proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
 
 - **(3A)** The Director-General of an intelligence and security agency must ensure that every recording of a prisoner call held by the agency that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as practicable if the recording is not required, or is no longer required, by the agency for the purpose of its functions.
 
@@ -38,10 +38,18 @@
 
 - **(7)** Any copy made in accordance with subsection (6) is admissible in evidence to the same extent that the destroyed recording it is a copy of would have been.
 
+- **(8)** For the purpose of subsection (3),—
+
+  - **(a)** **public service agency** has the meaning given to it in section 5 of the Public Service Act 2020:
+
+  - **(b)** if the recording referred to in subsection (3) is held by a departmental agency or an interdepartmental executive board (within the meaning of those terms in section 5 of the Public Service Act 2020), compliance with that subsection is the responsibility of its host department or, as the case may be, servicing department.
+
 ## History
 
 - Section 120(1): replaced, on 4 June 2013, by section 31 of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 120(1A): inserted, on 4 June 2013, by section 31 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 120(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 120(3): amended, on 29 October 2019, by section 31(1) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 120(3A): inserted, on 29 October 2019, by section 31(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 120(4): amended, on 29 October 2019, by section 31(3) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 120(8): inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

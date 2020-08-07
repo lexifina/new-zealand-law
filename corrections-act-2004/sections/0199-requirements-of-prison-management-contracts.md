@@ -48,7 +48,7 @@
 
   - **(d)** all relevant international obligations and standards; and
 
-  - **(e)** the requirements of sections 56(1) and (2) and 58(3) of the State Sector Act 1988 (which relate to personnel and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act and as if those requirements applied, not only in respect of employees of a contractor, but in respect of all staff members of a contract prison.
+  - **(e)** the requirements of sections 73 and 74(2) of the Public Service Act 2020 (which relate to good employer and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act and as if those requirements applied, not only in respect of employees of a contractor, but in respect of all staff members of a contract prison.
 
 - **(3)** A prison management contract may contain other provisions, as agreed between the chief executive and the contractor, that are not inconsistent with—
 
@@ -61,3 +61,4 @@
 ## History
 
 - Section 199: replaced, on 8 December 2009, by section 5 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199(2)﻿(e): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

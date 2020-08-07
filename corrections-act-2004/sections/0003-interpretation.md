@@ -122,7 +122,7 @@
 
   - **(a)** means a person who is a constable, or who—
 
-    - **(i)** is an officer or employee of the Public Service (as defined in section 2 of the State Sector Act 1988) or a local authority; and
+    - **(i)** is an officer or employee of the public service (as defined in section 10 of the Public Service Act 2020) or a local authority; and
 
     - **(ii)** is acting in the course of his or her official duties (being duties consisting of or including the detection, investigation, or prosecution of offences); but
 
@@ -470,6 +470,7 @@
 - Section 3(1) *drug* paragraph (c): inserted, on 28 April 2020, by section 4(1) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 3(1) *enforcement officer* paragraph (a)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 3(1) *escort duty* paragraph (a)﻿(iii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) *family* paragraph (b): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) *health centre manager*: inserted, on 4 June 2013, by section 4(5) of the Corrections Amendment Act 2013 (2013 No 5).

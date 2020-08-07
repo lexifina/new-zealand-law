@@ -1,6 +1,6 @@
 # Section 27: Controlling officer of probation area
 
-- **(1)** The chief executive must appoint under the State Sector Act 1988 a controlling officer for each probation area.
+- **(1)** The chief executive must appoint under the Public Service Act 2020 a controlling officer for each probation area.
 
 - **(2)** A controlling officer must oversee the administration of all community-based sentences or sentences of home detention imposed under section 80A of the Sentencing Act 2002 being served in his or her probation area and is responsible for probation officers and community work centres in that area.
 
@@ -14,4 +14,5 @@
 
 ## History
 
+- Section 27(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 27(2): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

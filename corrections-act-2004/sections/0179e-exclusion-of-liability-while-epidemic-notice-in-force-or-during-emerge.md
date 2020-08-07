@@ -26,10 +26,11 @@
 
   - **(a)** prevents the Crown from making any *ex gratia* payment it considers justifiable on the basis of hardship or fairness:
 
-  - **(b)** limits the operation of section 86 of the State Sector Act 1988:
+  - **(b)** limits the operation of section 104 of the Public Service Act 2020:
 
   - **(c)** affects any cause of action relating to unlawful arrest or detention.
 
 ## History
 
 - Section 179E: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 179E(6)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

@@ -1,6 +1,6 @@
 # Section 11: Prison manager and other staff of prisons
 
-- **(1)** For every prison (not being a contract prison or a Police jail), the chief executive must appoint under the State Sector Act 1988—
+- **(1)** For every prison (not being a contract prison or a Police jail), the chief executive must appoint under the Public Service Act 2020—
 
   - **(a)** a suitable person as prison manager; and
 
@@ -33,3 +33,7 @@
   - **(c)** laundry, cleaning, catering, or other services in relation to the prison.
 
 - **(6)** Every prison must have the number of staff members of each gender that is sufficient to ensure that all duties required by this Act or by any regulations made under this Act to be carried out in the prison by staff members, are able to be carried out in that prison.
+
+## History
+
+- Section 11(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

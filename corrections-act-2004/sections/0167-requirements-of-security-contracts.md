@@ -32,10 +32,14 @@
 
   - **(b)** comply with the requirements of the New Zealand Bill of Rights Act 1990, as if the security contractor and any security officers employed by the security contractor were employees of the chief executive; and
 
-  - **(c)** comply with the requirements of sections 56(1) and (2) and 58(1) and (3) of the State Sector Act 1988 (which relate to personnel and equal employment policies), as if the security contractor were the chief executive of a department within the meaning of that Act.
+  - **(c)** comply with the requirements of sections 73 and 74 of the Public Service Act 2020 (which relate to good employer and equal employment policies), as if the security contractor were the chief executive of a department within the meaning of that Act.
 
 - **(4)** A security contract may contain any other provision that is agreed between the chief executive and the security contractor that is not inconsistent with—
 
   - **(a)** this Act; or
 
   - **(b)** any regulations made under this Act.
+
+## History
+
+- Section 167(3)﻿(c): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

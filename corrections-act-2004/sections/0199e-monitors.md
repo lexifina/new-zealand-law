@@ -2,11 +2,11 @@
 
 - **(1)** The chief executive—
 
-  - **(a)** must appoint, under the State Sector Act 1988, 1 monitor in respect of each contract prison; and
+  - **(a)** must appoint, under the Public Service Act 2020, 1 monitor in respect of each contract prison; and
 
-  - **(b)** may appoint, under the State Sector Act 1988, 1 or more additional monitors in respect of a contract prison, to assist the monitor appointed under paragraph (a).
+  - **(b)** may appoint, under the Public Service Act 2020, 1 or more additional monitors in respect of a contract prison, to assist the monitor appointed under paragraph (a).
 
-- **(2)** The chief executive may appoint, under the State Sector Act 1988, 1 or more monitors for particular purposes specified by the chief executive.
+- **(2)** The chief executive may appoint, under the Public Service Act 2020, 1 or more monitors for particular purposes specified by the chief executive.
 
 - **(3)** The monitor appointed under subsection (1)﻿(a) in respect of a contract prison—
 
@@ -29,3 +29,6 @@
 ## History
 
 - Section 199E: inserted, on 8 December 2009, by section 5 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199E(1)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 199E(1)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 199E(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

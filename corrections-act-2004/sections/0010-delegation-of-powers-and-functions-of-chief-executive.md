@@ -1,6 +1,6 @@
 # Section 10: Delegation of powers and functions of chief executive
 
-Despite anything in sections 41 and 42 of the State Sector Act 1988 or in any other provision of this Act or of any other enactment, the chief executive must not delegate to any staff member of a prison—
+Despite anything in clauses 2 to 4 of Schedule 6 of the Public Service Act 2020 or in any other provision of this Act or of any other enactment, the chief executive must not delegate to any staff member of a prison—
 
 - **(a)** the power to make an application under section 60(1) of the Parole Act 2002 (which relates to the recall of offenders); or
 
@@ -32,6 +32,7 @@ Despite anything in sections 41 and 42 of the State Sector Act 1988 or in any ot
 
 ## History
 
+- Section 10: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 10(ea): inserted, on 4 June 2013, by section 5(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 10(g): replaced, on 4 June 2013, by section 5(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 10(gaa): inserted, on 29 October 2019, by section 5 of the Corrections Amendment Act 2019 (2019 No 57).

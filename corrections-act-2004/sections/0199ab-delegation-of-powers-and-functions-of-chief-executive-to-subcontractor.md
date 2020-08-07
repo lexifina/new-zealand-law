@@ -1,6 +1,6 @@
 # Section 199AB: Delegation of powers and functions of chief executive to subcontractor
 
-- **(1)** Without limiting sections 41 and 42 of the State Sector Act 1988, but subject to section 10 of this Act, the chief executive may delegate to a subcontractor referred to in section 199C or an employee of that subcontractor, either generally or particularly, any of the functions or powers of the chief executive under this Act.
+- **(1)** Without limiting clauses 2 to 4 of Schedule 6 of the Public Service Act 2020, but subject to section 10 of this Act, the chief executive may delegate to a subcontractor referred to in section 199C or an employee of that subcontractor, either generally or particularly, any of the functions or powers of the chief executive under this Act.
 
 - **(2)** Subject to any general or special directions given or conditions imposed by the chief executive, a subcontractor or employee of that subcontractor to whom the functions or powers are delegated may perform those functions or exercise those powers in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 199AB: inserted, on 5 March 2013, by section 42 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 199AB(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
