@@ -28,4 +28,8 @@
 
 - **(6)** Sections 73(1) to (3), 74(1), and 76(2) of the Crown Entities Act 2004 do not apply to any delegations or subdelegations made under this section.
 
-- **(7)** In this section, **private sector** means any person or organisation outside the State services as defined in section 2 of the State Sector Act 1988.
+- **(7)** In this section, **private sector** means any person or organisation outside the State services as defined in section 5 of the Public Service Act 2020.
+
+## History
+
+- Section 24(7): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
