@@ -164,7 +164,7 @@
 
   - **(b)** a statutory entity (within the meaning of the Crown Entities Act 2004):
 
-  - **(c)** a department specified in Schedule 1 of the State Sector Act 1988.
+  - **(c)** a public service agency as defined in section 5 of the Public Service Act 2020.
 
 ## History
 
@@ -174,3 +174,4 @@
 - Section 269(1)﻿(h): replaced, on 11 August 2017, by section 101(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 269(1)﻿(ha): inserted, on 11 August 2017, by section 101(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 269(1)﻿(sa): inserted, on 1 December 2009, by section 36 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 269(4)﻿(c): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

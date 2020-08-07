@@ -2,7 +2,7 @@
 
 - **(1)** The Registrar may, either generally or particularly, delegate to specified persons any of the Registrar's functions or powers under this Part.
 
-- **(2)** However, subsection (1) does not permit the Registrar to delegate a function or power to a person or a class of persons not employed in the State services (within the meaning of the State Sector Act 1988), except with the written consent of the Minister.
+- **(2)** However, subsection (1) does not permit the Registrar to delegate a function or power to a person or a class of persons not employed in the State services (within the meaning of the Public Service Act 2020), except with the written consent of the Minister.
 
 - **(3)** If the Registrar delegates functions or powers to a person under this section, that person—
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 272: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 272(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
