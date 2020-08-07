@@ -14,7 +14,7 @@
 
   **Minister** means the Minister of Maori Affairs
 
-  **Ministry** means the Ministry of Maori Development that, by virtue of the State Sector Order 1991, becomes, on 1 January 1992, a department of the Public Service
+  **Ministry** means the Ministry of Maori Development that, by virtue of the State Sector Order 1991, becomes, on 1 January 1992, a department of the public service
 
   **operative date** means 1 October 1989
 
@@ -31,4 +31,5 @@
 - Section 2(1) *improvements effected by a lessee*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) *Iwi Transition Agency*: repealed, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 2(1) *Ministry*: inserted, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 2(1) *Ministry*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
