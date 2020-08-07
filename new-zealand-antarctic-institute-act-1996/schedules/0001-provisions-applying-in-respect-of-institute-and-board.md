@@ -1,6 +1,6 @@
 # Schedule 1: Provisions applying in respect of Institute and Board
 
-*Made under s 10*
+*Made under s 10*
 
 ## 1: Term of office
 
