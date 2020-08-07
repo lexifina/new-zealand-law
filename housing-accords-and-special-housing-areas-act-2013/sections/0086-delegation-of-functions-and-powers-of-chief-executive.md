@@ -1,6 +1,6 @@
 # Section 86: Delegation of functions and powers of chief executive
 
-- **(1)** In addition to any delegation under section 41 of the State Sector Act 1988, the chief executive may delegate 1 or more of the chief executive's functions or powers as an authorised agency under this Part to—
+- **(1)** In addition to any delegation under clauses 2 and 3 of Schedule 6 of the Public Service Act 2020, the chief executive may delegate 1 or more of the chief executive's functions or powers as an authorised agency under this Part to—
 
   - **(a)** a local authority; or
 
@@ -21,3 +21,7 @@
 - **(5)** A person purporting to act under a delegation under this section is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
 
 - **(6)** No delegation under this section affects or prevents the performance or exercise of any function or power by the chief executive or affects the responsibility of the chief executive for the actions of the entity acting under the delegation.
+
+## History
+
+- Section 86(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
