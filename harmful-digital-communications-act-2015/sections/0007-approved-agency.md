@@ -18,6 +18,10 @@
 
 - **(3)** The Approved Agency holds office for the term specified in the order made under subsection (1).
 
-- **(4)** A person is not to be regarded as being employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 solely because of his or her appointment as the Approved Agency.
+- **(4)** A person is not to be regarded as being employed in the service of the Crown for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956 solely because of his or her appointment as the Approved Agency.
 
 - **(5)** The Approved Agency is subject to the Ombudsmen Act 1975, the Official Information Act 1982, and the Public Records Act 2005 in respect of functions that the Agency or any delegate of the Agency performs under this Act.
+
+## History
+
+- Section 7(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
