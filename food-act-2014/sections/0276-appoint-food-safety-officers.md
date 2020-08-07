@@ -10,10 +10,14 @@
 
 - **(5)** Food safety officers must not delegate any of their functions, duties, or powers.
 
-- **(6)** A person appointed as a food safety officer who is not already a State sector employee does not become a State sector employee for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 only because of the appointment.
+- **(6)** A person appointed as a food safety officer who is not already a State sector employee does not become a State sector employee for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956 only because of the appointment.
 
 - **(7)** If a food safety officer who is not employed in the State sector or by a territorial authority receives information in the course of performing his or her functions or duties under this Act, the Official Information Act 1982 applies in relation to—
 
   - **(a)** the organisation that employs the food safety officer as if it were an organisation listed in Schedule 1 of that Act; and
 
   - **(b)** the information as if it were held by the organisation.
+
+## History
+
+- Section 276(6): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

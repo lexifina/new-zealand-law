@@ -14,6 +14,10 @@
 
   - **(b)** an officer or employee of the Ministry who is granted recognition as a recognised person under section 140; or
 
-  - **(c)** a department of the Public Service listed in Schedule 1 of the State Sector Act 1988, a group of persons within a department who are recognised as a recognised agency under section 136, or an officer or employee of a department who is recognised as a recognised person under section 140.
+  - **(c)** a department as defined in section 5 of the Public Service Act 2020, a group of persons within a department who are recognised as a recognised agency under section 136, or an officer or employee of a department who is recognised as a recognised person under section 140.
 
 - **(3)** A person recognised as a recognised person under section 139 may not be treated as an employee of the Ministry only by reason of that appointment.
+
+## History
+
+- Section 172(2)﻿(c): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

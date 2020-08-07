@@ -4,8 +4,12 @@
 
   - **(a)** the Ministry:
 
-  - **(b)** a department of the Public Service listed in Schedule 1 of the State Sector Act 1988.
+  - **(b)** a department as defined in section 5 of the Public Service Act 2020.
 
 - **(2)** Section 135(2) and (3) apply to subsection (1) accordingly, with all necessary modifications.
 
 - **(3)** This section is subject to section 137(5).
+
+## History
+
+- Section 136(1)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
