@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
@@ -100,8 +102,6 @@ Medicines Amendment Act 1990 (1990 No 69)
 Health Research Council Act 1990 (1990 No 68): section 57
 
 Broadcasting Act 1989 (1989 No 25): section 89(1)
-
-State Sector Act 1988 (1988 No 20): section 88(2)
 
 Medicines Amendment Act 1987 (1987 No 9)
 

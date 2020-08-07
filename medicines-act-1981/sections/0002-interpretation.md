@@ -160,7 +160,7 @@
 
   - **(a)** means the Director-General; and
 
-  - **(b)** to avoid doubt, includes any person or persons acting as the Director-General's delegate as a consequence of a delegation under section 41 of the State Sector Act 1988
+  - **(b)** to avoid doubt, includes any person or persons acting as the Director-General's delegate as a consequence of a delegation under clauses 2 and 3 of Schedule 6 of the Public Service Act 2020
 
   **manufacture**, in relation to a medicine, includes any process carried out in the course of making the medicine; but does not include—
 
@@ -307,6 +307,7 @@
 - Section 2(1) *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *licensing authority*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *licensing authority* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *medical device*: replaced, on 1 July 2014, by section 4(3) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *Medical Officer of Health*: amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *medical practitioner*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
