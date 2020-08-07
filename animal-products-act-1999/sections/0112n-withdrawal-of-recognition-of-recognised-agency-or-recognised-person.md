@@ -14,7 +14,7 @@
 
   - **(f)** the agency or person has failed to comply with or maintain any criteria or competencies that led to the recognition of the agency or person; or
 
-  - **(g)** the agency is no longer the appropriate agency to hold the recognition, but only if the agency is, or is within, the Ministry or a department of the public service listed in Schedule 1 of the State Sector Act 1988.
+  - **(g)** the agency is no longer the appropriate agency to hold the recognition, but only if the agency is, or is within, the Ministry or a department as defined in section 5 of the Public Service Act 2020.
 
 - **(2)** However, before withdrawing recognition, the Director-General must consult the agency or person in accordance with section 112X about the proposed withdrawal of recognition, unless the agency is, or is within, the Ministry or the person is within the Ministry.
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 112N: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 112N(1)﻿(g): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

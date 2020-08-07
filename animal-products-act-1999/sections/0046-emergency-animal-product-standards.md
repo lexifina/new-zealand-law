@@ -42,7 +42,7 @@
 
 - **(8)** A Ministerial order may be amended in the same manner as it was made.
 
-- **(9)** Despite anything in section 28 of the State Sector Act 1988, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
+- **(9)** Despite anything in clause 5 of Schedule 6 of the Public Service Act 2020, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
 - **(10)** An order made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
@@ -54,4 +54,5 @@
 - Section 46(2): amended, on 2 March 2018, by section 98(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 46(7): amended, on 2 March 2018, by section 98(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 46(8): amended, on 2 March 2018, by section 98(6) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(9): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 46(10): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
