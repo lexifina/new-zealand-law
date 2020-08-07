@@ -122,7 +122,7 @@
 
     - **(ii)** providing a service under a joint venture agreement to which each member of the group is a party; or
 
-    - **(iii)** a government department named in Schedule 1 of the State Sector Act 1988, a State enterprise under the State-Owned Enterprises Act 1986, or a Crown entity under section 7 of the Crown Entities Act 2004; or
+    - **(iii)** a public service agency as defined in section 5 of the Public Service Act 2020, a State enterprise under the State-Owned Enterprises Act 1986, or a Crown entity under section 7 of the Crown Entities Act 2004; or
 
     - **(iv)** related to 1 or more of the entities referred to in subparagraph (iii) through the provision of common products or services; or
 
@@ -278,7 +278,7 @@
 
   **government agency** means—
 
-  - **(a)** a government department named in Schedule 1 of the State Sector Act 1988; or
+  - **(a)** a public service agency as defined in section 5 of the Public Service Act 2020; or
 
   - **(b)** a Crown entity under section 7 of the Crown Entities Act 2004; or
 
@@ -650,6 +650,7 @@
 - Section 5(1) *customer* paragraph (b)﻿(ii): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) *designated business group*: replaced, on 11 August 2017, by section 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *designated business group* paragraph (d)﻿(iii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) *designated non-financial business or profession*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *domestic physical cash transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) *existing customer*: replaced, on 11 August 2017, by section 5(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -657,6 +658,7 @@
 - Section 5(1) *facility holder* paragraph (c): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *financial institution* paragraph (a)﻿(vii): amended, on 11 August 2017, by section 5(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *financial institution* paragraph (a)﻿(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5(1) *government agency* paragraph (a): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) *government agency* paragraph (c): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 5(1) *government agency* paragraph (d): replaced, on 5 December 2013, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 5(1) *high-value dealer*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

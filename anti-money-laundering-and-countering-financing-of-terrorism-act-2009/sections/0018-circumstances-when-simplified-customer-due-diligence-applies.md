@@ -12,7 +12,7 @@
 
   - **(a)** a listed issuer (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that is the issuer of quoted voting products (within the meaning of that Act):
 
-  - **(b)** a government department named in Schedule 1 of the State Sector Act 1988:
+  - **(b)** a public service agency as defined in section 5 of the Public Service Act 2020:
 
   - **(c)** a local authority, as defined in section 5(2) of the Local Government Act 2002:
 
@@ -40,7 +40,7 @@
 
   - **(m)** a government body that—
 
-    - **(i)** corresponds to a government department named in Schedule 1 of the State Sector Act 1988; and
+    - **(i)** corresponds to a public service agency as defined in section 5 of the Public Service Act 2020; and
 
     - **(ii)** is located in an overseas jurisdiction that has sufficient AML/CFT systems:
 
@@ -71,5 +71,7 @@
 - Section 18(1)﻿(b): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 18(1)﻿(c): amended, on 5 December 2013, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 18(2): replaced, on 11 August 2017, by section 12(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 18(2)﻿(b): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 18(2)﻿(g): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 18(2)﻿(m)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 18(3A): inserted, on 11 August 2017, by section 12(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
