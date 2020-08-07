@@ -8,4 +8,8 @@
 
 - **(2)** The Minister may give directions as to any further distribution of the report or any part of the report, and as to its availability for viewing.
 
-- **(3)** The Minister must consult with the Board before giving directions as to the distribution or availability of the report or any part of it to persons other than other Ministers or persons within the public service (as defined in section 27 of the State Sector Act 1988).
+- **(3)** The Minister must consult with the Board before giving directions as to the distribution or availability of the report or any part of it to persons other than other Ministers or persons within the public service (as defined in section 10 of the Public Service Act 2020).
+
+## History
+
+- Section 44(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

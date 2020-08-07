@@ -24,7 +24,7 @@
 
   - **(b)** in relation to livestock or meat products of kinds specified in the request.
 
-- **(5)** Instead of requesting any information under subsection (1), the Board may request it from the person holding office under the State Sector Act 1988 as the chief executive of the department of State referred to in section 268 of the Customs and Excise Act 2018; and in that case (notwithstanding any enactment to the contrary) the chief executive may cause to be supplied to the Board such of that information as is available to the chief executive.
+- **(5)** Instead of requesting any information under subsection (1), the Board may request it from the person holding office under the Public Service Act 2020 as the chief executive of the department of State referred to in section 268 of the Customs and Excise Act 2018; and in that case (notwithstanding any enactment to the contrary) the chief executive may cause to be supplied to the Board such of that information as is available to the chief executive.
 
 - **(6)** The Board may require information under this section, and use the information obtained, only for the purpose of carrying out its function described in section 8(1)﻿(a).
 
@@ -58,4 +58,5 @@
 
 ## History
 
+- Section 65(5): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 65(5): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
