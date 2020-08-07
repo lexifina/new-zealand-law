@@ -8,4 +8,8 @@
 
 - **(2)** An employee who is identified under subclause (1) must be offered an alternative position by the Commission.
 
-- **(3)** In this clause, **alternative position** means a position with the Commission that satisfies the requirements set out in section 61A(1)﻿(b)﻿(i) to (v) of the State Sector Act 1988.
+- **(3)** In this clause, **alternative position** means a position with the Commission that satisfies the requirements set out in section 88(1)﻿(b) of the Public Service Act 2020.
+
+## History
+
+- Schedule 1 clause 1(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
