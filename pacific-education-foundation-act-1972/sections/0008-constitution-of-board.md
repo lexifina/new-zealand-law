@@ -12,7 +12,7 @@
 
   - **(d)** 5 other members, to be appointed jointly by the Minister and the Minister for Pacific Peoples after consultation with those Pacific communities that the Ministers consider it appropriate to consult.
 
-- **(3)** If a member who is an employee of the Public Service is absent from any meeting, the member may authorise another employee to attend the meeting in the member’s place (and the employee is, for the purposes of the meeting, a member of the Board).
+- **(3)** If a member who is an employee of the public service is absent from any meeting, the member may authorise another employee to attend the meeting in the member’s place (and the employee is, for the purposes of the meeting, a member of the Board).
 
 - **(4)** If a member appointed under subsection (2)﻿(d) is absent from any meeting, the member may authorise any other person to attend the meeting in the member’s place (and the person is, for the purposes of the meeting, a member of the Board).
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 8: replaced, on 29 October 2016, by section 85 of the Education Legislation Act 2016 (2016 No 72).
+- Section 8(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

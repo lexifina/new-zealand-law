@@ -30,8 +30,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a descendant of a person described in paragraph (a)
 
-**Public Service** has the same meaning as in section 2 of the State Sector Act 1988.
+**public service** has the same meaning as in section 10 of the Public Service Act 2020.
 
 ## History
 
 - Section 2: replaced, on 29 October 2016, by section 78 of the Education Legislation Act 2016 (2016 No 72).
+- Section 2 *public service*: replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

@@ -26,6 +26,6 @@
 
   - **(b)** all income derived from the administration of property held by or on behalf of the Foundation:
 
-  - **(c)** all money derived from the leasing of land under section 19:
+  - **(c)** all money derived from the leasing of land under section 19:
 
   - **(d)** all other money not forming part of the capital of the Foundation.

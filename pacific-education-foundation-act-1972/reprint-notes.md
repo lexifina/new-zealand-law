@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Education Legislation Act 2016 (2016 No 72):
 Part 2 subpart 3
 
@@ -33,8 +35,6 @@ Public Trust Act 2001 (2001 No 100): section 170(1)
 Public Audit Act 2001 (2001 No 10): sections 52, 53
 
 Trustee Amendment Act 1988 (1988 No 119): section 14(1)
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Pacific Islands Polynesian Education Foundation Amendment Act 1975 (1975 No 96)
 
