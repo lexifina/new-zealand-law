@@ -1,6 +1,6 @@
 # Section 52: Inspection of cemeteries
 
-- **(1)** An employee of the Public Service appointed by the Minister for the purpose, or any person designated as a Health Protection Officer under the Health Act 1956, may inspect any cemetery or any portion of a cemetery exclusively set apart for any denomination in order to—
+- **(1)** An employee of the public service appointed by the Minister for the purpose, or any person designated as a Health Protection Officer under the Health Act 1956, may inspect any cemetery or any portion of a cemetery exclusively set apart for any denomination in order to—
 
   - **(a)** ascertain the state and condition of it; and
 
@@ -15,4 +15,5 @@
 ## History
 
 - Section 52(1) substituted, on 22 October 2003, by section 4 of the Burial and Cremation Amendment Act 2003 (2003 No 63).
+- Section 52(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 52(3): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
