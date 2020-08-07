@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
+
 Education and Training Act 2020 (2020 No 38): section 668
 
 Land Transport (Rail) Legislation Act 2020 (2020 No 33): section 16
