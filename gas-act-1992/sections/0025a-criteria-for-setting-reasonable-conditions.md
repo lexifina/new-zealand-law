@@ -24,6 +24,9 @@
 
 - **(4)** If the cost to the gas operator of complying with a condition referred to in subsection (3) is higher than it would have been if there were not a requirement to increase amenity values, then the person imposing the condition must pay that increase in cost.
 
+- **(5)** In subsection (3), a reference to a district plan includes a reference to a development plan under the Urban Development Act 2020.
+
 ## History
 
 - Section 25A: inserted, on 6 August 2010, by section 19 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 25A(5): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).

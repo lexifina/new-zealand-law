@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Urban Development Act 2020 (2020 No 42): section 300
+
+Public Service Act 2020 (2020 No 40): section 135
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):

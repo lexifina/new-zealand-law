@@ -14,7 +14,7 @@
 
 - **(7)** Subsection (8) applies if, pursuant to section 6A(3) and (4), the Secretary may exercise the power conferred by this section in relation to a matter specified in a *Gazette* notice under section 6A(2).
 
-- **(8)** Despite section 41 of the State Sector Act 1988, the Secretary must not delegate to any person the power conferred by this section.
+- **(8)** Despite clauses 2 and 3 of Schedule 6 of the Public Service Act 2020, the Secretary must not delegate to any person the power conferred by this section.
 
 ## History
 
@@ -22,3 +22,4 @@
 - Section 41(6): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 41(7): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 41(8): inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 41(8): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
