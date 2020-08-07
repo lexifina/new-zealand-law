@@ -16,8 +16,8 @@
 
   and the provisions of that Act shall apply accordingly.
 
-- **(6)** No person shall, by reason only of being a member of a committee, be regarded as being employed in the State services for the purposes of the State Sector Act 1988 or in the Government service for the purposes of the Government Superannuation Fund Act 1956.
+- **(6)** No person shall, by reason only of being a member of a committee, be regarded as being employed in the State services for the purposes of the Public Service Act 2020 or in the Government service for the purposes of the Government Superannuation Fund Act 1956.
 
 ## History
 
-- Section 33(6): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).
+- Section 33(6): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

@@ -5,7 +5,7 @@
 - **(2)** The Commissioner may summon before the Commissioner and examine on oath any person who in the Commissioner's opinion is able to give any such information, and for that purpose may administer an oath.
   Every such examination by the Commissioner shall be deemed to be a judicial proceeding within the meaning of section 108 of the Crimes Act 1961 (which relates to perjury).
 
-- **(3)** Any person who is bound by the provisions of any enactment (other than the State Sector Act 1988 and the Official Information Act 1982) to maintain secrecy in relation to any matter or not to disclose any matter shall not be required to—
+- **(3)** Any person who is bound by the provisions of any enactment (other than the Public Service Act 2020 and the Official Information Act 1982) to maintain secrecy in relation to any matter or not to disclose any matter shall not be required to—
 
   - **(a)** supply any information to the Commissioner; or
 
@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 19(3): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).
+- Section 19(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 19(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

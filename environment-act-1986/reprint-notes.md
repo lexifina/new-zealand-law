@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Intelligence and Security Act 2017 (2017 No 10): section 335
 
 Radiation Safety Act 2016 (2016 No 6): section 99
