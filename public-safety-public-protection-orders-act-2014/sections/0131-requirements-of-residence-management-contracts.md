@@ -22,4 +22,8 @@
 
   - **(d)** all relevant international obligations and standards; and
 
-  - **(e)** the requirements of sections 56(1) and (2) and 58(3) of the State Sector Act 1988 (which relate to personnel and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act and as if those requirements applied, not only in respect of employees of a contractor, but in respect of all staff members of a contract residence.
+  - **(e)** the requirements of sections 73 and 74(2) of the Public Service Act 2020 (which relate to personnel and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act and as if those requirements applied, not only in respect of employees of a contractor, but in respect of all staff members of a contract residence.
+
+## History
+
+- Section 131(2)﻿(e): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

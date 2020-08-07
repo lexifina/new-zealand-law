@@ -20,7 +20,7 @@
 
   - **(b)** been finally disposed of.
 
-- **(3)** The Commissioner of Police or, as the case may be, the chief executive of a department of State specified in Schedule 1 of the State Sector Act 1988 must take all practicable steps to ensure that every recording of a resident call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings (or no further proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
+- **(3)** The Commissioner of Police or, as the case may be, the chief executive or board of a public service agency must take all practicable steps to ensure that every recording of a resident call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings (or no further proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
 
 - **(4)** Nothing in subsections (1) and (3) applies to any record of any information adduced in proceedings in any court or tribunal.
 
@@ -33,3 +33,14 @@
 - **(6)** If this subsection applies, an authorised person may arrange for the recording or recordings that are not required to be destroyed or completely erased to be copied, so that the copy or copies may be retained and all the recordings may be destroyed or completely erased.
 
 - **(7)** Any copy made in accordance with subsection (6) is admissible in evidence to the same extent that the destroyed recording it is a copy of would have been.
+
+- **(8)** For the purpose of subsection (3),—
+
+  - **(a)** **public service agency** has the meaning given to it in section 5 of the Public Service Act 2020:
+
+  - **(b)** if the recording referred to in subsection (3) is held by a departmental agency or an interdepartmental executive board (within the meaning of those terms in section 5 of the Public Service Act 2020), compliance with that subsection is the responsibility of its host department or, as the case may be, servicing department.
+
+## History
+
+- Section 59(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 59(8): inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

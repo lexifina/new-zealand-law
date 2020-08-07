@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016
