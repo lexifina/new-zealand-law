@@ -1,6 +1,6 @@
 # Section 222: Reports in relation to cost recovery
 
-- **(1)** The annual report of the Ministry of Justice prepared in accordance with the provisions of the State Sector Act 1988 must include, in relation to the financial year to which the report relates, a statement of—
+- **(1)** The annual report of the Ministry of Justice prepared in accordance with the provisions of the Public Service Act 2020 must include, in relation to the financial year to which the report relates, a statement of—
 
   - **(a)** the amount received from the New Zealand Law Society by way of levy under section 217; and
 
@@ -14,4 +14,9 @@
 
   - **(f)** the amount held in the Legal Complaints Review Officer Trust Account at the end of that financial year.
 
-- **(2)** The annual report of the Ministry of Justice prepared in accordance with the provisions of the State Sector Act 1988 must include a statement of the total amount expended by that Ministry in the financial year to which the report relates in meeting the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer.
+- **(2)** The annual report of the Ministry of Justice prepared in accordance with the provisions of the Public Service Act 2020 must include a statement of the total amount expended by that Ministry in the financial year to which the report relates in meeting the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer.
+
+## History
+
+- Section 222(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 222(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes,—
 
-  - **(i)** in the case of a department, the head of the department and a chief executive appointed under the State Sector Act 1988; and
+  - **(i)** in the case of a department, the head of the department and a chief executive appointed under the Public Service Act 2020; and
 
   - **(ii)** in the case of a Crown entity, the chief executive officer of the Crown entity; and
 
@@ -448,6 +448,7 @@ whether of New Zealand or any other country
 
 ## History
 
+- Section 6 *chief executive* paragraph (b)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 6 *community law centre*: substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 6 *conveyancing* paragraph (d): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 6 *conveyancing* paragraph (f): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
