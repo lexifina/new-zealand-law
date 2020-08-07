@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
 **valuer** means a valuer of land
 
-**Valuer-General** means the Valuer-General appointed under the State Sector Act 1988.
+**Valuer-General** means the Valuer-General appointed under the Public Service Act 2020.
 
 > Section 2 *Minister*: replaced, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 
@@ -29,3 +29,5 @@ In this Act, unless the context otherwise requires,—
 > Section 2 *urban valuer*: repealed, on 13 December 1968, by section 2(1)﻿(a) of the Valuers Amendment Act 1968 (1968 No 115).
 
 > Section 2 *Valuer-General*: replaced, on 15 December 2005, by section 3 of the Valuers Amendment Act 2005 (2005 No 117).
+
+> Section 2 *Valuer-General*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
