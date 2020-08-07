@@ -36,7 +36,7 @@
 
   - **(jd)** any gift to an organisation that is—
 
-    - **(i)** part of the State Services as defined in section 2 of the State Sector Act 1988; and
+    - **(i)** part of the State Services as defined in section 5 of the Public Service Act 2020; and
 
     - **(ii)** not an educational institution; and
 
@@ -87,6 +87,7 @@
 - Section 73(2)﻿(jc): inserted, on 1 July 2008, by section 57(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 73(2)﻿(jc): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 73(2)﻿(jd): inserted, on 7 September 2010, by section 195(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 73(2)﻿(jd)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 73(2)﻿(k): inserted, on 10 April 1995 (applying with respect to gifts made on or after that date), by section 2(1) of the Estate and Gift Duties Amendment Act 1995 (1995 No 23).
 - Section 73(2)﻿(ka): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 73(2)﻿(kb): inserted (with effect on 1 July 2008), on 7 September 2010, by section 195(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
