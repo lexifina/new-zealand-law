@@ -12,6 +12,6 @@
 
   **Minister** means the Minister of Fisheries and Aquaculture
 
-  **Upper Waipa River** includes the waters that flow into and form part of the Waipa River as they are described in section 3(2)(a)
+  **Upper Waipa River** includes the waters that flow into and form part of the Waipa River as they are described in section 3(2)﻿(a)
 
-  **Waipa River** includes the waters that flow into and form part of the Waipa River as they are described in section 3(2)(a).
+  **Waipa River** includes the waters that flow into and form part of the Waipa River as they are described in section 3(2)﻿(a).

@@ -6,13 +6,13 @@
 
   - **(a)** meet no less than twice each year to—
 
-    - **(i)** discuss and agree the priorities for the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991:
+    - **(i)** discuss and agree the priorities for the monitoring of those matters set out in section 35(2)﻿(a) to (e) of the Resource Management Act 1991:
 
-    - **(ii)** discuss and agree the methods for and extent of the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991:
+    - **(ii)** discuss and agree the methods for and extent of the monitoring of those matters set out in section 35(2)﻿(a) to (e) of the Resource Management Act 1991:
 
-    - **(iii)** discuss the potential for the Trust to participate in the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991:
+    - **(iii)** discuss the potential for the Trust to participate in the monitoring of those matters set out in section 35(2)﻿(a) to (e) of the Resource Management Act 1991:
 
-  - **(b)** meet no less than twice each year to discuss appropriate responses to address the outcomes of the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991, including—
+  - **(b)** meet no less than twice each year to discuss appropriate responses to address the outcomes of the monitoring of those matters set out in section 35(2)﻿(a) to (e) of the Resource Management Act 1991, including—
 
     - **(i)** the potential for review of Resource Management Act 1991 planning documents; and
 

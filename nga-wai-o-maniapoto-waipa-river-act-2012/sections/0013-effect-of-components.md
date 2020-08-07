@@ -6,7 +6,7 @@
 
   - **(a)** a conservation management plan under section 17E; and
 
-  - **(b)** a freshwater fisheries management plan under section 17J.
+  - **(b)** a freshwater fisheries management plan under section 17J.
 
 - **(3)** The fisheries component is a fisheries plan under section 11A of the Fisheries Act 1996.
 

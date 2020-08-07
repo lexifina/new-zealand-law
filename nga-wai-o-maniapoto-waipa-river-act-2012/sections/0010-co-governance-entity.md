@@ -16,7 +16,7 @@
 
 ### Requesting call-in
 
-- **(3)** The following provisions apply when the co-governance entity is considering requesting the call-in of an application relating to the Upper Waipa River (under subsection (1)'s application of section 23(2)(h) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and section 24(2)(h) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
+- **(3)** The following provisions apply when the co-governance entity is considering requesting the call-in of an application relating to the Upper Waipa River (under subsection (1)'s application of section 23(2)﻿(h) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and section 24(2)﻿(h) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
 
   - **(a)** the co-governance entity must consult the Trust about whether a call-in should be requested:
 
@@ -24,7 +24,7 @@
 
 ### Appointing members to hearing committees
 
-- **(4)** The following provisions apply to the co-governance entity's decision on appointees to hear an application relating to the Upper Waipa River (under subsection (1)'s application of section 28(2)(b) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and section 29(2)(b) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
+- **(4)** The following provisions apply to the co-governance entity's decision on appointees to hear an application relating to the Upper Waipa River (under subsection (1)'s application of section 28(2)﻿(b) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and section 29(2)﻿(b) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
 
   - **(a)** the co-governance entity must consult the Trust about who should be appointed:
 
@@ -68,7 +68,7 @@
 
 ### Recommendations for appointments by Council and territorial authorities
 
-- **(7)** The following provisions apply when the Council and the territorial authorities are recommending a person for appointment to the co-governance entity (under subsection (1)'s application of clause 2(1)(f) or (g) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(1)(f) or (g) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
+- **(7)** The following provisions apply when the Council and the territorial authorities are recommending a person for appointment to the co-governance entity (under subsection (1)'s application of clause 2(1)﻿(f) or (g) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(1)﻿(f) or (g) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
 
   - **(a)** the Council and the territorial authorities must apply clause 2(3) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(3) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010:
 
@@ -76,7 +76,7 @@
 
 ### Appointments by Minister
 
-- **(8)** The following provisions apply when the Minister is considering whom to appoint to the co-governance entity (under subsection (1)'s application of clause 2(1)(h) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(1)(h) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
+- **(8)** The following provisions apply when the Minister is considering whom to appoint to the co-governance entity (under subsection (1)'s application of clause 2(1)﻿(h) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(1)﻿(h) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010):
 
   - **(a)** the Minister must apply clause 2(2) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2(2) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010:
 
@@ -96,15 +96,15 @@
 
 ### Maniapoto vacancy in membership
 
-- **(10)** Clause 5(2) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (as applied by subsection (1)) does not apply to a vacancy caused because the appointer named in clause 2(1)(e) of Schedule 6 has not appointed a member or has not appointed a successor to a member.
+- **(10)** Clause 5(2) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (as applied by subsection (1)) does not apply to a vacancy caused because the appointer named in clause 2(1)﻿(e) of Schedule 6 has not appointed a member or has not appointed a successor to a member.
   Instead, if such a vacancy arises and lasts at least 3 weeks, the chairperson of the Trust is the member or the successor to the member.
 
 ### Publication of notices in Waikato region
 
-- **(11)** Clause 7(5)(a) and (b) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 7(5)(a) and (b) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 (as applied by subsection (1)) are expanded for the purposes of this Act by the addition of and in the area marked C on SO plan 409144.
+- **(11)** Clause 7(5)﻿(a) and (b) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 7(5)﻿(a) and (b) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 (as applied by subsection (1)) are expanded for the purposes of this Act by the addition of and in the area marked C on SO plan 409144.
 
 ### Quorum
 
 - **(12)** Clause 8(6) of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 8(6) of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 (as applied by subsection (1)) are expanded for the purposes of this Act by the addition of the following sentence:
 
-  If the meeting is considering matters affecting the Upper Waipa River, the quorum must include the member appointed under clause 2(1)(e).
+  If the meeting is considering matters affecting the Upper Waipa River, the quorum must include the member appointed under clause 2(1)﻿(e).

@@ -52,7 +52,7 @@
 
   **deed** means the deed in relation to co-governance and co-management of the Waipa River between the Crown and Maniapoto and the Maniapoto Maori Trust Board dated 27 September 2010
 
-  **department** has the meaning given to it by the State Sector Act 1988
+  **department** has the meaning given to it by the Public Service Act 2020
 
   **effective date** means the date that is 20 business days after the commencement date
 
@@ -127,3 +127,4 @@
 ## History
 
 - Section 5(2) *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 5(2) *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
