@@ -48,7 +48,7 @@
 
     - **(ii)** a person accredited for a particular function under section 103(7):
 
-  - **(g)** a certificate purporting to be signed by any person authorised by this Act, the State Sector Act 1988, or the Local Government Act 2002 to delegate to any person (or people of any kind or description) the exercise or performance of any power or function under this Act stating that—
+  - **(g)** a certificate purporting to be signed by any person authorised by this Act, the Public Service Act 2020, or the Local Government Act 2002 to delegate to any person (or people of any kind or description) the exercise or performance of any power or function under this Act stating that—
 
     - **(i)** the person has delegated the exercise or performance of the power or function under this Act specified in the certificate to the person specified in the certificate; or
 
@@ -98,5 +98,6 @@
 - Section 161(2)﻿(e)﻿(ii): amended, on 18 September 2012, by section 72(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 161(2)﻿(e)﻿(iii): inserted, on 26 March 2015, by section 8(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 161(2)﻿(f): replaced, on 26 March 2015, by section 8(6) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)﻿(g): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 161(2)﻿(g): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 161(2)﻿(j): inserted, on 18 September 2012, by section 72(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).

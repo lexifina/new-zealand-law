@@ -16,7 +16,7 @@
 
 - **(4)** A person shall not be appointed as an inspector or an authorised person unless the person has appropriate experience, technical competence, and qualifications relevant to the area of responsibilities proposed to be allocated to that person.
 
-- **(5)** Inspectors or authorised persons appointed under this section may, but need not, be persons who are employed under the State Sector Act 1988 or by a regional council.
+- **(5)** Inspectors or authorised persons appointed under this section may, but need not, be persons who are employed under the Public Service Act 2020 or by a regional council.
 
 - **(6)** Inspectors and authorised persons may be authorised on their appointment to exercise all of the powers conferred on inspectors and authorised persons under this Act, or the regulations, or only such of those powers as are specified in their instruments of appointment or subsequently by written notice.
 
@@ -39,6 +39,7 @@
 - Section 103(3): amended, on 18 September 2012, by section 40(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 103(3): amended, on 26 November 1997, by section 68(2)﻿(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 103(4): amended, on 8 July 2003, by section 13(1)﻿(a) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 103(5): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 103(5): amended, on 8 July 2003, by section 13(1)﻿(b) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 103(6): amended, on 26 November 1997, by section 68(2)﻿(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 103(7): replaced, on 8 July 2003, by section 13(2) of the Biosecurity Amendment Act 2003 (2003 No 38).

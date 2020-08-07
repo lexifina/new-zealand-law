@@ -54,7 +54,7 @@
 
   **border infringement offence** means an infringement offence specified as a border infringement offence by regulations made under this Act
 
-  **chief executive** means the head of a department; and includes a chief executive appointed under the State Sector Act 1988
+  **chief executive** means the head of a department; and includes a chief executive appointed under the Public Service Act 2020
 
   **chief technical officer** means a person appointed a chief technical officer under section 101
 
@@ -92,7 +92,7 @@
 
   **craft risk management standard** means a standard issued under section 24G
 
-  **department** has the same meaning as in the State Sector Act 1988
+  **department** has the same meaning as in section 5 of the Public Service Act 2020
 
   **Director-General** means the chief executive of the Ministry
 
@@ -461,12 +461,14 @@
 - Section 2(1) *biosecurity database*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *biosecurity law*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *border infringement offence*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 2(1) *chief executive*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *compliance order*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *confine*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *containment facility*: replaced, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *craft*: replaced, on 18 September 2012, by section 4(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *craft risk management plan*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *craft risk management standard*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 2(1) *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *designated port of entry*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *EEZ*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *effects*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
