@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Urban Development Act 2020 (2020 No 42): section 300
+
 Telecommunications (New Regulatory Framework) Amendment Act 2018
 
 Telecommunications (Property Access and Other Matters) Amendment Act 2017
