@@ -8,5 +8,5 @@ This Act comes into force as follows:
 
 ## History
 
-- Section 2(b): Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (except sections 22–34, 88–91, and 96 and Schedules 4–6 and 8 brought into force, on 24 September 2010, by the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act Commencement Order 2010 (SR 2010/266).
+- Section 2(b): Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (except sections 22–34, 88–91, and 96 and Schedules 4–6 and 8 brought into force, on 24 September 2010, by clause 2 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act Commencement Order 2010 (SR 2010/266).
 - Section 2(b): sections 22–34, 88–91, and 96 and Schedules 4–6 and 8 brought into force, on 25 November 2010, by clause 2(a) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act and Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act Commencement Order 2010 (SR 2010/379).

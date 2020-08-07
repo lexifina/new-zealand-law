@@ -6,7 +6,7 @@
 
   - **(b)** a note under section 13(3) must be deleted from the computer freehold registers for the managed properties by the Registrar-General as soon as practicable on or after the settlement date.
 
-- **(2)** In relation to the Conservation Act 1987, a vesting under section 74 of this Act is not a disposition for the purposes of Part 4A.
+- **(2)** In relation to the Conservation Act 1987, a vesting under section 74 of this Act is not a disposition for the purposes of Part 4A.
 
 - **(3)** In relation to the Crown Minerals Act 1991, a vesting under section 74 of this Act does not—
 

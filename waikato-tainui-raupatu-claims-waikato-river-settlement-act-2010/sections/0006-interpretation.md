@@ -78,7 +78,7 @@
 
   **Crown entity** has the meaning given to it by the Crown Entities Act 2004
 
-  **department** has the meaning given to it by the State Sector Act 1988
+  **department** has the meaning given to it by the Public Service Act 2020
 
   **financial year** has the meaning given to it by the Public Finance Act 1989
 
@@ -219,4 +219,5 @@
 ## History
 
 - Section 6(3) *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 6(3) *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 6(3) *mixed ownership model company*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
