@@ -3,7 +3,7 @@
 *Made under Section 8(1)*
 
 1964, No 135—The Education Act 1964:
-Sections 61(1)(b), 70(d), 137 to 147, 150 to 155, 165AA, 167 to 173, 203(3) and (4).
+Sections 61(1)﻿(b), 70(d), 137 to 147, 150 to 155, 165AA, 167 to 173, 203(3) and (4).
 (Reprinted 1975, Vol 3, p 1699.)
 
 1968, No 11—The Education Amendment Act 1968:

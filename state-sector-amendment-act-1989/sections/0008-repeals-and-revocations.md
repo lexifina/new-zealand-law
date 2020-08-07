@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (3) was repealed, as from 1 January 1992, by section 35(3)(b) Education Amendment Act (No 4) 1991 (1991 No 136).
+- Subsection (3) was repealed, as from 1 January 1992, by section 35(3)﻿(b) Education Amendment Act (No 4) 1991 (1991 No 136).
