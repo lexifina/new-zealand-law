@@ -1,6 +1,6 @@
 # Section 80: Deputy Registrar-General
 
-- **(1)** There shall from time to time be appointed under the State Sector Act 1988 1 or more Deputy Registrars-General as may be desirable for the effective and efficient administration of this Act.
+- **(1)** There shall from time to time be appointed under the Public Service Act 2020 1 or more Deputy Registrars-General as may be desirable for the effective and efficient administration of this Act.
 
 - **(2)** Subject to the control of the Registrar-General, a Deputy Registrar-General has and may exercise and perform any of the powers, functions, and duties of the Registrar-General.
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 80(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 80(3)﻿(b): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

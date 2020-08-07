@@ -4,7 +4,7 @@
 
 - **(2)** Appointments under subsection (1) shall,—
 
-  - **(a)** in the case of persons who on their appointment will become employed in the Public Service, be in accordance with the State Sector Act 1988; and
+  - **(a)** in the case of persons who on their appointment will become employed in the public service, be in accordance with the Public Service Act 2020; and
 
   - **(b)** in every other case, be in writing under the hand of the Registrar-General, specifying either—
 
@@ -17,4 +17,5 @@
 ## History
 
 - Section 81(1): amended, on 24 January 2009, by section 31(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 81(2)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 81(2)﻿(c): amended, on 24 January 2009, by section 31(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

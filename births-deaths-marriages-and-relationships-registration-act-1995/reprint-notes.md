@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Family Violence (Amendments) Act 2018 (2018 No 47): sections 33, 34
 
 Social Security Act 2018 (2018 No 32): section 459
