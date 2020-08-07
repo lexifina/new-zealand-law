@@ -12,4 +12,4 @@
 
   - **(b)** any period recognised by the chief executive of the Iwi Transition Agency or the chief executive of the Ministry of Maori Affairs as continuous service in the Iwi Transition Agency or the Ministry of Maori Affairs shall be deemed to have been a period of continuous service in the Ministry of Maori Development.
 
-- **(3)** No person who becomes, by virtue of subsection (1)(a), a person employed in the Ministry of Maori Development shall be entitled to any payment or other benefit by reason only of that person having ceased to be a person employed in the Iwi Transition Agency or the Ministry of Maori Affairs.
+- **(3)** No person who becomes, by virtue of subsection (1)﻿(a), a person employed in the Ministry of Maori Development shall be entitled to any payment or other benefit by reason only of that person having ceased to be a person employed in the Iwi Transition Agency or the Ministry of Maori Affairs.
