@@ -6,9 +6,9 @@
 
   **Armed Forces** has the meaning given to it by section 2 of the Defence Act 1990
 
-  **Crown service under the New Zealand Government** means the service of the Crown under the Government of New Zealand or under the Government of a New Zealand mandated territory or New Zealand trust territory, whether that service is in any part of Her Majesty's realms and territories or elsewhere; and includes employment in any of the State Services, as that term is defined in section 2 of the State Sector Act 1988
+  **Crown service under the New Zealand Government** means the service of the Crown under the Government of New Zealand or under the Government of a New Zealand mandated territory or New Zealand trust territory, whether that service is in any part of Her Majesty's realms and territories or elsewhere; and includes employment in any of the State Services, as that term is defined in section 5 of the Public Service Act 2020
 
-  **employee** has the meaning given to it by section 2 of the State Sector Act 1988, except that it includes—
+  **employee** has the meaning given to it by section 5 of the Public Service Act 2020, except that it includes—
 
   - **(a)** any chief executive
 
@@ -41,7 +41,9 @@
 ## History
 
 - Section 2(1) *Armed Forces*: inserted, on 18 November 1992, by section 2(2) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 2(1) *Crown service under the New Zealand Government*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *Crown service under the New Zealand Government*: amended, on 18 November 1992, by section 2(1) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 2(1) *employee*: inserted, on 18 November 1992, by section 2(2) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 2(1) *employee*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *employee* paragraph (b): repealed, on 25 January 2005, by section 19(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2(1) *ordinarily resident*: repealed, on 21 April 2005, by section 3 of the Citizenship Amendment Act 2005 (2005 No 43).
