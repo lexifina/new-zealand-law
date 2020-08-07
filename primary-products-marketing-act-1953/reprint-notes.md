@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
@@ -32,8 +34,6 @@ Primary Products Marketing Amendment Act 1993 (1993 No 152)
 State Sector Amendment Act (No 2) 1989 (1989 No 136): section 33(1)
 
 Land Tax Amendment Act 1989 (1989 No 50): section 10
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Primary Products Marketing Amendment Act 1987 (1987 No 48)
 
