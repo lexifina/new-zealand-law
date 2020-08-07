@@ -11,7 +11,7 @@
 
 - **(5)** Any person appointed under subsection (2) shall, on the expiration of the term of his appointment, or on the sooner expiry of his appointment by removal from office or resignation, surrender to the Director-General his warrant of appointment.
 
-- **(6)** No person appointed under subsection (2) shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
+- **(6)** No person appointed under subsection (2) shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the Public Service Act 2020 or the Government Superannuation Fund Act 1956.
 
 - **(7)** Every person declared to be an officer under subsection (1) shall have and may exercise, in respect of supervising, administering, and enforcing the provisions of this Act, all the powers that a warranted officer has in relation to supervising, administering, and enforcing the provisions of the Conservation Act 1987.
 
@@ -25,7 +25,7 @@
 
 - Section 11(1): amended, on 1 October 2001, pursuant to section 314(1)﻿(v) of the Fisheries Act 1996 (1996 No 88).
 - Section 11(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 11(6): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 11(6): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 11(7): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 11(8): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 11(10): amended, on 1 October 2001, pursuant to section 314(1)﻿(v) of the Fisheries Act 1996 (1996 No 88).

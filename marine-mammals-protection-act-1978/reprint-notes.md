@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Conservation (Infringement System) Act 2018 (2018 No 61):
 Part 2
 
@@ -52,8 +54,6 @@ Marine Mammals Protection Amendment Act 1994 (1994 No 111)
 Maritime Transport Act 1994 (1994 No 104): section 203
 
 Conservation Law Reform Act 1990 (1990 No 31): sections 106, 107
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
 
