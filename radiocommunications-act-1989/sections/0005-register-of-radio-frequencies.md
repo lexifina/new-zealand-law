@@ -4,4 +4,4 @@ The Registrar must establish and maintain a register for the purpose of maintain
 
 ## History
 
-- Section 5: substituted, on 12 October 2001, by section 4 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 5: substituted, on 12 October 2001, by section 4 of the Radiocommunications Amendment Act 2000 (2000 No 8).

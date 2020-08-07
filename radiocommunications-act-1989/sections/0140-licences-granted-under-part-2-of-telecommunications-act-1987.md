@@ -4,4 +4,4 @@ Every licence granted under Part 2 of the Telecommunications Act 1987 and in for
 
 ## History
 
-- Section 140: amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 140: amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

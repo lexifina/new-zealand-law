@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 145(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 145(3): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 145(3)﻿(a)﻿(i): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 145(3)﻿(a)﻿(ii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 145(4): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 145(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 145(3): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 145(3)﻿(a)﻿(i): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 145(3)﻿(a)﻿(ii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 145(4): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

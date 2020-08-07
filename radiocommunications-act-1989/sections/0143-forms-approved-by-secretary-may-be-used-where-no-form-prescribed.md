@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 143: expired, on 1 April 1990, by section 143(2).
+- Section 143: expired, on 1 April 1990, by section 143(2).

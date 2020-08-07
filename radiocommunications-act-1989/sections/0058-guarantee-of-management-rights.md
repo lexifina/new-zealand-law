@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 58(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 58(3): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 58(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 58(3): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

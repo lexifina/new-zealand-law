@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 102(1): amended, on 12 October 2001, by section 31(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 102(2): substituted, on 12 October 2001, by section 31(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 102(1): amended, on 12 October 2001, by section 31(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 102(2): substituted, on 12 October 2001, by section 31(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 64(1): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 64(1): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 64(3): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

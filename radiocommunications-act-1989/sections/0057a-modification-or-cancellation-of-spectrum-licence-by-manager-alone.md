@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 57A: inserted, on 12 October 2001, by section 25 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 57A: inserted, on 12 October 2001, by section 25 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 57A(1): amended, on 31 August 2012, by section 5(1) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 - Section 57A(2): repealed, on 31 August 2012, by section 5(2) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 - Section 57A(4): inserted, on 31 August 2012, by section 5(3) of the Radiocommunications Amendment Act 2012 (2012 No 65).

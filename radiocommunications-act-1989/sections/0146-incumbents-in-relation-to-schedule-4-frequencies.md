@@ -27,8 +27,8 @@
 ## History
 
 - Section 146(1)﻿(a)﻿(i): substituted, on 30 June 1995, by section 3 of the Radiocommunications Amendment Act 1995 (1995 No 38).
-- Section 146(1)﻿(a)﻿(i): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 146(1)﻿(a)﻿(ii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 146(1)﻿(b)﻿(i): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 146(1)﻿(b)﻿(ii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 146(1)﻿(b)﻿(iii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 146(1)﻿(a)﻿(i): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 146(1)﻿(a)﻿(ii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 146(1)﻿(b)﻿(i): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 146(1)﻿(b)﻿(ii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 146(1)﻿(b)﻿(iii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

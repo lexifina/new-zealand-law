@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 8: repealed, on 15 December 2005, by section 5 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
+- Section 8: repealed, on 15 December 2005, by section 5 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).

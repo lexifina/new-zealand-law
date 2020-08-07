@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 110: substituted, on 12 October 2001, by section 36 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 110: substituted, on 12 October 2001, by section 36 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 110 heading: amended, on 19 December 2002, by section 6(1) of the Radiocommunications Amendment Act 2002 (2002 No 74).
 - Section 110(1): substituted, on 19 December 2002, by section 6(2) of the Radiocommunications Amendment Act 2002 (2002 No 74).
 - Section 110(2): amended, on 19 December 2002, by section 6(3) of the Radiocommunications Amendment Act 2002 (2002 No 74).

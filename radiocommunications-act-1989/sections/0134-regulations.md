@@ -69,20 +69,20 @@
 - Section 134(1)﻿(a): amended, on 7 July 2010, by section 6(1) of the Radiocommunications Amendment Act 2010 (2010 No 80).
 - Section 134(1)﻿(b): amended, on 7 July 2010, by section 6(2) of the Radiocommunications Amendment Act 2010 (2010 No 80).
 - Section 134(1)﻿(c): amended, on 7 July 2010, by section 6(3) of the Radiocommunications Amendment Act 2010 (2010 No 80).
-- Section 134(1)﻿(d): repealed, on 12 October 2001, by section 47(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)﻿(e): substituted, on 31 October 2006, by section 30(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 134(1)﻿(g): substituted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(d): repealed, on 12 October 2001, by section 47(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(e): substituted, on 31 October 2006, by section 30(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1)﻿(g): substituted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 134(1)﻿(g): amended, on 7 July 2010, by section 6(4) of the Radiocommunications Amendment Act 2010 (2010 No 80).
-- Section 134(1)﻿(ga): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)﻿(gb): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)﻿(gc): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)﻿(gd): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)﻿(j): substituted, on 12 October 2001, by section 47(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)﻿(ja): inserted, on 12 October 2001, by section 47(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)﻿(jb): substituted, on 31 October 2006, by section 30(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 134(1A): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 134(1B): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 134(1C): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1)﻿(ga): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(gb): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(gc): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(gd): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(j): substituted, on 12 October 2001, by section 47(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(ja): inserted, on 12 October 2001, by section 47(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(jb): substituted, on 31 October 2006, by section 30(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1A): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1B): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1C): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 134(1D): inserted, on 29 July 2008, by section 5(1) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
 - Section 134(2): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
 - Section 134(3): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).

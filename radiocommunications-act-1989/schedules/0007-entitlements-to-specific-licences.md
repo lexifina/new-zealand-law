@@ -35,4 +35,4 @@
 | 98.3 MHz | University of Canterbury Students Association |  | Christchurch |
 | 99.4 MHz | Massey University Students Association |  | Palmerston North |
 
-> Schedule 7: amended, on 26 September 2006, by section 99(2) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
+> Schedule 7: amended, on 26 September 2006, by section 99(2) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).

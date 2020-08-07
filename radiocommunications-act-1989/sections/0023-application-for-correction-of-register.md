@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 23(1): substituted, on 31 October 2006, by section 8 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 23(1): substituted, on 31 October 2006, by section 8 of the Radiocommunications Amendment Act 2006 (2006 No 54).

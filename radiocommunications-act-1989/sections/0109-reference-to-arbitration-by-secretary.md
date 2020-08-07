@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 109: substituted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 109(1): amended, on 31 October 2006, by section 26 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 109: substituted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 109(1): amended, on 31 October 2006, by section 26 of the Radiocommunications Amendment Act 2006 (2006 No 54).

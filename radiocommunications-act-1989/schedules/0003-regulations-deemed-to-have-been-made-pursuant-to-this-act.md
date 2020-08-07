@@ -1,6 +1,6 @@
 # Schedule 3: Regulations deemed to have been made pursuant to this Act
 
-*Made under s 141*
+*Made under s 141*
 
 ### Radio Regulations 1987 (SR 1987/412)
 

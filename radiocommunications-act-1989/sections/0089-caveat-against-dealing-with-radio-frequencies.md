@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 89(1)﻿(a)﻿(ii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 89(1)﻿(b)﻿(ii): amended, on 31 October 2006, by section 24 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 89(1)﻿(a)﻿(ii): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 89(1)﻿(b)﻿(ii): amended, on 31 October 2006, by section 24 of the Radiocommunications Amendment Act 2006 (2006 No 54).

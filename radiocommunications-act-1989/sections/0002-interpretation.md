@@ -165,13 +165,13 @@
 ## History
 
 - Section 2(1): substituted, on 12 October 2001, by section 3 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 2(1) *co-channel emissions*: amended, on 15 December 2005, by section 3 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
-- Section 2(1) *current management rights*: inserted, on 31 October 2006, by section 5(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 2(1) *inappropriate receiver*: inserted, on 31 October 2006, by section 5(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 2(1) *infringement offence*: substituted, on 31 October 2006, by section 5(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 2(1) *interference*: substituted, on 31 October 2006, by section 5(4) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 2(1) *co-channel emissions*: amended, on 15 December 2005, by section 3 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
+- Section 2(1) *current management rights*: inserted, on 31 October 2006, by section 5(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 2(1) *inappropriate receiver*: inserted, on 31 October 2006, by section 5(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 2(1) *infringement offence*: substituted, on 31 October 2006, by section 5(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 2(1) *interference*: substituted, on 31 October 2006, by section 5(4) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) *Radio New Zealand*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 2(1) *record of management rights*: substituted, on 31 October 2006, by section 5(5) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 2(1) *record of management rights*: substituted, on 31 October 2006, by section 5(5) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) *Registrar*: amended, on 20 September 2007, by section 4 of the Radiocommunications Amendment Act 2007 (2007 No 75).
-- Section 2(1) *Secretary*: substituted, on 31 October 2006, by section 5(6) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 2(1) *successive management rights*: inserted, on 31 October 2006, by section 5(7) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 2(1) *Secretary*: substituted, on 31 October 2006, by section 5(6) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 2(1) *successive management rights*: inserted, on 31 October 2006, by section 5(7) of the Radiocommunications Amendment Act 2006 (2006 No 54).

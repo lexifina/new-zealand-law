@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 39(2): repealed, on 12 October 2001, by section 19 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 39(2): repealed, on 12 October 2001, by section 19 of the Radiocommunications Amendment Act 2000 (2000 No 8).

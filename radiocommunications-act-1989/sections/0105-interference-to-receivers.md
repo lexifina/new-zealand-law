@@ -4,4 +4,4 @@ For the purposes of any action in tort, it is declared that where a receiver is 
 
 ## History
 
-- Section 105: substituted, on 12 October 2001, by section 34 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 105: substituted, on 12 October 2001, by section 34 of the Radiocommunications Amendment Act 2000 (2000 No 8).

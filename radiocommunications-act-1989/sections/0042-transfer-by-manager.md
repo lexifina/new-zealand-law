@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 42(2): added, on 12 October 2001, by section 21 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 42(2): added, on 12 October 2001, by section 21 of the Radiocommunications Amendment Act 2000 (2000 No 8).

@@ -6,7 +6,7 @@
 
   - **(b)** 1 or more Deputy Registrars of Radio Frequencies.
 
-- **(2)** Each Registrar and Deputy Registrar must be appointed under the State Sector Act 1988 by the Secretary.
+- **(2)** Each Registrar and Deputy Registrar must be appointed under the Public Service Act 2020 by the Secretary.
 
 - **(3)** Subject to the control of the Registrar, a Deputy Registrar has and may exercise or perform all the powers, duties, and functions of the Registrar.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 4: substituted, on 20 September 2007, by section 5 of the Radiocommunications Amendment Act 2007 (2007 No 75).
+- Section 4(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

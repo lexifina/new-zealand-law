@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 47B: inserted, on 31 October 2006, by section 21 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 47B: inserted, on 31 October 2006, by section 21 of the Radiocommunications Amendment Act 2006 (2006 No 54).

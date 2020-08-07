@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 109A: inserted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 109A(1): substituted, on 31 October 2006, by section 27 of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 109A(1A): inserted, on 31 October 2006, by section 27 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 109A: inserted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 109A(1): substituted, on 31 October 2006, by section 27 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 109A(1A): inserted, on 31 October 2006, by section 27 of the Radiocommunications Amendment Act 2006 (2006 No 54).

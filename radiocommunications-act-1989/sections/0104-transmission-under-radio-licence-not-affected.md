@@ -8,4 +8,4 @@ Nothing in section 103 prevents any person from transmitting radio waves in acco
 
 ## History
 
-- Section 104: substituted, on 12 October 2001, by section 33 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 104: substituted, on 12 October 2001, by section 33 of the Radiocommunications Amendment Act 2000 (2000 No 8).

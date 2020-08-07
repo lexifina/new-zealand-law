@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 30(2): amended, on 15 December 2005, by section 9 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
-- Section 30(3): amended, on 12 October 2001, by section 14(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 30(4): added, on 12 October 2001, by section 14(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 30(2): amended, on 15 December 2005, by section 9 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
+- Section 30(3): amended, on 12 October 2001, by section 14(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 30(4): added, on 12 October 2001, by section 14(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).

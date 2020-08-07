@@ -11,4 +11,4 @@
 ## History
 
 - Section 128(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 128(2): added, on 12 October 2001, by section 43 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 128(2): added, on 12 October 2001, by section 43 of the Radiocommunications Amendment Act 2000 (2000 No 8).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 41 heading: amended, on 31 October 2006, by section 15(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 41(2): substituted, on 31 October 2006, by section 15(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 41 heading: amended, on 31 October 2006, by section 15(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 41(2): substituted, on 31 October 2006, by section 15(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).

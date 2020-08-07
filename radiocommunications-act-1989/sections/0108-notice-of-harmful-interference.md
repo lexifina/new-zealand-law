@@ -56,8 +56,8 @@
 
 ## History
 
-- Section 108: substituted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 108(2): substituted, on 17 May 2005, by section 3 of the Radiocommunications Amendment Act 2005 (2005 No 67).
-- Section 108(2)﻿(a): amended, on 31 October 2006, by section 25(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 108(2A): inserted, on 31 October 2006, by section 25(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 108(2B): inserted, on 31 October 2006, by section 25(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 108: substituted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 108(2): substituted, on 17 May 2005, by section 3 of the Radiocommunications Amendment Act 2005 (2005 No 67).
+- Section 108(2)﻿(a): amended, on 31 October 2006, by section 25(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 108(2A): inserted, on 31 October 2006, by section 25(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 108(2B): inserted, on 31 October 2006, by section 25(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).

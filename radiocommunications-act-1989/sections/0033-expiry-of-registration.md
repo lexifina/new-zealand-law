@@ -8,4 +8,4 @@ At the close of the day specified in a record of management rights as the expiry
 
 ## History
 
-- Section 33: substituted, on 12 October 2001, by section 15 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 33: substituted, on 12 October 2001, by section 15 of the Radiocommunications Amendment Act 2000 (2000 No 8).

@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 10 heading: amended, on 12 October 2001, by section 6(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 10(1A): inserted, on 12 October 2001, by section 6(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 10(2): amended, on 12 October 2001, by section 6(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 10 heading: amended, on 12 October 2001, by section 6(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 10(1A): inserted, on 12 October 2001, by section 6(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 10(2): amended, on 12 October 2001, by section 6(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).

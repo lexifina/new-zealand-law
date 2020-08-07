@@ -24,11 +24,11 @@
 
 ## History
 
-- Section 178(1): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 178(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 178(2)﻿(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 178(2)﻿(b): repealed, on 1 December 1995, by section 20 of the Radio New Zealand Act 1995 (1995 No 52).
-- Section 178(2)﻿(c): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 178(3)﻿(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 178(3)﻿(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 178(3)﻿(b): amended, on 1 December 1995, by section 20 of the Radio New Zealand Act 1995 (1995 No 52).
+- Section 178(1): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 178(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 178(2)﻿(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 178(2)﻿(b): repealed, on 1 December 1995, by section 20 of the Radio New Zealand Act 1995 (1995 No 52).
+- Section 178(2)﻿(c): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 178(3)﻿(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 178(3)﻿(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 178(3)﻿(b): amended, on 1 December 1995, by section 20 of the Radio New Zealand Act 1995 (1995 No 52).

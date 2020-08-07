@@ -22,4 +22,4 @@ A radio engineer issuing a certificate under section 25—
 
 ## History
 
-- Section 25A: inserted, on 31 October 2006, by section 11 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 25A: inserted, on 31 October 2006, by section 11 of the Radiocommunications Amendment Act 2006 (2006 No 54).

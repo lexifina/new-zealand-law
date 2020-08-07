@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 101(1)﻿(a): amended, on 12 October 2001, by section 30(a) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 101(1)﻿(b): amended, on 12 October 2001, by section 30(b) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 101(1)﻿(b): amended, on 12 October 2001, by section 30(c) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 101(1)﻿(a): amended, on 12 October 2001, by section 30(a) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 101(1)﻿(b): amended, on 12 October 2001, by section 30(b) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 101(1)﻿(b): amended, on 12 October 2001, by section 30(c) of the Radiocommunications Amendment Act 2000 (2000 No 8).

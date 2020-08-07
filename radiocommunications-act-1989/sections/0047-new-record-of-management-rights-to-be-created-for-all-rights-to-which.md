@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 47 heading: amended, on 31 October 2006, by section 20 of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 47(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 47 heading: amended, on 31 October 2006, by section 20 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 47(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

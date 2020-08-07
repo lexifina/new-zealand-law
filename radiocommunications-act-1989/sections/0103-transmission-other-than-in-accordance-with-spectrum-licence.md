@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 103 heading: amended, on 12 October 2001, by section 32(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 103(1): substituted, on 12 October 2001, by section 32(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 103(3): amended, on 12 October 2001, by section 32(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 103 heading: amended, on 12 October 2001, by section 32(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 103(1): substituted, on 12 October 2001, by section 32(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 103(3): amended, on 12 October 2001, by section 32(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).

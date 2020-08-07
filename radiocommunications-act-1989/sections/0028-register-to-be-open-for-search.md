@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 28: substituted, on 12 October 2001, by section 12 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 28: substituted, on 12 October 2001, by section 12 of the Radiocommunications Amendment Act 2000 (2000 No 8).

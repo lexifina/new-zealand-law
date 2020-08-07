@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 57: substituted, on 12 October 2001, by section 25 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 57: substituted, on 12 October 2001, by section 25 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 57(1): amended, on 31 August 2012, by section 4(1) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 - Section 57(2): repealed, on 31 August 2012, by section 4(2) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 - Section 57(4): inserted, on 31 August 2012, by section 4(3) of the Radiocommunications Amendment Act 2012 (2012 No 65).

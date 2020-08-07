@@ -4,4 +4,4 @@ Where the rightholder's rights pursuant to a spectrum licence granted to any per
 
 ## History
 
-- Section 167: amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 167: amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

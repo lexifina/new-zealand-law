@@ -24,13 +24,13 @@
 
 ## History
 
-- Section 112(1): amended, on 12 October 2001, by section 38(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 112(1): amended, on 12 October 2001, by section 38(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 112(1): amended, on 12 October 2001, by section 38(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 112(1): amended, on 12 October 2001, by section 38(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 112(1): amended, on 28 March 1990, by section 2 of the Radiocommunications Amendment Act 1990 (1990 No 22).
-- Section 112(2): amended, on 12 October 2001, by section 38(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 112(2): amended, on 12 October 2001, by section 38(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 112(2): amended, on 12 October 2001, by section 38(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 112(2): amended, on 12 October 2001, by section 38(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 112(2): amended, on 28 March 1990, by section 2 of the Radiocommunications Amendment Act 1990 (1990 No 22).
-- Section 112(3): amended, on 12 October 2001, by section 38(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 112(3): amended, on 12 October 2001, by section 38(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 112(3): amended, on 28 March 1990, by section 2 of the Radiocommunications Amendment Act 1990 (1990 No 22).
-- Section 112(3)﻿(a): amended, on 12 October 2001, by section 38(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 112(4): amended, on 12 October 2001, by section 38(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 112(3)﻿(a): amended, on 12 October 2001, by section 38(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 112(4): amended, on 12 October 2001, by section 38(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).

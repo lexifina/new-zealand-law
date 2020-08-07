@@ -4,4 +4,4 @@ Every person who contravenes a direction given by the Secretary under section 10
 
 ## History
 
-- Section 109B: inserted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 109B: inserted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).

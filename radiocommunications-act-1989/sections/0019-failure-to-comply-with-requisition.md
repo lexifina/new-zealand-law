@@ -8,4 +8,4 @@ If any requisition made by the Registrar in respect of any instrument retained f
 
 ## History
 
-- Section 19: amended, on 15 December 2005, by section 8 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).
+- Section 19: amended, on 15 December 2005, by section 8 of the Radiocommunications Amendment Act (No 2) 2005 (2005 No 111).

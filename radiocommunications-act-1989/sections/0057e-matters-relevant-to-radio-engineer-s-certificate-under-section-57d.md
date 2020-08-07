@@ -22,4 +22,4 @@ A radio engineer issuing a certificate under section 57D—
 
 ## History
 
-- Section 57E: inserted, on 31 October 2006, by section 22 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 57E: inserted, on 31 October 2006, by section 22 of the Radiocommunications Amendment Act 2006 (2006 No 54).

@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 34C: inserted, on 12 October 2001, by section 17 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 34C heading: amended, on 31 October 2006, by section 13(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 34C(2): substituted, on 31 October 2006, by section 13(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34C: inserted, on 12 October 2001, by section 17 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 34C heading: amended, on 31 October 2006, by section 13(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34C(2): substituted, on 31 October 2006, by section 13(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).

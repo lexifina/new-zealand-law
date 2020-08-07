@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 55: substituted, on 12 October 2001, by section 25 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 55: substituted, on 12 October 2001, by section 25 of the Radiocommunications Amendment Act 2000 (2000 No 8).

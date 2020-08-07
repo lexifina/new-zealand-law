@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 24(2): substituted, on 31 October 2006, by section 9(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 24(2A): inserted, on 31 October 2006, by section 9(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 24(4): repealed, on 31 October 2006, by section 9(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 24(2): substituted, on 31 October 2006, by section 9(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 24(2A): inserted, on 31 October 2006, by section 9(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 24(4): repealed, on 31 October 2006, by section 9(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
