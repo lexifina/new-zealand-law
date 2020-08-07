@@ -1,6 +1,6 @@
 # Section 8: Appointment and functions of Director of Civil Defence Emergency Management
 
-- **(1)** The chief executive of the responsible department may appoint under the State Sector Act 1988 a suitably qualified and experienced person as the Director of Civil Defence Emergency Management.
+- **(1)** The chief executive of the responsible department may appoint under the Public Service Act 2020 a suitably qualified and experienced person as the Director of Civil Defence Emergency Management.
 
 - **(2)** The functions of the Director are to—
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 8(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 8(2)﻿(h): amended, at 9.59 pm on 29 November 2016, by section 6 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).

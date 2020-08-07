@@ -50,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
 **Controller** means the person who is the National Controller in accordance with section 10, or a Group Controller appointed under section 26
 
-**department** means a department of the public service listed in Schedule 1 of the State Sector Act 1988
+**department** means a public service agency as defined in section 5 of the Public Service Act 2020
 
 **Director** means the Director of Civil Defence Emergency Management appointed under section 8
 
@@ -164,7 +164,7 @@ In this Act, unless the context otherwise requires,—
 
 **state of national emergency** means a state of national emergency declared under section 66
 
-**State services** has the same meaning as in section 2 of the State Sector Act 1988
+**State services** has the same meaning as in section 5 of the Public Service Act 2020
 
 **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
@@ -187,6 +187,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *chief executive officer*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *civil defence emergency management* paragraph (a)﻿(ii): amended, at 9.59 pm on 29 November 2016, by section 4(3) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *constable*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *department*: replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *emergency services*: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 4 *emergency services*: amended, at 9.59 pm on 29 November 2016, by section 4(4) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
@@ -207,6 +208,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *Recovery Manager*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *transition period*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *unitary authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -122,7 +122,7 @@
 
 *General duties of government departments and others*
 
-- [Section 58: Departments to prepare plans to continue functioning during and after emergency](sections/0058-departments-to-prepare-plans-to-continue-functioning-during-and-after.md)
+- [Section 58: Departments and interdepartmental ventures to prepare plans to continue functioning during and after emergency](sections/0058-departments-and-interdepartmental-ventures-to-prepare-plans-to-continu.md)
 - [Section 59: Departments and others to undertake civil defence emergency management functions and responsibilities](sections/0059-departments-and-others-to-undertake-civil-defence-emergency-management.md)
 
 *Duties of lifeline utilities*
