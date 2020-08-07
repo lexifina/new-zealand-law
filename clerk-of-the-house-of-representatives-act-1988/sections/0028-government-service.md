@@ -8,4 +8,8 @@
 
   - **(b)** entitlement to leave of absence.
 
-- **(3)** No person shall be deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 by reason of that person's appointment under this Act as an officer of the House of Representatives.
+- **(3)** No person shall be deemed to be employed in the service of Her Majesty for the purposes of the Public Service Act 2020 by reason of that person's appointment under this Act as an officer of the House of Representatives.
+
+## History
+
+- Section 28(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

@@ -19,12 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): sections 107–109, 135
+
 Parliamentary Agencies Delegations Legislation Act 2019 (2019 No 69):
 Part 1
 
 State Sector Amendment Act 2013 (2013 No 49): section 63
-
-State Sector Amendment Act (No 2) 2004 (2004 No 114): section 18
 
 Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): section 4(1)
 
