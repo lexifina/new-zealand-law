@@ -1,6 +1,6 @@
 # Section 19: Registrar of Auctioneers
 
-- **(1)** The chief executive must appoint, under the State Sector Act 1988, a Registrar of Auctioneers.
+- **(1)** The chief executive must appoint, under the Public Service Act 2020, a Registrar of Auctioneers.
 
 - **(2)** The person holding office as the Registrar of Companies under the Companies Act 1993 immediately before the commencement of this Act must be treated as if that person had been appointed as the Registrar of Auctioneers in accordance with this section.
 
@@ -23,3 +23,7 @@
 - **(6)** A person to whom any functions or duties are delegated may perform them in the same manner, and with the same effect, as if they had been conferred directly by this section.
 
 - **(7)** A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+## History
+
+- Section 19(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
