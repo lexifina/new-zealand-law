@@ -224,15 +224,17 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 ## 9: Staff of Tribunal
 
-- **(1)** There may from time to time be appointed under the State Sector Act 1988 a Director of the Tribunal, a Registrar of the Tribunal, and such research officer or officers or other staff as may be necessary for the efficient operation of the Tribunal.
+- **(1)** There may from time to time be appointed under the Public Service Act 2020 a Director of the Tribunal, a Registrar of the Tribunal, and such research officer or officers or other staff as may be necessary for the efficient operation of the Tribunal.
 
-- **(2)** Any person appointed to any position under subclause (1) may hold that position either separately or in conjunction with any other position in the Public Service.
+- **(2)** Any person appointed to any position under subclause (1) may hold that position either separately or in conjunction with any other position in the public service.
 
 > Schedule 2 clause 9: replaced, on 6 January 1986, by section 9 of the Treaty of Waitangi Amendment Act 1985 (1985 No 148).
 
+> Schedule 2 clause 9(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+
 > Schedule 2 clause 9(1): amended (with effect on 9 December 1987), on 30 June 1988, by section 6 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
-> Schedule 2 clause 9(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+> Schedule 2 clause 9(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 ## 9A: Power of Tribunal to refer claim for mediation
 

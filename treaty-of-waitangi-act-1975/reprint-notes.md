@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Education and Training Act 2020 (2020 No 38): section 668
 
 Ngāti Rangi Claims Settlement Act 2019 (2019 No 40): section 16
@@ -162,8 +164,6 @@ Crown Forest Assets Act 1989 (1989 No 99): sections 39–41
 Treaty of Waitangi Amendment Act 1988 (1988 No 233)
 
 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105): sections 3–7
-
-State Sector Act 1988 (1988 No 20): section 90(a)
 
 Constitution Act 1986 (1986 No 114): section 27
 
