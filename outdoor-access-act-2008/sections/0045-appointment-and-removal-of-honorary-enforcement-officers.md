@@ -16,4 +16,8 @@
 
   - **(b)** has subsequently approved those expenses.
 
-- **(4)** An honorary enforcement officer is not to be regarded as employed in the service of the Crown for the purposes of the Government Superannuation Fund Act 1956 or the State Sector Act 1988 just because the person is an honorary enforcement officer.
+- **(4)** An honorary enforcement officer is not to be regarded as employed in the service of the Crown for the purposes of the Government Superannuation Fund Act 1956 or the Public Service Act 2020 just because the person is an honorary enforcement officer.
+
+## History
+
+- Section 45(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

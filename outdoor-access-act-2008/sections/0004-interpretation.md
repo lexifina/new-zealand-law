@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown** has the same meaning as in section 2(1) of the Public Finance Act 1989
 
-**department** means a department of State specified in Schedule 1 of the State Sector Act 1988
+**department** means a public service agency defined in section 5 of the Public Service Act 2020
 
 **enforcement officer**—
 
@@ -146,5 +146,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *register*: replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 4 *Registrar-General*: amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).

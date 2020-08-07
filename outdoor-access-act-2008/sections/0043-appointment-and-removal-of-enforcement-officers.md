@@ -14,4 +14,8 @@
 
   - **(c)** may at any time resign office by written notice to the Commission.
 
-- **(3)** An enforcement officer appointed under subsection (1) is not to be regarded as employed in the service of the Crown for the purposes of the Government Superannuation Fund Act 1956 or the State Sector Act 1988 just because the person is an enforcement officer.
+- **(3)** An enforcement officer appointed under subsection (1) is not to be regarded as employed in the service of the Crown for the purposes of the Government Superannuation Fund Act 1956 or the Public Service Act 2020 just because the person is an enforcement officer.
+
+## History
+
+- Section 43(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
