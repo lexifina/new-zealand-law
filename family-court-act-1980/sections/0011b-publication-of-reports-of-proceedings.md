@@ -28,7 +28,7 @@
 
   - **(a)** a report of proceedings in a publication that—
 
-    - **(i)** is genuinely of a professional or technical nature (including a publication that is intended for circulation among members of the legal or medical professions, officers of the Public Service, psychologists, counsellors, mediators, or social workers); and
+    - **(i)** is genuinely of a professional or technical nature (including a publication that is intended for circulation among members of the legal or medical professions, officers of the public service, psychologists, counsellors, mediators, or social workers); and
 
     - **(ii)** does not include the name of—
 
@@ -59,5 +59,6 @@
 - Section 11B: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 11B(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 11B(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 11B(4)﻿(a)﻿(i): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 11B(4)﻿(a)﻿(ii)﻿(D): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 11B(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

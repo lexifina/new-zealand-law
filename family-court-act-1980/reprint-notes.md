@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Family Violence Act 2018 (2018 No 46): section 259(1)
 
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): sections 31, 32
@@ -58,5 +60,3 @@ Child Support Act 1991 (1991 No 142): section 247
 Family Courts Amendment Act 1991 (1991 No 66): section 2(1)
 
 Children, Young Persons, and Their Families Act 1989 (1989 No 24): section 449
-
-State Sector Act 1988 (1988 No 20): section 88(2)
