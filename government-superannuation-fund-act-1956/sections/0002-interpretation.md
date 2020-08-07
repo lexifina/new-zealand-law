@@ -34,9 +34,9 @@
 
   **controlling authority**, in relation to,—
 
-  - **(a)** a contributor employed in the Public Service, means the chief executive of the department concerned:
+  - **(a)** a contributor employed in the public service, means the chief executive of the department concerned:
 
-  - **(b)** a contributor employed in the education service, means the employer as defined in section 2 of the State Sector Act 1988:
+  - **(b)** a contributor employed in the education service, means the employer as defined in section 5 of the Public Service Act 2020:
 
   - **(c)**
 
@@ -158,7 +158,9 @@
 - Section 2(1) *contributory service*: replaced, on 1 April 1988, by section 5 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 2(1) *contributory service* paragraph (b)﻿(ii): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) *controlling authority*: replaced, on 1 April 1988, by section 87 of the State Sector Act 1988 (1988 No 20).
+- Section 2(1) *controlling authority* paragraph (a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *controlling authority* paragraph (b): replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) *controlling authority* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) *controlling authority* paragraph (c): repealed, on 19 December 1989, by section 31(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 2(1) *controlling authority* paragraph (ca): inserted, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) *controlling authority* paragraph (ca): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

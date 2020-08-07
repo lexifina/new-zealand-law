@@ -10,7 +10,7 @@
 
   - **(c)** who has attained the age of 50 years.
 
-- **(3)** No contributor may contribute under this Part in respect of training or service to which section 2(2) applies or under section 23A in respect of any notional service without the consent of the State Services Commissioner and the Authority which, in the case of the Authority, may be given subject to such conditions as it thinks fit, including payment of contributions at such rate or rates as may be determined by the Authority.
+- **(3)** No contributor may contribute under this Part in respect of training or service to which section 2(2) applies or under section 23A in respect of any notional service without the consent of the Public Service Commissioner and the Authority which, in the case of the Authority, may be given subject to such conditions as it thinks fit, including payment of contributions at such rate or rates as may be determined by the Authority.
 
 - **(4)** The service in respect of which any contributor contributes under this section shall be counted as Government service, but shall not be counted as service as a member of the prisons service unless it was service as a member of the prisons service.
 
@@ -26,6 +26,6 @@
 
 - Section 88X: inserted, on 25 December 1986, by section 23 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Section 88X(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 88X(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 88X(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88X(3): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 88X(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

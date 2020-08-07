@@ -18,9 +18,9 @@
 
   - **(c)** who have agreed in writing that this section should apply to them; and
 
-  - **(d)** in respect of whom the State Services Commissioner has agreed in writing that this section should apply to them.
+  - **(d)** in respect of whom the Public Service Commissioner has agreed in writing that this section should apply to them.
 
 ## History
 
 - Section 88S: inserted, on 25 December 1986, by section 23 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Section 88S(4)﻿(d): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 88S(4)﻿(d): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
