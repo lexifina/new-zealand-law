@@ -28,7 +28,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in section 9, includes any criminal record of a conviction of that kind
 
-**government department** means a department named in Schedule 1 of the State Sector Act 1988
+**government department** means a public service agency as defined in section 5 of the Public Service Act 2020
 
 **historical homosexual offence** or **historical offence** has the meaning given to it by section 5
 
@@ -63,3 +63,7 @@ In this Act, unless the context otherwise requires,—
 - **(d)** a person who the Secretary has decided under section 16 can represent the convicted person for an application for expungement of the conviction (and *see also* section 15(2))
 
 **Secretary** means the Secretary for Justice.
+
+## History
+
+- Section 4 *government department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
