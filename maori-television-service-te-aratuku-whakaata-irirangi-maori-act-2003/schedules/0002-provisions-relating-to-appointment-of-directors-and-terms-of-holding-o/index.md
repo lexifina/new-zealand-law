@@ -1,6 +1,6 @@
 # Schedule 2: Provisions relating to appointment of directors and terms of holding office on board
 
-*Made under ss 15, 16, 18*
+*Made under ss 15, 16, 18*
 
 ## Contents
 
