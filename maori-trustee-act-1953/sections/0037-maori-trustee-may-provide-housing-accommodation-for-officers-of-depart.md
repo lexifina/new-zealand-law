@@ -18,12 +18,12 @@
 
 ## History
 
-- Section 37 heading: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 37(1): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 37 heading: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 37(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 37(1): amended, on 1 October 1989, by section 13(1) of the Maori Affairs Restructuring Act 1989 (1989 No 68).
-- Section 37(2): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 37(2): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 37(2): amended, on 1 October 1989, by section 13(1) of the Maori Affairs Restructuring Act 1989 (1989 No 68).
-- Section 37(3): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 37(3): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 37(4): replaced, on 1 April 1963, by section 4 of the Maori Trustee Amendment Act 1962 (1962 No 46).
-- Section 37(4): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 37(4): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 37(4): amended, on 1 October 1989, by section 13(1) of the Maori Affairs Restructuring Act 1989 (1989 No 68).

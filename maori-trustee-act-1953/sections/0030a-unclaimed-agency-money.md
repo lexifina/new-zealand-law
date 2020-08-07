@@ -15,5 +15,5 @@
 ## History
 
 - Section 30A: inserted, on 20 June 1991, by section 4(1) of the Maori Trustee Amendment Act 1991 (1991 No 41).
-- Section 30A(1): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 30A(3): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30A(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30A(3): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

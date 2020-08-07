@@ -8,9 +8,9 @@
 
   **Appropriation Account** means the account provided for under section 23
 
-  **Common Fund** means the separate fund authorised by section 23(1)(b)
+  **Common Fund** means the separate fund authorised by section 23(1)﻿(b)
 
-  **General Purposes Fund** means the separate fund authorised by section 23(1)(c)
+  **General Purposes Fund** means the separate fund authorised by section 23(1)﻿(c)
 
   **Māori Trustee**—
 
@@ -25,5 +25,5 @@
 ## History
 
 - Section 2 heading: replaced, on 1 July 2009, by section 4(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 2(2): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2(2): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(3): inserted, on 1 July 2009, by section 4(2) of the Māori Trustee Amendment Act 2009 (2009 No 12).

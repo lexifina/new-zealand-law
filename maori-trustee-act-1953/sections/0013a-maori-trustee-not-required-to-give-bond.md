@@ -5,5 +5,5 @@ No bond or security shall be required from the Māori Trustee upon or in respect
 ## History
 
 - Section 13A: inserted, on 1 April 1968, by section 148(2) of the Maori Affairs Amendment Act 1967 (1967 No 124).
-- Section 13A heading: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 13A: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 13A heading: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 13A: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

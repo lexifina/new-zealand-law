@@ -18,13 +18,13 @@
 ## History
 
 - Section 45A: inserted, on 1 April 1968, by section 5(1) of the Maori Purposes Act 1967 (1967 No 145).
-- Section 45A heading: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 45A heading: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 45A(1): amended, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
-- Section 45A(2): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 45A(3): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 45A(4): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 45A(5): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 45A(6): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 45A(2): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 45A(3): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 45A(4): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 45A(5): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 45A(6): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 45A(7): amended, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 45A(7): amended, on 1 August 2008, pursuant to section 349 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 45A(7): amended (with effect on 1 June 1971), on 16 October 1971, pursuant to section 15(1)(a) of the Unclaimed Money Act 1971 (1971 No 28).
+- Section 45A(7): amended (with effect on 1 June 1971), on 16 October 1971, pursuant to section 15(1)﻿(a) of the Unclaimed Money Act 1971 (1971 No 28).

@@ -5,5 +5,5 @@ Notwithstanding any enactment or rule of law to the contrary, the Māori Trustee
 ## History
 
 - Section 46A: inserted, on 1 April 1963, by section 6 of the Maori Trustee Amendment Act 1962 (1962 No 46).
-- Section 46A heading: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 46A: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 46A heading: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 46A: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

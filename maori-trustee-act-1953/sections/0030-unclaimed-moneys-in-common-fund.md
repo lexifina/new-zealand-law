@@ -50,19 +50,19 @@
 
 ## History
 
-- Section 30(1)(a): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30(1)﻿(a): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 30(2): repealed, on 1 October 1989, by section 13(1) of the Maori Affairs Restructuring Act 1989 (1989 No 68).
-- Section 30(5): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 30(5)(a): amended, on 1 July 2009, pursuant to section 30(2)(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 30(8): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30(5): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30(5)﻿(a): amended, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30(8): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 30(9): replaced, on 24 June 1996, by section 2(1) of the Maori Trustee Amendment Act 1996 (1996 No 34).
 - Section 30(10): replaced, on 1 December 1961, by section 16(1) of the Maori Purposes Act 1961 (1961 No 129).
-- Section 30(10): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30(10): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 30(11): replaced, on 1 December 1961, by section 16(1) of the Maori Purposes Act 1961 (1961 No 129).
-- Section 30(11)(a): amended, on 1 April 1968, by section 149 of the Maori Affairs Amendment Act 1967 (1967 No 124).
-- Section 30(11)(b): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 30(11)(b): amended, on 1 July 2009, pursuant to section 30(2)(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 30(11)(c): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 30(12): repealed, on 1 April 1968, by section 73(2)(a) of the Maori Affairs Amendment Act 1967 (1967 No 124).
-- Section 30(13): repealed, on 1 April 1968, by section 73(2)(a) of the Maori Affairs Amendment Act 1967 (1967 No 124).
+- Section 30(11)﻿(a): amended, on 1 April 1968, by section 149 of the Maori Affairs Amendment Act 1967 (1967 No 124).
+- Section 30(11)﻿(b): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30(11)﻿(b): amended, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30(11)﻿(c): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30(12): repealed, on 1 April 1968, by section 73(2)﻿(a) of the Maori Affairs Amendment Act 1967 (1967 No 124).
+- Section 30(13): repealed, on 1 April 1968, by section 73(2)﻿(a) of the Maori Affairs Amendment Act 1967 (1967 No 124).
 - Section 30(14): repealed, on 28 October 1960, by section 21(1) of the Maori Purposes Act 1960 (1960 No 120).

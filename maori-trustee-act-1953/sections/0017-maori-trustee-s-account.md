@@ -22,13 +22,13 @@
 
 ## History
 
-- Section 17 heading: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 17 heading: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 17(1): replaced, on 4 December 1982, by section 17(1) of the Maori Purposes Act 1982 (1982 No 124).
-- Section 17(1): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 17(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 17(2): repealed, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
-- Section 17(3): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 17(3): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 17(3): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
-- Section 17(3)(c): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 17(3)(e): repealed, on 1 December 1961, by section 16(3) of the Maori Purposes Act 1961 (1961 No 129).
-- Section 17(3)(f): repealed, on 14 December 1976, by section 24(4)(b) of the Maori Purposes Act 1976 (1976 No 148).
+- Section 17(3)﻿(c): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 17(3)﻿(e): repealed, on 1 December 1961, by section 16(3) of the Maori Purposes Act 1961 (1961 No 129).
+- Section 17(3)﻿(f): repealed, on 14 December 1976, by section 24(4)﻿(b) of the Maori Purposes Act 1976 (1976 No 148).
 - Section 17(4): inserted, on 1 July 2009, by section 7 of the Māori Trustee Amendment Act 2009 (2009 No 12).

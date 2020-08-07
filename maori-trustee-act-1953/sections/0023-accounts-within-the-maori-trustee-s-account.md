@@ -34,18 +34,18 @@
 
 ## History
 
-- Section 23 heading: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 23(1): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 23(1)(d): repealed, on 14 April 1987, by section 3(2)(a) of the Maori Affairs Amendment Act 1987 (1987 No 73).
-- Section 23(1)(e): repealed, on 1 December 1961, by section 16(2) of the Maori Purposes Act 1961 (1961 No 129).
-- Section 23(1)(f): repealed, on 1 December 1961, by section 16(2) of the Maori Purposes Act 1961 (1961 No 129).
-- Section 23(1)(g): repealed, on 14 December 1976, by section 24(4)(b) of the Maori Purposes Act 1976 (1976 No 148).
-- Section 23(1)(h): inserted, on 1 July 2009, by section 10(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 23(2): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 23(3): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 23(3): amended, on 14 April 1987, by section 3(2)(b) of the Maori Affairs Amendment Act 1987 (1987 No 73).
-- Section 23(4): repealed, on 14 April 1987, by section 3(2)(c) of the Maori Affairs Amendment Act 1987 (1987 No 73).
-- Section 23(4A): repealed, on 14 December 1976, by section 24(4)(b) of the Maori Purposes Act 1976 (1976 No 148).
-- Section 23(5): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 23 heading: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 23(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 23(1)﻿(d): repealed, on 14 April 1987, by section 3(2)﻿(a) of the Maori Affairs Amendment Act 1987 (1987 No 73).
+- Section 23(1)﻿(e): repealed, on 1 December 1961, by section 16(2) of the Maori Purposes Act 1961 (1961 No 129).
+- Section 23(1)﻿(f): repealed, on 1 December 1961, by section 16(2) of the Maori Purposes Act 1961 (1961 No 129).
+- Section 23(1)﻿(g): repealed, on 14 December 1976, by section 24(4)﻿(b) of the Maori Purposes Act 1976 (1976 No 148).
+- Section 23(1)﻿(h): inserted, on 1 July 2009, by section 10(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 23(2): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 23(3): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 23(3): amended, on 14 April 1987, by section 3(2)﻿(b) of the Maori Affairs Amendment Act 1987 (1987 No 73).
+- Section 23(4): repealed, on 14 April 1987, by section 3(2)﻿(c) of the Maori Affairs Amendment Act 1987 (1987 No 73).
+- Section 23(4A): repealed, on 14 December 1976, by section 24(4)﻿(b) of the Maori Purposes Act 1976 (1976 No 148).
+- Section 23(5): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 23(5A): inserted, on 1 July 2009, by section 10(2) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 23(6): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 23(6): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

@@ -7,4 +7,4 @@
 ## History
 
 - Section 22: replaced, on 4 December 1982, by section 18 of the Maori Purposes Act 1982 (1982 No 124).
-- Section 22(1): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 22(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
