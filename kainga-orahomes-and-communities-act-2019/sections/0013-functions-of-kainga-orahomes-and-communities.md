@@ -22,7 +22,7 @@
 
   - **(f)** to initiate, facilitate, or undertake any urban development, whether on its own account, in partnership, or on behalf of other persons, including—
 
-    - **(i)** development of housing, including public housing, affordable housing, homes for first-home buyers, and market housing:
+    - **(i)** development of housing, including public housing and community housing, affordable housing, homes for first-home buyers, and market housing:
 
     - **(ii)** development and renewal of urban environments, whether or not this includes housing development:
 
@@ -53,3 +53,7 @@
     - **(i)** authorised by regulations made, or an approval given by the Ministers, for the purpose of the restrictions in sections 161 to 164 of the Crown Entities Act 2004; or
 
     - **(ii)** not of a type to which those restrictions apply.
+
+## History
+
+- Section 13(1)﻿(f)﻿(i): amended, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).

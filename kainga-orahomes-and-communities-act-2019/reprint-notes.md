@@ -19,4 +19,4 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Urban Development Act 2020 (2020 No 42): section 299(3)
+Urban Development Act 2020 (2020 No 42): sections 299(3), 300
