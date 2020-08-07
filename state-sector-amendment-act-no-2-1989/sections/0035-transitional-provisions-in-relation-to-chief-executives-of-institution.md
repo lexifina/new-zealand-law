@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsections (1)(b) and (1)(c) were amended, as from 23 July 1990, by section 50(1) Education Amendment Act 1990 (1990 No 60), by substituting the words polytechnic and college of education for the words technical institute, and teachers college, respectively.
+- Subsections (1)﻿(b) and (1)﻿(c) were amended, as from 23 July 1990, by section 50(1) Education Amendment Act 1990 (1990 No 60), by substituting the words polytechnic and college of education for the words technical institute, and teachers college, respectively.
