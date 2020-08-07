@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): section 40
 
 Statutes Amendment Act 2018 (2018 No 27):
