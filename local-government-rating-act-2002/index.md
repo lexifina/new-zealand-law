@@ -45,6 +45,7 @@
 - [Section 17: Categories of rateable land for setting targeted rate](sections/0017-categories-of-rateable-land-for-setting-targeted-rate.md)
 - [Section 18: Calculating liability for targeted rate](sections/0018-calculating-liability-for-targeted-rate.md)
 - [Section 19: Targeted rate for water supply](sections/0019-targeted-rate-for-water-supply.md)
+- [Section 19A: Rates not to overlap with targeted rates under Urban Development Act 2020](sections/0019a-rates-not-to-overlap-with-targeted-rates-under-urban-development-act-2.md)
 - [Section 20: Rating units in common ownership](sections/0020-rating-units-in-common-ownership.md)
 
 *Maximum revenue from certain rates*
@@ -99,6 +100,8 @@
 
 
 #### Subpart 1: Assessment, payment, and recovery
+
+> Heading: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 
 *Basis for assessment of rates*
@@ -160,6 +163,11 @@
 - [Section 73: Execution of documents for rating sale or lease](sections/0073-execution-of-documents-for-rating-sale-or-lease.md)
 - [Section 74: Presumption of valid rating sale or lease](sections/0074-presumption-of-valid-rating-sale-or-lease.md)
 - [Section 75: Application of proceeds of rating sale or lease](sections/0075-application-of-proceeds-of-rating-sale-or-lease.md)
+
+*Legal proceedings to recover unpaid levies with unpaid rates*
+
+- [Section 75A: Unpaid levy under Infrastructure Funding and Financing Act 2020](sections/0075a-unpaid-levy-under-infrastructure-funding-and-financing-act-2020.md)
+- [Section 75B: Application of proceeds of rating sale or lease that involves levy](sections/0075b-application-of-proceeds-of-rating-sale-or-lease-that-involves-levy.md)
 - [Section 76: Application of balance of proceeds](sections/0076-application-of-balance-of-proceeds.md)
 
 *Abandoned land*
@@ -171,6 +179,8 @@
 - [Section 81: Presumption that sale or lease valid](sections/0081-presumption-that-sale-or-lease-valid.md)
 - [Section 82: Application of proceeds of sale or lease](sections/0082-application-of-proceeds-of-sale-or-lease.md)
 - [Section 83: Registration of instruments](sections/0083-registration-of-instruments.md)
+- [Section 83A: Unpaid levy under Infrastructure Funding and Financing Act 2020](sections/0083a-unpaid-levy-under-infrastructure-funding-and-financing-act-2020.md)
+- [Section 83B: Application of proceeds of sale or lease](sections/0083b-application-of-proceeds-of-sale-or-lease.md)
 
 *Crown land*
 

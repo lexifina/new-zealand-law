@@ -39,3 +39,9 @@
   - **(b)** specify the rate covered by the invoice; and
 
   - **(c)** if the invoice covers a rate set under section 43(1)﻿(c), the invoice must specify the basis of that assessment and the period for which the assessment applies.
+
+- **(6)** *See* section 203 of the Urban Development Act 2020 if a rating unit is also subject to targeted rates under that Act.
+
+## History
+
+- Section 46(6): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).

@@ -24,7 +24,9 @@
 
     - **(iii)** calculate the amount of liability for a targeted rate under section 18; and
 
-  - **(c)** any information required under section 117K(1) that relates to the unit.
+  - **(c)** any information required under section 117K(1) that relates to the unit; and
+
+  - **(d)** if the unit is subject to targeted rates under the Urban Development Act 2020, the information required under section 212 of that Act.
 
 - **(5)** The information in subsection (4) may be recorded separately for different parts of a rating unit if separate records are necessary because of different rating treatment of each part resulting from:
 
@@ -52,3 +54,4 @@
 
 - Section 27(4)﻿(b)﻿(iii): amended, on 28 June 2006, by section 5 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 27(4)﻿(c): added, on 28 June 2006, by section 5 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 27(4)﻿(d): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
