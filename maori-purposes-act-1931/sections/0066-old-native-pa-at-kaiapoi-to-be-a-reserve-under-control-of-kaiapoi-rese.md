@@ -52,7 +52,7 @@
 ## History
 
 - Section 66(1): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 66(3)(c): amended, on 27 November 1947, pursuant to section 3(2) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 66(3)﻿(c): amended, on 27 November 1947, pursuant to section 3(2) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 66(4): amended, on 27 November 1947, pursuant to section 3(2) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 66(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 66(10): amended, on 27 November 1947, pursuant to section 3(2) of the Maori Purposes Act 1947 (1947 No 59).

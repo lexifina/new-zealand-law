@@ -10,4 +10,4 @@ With regard to the land known as Wainui or Section 313, Parish of Waimana, in th
 
 ## History
 
-- Section 57: amended, on 27 November 1947, pursuant to section 9(1)(d) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 57: amended, on 27 November 1947, pursuant to section 9(1)﻿(d) of the Maori Purposes Act 1947 (1947 No 59).

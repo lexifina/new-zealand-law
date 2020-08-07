@@ -39,5 +39,5 @@ Be it therefore enacted as follows:
 - Section 110(4): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
 - Section 110(5): amended, on 22 October 1959, by section 30(3) of the Maori Purposes Act 1959 (1959 No 90).
 - Section 110(5): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 110(7): amended, on 27 November 1947, pursuant to section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 110(7): amended, on 27 November 1947, pursuant to section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 110(9): inserted, on 20 October 1966, by section 15 of the Maori Purposes Act 1966 (1966 No 106).

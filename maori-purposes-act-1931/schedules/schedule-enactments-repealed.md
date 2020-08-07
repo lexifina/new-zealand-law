@@ -82,4 +82,4 @@
 
 ### Waipuka Block Road Revesting Act 1908 (1908 No 19 (L))
 
-> Schedule: amended, on 27 November 1947, pursuant to section 9(1)(d) of the Maori Purposes Act 1947 (1947 No 59).
+> Schedule: amended, on 27 November 1947, pursuant to section 9(1)﻿(d) of the Maori Purposes Act 1947 (1947 No 59).

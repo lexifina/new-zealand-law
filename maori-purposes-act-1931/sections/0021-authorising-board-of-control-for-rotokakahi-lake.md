@@ -4,4 +4,4 @@ The administration of Rotokakahi Lake (or Green Lake), situate in the Waiariki M
 
 ## History
 
-- Section 21: amended, on 27 November 1947, pursuant to section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 21: amended, on 27 November 1947, pursuant to section 9(2)﻿(a) of the Maori Purposes Act 1947 (1947 No 59).

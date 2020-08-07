@@ -34,9 +34,9 @@
 
 ## History
 
-- Section 59(3)(a): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 59(3)(b): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 59(3)(d): repealed, on 11 November 1964, by section 14(b) of the Maori Purposes Act 1964 (1964 No 46).
+- Section 59(3)﻿(a): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
+- Section 59(3)﻿(b): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
+- Section 59(3)﻿(d): repealed, on 11 November 1964, by section 14(b) of the Maori Purposes Act 1964 (1964 No 46).
 - Section 59(6): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
 - Section 59(7): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 59(8): inserted, on 27 November 1947, by section 52 of the Maori Purposes Act 1947 (1947 No 59).

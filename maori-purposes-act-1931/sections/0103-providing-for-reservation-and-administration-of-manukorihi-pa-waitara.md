@@ -16,8 +16,8 @@ Be it therefore enacted as follows:
 ## History
 
 - Section 103: amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 103(1): repealed, on 15 March 1938, by section 6(2)(a) of the Maori Purposes Act 1937 (1937 No 34).
+- Section 103(1): repealed, on 15 March 1938, by section 6(2)﻿(a) of the Maori Purposes Act 1937 (1937 No 34).
 - Section 103(2): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
 - Section 103(3): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 103(3): amended, on 15 March 1938, by section 6(2)(b) of the Maori Purposes Act 1937 (1937 No 34).
-- Section 103(4): repealed, on 15 March 1938, by section 6(2)(a) of the Maori Purposes Act 1937 (1937 No 34).
+- Section 103(3): amended, on 15 March 1938, by section 6(2)﻿(b) of the Maori Purposes Act 1937 (1937 No 34).
+- Section 103(4): repealed, on 15 March 1938, by section 6(2)﻿(a) of the Maori Purposes Act 1937 (1937 No 34).
