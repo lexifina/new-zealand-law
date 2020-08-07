@@ -16,6 +16,9 @@
 
 - **(6)** The provisions of section 57 of the Public Works Act 1981 shall, as far as they are applicable and with any necessary modifications, apply to any Proclamation issued under this section.
 
+- **(7)** In subsection (4), **territorial authority for the district** means Kāinga Ora–Homes and Communities to the extent that the land, road, or proposed road is situated in a project area for a specified development project and Kāinga Ora–Homes and Communities has roading powers in relation to that project.
+
 ## History
 
 - Section 320(4)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 320(7): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).

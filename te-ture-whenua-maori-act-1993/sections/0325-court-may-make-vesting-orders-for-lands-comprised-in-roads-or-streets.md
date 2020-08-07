@@ -10,6 +10,9 @@
 
 - **(5)** Unless the court otherwise orders, any land that is vested in any Maori pursuant to this section shall thereupon become Maori freehold land.
 
+- **(6)** In subsection (1), **territorial authority having control of the road at the time of closure** means Kāinga Ora–Homes and Communities to the extent that Kāinga Ora had roading powers in relation to the road at the time of closure.
+
 ## History
 
 - Section 325(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 325(6): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 42).

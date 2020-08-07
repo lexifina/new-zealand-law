@@ -78,6 +78,8 @@ In this Act, unless the context otherwise requires,—
 
 **Judge** means a Judge of the Maori Land Court; and includes the Chief Judge and the Deputy Chief Judge
 
+**Kāinga Ora–Homes and Communities** means the Crown entity established under section 8 of the Kāinga Ora–Homes and Communities Act 2019
+
 **kaitiaki** means guardian
 
 **land**—
@@ -170,6 +172,10 @@ In this Act, unless the context otherwise requires,—
 
 **road** has the same meaning as in section 315 of the Local Government Act 1974
 
+**roading powers**, in relation to a specified development project (or a road within one), has the same meaning as in section 9 of the Urban Development Act 2020
+
+**specified development project** has the same meaning as in section 9 of the Urban Development Act 2020
+
 **State Loan Department** means—
 
 - **(a)** Public Trust:
@@ -212,6 +218,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *forestry right*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *General land owned by Maori*: amended, on 1 July 2002, by section 5(3) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *Kāinga Ora–Homes and Communities*: inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 4 *kaitiaki*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *land*: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 *land* paragraph (b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -225,6 +232,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *order* paragraph (a)﻿(iv): added, on 26 September 2004, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).
 - Section 4 *order* paragraph (a)﻿(iv): amended, on 1 January 2005, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
 - Section 4 *Registrar*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 4 *roading powers*: inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
+- Section 4 *specified development project*: inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 4 *specified not-for-profit entity*: repealed, on 12 May 2017, by section 19(3) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 *State Loan Department* paragraph (a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 4 *State Loan Department* paragraph (b): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
