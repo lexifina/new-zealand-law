@@ -30,4 +30,8 @@
 
 - **(6)** A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
 
-- **(7)** This section does not limit or affect the chief executive's power of delegation under section 41 of the State Sector Act 1988.
+- **(7)** This section does not limit or affect the chief executive's power of delegation under clauses 2 and 3 of Schedule 6 of the Public Service Act 2020.
+
+## History
+
+- Section 50(7): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

@@ -1,6 +1,6 @@
 # Section 69: Regulations relating to agencies for purposes of Schedule 1
 
-- **(1)** The Governor-General may, by Order in Council, make regulations declaring any organisation, whether in the public sector or private sector, to be an agency for the purposes of Schedule 1.
+- **(1)** The Governor-General may, by Order in Council, make regulations declaring any organisation, whether in the public sector or private sector, to be an agency for the purposes of Schedule 1.
 
 - **(2)** The Governor-General may, by Order in Council, make regulations amending any regulations made under subsection (1) to—
 

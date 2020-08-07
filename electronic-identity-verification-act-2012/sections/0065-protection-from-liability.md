@@ -6,7 +6,7 @@
 
   - **(b)** purporting to perform functions or duties or exercise powers under this Act.
 
-- **(2)** The persons referred to in subsection (1) are subject to Part 8 of the Privacy Act 1993 in respect of the act or omission, but—
+- **(2)** The persons referred to in subsection (1) are subject to Part 8 of the Privacy Act 1993 in respect of the act or omission, but—
 
   - **(a)** have no other civil liability for the act or omission; and
 

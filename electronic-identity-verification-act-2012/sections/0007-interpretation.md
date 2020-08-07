@@ -82,7 +82,7 @@ In this Act, unless the context otherwise requires,—
 
 **participating agency** means a body, office, or officer declared by the Governor-General, by regulations made under section 67, to be a participating agency for the purposes of this Act
 
-**personal information** has the meaning given to it by section 2 of the Privacy Act 1993
+**personal information** has the meaning given to it by section 2 of the Privacy Act 1993
 
 **photograph** includes any electronic record of the photograph
 
@@ -108,7 +108,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** an offence against any other enactment involving a computer system on which the operation of the Service database relies
 
-**State services** has the meaning given to it by section 2 of the State Sector Act 1988
+**State services** has the meaning given to it by section 5 of the Public Service Act 2020
 
 **status**, in relation to an electronic identity credential, means the currency, expiry, amendment, cancellation, suspension, or revocation of the electronic identity credential
 
@@ -143,5 +143,6 @@ In this Act, unless the context otherwise requires,—
 - Section 7 *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 7 *electronic identity photograph*: inserted, on 16 December 2017, by section 28(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 7 *record of usage history*: amended, on 16 December 2017, by section 28(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 7 *usage history* paragraph (a): amended, on 16 December 2017, by section 28(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 7 *usage history* paragraph (b): amended, on 16 December 2017, by section 28(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).
