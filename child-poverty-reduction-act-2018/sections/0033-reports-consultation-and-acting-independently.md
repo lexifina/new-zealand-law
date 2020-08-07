@@ -6,6 +6,10 @@
 
 - **(3)** Subsection (2)—
 
-  - **(a)** applies despite section 32 of the State Sector Act 1988 or any other legislation to the contrary; and
+  - **(a)** applies despite section 52 of the Public Service Act 2020 or any other legislation to the contrary; and
 
   - **(b)** applies to the Statistician, in performing duties or functions under this Act, instead of section 15 of the Statistics Act 1975.
+
+## History
+
+- Section 33(3)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
