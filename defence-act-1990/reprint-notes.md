@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): section 135
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Veterans’ Support Act 2014 (2014 No 56): section 278
@@ -41,7 +43,7 @@ Property Law Act 2007 (2007 No 91): section 364(1)
 
 Defence Amendment Act 2007
 
-Defence Amendment Act (No 2) 2005
+Defence Amendment Act (No 2) 2005
 
 Defence Amendment Act 2005
 

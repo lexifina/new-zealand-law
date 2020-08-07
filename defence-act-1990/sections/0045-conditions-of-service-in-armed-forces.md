@@ -14,8 +14,8 @@
 
   - **(c)** the need to recruit and retain competent persons.
 
-- **(3)** The Chief of Defence Force shall consult with the State Services Commission when prescribing conditions of service of members of the Armed Forces under this section.
-  The State Services Commission may at any time, either before or during the prescribing of such conditions of service, indicate to the Chief of Defence Force that it wishes to participate with the Chief of Defence Force in prescribing those conditions of service, and the Chief of Defence Force shall allow the State Services Commission to participate accordingly.
+- **(3)** The Chief of Defence Force shall consult with the Public Service Commission when prescribing conditions of service of members of the Armed Forces under this section.
+  The Public Service Commission may at any time, either before or during the prescribing of such conditions of service, indicate to the Chief of Defence Force that it wishes to participate with the Chief of Defence Force in prescribing those conditions of service, and the Chief of Defence Force shall allow the Public Service Commission to participate accordingly.
 
 - **(4)** The remuneration of members holding the positions of—
 
@@ -37,6 +37,7 @@
 
 - Section 45(1): amended, on 28 July 1997, by section 7(a) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 45(2): amended, on 28 July 1997, by section 7(b) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 45(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 45(3): amended, on 28 July 1997, by section 7(b) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 45(4): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 45(4)﻿(b): substituted, on 17 May 2005, by section 6 of the Defence Amendment Act 2005 (2005 No 49).

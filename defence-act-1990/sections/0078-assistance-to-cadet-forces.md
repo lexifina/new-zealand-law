@@ -18,7 +18,7 @@
 
 - **(3)** The terms and conditions of service of cadet officers and other members of the cadet forces determined by the Chief of Defence Force under subsection (1) shall be promulgated in such a manner as the Chief of Defence Force directs.
 
-- **(4)** Nothing in Part 4 or Part 5 or in the Armed Forces Discipline Act 1971, the State Sector Act 1988, or the Government Superannuation Fund Act 1956 shall apply in respect of any member of the cadet forces.
+- **(4)** Nothing in Part 4 or Part 5 or in the Armed Forces Discipline Act 1971, the Public Service Act 2020, or the Government Superannuation Fund Act 1956 shall apply in respect of any member of the cadet forces.
 
 ## History
 
@@ -31,3 +31,4 @@
 - Section 78(2): amended, on 15 November 2000, by section 5(a) of the Defence Amendment Act 2000 (2000 No 59).
 - Section 78(2): amended, on 15 November 2000, by section 5(c) of the Defence Amendment Act 2000 (2000 No 59).
 - Section 78(3): amended, on 28 July 1997, by section 19(c) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 78(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

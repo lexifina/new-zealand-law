@@ -2,7 +2,7 @@
 
 - **(1)** The chief executive of the Ministry of Defence shall be known as the Secretary of Defence.
 
-- **(2)** In addition to the functions imposed on the Secretary of Defence by or under this Act or the State Sector Act 1988 or any other enactment, the Secretary shall have the following functions:
+- **(2)** In addition to the functions imposed on the Secretary of Defence by or under this Act or the Public Service Act 2020 or any other enactment, the Secretary shall have the following functions:
 
   - **(a)** to be the principal civilian adviser to the Minister and other Ministers:
 
@@ -34,4 +34,5 @@
 
 ## History
 
+- Section 24(2): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 24(2)﻿(e)﻿(iv): amended, on 28 July 1997, by section 4 of the Defence Amendment Act 1997 (1997 No 41).
