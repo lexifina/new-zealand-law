@@ -24,6 +24,22 @@
 
   - **(c)** information relating to any rates owing in relation to the land:
 
+  - **(ca)** if the land concerned is located in a levy area that is subject to a levy order under the Infrastructure Funding and Financing Act 2020, information about—
+
+    - **(i)** the levy period:
+
+    - **(ii)** how liability for a levy on the land is assessed:
+
+    - **(iii)** amounts of any unpaid levy:
+
+  - **(cb)** if the land concerned is located in a project area that is subject to a targeted rates order under the Urban Development Act 2020, information about—
+
+    - **(i)** the financial years to which the order applies; and
+
+    - **(ii)** how liability for targeted rates under that Act on the land is calculated; and
+
+    - **(iii)** amounts of any unpaid targeted rates under that Act:
+
   - **(d)** information concerning any consent, certificate, notice, order, or requisition affecting the land or any building on the land previously issued by the territorial authority (whether under the Building Act 1991, the Building Act 2004, or any other Act):
 
   - **(da)** the information required to be provided to a territorial authority under section 362T(2) of the Building Act 2004:
@@ -51,6 +67,8 @@
 - Section 44A: inserted, on 1 December 1992, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
 - Section 44A(2)﻿(ba): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 44A(2)﻿(bb): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 44A(2)﻿(ca): inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 44A(2)﻿(cb): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 44A(2)﻿(d): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 44A(2)﻿(da): inserted, on 28 November 2013, by section 77 of the Building Amendment Act 2013 (2013 No 100).
 - Section 44A(2)﻿(e): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
