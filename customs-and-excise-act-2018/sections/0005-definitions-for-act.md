@@ -482,7 +482,7 @@
 
   - **(b)** includes goods whose importation is absolutely prohibited by a notice issued under section 22(1A) of the Misuse of Drugs Act 1975
 
-  **Public Service** has the meaning given to that term in section 2 of the State Sector Act 1988
+  **public service** has the meaning in section 10 of the Public Service Act 2020
 
   **reasonable period** means a period that is not longer than necessary in the circumstances
 
@@ -565,4 +565,5 @@
 ## History
 
 - Section 5(1) *prohibited imports* paragraph (a): amended, on 1 July 2020, by section 5(2) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+- Section 5(1) *public service*: replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) *tobacco refuse*: inserted, on 1 July 2020, by section 5(1) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).

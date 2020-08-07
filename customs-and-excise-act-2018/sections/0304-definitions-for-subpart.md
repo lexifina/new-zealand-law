@@ -54,7 +54,7 @@ In this subpart, unless the context otherwise requires,—
 
 **government agency** means—
 
-- **(a)** a department specified in Schedule 1 of the State Sector Act 1988, other than—
+- **(a)** a public service agency (as defined in section 5 of the Public Service Act 2020), other than—
 
   - **(i)** the New Zealand Customs Service; and
 
@@ -79,3 +79,7 @@ In this subpart, unless the context otherwise requires,—
 **private sector organisation** means an organisation in the private sector
 
 **terrorist act** has the meaning given to that term in section 5(1) of the Terrorism Suppression Act 2002.
+
+## History
+
+- Section 304 *government agency* paragraph (a): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
