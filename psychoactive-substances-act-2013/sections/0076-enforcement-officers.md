@@ -10,9 +10,9 @@
 
 - **(3)** A person appointed under subsection (1) is not by virtue of that appointment alone—
 
-  - **(a)** an officer or employee of the Public Service; or
+  - **(a)** an officer or employee of the public service; or
 
-  - **(b)** a person to whom the State Sector Act 1988 or the Government Superannuation Fund Act 1956 applies.
+  - **(b)** a person to whom the Public Service Act 2020 or the Government Superannuation Fund Act 1956 applies.
 
 - **(4)** The Authority must not appoint a person under subsection (1) unless the Authority is satisfied that the person is suitably qualified and trained and is a fit and proper person for appointment as an enforcement officer.
 
@@ -45,3 +45,8 @@
     - **(iii)** all enforcement powers except certain specified powers; and
 
   - **(c)** all limitations and restrictions (if any) that are imposed on the person's exercise of enforcement powers under subsection (5)﻿(c).
+
+## History
+
+- Section 76(3)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 76(3)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
