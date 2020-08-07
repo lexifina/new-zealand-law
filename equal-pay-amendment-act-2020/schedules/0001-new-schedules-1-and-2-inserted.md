@@ -102,7 +102,7 @@ The following are to be treated as a pay equity claim settlement for the purpose
 
   - **(ii)** a pay equity bargaining process that the parties agreed in writing was suitable and sufficient to settle the claim:
 
-- **(b)** a claim settled under the Care and Support Workers (Pay Equity) Settlement Act 2017:
+- **(b)** a claim settled under the Support Workers (Pay Equity) Settlements Act 2017:
 
 - **(c)** the settlement of the claim raised by the New Zealand Educational Institute Te Riu Roa Incorporated and others with the Chief Executive of the Ministry of Education in respect of support workers, recorded in the Education Support Workers, Behaviour Support Workers and Communication Support Workers Pay Equity Settlement Agreement dated 1 July 2018:
 
@@ -185,3 +185,5 @@ A notice to an affected employee under section 13V(1) (which relates to a claim 
 - **(11.)** An explanation of the steps that the affected employee may take to raise their own pay equity claim.
 
 - **(12.)** A recommendation that the employee seek independent legal advice.
+
+> Schedule 1: amended, on 7 August 2020, by section 24(2) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
