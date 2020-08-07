@@ -4,7 +4,7 @@
 
   - **(a)** the Ministry:
 
-  - **(b)** a department of the public service listed in Schedule 1 of the State Sector Act 1988:
+  - **(b)** a department as defined in section 5 of the Public Service Act 2020:
 
   - **(c)** a Crown entity:
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 44D: inserted, on 31 August 2012, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 44D(1)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
