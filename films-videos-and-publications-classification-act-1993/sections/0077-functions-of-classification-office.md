@@ -4,6 +4,14 @@
 
   - **(a)** to determine the classification of any publication submitted to it under this Act:
 
+  - **(aa)** to support and facilitate the development by specified CVoD providers of approved self-rating systems:
+
+  - **(ab)** to provide and maintain a database of films (*see* section 11A):
+
+  - **(ac)** to support the Chief Censor to approve self-rating systems developed by specified CVoD providers for their use to label commercial video on-demand content (*see* section 46G) and to monitor the operation of, and results of the use of, those approved self-rating systems:
+
+  - **(ad)** to support the Chief Censor to review approved self-rating systems used by specified CVoD providers (*see* section 46H):
+
   - **(b)** to determine any question relating to the character of a publication referred to it by a court pursuant to section 29(1) or section 41(3) in any civil or criminal proceedings (including proceedings under section 116):
 
   - **(c)** to determine, in accordance with section 27, whether or not, in the case of any publication classified as a restricted publication, conditions should be imposed in respect of the public display of that publication, or any advertising poster or, as the case requires, any film poster relating to the publication, or both, and if so, what conditions:
@@ -22,4 +30,8 @@
 
 ## History
 
+- Section 77(1)﻿(aa): inserted, on 10 August 2020, by section 17 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 77(1)﻿(ab): inserted, on 10 August 2020, by section 17 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 77(1)﻿(ac): inserted, on 10 August 2020, by section 17 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 77(1)﻿(ad): inserted, on 10 August 2020, by section 17 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 77(2): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

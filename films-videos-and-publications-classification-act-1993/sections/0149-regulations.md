@@ -18,6 +18,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
   - **(ii)** the issue of labels in respect of films for the purposes of this Act:
 
+  - **(iii)** the self-rating process for commercial video on-demand content provided by specified CVoD providers:
+
 - **(g)** prescribing the kinds of ratings to be assigned to films under this Act:
 
 - **(h)** prescribing the circumstances in which the labelling body may not assign a rating to a film:
@@ -36,11 +38,19 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
   - **(iii)** the display of such labels on, or the inclusion of the content of such labels in, any posters or other advertising material used or intended for use in relation to the advertising of any film to the public:
 
+  - **(iv)** the display of labels on commercial video on-demand content provided by specified CVoD providers (including labels to be displayed on the content and on menus and catalogues that list the content):
+
+  - **(v)** the display of labels on advertisements for commercial video on-demand content provided by specified CVoD providers:
+
 - **(j)** requiring the display, on premises where films are supplied to the public, offered for supply to the public, or exhibited to the public, of posters and advertising material explaining the ratings and classifications assigned to films under this Act:
 
 - **(ja)** requiring the display, on premises where films to which regulations made under paragraph (nd) apply are supplied to the public or offered for supply to the public, of posters and advertising material explaining the ratings and classifications under the Video Recordings Act 1987, and their equivalent ratings and classifications under this Act:
 
 - **(k)** prescribing the procedures relating to the examination and approval of film posters by the labelling body and the Classification Office:
+
+- **(ka)** prescribing factors that must be taken into account when the rating to be applied to commercial video on-demand content is determined by use of an approved self-rating system (*see* section 46F(1)﻿(g)):
+
+- **(kb)** prescribing information to be included in the film database maintained by the Classification Office under section 11A:
 
 - **(l)** prescribing information to be included in the register of classification decisions:
 
@@ -68,11 +78,16 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ## History
 
+- Section 149(f)﻿(iii): inserted, on 10 August 2020, by section 22(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 149(ha): inserted, on 22 February 2005, by section 35 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 149(i)﻿(i): amended, on 1 October 2012, by section 23(1)﻿(a) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(i)﻿(i): amended, on 1 October 2012, by section 23(1)﻿(b) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(i)﻿(iii): amended, on 1 October 2012, by section 23(2) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(i)﻿(iv): inserted, on 10 August 2020, by section 22(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 149(i)﻿(v): inserted, on 10 August 2020, by section 22(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 149(ja): inserted, on 24 March 1999, by section 3(1) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
+- Section 149(ka): inserted, on 10 August 2020, by section 22(3) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 149(kb): inserted, on 10 August 2020, by section 22(3) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 149(l): replaced, on 1 October 2012, by section 23(3) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(m): repealed, on 1 October 2012, by section 23(4) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(na): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).

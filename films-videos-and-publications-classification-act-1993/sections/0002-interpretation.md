@@ -4,6 +4,8 @@ In this Act, unless the context otherwise requires,—
 
 **advertising poster** means any poster, placard, photograph, or other printed pictorial matter that is intended for use in the advertising of any publication (other than a film) to the public; and includes a miniature representation of the whole or part of any such poster; and also includes any enlarged representation of the whole or any part of any such poster
 
+**approved self-rating system** means a system approved by the Chief Censor under section 46G for use by a specified CVoD provider to rate and label the provider’s commercial video on-demand content
+
 **authorised distributor**, in relation to a publication, means—
 
 - **(a)** the person who appears to the Classification Office to be lawfully entitled to distribute the publication in New Zealand; or
@@ -29,6 +31,24 @@ In this Act, unless the context otherwise requires,—
 **Classification Office** means the Office of Film and Literature Classification established under section 76
 
 **classification officer** means a person appointed as a classification officer pursuant to section 80(2)
+
+**commercial video on-demand content**—
+
+- **(a)** means video on-demand content that is made available to persons in New Zealand for a fee or other consideration; but
+
+- **(b)** does not include video on-demand content that is made available on a platform provided by a broadcaster as part of a subscription-based television service if—
+
+  - **(i)** the platform is only accessible by subscribers to the service; and
+
+  - **(ii)** that content has been classified in accordance with a code of broadcasting practice issued or approved by the Broadcasting Standards Authority under section 21(1) of the Broadcasting Act 1989
+
+> Examples
+>
+> A movie that can be downloaded from the Internet by a person who pays a one-off fee to access that movie.
+>
+> A series made available to a person who paid a subscription fee for access to a catalogue of content to be accessed through a computer or other electronic device.
+>
+> A short film made available to a person who has been given access to a catalogue of online content as a benefit of entering into a contract with an Internet provider.
 
 **complaints officer** means a person designated under clause 3 of Schedule 1 as a complaints officer
 
@@ -142,6 +162,12 @@ whether self-contained or not
 
 **serial publication order** means an order made under section 37(1)
 
+**specified CVoD provider** means—
+
+- **(a)** a company listed in Schedule 4, to the extent that the company makes commercial video on-demand content available in New Zealand; and
+
+- **(b)** a subsidiary of a company listed in Schedule 4, if that subsidiary makes commercial video on-demand content available in New Zealand
+
 **supply** means to sell, or deliver by way of hire, or offer for sale or hire
 
 **supply to the public**, in relation to a film,—
@@ -157,6 +183,8 @@ whether self-contained or not
 and **public supply** has a corresponding meaning
 
 **video game** means any video recording that is designed for use wholly or principally as a game
+
+**video on-demand content** means content, in the form of visual images produced electronically and shown as a moving picture, that is made available to persons on-demand using a computer or other electronic device
 
 **video recording** means any disc, magnetic tape, or solid state recording device containing information by the use of which 1 or more series of visual images may be produced electronically and shown as a moving picture
 
@@ -174,6 +202,8 @@ and **public supply** has a corresponding meaning
 
 ## History
 
+- Section 2 *approved self-rating system*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 *commercial video on-demand content*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 *Inspector*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 2 *label*: amended, on 21 May 2005, by section 3(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *newspaper*: substituted, on 27 April 1995, by section 3 of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
@@ -182,4 +212,6 @@ and **public supply** has a corresponding meaning
 - Section 2 *publication* paragraph (d): added, on 22 February 2005, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *register*: amended, on 1 October 2012, by section 4 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 2 *search warrant*: amended, on 22 February 2005, by section 23(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2 *specified CVoD provider*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 *video on-demand content*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

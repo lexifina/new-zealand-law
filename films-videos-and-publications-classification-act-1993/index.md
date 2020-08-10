@@ -15,6 +15,7 @@
 - [Section 3C: Procedure for classification under sections 3A and 3B](sections/0003c-procedure-for-classification-under-sections-3a-and-3b.md)
 - [Section 3D: How sections 3A and 3B relate to sections 3 and 23(2)﻿(c)](sections/0003d-how-sections-3a-and-3b-relate-to-sections-3-and-23-2-c.md)
 - [Section 4: Classification of publications a matter of expert judgment](sections/0004-classification-of-publications-a-matter-of-expert-judgment.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
 
 ### Part 2: Labelling of films
@@ -287,6 +288,10 @@
 
 ### Part 9: Miscellaneous provisions
 
+> Heading: inserted, on 10 August 2020, by section 23 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+> Heading: inserted, on 10 August 2020, by section 23 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
 
 *General*
 
@@ -298,9 +303,21 @@
 
 - [Section 149: Regulations](sections/0149-regulations.md)
 
+*Levy on specified CVoD providers*
+
+- [Section 149A: Payment of annual levy by specified CVoD provider](sections/0149a-payment-of-annual-levy-by-specified-cvod-provider.md)
+- [Section 149B: Levy regulations](sections/0149b-levy-regulations.md)
+- [Section 149C: Dispute does not suspend obligation to pay levy](sections/0149c-dispute-does-not-suspend-obligation-to-pay-levy.md)
+- [Section 149D: Approval may be suspended until debt paid](sections/0149d-approval-may-be-suspended-until-debt-paid.md)
+
+*Status and recovery of fees or levy*
+
+- [Section 149E: Status and recovery of fees or levy](sections/0149e-status-and-recovery-of-fees-or-levy.md)
+
 *Consequential amendments, repeals, and revocation*
 
 - [Section 150: Consequential amendments, repeals, and revocation](sections/0150-consequential-amendments-repeals-and-revocation.md)
+- [Section 150A: Amendment of Schedule 4 by Order in Council](sections/0150a-amendment-of-schedule-4-by-order-in-council.md)
 
 ### Part 10: Transitional provisions
 
@@ -352,6 +369,8 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Provisions applying in respect of Classification Office](schedules/0001-provisions-applying-in-respect-of-classification-office.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
+- [Schedule 4: Specified CVoD providers](schedules/0004-specified-cvod-providers.md)
