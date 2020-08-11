@@ -1,0 +1,104 @@
+# Fuel Industry Act 2020
+
+- Act 2020 No 60
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+
+### Part 1: Preliminary provisions
+
+- [Section 3: Purpose](sections/0003-purpose.md)
+- [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 5: Transitional, savings, and related provisions](sections/0005-transitional-savings-and-related-provisions.md)
+- [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
+- [Section 7: Status of examples](sections/0007-status-of-examples.md)
+
+### Part 2: Requirements applying to fuel industry participants
+
+
+#### Subpart 1: Terminal gate pricing
+
+- [Section 8: Application and definition](sections/0008-application-and-definition.md)
+- [Section 9: Obligation to post terminal gate price](sections/0009-obligation-to-post-terminal-gate-price.md)
+- [Section 10: Right to request same-day supply](sections/0010-right-to-request-same-day-supply.md)
+- [Section 11: Wholesale supplier must supply at terminal gate price](sections/0011-wholesale-supplier-must-supply-at-terminal-gate-price.md)
+- [Section 12: Reasonable grounds to refuse to supply](sections/0012-reasonable-grounds-to-refuse-to-supply.md)
+- [Section 13: Regulations under this subpart](sections/0013-regulations-under-this-subpart.md)
+
+#### Subpart 2: Fixed wholesale contractual terms
+
+- [Section 14: Application of this subpart](sections/0014-application-of-this-subpart.md)
+- [Section 15: Transparency obligation](sections/0015-transparency-obligation.md)
+- [Section 16: Transparent pricing under fixed wholesale contracts](sections/0016-transparent-pricing-under-fixed-wholesale-contracts.md)
+- [Section 17: Right to terminate certain fixed wholesale contracts](sections/0017-right-to-terminate-certain-fixed-wholesale-contracts.md)
+- [Section 18: Maximum percentage of annual requirement of engine fuel that may be subject to exclusivity](sections/0018-maximum-percentage-of-annual-requirement-of-engine-fuel-that-may-be-su.md)
+- [Section 19: Wholesale contractual terms that limit ability of reseller to compete](sections/0019-wholesale-contractual-terms-that-limit-ability-of-reseller-to-compete.md)
+- [Section 20: Regulations under this subpart](sections/0020-regulations-under-this-subpart.md)
+
+#### Subpart 3: Consumer information requirements
+
+- [Section 21: Purpose of this subpart](sections/0021-purpose-of-this-subpart.md)
+- [Section 22: Obligation to comply with consumer information requirements](sections/0022-obligation-to-comply-with-consumer-information-requirements.md)
+- [Section 23: Notice to take corrective action](sections/0023-notice-to-take-corrective-action.md)
+- [Section 24: Consumer information requirements may be prescribed](sections/0024-consumer-information-requirements-may-be-prescribed.md)
+
+#### Subpart 4: Disclosure of information
+
+- [Section 25: Purposes of this subpart](sections/0025-purposes-of-this-subpart.md)
+- [Section 26: Obligation to comply with information disclosure requirements](sections/0026-obligation-to-comply-with-information-disclosure-requirements.md)
+- [Section 27: Information disclosure requirements may be prescribed](sections/0027-information-disclosure-requirements-may-be-prescribed.md)
+- [Section 28: Publication of analysis or summary](sections/0028-publication-of-analysis-or-summary.md)
+- [Section 29: Information sharing between Commission and chief executive](sections/0029-information-sharing-between-commission-and-chief-executive.md)
+
+### Part 3: Proceedings and miscellaneous provisions
+
+
+#### Subpart 1: Proceedings
+
+- [Section 30: Pecuniary penalties](sections/0030-pecuniary-penalties.md)
+- [Section 31: Proceedings for pecuniary penalties](sections/0031-proceedings-for-pecuniary-penalties.md)
+- [Section 32: Court may order compensation](sections/0032-court-may-order-compensation.md)
+
+*Application of Commerce Act 1986*
+
+- [Section 33: Application of Commerce Act 1986](sections/0033-application-of-commerce-act-1986.md)
+- [Section 34: Additional proceedings](sections/0034-additional-proceedings.md)
+
+*Injunctions*
+
+- [Section 35: Court may grant injunction](sections/0035-court-may-grant-injunction.md)
+- [Section 36: When court may grant restraining injunctions](sections/0036-when-court-may-grant-restraining-injunctions.md)
+- [Section 37: When court may grant performance injunctions](sections/0037-when-court-may-grant-performance-injunctions.md)
+- [Section 38: Commission’s undertaking as to damages not required](sections/0038-commissions-undertaking-as-to-damages-not-required.md)
+
+*Other orders*
+
+- [Section 39: Other orders](sections/0039-other-orders.md)
+
+*Jurisdiction*
+
+- [Section 40: Jurisdiction of High Court](sections/0040-jurisdiction-of-high-court.md)
+- [Section 41: Jurisdiction of District Court](sections/0041-jurisdiction-of-district-court.md)
+
+*Offences*
+
+- [Section 42: Offences in respect of sections 98 and 98A of Commerce Act 1986](sections/0042-offences-in-respect-of-sections-98-and-98a-of-commerce-act-1986.md)
+
+*Other matters*
+
+- [Section 43: Onus of proving certain provisions are reasonably necessary](sections/0043-onus-of-proving-certain-provisions-are-reasonably-necessary.md)
+- [Section 44: Limitation period for proceedings](sections/0044-limitation-period-for-proceedings.md)
+
+#### Subpart 2: Miscellaneous provisions
+
+- [Section 45: Application of Commerce Act 1986](sections/0045-application-of-commerce-act-1986.md)
+- [Section 46: Dispute arising from subpart 1 or 2 of Part 2 must be referred to mediation](sections/0046-dispute-arising-from-subpart-1-or-2-of-part-2-must-be-referred-to-medi.md)
+- [Section 47: Other regulations](sections/0047-other-regulations.md)
+- [Section 48: Differential regulations](sections/0048-differential-regulations.md)
+- [Section 49: Chief executive may approve forms](sections/0049-chief-executive-may-approve-forms.md)
+
+### Schedules
+
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
