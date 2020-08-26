@@ -35,7 +35,7 @@
 *Miscellaneous provisions*
 
 - [Section 18: Abolition of certain writs](sections/0018-abolition-of-certain-writs.md)
-- [Section 19: Contempt of court](sections/0019-contempt-of-court.md)
+- [Section 19: Application of Contempt of Court Act 2019](sections/0019-application-of-contempt-of-court-act-2019.md)
 - [Section 20: Rules](sections/0020-rules.md)
 - [Section 21: Supplementary procedure](sections/0021-supplementary-procedure.md)
 - [Section 22: Repeals and amendments](sections/0022-repeals-and-amendments.md)
