@@ -24,6 +24,8 @@ Public Service Act 2020 (2020 No 40): section 135
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46):
 Part 1 subpart 1
 
+Contempt of Court Act 2019 (2019 No 44): section 29
+
 Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018
 
 Land Transfer Act 2017 (2017 No 30): section 250
