@@ -25,6 +25,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
+Contempt of Court Act 2019 (2019 No 44): section 29
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Māori Purposes Act 2017 (2017 No 18):

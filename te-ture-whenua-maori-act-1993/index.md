@@ -211,7 +211,7 @@
 *Contempt of court*
 
 - [Section 89: Failure to comply with summons, etc](sections/0089-failure-to-comply-with-summons-etc.md)
-- [Section 90: Contempt of court](sections/0090-contempt-of-court.md)
+- [Section 90: Application of Contempt of Court Act 2019](sections/0090-application-of-contempt-of-court-act-2019.md)
 - [Section 91: Obstructing officers of court](sections/0091-obstructing-officers-of-court.md)
 
 *Rules of court*
