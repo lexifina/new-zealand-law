@@ -34,7 +34,7 @@
 
   - **(a)** section 184 (criminal records):
 
-  - **(b)** section 365 (contempt of court):
+  - **(b)**
 
   - **(c)** section 379 (proceedings not to be questioned for want of form).
 
@@ -54,5 +54,6 @@
 - Section 107G(5)﻿(b): amended, on 1 October 2007, by section 58 of the Parole Amendment Act 2007 (2007 No 28).
 - Section 107G(6): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107G(7): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 107G(7)﻿(b): repealed, on 26 August 2020, by section 29 of the Contempt of Court Act 2019 (2019 No 44).
 - Section 107G(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107G(10): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
