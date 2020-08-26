@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Contempt of Court Act 2019 (2019 No 44): section 29
+
 Oranga Tamariki Legislation Act 2019 (2019 No 30):
 Part 2 subpart 9
 
