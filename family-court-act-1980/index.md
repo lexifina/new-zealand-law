@@ -28,6 +28,7 @@
 - [Section 13: Court may state case for High Court](sections/0013-court-may-state-case-for-high-court.md)
 - [Section 14: Transfer of proceedings to High Court](sections/0014-transfer-of-proceedings-to-high-court.md)
 - [Section 15: District Court may exercise certain jurisdiction](sections/0015-district-court-may-exercise-certain-jurisdiction.md)
+- [Section 15A: Application of Contempt of Court Act 2019](sections/0015a-application-of-contempt-of-court-act-2019.md)
 - [Section 16: Application of District Court Act 2016](sections/0016-application-of-district-court-act-2016.md)
 - [Section 16A: Family Court Rules](sections/0016a-family-court-rules.md)
 - [Section 16B: Regulations relating to court fees](sections/0016b-regulations-relating-to-court-fees.md)

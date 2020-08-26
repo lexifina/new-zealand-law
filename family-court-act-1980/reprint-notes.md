@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Contempt of Court Act 2019 (2019 No 44): section 29
+
 Family Violence Act 2018 (2018 No 46): section 259(1)
 
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): sections 31, 32
