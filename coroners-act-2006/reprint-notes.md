@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
+Contempt of Court Act 2019 (2019 No 44): section 29
+
 Coroners (Access to Body of Dead Person) Amendment Act 2018
 
 Statutes Amendment Act 2018 (2018 No 27):
