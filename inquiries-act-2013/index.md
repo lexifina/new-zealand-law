@@ -82,7 +82,7 @@
 
 *Contempt against inquiry*
 
-- [Section 31: Contempt proceedings](sections/0031-contempt-proceedings.md)
+- [Section 31: Application of Contempt of Court Act 2019](sections/0031-application-of-contempt-of-court-act-2019.md)
 
 #### Subpart 2: Miscellaneous matters
 
