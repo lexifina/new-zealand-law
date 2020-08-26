@@ -30,9 +30,10 @@
 
   - **(b)** any other person if the court or a Judge, in the court’s or Judge’s discretion and on a written application for the purpose, orders that the other person need not return the copy or copies.
 
-- **(6)** A breach of subsection (2), (3), or (4) may be dealt with as contempt of court.
+- **(6)** A breach of subsection (2), (3), or (4) may be dealt with under subpart 2 of Part 2 of the Contempt of Court Act 2019.
 
 ## History
 
 - Section 14A: inserted, on 25 December 2008, by section 10 of the Juries Amendment Act 2008 (2008 No 40).
 - Section 14A(4): amended, on 1 July 2013, by section 7 of the Juries Amendment Act 2011 (2011 No 90).
+- Section 14A(6): amended, on 26 August 2020, by section 29 of the Contempt of Court Act 2019 (2019 No 44).

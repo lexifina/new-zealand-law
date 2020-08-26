@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Contempt of Court Act 2019 (2019 No 44): section 29
+
 Courts Matters Act 2018 (2018 No 50):
 Part 4 subpart 8
 
