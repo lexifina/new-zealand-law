@@ -25,4 +25,4 @@
 ## History
 
 - Section 4(1): amended, on 9 December 1976, by section 2 of the Trustee Companies Management Amendment Act 1976 (1976 No 127).
-- Section 4(2)(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 4(2)﻿(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

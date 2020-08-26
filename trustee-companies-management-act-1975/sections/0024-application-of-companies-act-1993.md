@@ -4,7 +4,7 @@
 
 - **(2)** Nothing in sections 120, 196 to 209B, and 214 of the Companies Act 1993 applies to a trustee company or an associated company to which this Act applies.
 
-- **(3)** Nothing in the Receiverships Act 1993 applies to a trustee company or an associated company to which this Act applies.
+- **(3)** Nothing in the Receiverships Act 1993 applies to a trustee company or an associated company to which this Act applies.
 
 - **(4)** Nothing in the Companies Act 1993 requires the board of a trustee company or an associated company to which this Act applies to file any annual or other return under that Act in respect of that company.
 
