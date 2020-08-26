@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Contempt of Court Act 2019 (2019 No 44): section 29
+
 Social Security Act 2018 (2018 No 32): section 459
 
 District Court Act 2016 (2016 No 49): section 261

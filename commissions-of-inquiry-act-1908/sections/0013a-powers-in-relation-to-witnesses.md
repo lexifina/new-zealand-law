@@ -10,7 +10,7 @@
 
   - **(a)** in exercising the powers conferred by section 42 of the Senior Courts Act 2016 (as applied by subsection (1)﻿(a) of this section), issue to every constable or to a named constable a warrant requiring every constable or the named constable, as the case may be, to arrest a witness and bring that witness before the Commission; and
 
-  - **(b)** in exercising the powers conferred by section 43 of the Senior Courts Act 2016 (as applied by subsection (1)﻿(b) of this section), issue to every constable or to a named constable and to the prison manager of any prison a warrant for the arrest and detention of any witness in respect of whom an order made under section 56B(1) of the Judicature Act 1908 (as so applied) is in force (which warrant must contain the information prescribed for the purposes of section 165 of the Criminal Procedure Act 2011.
+  - **(b)** in exercising the powers conferred by section 43 of the Senior Courts Act 2016 (as applied by subsection (1)﻿(b) of this section), issue to every constable or to a named constable and to the prison manager of any prison a warrant for the arrest and detention of any witness in respect of whom an order made under section 43 of the Senior Courts Act 2016 (as so applied) is in force (which warrant must contain the information prescribed for the purposes of section 165 of the Criminal Procedure Act 2011).
 
 ## History
 
@@ -18,6 +18,7 @@
 - Section 13A(1)﻿(a): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 13A(1)﻿(b): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 13A(2)﻿(a): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+- Section 13A(2)﻿(b): editorial changes made by the PCO, on 11 March 2026, under sections 86(1) and 87(l)﻿(iii) and (iv) of the Legislation Act 2019 (2019 No 58).
 - Section 13A(2)﻿(b): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 13A(2)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13A(2)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
