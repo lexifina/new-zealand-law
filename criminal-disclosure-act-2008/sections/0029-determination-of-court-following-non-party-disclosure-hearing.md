@@ -38,4 +38,8 @@
 
 - **(5)** If any information is disclosed under this section to the defendant's counsel and, before the proceedings are determined, that counsel ceases to act for the defendant, the counsel must return the information and any copies of it in the possession of the defendant or the defendant's counsel to the court or Registrar, together with a declaration that those copies have been returned.
 
-- **(6)** If any person fails to comply with subsection (5) without reasonable excuse the court may, on its own motion or on the application of the prosecutor, deal with the failure as a contempt of court.
+- **(6)** If any person fails to comply with subsection (5) without reasonable excuse the court may, on its own motion or on the application of the prosecutor, deal with the failure under subpart 4 of Part 2 of the Contempt of Court Act 2019 as a breach of a court order.
+
+## History
+
+- Section 29(6): amended, on 26 August 2020, by section 29 of the Contempt of Court Act 2019 (2019 No 44).

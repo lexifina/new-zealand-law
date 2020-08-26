@@ -8,6 +8,10 @@
 
   - **(a)** give further directions; or
 
-  - **(b)** if the court is satisfied that there is no reasonable excuse for the failure to comply, deal with the failure as a contempt of court.
+  - **(b)** if the court is satisfied that there is no reasonable excuse for the failure to comply, deal with the failure under subpart 4 of Part 2 of the Contempt of Court Act 2019 as a breach of a court order.
 
 - **(4)** Subsection (3) does not limit the powers of a court under any other enactment or rule of law to deal with any failure by a prosecutor or defendant or a non-party to comply with the directions of the court under this section.
+
+## History
+
+- Section 32(3)﻿(b): amended, on 26 August 2020, by section 29 of the Contempt of Court Act 2019 (2019 No 44).
