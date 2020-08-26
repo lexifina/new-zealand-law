@@ -8,8 +8,9 @@
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $5,000.
 
-- **(3)** The breach of any order made under section 39(1)﻿(c), or any evasion or attempted evasion of it, may be dealt with as contempt of court.
+- **(3)** The failure to comply with any order made under section 39(1)﻿(c) may be dealt with under subpart 4 of Part 2 of the Contempt of Court Act 2019.
 
 ## History
 
 - Section 41(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 41(3): replaced, on 26 August 2020, by section 29 of the Contempt of Court Act 2019 (2019 No 44).
