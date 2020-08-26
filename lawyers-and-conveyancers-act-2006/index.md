@@ -41,7 +41,7 @@
 - [Section 26: Drafting court documents](sections/0026-drafting-court-documents.md)
 - [Section 27: Exceptions to sections 21, 22, 24, and 26](sections/0027-exceptions-to-sections-21-22-24-and-26.md)
 - [Section 28: Proceedings in respect of offences against any provision of sections 21 to 24](sections/0028-proceedings-in-respect-of-offences-against-any-provision-of-sections-2.md)
-- [Section 29: Contempt of court](sections/0029-contempt-of-court.md)
+- [Section 29: Contempt of court](sections/0029-contempt-of-court.md) *(repealed)*
 - [Section 30: Practice by lawyer on his or her own account](sections/0030-practice-by-lawyer-on-his-or-her-own-account.md)
 - [Section 31: Exceptions to section 30](sections/0031-exceptions-to-section-30.md)
 
