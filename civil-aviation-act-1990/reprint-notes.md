@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Civil Aviation (Montreal Convention) Order 2020
+
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
@@ -50,8 +52,6 @@ Search and Surveillance Act 2012 (2012 No 24): section 210
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
-
-Civil Aviation (Montreal Convention) Order 2010
 
 Limitation Act 2010 (2010 No 110): section 58
 
