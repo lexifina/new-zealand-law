@@ -433,6 +433,16 @@ The footnotes are at the end of this schedule.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ceratodontiformes |  | Neoceratodontidae—Australian lungfishes |  | *Neoceratodus forsteri* |  | Australian Lungfish |  |  |  |  |
 
+### Phylum—Echinodermata
+
+### Class—Holothuroidea (sea cucumbers)
+
+| *Order* |  | *Family* |  | *Genus, species, or subspecies* |  | *Common name* |  | *Exceptions/limitations* |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aspidochirotida |  | Holothuriidae—Teatfish, sea cucumbers |  | *Holothuria fuscogilva* |  | White Teatfish |  |  |  |  |
+|  |  | *Holothuria nobilis* |  | Black Teatfish |  |  |  |  |  |  |
+|  |  |  |  | *Holothuria whitmaei* |  | Black Teatfish |  |  |  |  |
+
 ### Phylum—Arthropoda
 
 ### Class—Arachnida (scorpions and spiders)
@@ -516,6 +526,8 @@ The footnotes are at the end of this schedule.
 | Milleporina |  | Milleporidae—Fire corals |  | Milleporidae spp |  | Fire Corals, Yellow Fire Corals, Stinging Corals |  | Excluding fossils |
 | Stylasterina |  | Stylasteridae—Lace corals |  | Stylasteridae spp |  | Lace Corals |  | Excluding fossils |
 
+> Schedule 2 Part 1 Phylum—Echinodermata, class—Holothuroidea (sea cucumbers): inserted, on 28 August 2020, by clause 5(1) of the Trade in Endangered Species Order 2019 (LI 2019/313).
+
 ### Part 2: Flora (plants)
 
 | *Family* |  | *Genus, species, or subspecies* |  | *Common name* |  | *Exceptions/limitations* |  |  |
@@ -569,6 +581,7 @@ The footnotes are at the end of this schedule.
 |  |  | *Senna meridionalis* |  |  |  |  |  |  |
 | Liliaceae—Aloes |  | *Aloe* spp |  | Aloes |  | #4; except species included in Schedule 1; also excludes *Aloe vera*, also referenced as *Aloe barbadensis*, which is not included in the schedules |  |  |
 | Malvaceae—Includes baobabs |  | *Adansonia grandidieri* |  | Grandidier's Baobab |  | #16 |  |  |
+| Meliaceae |  | *Cedrela* spp |  | Cedars |  | #6; only populations of the Neotropics |  |  |
 | Meliaceae—Mahoganies, West Indian cedar |  | *Swietenia humilis* |  | Mexican Mahogany, Honduras Mahogany |  | #4 |  |  |
 |  | *Swietenia macrophylla* |  | Big-leaf Mahogany |  | #6; only populations of Neotropics |  |  |  |
 |  | *Swietenia mahagoni* |  | American Mahogany |  | #5 |  |  |  |
@@ -641,6 +654,8 @@ The footnotes are at the end of this schedule.
 | 15 | All parts and derivatives are included, except—aleaves, flowers, pollen, fruits, and seeds; andbfinished products to a maximum weight of wood of the listed species of up to 10 kg per shipment; andcfinished musical instruments, finished musical instrument parts, and finished musical instrument accessories; anddparts and derivatives of *Dalbergia cochinchinensis*, which are covered by annotation # 4; andeparts and derivatives of *Dalbergia* spp. originating and exported from Mexico, which are covered by annotation # 6. |
 | 16 | Seeds, fruits, and oils. |
 | 17 | Logs, sawn wood, veneer sheets, plywood, and transformed wood. |
+
+> Schedule 2 Part 2 Meliaceae: inserted, on 28 August 2020, by clause 5(2) of the Trade in Endangered Species Order 2019 (LI 2019/313).
 
 ## History
 
