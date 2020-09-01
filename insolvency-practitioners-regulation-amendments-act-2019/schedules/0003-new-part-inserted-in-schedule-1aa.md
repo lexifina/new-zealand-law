@@ -2,9 +2,9 @@
 
 *Made under s 76*
 
-### 1: Provisions relating to Part 2 of Insolvency Practitioners Regulation (Amendments) Act 2019
+### 2: Provisions relating to Part 2 of Insolvency Practitioners Regulation (Amendments) Act 2019
 
-## 1: Interpretation
+## 2: Interpretation
 
 In this Part,—
 
@@ -16,11 +16,11 @@ In this Part,—
 
 **old**, in relation to a provision of this Act, means the provision as in force immediately before its amendment or repeal by the amendment Act.
 
-## 2: Application of new provisions to insolvency engagements already under way
+## 3: Application of new provisions to insolvency engagements already under way
 
 The new provisions do not apply (and the old provisions continue to apply) in relation to a receivership under this Act for which a receiver was appointed before the commencement date.
 
-## 3: Existing court orders relating to appointments continue to have effect
+## 4: Existing court orders relating to appointments continue to have effect
 
 - **(1)** This clause applies to each court order that—
 

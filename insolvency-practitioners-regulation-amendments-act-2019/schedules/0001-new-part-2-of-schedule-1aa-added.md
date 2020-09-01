@@ -2,9 +2,9 @@
 
 *Made under s 57*
 
-### 2: Provisions relating to Part 1 of Insolvency Practitioners Regulation (Amendments) Act 2019
+### 4: Provisions relating to Part 1 of Insolvency Practitioners Regulation (Amendments) Act 2019
 
-## 5: Interpretation
+## 7: Interpretation
 
 In this Part,—
 
@@ -18,7 +18,7 @@ In this Part,—
 
 **old**, in relation to a provision of this Act, means the provision as in force immediately before its amendment or repeal by the amendment Act.
 
-## 6: Application of new provisions to insolvency engagements already under way
+## 8: Application of new provisions to insolvency engagements already under way
 
 - **(1)** The new provisions do not apply (and the old provisions continue to apply) in relation to—
 
@@ -30,7 +30,7 @@ In this Part,—
 
 - **(2)** Subclause (1)﻿(c) applies subject to clause 5(2) to (4) of Schedule 1 of the Insolvency Practitioners Regulation Act 2019.
 
-## 7: Existing court orders relating to appointments continue to have effect
+## 9: Existing court orders relating to appointments continue to have effect
 
 - **(1)** This clause applies to each court order that—
 

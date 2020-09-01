@@ -8,4 +8,5 @@
 
 ## History
 
+- Section 2(2): the rest of this Act brought into force, on 1 September 2020, by clause 2 of the Insolvency Practitioners Regulation (Amendments) Act Commencement Order 2020 (LI 2020/145).
 - Section 2(3): amended, on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
