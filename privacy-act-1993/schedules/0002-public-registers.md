@@ -37,6 +37,7 @@
 | Incorporated Societies Act 1908 |  | Section 33 |
 | Industrial and Provident Societies Act 1908 |  | Section 3D |
 | Insolvency Act 2006 |  | Sections 62, 354, and 368 |
+| Insolvency Practitioners Regulation Act 2019 |  | Section 27 |
 | Insurance (Prudential Supervision) Act 2010 |  | Section 226 |
 | Land Transfer Act 2017 |  | Section 9 |
 | Land Transport Act 1998 |  | Sections 199 and 234 |
@@ -60,6 +61,8 @@
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 1 September 2020, by section 83 of the Insolvency Practitioners Regulation Act 2019 (2019 No 29).
 
 > Schedule 2 Part 1: amended, on 1 June 2019, by section 44 of the Brokering (Weapons and Related Items) Controls Act 2018 (2018 No 9).
 
