@@ -12,7 +12,7 @@ In sections 30W to 30Y, unless the context otherwise requires,—
 
 - **(d)** to revoke a transport service licence under section 30S; or
 
-- **(e)** to suspend a transport service licence under section 30U; or
+- **(e)** to suspend or impose conditions on a transport service licence under section 30U; or
 
 - **(f)** to disqualify—
 
@@ -30,5 +30,6 @@ In sections 30W to 30Y, unless the context otherwise requires,—
 
 - Section 30V: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30V *adverse decision*: replaced, on 1 October 2017, by section 73(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30V *adverse decision* paragraph (e): amended, on 1 September 2020, by section 54 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30V *affected licence holder*: amended, on 1 October 2017, by section 73(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30V *person on the basis of whose character the adverse decision arises*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

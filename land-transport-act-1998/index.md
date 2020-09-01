@@ -139,7 +139,7 @@
 
 - [Section 30S: When Agency may revoke transport service licence](sections/0030s-when-agency-may-revoke-transport-service-licence.md)
 - [Section 30T: Procedure Agency must follow before revoking transport service licence](sections/0030t-procedure-agency-must-follow-before-revoking-transport-service-licence.md)
-- [Section 30U: Suspension of transport service licence](sections/0030u-suspension-of-transport-service-licence.md)
+- [Section 30U: Suspension of transport service licence or imposition of conditions](sections/0030u-suspension-of-transport-service-licence-or-imposition-of-conditions.md)
 
 #### Subpart 5: Adverse decisions
 
@@ -455,6 +455,8 @@
 
 ### Part 8: Mitigation of penalties and rights of appeal
 
+> Heading: inserted, on 1 September 2020, by section 102 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
 
 *Removal of disqualifications*
 
@@ -490,6 +492,16 @@
 *Demerit points*
 
 - [Section 112: Effect of appeal on demerit points](sections/0112-effect-of-appeal-on-demerit-points.md)
+
+*Enforceable undertakings*
+
+- [Section 112A: Agency may accept enforceable undertakings](sections/0112a-agency-may-accept-enforceable-undertakings.md)
+- [Section 112B: Notice of decision and reasons for decision](sections/0112b-notice-of-decision-and-reasons-for-decision.md)
+- [Section 112C: When enforceable undertaking is enforceable](sections/0112c-when-enforceable-undertaking-is-enforceable.md)
+- [Section 112D: Compliance with enforceable undertaking](sections/0112d-compliance-with-enforceable-undertaking.md)
+- [Section 112E: Contravention of enforceable undertaking](sections/0112e-contravention-of-enforceable-undertaking.md)
+- [Section 112F: Withdrawal or variation of enforceable undertaking](sections/0112f-withdrawal-or-variation-of-enforceable-undertaking.md)
+- [Section 112G: Proceedings for contravention or alleged contravention](sections/0112g-proceedings-for-contravention-or-alleged-contravention.md)
 
 ### Part 9: Enforcement of responsibilities
 
@@ -583,6 +595,7 @@
 - [Section 157: Rules concerning roads](sections/0157-rules-concerning-roads.md)
 - [Section 158: Rules concerning licensing, standard-setting, etc](sections/0158-rules-concerning-licensing-standard-setting-etc.md)
 - [Section 159: Rules concerning land transport documents](sections/0159-rules-concerning-land-transport-documents.md)
+- [Section 159A: Ordinary rule may require committee to be established](sections/0159a-ordinary-rule-may-require-committee-to-be-established.md)
 - [Section 160: Other provisions concerning ordinary rules](sections/0160-other-provisions-concerning-ordinary-rules.md)
 - [Section 161: Procedure concerning ordinary rules](sections/0161-procedure-concerning-ordinary-rules.md)
 
@@ -602,6 +615,7 @@
 
 - [Section 167: Regulations](sections/0167-regulations.md)
 - [Section 168: Regulations relating to fees and charges for land transport](sections/0168-regulations-relating-to-fees-and-charges-for-land-transport.md)
+- [Section 168AAA: Regulations relating to register of land transport records](sections/0168aaa-regulations-relating-to-register-of-land-transport-records.md)
 - [Section 168AA: Land transport revenue to be paid into national land transport fund](sections/0168aa-land-transport-revenue-to-be-paid-into-national-land-transport-fund.md)
 - [Section 168AAB: Certain orders are confirmable instruments](sections/0168aab-certain-orders-are-confirmable-instruments.md)
 - [Section 168A: Agency may declare that vehicle is mobility device or is not motor vehicle](sections/0168a-agency-may-declare-that-vehicle-is-mobility-device-or-is-not-motor-veh.md)
@@ -650,6 +664,8 @@
 
 > Heading: repealed, on 1 December 2004, by section 11(1)﻿(h) of the Land Transport Amendment Act 2004 (2004 No 96).
 
+> Heading: inserted, on 1 September 2020, by section 123 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
 > Heading: repealed, on 1 December 2004, by section 11(1)﻿(i) of the Land Transport Amendment Act 2004 (2004 No 96).
 
 - [Section 184: Land Transport Safety Authority of New Zealand continued](sections/0184-land-transport-safety-authority-of-new-zealand-continued.md) *(repealed)*
@@ -677,6 +693,24 @@
 - [Section 199A: Register of transport service licences](sections/0199a-register-of-transport-service-licences.md)
 - [Section 200: Restrictions on access to photographic images of driver licence holders](sections/0200-restrictions-on-access-to-photographic-images-of-driver-licence-holder.md)
 
+*Register of land transport records*
+
+- [Section 200A: Interpretation](sections/0200a-interpretation.md)
+- [Section 200B: Secondary legislation may require creation of land transport record](sections/0200b-secondary-legislation-may-require-creation-of-land-transport-record.md)
+- [Section 200C: Land transport records must be created for certain bylaws](sections/0200c-land-transport-records-must-be-created-for-certain-bylaws.md)
+- [Section 200D: Land transport records may be created for certain bylaws](sections/0200d-land-transport-records-may-be-created-for-certain-bylaws.md)
+- [Section 200E: Register of land transport records](sections/0200e-register-of-land-transport-records.md)
+- [Section 200F: Purpose of register](sections/0200f-purpose-of-register.md)
+- [Section 200G: When Registrar must create land transport record](sections/0200g-when-registrar-must-create-land-transport-record.md)
+- [Section 200H: Effect of land transport record](sections/0200h-effect-of-land-transport-record.md)
+- [Section 200I: Contents of register](sections/0200i-contents-of-register.md)
+- [Section 200J: Operation, access, and search of register](sections/0200j-operation-access-and-search-of-register.md)
+- [Section 200K: Amendments to register](sections/0200k-amendments-to-register.md)
+- [Section 200L: Submitting information to Registrar](sections/0200l-submitting-information-to-registrar.md)
+- [Section 200M: Registrar must notify person that record created](sections/0200m-registrar-must-notify-person-that-record-created.md)
+- [Section 200N: Registrar may notify record or changes to register](sections/0200n-registrar-may-notify-record-or-changes-to-register.md)
+- [Section 200O: Certified copy of information on register](sections/0200o-certified-copy-of-information-on-register.md)
+
 *Use of outside agencies in performance of functions*
 
 - [Section 201: Authority to consider delegating or contracting out of functions and powers](sections/0201-authority-to-consider-delegating-or-contracting-out-of-functions-and-p.md) *(repealed)*
@@ -693,6 +727,7 @@
 ### Part 15: Miscellaneous provisions
 
 - [Section 208: Appointment of enforcement officers and dangerous goods enforcement officers](sections/0208-appointment-of-enforcement-officers-and-dangerous-goods-enforcement-of.md)
+- [Section 208A: Agency is enforcement officer for certain infringement offences](sections/0208a-agency-is-enforcement-officer-for-certain-infringement-offences.md)
 - [Section 209: Taking of blood specimens for statistical or research purposes](sections/0209-taking-of-blood-specimens-for-statistical-or-research-purposes.md)
 - [Section 209AA: Expiry and repeal of section 209(2A) to (2C)](sections/0209aa-expiry-and-repeal-of-section-209-2a-to-2c.md)
 - [Section 209A: Analysing blood specimens for statistical or research purposes related to use of drugs or alcohol](sections/0209a-analysing-blood-specimens-for-statistical-or-research-purposes-related.md)

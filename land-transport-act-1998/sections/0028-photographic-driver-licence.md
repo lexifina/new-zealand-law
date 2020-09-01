@@ -52,7 +52,7 @@
 
 - **(4C)** Subsection (4B)﻿(c) does not apply if the learner licence or the restricted licence adds a class to an existing licence.
 
-- **(5)** The agency—
+- **(5)** The Agency—
 
   - **(a)** must store the photographic image used for each licence until the licence expires; and
 
@@ -66,3 +66,4 @@
 - Section 28(4B): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4C): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(5): replaced, on 22 August 2017, by section 40 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 28(5): amended, on 1 September 2020, by section 35 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

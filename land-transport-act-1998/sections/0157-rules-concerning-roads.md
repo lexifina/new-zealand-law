@@ -10,7 +10,7 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 - **(d)** set, or provide for the setting of, speed limits (including maximum, minimum, variable, and temporary speed limits) for roads throughout New Zealand or in a particular locality, which speed limits may vary according to vehicle classes, types of roads, locality, and time of year:
 
-- **(e)** empower road controlling authorities to set speed limits referred to in paragraph (d) for roads within their jurisdiction, and—
+- **(e)** empower or require road controlling authorities to set speed limits referred to in paragraph (d) for roads within their jurisdiction, and—
 
   - **(i)** set out criteria, requirements, and procedures to be complied with by road controlling authorities when setting speed limits:
 
@@ -24,4 +24,5 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 ## History
 
+- Section 157(e): amended, on 1 September 2020, by section 113 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 157(e)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

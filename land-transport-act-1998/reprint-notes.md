@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48):
+Part 2
+
 Public Service Act 2020 (2020 No 40): section 135
 
 Land Transport (Rail) Legislation Act 2020 (2020 No 33): sections 18, 19

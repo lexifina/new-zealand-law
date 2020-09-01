@@ -56,7 +56,7 @@
 
   - **(ib)** specifying the circumstances in which the Agency may authorise the removal of an alcohol interlock device, whether or not the relevant person has met any criteria specified under paragraph (ia)﻿(ii):
 
-  - **(j)** specifying the matters for which fees or charges are to be paid under this Act or any other enactment concerning land transport:
+  - **(j)** specifying the matters for which fees or charges are to be paid under this Act or any other land transport Act:
 
   - **(k)** providing for the collection of land transport related fees and charges:
 
@@ -86,6 +86,8 @@
 
   - **(me)** prescribing criteria for the purpose of considering whether an operator has complied with section 98D(3):
 
+  - **(mf)** providing for any matter necessary to establish, maintain, and operate the register of land transport records established by section 200E:
+
   - **(n)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 - **(2)** The maximum number of demerit points that may be set by regulations made under subsection (1) in respect of any offence—
@@ -113,12 +115,14 @@
 - Section 167(1)﻿(i): substituted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)﻿(ia): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)﻿(ib): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 167(1)﻿(j): amended, on 1 September 2020, by section 118(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 167(1)﻿(ma): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)﻿(mb): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)﻿(mc): inserted, on 1 November 2009, by section 25 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(1)﻿(mc): amended, on 1 November 2009, by section 34 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 167(1)﻿(md): inserted, on 2 January 2020, by section 6 of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
 - Section 167(1)﻿(me): inserted, on 2 January 2020, by section 6 of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
+- Section 167(1)﻿(mf): inserted, on 1 September 2020, by section 118(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)﻿(a)﻿(ii): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

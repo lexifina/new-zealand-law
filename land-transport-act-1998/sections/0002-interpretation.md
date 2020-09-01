@@ -36,7 +36,7 @@
 
   **approved provider**, in relation to alcohol interlock devices, means a person approved by the Agency to install, maintain, or remove alcohol interlock devices
 
-  **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
+  **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister or the Minister of Police, by notice in the *Gazette*
 
   **assessment centre** means an establishment or individual for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
 
@@ -146,7 +146,9 @@
 
   - **(b)** a Police employee who is not a constable who is authorised for the purpose by the Commissioner:
 
-  - **(c)** a person who is appointed to that office by warrant under section 208 or who holds that office by virtue of this Act
+  - **(c)** a person who is appointed to that office by warrant under section 208 or who holds that office by virtue of this Act:
+
+  - **(d)** the Agency, in the circumstances set out in section 208A
 
   **evidence of vehicle inspection**, in relation to a vehicle, means any certificate, label, or document issued under this Act as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle
 
@@ -268,7 +270,21 @@
 
   **land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
-  **land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the Transport Act 1962, the Road User Charges Act 2012, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Government Roading Powers Act 1989, or this Act
+  **land transport Act** means—
+
+  - **(a)** the Government Roading Powers Act 1989; and
+
+  - **(b)** the Land Transport Act 1998 (this Act); and
+
+  - **(c)** the Land Transport Management Act 2003; and
+
+  - **(d)** the Railways Act 2005; and
+
+  - **(e)** the Road User Charges Act 2012
+
+  **land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under this Act, the Government Roading Powers Act 1989, the Railways Act 2005, or the Road User Charges Act 2012
+
+  **land transport record** means a record of a decision or any other thing that is included in the register of land transport records established by section 200E
 
   **land transport register** includes—
 
@@ -408,8 +424,6 @@
 
   - **(b)** has the acquisition of income or assets by means of a continuing course of criminal conduct as one of its objects
 
-  **outputs** means the goods and services that are produced by the Agency
-
   **over-dimension offence** means an offence against any enactment that is specified as an over-dimension offence by the regulations
 
   **overloading offence** means an offence against any enactment that is specified as an overloading offence by the regulations
@@ -476,7 +490,7 @@
 
   **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*
 
-  **permanent speed limit** means a maximum speed limit set by a regulation or rule made under this Act and that is in force except when a holiday, variable, minimum, or temporary speed limit is in force
+  **permanent speed limit** means a speed limit that is in force except when a seasonal, variable, minimum, emergency, or temporary speed limit is in force
 
   **positive**, in relation to an evidential breath test, means an evidential breath test that indicates,—
 
@@ -660,6 +674,8 @@
 
   **Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Research, Science, and Technology Act 2010
 
+  **secondary legislation** means regulations within the meaning of section 29 of the Interpretation Act 1999
+
   **Secretary** means the chief executive of the Ministry
 
   **service**, in Part 4A, includes—
@@ -692,7 +708,17 @@
 
   **special vehicle lane** has the meaning given to it in clause 1.6 of the Land Transport (Road User) Rule 2004
 
-  **speed limit** means a speed limit set by or under this Act, the Local Government Act 1974, the Government Roading Powers Act 1989, or the rules
+  **speed limit** means a speed limit set under—
+
+  - **(a)** this Act, including—
+
+    - **(i)** by a land transport record being included in the register of land transport records established by section 200E; or
+
+    - **(ii)** under a rule or bylaw made under this Act; or
+
+  - **(b)** the Local Government Act 1974; or
+
+  - **(c)** the Government Roading Powers Act 1989
 
   **speeding offence** means an offence which consists solely of exceeding a speed limit
 
@@ -926,6 +952,7 @@
 - Section 2(1) *alcohol interlock sentence*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *approved provider*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *approved taxi organisation*: repealed, on 1 October 2017, by section 61(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *approved vehicle surveillance equipment*: amended, on 1 September 2020, by section 24(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *assessment centre*: amended, on 11 August 2017, by section 89(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *blood specimen collecting instrument*: inserted, on 5 November 2011, by section 4(18) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -952,12 +979,13 @@
 - Section 2(1) *driver licence stop order*: inserted, on 1 November 2013, by section 4 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 2(1) *enforcement authority*: substituted, on 28 June 2006, by section 4(1) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *enforcement authority*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 2(1) *enforcement authority* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *enforcement authority* paragraph (b): replaced, on 1 September 2020, by section 24(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *enforcement authority* paragraph (ba): inserted, on 10 May 2011, by section 4(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *enforcement authority* paragraph (c): repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *enforcement authority* paragraph (d): substituted, on 10 May 2011, by section 4(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *enforcement officer* paragraph (b): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *enforcement officer* paragraph (d): inserted, on 1 September 2020, by section 24(7) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *facilitate*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *facilitated cost-sharing arrangement*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *facilitated cost-sharing arrangement*: maximum amount per kilometre that may be paid to a driver under a facilitated cost-sharing arrangement as reimbursement for the driver’s costs is $0.73, on 1 October 2017, by clause 3 of the Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274).
@@ -981,9 +1009,9 @@
 - Section 2(1) *infringement offence* paragraph (c): amended, on 10 May 2011, by section 4(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement offence* paragraph (ca): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *invalid carriage*: repealed, on 22 June 2005, by section 4(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *land transport documents*: amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
-- Section 2(1) *land transport documents*: amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 2(1) *land transport documents*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *land transport Act*: inserted, on 1 September 2020, by section 24(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) *land transport documents*: amended, on 1 September 2020, by section 24(8) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) *land transport record*: inserted, on 1 September 2020, by section 24(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *land transport register* paragraph (a): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) *land transport register* paragraph (a): amended, on 1 October 2007, by section 4(7) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *land transport register* paragraph (a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
@@ -1025,7 +1053,7 @@
 - Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *optometrist*: repealed, on 7 November 2018, by section 4(5) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *organised criminal activity*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *outputs*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *outputs*: repealed, on 1 September 2020, by section 24(11) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *over-dimension offence*: inserted, on 11 August 2017, by section 46(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *parking*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *parking offence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -1038,7 +1066,7 @@
 - Section 2(1) *passenger service licence*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 2(1) *permanent speed limit*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *permanent speed limit*: replaced, on 1 September 2020, by section 24(12) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *positive*: inserted, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *positive* paragraph (c): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 2(1) *positive evidential breath test*: repealed, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -1072,6 +1100,7 @@
 - Section 2(1) *rest time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *road* paragraph (e): amended, on 10 May 2011, by section 4(11) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *Science Minister*: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
+- Section 2(1) *secondary legislation*: inserted, on 1 September 2020, by section 24(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *service charter*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *small passenger service*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -1079,9 +1108,7 @@
 - Section 2(1) *small passenger service operator*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *small passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *special vehicle lane*: inserted, on 28 June 2006, by section 4(2) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
-- Section 2(1) *speed limit*: amended, on 10 May 2011, by section 4(12) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *speed limit*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) *speed limit*: amended, on 19 December 2001, by section 4(3) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 2(1) *speed limit*: replaced, on 1 September 2020, by section 24(13) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *stationary vehicle offence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *taxi*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *taxi service*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
