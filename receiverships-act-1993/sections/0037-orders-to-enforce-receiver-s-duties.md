@@ -30,29 +30,31 @@
 
 - **(4)** If the court is satisfied that there is, or has been, a failure to comply, the court may—
 
-  - **(a)** relieve the receiver of the duty to comply, wholly or in part; or
+  - **(a)** relieve the receiver of the duty to comply wholly or in part; or
 
-  - **(b)** without prejudice to any other remedy that may be available in relation to a breach of duty by the receiver, order the receiver to comply to the extent specified in the order.
+  - **(b)** order the receiver to comply to the extent specified in the order; or
 
-- **(5)** The court may, in respect of a person who fails to comply with an order made under subsection (4)﻿(b), or is or becomes disqualified under section 5 to become or remain a receiver,—
+  - **(c)** remove the receiver from office; or
 
-  - **(a)** remove the receiver from office; or
+  - **(d)** make a prohibition order.
 
-  - **(b)** order that the person may be appointed and act or may continue to act as a receiver, notwithstanding the provisions of section 5.
+- **(5)** The court may, in respect of a person who is or becomes disqualified under section 5(2) from becoming or remaining a receiver,—
 
-- **(6)** If it is shown to the satisfaction of the court that a person is unfit to act as a receiver by reason of—
+  - **(a)** remove the person from office; or
 
-  - **(a)** persistent failures to comply; or
+  - **(b)** order that the person may be appointed and act or may continue to act as a receiver, despite section 5(2).
 
-  - **(b)** the seriousness of a failure to comply,—
+- **(6)** If the court is satisfied that a person is unfit to act as a receiver because of persistent failures to comply or the seriousness of a failure to comply, the court must make a prohibition order.
 
-  the court must make, in relation to that person, a prohibition order for a period not exceeding 5 years.
+- **(6A)** The period of a prohibition order under this section is a matter for the discretion of the court, and the court may make a prohibition order permanent.
 
-- **(7)** A person to whom a prohibition order applies must not—
+- **(6B)** However, the court may make a prohibition order permanent, or for a period longer than 10 years, only in the most serious of cases for which an order may be made.
 
-  - **(a)** act as a receiver in any current or other receivership; or
+- **(7)** A person to whom a prohibition order applies—
 
-  - **(b)** act as a liquidator in any current or other liquidation.
+  - **(a)** must not act (or continue to act) as an insolvency practitioner; and
+
+  - **(b)** must be treated as if they are not a licensed insolvency practitioner (*see*section 8 of the Insolvency Practitioners Regulation Act 2019).
 
 - **(8)** In making an order under this section the court may, if it thinks fit,—
 
@@ -62,8 +64,18 @@
 
   - **(c)** make an ancillary order.
 
-- **(9)** A copy of every order made under subsection (6) must, within 14 days of the order being made, be delivered by the applicant to the Official Assignee for New Zealand who must keep it on a public file indexed by reference to the name of the receiver concerned.
+- **(9)** A copy of every order made under this section must be delivered by the applicant to the Registrar before the end of the working day after the day on which the order was made.
+
+- **(10)** The Registrar must provide a copy of the order to each accredited body (within the meaning of the Insolvency Practitioners Regulation Act 2019) before the end of the working day after the day on which the Registrar receives a copy of the order.
 
 ## History
 
 - Section 37(1)﻿(i): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 37(4): replaced, on 1 September 2020, by section 74(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(5): replaced, on 1 September 2020, by section 74(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(6): replaced, on 1 September 2020, by section 74(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(6A): inserted, on 1 September 2020, by section 74(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(6B): inserted, on 1 September 2020, by section 74(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(7): replaced, on 1 September 2020, by section 74(2) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(9): replaced, on 1 September 2020, by section 74(3) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(10): inserted, on 1 September 2020, by section 74(3) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).

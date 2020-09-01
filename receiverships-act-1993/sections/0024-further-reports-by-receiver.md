@@ -1,27 +1,15 @@
 # Section 24: Further reports by receiver
 
-- **(1)** Not later than 2 months after—
+- **(1)** The receiver must, not later than 2 months after the end of each period of 6 months after the receiver’s appointment, prepare a further report on the receivership.
 
-  - **(a)** the end of each period of 6 months after his or her appointment as receiver; and
+- **(2)** A person who was a receiver at the end of the receivership must, not later than 2 months after the end of the receivership, prepare a further report on the receivership.
 
-  - **(b)** the date on which the receivership ends,—
+- **(3)** Each report prepared under this section must contain the information prescribed for the purpose of this section by regulations made under section 395(1)﻿(cba) of the Companies Act 1993.
 
-  a receiver or a person who was a receiver at the end of the receivership, as the case may be, must prepare a further report summarising the state of affairs with respect to the property in receivership as at those dates, and the conduct of the receivership, including all amounts received and paid, during the period to which the report relates.
+- **(4)** A receiver preparing a report under subsection (1) may exclude from the report details of any proposals for disposal of property in receivership if the receiver considers that their inclusion would materially prejudice the exercise of the receiver’s functions.
 
-- **(2)** The report must include details of—
-
-  - **(a)** property disposed of since the date of any previous report and any proposals for the disposal of property in receivership; and
-
-  - **(b)** amounts owing, as at the date of the report, to any person in whose interests the receiver was appointed; and
-
-  - **(c)** amounts owing, as at the date of the report, to creditors of the grantor having preferential claims; and
-
-  - **(d)** amounts likely to be available as at the date of the report for payment to creditors other than those referred to in paragraph (b) or paragraph (c).
-
-- **(3)** A receiver may omit from the report required to be prepared in accordance with subsection (1)﻿(a) details of any proposals for disposal of property in receivership if he or she considers that their inclusion would materially prejudice the exercise of his or her functions.
-
-- **(4)** Every person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+- **(5)** A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 ## History
 
-- Section 24(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24: replaced, on 1 September 2020, by section 69 of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).

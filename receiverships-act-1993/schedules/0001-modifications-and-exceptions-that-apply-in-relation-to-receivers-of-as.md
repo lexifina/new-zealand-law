@@ -26,13 +26,13 @@ Every reference to a liquidation, except the references in section 30(3), must b
 
 Every reference to the Registrar must be read as if it were a reference to the Registrar of Companies.
 
-## 6: Persons disqualified for appointment
+## 6: Persons disqualified from appointment
 
-Unless the court orders otherwise, none of the following persons may be appointed or act as a receiver:
+- **(1)** In addition to the persons specified in section 5(2), a person disqualified by section 3 of the Local Authorities (Members' Interests) Act 1968 or clause 1 of Schedule 7 of the Local Government Act 2002 from holding office as a member of the local authority is disqualified from being appointed as, or acting as, a receiver unless the court orders otherwise.
 
-- **(a)** any person specified in section 5(1):
+- **(2)** The reference in section 5(3) to being disqualified under section 5(2) must be read as if it included a reference to being disqualified under subclause (1).
 
-- **(b)** any person disqualified by section 3 of the Local Authorities (Members' Interests) Act 1968 or clause 1 of Schedule 7 of the Local Government Act 2002 from holding office as a member of the local authority.
+> Schedule 1 clause 6: replaced, on 1 September 2020, by section 77(2) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 ## 7: Exception in relation to obligations of grantor
 

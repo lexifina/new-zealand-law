@@ -21,15 +21,14 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): sections 28–30
 
+Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28):
+Part 2
+
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): section 61
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Companies Amendment Act 2013 (2013 No 111): section 14
-
-Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
-
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): section 43
 
@@ -42,8 +41,6 @@ Property Law Act 2007 (2007 No 91): section 364(1)
 Companies Amendment Act 2006 (2006 No 56): section 41
 
 Insolvency Act 2006 (2006 No 55): section 445
-
-Securities Amendment Act 2006 (2006 No 46): section 25
 
 Receiverships Amendment Act 2005
 

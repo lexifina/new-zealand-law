@@ -38,7 +38,11 @@
 
   **grantor** means the person in respect of whose property a receiver is, or may be, appointed
 
+  **insolvency practitioner** has the same meaning as in section 5(1) of the Insolvency Practitioners Regulation Act 2019
+
   **inventory** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
+
+  **licensed insolvency practitioner** has the same meaning as in section 5(1) of the Insolvency Practitioners Regulation Act 2019
 
   **liquidator** means a liquidator appointed under Part 16 of the Companies Act 1993; and **liquidation** has a corresponding meaning
 
@@ -57,6 +61,8 @@
   **preferential claims** means the claims referred to in Schedule 7 of the Companies Act 1993 (except clause 1(1) of that schedule)
 
   **proceeds** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
+
+  **prohibition order** means an order made under section 37(6) or under section 239ADV(1) or 286(5) of the Companies Act 1993 that prohibits a person from acting as an insolvency practitioner
 
   **property** includes—
 
@@ -102,27 +108,36 @@
 
   - **(e)** any other body corporate registered under any enactment, means any person discharging the powers, functions, and duties of a registrar under that enactment
 
+  **related company** has the same meaning as in section 2(1) of the Companies Act 1993
+
   **security agreement** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
   **security interest** has the same meaning as in section 17 of the Personal Property Securities Act 1999.
 
 - **(2)** In this Act, unless the context otherwise requires, a reference to a person by whom, or in whose interests, a receiver was appointed, as the case may be, includes a reference to a person to whom the rights and interests under any deed or agreement by or under which the receiver was appointed have been transferred or assigned.
 
+- **(3)** A requirement in this Act for a person to provide a notice or other document may be satisfied by the person providing the notice or other document by electronic means in accordance with Part 4 of the Contract and Commercial Law Act 2017.
+
 ## History
 
 - Section 2(1) *account receivable*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *director* paragraph (a): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) *insolvency practitioner*: inserted, on 1 September 2020, by section 60(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) *inventory*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *licensed insolvency practitioner*: inserted, on 1 September 2020, by section 60(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) *liquidator*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *local authority*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *new value*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *Official Assignee*: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 2(1) *preferential claims*: amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) *proceeds*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *prohibition order*: inserted, on 1 September 2020, by section 60(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) *purchase money security interest*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *receiver* paragraph (c): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 2(1) *Registrar* paragraph (a): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *Registrar* paragraph (d): amended, on 1 April 2019, by section 61(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 2(1) *related company*: inserted, on 1 September 2020, by section 60(1) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) *security agreement*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *security interest*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(3): inserted, on 1 September 2020, by section 60(2) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
