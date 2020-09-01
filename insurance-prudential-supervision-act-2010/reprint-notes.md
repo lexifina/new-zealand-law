@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
+
+Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28): section 58
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): section 56
 
