@@ -12,8 +12,14 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
   - **(i)** how funding under section 9(1) is to be apportioned; and
 
-  - **(ii)** the process by which that funding can be allocated.
+  - **(ii)** the process by which that funding can be allocated:
+
+- **(c)** specifying any functions of regional transport committees:
+
+- **(d)** identifying 1 or more entities that are additional to those listed in the definition of specified agency in section 109B(7).
 
 ## History
 
 - Section 109: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 109(c): inserted, on 1 September 2020, by section 20 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 109(d): inserted, on 1 September 2020, by section 20 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48):
+Part 1
+
 Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
 
 Urban Development Act 2020 (2020 No 42): section 300
@@ -58,8 +61,6 @@ Legislation Act 2012 (2012 No 119): section 77(3)
 Road User Charges Act 2012 (2012 No 1): section 94
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(3)
 
 Local Government Act 2002 Amendment Act 2010 (2010 No 124): section 50
 

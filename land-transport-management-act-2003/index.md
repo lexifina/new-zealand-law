@@ -531,6 +531,8 @@
 
 - [Section 108: Public availability of documents](sections/0108-public-availability-of-documents.md)
 - [Section 109: Regulations](sections/0109-regulations.md)
+- [Section 109A: Confidentiality of information and documents](sections/0109a-confidentiality-of-information-and-documents.md)
+- [Section 109B: Agency may share or use information or documents](sections/0109b-agency-may-share-or-use-information-or-documents.md)
 - [Section 110: Determinations under section 32(b) of Transit New Zealand Act 1989](sections/0110-determinations-under-section-32-b-of-transit-new-zealand-act-1989.md) *(repealed)*
 - [Section 111: Matters continued by this Part have effect until replaced or revoked under this Part](sections/0111-matters-continued-by-this-part-have-effect-until-replaced-or-revoked-u.md) *(repealed)*
 - [Section 112: Transitional regulations](sections/0112-transitional-regulations.md) *(repealed)*

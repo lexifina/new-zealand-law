@@ -20,6 +20,9 @@
 
   - **(c)** lodge the joint regional land transport plan with the relevant regional councils or Auckland Transport (as the case may be) in accordance with section 18B.
 
+- **(4)** Each regional transport committee (including the regional transport committee for Auckland) must also carry out any functions conferred on a regional transport committee under any other provision of this Act (including functions conferred by regulations made under section 109(c)).
+
 ## History
 
 - Section 106: replaced, on 13 June 2013, by section 68 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 106(4): inserted, on 1 September 2020, by section 19 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

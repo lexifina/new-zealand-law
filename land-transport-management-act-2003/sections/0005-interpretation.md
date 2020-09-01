@@ -138,6 +138,8 @@
 
     - **(ii)** the infrastructure, goods, and services (including education and enforcement), the primary purpose of which is to improve public safety in relation to the kinds of transport described in paragraph (a)﻿(i)
 
+  **land transport Act** has the meaning given in section 2(1) of the Land Transport Act 1998
+
   **land transport disbursement account** means an account kept under section 24
 
   **land transport options and alternatives** includes land transport demand management options and alternatives
@@ -428,6 +430,7 @@
 - Section 5(1) *Kāinga Ora–Homes and Communities*: inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
 - Section 5(1) *KiwiRail*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) *land transport*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *land transport Act*: inserted, on 1 September 2020, by section 4(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 5(1) *land transport programme*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *large passenger service vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *listed company*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
