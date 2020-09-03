@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Urban Development Act 2020 (2020 No 42): section 300
+Urban Development Act 2020 (2020 No 42): section 300
+
+Telecommunications (Spark’s Resale Services) Order 2020
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018
 

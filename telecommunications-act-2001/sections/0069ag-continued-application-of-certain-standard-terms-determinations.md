@@ -18,7 +18,7 @@
 
   - **(a)** the prices that apply are the year 5 prices specified in the determination; and
 
-  - **(b)** those prices increase or decrease (as appropriate) by an annual CPI adjustment on 16 December in each year (starting on 16 December 2020).
+  - **(b)** those prices increase or decrease (as appropriate) by an annual CPI adjustment on 16 December in each year (starting on 16 December 2020).
 
 - **(4)** Subsection (5) applies to a standard terms determination made under section 30M that, immediately before 16 December 2019, applies to 1 or both of the following services:
 
