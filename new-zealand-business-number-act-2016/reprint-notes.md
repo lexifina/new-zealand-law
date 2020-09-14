@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Business Number (Māori Entity Identifier) Order 2020
+
 Public Service Act 2020 (2020 No 40): section 135
 
 New Zealand Business Number (Organisation Parts Data) Order 2020
