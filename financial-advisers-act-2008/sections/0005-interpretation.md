@@ -236,7 +236,7 @@ In this Act, unless the context otherwise requires,—
 
 **lawyer** has the same meaning as in section 6 of the Lawyers and Conveyancers Act 2006
 
-**lecturer** means a person who is employed by a university, the New Zealand Institute of Skills and Technology (**NZIST**), or an NZIST subsidiary to teach or instruct students of the university, NZIST, or NZIST subsidiary
+**lecturer** means a person who is employed by a university, Te Pūkenga—New Zealand Institute of Skills and Technology, or a Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary to teach or instruct students of the university, institute, or subsidiary
 
 **licensed market** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
@@ -253,8 +253,6 @@ In this Act, unless the context otherwise requires,—
 **nominated representative** means an individual who has been nominated by a QFE or by a partner entity in accordance with section 74 and whose nomination has not been terminated under that section
 
 **non-profit organisation** means any organisation, whether incorporated or not, that is carried on other than for the purposes of profit or gain to an owner, member, or shareholder
-
-**NZIST** means the New Zealand Institute of Skills and Technology continued by section 314 of the Education and Training Act 2020, and includes its Crown entity subsidiaries
 
 **offeror** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
@@ -430,15 +428,14 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *investment statement*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *investment transaction*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *issuer*: replaced, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5 *lecturer*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 5 *lecturer*: replaced, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 5 *licensed market*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *life insurance policy*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *local authority*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *member of a QFE group*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *nominated representative*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *non-profit organisation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *NZIST*: inserted, on 1 April 2020, by section 78(1) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
-- Section 5 *NZIST*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 5 *NZIST*: repealed, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 5 *offeror*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *on behalf of the business of another person* or *on behalf of another person's business*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *overseas regulator*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
