@@ -32,11 +32,13 @@ National Animal Ethics Advisory Committee
 
 National Animal Welfare Advisory Committee
 
-New Zealand Institute of Skills and Technology continued by section 314 of the Education and Training Act 2020 and its subsidiaries
+Te Pūkenga—New Zealand Institute of Skills and Technology continued by section 314 of the Education and Training Act 2020 and its subsidiaries
 
 The New Zealand Conservation Authority
 
 The New Zealand Fish and Game Council
+
+> Schedule 2 Part 2: amended, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
 > Schedule 2 Part 2: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
