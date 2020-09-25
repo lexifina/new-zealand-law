@@ -46,7 +46,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** a wānanga:
 
-  - **(iv)** the New Zealand Institute of Skills and Technology or any of its subsidiaries that provide education or training (or both):
+  - **(iv)** Te Pūkenga—New Zealand Institute of Skills and Technology or any of its subsidiaries that provide education or training (or both):
 
 - **(c)** an airport authority:
 
@@ -136,6 +136,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *intellectual property*: amended, on 1 January 1995, by section 236(1) of the Copyright Act 1994 (1994 No 143).
 - Section 2 *intellectual property*: amended, on 16 June 1988, pursuant to section 41(1) of the Plant Variety Rights Act 1987 (1987 No 5).
 - Section 2 *local authority*: replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 2 *local authority* paragraph (b)﻿(iv): amended, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 2 *local SPV work*: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 *local work*: replaced, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 *Minister*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
