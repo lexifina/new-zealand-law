@@ -32,7 +32,7 @@
 
 | *What are they?* |  | *Definition* |
 | --- | --- | --- |
-| These are tertiary institutions (for example, universities, New Zealand Institute of Skills and Technology, or wānanga) that are bodies corporate established or continued under the Education and Training Act 2020 |  | An institution established or continued under subparts 3 or 4 of Part 4 of the Education and Training Act 2020 |
+| These are tertiary institutions (for example, universities, Te Pūkenga—New Zealand Institute of Skills and Technology, or wānanga) that are bodies corporate established or continued under the Education and Training Act 2020 |  | An institution established or continued under subparts 3 or 4 of Part 4 of the Education and Training Act 2020 |
 
 - **(1A)** Despite section 5(3) of the Companies Act 1993, a Crown entity subsidiary must be a company incorporated under that Act.
 
@@ -43,4 +43,5 @@
 - Section 7(1)﻿(c): amended, on 18 July 2013, by section 4(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 7(1)﻿(d): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 7(1)﻿(e): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 7(1)﻿(e): amended, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 7(1A): inserted, on 18 July 2013, by section 4(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
