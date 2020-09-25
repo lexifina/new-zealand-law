@@ -478,8 +478,6 @@ New Zealand Horticulture Export Authority
 
 New Zealand Infrastructure Commission/Te Waihanga
 
-New Zealand Institute of Skills and Technology
-
 New Zealand Lotteries Commission
 
 New Zealand Post Limited
@@ -549,6 +547,8 @@ Takeovers Panel
 Tāmaki Redevelopment Company Limited
 
 Te Mātāwai
+
+Te Pūkenga—New Zealand Institute of Skills and Technology
 
 Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency)
 
@@ -972,7 +972,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Infrastructure Commission/Te Waihanga: inserted, on 26 September 2019, by section 27 of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51).
 
-> Schedule 1 Part 2 New Zealand Institute of Skills and Technology: inserted, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+> Schedule 1 Part 2 New Zealand Institute of Skills and Technology: repealed, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
 > Schedule 1 Part 2 New Zealand Liquid Fuels Investment Limited: repealed, on 20 July 1990, by section 4(1) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
 
@@ -1143,6 +1143,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(6)﻿(b) of the Maori Language Amendment Act 1991 (1991 No 40).
 
 > Schedule 1 Part 2 Te Mātāwai: inserted, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+> Schedule 1 Part 2 Te Pūkenga—New Zealand Institute of Skills and Technology: inserted, on 25 September 2020, by clause 4(2) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
 > Schedule 1 Part 2 Te Reo Whakapuaki Irirangi: inserted, on 1 July 1993, by section 23 of the Broadcasting Amendment Act 1993 (1993 No 69).
 
