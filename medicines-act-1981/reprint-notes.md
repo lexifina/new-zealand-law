@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Medicines (Deferral of Expiry of Part 7A) Order 2020 (LI 2020/243): clause 3
+
 Public Service Act 2020 (2020 No 40): section 135
 
 Social Security Act 2018 (2018 No 32): section 459
@@ -32,8 +34,6 @@ Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82)
 Medicines Amendment Act 2016
 
 District Court Act 2016 (2016 No 49): section 261
-
-Medicines (Deferral of Expiry of Part 7A) Order 2016 (LI 2016/186): clause 3
 
 Radiation Safety Act 2016 (2016 No 6): section 99
 
