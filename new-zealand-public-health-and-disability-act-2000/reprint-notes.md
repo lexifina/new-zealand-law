@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Public Health and Disability Amendment Act 2020
+
 Public Service Act 2020 (2020 No 40): section 135
 
 State Sector and Crown Entities Reform Act 2018 (2018 No 31): section 19
@@ -34,8 +36,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 Inquiries Act 2013 (2013 No 60): section 39
 
 Crown Entities Amendment Act 2013 (2013 No 51): sections 42, 72
-
-New Zealand Public Health and Disability Amendment Act 2013
 
 New Zealand Public Health and Disability Amendment Act 2012
 
@@ -72,5 +72,3 @@ Local Electoral Act 2001 (2001 No 35): sections 150, 151
 Health (Constituencies of District Health Boards) Order 2001 (SR 2001/77): clause 7
 
 Health Sector (Transfers) Amendment Act 2000 (2000 No 92): section 4(3)
-
-New Zealand Public Health and Disability Act 2000 (2000 No 91): section 70D(7)

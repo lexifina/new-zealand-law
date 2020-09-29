@@ -141,15 +141,15 @@
 
 ### Part 4A: Family care policies
 
-> Part 4A: inserted, on 21 May 2013, by section 4 of the New Zealand Public Health and Disability Amendment Act 2013 (2013 No 22).
+> Part 4A: repealed, on 30 September 2020, by section 4 of the New Zealand Public Health and Disability Amendment Act 2020 (2020 No 61).
 
-- [Section 70A: Purpose of this Part](sections/0070a-purpose-of-this-part.md)
-- [Section 70B: Interpretation](sections/0070b-interpretation.md)
-- [Section 70C: Persons generally not to be paid for providing support services to family members](sections/0070c-persons-generally-not-to-be-paid-for-providing-support-services-to-fam.md)
-- [Section 70D: Family care policy](sections/0070d-family-care-policy.md)
-- [Section 70E: Claims of unlawful discrimination in respect of this Act or family care policy precluded](sections/0070e-claims-of-unlawful-discrimination-in-respect-of-this-act-or-family-car.md)
-- [Section 70F: Certificates relating to family care policies](sections/0070f-certificates-relating-to-family-care-policies.md)
-- [Section 70G: Savings](sections/0070g-savings.md)
+- [Section 70A: Purpose of this Part](sections/0070a-purpose-of-this-part.md) *(repealed)*
+- [Section 70B: Interpretation](sections/0070b-interpretation.md) *(repealed)*
+- [Section 70C: Persons generally not to be paid for providing support services to family members](sections/0070c-persons-generally-not-to-be-paid-for-providing-support-services-to-fam.md) *(repealed)*
+- [Section 70D: Family care policy](sections/0070d-family-care-policy.md) *(repealed)*
+- [Section 70E: Claims of unlawful discrimination in respect of this Act or family care policy precluded](sections/0070e-claims-of-unlawful-discrimination-in-respect-of-this-act-or-family-car.md) *(repealed)*
+- [Section 70F: Certificates relating to family care policies](sections/0070f-certificates-relating-to-family-care-policies.md) *(repealed)*
+- [Section 70G: Savings](sections/0070g-savings.md) *(repealed)*
 
 ### Part 5: Inquiries
 
