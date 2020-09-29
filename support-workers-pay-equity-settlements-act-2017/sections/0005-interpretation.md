@@ -76,7 +76,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** Canterbury DHB, Hutt DHB, Nelson Marlborough DHB, Waikato DHB, Wairarapa DHB, and West Coast DHB (each established by section 19 of the New Zealand Public Health and Disability Act 2000); but
 
-- **(b)** does not include a natural person who receives funding directly from the Ministry of Health, ACC, or a DHB towards the cost of care and support services for the person or a family member of the person (for example, under a family care policy within the meaning of that term in section 70B of the New Zealand Public Health and Disability Act 2000)
+- **(b)** does not include a natural person who receives funding directly from the Ministry of Health, ACC, or a DHB towards the cost of care and support services for the person or a family member of the person
 
 **funder** means the Department of Corrections, the Ministry of Health, the Ministry of Social Development, Oranga Tamariki—Ministry for Children, a DHB, or ACC
 
@@ -242,6 +242,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *Department of Corrections*: inserted, on 7 August 2020, by section 7(3) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *employer* paragraph (a)﻿(i): replaced, on 7 August 2020, by section 7(4)﻿(a) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *employer* paragraph (a)﻿(iii): amended, on 7 August 2020, by section 7(4)﻿(b) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 5 *employer* paragraph (b): amended, on 30 September 2020, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2020 (2020 No 61).
 - Section 5 *funder*: replaced, on 7 August 2020, by section 7(5) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *funding agreement* paragraph (a): amended, on 7 August 2020, by section 7(6)﻿(a) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 *funding agreement* paragraph (a): amended, on 7 August 2020, by section 7(6)﻿(b) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).

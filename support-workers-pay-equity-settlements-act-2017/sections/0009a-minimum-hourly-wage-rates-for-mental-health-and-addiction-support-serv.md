@@ -12,7 +12,7 @@
 
   - **(b)** the ordinary hourly wage that the client was required to pay the worker under the terms and conditions of employment in place between the client and the worker immediately before the commencement of the Support Workers (Pay Equity) Settlements Amendment Act 2020.
 
-- **(3)** This section does not apply if the funding received by the individually funded client is paid under a family care policy within the meaning of that term in section 70B(1) of the New Zealand Public Health and Disability Act 2000.
+- **(3)**
 
 - **(4)** This section does not apply in respect of a period of time spent by a worker overnight during which the worker, under the terms of the worker’s employment agreement, is—
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 9A: inserted, on 7 August 2020, by section 12 of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 9A(3): repealed, on 30 September 2020, by section 5(3) of the New Zealand Public Health and Disability Amendment Act 2020 (2020 No 61).

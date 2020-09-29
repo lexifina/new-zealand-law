@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Public Health and Disability Amendment Act 2020 (2020 No 61): section 5
+
 Support Workers (Pay Equity) Settlements Amendment Act 2020
 
 Public Service Act 2020 (2020 No 40): section 135
