@@ -24,8 +24,6 @@ Schedule 4 Part 3
 
 Public Service Act 2020 (2020 No 40): section 135
 
-COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): section 42
-
 Statutes Amendment Act 2019 (2019 No 56):
 Part 41
 
@@ -153,3 +151,5 @@ Finance Act 1987 (1987 No 200): section 12
 State-Owned Enterprises Amendment Act 1987 (1987 No 117)
 
 Post Office Bank Act 1987 (1987 No 114): section 7(2)
+
+State-Owned Enterprises Act 1986 (1986 No 124): section 14A(4)
