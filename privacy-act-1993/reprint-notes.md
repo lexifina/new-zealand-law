@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy (Information Sharing Agreement Between Inland Revenue, New Zealand Police, New Zealand Customs Service, and Serious Fraud Office) Order 2020 (LI 2020/196): clause 20
+
 Public Service Act 2020 (2020 No 40): sections 119–123
 
 Education and Training Act 2020 (2020 No 38): section 668
@@ -84,8 +86,6 @@ Harmful Digital Communications Act 2015 (2015 No 63): sections 40, 41
 
 Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015 (LI 2015/162): clause 16
 
-Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015 (LI 2015/62): clause 12
-
 Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): section 30
 
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 143
@@ -97,8 +97,6 @@ Victims' Orders Against Violent Offenders Act 2014 (2014 No 45): section 30
 Food Act 2014 (2014 No 32): section 447
 
 Privacy (Information Sharing Agreement between Inland Revenue and Internal Affairs) Order 2014 (LI 2014/223): clause 14
-
-Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Order 2014 (LI 2014/184): clause 14
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
 
