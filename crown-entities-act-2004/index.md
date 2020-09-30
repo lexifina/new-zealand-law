@@ -285,7 +285,7 @@
 - [Section 139: Obligation to prepare statement of intent](sections/0139-obligation-to-prepare-statement-of-intent.md)
 - [Section 139A: Minister may require Crown entity to prepare new statement of intent at any time](sections/0139a-minister-may-require-crown-entity-to-prepare-new-statement-of-intent-a.md)
 - [Section 139B: Minister may grant extension of time for, or waive, requirement to provide statement of intent](sections/0139b-minister-may-grant-extension-of-time-for-or-waive-requirement-to-provi.md)
-- [Section 139C: Responsible Minister may grant extension of time for requirement to provide statement of intent: COVID-19](sections/0139c-responsible-minister-may-grant-extension-of-time-for-requirement-to-pr.md)
+- [Section 139C: Responsible Minister may grant extension of time for requirement to provide statement of intent: COVID-19](sections/0139c-responsible-minister-may-grant-extension-of-time-for-requirement-to-pr.md) *(repealed)*
 - [Section 140: Statement of intent for newly established Crown entities](sections/0140-statement-of-intent-for-newly-established-crown-entities.md)
 - [Section 141: Content of statement of intent](sections/0141-content-of-statement-of-intent.md)
 - [Section 142: Extra information required in statement of intent for first financial year](sections/0142-extra-information-required-in-statement-of-intent-for-first-financial.md) *(repealed)*
@@ -302,7 +302,7 @@
 
 - [Section 149B: Purpose of statement of performance expectations](sections/0149b-purpose-of-statement-of-performance-expectations.md)
 - [Section 149C: Obligation to prepare statement of performance expectations](sections/0149c-obligation-to-prepare-statement-of-performance-expectations.md)
-- [Section 149CA: Responsible Minister may grant extension of time for obligation to prepare statement of performance expectations: COVID-19](sections/0149ca-responsible-minister-may-grant-extension-of-time-for-obligation-to-pre.md)
+- [Section 149CA: Responsible Minister may grant extension of time for obligation to prepare statement of performance expectations: COVID-19](sections/0149ca-responsible-minister-may-grant-extension-of-time-for-obligation-to-pre.md) *(repealed)*
 - [Section 149D: Statement of performance expectations for newly established Crown entities](sections/0149d-statement-of-performance-expectations-for-newly-established-crown-enti.md)
 - [Section 149E: Content of statement of performance expectations](sections/0149e-content-of-statement-of-performance-expectations.md)
 - [Section 149F: Exemption for certain outputs](sections/0149f-exemption-for-certain-outputs.md)

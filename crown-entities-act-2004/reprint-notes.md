@@ -27,8 +27,6 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 
-COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): sections 39, 40
-
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): section 17
@@ -131,3 +129,5 @@ New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63): secti
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Maritime Transport Amendment Act 2004 (2004 No 98): section 11(1)﻿(a)
+
+Crown Entities Act 2004 (2004 No 15): sections 139C(4), 149CA(4)
