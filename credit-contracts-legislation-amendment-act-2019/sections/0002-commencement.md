@@ -38,4 +38,5 @@
 
 - Section 2(1A): inserted, on 30 April 2020, by section 33(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(2): replaced, on 30 April 2020, by section 33(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(3): section 21 brought into force, on 1 October 2020, by clause 2(1) of the Credit Contracts Legislation Amendment Act Commencement Order 2020 (LI 2020/204).
 - Section 2(4): amended, on 30 April 2020, by section 33(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
