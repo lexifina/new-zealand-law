@@ -21,7 +21,7 @@
 #### Subpart 2: Interpretation and related matters
 
 - [Section 7: Interpretation](sections/0007-interpretation.md)
-- [Section 8: Meaning of different types of service](sections/0008-meaning-of-different-types-of-service.md)
+- [Section 8: Meanings of different types of service](sections/0008-meanings-of-different-types-of-service.md)
 - [Section 9: Declarations that deployments are operational service](sections/0009-declarations-that-deployments-are-operational-service.md)
 
 #### Subpart 3: General principles and related matters
@@ -33,9 +33,9 @@
 
 *VANZ's general duties*
 
-- [Section 11: VANZ to perform functions and exercise powers on reasonable grounds and in a timely manner](sections/0011-vanz-to-perform-functions-and-exercise-powers-on-reasonable-grounds-an.md)
-- [Section 12: VANZ must keep veteran or claimant up to date on progress of claim and give notice of its decision](sections/0012-vanz-must-keep-veteran-or-claimant-up-to-date-on-progress-of-claim-and.md)
-- [Section 13: VANZ must tell claimant about review rights](sections/0013-vanz-must-tell-claimant-about-review-rights.md)
+- [Section 11: Information to claimant](sections/0011-information-to-claimant.md)
+- [Section 12: Performance of functions and exercise of powers](sections/0012-performance-of-functions-and-exercise-of-powers.md)
+- [Section 13: VANZ must tell claimant about review rights](sections/0013-vanz-must-tell-claimant-about-review-rights.md) *(repealed)*
 
 *How claims are to be decided*
 
@@ -69,7 +69,7 @@
 *Disentitlement*
 
 - [Section 28: Circumstances that exclude or limit entitlements](sections/0028-circumstances-that-exclude-or-limit-entitlements.md)
-- [Section 29: Disentitlement during imprisonment](sections/0029-disentitlement-during-imprisonment.md)
+- [Section 29: Limited entitlements during imprisonment of veteran](sections/0029-limited-entitlements-during-imprisonment-of-veteran.md)
 
 *Indexation*
 
@@ -205,6 +205,7 @@
 
 - [Section 100: Entitlement to weekly compensation](sections/0100-entitlement-to-weekly-compensation.md)
 - [Section 101: Entitlement to compensation ceases or abates if veteran able to work](sections/0101-entitlement-to-compensation-ceases-or-abates-if-veteran-able-to-work.md)
+- [Section 101A: Entitlement to compensation ceases 28 days after veteran’s death](sections/0101a-entitlement-to-compensation-ceases-28-days-after-veterans-death.md)
 - [Section 102: Extent to which veteran entitled to weekly compensation under this subpart and under Accident Compensation Act 2001](sections/0102-extent-to-which-veteran-entitled-to-weekly-compensation-under-this-sub.md)
 - [Section 103: Weekly compensation is income for purposes of Income Tax Act 2007](sections/0103-weekly-compensation-is-income-for-purposes-of-income-tax-act-2007.md)
 - [Section 104: Relationship between weekly compensation and New Zealand superannuation or veteran’s pension](sections/0104-relationship-between-weekly-compensation-and-new-zealand-superannuatio.md)
@@ -221,6 +222,7 @@
 
 - [Section 107: Treatment](sections/0107-treatment.md)
 - [Section 108: Extent to which VANZ responsible for paying or contributing to cost of treatment](sections/0108-extent-to-which-vanz-responsible-for-paying-or-contributing-to-cost-of.md)
+- [Section 108A: Urgent treatment of mental injury or illness](sections/0108a-urgent-treatment-of-mental-injury-or-illness.md)
 - [Section 109: When VANZ responsible for paying or contributing to cost of ancillary services related to treatment](sections/0109-when-vanz-responsible-for-paying-or-contributing-to-cost-of-ancillary.md)
 - [Section 110: Application for additional treatment](sections/0110-application-for-additional-treatment.md)
 - [Section 111: Approval of VANZ required before treatment begins](sections/0111-approval-of-vanz-required-before-treatment-begins.md)
@@ -271,6 +273,7 @@
 - [Section 141: Extent to which services and support to be provided under programme](sections/0141-extent-to-which-services-and-support-to-be-provided-under-programme.md)
 - [Section 142: Application for services and support](sections/0142-application-for-services-and-support.md)
 - [Section 143: Surviving spouse or partner](sections/0143-surviving-spouse-or-partner.md)
+- [Section 143A: Spouse or partner of veteran in long-term residential care](sections/0143a-spouse-or-partner-of-veteran-in-long-term-residential-care.md)
 - [Section 144: Regulations](sections/0144-regulations.md)
 
 #### Subpart 5: Regulations relating to aids and appliances
@@ -292,8 +295,8 @@
 #### Subpart 8: Funeral expenses
 
 - [Section 152: Application](sections/0152-application.md)
-- [Section 153: Funeral expenses if death due to qualifying service](sections/0153-funeral-expenses-if-death-due-to-qualifying-service.md)
-- [Section 154: Funeral expenses if death not due to qualifying service](sections/0154-funeral-expenses-if-death-not-due-to-qualifying-service.md)
+- [Section 153: Funeral expenses: veterans with qualifying operational service or service-related death](sections/0153-funeral-expenses-veterans-with-qualifying-operational-service-or-servi.md)
+- [Section 154: Funeral expenses: other deceased veterans (Scheme One only)](sections/0154-funeral-expenses-other-deceased-veterans-scheme-one-only.md)
 - [Section 155: Extent to which funeral expenses payable under this subpart and under Accident Compensation Act 2001](sections/0155-extent-to-which-funeral-expenses-payable-under-this-subpart-and-under.md)
 
 #### Subpart 9: Plaques and headstones
@@ -336,7 +339,7 @@
 - [Section 170: Annual adjustment of rates of veteran's pension](sections/0170-annual-adjustment-of-rates-of-veteran-s-pension.md)
 - [Section 171: Abatement of veteran’s pension](sections/0171-abatement-of-veterans-pension.md)
 - [Section 172: Election if spouse or partner not entitled to superannuation or veteran's pension](sections/0172-election-if-spouse-or-partner-not-entitled-to-superannuation-or-vetera.md)
-- [Section 173: Entitlement to veteran's pension for spouses or partners of persons in long-term residential care in hospital or rest home](sections/0173-entitlement-to-veteran-s-pension-for-spouses-or-partners-of-persons-in.md)
+- [Section 173: Entitlement to veteran's pension for spouses or partners of persons in long-term residential care](sections/0173-entitlement-to-veteran-s-pension-for-spouses-or-partners-of-persons-in.md)
 
 *Lump sum payment on death*
 

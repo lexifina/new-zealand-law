@@ -4,7 +4,9 @@
 
   - **(a)** full-time study at a secondary school; or
 
-  - **(b)** full-time or part-time study at a tertiary education organisation.
+  - **(b)** full-time or part-time study at a tertiary education organisation; or
+
+  - **(c)** if the child resides overseas, study overseas that is equivalent to the study described in paragraph (a) or (b).
 
 - **(2)** The children are—
 
@@ -21,4 +23,5 @@
 ## History
 
 - Section 81(1)﻿(b): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 81(1)﻿(c): inserted, on 1 October 2020, by section 15 of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 81(5): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).

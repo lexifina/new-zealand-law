@@ -56,6 +56,12 @@
 
 - [Clause 21: Exercise of powers after enactment and before 1 April 2020](0021-exercise-of-powers-after-enactment-and-before-1-april-2020.md)
 
+### Part 5: Provision relating to Veterans’ Support Amendment Act 2020
+
+> Schedule 1 Part 5: inserted, on 1 October 2020, by section 32 of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+
+- [Clause 22: Transitional ITOs as tertiary education organisations](0022-transitional-itos-as-tertiary-education-organisations.md)
+
 ## History
 
 - Schedule 1 heading: replaced, on 21 January 2019, by section 14(1) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).

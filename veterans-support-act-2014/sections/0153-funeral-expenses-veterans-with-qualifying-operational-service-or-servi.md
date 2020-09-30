@@ -1,4 +1,4 @@
-# Section 153: Funeral expenses if death due to qualifying service
+# Section 153: Funeral expenses: veterans with qualifying operational service or service-related death
 
 - **(1)** VANZ may pay or contribute to the payment of the expenses of the funeral and burial or cremation of the veteran.
 
@@ -13,3 +13,7 @@
   - **(b)** an amount equivalent to the reasonable cost of transporting the body to the locality from where the veteran was admitted to hospital.
 
 - **(5)** Regulations may be made under section 265 specifying the maximum amount that may be paid under subsection (3) or (4) for the cost of transporting a veteran's body.
+
+## History
+
+- Section 153 heading: replaced, on 1 October 2020, by section 26 of the Veterans’ Support Amendment Act 2020 (2020 No 54).

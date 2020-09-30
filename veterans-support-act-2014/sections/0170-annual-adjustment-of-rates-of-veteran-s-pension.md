@@ -1,6 +1,6 @@
 # Section 170: Annual adjustment of rates of veteran's pension
 
-- **(1)** The rates of veteran's pension must be reviewed in accordance with this section before 1 April every year and, if the review concludes that any of the rates require adjustment under this section, the relevant rate or rates must be adjusted as at 1 April by regulations made under section 265.
+- **(1)** The rates of veteran's pension must be reviewed in accordance with this section before 1 April every year and, if the review concludes that any of the rates require adjustment under this section, the relevant rate or rates must be adjusted as at 1 April by a notice published by VANZ in accordance with this section.
 
 - **(2)** In this section,—
 
@@ -30,15 +30,25 @@
 
   - **(c)** the single sharing accommodation rate (before any abatement under section 171 but after the deduction of standard tax) must be 60% of the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension paid at the relationship rate (before any abatement under section 171 but after the deduction of standard tax).
 
-- **(7)** Any regulations made in accordance with subsection (1)—
+- **(7)** For the purposes of subsection (1), the notice—
 
   - **(a)** must preserve the proportional relationship of the relationship (partner not receiving superannuation or pension) rate (before any abatement under section 171, but after the deduction of standard tax) to the relationship rate, the single living alone rate, and the single sharing accommodation rate (as they were before the adjustment):
 
   - **(b)** must not reduce any of the rates of veteran's pension:
 
-  - **(c)** come into force, or are to be treated as having come into force, on 1 April of the calendar year in which they are made, and apply to veterans' pensions payable on and after that date.
+  - **(c)** comes into force, or is to be treated as having come into force, on 1 April of the calendar year in which it is made, and applies to veterans’ pensions on and after that date:
+
+  - **(d)** must be published—
+
+    - **(i)** on an Internet site maintained by or on behalf of VANZ; and
+
+    - **(ii)** in any other manner that VANZ thinks appropriate to bring the adjustments to the attention of claimants and the general public.
 
 ## History
 
+- Section 170(1): amended, on 1 October 2020, by section 28(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 170(2) *standard tax*: amended, on 1 April 2019, by section 259 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 170(4): amended, on 31 May 2016, by section 12 of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
+- Section 170(7): amended, on 1 October 2020, by section 28(2) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 170(7)﻿(c): replaced, on 1 October 2020, by section 28(3) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 170(7)﻿(d): inserted, on 1 October 2020, by section 28(3) of the Veterans’ Support Amendment Act 2020 (2020 No 54).

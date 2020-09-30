@@ -20,9 +20,13 @@
 
   - **(i)** the asset threshold for non-exempt assets (section 151):
 
-  - **(j)** the maximum amount payable for funeral expenses for a veteran whose death is attributable to qualifying service (section 153):
+  - **(j)** the maximum amount payable for funeral expenses for—
 
-  - **(k)** the maximum amount payable for funeral expenses for a veteran whose death is not attributable to qualifying service (section 154):
+    - **(i)** a veteran who had undertaken qualifying operational service; or
+
+    - **(ii)** a veteran whose death was a service-related death (section 153):
+
+  - **(k)** the maximum amount payable under Scheme One for funeral expenses for other veterans (section 154):
 
   - **(l)** the lump sum payment to a surviving spouse or partner of a veteran receiving the veteran’s pension (section 174):
 
@@ -50,4 +54,6 @@
 
 ## History
 
+- Section 31(1)﻿(j): replaced, on 1 October 2020, by section 13 of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 31(1)﻿(k): replaced, on 1 October 2020, by section 13 of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 31(1)﻿(la): inserted, on 24 October 2019, by section 174 of the Statutes Amendment Act 2019 (2019 No 56).

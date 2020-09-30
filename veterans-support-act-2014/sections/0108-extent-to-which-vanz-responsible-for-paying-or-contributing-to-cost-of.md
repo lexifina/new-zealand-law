@@ -17,3 +17,9 @@
   - **(f)** whether the treatment is of a type normally provided by the treatment provider for the injury or illness concerned:
 
   - **(g)** whether the treatment provider is sufficiently qualified and experienced to provide the treatment required.
+
+- **(3)** In addition, in making a decision about a claim for payment or a contribution under section 107(1A), VANZ must also take into account whether the claimant has a need for counselling arising from the veteran’s injury or illness.
+
+## History
+
+- Section 108(3): inserted, on 1 October 2020, by section 18 of the Veterans’ Support Amendment Act 2020 (2020 No 54).

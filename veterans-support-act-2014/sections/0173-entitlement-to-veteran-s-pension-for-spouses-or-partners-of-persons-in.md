@@ -1,8 +1,8 @@
-# Section 173: Entitlement to veteran's pension for spouses or partners of persons in long-term residential care in hospital or rest home
+# Section 173: Entitlement to veteran's pension for spouses or partners of persons in long-term residential care
 
 - **(1)** This section applies to any person—
 
-  - **(a)** who is not in long-term residential care but whose spouse or partner is in long-term residential care in a hospital or rest home, whether or not the spouse or partner is a resident assessed as requiring care (within the meaning of section 5 of the Residential Care and Disability Support Services Act 2018); and
+  - **(a)** who is not in long-term residential care but whose spouse or partner is in long-term residential care, whether or not the spouse or partner is a resident assessed as requiring care (within the meaning of section 5 of the Residential Care and Disability Support Services Act 2018); and
 
   - **(b)** who is receiving a veteran’s pension, or whose spouse or partner is receiving a veteran’s pension.
 
@@ -16,5 +16,7 @@
 
 ## History
 
+- Section 173 heading: amended, on 1 October 2020, by section 29(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 173(1)﻿(a): amended, on 1 October 2020, by section 29(2) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 173(1)﻿(a): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 173(3): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

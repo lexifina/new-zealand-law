@@ -28,14 +28,6 @@ In clauses 8 to 17,—
 
 **domestic activities** means cleaning, laundry, meal preparation, and associated shopping activities, in relation to the veteran's home
 
-**home**—
-
-- **(a)** means residential premises in which the veteran lives and which are owned, rented, or otherwise lawfully occupied by the veteran or his or her parent, guardian, or spouse or partner; and
-
-- **(b)** includes residential premises in which the veteran proposes to live after they are built and which will be owned, rented, or otherwise lawfully occupied by the veteran or his or her parent, guardian, or spouse or partner; but
-
-- **(c)** does not include any hospital, hostel, hotel, motel, rest home, or other institution
-
 **home help** means the provision of domestic activities
 
 **independence** includes the capacity to function in the following areas:
@@ -103,3 +95,7 @@ In clauses 8 to 17,—
   - **(v)** travelling by taxi; and
 
 - **(b)** includes driver licence retraining, for a veteran who previously had a driver licence.
+
+## History
+
+- Schedule 2 clause 7 *home*: repealed, on 1 October 2020, by section 33(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).

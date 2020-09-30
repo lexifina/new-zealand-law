@@ -1,3 +1,7 @@
 # Section 13: VANZ must tell claimant about review rights
 
-VANZ must tell a claimant that he or she has the right to apply for a review of any of VANZ's decisions on the claim, and must do so at a time appropriate to enable the claimant to exercise the right.
+*[repealed]*
+
+## History
+
+- Section 13: repealed, on 1 October 2020, by section 9 of the Veterans’ Support Amendment Act 2020 (2020 No 54).

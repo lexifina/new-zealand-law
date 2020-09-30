@@ -26,19 +26,31 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a natural child of the veteran; and
 
-- **(b)** includes an adopted child of the veteran; and
+- **(b)** includes—
+
+  - **(i)** an adopted child of the veteran; and
+
+  - **(ii)** a child of whom the veteran is or has been a guardian; and
+
+  - **(iii)** a grandchild or a whāngai of the veteran in relation to whom the veteran acts or has acted as a parent or a guardian; and
 
 - **(c)** includes any other child who would ordinarily be regarded as a child of the veteran because the veteran—
 
-  - **(i)** is or was the spouse or partner of one of the child's parents; and
+  - **(i)** is or has been the spouse or partner of one of the child's parents; and
 
-  - **(ii)** acted as a parent of the child
+  - **(ii)** acts or has acted as a parent of the child
 
 **Code**—
 
 - **(a)** means the Code of Veterans' and Other Claimants' Rights approved under section 34; and
 
 - **(b)** includes any amendments to the Code approved under section 37
+
+**counselling** means counselling that is provided by—
+
+- **(a)** a health practitioner under the Health Practitioners Competence Assurance Act 2003 and that is within the practitioner’s scope of practice under that Act; or
+
+- **(b)** a person who is recognised by the Accident Compensation Corporation as a counsellor for the purposes of the Accident Compensation Act 2001
 
 **Defence Force** has the same meaning as in section 2(1) of the Defence Act 1990
 
@@ -82,9 +94,23 @@ In this Act, unless the context otherwise requires,—
 
 **general manager** means the General Manager of VANZ appointed under section 200
 
+**guardian** has the same meaning as in section 15 of the Care of Children Act 2004
+
 **health practitioner** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003
 
+**home**—
+
+- **(a)** means residential premises in which the veteran lives and that are owned, rented, or otherwise lawfully occupied by the veteran or the veteran’s parent, guardian, spouse, or partner; and
+
+- **(b)** includes residential premises in which the veteran proposes to live after they are built and that will be owned, rented, or otherwise lawfully occupied by the veteran or the veteran’s parent, guardian, spouse, or partner; and
+
+- **(c)** includes any other premises in which the veteran lives and for which the veteran is solely responsible for home maintenance; but
+
+- **(d)** does not include any hotel or motel, or any hospital, hostel, rest home, or other institution
+
 **impairment** means a loss or abnormality of psychological, physiological, or anatomical function or structure
+
+**long-term residential care** has the same meaning as in section 11 of the Residential Care and Disability Support Services Act 2018
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -100,11 +126,15 @@ In this Act, unless the context otherwise requires,—
 
 **other claimants** means—
 
-- **(a)** persons who have served as members of the armed forces before 1 April 1974 and whose injury or illness was caused by, contributed to by, or aggravated by routine service in New Zealand or overseas; and
+- **(a)** persons who have served as members of the armed forces before 1 April 1974 and whose injury or illness was caused by, contributed to by, or aggravated by routine service in New Zealand or overseas; and
 
-- **(b)** dependants of veterans; and
+- **(b)** spouses or partners of veterans; and
 
-- **(c)** spouses or partners of veterans
+- **(c)** children of veterans; and
+
+- **(d)** dependants of veterans; and
+
+- **(e)** persons (other than the spouse or partner, or a child or dependant, of the veteran) who provide non-professional support to veterans for the purposes of section 107
 
 **partner** means a civil union partner or a de facto partner
 
@@ -140,6 +170,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a member of the armed forces who took part in qualifying operational service at the direction of the New Zealand Government; or
 
+- **(aa)** a member of the armed forces who took part in qualifying routine service before 1 April 1974; or
+
 - **(b)** a person—
 
   - **(i)** who has been—
@@ -158,6 +190,8 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** Parts 4 and 5
 
+**whāngai** means a child adopted by the veteran in accordance with Māori custom
+
 **working day** means a day of the week other than—
 
 - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
@@ -170,5 +204,15 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 7 *child* paragraph (b): replaced, on 1 October 2020, by section 5(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 7 *child* paragraph (c)﻿(i): amended, on 1 October 2020, by section 5(2)﻿(a) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 7 *child* paragraph (c)﻿(ii): amended, on 1 October 2020, by section 5(2)﻿(b) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 7 *counselling*: inserted, on 1 October 2020, by section 5(5) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 7 *guardian*: inserted, on 1 October 2020, by section 5(5) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 7 *home*: inserted, on 1 October 2020, by section 5(5) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 7 *long-term residential care*: inserted, on 1 October 2020, by section 5(5) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 7 *medical practitioner*: replaced, on 12 April 2019, by section 50 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 7 *other claimants*: replaced, on 1 October 2020, by section 5(3) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 7 *veteran* paragraph (aa): inserted, on 1 October 2020, by section 5(4) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 7 *whāngai*: inserted, on 1 October 2020, by section 5(5) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 7 *working day* paragraph (ba): inserted, on 24 October 2019, by section 173 of the Statutes Amendment Act 2019 (2019 No 56).

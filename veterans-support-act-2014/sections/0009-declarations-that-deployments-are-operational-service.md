@@ -4,7 +4,7 @@
 
 - **(2)** If further information on the threats posed to the members becomes available or the nature or significance of the threats changes, the Chief of Defence Force must provide a further report to the Minister.
 
-- **(3)** If the Minister is satisfied that the deployment poses a significant risk of harm to the members deployed, the Minister must, by notice in the *Gazette*, declare—
+- **(3)** If the Minister is satisfied that the deployment poses a significant risk of harm to the members deployed, the Minister must declare—
 
   - **(a)** the deployment to be operational service; and
 
@@ -14,7 +14,7 @@
 
 - **(4)** The Chief of Defence Force must advise the Minister when the deployment ends or the threats posed to members on which the Minister relied in making a declaration under subsection (3) escalate, abate, or cease.
 
-- **(5)** The Minister may, by notice in the *Gazette*, shorten or extend the period specified under subsection (3)﻿(c) if,—
+- **(5)** The Minister may shorten or extend the period specified under subsection (3)﻿(c) if,—
 
   - **(a)** in the case of shortening the period, the Minister is satisfied that the deployment has ceased or will cease to pose a significant risk of harm to members of the deployed force before the expiry of the period; and
 
@@ -30,7 +30,7 @@
 
   - **(c)** subsections (4) and (5) do not apply.
 
-- **(5C)** The Minister may, by notice in the *Gazette*, extend the period specified under subsection (3)﻿(c) in a declaration referred to in subsection (5A) if the Minister is satisfied that the deployment continued to pose a significant risk of harm to members of the deployed force after the expiry of the period.
+- **(5C)** The Minister may extend the period specified under subsection (3)﻿(c) in a declaration referred to in subsection (5A) if the Minister is satisfied that the deployment continued to pose a significant risk of harm to members of the deployed force after the expiry of the period.
 
 - **(5D)** Subsection (5E) applies in respect of a declaration (a **replacement declaration**) that—
 
@@ -39,6 +39,14 @@
   - **(b)** the Minister is satisfied replaces another declaration under this section or a decision under section 70A or 80A of the War Pensions Act 1954 (the **earlier declaration or decision**).
 
 - **(5E)** Before making a replacement declaration, the Minister must be satisfied that support to which any particular person would, at any time (whenever arising), have been entitled under the Act as a result of the earlier declaration or decision will not be reduced as a result of the making of the replacement declaration.
+
+- **(5F)** VANZ must publish the making or amending of a declaration—
+
+  - **(a)** on an Internet site maintained by or on behalf of VANZ; and
+
+  - **(b)** in any other manner that VANZ thinks appropriate to bring the matter to the attention of claimants and the general public.
+
+- **(5G)** VANZ is not required to publish the making or amending of a declaration if satisfied that there are reasons of operational or national security not to publish.
 
 - **(6)** For the purposes of this section,—
 
@@ -70,8 +78,13 @@
 
 ## History
 
+- Section 9(3): amended, on 1 October 2020, by section 7(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 9(5): amended, on 1 October 2020, by section 7(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 9(5A): inserted, on 25 June 2019, by section 4 of the Veterans' Support Amendment Act 2019 (2019 No 31).
 - Section 9(5B): inserted, on 25 June 2019, by section 4 of the Veterans' Support Amendment Act 2019 (2019 No 31).
 - Section 9(5C): inserted, on 25 June 2019, by section 4 of the Veterans' Support Amendment Act 2019 (2019 No 31).
+- Section 9(5C): amended, on 1 October 2020, by section 7(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 9(5D): inserted, on 25 June 2019, by section 4 of the Veterans' Support Amendment Act 2019 (2019 No 31).
 - Section 9(5E): inserted, on 25 June 2019, by section 4 of the Veterans' Support Amendment Act 2019 (2019 No 31).
+- Section 9(5F): inserted, on 1 October 2020, by section 7(2) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 9(5G): inserted, on 1 October 2020, by section 7(2) of the Veterans’ Support Amendment Act 2020 (2020 No 54).

@@ -6,7 +6,7 @@ Every person who performs any function or exercises any power under this Act mus
 
 - **(b)** in accordance with the following principles:
 
-  - **(i)** the principle of providing veterans, their spouses and partners, their children, and their dependants with fair entitlements:
+  - **(i)** the principle of providing fair entitlements to veterans and other claimants:
 
   - **(ii)** the principle of promoting equal treatment of equal claims:
 
@@ -17,3 +17,7 @@ Every person who performs any function or exercises any power under this Act mus
     - **(A)** in accordance with substantial justice and the merits of the claim; and
 
     - **(B)** not in accordance with any technicalities, legal forms, or legal rules of evidence.
+
+## History
+
+- Section 10(b)﻿(i): replaced, on 1 October 2020, by section 8 of the Veterans’ Support Amendment Act 2020 (2020 No 54).
