@@ -25,8 +25,6 @@ Urban Development Act 2020 (2020 No 42): section 300
 
 Education and Training Act 2020 (2020 No 38): section 668
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
 Part 6
 
@@ -61,3 +59,5 @@ Local Government (Rating) Amendment Act 2003
 Local Government Act 2002 (2002 No 84): section 262
 
 Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
+
+Local Government (Rating) Act 2002 (2002 No 6): section 5A
