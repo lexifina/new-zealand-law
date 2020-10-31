@@ -29,8 +29,6 @@ Education and Training Act 2020 (2020 No 38): section 668
 
 Resource Management Amendment Act 2020 (2020 No 30): section 109
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9):
 Part 4
 
@@ -112,3 +110,5 @@ Resource Management Act 1991 (1991 No 69): section 362
 Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54)
 
 Local Government Official Information and Meetings Amendment Act (No 2) 1989 (1989 No 123)
+
+Local Government Official Information and Meetings Act 1987 (1987 No 174): section 2A(4)
