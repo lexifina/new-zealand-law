@@ -14,7 +14,7 @@
 > Heading: inserted, on 7 July 2004, by section 6 of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 - [Section 5: Interpretation](sections/0005-interpretation.md)
-- [Section 5AA: Temporary definition of public notice as result of outbreak of COVID-19](sections/0005aa-temporary-definition-of-public-notice-as-result-of-outbreak-of-covid-1.md)
+- [Section 5AA: Temporary definition of public notice as result of outbreak of COVID-19](sections/0005aa-temporary-definition-of-public-notice-as-result-of-outbreak-of-covid-1.md) *(repealed)*
 - [Section 5A: General description of First Past the Post electoral system](sections/0005a-general-description-of-first-past-the-post-electoral-system.md)
 - [Section 5B: General description of Single Transferable Voting electoral system](sections/0005b-general-description-of-single-transferable-voting-electoral-system.md)
 - [Section 6: Act binds Crown](sections/0006-act-binds-crown.md)
