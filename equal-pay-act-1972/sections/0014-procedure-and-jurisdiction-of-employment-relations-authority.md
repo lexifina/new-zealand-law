@@ -1,7 +1,7 @@
 # Section 14: Procedure and jurisdiction of Employment Relations Authority
 
-In exercising its functions under this Act, or in respect of any breach of this Act, the Employment Relations Authority has all the powers and functions it has under the Employment Relations Act 2000.
+*[repealed]*
 
 ## History
 
-- Section 14: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 14: repealed, on 6 November 2020, by section 19 of the Equal Pay Amendment Act 2020 (2020 No 45).

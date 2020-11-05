@@ -1,6 +1,6 @@
 # Section 3: Criteria to be applied
 
-- **(1)** Subject to the provisions of this section, in determining whether there exists an element of differentiation, based on the sex of the employees, in the rates of remuneration of male employees and female employees for any work or class of work payable under any instrument, and for the purpose of making the determinations specified in subsection (1) of section 4, the following criteria shall apply:
+- **(1)** In determining whether there exists an element of differentiation, based on the sex of the employees, in the rates of remuneration of male employees and female employees for any work, the following criteria shall apply:
 
   - **(a)** for work which is not exclusively or predominantly performed by female employees—
 
@@ -8,8 +8,16 @@
 
     - **(ii)** the extent to which the conditions under which the work is to be performed are the same or substantially similar:
 
-  - **(b)** for work which is exclusively or predominantly performed by female employees, the rate of remuneration that would be paid to male employees with the same, or substantially similar, skills, responsibility, and service performing the work under the same, or substantially similar, conditions and with the same, or substantially similar, degrees of effort.
+  - **(b)** for work which is exclusively or predominantly performed by female employees, the rate of remuneration that would be paid to male employees with the same, or substantially similar, skills, responsibility, and experience performing the work under the same, or substantially similar, conditions and with the same, or substantially similar, degrees of effort.
 
-- **(2)** In determining whether there exists an element of differentiation, based on the sex of the employees, in the rates of remuneration for male employees and female employees for any work or class of work, no account shall be taken of any provision in any Act or Order in Council which limits the work female employees may perform.
+- **(2)**
 
-- **(3)** Subject to any such provision in any Act or Order in Council and to sections 4 to 8, no instrument coming into force after 31 March 1973 shall contain classifications of work that differentiate, on the basis of the sex of the employees, in the work which male employees or female employees may perform.
+- **(3)**
+
+## History
+
+- Section 3(1): amended, on 6 November 2020, by section 10(1) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 3(1): amended, on 6 November 2020, by section 10(2) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 3(1)﻿(b): amended, on 6 November 2020, by section 10(3) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 3(2): repealed, on 6 November 2020, by section 10(4) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 3(3): repealed, on 6 November 2020, by section 10(4) of the Equal Pay Amendment Act 2020 (2020 No 45).
