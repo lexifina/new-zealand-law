@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Public Service Act 2020 (2020 No 40): section 135
+Equal Pay Amendment Act 2020 (2020 No 45): section 34
+
+Public Service Act 2020 (2020 No 40): section 135
 
 Police Amendment Act 1965 (1965 No 57): section 6
