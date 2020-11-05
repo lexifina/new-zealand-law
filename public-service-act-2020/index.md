@@ -183,9 +183,11 @@
 
 *Pay equity claims*
 
-- [Section 81: Pay equity claims](sections/0081-pay-equity-claims.md)
-- [Section 82: Commissioner to enter negotiations in consultation with affected department or interdepartmental venture](sections/0082-commissioner-to-enter-negotiations-in-consultation-with-affected-depar.md)
-- [Section 83: Agreement in relation to pay equity claim binding on chief executive or board affected](sections/0083-agreement-in-relation-to-pay-equity-claim-binding-on-chief-executive-o.md)
+- [Section 81: Interpretation](sections/0081-interpretation.md)
+- [Section 82: Pay equity claims](sections/0082-pay-equity-claims.md)
+- [Section 83: Application of section 13K of Equal Pay Act 1972 where more than 1 department or interdepartmental venture involved in pay equity claim](sections/0083-application-of-section-13k-of-equal-pay-act-1972-where-more-than-1-dep.md)
+- [Section 83A: Commissioner to enter negotiations in consultation with affected department or interdepartmental venture](sections/0083a-commissioner-to-enter-negotiations-in-consultation-with-affected-depar.md)
+- [Section 83B: Pay equity settlement binding on chief executive or board affected](sections/0083b-pay-equity-settlement-binding-on-chief-executive-or-board-affected.md)
 - [Section 84: Delegation of Commissioner’s functions and powers to negotiate pay equity claim](sections/0084-delegation-of-commissioners-functions-and-powers-to-negotiate-pay-equi.md)
 
 *Other employment provisions*
