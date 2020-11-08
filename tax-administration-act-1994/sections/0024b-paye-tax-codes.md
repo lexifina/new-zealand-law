@@ -20,9 +20,19 @@
 
   - **(b)** an extra pay, *see* sections RD 7 and RD 17 of the Income Tax Act 2007.
 
-### Income-tested benefits
+### Income-tested benefits, New Zealand superannuation, and veteran’s pension
 
-- **(3)** The amount of tax for a payment of an income-tested benefit is determined under section RD 11(3) of the Income Tax Act 2007.
+- **(3)** The amount of tax for a payment of any of the following is determined under section RD 11(3) of the Income Tax Act 2007:
+
+  - **(a)** an income-tested benefit:
+
+  - **(b)** New Zealand superannuation:
+
+  - **(c)** a veteran’s pension.
+
+### Education allowances
+
+- **(3B)** The amount of tax for a payment of an allowance under regulations made under section 645 of the Education and Training Act 2020 is determined under section RD 11(3B) of the Income Tax Act 2007.
 
 ### Basic tax rates
 
@@ -33,5 +43,8 @@
 - Section 24B: replaced, on 1 April 2019, by section 279 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 24B(1) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(2) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 24B(3) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 24B(3) heading: replaced, on 9 November 2020, by section 48 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 24B(3): replaced, on 9 November 2020, by section 48 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 24B(3B) heading: inserted, on 9 November 2020, by section 48 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 24B(3B): inserted, on 9 November 2020, by section 48 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 24B(4) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
