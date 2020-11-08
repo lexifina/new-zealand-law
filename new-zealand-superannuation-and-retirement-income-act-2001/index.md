@@ -8,6 +8,7 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation of Part 1 and Schedule 1](sections/0004-interpretation-of-part-1-and-schedule-1.md)
+- [Section 4AA: Relationship of Part 1 and Schedule 1 with Social Security Act 2018](sections/0004aa-relationship-of-part-1-and-schedule-1-with-social-security-act-2018.md)
 - [Section 4A: Meaning of living alone](sections/0004a-meaning-of-living-alone.md)
 - [Section 5: Interpretation of Parts 2 and 3 and Schedule 3](sections/0005-interpretation-of-parts-2-and-3-and-schedule-3.md)
 - [Section 5A: Interpretation of Part 4 and Schedule 6](sections/0005a-interpretation-of-part-4-and-schedule-6.md)
@@ -16,17 +17,24 @@
 
 ### Part 1: Entitlements to New Zealand superannuation
 
+> Heading: replaced, on 9 November 2020, by section 7 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
 > Heading: repealed, on 2 September 2013, by section 6 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
+> Heading: replaced, on 9 November 2020, by section 15 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
-*Standard New Zealand superannuation entitlements*
+> Heading: inserted, on 9 November 2020, by section 21 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+
+*Preliminary and general provisions*
 
 - [Section 7: Age qualification for New Zealand superannuation](sections/0007-age-qualification-for-new-zealand-superannuation.md)
 - [Section 8: Residential qualification for New Zealand superannuation](sections/0008-residential-qualification-for-new-zealand-superannuation.md)
-- [Section 9: Periods of absence that are not counted](sections/0009-periods-of-absence-that-are-not-counted.md)
-- [Section 10: Periods of absence as missionary also not counted](sections/0010-periods-of-absence-as-missionary-also-not-counted.md)
+- [Section 9: Treatment of various periods of absence](sections/0009-treatment-of-various-periods-of-absence.md)
+- [Section 10: Treatment of periods of absence as missionary](sections/0010-treatment-of-periods-of-absence-as-missionary.md)
+- [Section 10A: Treatment of periods of absence if New Zealand income tax withheld on overseas earnings](sections/0010a-treatment-of-periods-of-absence-if-new-zealand-income-tax-withheld-on.md)
 - [Section 11: Commencement of New Zealand superannuation](sections/0011-commencement-of-new-zealand-superannuation.md)
-- [Section 12: Standard rates of New Zealand superannuation](sections/0012-standard-rates-of-new-zealand-superannuation.md)
+- [Section 12: Rates of New Zealand superannuation](sections/0012-rates-of-new-zealand-superannuation.md)
 
 *Living alone payments*
 
@@ -35,16 +43,16 @@
 
 *Annual adjustment of New Zealand superannuation*
 
-- [Section 15: Annual adjustment of standard rates of New Zealand superannuation](sections/0015-annual-adjustment-of-standard-rates-of-new-zealand-superannuation.md)
+- [Section 15: Annual adjustment of rates](sections/0015-annual-adjustment-of-rates.md)
 - [Section 15A: Orders are confirmable instruments](sections/0015a-orders-are-confirmable-instruments.md)
 - [Section 16: Annual adjustment of New Zealand superannuation: relationship to net average wage](sections/0016-annual-adjustment-of-new-zealand-superannuation-relationship-to-net-av.md)
 
-*Non-standard New Zealand superannuation entitlements*
+*Effect of long-term residential care or hospitalisation*
 
 - [Section 17: Entitlement to benefits for spouses or partners of persons in long-term residential care in hospital or rest home](sections/0017-entitlement-to-benefits-for-spouses-or-partners-of-persons-in-long-ter.md)
-- [Section 18: Single living alone rate for spouses or partners of persons in long-term residential care in hospital or rest home](sections/0018-single-living-alone-rate-for-spouses-or-partners-of-persons-in-long-te.md)
+- [Section 18: Appropriate rate for spouses or partners of persons in long-term residential care in hospital or rest home](sections/0018-appropriate-rate-for-spouses-or-partners-of-persons-in-long-term-resid.md)
 - [Section 19: Hospital rates of New Zealand superannuation](sections/0019-hospital-rates-of-new-zealand-superannuation.md)
-- [Section 20: Special disability allowance](sections/0020-special-disability-allowance.md)
+- [Section 20: Special disability allowance](sections/0020-special-disability-allowance.md) *(repealed)*
 
 *Payment overseas of New Zealand superannuation*
 
@@ -66,6 +74,10 @@
 - [Section 33: Commencement and termination of payments](sections/0033-commencement-and-termination-of-payments.md)
 - [Section 34: Effect on other benefits](sections/0034-effect-on-other-benefits.md)
 - [Section 35: Application of this Act and Social Security Act 2018](sections/0035-application-of-this-act-and-social-security-act-2018.md)
+
+*Miscellaneous provisions*
+
+- [Section 35A: Regulations](sections/0035a-regulations.md)
 
 ### Part 2: New Zealand Superannuation Fund and Guardians of New Zealand Superannuation
 

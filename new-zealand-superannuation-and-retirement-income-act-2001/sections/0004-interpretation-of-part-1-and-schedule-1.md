@@ -2,6 +2,8 @@
 
 - **(1)** In Part 1 and Schedule 1, unless the context otherwise requires,—
 
+  **charitable entity** has the same meaning as in the Charities Act 2005
+
   **chief executive** means the chief executive of the department
 
   **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of Part 1
@@ -18,6 +20,7 @@
 
 ## History
 
+- Section 4(1) *charitable entity*: inserted, on 9 November 2020, by section 4 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 4(1) *living alone*: inserted, on 2 September 2013, by section 4 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 4(1) *single living alone rate*: inserted, on 2 September 2013, by section 4 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 4(1) *single sharing accommodation rate*: inserted, on 2 September 2013, by section 4 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).

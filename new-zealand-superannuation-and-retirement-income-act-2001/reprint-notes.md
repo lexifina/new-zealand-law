@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36):
+Part 1
+
 Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): clauses 5, 6(2)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2019
@@ -53,10 +56,6 @@ New Zealand Superannuation and Retirement Income Amendment Act 2015
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61):
 Part 2 subpart 1
 
-Social Security Amendment Act 2015 (2015 No 41): section 12
-
-Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): clause 6(3)
-
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
@@ -78,19 +77,13 @@ Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): secti
 
 Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 
-New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010
-
 New Zealand Superannuation and Retirement Income Amendment Act 2010
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 
 New Zealand Superannuation and Retirement Income Amendment Act 2009
 
-Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 13
-
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
-
-New Zealand Superannuation and Retirement Income Amendment Act 2007
 
 Social Security Amendment Act 2007 (2007 No 20): section 12(2)
 
@@ -111,10 +104,6 @@ New Zealand Superannuation (Political Commitment) Order 2004
 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101): section 12(2)
 
 Employment Relations Amendment Act (No 2) 2004 (2004 No 86): section 72
-
-Social Security (Working for Families) Amendment Act 2004 (2004 No 51): section 21
-
-Income Tax Act 2004 (2004 No 35): section YA 2
 
 New Zealand Superannuation (Political Commitment) Order 2003
 
