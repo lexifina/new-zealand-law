@@ -28,4 +28,10 @@ In this section and in sections 188 to 190,—
 
   - **(ii)** a war pension or allowance granted under the Veterans’ Support Act 2014 of a type that would not affect any recipient’s entitlement to a benefit under sections 18 and 199 to 201 of this Act unless the pension or allowance is a pension or payment granted under Part 6 of the Veterans’ Support Act 2014; or
 
-  - **(iii)** a disability allowance.
+  - **(iii)** a disability allowance; and
+
+- **(e)** is not determined by MSD to be attributable to any voluntary contributions made by or on behalf of the person to whom it is granted or the person’s spouse, partner, or parent.
+
+## History
+
+- Section 187 *overseas pension* paragraph (e): inserted, on 9 November 2020, by section 38 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).

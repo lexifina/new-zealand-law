@@ -508,7 +508,7 @@ In this Act, unless the context otherwise requires,—
 
 **Income Test 3** means that the applicable rate of benefit must be reduced by 70 cents for every $1 of total income of the beneficiary and the beneficiary’s spouse or partner that is more than,—
 
-- **(a)** if the rate of benefit is a rate of New Zealand superannuation stated in clause 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, $115 a week; or
+- **(a)** if the rate of benefit is a rate of New Zealand superannuation stated in clause 1 of Part 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, $115 a week; or
 
 - **(b)** in any other case, $90 a week
 
@@ -858,6 +858,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** is defined in section 198(3) for the purposes of section 198; and
 
+- **(aa)** is defined in section 207(4) for the purposes of section 207; and
+
 - **(b)** is defined in section 331 for the purposes of sections 331 to 336
 
 **specified lump sum payment** is defined in section 69(5) for the purposes of section 69
@@ -1094,6 +1096,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *Income Test 2* paragraph (b): amended, on 1 April 2020, by clause 3(4) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 
+> Schedule 2 *Income Test 3* paragraph (a): amended, on 9 November 2020, by section 42(1) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
 > Schedule 2 *Income Test 3* paragraph (a): amended, on 1 April 2020, by clause 3(5) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 
 > Schedule 2 *Income Test 3* paragraph (b): amended, on 1 April 2020, by clause 3(6) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
@@ -1105,6 +1109,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *NCEA level 2*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
 > Schedule 2 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+
+> Schedule 2 *specified benefit* paragraph (aa): inserted, on 9 November 2020, by section 42(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 > Schedule 2 *standard tax*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 

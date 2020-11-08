@@ -141,3 +141,9 @@
 
 - [Clause 80: Repeals and amendment](0080-repeals-and-amendment.md)
 - [Clause 81: Effect of repeal or amendment of provisions ensuring COVID-19 income relief payment is income](0081-effect-of-repeal-or-amendment-of-provisions-ensuring-covid-19-income-r.md)
+
+### Part 5: Provision relating to New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
+
+> Schedule 1 Part 5: inserted, on 9 November 2020, by section 41 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+- [Clause 82: Effect of partner’s or spouse’s overseas pension on New Zealand superannuation and veteran’s pension](0082-effect-of-partners-or-spouses-overseas-pension-on-new-zealand-superann.md)
