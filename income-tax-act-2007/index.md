@@ -5808,7 +5808,7 @@
 - [Section RD 10: Amounts of tax for PAYE income payments](sections/rd-0010-amounts-of-tax-for-paye-income-payments.md)
 - [Section RD 10B: Amounts of tax for schedular payments](sections/rd-0010b-amounts-of-tax-for-schedular-payments.md)
 - [Section RD 10C: Calculating amounts of tax following changes to rates or thresholds](sections/rd-0010c-calculating-amounts-of-tax-following-changes-to-rates-or-thresholds.md)
-- [Section RD 11: Reduction in certain circumstances](sections/rd-0011-reduction-in-certain-circumstances.md)
+- [Section RD 11: Amount of tax in certain circumstances](sections/rd-0011-amount-of-tax-in-certain-circumstances.md)
 
 *Adjustments for certain PAYE income payments*
 

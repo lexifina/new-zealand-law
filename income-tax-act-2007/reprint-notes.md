@@ -25,6 +25,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): sections 45, 46
+
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020
 
 Racing Industry Act 2020 (2020 No 28): section 129

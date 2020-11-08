@@ -4444,11 +4444,11 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(a)** means a person who receives New Zealand superannuation in the tax year; and
 
-- **(b)** does not include a person who receives New Zealand superannuation at a rate specified in—
+- **(b)** does not include a person who receives New Zealand superannuation—
 
-  - **(i)** schedule 1, clause 2 of the New Zealand Superannuation and Retirement Income Act 2001; or
+  - **(i)** before 9 November 2020 (which is the commencement date of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020) at a rate specified in clause 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
 
-  - **(ii)**
+  - **(ii)** on or after 9 November 2020 at a rate specified in clause 1 of Part 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001
 
 **New Zealand tax** means income tax imposed by this Act or any earlier Act
 
@@ -8171,7 +8171,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *New Zealand superannuation* paragraph (b)﻿(iii): repealed, on 17 July 2013, by section 98(27) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *New Zealand superannuation* paragraph (c)﻿(ii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 *New Zealand superannuation equivalent assistance*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(9) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
-- Section YA 1 *New Zealand superannuitant* paragraph (b)﻿(ii): repealed, on 17 July 2013, by section 98(28) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 *New Zealand superannuitant* paragraph (b): replaced, on 9 November 2020, by section 46 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section YA 1 *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(127) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *Niue International Trust Fund*: inserted, on 1 April 2008, by section 550(32) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *nominal share*: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 288(69) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

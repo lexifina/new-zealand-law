@@ -1,4 +1,4 @@
-# Section RD 11: Reduction in certain circumstances
+# Section RD 11: Amount of tax in certain circumstances
 
 ### Special circumstances
 
@@ -9,9 +9,19 @@
 
 - **(2)** If the amount of tax for a PAYE income payment cannot be determined under schedule 2 (Basic tax rates for PAYE income payments) or under regulations made under this Act because of the size of the PAYE income payment, or the number of the employee’s dependants, or for any other reason, the amount of tax for the payment must be determined by the Commissioner, taking into account the factors considered in fixing the amount of tax for other similar payments.
 
-### Income-tested benefits and education allowances
+### Income-tested benefits, New Zealand superannuation, and veteran’s pension
 
-- **(3)** The amount of tax for a PAYE income payment that is an income-tested benefit or an allowance paid under regulations made under section 645 of the Education and Training Act 2020 must be determined by the Commissioner in consultation with the chief executive of the administering department or the Secretary of Education.
+- **(3)** Despite section RD 10(1), the amount of tax for a PAYE income payment that is a payment of any of the following benefits must be determined by the Commissioner in consultation with the chief executive of the administering department:
+
+  - **(a)** an income-tested benefit:
+
+  - **(b)** New Zealand superannuation:
+
+  - **(c)** a veteran’s pension.
+
+### Education allowances
+
+- **(3B)** Despite section RD 10(1), the amount of tax for a PAYE income payment that is a payment of an allowance under regulations made under section 645 of the Education and Training Act 2020 must be determined by the Commissioner in consultation with the Secretary for Education.
 
 ### When Commissioner makes determination under section RD 8(3)
 
@@ -22,7 +32,11 @@
 
 ## History
 
-- Section RD 11(3): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section RD 11 heading: replaced, on 9 November 2020, by section 45(1) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section RD 11(3) heading: replaced, on 9 November 2020, by section 45(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section RD 11(3): replaced, on 9 November 2020, by section 45(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section RD 11(3B) heading: inserted, on 9 November 2020, by section 45(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section RD 11(3B): inserted, on 9 November 2020, by section 45(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section RD 11(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 507(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 11(4): added (with effect on 1 April 2008), on 6 October 2009, by section 507(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 11 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 507(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
