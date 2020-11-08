@@ -24,7 +24,7 @@
 
 - **(6)** The criteria are—
 
-  - **(a)** the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension at the relationship rate (before any abatement under section 171 but after the deduction of standard tax) must not be less than 65% of the average wage or more than 72.5% of the average wage:
+  - **(a)** the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension at the relationship rate (before any abatement under section 171 but after the deduction of standard tax) must not be less than 66% of the average wage or more than 72.5% of the average wage:
 
   - **(b)** the single living alone rate (before any abatement under section 171 but after the deduction of standard tax) must be 65% of the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension paid at the relationship rate (before any abatement under section 171 but after the deduction of standard tax):
 
@@ -49,6 +49,7 @@
 - Section 170(1): amended, on 1 October 2020, by section 28(1) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 170(2) *standard tax*: amended, on 1 April 2019, by section 259 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 170(4): amended, on 31 May 2016, by section 12 of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
+- Section 170(6)﻿(a): amended, on 9 November 2020, by section 29 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 170(7): amended, on 1 October 2020, by section 28(2) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 170(7)﻿(c): replaced, on 1 October 2020, by section 28(3) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 170(7)﻿(d): inserted, on 1 October 2020, by section 28(3) of the Veterans’ Support Amendment Act 2020 (2020 No 54).

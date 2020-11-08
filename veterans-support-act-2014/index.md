@@ -313,6 +313,7 @@
 *Preliminary provisions*
 
 - [Section 158: Interpretation](sections/0158-interpretation.md)
+- [Section 158A: Relationship of this Part with Social Security Act 2018](sections/0158a-relationship-of-this-part-with-social-security-act-2018.md)
 - [Section 159: Meaning of living alone](sections/0159-meaning-of-living-alone.md)
 - [Section 160: Delegation of general manager's functions, duties, and powers under this Part](sections/0160-delegation-of-general-manager-s-functions-duties-and-powers-under-this.md)
 
@@ -338,7 +339,7 @@
 - [Section 169: Rates of veteran's pension](sections/0169-rates-of-veteran-s-pension.md)
 - [Section 170: Annual adjustment of rates of veteran's pension](sections/0170-annual-adjustment-of-rates-of-veteran-s-pension.md)
 - [Section 171: Abatement of veteran’s pension](sections/0171-abatement-of-veterans-pension.md)
-- [Section 172: Election if spouse or partner not entitled to superannuation or veteran's pension](sections/0172-election-if-spouse-or-partner-not-entitled-to-superannuation-or-vetera.md)
+- [Section 172: Election if spouse or partner not entitled to superannuation or veteran's pension](sections/0172-election-if-spouse-or-partner-not-entitled-to-superannuation-or-vetera.md) *(repealed)*
 - [Section 173: Entitlement to veteran's pension for spouses or partners of persons in long-term residential care](sections/0173-entitlement-to-veteran-s-pension-for-spouses-or-partners-of-persons-in.md)
 
 *Lump sum payment on death*
@@ -360,7 +361,7 @@
 - [Section 182: Entitlement to payments overseas](sections/0182-entitlement-to-payments-overseas.md)
 - [Section 183: Rates of veteran's pension payable overseas](sections/0183-rates-of-veteran-s-pension-payable-overseas.md)
 - [Section 184: Calculation of amount of veteran's pension payable overseas](sections/0184-calculation-of-amount-of-veteran-s-pension-payable-overseas.md)
-- [Section 185: Certain absences excluded from calculation](sections/0185-certain-absences-excluded-from-calculation.md)
+- [Section 185: Treatment of certain absences for purposes of calculation](sections/0185-treatment-of-certain-absences-for-purposes-of-calculation.md)
 - [Section 186: Application for entitlement](sections/0186-application-for-entitlement.md)
 - [Section 187: Applications after leaving New Zealand](sections/0187-applications-after-leaving-new-zealand.md)
 - [Section 188: Date of commencement of payment overseas](sections/0188-date-of-commencement-of-payment-overseas.md)

@@ -36,14 +36,6 @@
 
   **ordinarily resident**, in relation to any person, does not include being unlawfully resident in New Zealand
 
-  **relationship (partner not receiving superannuation or pension) legacy rate** means the rate of a veteran’s pension specified in regulations that is payable to a person—
-
-  - **(a)** who is married or in a civil union or in a de facto relationship; and
-
-  - **(b)** whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension; and
-
-  - **(c)** who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991
-
   **relationship (partner not receiving superannuation or pension) rate** means the rate of a veteran’s pension specified in regulations that is payable to a person—
 
   - **(a)** who is married or in a civil union or in a de facto relationship; and
@@ -72,4 +64,5 @@
 - Section 158(1) *full-time employment*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 158(1) *income*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 158(1) *Income Test 3*: repealed, on 1 April 2020, by section 18 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 158(1) *relationship (partner not receiving superannuation or pension) legacy rate*: repealed, on 9 November 2020, by section 25 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 158(2)﻿(b): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

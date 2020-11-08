@@ -56,6 +56,8 @@
 
   - **(27)** section 157 (provision of financial advice):
 
+  - **(27A)** section 159 (forms of accommodation linked to meaning of living alone):
+
   - **(28)** section 169 (rates of veteran's pension):
 
   - **(29)**
@@ -90,6 +92,7 @@
 
 ## History
 
+- Section 265(1)﻿(27A): inserted, on 9 November 2020, by section 33 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 265(1)﻿(29): repealed, on 1 October 2020, by section 31 of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 265(1)﻿(29A): inserted, on 1 April 2020, by section 20 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 265(1)﻿(40): amended, on 21 January 2019, by section 12 of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).

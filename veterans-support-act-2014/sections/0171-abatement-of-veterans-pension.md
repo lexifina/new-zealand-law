@@ -10,7 +10,7 @@
 
     - **(i)** the relationship rate, the single living alone rate, or the single sharing accommodation rate:
 
-    - **(ii)** the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate.
+    - **(ii)** the relationship (partner not receiving superannuation or pension) rate.
 
 - **(3)** Regulations made under section 265 that increase an amount of an abatement threshold (prescribed by regulations of that kind) for abatement of a veteran’s pension under section 161 or 164—
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 171: replaced, on 1 April 2020, by section 19 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 171(2)﻿(b)﻿(ii): amended, on 9 November 2020, by section 30 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).

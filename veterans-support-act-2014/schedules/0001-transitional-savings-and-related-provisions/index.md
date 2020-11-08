@@ -62,6 +62,12 @@
 
 - [Clause 22: Transitional ITOs as tertiary education organisations](0022-transitional-itos-as-tertiary-education-organisations.md)
 
+### Part 6: Provision relating to New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
+
+> Schedule 1 Part 6: inserted, on 9 November 2020, by section 34 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+- [Clause 23: Generally abolished rate for veterans with non-qualifying spouse or partner](0023-generally-abolished-rate-for-veterans-with-non-qualifying-spouse-or-pa.md)
+
 ## History
 
 - Schedule 1 heading: replaced, on 21 January 2019, by section 14(1) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
