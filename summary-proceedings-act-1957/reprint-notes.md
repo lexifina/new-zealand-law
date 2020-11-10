@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): section 30
+
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): section 279
 
 Statutes Amendment Act 2019 (2019 No 56):

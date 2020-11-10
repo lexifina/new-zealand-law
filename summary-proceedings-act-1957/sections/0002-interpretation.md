@@ -128,6 +128,8 @@
 
   - **(jf)** section 30Q of the Climate Change Response Act 2002; or
 
+  - **(jg)** section 89 of the Smokefree Environments and Regulated Products Act 1990; or
+
   - **(k)** any provision of any other Act providing for the use of the infringement notice procedure under section 21
 
   **infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
@@ -185,6 +187,7 @@
 - Section 2(1) *infringement notice* paragraph (jd): inserted, on 2 March 2018, by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 2(1) *infringement notice* paragraph (je): inserted, on 2 March 2018, by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 2(1) *infringement notice* paragraph (jf): inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 2(1) *infringement notice* paragraph (jg): inserted, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *infringement notice* paragraph (k): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement offence*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) *medical practitioner*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
