@@ -222,7 +222,7 @@
 - [Section 65K: Offensive behaviour or words](sections/0065k-offensive-behaviour-or-words.md)
 - [Section 65L: Portable electronic devices not to be operated](sections/0065l-portable-electronic-devices-not-to-be-operated.md)
 - [Section 65M: Non-compliance with seating and seatbelt instructions](sections/0065m-non-compliance-with-seating-and-seatbelt-instructions.md)
-- [Section 65N: No smoking](sections/0065n-no-smoking.md)
+- [Section 65N: No smoking or vaping](sections/0065n-no-smoking-or-vaping.md)
 - [Section 65O: Dangerous goods](sections/0065o-dangerous-goods.md)
 - [Section 65P: Procedure for certain unruly passenger offences](sections/0065p-procedure-for-certain-unruly-passenger-offences.md)
 - [Section 65Q: Form of infringement notice](sections/0065q-form-of-infringement-notice.md)
@@ -447,7 +447,7 @@
 ### Part 11: Miscellaneous provisions
 
 - [Section 96: Sale of alcohol at international airports](sections/0096-sale-of-alcohol-at-international-airports.md)
-- [Section 96A: Minister may prohibit smoking on international air routes](sections/0096a-minister-may-prohibit-smoking-on-international-air-routes.md)
+- [Section 96A: Minister may prohibit smoking or vaping on international air routes](sections/0096a-minister-may-prohibit-smoking-or-vaping-on-international-air-routes.md)
 - [Section 96B: Offences in respect of smoking on international flights](sections/0096b-offences-in-respect-of-smoking-on-international-flights.md)
 - [Section 96C: Procedure for offence of smoking on international flight](sections/0096c-procedure-for-offence-of-smoking-on-international-flight.md) *(repealed)*
 - [Section 96D: Form of infringement notice](sections/0096d-form-of-infringement-notice.md) *(repealed)*
