@@ -1,4 +1,4 @@
-# Smoke-free Environments Act 1990: reprint notes
+# Smokefree Environments and Regulated Products Act 1990: reprint notes
 
 ### Reprints notes
 
@@ -19,11 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62):
+Part 1
+
 Education and Training Act 2020 (2020 No 38): section 668
 
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
-
-Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016
 
@@ -45,8 +46,6 @@ Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
 Public Transport Management Act 2008 (2008 No 87): section 63(2)
 
-Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
-
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Education Amendment Act 2006 (2006 No 19): section 60(1)
@@ -67,8 +66,6 @@ Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
 
 Smoke-free Environments Amendment Act 1997
 
-Hazardous Substances and New Organisms Act 1996 (1996 No 30): section 150(1)
-
 Maritime Transport Act 1994 (1994 No 104): section 202(1)
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
@@ -79,10 +76,6 @@ Electoral Act 1993 (1993 No 87): section 284
 
 Health Sector (Transfers) Act 1993 (1993 No 23): section 32
 
-Smoke-free Environments Amendment Act 1993 (1993 No 5)
-
 Public Finance Amendment Act 1992 (1992 No 142): section 42
-
-Smoke-free Environments Amendment Act 1991 (1991 No 35)
 
 Civil Aviation Act 1990 (1990 No 98): section 101(1)

@@ -1,39 +1,7 @@
 # Section 26A: Exemption for multinational sporting events
 
-- **(1)** In this section, **multinational sporting event** means any sporting event, or any series of sporting events,—
-
-  - **(a)** in which 3 or more countries are, or will be, represented; and
-
-  - **(b)** that is being held, or will be held, in 2 or more countries, including New Zealand.
-
-- **(2)** Notwithstanding anything in section 22 or section 24 or section 25, the Minister may, by notice in writing, grant an exemption from any of the provisions of those sections in respect of—
-
-  - **(a)** the use, in the name of a multinational sporting event, of—
-
-    - **(i)** a tobacco product trade mark; or
-
-    - **(ii)** a company name, or any part of a company name, of any manufacturer, importer, or distributor of tobacco products; or
-
-  - **(b)** the advertisement of—
-
-    - **(i)** a multinational sporting event; or
-
-    - **(ii)** the fact that a multinational sporting event is organised or promoted or sponsored, in whole or in part, by any manufacturer, importer, or distributor of tobacco products; or
-
-  - **(c)** the use, on any article, of—
-
-    - **(i)** a tobacco product trade mark; or
-
-    - **(ii)** a company name, or any part of a company name, of any manufacturer, importer, or distributor of tobacco products—
-
-    for the purpose of advertising or promoting or identifying to the public—
-
-    - **(iii)** a multinational sporting event; or
-
-    - **(iv)** the fact that a multinational sporting event is organised or promoted or sponsored, in whole or in part, by any manufacturer, importer, or distributor of tobacco products.
-
-- **(3)** The Minister may grant an exemption under subsection (2) either unconditionally or subject to such conditions as the Minister thinks fit.
+*[repealed]*
 
 ## History
 
-- Section 26A: inserted, on 12 June 1991, by section 2 of the Smoke-free Environments Amendment Act 1991 (1991 No 35).
+- Section 26A: repealed, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).

@@ -1,5 +1,7 @@
 # Section 29: Tobacco product not to be advertised or labelled as suitable for chewing, etc
 
-- **(1)** No person shall publish an advertisement for a tobacco product that directly or indirectly states or suggests that the product is suitable for chewing or for any other oral use (other than smoking).
+*[repealed]*
 
-- **(2)** No person shall import for sale, sell, pack, or distribute any tobacco product labelled or otherwise described as suitable for chewing, or for any other oral use (other than smoking).
+## History
+
+- Section 29: repealed, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).

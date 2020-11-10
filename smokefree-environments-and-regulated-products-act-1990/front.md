@@ -1,4 +1,4 @@
-# Smoke-free Environments Act 1990: long title
+# Smokefree Environments and Regulated Products Act 1990: long title
 
 Title
 

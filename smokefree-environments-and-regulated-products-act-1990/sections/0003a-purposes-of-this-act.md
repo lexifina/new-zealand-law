@@ -4,24 +4,28 @@
 
   - **(a)** to reduce the exposure of people who do not themselves smoke to any detrimental effect on their health caused by smoking by others; and
 
-  - **(b)** to regulate and control the marketing, advertising, and promotion of tobacco products (whether directly, including through the appearance of tobacco products and packages, or through the sponsoring of other products, services, or events) in order to improve public health by—
+  - **(b)** to prevent the normalisation of vaping; and
 
-    - **(i)** discouraging people from taking up smoking or using tobacco products; and
+  - **(c)** to regulate and control the marketing, advertising, and promotion of regulated products (whether directly, including through the appearance of regulated products and packages, or through the sponsoring of other products, services, or events) in order to improve public health by—
 
-    - **(ii)** encouraging people to quit smoking and to stop using tobacco products; and
+    - **(i)** discouraging people, especially children and young people, from taking up smoking; and
 
-    - **(iii)** discouraging people who have quit smoking, or who no longer use tobacco products, from resuming smoking or tobacco use; and
+    - **(ii)** discouraging non-smokers, especially children and young people, from taking up vaping or using smokeless tobacco products; and
 
-    - **(iv)** reducing people's exposure to smoke from tobacco products; and
+    - **(iii)** encouraging people to stop smoking, vaping, or otherwise using regulated products; and
 
-  - **(c)** to monitor and regulate the presence of harmful constituents in tobacco products and tobacco smoke; and
+    - **(iv)** discouraging people who have stopped smoking, vaping, or otherwise using regulated products from resuming smoking, vaping, or using regulated products; and
 
-  - **(d)** to give effect to certain obligations and commitments that New Zealand has as a party to the WHO Framework Convention on Tobacco Control, done at Geneva on 21 May 2003.
+  - **(d)** to support smokers to switch to regulated products that are significantly less harmful than smoking; and
 
-- **(2)** Subsection (1) does not limit or affect the particular purposes, stated in sections 4 and 21, of Parts 1 and 2.
+  - **(e)** to regulate the safety of vaping products and smokeless tobacco products; and
+
+  - **(f)** to monitor and regulate the presence of harmful constituents found in regulated products and their emissions; and
+
+  - **(g)** to give effect to certain obligations and commitments that New Zealand has as a party to the WHO Framework Convention on Tobacco Control, done at Geneva on 21 May 2003.
+
+- **(2)** Subsection (1) does not limit or affect the particular purposes of Parts 1, 2, 3, and 4.
 
 ## History
 
-- Section 3A: inserted, on 23 July 2011, by section 8 of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
-- Section 3A(1)﻿(b): replaced, on 14 March 2018, by section 5(1) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
-- Section 3A(1)﻿(d): replaced, on 14 March 2018, by section 5(2) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 3A: replaced, on 11 November 2020, by section 6 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
