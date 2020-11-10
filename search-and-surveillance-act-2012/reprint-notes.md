@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): section 30
+
 Arms Legislation Act 2020 (2020 No 23): section 109
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): section 276
