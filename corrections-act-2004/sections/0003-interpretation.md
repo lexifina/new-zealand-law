@@ -416,6 +416,8 @@
 
   - **(bb)** any equipment used for smoking tobacco or any other substance:
 
+  - **(bc)** any vaping product or smokeless tobacco product within the meaning of section 2 of the Smokefree Environments and Regulated Products Act 1990:
+
   - **(c)** any electronic communication device:
 
   - **(d)** any thing that could be used for the purpose of facilitating the escape from lawful custody of any person:
@@ -503,6 +505,7 @@
 - Section 3(1) *strip search*: inserted, on 29 October 2019, by section 4(2) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) *unauthorised item* paragraph (ba): inserted, on 5 March 2013, by section 4(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (bb): inserted, on 5 March 2013, by section 4(2) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 3(1) *unauthorised item* paragraph (bc): inserted, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 3(1) *unauthorised item* paragraph (c): replaced, on 3 April 2009, by section 4(6) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *unauthorised item* paragraph (f): amended, on 5 March 2013, by section 4(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (fa): inserted, on 3 April 2009, by section 4(7) of the Corrections Amendment Act 2009 (2009 No 3).

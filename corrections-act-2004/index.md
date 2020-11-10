@@ -283,7 +283,7 @@
 *Offences against discipline*
 
 - [Section 128: Offences by prisoner](sections/0128-offences-by-prisoner.md)
-- [Section 129: Offences by prisoners relating to drugs, alcohol, and smoking](sections/0129-offences-by-prisoners-relating-to-drugs-alcohol-and-smoking.md)
+- [Section 129: Offences by prisoners relating to drugs, alcohol, smoking, and vaping](sections/0129-offences-by-prisoners-relating-to-drugs-alcohol-smoking-and-vaping.md)
 - [Section 130: Offences committed by persons while on temporary release from custody under section 62](sections/0130-offences-committed-by-persons-while-on-temporary-release-from-custody.md)
 - [Section 131: Attempting or aiding commission of offence against discipline](sections/0131-attempting-or-aiding-commission-of-offence-against-discipline.md)
 - [Section 132: Minor or unintentional breaches of discipline](sections/0132-minor-or-unintentional-breaches-of-discipline.md)
