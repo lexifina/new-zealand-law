@@ -103,8 +103,8 @@
 
 *New Zealand Blood Service*
 
-- [Section 54: NZBS](sections/0054-nzbs.md)
-- [Section 55: Functions of NZBS](sections/0055-functions-of-nzbs.md)
+- [Section 54: NZBOS](sections/0054-nzbos.md)
+- [Section 55: Functions of NZBOS](sections/0055-functions-of-nzbos.md)
 - [Section 56: Membership of board](sections/0056-membership-of-board.md)
 
 *Health Promotion Agency*
@@ -133,7 +133,7 @@
 - [Section 63: Shares in bodies corporate or interests in associations](sections/0063-shares-in-bodies-corporate-or-interests-in-associations.md) *(repealed)*
 - [Section 64: Annual plans](sections/0064-annual-plans.md) *(repealed)*
 - [Section 65: Restrictions on directions by Minister](sections/0065-restrictions-on-directions-by-minister.md)
-- [Section 66: Pharmac, NZBS, and HPA to operate in financially responsible manner](sections/0066-pharmac-nzbs-and-hpa-to-operate-in-financially-responsible-manner.md)
+- [Section 66: Pharmac, NZBOS, and HPA to operate in financially responsible manner](sections/0066-pharmac-nzbos-and-hpa-to-operate-in-financially-responsible-manner.md)
 - [Section 67: Accountability documents under Crown Entities Act 2004](sections/0067-accountability-documents-under-crown-entities-act-2004.md)
 - [Section 68: Auditor](sections/0068-auditor.md) *(repealed)*
 - [Section 69: Provision of information](sections/0069-provision-of-information.md)
@@ -240,7 +240,7 @@
 - [Schedule 4A: Provisions relating to imposition and payment of HPA levies](schedules/0004a-provisions-relating-to-imposition-and-payment-of-hpa-levies/index.md)
 - [Schedule 4B: Classes of alcohol and rates for each class](schedules/0004b-classes-of-alcohol-and-rates-for-each-class.md)
 - [Schedule 5: Provisions applying to mortality review committees](schedules/0005-provisions-applying-to-mortality-review-committees/index.md)
-- [Schedule 6: Further provisions applying to Pharmac, NZBS, HPA, and HQSC](schedules/0006-further-provisions-applying-to-pharmac-nzbs-hpa-and-hqsc/index.md)
+- [Schedule 6: Further provisions applying to Pharmac, NZBOS, HPA, and HQSC](schedules/0006-further-provisions-applying-to-pharmac-nzbos-hpa-and-hqsc/index.md)
 - [Schedule 7: Vesting of assets and liabilities of hospital and health services in DHBs](schedules/0007-vesting-of-assets-and-liabilities-of-hospital-and-health-services-in-d.md)
 - [Schedule 8: Consequential revocations of instruments](schedules/0008-consequential-revocations-of-instruments.md)
 - [Schedule 9: Consequential amendments to Acts](schedules/0009-consequential-amendments-to-acts.md)

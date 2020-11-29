@@ -1,4 +1,4 @@
-# Schedule 6: Further provisions applying to Pharmac, NZBS, HPA, and HQSC
+# Schedule 6: Further provisions applying to Pharmac, NZBOS, HPA, and HQSC
 
 *Made under s 70*
 
@@ -92,5 +92,6 @@
 
 ## History
 
+- Schedule 6 heading: amended, on 30 November 2020, by section 25(1) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Schedule 6 heading: amended, on 1 July 2012, by section 11(1) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 6 heading: amended, on 9 November 2010, by section 26(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

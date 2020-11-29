@@ -10,4 +10,8 @@
 
 - **(3)** Every notice, and every amendment or revocation of a notice, must be published in the *Gazette* before the notice, amendment, or revocation takes effect; and, as soon as practicable, the Minister must present a copy to the House of Representatives.
 
-- **(4)** No notice may be issued under this section that would bind Pharmac or NZBS.
+- **(4)** No notice may be issued under this section that would bind Pharmac or NZBOS.
+
+## History
+
+- Section 88(4): amended, on 30 November 2020, by section 23 of the Organ Donors and Related Matters Act 2019 (2019 No 65).

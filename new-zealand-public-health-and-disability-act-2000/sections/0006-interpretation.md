@@ -78,7 +78,7 @@
 
   **New Zealand health strategy** means a strategy referred to in section 8(1)
 
-  **NZBS** means the New Zealand Blood Service established by section 54
+  **NZBOS** means the New Zealand Blood and Organ Service established by section 54
 
   **partner**, in the phrase spouse or partner and in related contexts, means a civil union partner or de facto partner
 
@@ -110,7 +110,7 @@
 
   **publicly available**, in relation to a document, means that the document is promptly provided on request by any person on payment of a charge, if any, that is reasonable
 
-  **publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, HPA, and HQSC
+  **publicly-owned health and disability organisation** means a DHB, Pharmac, NZBOS, HPA, and HQSC
 
   **resident population**, in relation to a DHB, means the eligible people residing in the geographical area of the DHB (as specified in Schedule 1)
 
@@ -173,7 +173,10 @@
 - Section 6(1) *HPA*: inserted, on 1 July 2012, by section 5(3) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) *HQSC*: inserted, on 9 November 2010, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *Ministry of Health*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 6(1) *NZBOS*: inserted, on 30 November 2020, by section 15(1) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 6(1) *NZBS*: repealed, on 30 November 2020, by section 15(1) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 6(1) *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(1) *publicly-owned health and disability organisation*: amended, on 30 November 2020, by section 15(2) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 6(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) *publicly-owned health and disability organisation*: amended, on 9 November 2010, by section 5(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *RHMU*: repealed, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).

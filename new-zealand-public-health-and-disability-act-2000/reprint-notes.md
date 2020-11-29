@@ -23,6 +23,9 @@ New Zealand Public Health and Disability Amendment Act 2020
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Organ Donors and Related Matters Act 2019 (2019 No 65):
+Part 2
+
 State Sector and Crown Entities Reform Act 2018 (2018 No 31): section 19
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)

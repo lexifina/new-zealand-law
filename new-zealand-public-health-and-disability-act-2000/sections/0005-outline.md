@@ -35,7 +35,8 @@
 
 - **(5)** A statutory entity called the Pharmaceutical Management Agency (*Pharmac*) is established (Part 4—sections 46 to 53, and sections 61 to 69, and Schedule 6), and takes over functions relating to the pharmaceutical schedule from the company called Pharmaceutical Management Agency Limited, which is dissolved (Part 7).
 
-- **(6)** A statutory entity called the New Zealand Blood Service (*NZBS*) is established (Part 4—sections 54 to 56, and sections 61 to 69, and Schedule 6), and takes over functions relating to blood and controlled human substances from the company called New Zealand Blood Service Limited, which is dissolved (Part 7).
+- **(6)** A statutory entity called the New Zealand Blood and Organ Service (**NZBOS**) is established (sections 54 to 56 and 61 to 69 of Part 4 and Schedule 6).
+  NZBOS’s functions include managing the donation, collection, processing, and supply of blood and controlled human substances, providing oversight and clinical governance of the organ donation system, and providing support to the transplantation system.
 
 - **(7)** A Crown entity called the Health Promotion Agency (*HPA*) is established (Part 4—sections 57 to 59).
 
@@ -54,6 +55,6 @@
 - Section 5(3)﻿(e): amended, on 24 February 2011, by section 4(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2011 No 118).
 - Section 5(3)﻿(e): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(6): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(6): replaced, on 30 November 2020, by section 14 of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 5(7): replaced, on 1 July 2012, by section 4 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 5(7A): inserted, on 9 November 2010, by section 4(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
