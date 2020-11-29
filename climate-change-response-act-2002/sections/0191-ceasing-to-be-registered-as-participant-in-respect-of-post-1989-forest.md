@@ -18,11 +18,11 @@
 
       - **(A)** liable to surrender the unit balance relating to any land removed from the carbon accounting area or on which the person has ceased to carry out the activity, plus or minus any units that the person is required to surrender for emissions or entitled to receive for removals in respect of the land remaining in the carbon accounting area, as calculated under subsection (4); or
 
-      - **(B)** entitled to receive the number of units assessed as the participant’s entitlement for removals from the land remaining in the carbon accounting area, less the unit balance relating to any land removed from the carbon accounting area or upon which the person has ceased to carry out the activity, calculated under subsection (4); and
+      - **(B)** entitled to receive the number of units assessed as the participant’s entitlement for removals from the land remaining in the carbon accounting area, less the unit balance relating to any land removed from the carbon accounting area or upon which the person has ceased to carry out the activity, calculated under subsection (4).
 
-  - **(c)** must, despite section 63, use only New Zealand units to surrender the unit balance that the person is liable to surrender under paragraph (b).
+  - **(c)**
 
-- **(1A)** The purpose of subsection (1)﻿(c) is to prevent reregistration arbitrage, which was an unintended consequence in the operation of the Act before the commencement of subsection (1)﻿(c) and arose from significant differences between the price of New Zealand units and the price of certain Kyoto units.
+- **(1A)**
 
 - **(2)** An emissions return submitted under this section—
 
@@ -108,8 +108,7 @@
 
 - Section 191: substituted, on 8 December 2009, by section 66 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 191(1)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 191(1)﻿(b)﻿(ii)﻿(B): amended (with effect on 16 May 2014), on 20 May 2014, by section 5(1) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
-- Section 191(1)﻿(c): inserted (with effect on 16 May 2014), on 20 May 2014, by section 5(2) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
-- Section 191(1A): inserted (with effect on 16 May 2014), on 20 May 2014, by section 5(3) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
+- Section 191(1)﻿(c): repealed, on 30 November 2020, by section 207 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 191(1A): repealed, on 30 November 2020, by section 207 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 191(3)﻿(b)﻿(i)﻿(A): amended, on 23 June 2020, by section 168 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 191(6): replaced, on 1 January 2013, by section 87 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

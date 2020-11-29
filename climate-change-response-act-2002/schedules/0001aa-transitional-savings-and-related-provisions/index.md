@@ -33,6 +33,12 @@
 - [Clause 12: Consolidated group for activity relating to forestry](0012-consolidated-group-for-activity-relating-to-forestry.md)
 - [Clause 13: Fixed price (for option to pay money instead of surrendering or repaying)](0013-fixed-price-for-option-to-pay-money-instead-of-surrendering-or-repayin.md)
 
+#### Subpart 2: Provisions that commence on 30 November 2020
+
+> Schedule 1AA subpart 2: inserted, on 30 November 2020, by section 208 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+- [Clause 14: Cancellation of historic approved overseas units](0014-cancellation-of-historic-approved-overseas-units.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 14 November 2019, by section 9 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).

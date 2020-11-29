@@ -82,7 +82,11 @@
 
 - **(2)** Regulations made under subsection (1) may be made in respect of different units, transactions, persons, classes of units, subclasses of units, classes of transactions, or classes of persons.
 
-- **(3)** Any regulation made under subsection (1)﻿(b)﻿(i) or (c) does not apply to the transfer of units that are held in an account in the Registry at the time that the regulation comes into force.
+- **(3)** Any regulation made under subsection (1)﻿(b)﻿(i) or (c) applies to only the following units:
+
+  - **(a)** all units that are not held in an account in the Registry at the time that the regulation comes into force; and
+
+  - **(b)** approved overseas units that are issued before 1 January 2021 (the start of the third commitment period).
 
 - **(3A)** The amount of fees set under regulations made under subsection (1)﻿(f) must not exceed the amount necessary to enable the recovery of the direct and indirect costs of the Registrar in performing his or her functions under this Part.
 
@@ -105,5 +109,6 @@
 - Section 30G(1)﻿(n): amended, on 23 June 2020, by section 49(10) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30G(1)﻿(p): repealed, on 23 June 2020, by section 49(11) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30G(1)﻿(q): repealed, on 23 June 2020, by section 49(11) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30G(3): replaced, on 30 November 2020, by section 203 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30G(3A): inserted, on 5 December 2011, by section 9 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 30G(4): amended, on 23 June 2020, by section 49(12) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

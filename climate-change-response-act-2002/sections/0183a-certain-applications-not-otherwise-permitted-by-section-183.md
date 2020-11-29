@@ -10,7 +10,7 @@
 
   - **(a)** it proposes to accept the application; but
 
-  - **(b)** the applicant must first, within 30 working days after receiving the notice, surrender or repay to the Crown holding account specified in the notice the number of New Zealand units specified in the notice; and
+  - **(b)** the applicant must first, within 30 working days after receiving the notice, surrender or repay to the Crown holding account specified in the notice the number of units specified in the notice; and
 
   - **(c)** if the units are not surrendered or repaid in accordance with paragraph (b), then the application will be declined.
 
@@ -32,5 +32,6 @@
 
 - Section 183A: inserted, on 1 January 2013, by section 78 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 183A(1)﻿(b): amended, on 23 June 2020, by section 159(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 183A(2)﻿(b): amended, on 30 November 2020, by section 204 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 183A(3): amended, on 23 June 2020, by section 159(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 183A(5)﻿(b): amended, on 23 June 2020, by section 159(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

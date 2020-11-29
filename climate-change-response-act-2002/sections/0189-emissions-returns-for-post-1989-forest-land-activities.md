@@ -128,7 +128,7 @@
 
   - **(a)** may include in the return an assessment of the person’s net liability to surrender or repay units, or the person’s net entitlement to New Zealand units, calculated by determining the difference between the total number of units required to be surrendered for emissions from each of the carbon accounting areas covered by the return (or, if relevant, required to be repaid in respect of the carbon accounting areas covered by the return) and the total number of New Zealand units to which the person is entitled in respect of removals from each of the carbon accounting areas covered by the return (or, if relevant, is entitled to be reimbursed in respect of carbon accounting areas covered by the return); and
 
-  - **(b)** may elect to surrender or repay the net number of units for which the person is liable, or to receive the net number of New Zealand units to which the person is entitled, as determined under paragraph (a); and
+  - **(b)** may elect to surrender or repay the net number of units for which the person is liable, or to receive the net number of units to which the person is entitled, as determined under paragraph (a); and
 
   - **(c)** must, if the person makes an election under paragraph (b), indicate clearly in the return that such an election has been made; and
 
@@ -174,6 +174,7 @@
 - Section 189(6)﻿(b)﻿(ii): amended, on 8 December 2009, by section 65(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(7)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 189(7A): inserted, on 8 December 2009, by section 65(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 189(8)﻿(b): amended, on 30 November 2020, by section 206 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 189(8)﻿(d)﻿(i): amended, on 23 June 2020, by section 167(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 189(8)﻿(d)﻿(ii): amended, on 23 June 2020, by section 167(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 189(8)﻿(d)﻿(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
