@@ -31,9 +31,9 @@
 
 - **(3B)** An emissions unit is an excepted financial arrangement.
 
-### Non-Kyoto greenhouse gas unit
+### Greenhouse gas unit
 
-- **(3C)** A non-Kyoto greenhouse gas unit is an excepted financial arrangement.
+- **(3C)** A greenhouse gas unit that is not an emissions unit is an excepted financial arrangement.
 
 ### Research and development agreement
 
@@ -176,7 +176,7 @@
 
 - **(25)** A variable principal debt instrument is an excepted financial arrangement, except for a party who makes an election under section EW 8, if the total value on every day in an income year of all variable principal debt instruments to which a person is a party is $50,000 or less.
 
-*Defined in this Act: agreement for the sale and purchase of property or services, arrangement, bloodstock, cash basis person, emissions unit, excepted financial arrangement, farm-out arrangement, finance lease, group investment fund, hire purchase agreement, income year, insurance contract, lease, life financial reinsurance, look-through company, look-through interest, New Zealand, New Zealand resident, non-Kyoto greenhouse gas unit, non-resident, pay, property, public authority, share, share-lending arrangement, short-term agreement for sale and purchase, short-term option, superannuation scheme, transitional resident, variable principal debt instrument, withdrawable share*
+*Defined in this Act: agreement for the sale and purchase of property or services, arrangement, bloodstock, cash basis person, emissions unit, excepted financial arrangement, farm-out arrangement, finance lease, greenhouse gas unit, group investment fund, hire purchase agreement, income year, insurance contract, lease, life financial reinsurance, look-through company, look-through interest, New Zealand, New Zealand resident, non-resident, pay, property, public authority, share, share-lending arrangement, short-term agreement for sale and purchase, short-term option, superannuation scheme, transitional resident, variable principal debt instrument, withdrawable share*
 
 ## History
 
@@ -185,8 +185,8 @@
 - Section EW 5(3)﻿(b): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section EW 5(3B) heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3B): substituted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 5(3C) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 5(3C): inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5(3C) heading: replaced, on 30 November 2020, by section 280 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section EW 5(3C): replaced, on 30 November 2020, by section 280 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section EW 5(3D) heading: inserted (with effect on 1 October 2010), on 21 December 2010, by section 56(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EW 5(3D): inserted (with effect on 1 October 2010), on 21 December 2010, by section 56(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EW 5(3D): amended, on 30 March 2017, by section 70 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -197,8 +197,9 @@
 - Section EW 5(11C): inserted (with effect on 1 April 2018), on 26 June 2019, by section 63(1) (and see section 63(2) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EW 5 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 132(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5 list of defined terms *greenhouse gas unit*: inserted, on 30 November 2020, by section 280 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section EW 5 list of defined terms *life financial reinsurance*: inserted, on 1 July 2010, by section 132(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 56(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EW 5 list of defined terms *look-through interest*: inserted, on 1 April 2011, by section 56(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EW 5 list of defined terms *non-Kyoto greenhouse gas unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5 list of defined terms *non-Kyoto greenhouse gas unit*: repealed, on 30 November 2020, by section 280 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section EW 5 list of defined terms *public authority*: inserted (with effect on 1 October 2010), on 21 December 2010, by section 56(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

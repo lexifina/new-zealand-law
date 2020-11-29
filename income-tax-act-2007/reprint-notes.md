@@ -31,7 +31,7 @@ Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment
 
 Racing Industry Act 2020 (2020 No 28): section 129
 
-Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): section 279
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): sections 279, 280
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
