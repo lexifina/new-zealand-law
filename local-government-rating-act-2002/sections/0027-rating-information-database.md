@@ -40,9 +40,9 @@
 
   - **(a)** the reference number of the unit; or
 
-  - **(b)** the address of the unit; or
+  - **(b)** the address of the unit.
 
-  - **(c)** any other search reference that is set out in a code of practice issued under section 63 of the Privacy Act 1993.
+  - **(c)**
 
 - **(7)** This section does not prevent a regional council from—
 
@@ -55,3 +55,4 @@
 - Section 27(4)﻿(b)﻿(iii): amended, on 28 June 2006, by section 5 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 27(4)﻿(c): added, on 28 June 2006, by section 5 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 27(4)﻿(d): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
+- Section 27(6)﻿(c): repealed, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

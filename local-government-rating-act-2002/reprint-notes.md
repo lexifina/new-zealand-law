@@ -25,6 +25,8 @@ Urban Development Act 2020 (2020 No 42): section 300
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
 Part 6
 
