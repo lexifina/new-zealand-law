@@ -53,7 +53,7 @@
 - [Section 14N: Admissibility of accident or incident findings, recommendations, or report](sections/0014n-admissibility-of-accident-or-incident-findings-recommendations-or-repo.md)
 - [Section 14O: Commission investigators not compellable to give opinion evidence in certain proceedings](sections/0014o-commission-investigators-not-compellable-to-give-opinion-evidence-in-c.md)
 - [Section 14P: No search warrant may be issued for record specified in section 14B(2) or section 14C(2)](sections/0014p-no-search-warrant-may-be-issued-for-record-specified-in-section-14b-2.md)
-- [Section 14Q: Disclosure of personal information under Privacy Act 1993](sections/0014q-disclosure-of-personal-information-under-privacy-act-1993.md)
+- [Section 14Q: Disclosure of personal information under Privacy Act 2020](sections/0014q-disclosure-of-personal-information-under-privacy-act-2020.md)
 - [Section 14R: Application of Official Information Act 1982 to record specified in section 14B(2) or section 14C(2)](sections/0014r-application-of-official-information-act-1982-to-record-specified-in-se.md)
 - [Section 15: Commission to complete certain former investigations](sections/0015-commission-to-complete-certain-former-investigations.md) *(repealed)*
 - [Section 16: Amendment to Ombudsmen Act 1975](sections/0016-amendment-to-ombudsmen-act-1975.md) *(repealed)*

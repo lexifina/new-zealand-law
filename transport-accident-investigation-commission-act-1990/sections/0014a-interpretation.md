@@ -32,5 +32,5 @@ and *disclosed* and *disclosure* have corresponding meanings
 
 - Section 14A: inserted, on 10 September 1999, by section 7 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 - Section 14A *proceedings* paragraph (a)﻿(i): amended, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 14A *proceedings* paragraph (e): amended, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
-- Section 14A *proceedings* paragraph (f): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
+- Section 14A *proceedings* paragraph (e): amended, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
+- Section 14A *proceedings* paragraph (f): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy Act 2020 (2020 No 31): section 217
+
 District Court Act 2016 (2016 No 49): section 261
 
 Inquiries Act 2013 (2013 No 60): section 39
