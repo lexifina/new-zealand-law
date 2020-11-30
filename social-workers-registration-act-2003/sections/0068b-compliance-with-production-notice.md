@@ -8,8 +8,9 @@
 
   - **(a)** if it would be privileged in a court of law; or
 
-  - **(b)** if disclosure would breach an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than the Official Information Act 1982 or the Privacy Act 1993).
+  - **(b)** if disclosure would breach an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than the Official Information Act 1982 or the Privacy Act 2020).
 
 ## History
 
 - Section 68B: inserted, on 28 February 2019, by section 95 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 68B(3)﻿(b): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

@@ -12,7 +12,7 @@
 
     - **(ii)** the other person has asked for it.
 
-- **(2)** Subsection (1) does not affect the Privacy Act 1993.
+- **(2)** Subsection (1) does not affect the Privacy Act 2020.
 
 - **(3)** Subsection (4) applies to all information, statements, and admissions relating to the conduct of a person undertaking a competence assessment (whether that conduct occurred before or during the assessment) that—
 
@@ -25,3 +25,7 @@
   - **(a)** may be used or disclosed for any purpose other than the purposes of the competence assessment during which it was disclosed or made; or
 
   - **(b)** is admissible against the person who disclosed or made it, or any other person, in any proceedings in any court or before a person acting judicially.
+
+## History
+
+- Section 46(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
