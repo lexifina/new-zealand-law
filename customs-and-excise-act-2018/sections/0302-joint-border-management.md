@@ -6,7 +6,7 @@
 
   - **(b)** store any border information in a Joint Border Management System.
 
-- **(2)** Information privacy principles 2 and 3 in section 6 of the Privacy Act 1993 do not restrict the collection or storage of personal information under subsection (1).
+- **(2)** Information privacy principles 2 and 3 in section 22 of the Privacy Act 2020 do not restrict the collection or storage of personal information under subsection (1).
 
 - **(3)** A person who is required to provide any border information to Customs may comply with that requirement by providing the border information to the Ministry, or an agency other than Customs, acting under section 41G of the Biosecurity Act 1993.
 
@@ -71,3 +71,7 @@
     - **(v)** the Wine Act 2003:
 
     - **(vi)** any other Act specified by Order in Council made under section 165A of the Biosecurity Act 1993.
+
+## History
+
+- Section 302(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

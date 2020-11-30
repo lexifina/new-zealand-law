@@ -20,6 +20,12 @@
 
   - **(b)** may not supply that information to any other country without the prior written consent of the chief executive of the department, and that supply or consent may be subject to any conditions that the chief executive of the department considers appropriate to impose.
 
+- **(6A)** On or after 1 December 2020, no information may be supplied under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(7)** In this section,—
 
   **department** means the department for the time being responsible for the administration of the Social Security Act 2018
@@ -30,5 +36,6 @@
 
 - Section 309(1): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 309(4): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 309(6A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
 - Section 309(7) *department*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 309(7) *social security agreement*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

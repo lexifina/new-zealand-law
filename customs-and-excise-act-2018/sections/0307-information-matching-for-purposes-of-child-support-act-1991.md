@@ -26,6 +26,12 @@
 
   - **(c)** the method by which information may be supplied.
 
+- **(5A)** On or after 1 December 2020, no information may be supplied under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(6)** In this section,—
 
   **financial support debt** means an amount, owing to the Commissioner, of—
@@ -35,3 +41,7 @@
   - **(b)** a penalty or interest under the Child Support Act 1991
 
   **serious default** means the state of having an amount of financial support debt due and owing to the Commissioner and satisfying criteria agreed by the Commissioner and the Privacy Commissioner in consultation with the chief executive.
+
+## History
+
+- Section 307(5A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

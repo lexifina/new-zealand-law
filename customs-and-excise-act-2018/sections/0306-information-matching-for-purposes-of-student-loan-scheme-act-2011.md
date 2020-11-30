@@ -28,6 +28,12 @@
 
   - **(c)** the method by which information may be supplied.
 
+- **(5A)** On or after 1 December 2020, no information may be supplied under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(6)** In this section,—
 
   **borrower** has the meaning given to that term in section 4(1) of the Student Loan Scheme Act 2011
@@ -37,3 +43,7 @@
   **serious default** means the state of having an unpaid amount due and owing under the Student Loan Scheme Act 2011 and satisfying criteria that are established in a manner to be determined by the Commissioner
 
   **unpaid amount** has the meaning given to that term in section 5 of the Student Loan Scheme Act 2011.
+
+## History
+
+- Section 306(5A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

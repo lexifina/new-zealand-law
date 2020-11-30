@@ -6,4 +6,8 @@
 
   - **(b)** is permitted under any other enactment.
 
-- **(2)** Nothing in the information privacy principles in section 6 of the Privacy Act 1993 limits the use or disclosure of personal information by Customs in the carrying out of its functions under this Act.
+- **(2)** Nothing in the information privacy principles in section 22 of the Privacy Act 2020 limits the use or disclosure of personal information by Customs in the carrying out of its functions under this Act.
+
+## History
+
+- Section 303(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

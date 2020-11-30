@@ -36,6 +36,10 @@
 
   - **(e)** the protection of the health and safety of members of the public.
 
-- **(6)** Information privacy principles 2 and 3 in section 6 of the Privacy Act 1993 do not restrict the powers of the chief executive and Customs under this section in relation to personal information.
+- **(6)** Information privacy principles 2 and 3 in section 22 of the Privacy Act 2020 do not restrict the powers of the chief executive and Customs under this section in relation to personal information.
 
 - **(7)** This section does not limit section 354(1)﻿(b).
+
+## History
+
+- Section 357(6): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

@@ -16,4 +16,8 @@
 
 - **(4)** The Director-General of Biosecurity may, for the purposes of any enactment, assign the same unique identifier to a person that has been assigned to that person by the chief executive under this section.
 
-- **(5)** Information privacy principle 12(2) in section 6 of the Privacy Act 1993 does not restrict the power of the Director-General of Biosecurity under subsection (4).
+- **(5)** Information privacy principle 13(2) in section 22 of the Privacy Act 2020 does not restrict the power of the Director-General of Biosecurity under subsection (4).
+
+## History
+
+- Section 326(5): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
