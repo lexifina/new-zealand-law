@@ -12,4 +12,8 @@
 
   - **(c)** the interests described in sections 6, 7, and 9(2) of the Official Information Act 1982.
 
-- **(4)** This section does not affect an individual’s entitlement to request access to information under information privacy principle 6 of the Privacy Act 1993.
+- **(4)**
+
+## History
+
+- Section 30(4): repealed, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

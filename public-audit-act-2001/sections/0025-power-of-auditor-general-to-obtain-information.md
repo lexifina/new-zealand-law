@@ -12,6 +12,10 @@
 
   - **(b)** state that it is required under this section; and
 
-  - **(c)** if the person is an individual and the information required is personal information about that individual, comply with information privacy principle 3 of the Privacy Act 1993.
+  - **(c)** if the person is an individual and the information required is personal information about that individual, comply with information privacy principle 3 set out in section 22 of the Privacy Act 2020.
 
 - **(3)** The Auditor-General may pay the person referred to in subsection (2) the reasonable costs and disbursements of providing the information and may recover those costs and disbursements from the public entity to which the information relates.
+
+## History
+
+- Section 25(2)﻿(c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

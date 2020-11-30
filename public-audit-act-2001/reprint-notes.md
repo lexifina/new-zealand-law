@@ -19,11 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): section 17(c)
+
+Privacy Act 2020 (2020 No 31): section 217
 
 Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): section 18(2)
 
