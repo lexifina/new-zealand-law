@@ -10,7 +10,7 @@
 
 - **(3)** Every person commits an offence who, contrary to the provisions of this Act, knowingly accesses, uses, or discloses information on the NAIT information system that is—
 
-  - **(a)** personal information within the meaning of the Privacy Act 1993; or
+  - **(a)** personal information within the meaning of the Privacy Act 2020; or
 
   - **(b)** commercially sensitive within the meaning of section 9(2)﻿(b)﻿(ii) of the Official Information Act 1982.
 

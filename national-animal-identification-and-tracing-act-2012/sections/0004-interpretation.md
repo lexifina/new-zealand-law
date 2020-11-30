@@ -82,7 +82,7 @@ In this Act, unless the context otherwise requires,—
 
 **other location** means a place, other than a NAIT location, where 1 or more NAIT animals are kept or held
 
-**personal information** has the same meaning as in section 2(1) of the Privacy Act 1993
+**personal information** has the same meaning as in section 7(1) of the Privacy Act 2020
 
 **PICA** means a natural person or body corporate in day-to-day charge of a NAIT animal
 
@@ -124,6 +124,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *animal movement*: replaced, on 23 August 2018, by section 4(1) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
 - Section 4 *other location*: inserted, on 23 August 2018, by section 4(2) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+- Section 4 *personal information*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 4 *PICA*: replaced, on 14 December 2019, by section 5(2) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Section 4 *public sector organisation*: inserted, on 14 December 2019, by section 5(1) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Section 4 *registered location*: inserted, on 14 December 2019, by section 5(1) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
