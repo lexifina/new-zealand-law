@@ -1,6 +1,6 @@
 # Section 25: Local authorities may apply to Minister for redress for loss of divested areas
 
-- **(1)** A local authority that, as a result of the operation of section 11(3) or (4)or 17, loses its title to any land in the common marine and coastal area that it had acquired by purchase may apply to the Minister of Conservation for redress.
+- **(1)** A local authority that, as a result of the operation of section 11(3) or (4) or 17, loses its title to any land in the common marine and coastal area that it had acquired by purchase may apply to the Minister of Conservation for redress.
 
 - **(2)** In considering an application by a local authority under subsection (1), the Minister of Conservation must be guided by whichever of the following criteria is applicable:
 

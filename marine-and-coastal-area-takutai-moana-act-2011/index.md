@@ -234,7 +234,7 @@
 - [Section 114: Marine and coastal area register](sections/0114-marine-and-coastal-area-register.md)
 - [Section 115: Requirements for keeping register](sections/0115-requirements-for-keeping-register.md)
 - [Section 116: Inspection and copying](sections/0116-inspection-and-copying.md)
-- [Section 117: Application of Privacy Act 1993](sections/0117-application-of-privacy-act-1993.md)
+- [Section 117: Application of Privacy Act 1993](sections/0117-application-of-privacy-act-1993.md) *(repealed)*
 
 #### Subpart 4: Regulations and miscellaneous matters
 
