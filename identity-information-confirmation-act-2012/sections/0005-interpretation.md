@@ -54,7 +54,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** submits, on behalf of an agency, an individual's identity information for an identity information check in accordance with a separate agreement between the intermediary and the agency (whether or not for reward or in conjunction with any other business or activity)
 
-**Privacy Commissioner** means the person who holds that office under section 12 of the Privacy Act 1993
+**Privacy Commissioner** means the person who holds that office under section 13 of the Privacy Act 2020
 
 **recorded information** means information that is recorded in or on any or all of the applicable databases
 
@@ -65,3 +65,7 @@ In this Act, unless the context otherwise requires,—
 - **(a)** the Registrar-General:
 
 - **(b)** the chief executive.
+
+## History
+
+- Section 5 *Privacy Commissioner*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

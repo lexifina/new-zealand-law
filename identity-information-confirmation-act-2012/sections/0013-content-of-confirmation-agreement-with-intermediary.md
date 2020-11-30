@@ -8,7 +8,7 @@ In addition to the requirements in section 11, a confirmation agreement with an 
 
   - **(i)** list every agency that has been approved under paragraph (a) in its confirmation agreement; and
 
-  - **(ii)** remove an agency from that list if the agency's approval under that paragraph is withdrawn by the responsible officials because the grounds in section 11(3)(d) on which a confirmation agreement may be terminated would have existed had the confirmation agreement been entered into directly with the agency; and
+  - **(ii)** remove an agency from that list if the agency's approval under that paragraph is withdrawn by the responsible officials because the grounds in section 11(3)﻿(d) on which a confirmation agreement may be terminated would have existed had the confirmation agreement been entered into directly with the agency; and
 
 - **(c)** the requirement that the intermediary must not submit an individual's identity information for an identity information check—
 
@@ -22,7 +22,7 @@ In addition to the requirements in section 11, a confirmation agreement with an 
 
   - **(i)** be in writing; and
 
-  - **(ii)** include, subject to any necessary modifications, the terms or conditions set out in sections 11(3)(b) and (d) to (f) and 12; and
+  - **(ii)** include, subject to any necessary modifications, the terms or conditions set out in sections 11(3)﻿(b) and (d) to (f) and 12; and
 
 - **(e)** the condition that the intermediary must provide a copy of the separate agreement between the intermediary and an agency to the responsible officials when requested to do so (but subject to the right of the intermediary to withhold any commercially sensitive information); and
 

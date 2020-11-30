@@ -14,7 +14,7 @@
 
   - **(f)** the agency or intermediary has made an arrangement to pay or has paid any fees and charges payable under the agreement.
 
-- **(2)** For the purposes of subsection (1)(a), an individual may consent to an identity information check on—
+- **(2)** For the purposes of subsection (1)﻿(a), an individual may consent to an identity information check on—
 
   - **(a)** a one-off basis (that is, for each identity information check); or
 
