@@ -8,7 +8,7 @@
 
 - **(2)** The availability of documents requested under subsection (1) must be determined,—
 
-  - **(a)** in the case of a request made by the individual to whom the information concerned relates, in accordance with the Privacy Act 1993; or
+  - **(a)** in the case of a request made by the individual to whom the information concerned relates, in accordance with the Privacy Act 2020; or
 
   - **(b)** in any other case, in accordance with the Official Information Act 1982.
 
@@ -23,3 +23,7 @@
   - **(a)** depositions transmitted to the Secretary under section 24(2) of the Coroners Act 1951; and
 
   - **(b)** any document that is not a certificate or notice specified in section 28(3) but was given by a coroner to the Secretary under the Coroners Act 1988.
+
+## History
+
+- Section 29(2)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
