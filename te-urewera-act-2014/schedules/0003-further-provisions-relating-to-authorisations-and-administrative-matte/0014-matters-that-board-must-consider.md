@@ -14,4 +14,8 @@ In considering an application for a concession, the Board must, in addition to t
 
 - **(f)** any relevant oral or written submissions received as a result of a public notice issued under clause 13:
 
-- **(g)** any relevant information that may be withheld from any person in accordance with the Official Information Act 1982 or the Privacy Act 1993.
+- **(g)** any relevant information that may be withheld from any person in accordance with the Official Information Act 1982 or the Privacy Act 2020.
+
+## History
+
+- Schedule 3 clause 14(g): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
