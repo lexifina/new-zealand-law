@@ -14,7 +14,7 @@
 
   - **(f)** any relevant oral or written submissions received as a result of any relevant public notice issued under section 49:
 
-  - **(g)** any relevant information which may be withheld from any person in accordance with the Official Information Act 1982 or the Privacy Act 1993.
+  - **(g)** any relevant information which may be withheld from any person in accordance with the Official Information Act 1982 or the Privacy Act 2020.
 
 - **(2)** The Minister may decline any application if the Minister considers that—
 
@@ -64,4 +64,5 @@
 
 - Section 17U: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 17U(1)﻿(d): amended, on 18 October 2017, by section 203(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 17U(1)﻿(g): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 17U(8): inserted, on 18 October 2017, by section 203(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
