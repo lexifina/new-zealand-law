@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under s 88*
+*Made under s 88*
 
 ## History
 

@@ -1,6 +1,6 @@
 # Schedule 1: Provisions applying in respect of Broadcasting Standards Authority and Broadcasting Commission
 
-*Made under ss 34, 53*
+*Made under ss 34, 53*
 
 ## Contents
 

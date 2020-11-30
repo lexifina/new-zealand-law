@@ -68,7 +68,7 @@
 
   - **(b)** in Part 6, has the meaning given to it by section 69
 
-  **individual** has the same meaning as in section 2(1) of the Privacy Act 1993
+  **individual** has the same meaning as in section 7(1) of the Privacy Act 2020
 
   **Minister** means, in relation to a Part of this Act, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Part
 
@@ -123,6 +123,7 @@
 - Section 2(1) *content*: inserted, on 14 March 2008, by section 4 of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(1) *election programme*: inserted, on 20 December 2007, by section 4 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 2(1) *individual*: inserted, on 1 July 2000, by section 3(1) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 2(1) *individual*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 2(1) *liquor*: repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *Minister*: substituted, on 1 July 2000, by section 3(2) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 2(1) *series*: inserted, on 1 July 1996, by section 2 of the Broadcasting Amendment Act 1996 (1996 No 53).

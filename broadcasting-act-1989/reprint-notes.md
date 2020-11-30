@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
@@ -37,7 +39,7 @@ Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 
 Broadcasting Amendment Act 2008
 
-Broadcasting Amendment Act (No 2) 2007
+Broadcasting Amendment Act (No 2) 2007
 
 Broadcasting Amendment Act 2007
 
@@ -81,6 +83,6 @@ Judicature Amendment Act 1991 (1991 No 60): section 3(4)
 
 Broadcasting Amendment Act 1991 (1991 No 21)
 
-Broadcasting Amendment Act (No 2) 1990
+Broadcasting Amendment Act (No 2) 1990
 
 Commerce Amendment Act 1990 (1990 No 41): section 46
