@@ -48,7 +48,7 @@
 
 - [Section 21: Interpretation in sections 22 to 26](sections/0021-interpretation-in-sections-22-to-26.md)
 - [Section 22: Consultation](sections/0022-consultation.md)
-- [Section 23: Disclosure required to comply with standards does not breach privacy principles](sections/0023-disclosure-required-to-comply-with-standards-does-not-breach-privacy-p.md)
+- [Section 23: Disclosure required to comply with standards does not breach information privacy principles](sections/0023-disclosure-required-to-comply-with-standards-does-not-breach-informati.md)
 - [Section 24: Public notice](sections/0024-public-notice.md)
 - [Section 25: Disallowance of instruments by House of Representatives](sections/0025-disallowance-of-instruments-by-house-of-representatives.md)
 - [Section 26: Certificates of Board](sections/0026-certificates-of-board.md)
