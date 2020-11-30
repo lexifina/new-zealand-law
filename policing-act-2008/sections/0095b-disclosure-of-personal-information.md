@@ -14,8 +14,9 @@
 
 - **(5)** Subsections (1) to (4) do not affect any other enactment that requires or allows disclosure of personal information (whether or not of a particular kind and whether or not disclosure is required to be made in a prescribed manner).
 
-- **(6)** For the purposes of Part 8 of the Privacy Act 1993, a person is taken to have breached an information privacy principle under section 66(1)﻿(a)﻿(i) of that Act if the person contravenes a provision of this section.
+- **(6)** A person who contravenes a provision of this section must be treated, for the purposes of Parts 5 and 6 of the Privacy Act 2020, as having breached an information privacy principle under section 69(2)﻿(a)﻿(i) of that Act.
 
 ## History
 
 - Section 95B: inserted, on 7 November 2015, by section 4 of the Policing Amendment Act 2015 (2015 No 108).
+- Section 95B(6): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

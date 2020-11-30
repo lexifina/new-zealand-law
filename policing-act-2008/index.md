@@ -116,7 +116,7 @@
 
 - [Section 55: Interpretation](sections/0055-interpretation.md)
 - [Section 56: Application of Employment Relations Act 2000](sections/0056-application-of-employment-relations-act-2000.md)
-- [Section 57: Application of Privacy Act 1993 to assessment for suitability for employment](sections/0057-application-of-privacy-act-1993-to-assessment-for-suitability-for-empl.md)
+- [Section 57: Application of Privacy Act 2020 to assessment for suitability for employment](sections/0057-application-of-privacy-act-2020-to-assessment-for-suitability-for-empl.md)
 - [Section 58: Employment principles](sections/0058-employment-principles.md)
 - [Section 59: Appointments on merit](sections/0059-appointments-on-merit.md)
 - [Section 60: Obligation to notify vacancies](sections/0060-obligation-to-notify-vacancies.md)
