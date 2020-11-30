@@ -95,6 +95,8 @@
 
 ### Part 3: Information about donors of donated embryos or donated cells and donor offspring
 
+> Heading: replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+
 
 *Application*
 
@@ -137,9 +139,9 @@
 
 - [Section 65: Family Court may confer certain rights on donor offspring aged 16 or 17](sections/0065-family-court-may-confer-certain-rights-on-donor-offspring-aged-16-or-1.md)
 
-*Application of Privacy Act 1993*
+*Application of Privacy Act 2020*
 
-- [Section 66: Application of Privacy Act 1993](sections/0066-application-of-privacy-act-1993.md)
+- [Section 66: Application of Privacy Act 2020](sections/0066-application-of-privacy-act-2020.md)
 
 ### Part 4: Enforcement and miscellaneous provisions
 
