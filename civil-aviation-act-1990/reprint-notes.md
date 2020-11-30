@@ -25,6 +25,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Civil Aviation (Montreal Convention) Order 2020
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)

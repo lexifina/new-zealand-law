@@ -34,9 +34,9 @@
 
   - **(a)** in the case of non-disclosure to an individual of information about the individual,—
 
-    - **(i)** inform the individual that the individual may, under the Privacy Act 1993, complain to the Privacy Commissioner about that non-disclosure; and
+    - **(i)** inform the individual that the individual may, under the Privacy Act 2020, complain to the Privacy Commissioner about that non-disclosure; and
 
-    - **(ii)** the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under section 27(1)﻿(d) of that Act; and
+    - **(ii)** the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under section 49(1)﻿(a)﻿(i) of that Act; and
 
   - **(b)** in any other case,—
 
@@ -56,3 +56,5 @@
 - Section 19(5): amended, on 10 August 1992, by section 13(4)﻿(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 19(6): substituted, on 1 June 2002, by section 8(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 19(7): substituted, on 1 June 2004, by section 12 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 19(7)﻿(a)﻿(i): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 19(7)﻿(a)﻿(ii): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

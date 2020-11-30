@@ -30,7 +30,7 @@
 
 - **(3)** Documents kept at the Registry shall be made available by the Authority, in accordance with the provisions of the Official Information Act 1982, for inspection by the public free of charge.
 
-- **(4)** Subsection (3) is subject to the Privacy Act 1993.
+- **(4)** Subsection (3) is subject to the Privacy Act 2020.
 
 ## History
 
@@ -43,3 +43,4 @@
 - Section 74(2)﻿(i): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 74(3): amended, on 10 August 1992, by section 40(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 74(4): added, on 1 June 2004, by section 33(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 74(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

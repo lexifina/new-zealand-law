@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 47(1): amended, on 10 August 1992, by section 25 of the Civil Aviation Amendment 1992 (1992 No 75).
+- Section 47(1): amended, on 10 August 1992, by section 25 of the Civil Aviation Amendment Act 1992 (1992 No 75).
