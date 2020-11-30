@@ -1,6 +1,6 @@
 # Section 21A: Consultation with Privacy Commissioner
 
-Notwithstanding anything in section 21, an Ombudsman may from time to time undertake consultation with the Privacy Commissioner under the Privacy Act 1993 in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
+Notwithstanding anything in section 21, an Ombudsman may from time to time undertake consultation with the Privacy Commissioner under the Privacy Act 2020 in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
 
 - **(a)** for the purposes of making a determination under section 17A:
 
@@ -13,3 +13,4 @@ and for the purposes of any such consultation, an Ombudsman may disclose to the 
 ## History
 
 - Section 21A: inserted, on 1 July 1993, by section 3 of the Ombudsmen Amendment Act 1993 (1993 No 34).
+- Section 21A: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
