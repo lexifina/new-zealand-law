@@ -26,8 +26,9 @@
 
 - **(7)** A restriction on public access to a public record must be noted in the public access register, in accordance with section 19(1)﻿(d).
 
-- **(8)** Every controlling public office is responsible for dealing with requests for official information under the Official Information Act 1982 and requests for personal information under the Privacy Act 1993.
+- **(8)** Every controlling public office is responsible for dealing with requests for official information under the Official Information Act 1982 and requests for personal information under the Privacy Act 2020.
 
 ## History
 
 - Section 44(6): amended, on 1 February 2011, by section 16 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 44(8): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

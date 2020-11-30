@@ -6,7 +6,7 @@
 
   - **(b)** the public record is an open access record that is not in current use; and
 
-  - **(c)** the release of the public record is consistent with the principles of the Privacy Act 1993; and
+  - **(c)** the release of the public record is consistent with the principles of the Privacy Act 2020; and
 
   - **(d)** the public record is not subject to a request under the Official Information Act 1982; and
 
@@ -24,7 +24,7 @@
 
   - **(d)** there are appropriate procedures to ensure that a record is discharged only to the person who is the subject of the information, or to the duly authorised agent of that person; and
 
-  - **(e)** the discharge of the class of records is consistent with the principles of the Privacy Act 1993.
+  - **(e)** the discharge of the class of records is consistent with the principles of the Privacy Act 2020.
 
 - **(3)** A public record that is discharged—
 
@@ -36,4 +36,6 @@
 
 ## History
 
+- Section 25(1)﻿(c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 25(1)﻿(f): amended, on 1 February 2011, by section 14 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 25(2)﻿(e): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

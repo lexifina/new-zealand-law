@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Intelligence and Security Act 2017 (2017 No 10): section 335
 
 District Court Act 2016 (2016 No 49): section 261
