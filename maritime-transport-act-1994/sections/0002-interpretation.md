@@ -343,7 +343,7 @@
 - Section 2(1) *navigation bylaws*: inserted, on 23 October 2013, by section 5(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *New Zealand-based operator*: inserted, on 15 December 2005, by section 3 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 2(1) *New Zealand national*: inserted, on 15 December 2005, by section 3 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
-- Section 2(1) *owner* paragraph (c): amended, on 23 October 2013, by section 5(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) *owner* paragraph (c): amended, on 23 October 2013, by section 5(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *pleasure craft*: replaced, on 23 October 2013, by section 5(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *port*: replaced, on 23 October 2013, by section 5(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *reward* paragraph (b): replaced, on 23 October 2013, by section 5(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).

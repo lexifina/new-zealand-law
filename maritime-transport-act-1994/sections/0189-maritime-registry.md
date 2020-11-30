@@ -30,9 +30,10 @@
 
 - **(3)** Documents kept at the Registry shall be made available by the Authority, in accordance with the provisions of the Official Information Act 1982, for inspection by the public free of charge.
 
-- **(4)** Subsection (3) is subject to the Privacy Act 1993.
+- **(4)** Subsection (3) is subject to the Privacy Act 2020.
 
 ## History
 
 - Section 189(2)﻿(h): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 189(4): added, on 15 December 2005, by section 7 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
+- Section 189(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

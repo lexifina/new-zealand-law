@@ -38,9 +38,9 @@
 
   - **(a)** in the case of non-disclosure to an individual of information about the individual,—
 
-    - **(i)** the Director must inform the individual that he or she may, under the Privacy Act 1993, complain to the Privacy Commissioner about that non-disclosure; and
+    - **(i)** the Director must inform the individual that he or she may, under the Privacy Act 2020, complain to the Privacy Commissioner about that non-disclosure; and
 
-    - **(ii)** the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under section 27(1)﻿(d) of that Act; and
+    - **(ii)** the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under section 49(1)﻿(a)﻿(i) of that Act; and
 
   - **(b)** in any other case,—
 
@@ -55,3 +55,5 @@
 - Section 276(2)﻿(b): amended, on 8 September 2017, by section 86(9) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 276(2)﻿(c): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 276(7): substituted, on 15 December 2005, by section 10 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
+- Section 276(7)﻿(a)﻿(i): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 276(7)﻿(a)﻿(ii): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
