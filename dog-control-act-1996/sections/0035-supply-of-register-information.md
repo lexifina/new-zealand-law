@@ -42,7 +42,7 @@
 
   - **(f)** any other purpose specified in relation to the dogs register—
 
-    - **(i)** in a code of practice issued, in relation to that register, under section 63 of the Privacy Act 1993; or
+    - **(i)**
 
     - **(ii)** in regulations made under section 78.
 
@@ -57,4 +57,5 @@
 - Section 35(2)﻿(f): amended, on 28 June 2006, by section 29(6) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 35(5)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(5)﻿(a): amended, on 1 January 2000, pursuant to section 198 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 35(5)﻿(f)﻿(i): repealed, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 35(6): added, on 7 July 2004, by section 14(2) of the Dog Control Amendment Act 2004 (2004 No 61).
