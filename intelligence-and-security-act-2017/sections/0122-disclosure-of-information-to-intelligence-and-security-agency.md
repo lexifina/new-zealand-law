@@ -8,7 +8,7 @@
 
   - **(b)** on its own initiative.
 
-- **(3)** For the purpose of enabling an agency to decide whether to disclose any information under subsection (1) (including the application of section 6 of the Privacy Act 1993), the Director-General of an intelligence and security agency may certify that he or she believes on reasonable grounds that the disclosure of the information is necessary for the performance of any of the agency’s functions.
+- **(3)** For the purpose of enabling an agency to decide whether to disclose any information under subsection (1) (including the application of section 22 of the Privacy Act 2020), the Director-General of an intelligence and security agency may certify that he or she believes on reasonable grounds that the disclosure of the information is necessary for the performance of any of the agency’s functions.
 
 - **(4)** This section is subject to—
 
@@ -21,3 +21,7 @@
   - **(b)** a provision contained in any contract, agreement, or other document relating to the disclosure of the information; and
 
   - **(c)** any obligation of confidence.
+
+## History
+
+- Section 122(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

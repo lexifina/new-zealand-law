@@ -128,7 +128,7 @@ In this Act, unless the context otherwise requires,—
 
 **permanent resident of New Zealand** means a person who is the holder, or is deemed to be the holder, of a permanent resident visa under the Immigration Act 2009
 
-**Privacy Commissioner** means the Privacy Commissioner appointed under section 12 of the Privacy Act 1993
+**Privacy Commissioner** means the Privacy Commissioner appointed under section 13 of the Privacy Act 2020
 
 **public authority** means a person or body that performs or exercises any public function, duty, or power conferred on that person or body by or under the law, and includes—
 
@@ -166,5 +166,6 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *department*: replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *interdepartmental venture*: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *Privacy Commissioner*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 4 *Public Service Commissioner*: inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 4 *State Services Commissioner*: repealed, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
