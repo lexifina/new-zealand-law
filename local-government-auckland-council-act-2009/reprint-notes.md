@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
 
+Privacy Act 2020 (2020 No 31): section 217
+
 District Court Act 2016 (2016 No 49): section 261
 
 Local Government (Auckland Council) Amendment Act 2016
