@@ -2,7 +2,7 @@
 
 - **(1)** The Commissioner must, before issuing any suspicious transaction or other activity guidelines,—
 
-  - **(a)** consult with, and invite representations from, the Privacy Commissioner under the Privacy Act 1993, and must have regard to any such representations; and
+  - **(a)** consult with, and invite representations from, the Privacy Commissioner under the Privacy Act 2020, and must have regard to any such representations; and
 
   - **(b)** give public notice of the Commissioner's intention to issue the guidelines, which notice must contain a statement—
 
@@ -19,5 +19,6 @@
 ## History
 
 - Section 146(1): amended, on 11 August 2017, by section 57(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 146(1)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 146(2): amended, on 11 August 2017, by section 57(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 146(3): amended, on 11 August 2017, by section 57(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

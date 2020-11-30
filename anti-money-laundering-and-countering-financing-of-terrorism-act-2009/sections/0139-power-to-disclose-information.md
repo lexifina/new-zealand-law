@@ -4,7 +4,7 @@
 
 - **(2)** If not authorised under any other provision of this Act, disclosure of any information between a government agency, a regulator, the Commissioner, the New Zealand Customs Service, an AML/CFT supervisor, or reporting entities, or to or from any of those parties, may be made for law enforcement purposes in accordance with regulations made under section 139A.
 
-- **(3)** Nothing in this section limits the Privacy Act 1993 (which permits certain disclosures in addition to those authorised under this section).
+- **(3)** Nothing in this section limits the Privacy Act 2020 (which permits certain disclosures in addition to those authorised under this section).
 
 ## History
 
@@ -13,3 +13,4 @@
 - Section 139(1): amended, on 11 August 2017, by section 50(2)﻿(b) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 139(2): inserted, on 11 August 2017, by section 50(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 139(3): inserted, on 11 August 2017, by section 50(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 139(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
