@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **adoption information** means information relating to an adoption; and, in relation to any adoption, means information relating to that adoption
 
-**approved information sharing agreement** and **information sharing agreement** have the meanings given to them by section 96C of the Privacy Act 1993
+**approved information sharing agreement** and **information sharing agreement** have the meanings given to them by section 138 of the Privacy Act 2020
 
 **birth** includes a still-birth; but does not include a miscarriage
 
@@ -132,7 +132,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 **prescribed fee** includes a fee calculated or ascertained in accordance with regulations made under this Act
 
-**Privacy Commissioner** means the Privacy Commissioner holding that office under section 12 of the Privacy Act 1993
+**Privacy Commissioner** means the Privacy Commissioner holding that office under section 13 of the Privacy Act 2020
 
 **record** includes to cause to be recorded
 
@@ -175,6 +175,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 ## History
 
 - Section 2 *approved information sharing agreement* and *information sharing agreement*: inserted, on 22 August 2017, by section 11 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 2 *approved information sharing agreement* and *information sharing agreement*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 2 *celebrant*: substituted, on 26 April 2005, by section 38(1) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 *Chief Archivist*: amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
 - Section 2 *civil union certificate*: inserted, on 26 April 2005, by section 38(2) of the Civil Union Act 2004 (2004 No 102).
@@ -198,6 +199,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 *name change information*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *non-disclosure direction*: inserted, on 22 August 2017, by section 11 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2 *Privacy Commissioner*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *Privacy Commissioner*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 2 *record*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *register*: substituted, on 24 January 2009, by section 7(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *source document*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

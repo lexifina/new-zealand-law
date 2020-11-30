@@ -1,8 +1,8 @@
-# Schedule 1A: Disclosure of information to specified agencies
+# Schedule 1A: Disclosure of information to agencies
 
 *Made under s 78A*
 
-| *Specified agency* |  | *Type of information* |  | *Purpose* |
+| *Agency* |  | *Type of information* |  | *Purpose* |
 | --- | --- | --- | --- | --- |
 | Accident Compensation Corporation |  | Birth information and name change information |  | To verify the identity of a claimant, and a claimant's eligibility or continuing eligibility for a benefit |
 |  |  | Marriage information, civil union information, and name change information |  | To verify a claimant's change of name |
@@ -27,6 +27,8 @@
 |  |  | Marriage information and civil union information |  | To verify the name change of the holder of a driver licence |
 |  |  | Death information |  | To identify deceased holders of driver licences |
 
+> Schedule 1A: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+
 > Schedule 1A: amended, on 1 April 2015, by section 36(2) of the Child Support Amendment Act 2013 (2013 No 12).
 
 > Schedule 1A: amended, on 5 December 2013, by section 5 of the Passports Amendment Act 2013 (2013 No 127).
@@ -40,3 +42,4 @@
 ## History
 
 - Schedule 1A: substituted, on 24 January 2009, by section 45 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Schedule 1A heading: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Privacy Act 2020 (2020 No 31): sections 190, 217
+
 Family Violence (Amendments) Act 2018 (2018 No 47): sections 33, 34
 
 Social Security Act 2018 (2018 No 32): section 459
