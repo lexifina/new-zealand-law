@@ -29,6 +29,8 @@ New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 202
 
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Racing Industry Act 2020 (2020 No 28): section 129
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): sections 279, 280
