@@ -14,7 +14,7 @@
 
   - **(e)** any relevant matters contained in the information sent to the Minister under section 45(b) in relation to the preliminary proposal concerned:
 
-  - **(f)** any relevant information that may be withheld from any person in accordance with the Official Information Act 1982 or the Privacy Act 1993.
+  - **(f)** any relevant information that may be withheld from any person in accordance with the Official Information Act 1982 or the Privacy Act 2020.
 
 - **(3)** The Minister of Conservation may refuse consent to a substantive proposal containing a concession designation if the Minister considers that—
 
@@ -57,3 +57,7 @@
   - **(c)** the competent operation of any activity proposed to be carried on under the concession.
 
 - **(8)** For the purposes of subsection (7), the competent operation of an activity includes the necessity for the activity to achieve adequate investment and maintenance.
+
+## History
+
+- Section 51(2)﻿(f): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
