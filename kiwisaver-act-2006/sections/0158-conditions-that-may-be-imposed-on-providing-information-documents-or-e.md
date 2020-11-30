@@ -6,7 +6,7 @@
 
 - **(3)** Those conditions may include, without limitation, conditions relating to—
 
-  - **(a)** maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the Privacy Act 1993):
+  - **(a)** maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the Privacy Act 2020):
 
   - **(b)** the storing of, use of, or access to anything provided:
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 158: replaced, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 158(3)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

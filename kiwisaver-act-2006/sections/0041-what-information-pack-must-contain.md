@@ -22,6 +22,10 @@ Every information pack supplied by the Commissioner under this subpart must cont
 
 - **(f)** an opt-out notice form; and
 
-- **(g)** a statement about collection of personal information that complies with principle 3 of the information privacy principles in the Privacy Act 1993; and
+- **(g)** a statement about collection of personal information that complies with information privacy principle 3 set out in section 22 of the Privacy Act 2020; and
 
 - **(h)** any other prescribed information.
+
+## History
+
+- Section 41(g): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
