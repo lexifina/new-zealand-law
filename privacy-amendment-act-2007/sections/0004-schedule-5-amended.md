@@ -14,8 +14,6 @@
 
   - **(a)** section 69(1) of the Land Transport Management Act 2003:
 
-  .
-
 - **(4)** The item relating to records of prisoners under the heading Department of Corrections records in Schedule 5 is omitted and the following item substituted:
 
 | Records of prisoners | Particulars of prisoners in a prison, including the date of release from the prison | Police (access is limited to the location and the date of release of the prisoner) Ministry of Justice |
