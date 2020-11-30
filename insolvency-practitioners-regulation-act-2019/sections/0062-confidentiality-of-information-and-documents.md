@@ -20,4 +20,8 @@
 
   - **(f)** the publication or disclosure of the information or document is with the consent of the person to whom the information or document relates or of the person to whom the information or document is confidential.
 
-- **(3)** In relation to personal information, this section applies subject to the Privacy Act 1993.
+- **(3)** In relation to personal information, this section applies subject to the Privacy Act 2020.
+
+## History
+
+- Section 62(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
