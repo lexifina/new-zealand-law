@@ -8,7 +8,7 @@
 
   - **(c)** the rights of health consumers and disability services consumers, and the duties and obligations of health care providers and disability services providers, as they relate to—
 
-    - **(i)** matters of privacy (other than matters that may be the subject of a complaint under Part 7 or Part 8 of the Privacy Act 1993 or matters to which Part 10 of that Act relates):
+    - **(i)** matters of privacy (other than matters that may be the subject of a complaint under Part 5 of the Privacy Act 2020 or matters to which subpart 4 of Part 7 of that Act relates):
 
     - **(ii)** health teaching and health research:
 
@@ -27,3 +27,7 @@
   - **(a)** any matter relating to the rights of disability services consumers that the Commissioner considers is of particular importance to such consumers:
 
   - **(b)** any matter incidental or ancillary to the rights of health consumers or disability services consumers, or both.
+
+## History
+
+- Section 20(1)﻿(c)﻿(i): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

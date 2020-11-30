@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Abortion Legislation Act 2020 (2020 No 6):
 Part 2 subpart 3
 
