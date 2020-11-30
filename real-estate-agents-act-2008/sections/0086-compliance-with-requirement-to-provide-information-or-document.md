@@ -4,4 +4,8 @@
 
 - **(2)** Subsection (1) does not require a person to provide any information or produce any document that would be privileged in a court of law.
 
-- **(3)** No person is required to produce to the Committee any papers, records, documents, or things if compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than this Act, the Official Information Act 1982, or the Privacy Act 1993).
+- **(3)** No person is required to produce to the Committee any papers, records, documents, or things if compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than this Act, the Official Information Act 1982, or the Privacy Act 2020).
+
+## History
+
+- Section 86(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
