@@ -8,10 +8,11 @@
 
   - **(b)** specify the manner in which the information may be disclosed; and
 
-  - **(c)** set out how the information privacy principles, as set out in section 6 of the Privacy Act 1993, will be complied with.
+  - **(c)** set out how the information privacy principles, as set out in section 22 of the Privacy Act 2020, will be complied with.
 
 - **(3)** Before an information sharing agreement is concluded, reviewed, or substantially amended, the specified agencies concerned must consult with the Privacy Commissioner.
 
 ## History
 
 - Section 182D: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182D(2)﻿(c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

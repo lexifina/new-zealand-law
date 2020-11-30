@@ -2,7 +2,7 @@
 
 - **(1)** A specified agency that enters into an information sharing agreement under section 182D (as modified by subsection (5)) with another specified agency is authorised to disclose to that agency any personal information about a highest-risk offender, but only if the disclosure is for, or relates to, a purpose listed in subsection (3).
 
-- **(2)** Nothing in subsection (1) limits the operation of the Privacy Act 1993 or section 182 of this Act.
+- **(2)** Nothing in subsection (1) limits the operation of the Privacy Act 2020 or section 182 of this Act.
 
 - **(3)** The purposes for which personal information about highest-risk offenders may be disclosed under an information sharing agreement between specified agencies are—
 
@@ -26,7 +26,7 @@
 
   - **(b)** the New Zealand Police:
 
-  - **(c)** any public sector agency (as that term is defined in section 2 of the Privacy Act 1993) that the Minister of Justice, after consultation with the Privacy Commissioner, identifies as a specified agency for the purposes of this section by notice in the *Gazette*.
+  - **(c)** any public sector agency (as that term is defined in section 7(1) of the Privacy Act 2020) that the Minister of Justice, after consultation with the Privacy Commissioner, identifies as a specified agency for the purposes of this section by notice in the *Gazette*.
 
 - **(5)** Sections 182D and 182E apply to information sharing agreements about highest-risk offenders as if every reference in those sections to a child sex offender were a reference to a highest-risk offender.
 
@@ -37,3 +37,5 @@
 ## History
 
 - Section 181A: inserted, on 3 April 2009, by section 31 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 181A(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 181A(4) *specified agency* paragraph (c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

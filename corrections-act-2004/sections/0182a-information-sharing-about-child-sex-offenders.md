@@ -2,7 +2,7 @@
 
 - **(1)** A specified agency that enters into an information sharing agreement under section 182D with another specified agency is authorised to disclose to that agency any personal information about a child sex offender, but only if the disclosure is for, or relates to, a purpose listed in subsection (3).
 
-- **(2)** Nothing in subsection (1) limits the operation of the Privacy Act 1993 or section 182 of this Act.
+- **(2)** Nothing in subsection (1) limits the operation of the Privacy Act 2020 or section 182 of this Act.
 
 - **(3)** The purposes for which personal information about a child sex offender may be disclosed under an information sharing agreement between specified agencies are:
 
@@ -19,6 +19,7 @@
 ## History
 
 - Section 182A: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182A(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 182A(3)﻿(a): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182A(3)﻿(a): amended, on 17 December 2016, by section 36 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 182A(3)﻿(a): amended, on 14 October 2016, by section 57 of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).

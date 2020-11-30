@@ -252,7 +252,7 @@
 - [Section 110: Mail between prisoners and legal advisers](sections/0110-mail-between-prisoners-and-legal-advisers.md)
 - [Section 110A: Restrictions on disclosure of mail](sections/0110a-restrictions-on-disclosure-of-mail.md)
 - [Section 110B: Warnings in relation to mail](sections/0110b-warnings-in-relation-to-mail.md)
-- [Section 110C: Application of Privacy Act 1993](sections/0110c-application-of-privacy-act-1993.md)
+- [Section 110C: Application of Privacy Act 2020](sections/0110c-application-of-privacy-act-2020.md)
 
 *Telephone calls may be monitored*
 
@@ -264,7 +264,7 @@
 - [Section 116: Warnings](sections/0116-warnings.md)
 - [Section 117: Authorised disclosure of information](sections/0117-authorised-disclosure-of-information.md)
 - [Section 118: Restrictions on disclosure of information](sections/0118-restrictions-on-disclosure-of-information.md)
-- [Section 119: Application of Privacy Act 1993](sections/0119-application-of-privacy-act-1993.md)
+- [Section 119: Application of Privacy Act 2020](sections/0119-application-of-privacy-act-2020.md)
 - [Section 120: Destruction of recordings](sections/0120-destruction-of-recordings.md)
 - [Section 121: Notice to be given of intention to produce evidence of recording](sections/0121-notice-to-be-given-of-intention-to-produce-evidence-of-recording.md)
 - [Section 122: Privileged evidence](sections/0122-privileged-evidence.md)

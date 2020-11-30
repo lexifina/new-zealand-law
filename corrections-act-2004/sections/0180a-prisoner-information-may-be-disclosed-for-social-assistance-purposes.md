@@ -14,6 +14,13 @@
 
   - **(b)** authorised for the purpose by the chief executive of the requesting department.
 
+- **(4)** On or after 1 December 2020, no information may be disclosed under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 ## History
 
 - Section 180A: inserted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180A(4): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

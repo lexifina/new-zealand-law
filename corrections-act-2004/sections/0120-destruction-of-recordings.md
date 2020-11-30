@@ -10,13 +10,13 @@
 
     - **(iii)** required for evidence in a prosecution or possible prosecution for an offence, or in disciplinary proceedings, or in proceedings against a prisoner for a disciplinary offence; or
 
-    - **(iv)** required to be disclosed under the Privacy Act 1993; or
+    - **(iv)** required to be disclosed under the Privacy Act 2020; or
 
   - **(b)** within a time prescribed in regulations (being a time not later than 2 years after the call was made) if any circumstances prescribed in regulations apply.
 
 - **(1A)** If a recording of a prisoner call is held by the chief executive for any reason specified in subsection (1)﻿(a), the chief executive must, as soon as he or she is satisfied that the information contained in the recording is no longer likely to be required for that reason, take all practicable steps to ensure the recording is destroyed or completely erased.
 
-- **(2)** Despite subsection (1), if the Privacy Commissioner has notified the chief executive in writing that a complaint has been made under the Privacy Act 1993 in relation to the recording, the recording must not be destroyed or erased in accordance with that subsection until the Privacy Commissioner has notified the chief executive in writing that the complaint has—
+- **(2)** Despite subsection (1), if the Privacy Commissioner has notified the chief executive in writing that a complaint has been made under the Privacy Act 2020 in relation to the recording, the recording must not be destroyed or erased in accordance with that subsection until the Privacy Commissioner has notified the chief executive in writing that the complaint has—
 
   - **(a)** not been proceeded with; or
 
@@ -47,7 +47,9 @@
 ## History
 
 - Section 120(1): replaced, on 4 June 2013, by section 31 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 120(1)﻿(a)﻿(iv): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 120(1A): inserted, on 4 June 2013, by section 31 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 120(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 120(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 120(3): amended, on 29 October 2019, by section 31(1) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 120(3A): inserted, on 29 October 2019, by section 31(2) of the Corrections Amendment Act 2019 (2019 No 57).

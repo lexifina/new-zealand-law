@@ -20,6 +20,12 @@
 
 - **(5)** Information supplied under subsection (4) may be supplied in any form that is determined by agreement between the Chief Executive of the responsible department and the chief executive.
 
+- **(5A)** On or after 1 December 2020, no information may be supplied under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(6)** In this section **identifying information** in relation to any person includes the person's full name, date and place of birth, gender, location, citizenship, unique identifying number used by the department, and any known alias.
 
 ## History
@@ -32,3 +38,4 @@
 - Section 181(2)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 181(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 181(5): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 181(5A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

@@ -12,13 +12,13 @@ An authorised person must not disclose any information obtained from corresponde
 
 - **(b)** the authorised person believes on reasonable grounds that the disclosure—
 
-  - **(i)** is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the Privacy Act 1993), including the prevention, detection, investigation, prosecution, and punishment of offences; or
+  - **(i)** is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the Privacy Act 2020), including the prevention, detection, investigation, prosecution, and punishment of offences; or
 
   - **(ii)** is necessary for the conduct of proceedings (already commenced or reasonably in contemplation) before a court or tribunal; or
 
   - **(iii)** is necessary to prevent or lessen a serious and imminent threat to public health, public safety, or the life or health of any person; or
 
-  - **(iv)** has been authorised by the Privacy Commissioner under section 54(1) of the Privacy Act 1993; or
+  - **(iv)** has been authorised by the Privacy Commissioner under section 30 of the Privacy Act 2020; or
 
 - **(c)** the disclosure is required by any enactment or rule of law.
 
@@ -28,3 +28,5 @@ An authorised person must not disclose any information obtained from corresponde
 - Section 110A: amended, on 4 June 2013, by section 30(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 110A(a): amended, on 4 June 2013, by section 30(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 110A(b): amended, on 4 June 2013, by section 30(2) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 110A(b)﻿(i): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 110A(b)﻿(iv): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
