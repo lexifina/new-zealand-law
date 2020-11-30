@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62):
 Part 10
 

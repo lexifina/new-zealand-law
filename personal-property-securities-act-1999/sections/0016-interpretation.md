@@ -254,7 +254,7 @@
 
   **perfected security interest**, in relation to a security interest, means the security interest is perfected by possession or by registration or is temporarily perfected, as the case may be
 
-  **personal information** has the same meaning as in section 2(1) of the Privacy Act 1993
+  **personal information** has the same meaning as in section 7(1) of the Privacy Act 2020
 
   **personal property** includes chattel paper, documents of title, goods, intangibles, investment securities, money, and negotiable instruments
 
@@ -389,6 +389,7 @@
 - Section 16(1) *greenhouse gas*: inserted, on 24 November 2009, by section 4(2) of the Personal Property Securities Amendment Act 2009 (2009 No 55).
 - Section 16(1) *investment security* paragraph (a): substituted, on 26 September 2008, by section 81(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 16(1) *investment security* paragraph (a)﻿(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 16(1) *personal information*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 16(1) *registered trader*: inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 16(1) *related company*: inserted, on 15 April 2004, by section 5 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 16(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

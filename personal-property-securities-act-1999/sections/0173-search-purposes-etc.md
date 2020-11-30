@@ -2,7 +2,7 @@
 
 A search of the register may be carried out only by the following persons for the following purposes:
 
-- **(a)** an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the Privacy Act 1993:
+- **(a)** an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the Privacy Act 2020:
 
 - **(b)** a debtor or secured party for a purpose that relates to the debtor's or secured party's security interest in respect of which a financing statement has been registered:
 
@@ -40,6 +40,7 @@ A search of the register may be carried out only by the following persons for th
 
 ## History
 
+- Section 173(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 173(c)﻿(iia): inserted, on 15 April 2004, by section 25(1) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 173(c)﻿(iv): added, on 15 April 2004, by section 25(2) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 173(j): amended, on 15 December 2005, by section 4 of the Personal Property Securities Amendment Act 2005 (2005 No 110).
