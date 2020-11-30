@@ -6,7 +6,7 @@
 
     - **(i)** voluntary collection; or
 
-    - **(ii)** collection from a government agency that holds the information (provided that the release of the information by that government agency complies with the principles of the Privacy Act 1993 and any provisions of the enactment under which the information was collected); and
+    - **(ii)** collection from a government agency that holds the information (provided that the release of the information by that government agency complies with the information privacy principles set out in section 22 of the Privacy Act 2020 and any provisions of the enactment under which the information was collected); and
 
   - **(b)** any deficiencies with collecting the information using those other means, including, but not limited to,—
 
@@ -30,6 +30,7 @@
 
 - Section 52 heading: amended, on 26 September 2008, by section 49(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 52(1): amended, on 26 September 2008, by section 49(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 52(1)﻿(a)﻿(ii): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 52(3): amended, on 26 September 2008, by section 49(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 52(3)﻿(b): amended, on 23 June 2020, by section 63(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 52(4): amended, on 23 June 2020, by section 63(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

@@ -58,7 +58,7 @@
 
 - **(7A)** Part 1A of Schedule 3 applies on and after 1 January 2013.
 
-- **(7B)** Subpart 2 of Part 3 of Schedule 3 applies on and after 1 January 2014.
+- **(7B)** Subpart 2 of Part 3 of Schedule 3 applies on and after 1 January 2014.
 
 - **(8)** Part 1A of Schedule 4 applies on and after 1 January 2023.
 
