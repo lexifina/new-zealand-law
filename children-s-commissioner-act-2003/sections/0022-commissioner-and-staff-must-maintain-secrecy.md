@@ -8,7 +8,7 @@
 
   - **(b)** the Commissioner's obligations under any other enactment; or
 
-  - **(c)** information privacy principle 6 of the Privacy Act 1993.
+  - **(c)** information privacy principle 6 of the Privacy Act 2020.
 
 - **(3)** The power conferred by subsection (2)﻿(a) does not extend to—
 
@@ -24,4 +24,9 @@
 
   - **(c)** any information, answer, document, paper, or thing obtained by the Commissioner by reason only of compliance with a requirement made under section 20(1).
 
-- **(4)** The power conferred by subsection (2)﻿(c) is subject to sections 27 to 29 of the Privacy Act 1993.
+- **(4)** The power conferred by subsection (2)﻿(c) is subject to sections 49 to 53 of the Privacy Act 2020.
+
+## History
+
+- Section 22(2)﻿(c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 22(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
