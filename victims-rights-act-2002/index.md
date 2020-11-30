@@ -33,7 +33,7 @@
 
 *Privacy of victims*
 
-- [Section 15: Victim's rights under Privacy Act 1993](sections/0015-victim-s-rights-under-privacy-act-1993.md)
+- [Section 15: Victim's rights under Privacy Act 2020](sections/0015-victim-s-rights-under-privacy-act-2020.md)
 - [Section 16: Restriction on disclosing victim's contact details in evidence or information provided to court](sections/0016-restriction-on-disclosing-victim-s-contact-details-in-evidence-or-info.md)
 - [Section 16A: Criminal proceedings to which section 16 does not apply](sections/0016a-criminal-proceedings-to-which-section-16-does-not-apply.md)
 
