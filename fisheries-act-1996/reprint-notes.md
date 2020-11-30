@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21):
 Part 2 subpart 2
 

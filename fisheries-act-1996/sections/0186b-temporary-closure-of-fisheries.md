@@ -44,5 +44,5 @@
 
 ## History
 
-- Section 186B: inserted, on 1 October 1998, by section 311 of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186B: inserted, on 1 October 1998, by section 311 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 186B(4)﻿(a): replaced, on 17 December 2016, by section 48 of the Statutes Amendment Act 2016 (2016 No 104).

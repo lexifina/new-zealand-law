@@ -635,7 +635,7 @@
 - Section 2(1) *deemed value amount*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *deemed value rate*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *determination*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *exclusive economic zone of New Zealand* or *exclusive economic zone*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *farmed fish*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) *financial year*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -651,8 +651,8 @@
 - Section 2(1) *fishing year* paragraph (a): amended, on 23 June 1998, by section 2(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 2(1) *fishing year* paragraph(aa): inserted, on 1 July 2000, by section 5 of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 2(1) *foreign-owned New Zealand fishing vessel*: amended, on 1 May 2016, by section 7 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 2(1) *Foveaux Strait dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 2(1) *Foveaux Strait dredge oyster fishery*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *Foveaux Strait dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *Foveaux Strait dredge oyster fishery*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *fresh water eel*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) *green-lipped mussel*: inserted, on 1 October 2004, by section 3(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *harvestable spat*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
@@ -684,7 +684,7 @@
 - Section 2(1) *protected customary right*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *protected customary rights order* and *agreement*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *publicly notify*: amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) *quota weight equivalent*: amended, on 1 April 1998, by section 3(2) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) *quota weight equivalent*: amended, on 1 April 1998, by section 3(2) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *regional council*: inserted, on 1 October 2011, by section 4(2) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 2(1) *Registrar*: repealed, on 9 September 1999, by section 2(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *relevant Ministers*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).

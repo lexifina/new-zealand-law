@@ -37,5 +37,5 @@
 ## History
 
 - Section 188(1): amended, on 23 June 1998, by section 18 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 188(5): added, on 1 April 1998, by section 7 of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 188(6): added, on 1 April 1998, by section 7 of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 188(5): added, on 1 April 1998, by section 7 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 188(6): added, on 1 April 1998, by section 7 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).

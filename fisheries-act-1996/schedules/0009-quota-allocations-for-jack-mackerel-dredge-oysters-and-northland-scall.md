@@ -283,7 +283,7 @@
 
 ### Part 5: Foveaux Strait dredge oyster quota allocations
 
-> Schedule 9 Part 5: added, on 1 April 1998, by section 14(2) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+> Schedule 9 Part 5: added, on 1 April 1998, by section 14(2) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 
 | *Legal name* | *Client number* | *Quota allocation (oyster numbers)* |
 | --- | --- | --- |
@@ -616,4 +616,4 @@
 
 ## History
 
-- Schedule 9 heading: amended, on 1 April 1998, by section 14(1) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Schedule 9 heading: amended, on 1 April 1998, by section 14(1) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).

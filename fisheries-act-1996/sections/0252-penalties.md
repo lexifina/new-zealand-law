@@ -165,7 +165,7 @@
 - Section 252(5)﻿(he): inserted, on 1 January 2005, by section 11(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 252(5)﻿(j): amended, on 1 October 2001, by section 58(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(5)﻿(la): inserted, on 1 October 2001, by section 21(3) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 252(5)﻿(m): added, on 1 April 1998, by section 9 of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 252(5)﻿(m): added, on 1 April 1998, by section 9 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 252(5)﻿(o): added, on 1 October 2001, by section 21(4) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(6): substituted, on 1 October 2001, by section 23(3) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(6)﻿(c): amended, on 1 October 2004, by section 47(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

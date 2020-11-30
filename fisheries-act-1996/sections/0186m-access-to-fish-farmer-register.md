@@ -1,6 +1,6 @@
 # Section 186M: Access to Fish Farmer Register
 
-- **(1)** The Fish Farmer Register is a public register for the purposes of the Privacy Act 1993.
+- **(1)**
 
 - **(2)** The Fish Farmer Register must be open for inspection by members of the public on payment of the prescribed fee (if any) during the hours stated by notice in the *Gazette* under section 186K(5).
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 186M: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186M(1): repealed, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

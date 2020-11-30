@@ -254,7 +254,7 @@
 - [Section 100: Matters to be shown in Permit Register and Fishing Vessel Register](sections/0100-matters-to-be-shown-in-permit-register-and-fishing-vessel-register.md)
 - [Section 101: Matters to be shown in Fishing Vessel Register](sections/0101-matters-to-be-shown-in-fishing-vessel-register.md) *(repealed)*
 - [Section 101A: Matters to be shown in High Seas Permit Register](sections/0101a-matters-to-be-shown-in-high-seas-permit-register.md)
-- [Section 102: Access to registers and application of Privacy Act 1993](sections/0102-access-to-registers-and-application-of-privacy-act-1993.md)
+- [Section 102: Access to registers](sections/0102-access-to-registers.md)
 
 *Fishing vessel registration*
 
