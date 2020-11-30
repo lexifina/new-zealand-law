@@ -188,7 +188,7 @@
 
   **passenger service** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
-  **personal information** has the same meaning as in section 2(1) of the Privacy Act 1993
+  **personal information** has the same meaning as in section 7(1) of the Privacy Act 2020
 
   **Police** means the Police of New Zealand within the meaning of the Policing Act 2008
 
@@ -448,6 +448,7 @@
 - Section 5(1) *outcome*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *passenger service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *performance agreement*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *personal information*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 5(1) *Police*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *Police*: amended, on 1 October 2008, pursuant to section 130(4) of the Policing Act 2008 (2008 No 72).
 - Section 5(1) *procurement procedure*: replaced, on 1 July 2020, by section 4(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).

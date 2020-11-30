@@ -6,7 +6,7 @@
 
 - **(3)** The enforcement authority must not use any personal information to which this section applies except for the purpose of enforcing the toll offence provisions of this Act.
 
-- **(4)** The disclosure of personal information to which this section applies on any of the grounds set out in principle 11 in the Privacy Act 1993 is not prohibited by subsection (2) or subsection (3).
+- **(4)** The disclosure of personal information to which this section applies on any of the grounds set out in information privacy principle 11 set out in section 22 of the Privacy Act 2020 is not prohibited by subsection (2) or subsection (3).
 
 - **(5)** The toll operator and enforcement authority must each outline their privacy policies in a document and make the document available for inspection by the public free of charge during usual working hours or for purchase at a reasonable price.
 
@@ -22,5 +22,6 @@
 
 ## History
 
+- Section 50(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 50(6): inserted, on 13 June 2013, by section 44 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 50(7): inserted, on 13 June 2013, by section 44 of the Land Transport Management Amendment Act 2013 (2013 No 35).

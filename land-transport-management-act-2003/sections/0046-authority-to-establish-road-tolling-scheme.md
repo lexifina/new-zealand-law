@@ -34,7 +34,7 @@
 
   - **(e)** specify any information that the toll operator or the public road controlling authority is required to provide to the Minister or any other specified person or organisation:
 
-  - **(f)** authorise the enforcement authority to have access to law enforcement information held by a holder agency under the Privacy Act 1993, and set out terms and conditions governing that access:
+  - **(f)** authorise the enforcement authority to have access to law enforcement information held by a holder agency under the Privacy Act 2020, and set out terms and conditions governing that access:
 
   - **(g)** specify, in relation to a new road, the purposes under subsection (1) for which toll revenue inflow may be used (including reimbursement of the costs related to the new road):
 
@@ -50,5 +50,6 @@
 
 ## History
 
+- Section 46(3)﻿(f): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 46(3)﻿(g): replaced, on 13 June 2013, by section 40 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 46(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
