@@ -16,7 +16,7 @@
 
   - **(f)** for the purposes of the Police or any other enforcement authority investigating an offence or deciding whether to prosecute an offence, provided that the disclosure is not, or would not be, prevented by some obligation of secrecy or limitation on disclosure (including an obligation or limitation imposed by an enactment) other than the obligation imposed by section 35; or
 
-  - **(g)** in order to prevent or lessen a serious threat (as defined in section 2(1) of the Privacy Act 1993) to—
+  - **(g)** in order to prevent or lessen a serious threat (as defined in section 7(1) of the Privacy Act 2020) to—
 
     - **(i)** public health or public safety; or
 
@@ -25,3 +25,7 @@
 - **(3)** The Commission may disclose information, or a member of the Commission may authorise the disclosure of information, if a person with the right to consent to disclosure of that information gives that consent.
 
 - **(4)** A member or an employee of the Commission, or a specialist adviser to the Commission, may disclose information to any other member or employee of, or specialist adviser to, the Commission, for the purpose of performing their functions or duties or exercising their powers in that capacity.
+
+## History
+
+- Section 36(2)﻿(g): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
