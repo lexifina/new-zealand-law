@@ -14,7 +14,7 @@
 
 - **(3)** Despite subsection (1), the Board may, in exceptional circumstances, order that any information referred to in that subsection not be made available to an offender if, in the opinion of the relevant panel convenor, it would prejudice the mental or physical health of the offender, or endanger the safety of any person.
 
-- **(4)** Subsections (2) and (3) apply despite anything in the Official Information Act 1982 or the Privacy Act 1993.
+- **(4)** Subsections (2) and (3) apply despite anything in the Official Information Act 1982 or the Privacy Act 2020.
 
 - **(5)** Information withheld under subsection (3) may be provided to the offender's counsel.
 
@@ -34,6 +34,7 @@
 
 - Section 13(2)﻿(a): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
 - Section 13(2)﻿(b): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+- Section 13(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 13(5A): inserted, on 1 October 2007, by section 8 of the Parole Amendment Act 2007 (2007 No 28).
 - Section 13(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(8): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

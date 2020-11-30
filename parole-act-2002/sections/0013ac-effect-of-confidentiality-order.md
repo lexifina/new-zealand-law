@@ -6,9 +6,10 @@
 
 - **(3)** In any court proceeding that relates to the confidentiality order or to the related current matter, a person whose identity may not be disclosed under a confidentiality order has a privilege in information that discloses, or may lead to the disclosure of, the person's identity.
 
-- **(4)** This section has effect despite anything in section 13 or 65, the Official Information Act 1982, or the Privacy Act 1993.
+- **(4)** This section has effect despite anything in section 13 or 65, the Official Information Act 1982, or the Privacy Act 2020.
 
 ## History
 
 - Section 13AC: inserted, on 1 October 2007, by section 9 of the Parole Amendment Act 2007 (2007 No 28).
 - Section 13AC(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13AC(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
