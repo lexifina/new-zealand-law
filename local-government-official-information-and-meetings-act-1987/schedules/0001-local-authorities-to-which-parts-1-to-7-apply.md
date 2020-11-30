@@ -78,7 +78,7 @@ The Wairarapa Cadet Training Farm Trust Board
 
 > Schedule 1 Part 2: amended, on 1 November 1995, by section 33 of the Chatham Islands Council Act 1995 (1995 No 41).
 
-> Schedule 1 Part 2: amended, on 7 October 1994, by section 96(1) of the Energy Companies Act (1992 No 56).
+> Schedule 1 Part 2: amended, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56).
 
 > Schedule 1 Part 2: amended, on 26 October 1993, by section 79(2) of the Energy Companies Act 1992 (1992 No 56).
 

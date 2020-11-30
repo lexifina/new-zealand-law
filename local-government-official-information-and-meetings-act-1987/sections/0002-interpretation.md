@@ -54,7 +54,7 @@
 
     - **(iii)** information contained in any correspondence or communication that has taken place between the office of the Ombudsmen and any local authority and that relates to an investigation conducted by an Ombudsman under this Act or under the Ombudsmen Act 1975, other than information that came into existence before the commencement of that investigation; and
 
-  - **(c)** does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any local authority and that relates to any investigation conducted by the Privacy Commissioner under the Privacy Act 1993, other than information that came into existence before the commencement of that investigation
+  - **(c)** does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any local authority and that relates to any investigation conducted by the Privacy Commissioner under the Privacy Act 2020, other than information that came into existence before the commencement of that investigation
 
   **Ombudsmen** means the Ombudsmen holding office under the Ombudsmen Act 1975
 
@@ -114,6 +114,7 @@
 - Section 2(1) *Internet site*: inserted, on 21 March 2019, by section 29(1) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) *official information* paragraph (b): amended, on 1 July 1993, by section 2(1) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *official information* paragraph (c): added, on 1 July 1993, by section 2(2) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
+- Section 2(1) *official information* paragraph (c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 2(1) *publicly notified*: replaced, on 21 March 2019, by section 29(2) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *working day* paragraph (b): replaced, on 21 March 2019, by section 29(3) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).

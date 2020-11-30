@@ -8,7 +8,7 @@
 
   - **(b)** does not need to refer to this Act.
 
-- **(1A)** Notwithstanding subsection (1), a request made, on or after the date of commencement of this subsection, by or on behalf of a natural person for access to any personal information which is about that person shall be deemed to be a request made pursuant to subclause (1)﻿(b) of principle 6 of the Privacy Act 1993, and shall be dealt with accordingly, and nothing in this Part or in Part 5 shall apply in relation to any such request.
+- **(1A)** Notwithstanding subsection (1), a request made, on or after the date of commencement of this subsection, by or on behalf of a natural person for access to any personal information which is about that person shall be deemed to be a request made pursuant to information privacy principle 6(1)﻿(b) set out in section 22 of the Privacy Act 2020, and shall be dealt with accordingly, and nothing in this Part or in Part 5 shall apply in relation to any such request.
 
 - **(2)** The official information requested shall be specified with due particularity in the request.
 
@@ -22,5 +22,6 @@
 
 - Section 10(1AA): inserted, on 26 March 2015, by section 6(1) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 - Section 10(1A): inserted, on 1 July 1993, by section 3 of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
+- Section 10(1A): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 10(4): inserted, on 26 March 2015, by section 6(2) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 - Section 10(5): inserted, on 26 March 2015, by section 6(2) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
