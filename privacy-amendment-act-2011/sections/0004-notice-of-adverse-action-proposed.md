@@ -14,12 +14,8 @@
 
   - **(e)** any amount payable under section 138A(1) of the Sentencing Act 2002
 
-  .
-
 - **(2)** Section 103(5) is amended by repealing the definition of **reparation**.
 
 - **(3)** Section 103(5) is amended by inserting the following definition in its appropriate alphabetical order:
 
   **amount of reparation** has the same meaning as in section 79 of the Summary Proceedings Act 1957
-
-  .

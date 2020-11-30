@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy Act 2020 (2020 No 31): section 216(1)
+
 Privacy Amendment Act 2011 Commencement Order 2013
 
 Privacy Amendment Act 2011 Commencement Order 2011
