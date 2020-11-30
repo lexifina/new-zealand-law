@@ -40,6 +40,10 @@
 
   - **(b)** the copying, returning, or disposing of copies of any documents provided.
 
-- **(4)** Nothing in this section limits access to information under the Privacy Act 1993.
+- **(4)** Nothing in this section limits access to information under the Privacy Act 2020.
 
 - **(5)** This section applies despite anything to the contrary in any contract, deed, or document.
+
+## History
+
+- Section 85(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
