@@ -124,7 +124,7 @@
 *Relationship with other Acts*
 
 - [Section 58: Official Information Act 1982](sections/0058-official-information-act-1982.md)
-- [Section 59: Privacy Act 1993](sections/0059-privacy-act-1993.md)
+- [Section 59: Privacy Act 2020](sections/0059-privacy-act-2020.md)
 
 *Offences and penalties*
 

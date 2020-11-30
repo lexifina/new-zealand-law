@@ -82,13 +82,13 @@ In this Act, unless the context otherwise requires,—
 
 **participating agency** means a body, office, or officer declared by the Governor-General, by regulations made under section 67, to be a participating agency for the purposes of this Act
 
-**personal information** has the meaning given to it by section 2 of the Privacy Act 1993
+**personal information** has the meaning given to it by section 7(1) of the Privacy Act 2020
 
 **photograph** includes any electronic record of the photograph
 
 **pre-commencement electronic identity credential** has the meaning given to it by section 73
 
-**Privacy Commissioner** means the Privacy Commissioner appointed under section 12 of the Privacy Act 1993
+**Privacy Commissioner** means the Privacy Commissioner appointed under section 13 of the Privacy Act 2020
 
 **record of usage history** means the record that the chief executive is required to keep under section 44 about the usage history of each electronic identity credential and each electronic identity photograph
 
@@ -142,6 +142,8 @@ In this Act, unless the context otherwise requires,—
 
 - Section 7 *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 7 *electronic identity photograph*: inserted, on 16 December 2017, by section 28(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 *personal information*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 7 *Privacy Commissioner*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 7 *record of usage history*: amended, on 16 December 2017, by section 28(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 7 *State services*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 7 *usage history* paragraph (a): amended, on 16 December 2017, by section 28(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).

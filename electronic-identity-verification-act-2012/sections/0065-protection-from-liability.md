@@ -6,7 +6,7 @@
 
   - **(b)** purporting to perform functions or duties or exercise powers under this Act.
 
-- **(2)** The persons referred to in subsection (1) are subject to Part 8 of the Privacy Act 1993 in respect of the act or omission, but—
+- **(2)** The persons referred to in subsection (1) are subject to Part 5 of the Privacy Act 2020 in respect of the act or omission, but—
 
   - **(a)** have no other civil liability for the act or omission; and
 
@@ -28,4 +28,5 @@
 
 ## History
 
+- Section 65(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 65(3): replaced, on 16 December 2017, by section 40 of the Electronic Interactions Reform Act 2017 (2017 No 50).
