@@ -179,12 +179,12 @@
 
 ### Part 6: Information matching
 
-> Part 6: added, on 1 July 2006, by section 6 of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+> Part 6: repealed, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
 
-- [Section 66: Interpretation](sections/0066-interpretation.md)
-- [Section 67: Purpose of section 68](sections/0067-purpose-of-section-68.md)
-- [Section 68: Disclosure of tenancy information for benefit purposes](sections/0068-disclosure-of-tenancy-information-for-benefit-purposes.md)
-- [Section 69: Information and details to be disclosed](sections/0069-information-and-details-to-be-disclosed.md)
+- [Section 66: Interpretation](sections/0066-interpretation.md) *(repealed)*
+- [Section 67: Purpose of section 68](sections/0067-purpose-of-section-68.md) *(repealed)*
+- [Section 68: Disclosure of tenancy information for benefit purposes](sections/0068-disclosure-of-tenancy-information-for-benefit-purposes.md) *(repealed)*
+- [Section 69: Information and details to be disclosed](sections/0069-information-and-details-to-be-disclosed.md) *(repealed)*
 
 ### Part 7: Kāinga Ora housing
 

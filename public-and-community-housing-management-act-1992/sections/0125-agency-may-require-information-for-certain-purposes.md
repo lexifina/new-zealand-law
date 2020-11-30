@@ -28,7 +28,7 @@
 
   - **(b)** in the manner specified in the notice, without charge to the agency.
 
-- **(5)** This subsection authorises (for the purposes of section 7(1) of the Privacy Act 1993) any person who is required to provide information under subsection (1) or (3) to make personal information available in response to the requirement.
+- **(5)** This subsection authorises (for the purposes of section 24 of the Privacy Act 2020) any person who is required to provide information under subsection (1) or (3) to make personal information available in response to the requirement.
 
 - **(6)** Subsection (1) does not—
 
@@ -61,3 +61,4 @@
 ## History
 
 - Section 125: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 125(5): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

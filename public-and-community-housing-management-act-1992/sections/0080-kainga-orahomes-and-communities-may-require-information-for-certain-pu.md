@@ -20,7 +20,7 @@
 
   - **(b)** in the manner specified in the notice, without charge to Kāinga Ora–Homes and Communities.
 
-- **(5)** This subsection authorises (for the purposes of section 7(1) of the Privacy Act 1993) any person who is required to provide information under subsection (1) or advice under subsection (3) to make personal information available in response to the requirement.
+- **(5)** This subsection authorises (for the purposes of section 24 of the Privacy Act 2020) any person who is required to provide information under subsection (1) or advice under subsection (3) to make personal information available in response to the requirement.
 
 - **(6)** Subsection (1) does not—
 
@@ -60,4 +60,5 @@
 - Section 80(2): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 80(3): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 80(4)﻿(b): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(5): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 80(8)﻿(a): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).

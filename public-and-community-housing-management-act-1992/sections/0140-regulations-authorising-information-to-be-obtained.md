@@ -8,8 +8,9 @@
 
   - **(c)** information in any specified manner.
 
-- **(2)** Subsection (1) applies despite the fact that the making of that requirement under that section would otherwise be in breach of any code of practice issued by the Privacy Commissioner under Part 6 of the Privacy Act 1993.
+- **(2)** Subsection (1) applies despite the fact that the making of that requirement under that section would otherwise be in breach of any code of practice issued by the Privacy Commissioner under section 32 of the Privacy Act 2020.
 
 ## History
 
 - Section 140: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 140(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

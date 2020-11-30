@@ -12,7 +12,7 @@
 
     - **(ii)** a printout of any information stored digitally.
 
-- **(2)** The person does not have to comply with the request but (for the purposes of section 7(1) of the Privacy Act 1993) this subsection authorises the person to make personal information available in response to the request.
+- **(2)** The person does not have to comply with the request but (for the purposes of section 24 of the Privacy Act 2020) this subsection authorises the person to make personal information available in response to the request.
 
 ## History
 
@@ -21,3 +21,4 @@
 - Section 79(1): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 79(1)﻿(b): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 79(1)﻿(c): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 79(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

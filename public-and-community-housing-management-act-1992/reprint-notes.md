@@ -19,9 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
+
+Privacy Act 2020 (2020 No 31): sections 190, 217
 
 Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64):
 Part 1
@@ -55,8 +57,6 @@ Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 295
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
-
-Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
 
