@@ -11,5 +11,3 @@
   - **(b)** the severity of the consequences if the threat is realised; and
 
   - **(c)** the time at which the threat may be realised
-
-  .

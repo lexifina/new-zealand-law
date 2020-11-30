@@ -8,4 +8,3 @@
 
 | *Name of agreement* |  | *Public service(s) to be facilitated by agreement* |  | *Internet address where copy of agreement can be accessed* |  | *Lead agency for agreement* |  | *Description of personal information or type of personal information to be shared under agreement* |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |

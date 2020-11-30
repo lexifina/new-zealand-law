@@ -34,7 +34,7 @@ The following Part is inserted after Part 9:
 
     - **(ii)** in circumstances where an exemption from or a modification to any 1 or more of the information privacy principles or any code of practice is not required to make the sharing of the information lawful.
 
-- **(2)** Without limiting subsection (1)(a),—
+- **(2)** Without limiting subsection (1)﻿(a),—
 
   - **(a)** this Part does not limit section 7, 54 or 57; and
 
@@ -274,7 +274,7 @@ An Order in Council must—
 
   - **(iii)** state the adverse actions that the party can reasonably be expected to take as a result of sharing personal information under the agreement; and
 
-  - **(iv)** specify the procedure that the party must follow before taking adverse action against an individual as a result of sharing personal information under the agreement if the requirement in section 96Q(1) does not apply because of section 96R(a)(ii):
+  - **(iv)** specify the procedure that the party must follow before taking adverse action against an individual as a result of sharing personal information under the agreement if the requirement in section 96Q(1) does not apply because of section 96R(a)﻿(ii):
 
 - **(f)** state how a copy of the agreement can be accessed.
 
@@ -320,9 +320,9 @@ An Order in Council is a regulation for the purposes of—
 
   - **(a)** be satisfied of the matters set out in subsection (2); and
 
-  - **(b)** have regard to any submissions made under section 96O(1)(a) in relation to the information sharing agreement that is proposed for approval by the Order in Council.
+  - **(b)** have regard to any submissions made under section 96O(1)﻿(a) in relation to the information sharing agreement that is proposed for approval by the Order in Council.
 
-- **(2)** The matters referred to in subsection (1)(a) are as follows:
+- **(2)** The matters referred to in subsection (1)﻿(a) are as follows:
 
   - **(a)** that the information sharing agreement will facilitate the provision of any public service or public services:
 
@@ -352,9 +352,9 @@ An Order in Council is a regulation for the purposes of—
 
   - **(a)** must consider the privacy implications of the proposed agreement; and
 
-  - **(b)** may make any submissions under subsection (1)(a)(i) that he or she thinks fit.
+  - **(b)** may make any submissions under subsection (1)﻿(a)﻿(i) that he or she thinks fit.
 
-- **(3)** The agencies must give the relevant Minister a copy of the submissions made under subsection (1)(a) (if any).
+- **(3)** The agencies must give the relevant Minister a copy of the submissions made under subsection (1)﻿(a) (if any).
 
 ### Commissioner's report on approved information sharing agreement
 
@@ -364,9 +364,9 @@ An Order in Council is a regulation for the purposes of—
 
 - **(2)** Without limiting subsection (1), the Commissioner may include in a report under that subsection—
 
-  - **(a)** any comment that he or she wishes to make about the consultation that the agencies carried out under section 96O(1)(a); and
+  - **(a)** any comment that he or she wishes to make about the consultation that the agencies carried out under section 96O(1)﻿(a); and
 
-  - **(b)** any submissions that he or she made to the agencies under section 96O(1)(a)(i).
+  - **(b)** any submissions that he or she made to the agencies under section 96O(1)﻿(a)﻿(i).
 
 - **(3)** The Commissioner—
 
@@ -396,13 +396,13 @@ The requirement to give notice under section 96Q applies unless—
 
 - **(a)** an approved information sharing agreement provides that a party to the agreement may—
 
-  - **(i)** give a shorter period of notice than the 10-working-day period referred to in section 96Q(2)(b); or
+  - **(i)** give a shorter period of notice than the 10-working-day period referred to in section 96Q(2)﻿(b); or
 
   - **(ii)** dispense with the giving of the notice; or
 
 - **(b)** if an approved information sharing agreement does not provide in the manner specified in paragraph (a), the Commissioner, on the application of a party to an approved information sharing agreement, allows the party in the circumstances of a particular case to—
 
-  - **(i)** give a shorter period of notice than the 10-working-day period referred to in section 96Q(2)(b); or
+  - **(i)** give a shorter period of notice than the 10-working-day period referred to in section 96Q(2)﻿(b); or
 
   - **(ii)** dispense with the giving of the notice.
 
@@ -422,13 +422,13 @@ The requirement to give notice under section 96Q applies unless—
 
   - **(c)** carry out any other responsibilities imposed by this Part.
 
-- **(2)** A lead agency does not need to comply with subsection (1)(a)(ii) if the relevant Minister designates an Internet site maintained by or on behalf of another public sector agency as the Internet site where a copy of the agreement is to be made accessible free of charge.
+- **(2)** A lead agency does not need to comply with subsection (1)﻿(a)﻿(ii) if the relevant Minister designates an Internet site maintained by or on behalf of another public sector agency as the Internet site where a copy of the agreement is to be made accessible free of charge.
 
 - **(3)** To avoid doubt, nothing in this section applies to a party to an information sharing agreement that is not the lead agency except as provided in subsection (2).
 
 ## 96T: Report of lead agency
 
-- **(1)** A report prepared by a lead agency under section 96S(1)(b) must include the matters prescribed in regulations made under this Act that the Commissioner specifies to the lead agency after having regard to—
+- **(1)** A report prepared by a lead agency under section 96S(1)﻿(b) must include the matters prescribed in regulations made under this Act that the Commissioner specifies to the lead agency after having regard to—
 
   - **(a)** the costs of reporting:
 
@@ -440,17 +440,17 @@ The requirement to give notice under section 96Q applies unless—
 
   - **(a)** in the lead agency's annual report under the Public Finance Act 1989, if it is required annually; or
 
-  - **(b)** in the lead agency's annual report under the Public Finance Act 1989 that immediately follows the end of each interval specified under section 96U(1)(b).
+  - **(b)** in the lead agency's annual report under the Public Finance Act 1989 that immediately follows the end of each interval specified under section 96U(1)﻿(b).
 
 ## 96U: Commissioner may specify frequency of reporting by lead agency
 
-- **(1)** The Commissioner may require a lead agency to prepare a report under section 96S(1)(b) either—
+- **(1)** The Commissioner may require a lead agency to prepare a report under section 96S(1)﻿(b) either—
 
   - **(a)** annually; or
 
   - **(b)** at less frequent intervals that the Commissioner may specify.
 
-- **(2)** In determining the appropriate frequency in subsection (1) of a report under section 96S(1)(b), the Commissioner must have regard to—
+- **(2)** In determining the appropriate frequency in subsection (1) of a report under section 96S(1)﻿(b), the Commissioner must have regard to—
 
   - **(a)** the costs of reporting:
 
@@ -482,7 +482,7 @@ The requirement to give notice under section 96Q applies unless—
 
 - **(4)** Sections 96J to 96P apply, subject to any necessary modifications, to the approval of the agreement as so amended.
 
-- **(5)** Nothing in subsection (2)(a), (3), or (4) applies if the amendment to an approved information sharing agreement relates only to—
+- **(5)** Nothing in subsection (2)﻿(a), (3), or (4) applies if the amendment to an approved information sharing agreement relates only to—
 
   - **(a)** the fees and charges payable under the agreement; or
 
