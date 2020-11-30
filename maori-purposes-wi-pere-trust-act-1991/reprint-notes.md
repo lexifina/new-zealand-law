@@ -19,5 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Māori Purposes Act 2017 (2017 No 18):
 Part 1

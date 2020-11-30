@@ -411,9 +411,11 @@ Headings are for ease of reference only and must be ignored in interpreting this
 
 - **(9.7)** Subject to clause 9.8, every beneficiary is entitled at all reasonable times to inspect this constitution, the register, and any annual report, or to request to be supplied with copies of or extracts from such documents at the beneficiary's own expense, provided that the register or any original documents may not leave the office of the trust.
 
-- **(9.8)** The board must not release information if doing so would infringe the provisions of the Privacy Act 1993, provided that in the case of access to the register, the board is entitled to release the names, addresses, and other details of the beneficial interests of the beneficiaries to other beneficiaries and to any tribunal or court as required.
+- **(9.8)** The board must not release information if doing so would infringe the provisions of the Privacy Act 2020, provided that in the case of access to the register, the board is entitled to release the names, addresses, and other details of the beneficial interests of the beneficiaries to other beneficiaries and to any tribunal or court as required.
 
 > Schedule 1 clause 9: inserted, on 12 May 2017, by section 10 of the Māori Purposes Act 2017 (2017 No 18).
+
+> Schedule 1 clause 9.8: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 
 ## 10: Dispute resolution procedures
 
