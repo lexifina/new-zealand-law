@@ -10,4 +10,8 @@
 
   - **(b)** for any shorter period.
 
-- **(4)** At the end of the inquiry, investigation, or proceeding, the Official Information Act 1982 and the Privacy Act 1993 apply to any information or document or evidence that was the subject of the order under subsection (1).
+- **(4)** At the end of the inquiry, investigation, or proceeding, the Official Information Act 1982 and the Privacy Act 2020 apply to any information or document or evidence that was the subject of the order under subsection (1).
+
+## History
+
+- Section 44(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

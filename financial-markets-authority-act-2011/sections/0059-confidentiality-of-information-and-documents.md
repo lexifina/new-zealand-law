@@ -26,4 +26,8 @@
 
   - **(g)** the publication or disclosure of the information or document is with the consent of the person to whom the information or document relates or of the person to whom the information or document is confidential.
 
-- **(4)** The FMA must not publish or disclose, or direct an authorised person to publish or disclose, any information or document under subsection (3)﻿(f) unless the FMA is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the Privacy Act 1993).
+- **(4)** The FMA must not publish or disclose, or direct an authorised person to publish or disclose, any information or document under subsection (3)﻿(f) unless the FMA is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the Privacy Act 2020).
+
+## History
+
+- Section 59(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

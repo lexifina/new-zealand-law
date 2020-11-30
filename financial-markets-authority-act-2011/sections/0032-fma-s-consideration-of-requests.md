@@ -4,7 +4,7 @@
 
   - **(a)** compliance will not substantially affect the performance of its other functions; and
 
-  - **(b)** appropriate protections are or will be in place for the purpose of maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the Privacy Act 1993); and
+  - **(b)** appropriate protections are or will be in place for the purpose of maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the Privacy Act 2020); and
 
   - **(c)** it is appropriate to do so after taking into account any matters the FMA thinks relevant.
 
@@ -21,3 +21,7 @@
   - **(e)** whether the overseas regulator would be likely to comply with a similar request made by the FMA and whether any arrangement with the overseas regulator to that effect exists:
 
   - **(f)** whether, in the FMA's opinion, it would be more appropriate for the request to be dealt with under the Mutual Assistance in Criminal Matters Act 1992.
+
+## History
+
+- Section 32(1)﻿(b): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

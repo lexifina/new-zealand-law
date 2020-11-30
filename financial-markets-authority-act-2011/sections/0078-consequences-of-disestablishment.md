@@ -20,7 +20,7 @@
 
   - **(d)** the completion of a matter or thing that would, but for this section, have been completed by the Government Actuary may be completed by the chief executive of the department.
 
-- **(3)** The transfer of information from the Government Actuary to the FMA under subsection (1)﻿(a), or from the Government Actuary to the department under subsection (2)﻿(a), does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(3)** The transfer of information from the Government Actuary to the FMA under subsection (1)﻿(a), or from the Government Actuary to the department under subsection (2)﻿(a), does not constitute an action that is an interference with the privacy of an individual under section 69 of the Privacy Act 2020.
 
 - **(4)** The disestablishment of the office of the Government Actuary does not, by itself, affect any of the following matters:
 
@@ -31,3 +31,7 @@
   - **(c)** any other matter or thing arising out of the Government Actuary’s performance or exercise, or purported performance or exercise, of his or her functions, powers, or duties under any enactment.
 
 - **(5)** This section is subject to section 80.
+
+## History
+
+- Section 78(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

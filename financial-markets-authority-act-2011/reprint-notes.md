@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
 Part 1 subpart 6
 

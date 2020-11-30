@@ -20,7 +20,7 @@
 
   - **(i)** the completion of a matter or thing that would, but for this section, have been completed by the Commission may be completed by the FMA.
 
-- **(2)** The transfer of information from the Commission to the FMA under subsection (1)﻿(c) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(2)** The transfer of information from the Commission to the FMA under subsection (1)﻿(c) does not constitute an action that is an interference with the privacy of an individual under section 69 of the Privacy Act 2020.
 
 - **(3)** The disestablishment of the Commission does not, by itself, affect any of the following matters:
 
@@ -31,3 +31,7 @@
   - **(c)** any other matter or thing arising out of the Commission’s performance or exercise, or purported performance or exercise, of its functions, powers, or duties under any enactment.
 
 - **(4)** Despite subsection (1)﻿(a), it is a function of the FMA to perform or exercise any functions, powers, or duties of the Commission that are necessary or desirable for it to perform or exercise, on a temporary basis, for the purpose of effectively managing the transition of functions from the Commission to the FMA.
+
+## History
+
+- Section 72(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

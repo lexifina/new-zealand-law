@@ -6,10 +6,11 @@
 
   - **(b)** as directed by the FMA in accordance with section 59(3); or
 
-  - **(c)** in accordance with the Official Information Act 1982 or the Privacy Act 1993.
+  - **(c)** in accordance with the Official Information Act 1982 or the Privacy Act 2020.
 
 - **(2)** A person authorised under section 52 who wilfully contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $200,000.
 
 ## History
 
+- Section 54(1)﻿(c): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 54(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

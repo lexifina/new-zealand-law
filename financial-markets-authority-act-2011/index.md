@@ -163,7 +163,7 @@
 - [Section 63: Service of notices](sections/0063-service-of-notices.md)
 - [Section 64: Powers not limited](sections/0064-powers-not-limited.md)
 - [Section 65: Limitation on disclosure of information obtained in FMA's operations](sections/0065-limitation-on-disclosure-of-information-obtained-in-fma-s-operations.md)
-- [Section 66: Part does not limit Privacy Act 1993](sections/0066-part-does-not-limit-privacy-act-1993.md)
+- [Section 66: Part does not limit Privacy Act 2020](sections/0066-part-does-not-limit-privacy-act-2020.md)
 
 ### Part 4: Miscellaneous provisions
 
