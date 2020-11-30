@@ -8,7 +8,7 @@
 
   - **(c)** the integrity and reputation of New Zealand exports of animal material and products, and the integrity of official assurances given under this Act.
 
-- **(2)** Despite privacy principles 2 and 11 of the Privacy Act 1993, an approved agency or an officer or employee of an approved agency may disclose to any other approved agency, or officer or employee of that agency, any information supplied or obtained under or for the purposes of any of the enactments specified in subsection (5)﻿(a), if the disclosure of that information is necessary or desirable for any of the purposes specified in subsection (1).
+- **(2)** Despite information privacy principles 2 and 11 set out in section 22 of the Privacy Act 2020, an approved agency or an officer or employee of an approved agency may disclose to any other approved agency, or officer or employee of that agency, any information supplied or obtained under or for the purposes of any of the enactments specified in subsection (5)﻿(a), if the disclosure of that information is necessary or desirable for any of the purposes specified in subsection (1).
 
 - **(3)** Nothing in subsection (2) authorises the disclosure of any information to the persons or bodies listed in paragraphs (b) to (f) of subsection (5) unless the disclosure is necessary to enable them to properly discharge their obligations under this Act.
 
@@ -79,6 +79,7 @@
 ## History
 
 - Section 161(1): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 161(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 161(5)﻿(a)﻿(ii): repealed, on 1 June 2005, by section 24(a) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)﻿(a)﻿(iva): inserted, on 1 June 2005, by section 24(b) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)﻿(a)﻿(ivb): inserted, on 1 June 2005, by section 24(b) of the Animal Products Amendment Act 2005 (2005 No 26).
