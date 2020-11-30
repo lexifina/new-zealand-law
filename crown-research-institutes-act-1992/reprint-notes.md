@@ -19,8 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): section 3
-
 Public Service Act 2020 (2020 No 40): section 135
 
 Land Transfer Act 2017 (2017 No 30): section 250
@@ -48,3 +46,5 @@ Crown Research Institutes Act Commencement Order 1998
 Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87): section 86(1)
 
 Survey Amendment Act 1996 (1996 No 55): section 5
+
+Crown Research Institutes Act 1992 (1992 No 47): section 17A(2)
