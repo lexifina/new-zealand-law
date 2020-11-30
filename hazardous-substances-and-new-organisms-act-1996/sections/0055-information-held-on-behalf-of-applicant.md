@@ -28,6 +28,10 @@
 
   - **(c)** the Director-General is, at the time the Authority wants to disclose or use the information, required under Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997 to protect information provided in support of the innovative TNP application.
 
+- **(4A)**
+
+- **(4B)**
+
 - **(5)** Despite subsections (3) and (4),—
 
   - **(a)** the Authority must make available a summary of the effects of a hazardous substance or new organism for the purposes of section 53(3)﻿(c) if the Authority is required to publicly notify the application that relates to that substance or organism under section 53:

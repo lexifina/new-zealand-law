@@ -22,10 +22,11 @@
 
 - **(3)** In this section, **enforcement agency** means the New Zealand Customs Service and any entity referred to in section 97.
 
-- **(4)** Nothing in this section limits the Privacy Act 1993.
+- **(4)** Nothing in this section limits the Privacy Act 2020.
 
 - **(5)** This section applies despite anything to the contrary in any contract, deed, or document.
 
 ## History
 
 - Section 97C: inserted, on 1 December 2017, by section 39 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 97C(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

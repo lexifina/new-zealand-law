@@ -11,7 +11,7 @@
 - [Clause 5: Existing group standards](0005-existing-group-standards.md)
 - [Clause 6: Existing regulations and codes of practice](0006-existing-regulations-and-codes-of-practice.md)
 - [Clause 7: Pre-commencement action relating to EPA notices](0007-pre-commencement-action-relating-to-epa-notices.md)
-- [Clause 8: Transitional matters may be provided for in regulations](0008-transitional-matters-may-be-provided-for-in-regulations.md)
+- [Clause 8: Transitional matters may be provided for in regulations](0008-transitional-matters-may-be-provided-for-in-regulations.md) *(repealed)*
 - [Clause 9: Expiry of clause 8](0009-expiry-of-clause-8.md)
 
 ## History

@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
@@ -114,7 +116,7 @@ District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Hazardous Substances and New Organisms Act Commencement Order 1996
 
-Hazardous Substances and New Organisms Act 1996 (1996 No 30): sections 142A(6), 152(1)
+Hazardous Substances and New Organisms Act 1996 (1996 No 30): sections 142A(6), 152(1), Schedule 7 clause 9
 
 Customs and Excise Act 1996 (1996 No 27): section 294(2)
 
