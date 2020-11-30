@@ -14,4 +14,8 @@
 
     - **(ii)** is essential having regard to the principles of natural justice.
 
-- **(4)** Nothing in the Official Information Act 1982 or the Privacy Act 1993 requires the Director-General to disclose information that might identify the person who made the report.
+- **(4)** Nothing in the Official Information Act 1982 or the Privacy Act 2020 requires the Director-General to disclose information that might identify the person who made the report.
+
+## History
+
+- Section 103(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
