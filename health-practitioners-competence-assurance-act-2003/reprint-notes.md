@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Abortion Legislation Act 2020 (2020 No 6):
 Part 2 subpart 2
 

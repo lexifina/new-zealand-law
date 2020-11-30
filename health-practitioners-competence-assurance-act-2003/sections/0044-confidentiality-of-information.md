@@ -12,7 +12,7 @@
 
     - **(ii)** the person requests access to the information.
 
-- **(2)** Subsection (1)﻿(c)﻿(ii) does not affect the Privacy Act 1993.
+- **(2)** Subsection (1)﻿(c)﻿(ii) does not affect the Privacy Act 2020.
 
 - **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who discloses any information in contravention of subsection (1).
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 44(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 44(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
