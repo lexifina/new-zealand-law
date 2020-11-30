@@ -8,9 +8,9 @@
 
   - **(c)** the chief executive proposes to combine the diverging particulars with the identifying particulars shown in the fines enforcement records about the defendant.
 
-- **(2)** Before the chief executive combines the diverging particulars with the identifying particulars shown in the fines enforcement records about the defendant, the chief executive must first comply with section 103 of the Privacy Act 1993 as if the diverging particulars were a discrepancy and the proposed combination were an adverse action taken against the query subject.
+- **(2)** Before the chief executive combines the diverging particulars with the identifying particulars shown in the fines enforcement records about the defendant, the chief executive must first comply with section 181 of the Privacy Act 2020 as if the diverging particulars were a discrepancy and the proposed combination were an adverse action taken against the query subject.
 
-- **(3)** If, following the chief executive's compliance with section 103 of the Privacy Act 1993, any information in the fine status response sent to a recognised user about a query subject is shown to be incorrect, the chief executive must notify the recognised user of the corrected information.
+- **(3)** If, following the chief executive's compliance with section 181 of the Privacy Act 2020, any information in the fine status response sent to a recognised user about a query subject is shown to be incorrect, the chief executive must notify the recognised user of the corrected information.
 
 - **(4)** If the recognised user is a credit reporter who has disclosed the information contained in the fine status response to a subscriber, the credit reporter must promptly advise the subscriber of the corrected information.
 
@@ -19,3 +19,5 @@
 ## History
 
 - Section 92G: inserted, on 13 February 2012, by section 31 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92G(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 92G(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

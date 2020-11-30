@@ -4,17 +4,21 @@
 
   **access code** means any form of data that enables a recognised user to submit a fine status query
 
-  **agency** has the same meaning as in section 2(1) of the Privacy Act 1993
+  **agency**—
+
+  - **(a)** means any person or body of persons whether incorporated or not, and whether in the public sector or the private sector; and
+
+  - **(b)** for the avoidance of doubt, includes a department
 
   **credit reporter** has the same meaning as in the credit reporting code of practice, but regardless of whether payment for information about creditworthiness is involved and whether that information is in respect of individuals or bodies corporate
 
-  **credit reporting code of practice** means a code of practice relating to credit reporting for the time being issued under the Privacy Act 1993
+  **credit reporting code of practice** means a code of practice relating to credit reporting for the time being issued under the Privacy Act 2020
 
   **fine status query** means a query as to whether a query subject has a default balance and, if so, the amount of that balance
 
   **fine status response** means a response to a fine status query
 
-  **fines enforcement records** means the records of the Ministry of Justice described in Schedule 5 of the Privacy Act 1993 in the item relating to the enforcement of fines and other orders
+  **fines enforcement records** means the records of the Ministry of Justice described in Schedule 4 of the Privacy Act 2020 in the item relating to the enforcement of fines and other orders
 
   **identifying particulars** means,—
 
@@ -67,3 +71,6 @@
 ## History
 
 - Section 92A: inserted, on 13 February 2012, by section 31 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92A(1) *agency*: replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 92A(1) *credit reporting code of practice*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 92A(1) *fines enforcement records*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
