@@ -18,7 +18,7 @@
 
   - **(h)** a matter or thing that could, but for this clause, have been completed by the Corporation may be completed by Kāinga Ora–Homes and Communities.
 
-- **(2)** The transfer of information from the Corporation to Kāinga Ora–Homes and Communities under subclause (1) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(2)** The transfer of information from the Corporation to Kāinga Ora–Homes and Communities under subclause (1) does not constitute an action that is an interference with the privacy of an individual under section 69 of the Privacy Act 2020.
 
 - **(2A)** For the purposes of the Inland Revenue Acts (as defined in section 3(1) of the Tax Administration Act 1994), the Corporation and Kāinga Ora–Homes and Communities are treated as the same person.
 
@@ -36,4 +36,5 @@
 
 ## History
 
+- Schedule 1 clause 3(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Schedule 1 clause 3(2A): inserted (with effect on 1 October 2019), on 6 August 2020, by section 299(3) of the Urban Development Act 2020 (2020 No 42).
