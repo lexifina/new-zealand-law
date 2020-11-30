@@ -86,9 +86,9 @@
 - [Section 41: Regulation-making powers](sections/0041-regulation-making-powers.md)
 - [Section 42: Disclosure of information to overseas authority](sections/0042-disclosure-of-information-to-overseas-authority.md)
 - [Section 43: Register of brokers](sections/0043-register-of-brokers.md)
-- [Section 44: Consequential amendment](sections/0044-consequential-amendment.md)
+- [Section 44: Consequential amendment](sections/0044-consequential-amendment.md) *(repealed)*
 
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
-- [Schedule 2: Consequential amendment](schedules/0002-consequential-amendment.md)
+- [Schedule 2: Consequential amendment](schedules/0002-consequential-amendment.md) *(repealed)*
