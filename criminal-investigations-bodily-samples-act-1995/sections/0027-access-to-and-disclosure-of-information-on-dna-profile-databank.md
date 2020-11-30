@@ -4,7 +4,7 @@
 
   - **(a)** for the purpose of forensic comparison in the course of a criminal investigation by the Police:
 
-  - **(b)** for the purpose of making the information available, in accordance with the Privacy Act 1993, to the person to whom the information relates:
+  - **(b)** for the purpose of making the information available, in accordance with the Privacy Act 2020, to the person to whom the information relates:
 
   - **(c)** for the purpose of administering the DNA profile databank:
 
@@ -16,7 +16,7 @@
 
 - **(2)** Nothing in this section applies in relation to information that does not identify any person.
 
-- **(3)** Nothing in this section limits the jurisdiction of the Privacy Commissioner under the Privacy Act 1993 to investigate any complaint made under Part 8 of that Act.
+- **(3)** Nothing in this section limits the jurisdiction of the Privacy Commissioner under the Privacy Act 2020 to investigate any complaint made under Part 5 of that Act.
 
 - **(4)** Nothing in this section prohibits access to, or the disclosure of, any information for the purposes of—
 
@@ -28,5 +28,7 @@
 
 ## History
 
+- Section 27(1)﻿(b): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 27(1)﻿(d): inserted, on 4 February 2016, by section 4 of the Criminal Investigations (Bodily Samples) Amendment Act 2015 (2015 No 98).
+- Section 27(3): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 27(4)﻿(ab): inserted, on 15 April 2004, by section 20 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
