@@ -36,7 +36,7 @@ In this Act, unless the context otherwise requires,—
 
 **law enforcement agency** means—
 
-- **(a)** an agency that holds, or has access to, information described in Schedule 5 of the Privacy Act 1993; and
+- **(a)** an agency that holds, or has access to, information described in Schedule 4 of the Privacy Act 2020; and
 
 - **(b)** the Ministry of Business, Innovation, and Employment, the Inland Revenue Department, and the New Zealand Customs Service
 
@@ -67,3 +67,4 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *government department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 4 *law enforcement agency* paragraph (a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

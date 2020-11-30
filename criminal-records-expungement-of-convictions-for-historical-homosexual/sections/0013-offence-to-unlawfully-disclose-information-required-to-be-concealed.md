@@ -14,7 +14,7 @@
 
 - **(3)** Subsection (2) does not apply to or prevent disclosure of the criminal record, or information about the criminal record, and that is all or any of the following:
 
-  - **(a)** any disclosure or communication of (or of information about) criminal records of an expunged conviction, when the convicted person expressly requests the convicted person’s criminal history, including any expunged conviction of the convicted person, be disclosed directly to the convicted person under the Privacy Act 1993 or any other enactment referred to in section 10(3):
+  - **(a)** any disclosure or communication of (or of information about) criminal records of an expunged conviction, when the convicted person expressly requests the convicted person’s criminal history, including any expunged conviction of the convicted person, be disclosed directly to the convicted person under the Privacy Act 2020 or any other enactment referred to in section 10(3):
 
   - **(b)** any research, or publication, that relates to historical offences, expunged convictions, or both, and that is anonymised (because it does not identify, and is not likely to lead to the identification of, any person who has an expunged conviction):
 
@@ -23,3 +23,7 @@
   - **(d)** any disclosure or communication necessary or desirable for the administration of this Act (including for recording in criminal records that a conviction has become an expunged conviction).
 
 - **(4)** A person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $20,000.
+
+## History
+
+- Section 13(3)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
