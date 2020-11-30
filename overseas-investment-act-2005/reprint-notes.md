@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Overseas Investment (Urgent Measures) Amendment Act 2020
 
 Overseas Investment Amendment Act 2018

@@ -6,7 +6,7 @@
 
 - **(3)** Conditions imposed under subsection (1) may include, without limitation, conditions relating to—
 
-  - **(a)** maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the Privacy Act 1993):
+  - **(a)** maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the Privacy Act 2020):
 
   - **(b)** the storing of, the use of, or access to anything provided:
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 41E: inserted, on 22 October 2018, by section 35 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 41E(3)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
