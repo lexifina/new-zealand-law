@@ -22,4 +22,8 @@
 
 - **(4)** On and from the commencement of the Imports and Exports (Restrictions) Amendment Act 2011 or the Ozone Layer Protection Amendment Act 2011 (as applicable), property owned by a former agency solely or principally for the purposes of the function and identified as such by the former agency is vested in the EPA.
 
-- **(5)** The transfer of information from a former agency to the EPA under subsection (2)﻿(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(5)** The transfer of information from a former agency to the EPA under subsection (2)﻿(a) does not constitute an action that is an interference with the privacy of an individual under section 69 of the Privacy Act 2020.
+
+## History
+
+- Section 50(5): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
