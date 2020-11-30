@@ -36,7 +36,7 @@
 
 - **(7)** In subsection (1), **information** does not include—
 
-  - **(a)** personal information as defined in section 2(1) of the Privacy Act 1993; or
+  - **(a)** personal information as defined in section 7(1) of the Privacy Act 2020; or
 
   - **(b)** information held by the Government Statistician that was collected under the Statistics Act 1975; or
 
@@ -46,3 +46,4 @@
 
 - Section 23(6)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 23(6)﻿(b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 23(7)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
