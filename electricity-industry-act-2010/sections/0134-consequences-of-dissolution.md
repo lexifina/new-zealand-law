@@ -22,7 +22,7 @@
 
 - **(2)** Despite anything in subsection (1), the Authority may appoint a new chief executive or general manager to commence on or after the commencement date.
 
-- **(3)** The transfer of information from the Electricity Commission to the Authority under subsection (1)﻿(c) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(3)** The transfer of information from the Electricity Commission to the Authority under subsection (1)﻿(c) does not constitute an action that is an interference with the privacy of an individual under section 69 of the Privacy Act 2020.
 
 - **(4)** The dissolution of the Electricity Commission does not, by itself, affect any of the following matters:
 
@@ -39,3 +39,7 @@
   - **(b)** in order to make a reserve supply determination, as referred to in section 136; or
 
   - **(c)** for the purpose of effectively managing the transition of functions from the Electricity Commission to the Authority.
+
+## History
+
+- Section 134(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
