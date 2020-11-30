@@ -24,14 +24,16 @@
 
   - **(f)** the New Zealand Customs Service:
 
-  - **(g)** any public sector agency (as that term is defined in section 2 of the Privacy Act 1993) that the Minister, after consultation with the Privacy Commissioner, identifies as a specified agency by notice in the *Gazette*.
+  - **(g)** any public sector agency (as that term is defined in section 7(1) of the Privacy Act 2020) that the Minister, after consultation with the Privacy Commissioner, identifies as a specified agency by notice in the *Gazette*.
 
 - **(3)** Nothing in this section limits or affects—
 
-  - **(a)** the ability of an agency to access law enforcement information in accordance with section 111 of the Privacy Act 1993; or
+  - **(a)** the ability of an agency to access law enforcement information in accordance with section 172 of the Privacy Act 2020; or
 
   - **(b)** the ability of an agency to disclose personal information about a child sex offender in accordance with section 182A of the Corrections Act 2004.
 
 ## History
 
 - Section 43(2)﻿(d): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 43(2)﻿(g): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 43(3)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
