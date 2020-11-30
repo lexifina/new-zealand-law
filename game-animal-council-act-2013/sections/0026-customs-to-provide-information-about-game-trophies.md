@@ -26,8 +26,12 @@
 
 - **(6)** No request may be made to, or information provided by, Customs under this section unless there is a current memorandum of understanding between the Council and Customs that—
 
-  - **(a)** relates to the provision, storage, and destruction of information in a manner that is consistent with the Privacy Act 1993; and
+  - **(a)** relates to the provision, storage, and destruction of information in a manner that is consistent with the Privacy Act 2020; and
 
   - **(b)** contains requirements for reviewing the effectiveness of the information sharing.
 
 - **(7)** The Council must provide details in its annual reports on the operation of information sharing under this section.
+
+## History
+
+- Section 26(6)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
