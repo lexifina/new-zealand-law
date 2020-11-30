@@ -23,6 +23,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Privacy Act 2020 (2020 No 31): section 217
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 Statutes Amendment Act 2019 (2019 No 56):
