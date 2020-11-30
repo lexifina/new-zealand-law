@@ -20,4 +20,8 @@
 
 - **(5)** A Crown monitor may provide to the Minister any information that the Crown monitor obtains in the course of acting as such.
 
-- **(6)** Subsection (5) is subject to the Privacy Act 1993.
+- **(6)** Subsection (5) is subject to the Privacy Act 2020.
+
+## History
+
+- Section 30(6): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

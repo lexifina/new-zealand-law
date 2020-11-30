@@ -10,6 +10,10 @@
 
 - **(5)** If any person requests a copy of the minutes of any meeting or part of a meeting from which the public was excluded, the board must deal with the request as follows:
 
-  - **(a)** if it is made by or on behalf of a natural person, and is for access to any personal information that is about that person, as if it were a request made under subclause (1)﻿(b) of principle 6 of the Privacy Act 1993:
+  - **(a)** if it is made by or on behalf of a natural person, and is for access to any personal information that is about that person, as if it were a request made under information privacy principle 6(1)﻿(b) set out in section 22 of the Privacy Act 2020:
 
   - **(b)** in any other case, as if it were a request for access to official information made under the Official Information Act 1982.
+
+## History
+
+- Schedule 3 clause 21(5)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

@@ -20,8 +20,12 @@
 
   - **(b)** in the case of an order made under subsection (3)﻿(b) or (c), the time (if any) at which, or the circumstances (if any) in which, the order ceases to have effect.
 
-- **(6)** If an inquiry board makes an order, under subsection (3)﻿(b) or (c), in respect of information, that information must not while that order has effect be made available under any of the Local Government Official Information and Meetings Act 1987, the Official Information Act 1982, or the Privacy Act 1993.
+- **(6)** If an inquiry board makes an order, under subsection (3)﻿(b) or (c), in respect of information, that information must not while that order has effect be made available under any of the Local Government Official Information and Meetings Act 1987, the Official Information Act 1982, or the Privacy Act 2020.
 
 - **(7)** An inquiry board may at any time deliberate in private as to its decision on any matter or question arising in the course of the inquiry.
 
 - **(8)** Nothing in this section prevents an inquiry board from at any time seeking information or questioning people outside a hearing as to where information relevant to the inquiry might be obtained.
+
+## History
+
+- Section 79(6): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

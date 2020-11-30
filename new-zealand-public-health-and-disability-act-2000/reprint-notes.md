@@ -23,6 +23,8 @@ New Zealand Public Health and Disability Amendment Act 2020
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Organ Donors and Related Matters Act 2019 (2019 No 65):
 Part 2
 

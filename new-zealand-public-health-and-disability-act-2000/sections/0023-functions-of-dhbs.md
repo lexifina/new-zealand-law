@@ -34,7 +34,7 @@
 
 - **(2)** The Minister must, as soon as practicable after giving a notice to a DHB under subsection (1)﻿(n), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
 
-- **(3)** Subsection (1)﻿(c), (f), and (k) is subject to the Privacy Act 1993.
+- **(3)** Subsection (1)﻿(c), (f), and (k) is subject to the Privacy Act 2020.
 
 - **(4)** Subsection (1)﻿(c) and (f) does not require a DHB to provide any information that could properly be withheld under the Official Information Act 1982, if a request for that information were made under that Act.
 
@@ -51,4 +51,5 @@
 - Section 23(1)﻿(ba): inserted, on 9 November 2010, by section 9(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 23(1)﻿(j): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(1)﻿(l): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 23(8): added, on 9 November 2010, by section 9(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
