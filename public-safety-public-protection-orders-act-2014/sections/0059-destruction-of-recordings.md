@@ -12,9 +12,9 @@
 
     - **(iii)** required for evidence in a prosecution or possible prosecution for an offence; or
 
-    - **(iv)** required to be disclosed under the Privacy Act 1993.
+    - **(iv)** required to be disclosed under the Privacy Act 2020.
 
-- **(2)** Despite subsection (1), if the Privacy Commissioner has notified the chief executive in writing that a complaint has been made under the Privacy Act 1993 in relation to the recording, the recording must not be destroyed or erased in accordance with that subsection until the Privacy Commissioner has notified the chief executive in writing that the complaint has—
+- **(2)** Despite subsection (1), if the Privacy Commissioner has notified the chief executive in writing that a complaint has been made under the Privacy Act 2020 in relation to the recording, the recording must not be destroyed or erased in accordance with that subsection until the Privacy Commissioner has notified the chief executive in writing that the complaint has—
 
   - **(a)** not been proceeded with; or
 
@@ -42,5 +42,7 @@
 
 ## History
 
+- Section 59(1)﻿(b)﻿(iv): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 59(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 59(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 59(8): inserted, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

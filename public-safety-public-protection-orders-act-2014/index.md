@@ -103,7 +103,7 @@
 - [Section 55: Warnings](sections/0055-warnings.md)
 - [Section 56: Authorised disclosure of information](sections/0056-authorised-disclosure-of-information.md)
 - [Section 57: Restrictions on disclosure of information](sections/0057-restrictions-on-disclosure-of-information.md)
-- [Section 58: Application of Privacy Act 1993](sections/0058-application-of-privacy-act-1993.md)
+- [Section 58: Application of Privacy Act 2020](sections/0058-application-of-privacy-act-2020.md)
 - [Section 59: Destruction of recordings](sections/0059-destruction-of-recordings.md)
 - [Section 60: Notice to be given of intention to produce evidence of recording](sections/0060-notice-to-be-given-of-intention-to-produce-evidence-of-recording.md)
 - [Section 61: Privileged evidence](sections/0061-privileged-evidence.md)
