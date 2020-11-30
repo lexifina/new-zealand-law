@@ -32,6 +32,12 @@
 
   - **(c)** the method by which information may be supplied.
 
+- **(3A)** On or after 1 December 2020, no information may be exchanged under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(4)** In this section and section 296, unless the context otherwise requires,—
 
   **amount of reparation** has the same meaning as in section 79 of the Summary Proceedings Act 1957
@@ -68,6 +74,7 @@
 
 ## History
 
+- Section 295(3A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
 - Section 295(4) *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Immigration Amendment Act 2011 (2011 No 39).
 - Section 295(4) *fine*: replaced, on 13 February 2012, by section 4(1) of the Immigration Amendment Act 2011 (2011 No 39).
 - Section 295(4) *fine* paragraph (d): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

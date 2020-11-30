@@ -23,6 +23,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Privacy Act 2020 (2020 No 31): sections 190, 217
+
 Immigration (COVID-19 Response) Amendment Act 2020
 
 Statutes Amendment Act 2019 (2019 No 56):

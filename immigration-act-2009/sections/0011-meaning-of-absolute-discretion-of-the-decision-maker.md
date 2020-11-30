@@ -16,7 +16,7 @@
 
     - **(i)** the decision maker is not obliged to give reasons for any decision relating to the purported application, other than the reason that this section applies; and
 
-    - **(ia)** privacy principle 6 (which relates to access to personal information and is set out in section 6 of the Privacy Act 1993) does not apply to any reasons for any decision relating to the purported application; and
+    - **(ia)** privacy principle 6 (which relates to access to personal information and is set out in section 22 of the Privacy Act 2020) does not apply to any reasons for any decision relating to the purported application; and
 
     - **(ii)** section 27 of this Act and section 23 of the Official Information Act 1982 do not apply in respect of the purported application.
 
@@ -25,4 +25,5 @@
 ## History
 
 - Section 11(1)﻿(c)﻿(ia): inserted, on 7 May 2015, by section 9(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 11(1)﻿(c)﻿(ia): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 11(2): inserted, on 7 May 2015, by section 9(2) of the Immigration Amendment Act 2015 (2015 No 48).

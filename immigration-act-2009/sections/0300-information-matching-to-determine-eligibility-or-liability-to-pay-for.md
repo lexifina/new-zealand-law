@@ -78,6 +78,12 @@
 
   - **(c)** the method by which the information may be supplied.
 
+- **(8A)** On or after 1 December 2020, no information may be disclosed under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(9)** In this section,—
 
   **authorised officer** means an officer, employee, or agent of the responsible department who is authorised by the chief executive of the responsible department to receive information from the chief executive of the Department in accordance with this section
@@ -87,3 +93,7 @@
   **publicly funded health and disability support services** means health services and disability support services funded under the New Zealand Public Health and Disability Act 2000
 
   **responsible department** means the department of State for the time being responsible for the administration of the New Zealand Public Health and Disability Act 2000.
+
+## History
+
+- Section 300(8A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

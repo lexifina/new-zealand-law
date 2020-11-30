@@ -36,6 +36,12 @@
 
   - **(c)** the method by which information may be supplied.
 
+- **(5A)** On or after 1 December 2020, no information may be disclosed under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(6)** In this section,—
 
   **authorised officer** means an officer, employee, or agent of the Department who is authorised by the chief executive of the Department to receive information from the chief executive of the responsible department in accordance with this section
@@ -61,4 +67,5 @@
 ## History
 
 - Section 299(1): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 299(5A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
 - Section 299(6) *benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

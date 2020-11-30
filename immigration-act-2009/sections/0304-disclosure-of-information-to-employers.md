@@ -20,4 +20,8 @@
 
     - **(ii)** any conditions imposed on that entitlement.
 
-- **(5)** Where the chief executive discloses information under this section to an employer, the employer must be informed of the requirement to comply with the Privacy Act 1993 in relation to that information.
+- **(5)** Where the chief executive discloses information under this section to an employer, the employer must be informed of the requirement to comply with the Privacy Act 2020 in relation to that information.
+
+## History
+
+- Section 304(5): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

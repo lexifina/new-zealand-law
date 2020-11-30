@@ -19,7 +19,7 @@
 
   - **(a)** he or she is not obliged to give reasons for any decision, other than the reason that this subsection applies; and
 
-  - **(ab)** privacy principle 6 (which relates to access to personal information and is set out in section 6 of the Privacy Act 1993) does not apply to any reasons for any decision relating to the purported application; and
+  - **(ab)** information privacy principle 6 (which relates to access to personal information and is set out in section 22 of the Privacy Act 2020) does not apply to any reasons for any decision relating to the purported application; and
 
   - **(b)** section 23 of the Official Information Act 1982 does not apply in respect of the decision.
 
@@ -32,3 +32,4 @@
 ## History
 
 - Section 177(4)﻿(ab): inserted, on 7 May 2015, by section 50 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 177(4)﻿(ab): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

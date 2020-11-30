@@ -20,7 +20,7 @@
 
 - **(3)** In determining whether information may be released under subsection (2)﻿(e), the person considering whether to disclose the information may have regard to the protections that the person, agency, or body to whom the information is disclosed may apply to the information, including—
 
-  - **(a)** any applicable requirements of the Privacy Act 1993; and
+  - **(a)** any applicable requirements of the Privacy Act 2020; and
 
   - **(b)** any orders of the Tribunal or other court; and
 
@@ -47,3 +47,7 @@
   - **(a)** has expressly waived his or her right to confidentiality under this section; or
 
   - **(b)** by his or her words or actions, impliedly waived his or her right to confidentiality under this section.
+
+## History
+
+- Section 151(3)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
