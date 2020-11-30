@@ -16,7 +16,7 @@
 
 - **(3)** The Commission may make available any information in its possession if it believes on reasonable grounds that doing so is necessary to prevent or lessen a serious threat to public health or public safety or to the life or health of any individual.
 
-- **(4)** This section does not limit the Privacy Act 1993 or any other right the Commission may have to collect or disclose information.
+- **(4)** This section does not limit the Privacy Act 2020 or any other right the Commission may have to collect or disclose information.
 
 - **(5)** In this section,—
 
@@ -26,8 +26,10 @@
 
   - **(b)** any claims made under this Act in relation to the property (including information about the assessed cost of replacing or reinstating damaged property, reinstatement methods, and settlement amounts)
 
-  **serious threat** has the same meaning as in section 2(1) of the Privacy Act 1993.
+  **serious threat** has the same meaning as in section 7(1) of the Privacy Act 2020.
 
 ## History
 
 - Section 31A: inserted, on 19 February 2019, by section 5 of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 31A(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 31A(5) *serious threat*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
