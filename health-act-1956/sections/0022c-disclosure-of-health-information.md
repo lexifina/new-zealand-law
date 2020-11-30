@@ -10,9 +10,9 @@
 
   - **(b)** if that disclosure is permitted—
 
-    - **(i)** by or under a code of practice issued under section 46 of the Privacy Act 1993; or
+    - **(i)** by or under a code of practice issued under section 32 of the Privacy Act 2020; or
 
-    - **(ii)** if no such code of practice applies in relation to the information, by any of the information privacy principles set out in section 6 of that Act.
+    - **(ii)** if no such code of practice applies in relation to the information, by any of the information privacy principles set out in section 22 of that Act.
 
 - **(2)** The persons and purposes referred to in subsection (1)﻿(a) are as follows:
 
@@ -40,7 +40,7 @@
 
   - **(j)** any employee of a district health board, for the purposes of exercising or performing any of that board's powers, duties, or functions under the New Zealand Public Health and Disability Act 2000.
 
-- **(3)** For the purposes of principle 11(d) of the Privacy Act 1993, the disclosure of health information about an individual may be authorised—
+- **(3)** For the purposes of information privacy principle 11(1)﻿(c) set out in section 22 of the Privacy Act 2020, the disclosure of health information about an individual may be authorised—
 
   - **(a)** by that individual personally, if he or she has attained the age of 16 years; or
 
@@ -52,6 +52,8 @@
 
 - Section 22C: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22C(1): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22C(1)﻿(b)﻿(i): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 22C(1)﻿(b)﻿(ii): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 22C(2)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 22C(2)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 22C(2)﻿(b): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
@@ -62,4 +64,5 @@
 - Section 22C(2)﻿(h): replaced, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22C(2)﻿(j): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22C(3): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 22C(4): inserted, on 4 January 2017, by section 6 of the Health (Protection) Amendment Act 2016 (2016 No 35).

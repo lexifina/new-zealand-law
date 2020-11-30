@@ -2,7 +2,7 @@
 
 In this section and sections 22C to 22H, unless the context otherwise requires,—
 
-**agency** has the same meaning as in section 2 of the Privacy Act 1993
+**agency** has the same meaning as in section 7(1) of the Privacy Act 2020
 
 **document** has the same meaning as in section 2 of the Official Information Act 1982
 
@@ -40,6 +40,7 @@ In this section and sections 22C to 22H, unless the context otherwise requires,�
 
 - Section 22B: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22B: amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B *agency*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 22B *Crown health enterprise*: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 22B *disability services*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 22B *funder*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

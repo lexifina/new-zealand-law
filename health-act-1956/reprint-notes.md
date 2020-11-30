@@ -23,6 +23,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Infectious and Notifiable Diseases Order (No 2) 2020
 
 Infectious and Notifiable Diseases Order 2020

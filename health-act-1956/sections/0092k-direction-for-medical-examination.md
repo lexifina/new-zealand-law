@@ -60,7 +60,7 @@
 
 - **(8)** The medical officer of health must send to the Director-General a copy of every direction given under this section.
 
-- **(9)** Despite anything in the Privacy Act 1993, if a person requires another person to provide information under this section,—
+- **(9)** Despite anything in the Privacy Act 2020, if a person requires another person to provide information under this section,—
 
   - **(a)** the person required to provide the information must comply with the requirement and be advised that the information must be provided for the effective management of infectious diseases; and
 
@@ -69,3 +69,4 @@
 ## History
 
 - Section 92K: replaced, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92K(9): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
