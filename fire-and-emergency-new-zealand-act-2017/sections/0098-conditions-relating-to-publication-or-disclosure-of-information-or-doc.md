@@ -6,7 +6,7 @@
 
 - **(3)** Conditions imposed under subsection (1) may include, without limitation, conditions relating to—
 
-  - **(a)** maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the Privacy Act 1993):
+  - **(a)** maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the Privacy Act 2020):
 
   - **(b)** the storing of, the use of, or access to anything provided:
 
@@ -17,3 +17,7 @@
   - **(a)** in the case of an individual, to a term of imprisonment not exceeding 2 months or to a fine not exceeding $25,000, or both:
 
   - **(b)** in any other case, to a fine not exceeding $50,000.
+
+## History
+
+- Section 98(3)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
