@@ -516,8 +516,6 @@ In this Act, unless the context otherwise requires,—
 
 **income-tested benefit** is defined in section 349 for the purposes of sections 349, 350, 351, and 352
 
-**information-matching programme** is defined in clause 6(4)﻿(a) of Schedule 6 for the purposes of clauses 6 and 7 of Schedule 6
-
 **institution for the treatment of alcoholism or drug addiction** is defined in section 208(3) for the purposes of section 208(1)
 
 **institutional care** is defined in section 40(3) for the purposes of subpart 4 of Part 2 (supported living payment)
@@ -1103,6 +1101,8 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *Income Test 3* paragraph (b): amended, on 1 April 2020, by clause 3(6) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 
 > Schedule 2 *Income Test 4*: amended, on 1 April 2020, by clause 3(7) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+
+> Schedule 2 *information-matching programme*: repealed, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 
 > Schedule 2 *MSD* paragraph (b)﻿(ii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 

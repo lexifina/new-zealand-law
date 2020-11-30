@@ -26,6 +26,8 @@ Education and Training Act 2020 (2020 No 38): section 668
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36):
 Part 3
 
+Privacy Act 2020 (2020 No 31): sections 190, 217
+
 Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020
 
 Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020

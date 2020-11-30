@@ -25,3 +25,13 @@
   - **(a)** an MSD employee; and
 
   - **(b)** authorised by the chief executive to receive it.
+
+- **(7)** On or after 1 December 2020, no information may be given under this clause except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
+## History
+
+- Schedule 6 clause 15(7): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

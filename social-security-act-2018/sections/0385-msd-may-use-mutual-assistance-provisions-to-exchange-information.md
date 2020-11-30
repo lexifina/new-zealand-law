@@ -10,4 +10,8 @@
 
   - **(b)** detecting tax fraud or tax evasion under the laws of the requesting party:
 
-- **(4)** Sections 100 to 102 and 104 to 106 of the Privacy Act 1993 apply in respect of the provision as if the provision were an authorised information matching programme and MSD were the only specified agency involved in that programme.
+- **(4)** Sections 179, 180, and 182 to 185 of the Privacy Act 2020 apply in respect of the provision as if the provision were an authorised information matching programme (as that term is defined in section 177 of the Privacy Act 2020) and MSD were the only specified agency involved in that programme.
+
+## History
+
+- Section 385(4): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

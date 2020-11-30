@@ -14,6 +14,12 @@
 
   - **(b)** in a form determined by the chief executive of the Ministry of Justice and MSD.
 
+- **(5A)** On or after 1 December 2020, no information may be supplied under this clause except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(6)** In this clause, unless the context otherwise requires,—
 
   **beneficiary** means a person who is all or any of the following:
@@ -45,3 +51,7 @@
   - **(c)** a fine to which section 43 or 45 of the Misuse of Drugs Amendment Act 1978 applies:
 
   - **(d)** any amount payable under section 138A(1) of the Sentencing Act 2002.
+
+## History
+
+- Schedule 6 clause 13(5A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

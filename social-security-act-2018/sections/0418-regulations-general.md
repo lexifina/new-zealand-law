@@ -44,7 +44,7 @@
 
   - **(o)** clause 11 of Schedule 3, definition of appropriate number of weeks, paragraph (b) (calculation of income: interpretation):
 
-  - **(p)** clause 10(3) of Schedule 6 (code of conduct: relationship with Privacy Act 1993 code of practice):
+  - **(p)** clause 10(3) of Schedule 6 (code of conduct: relationship with Privacy Act 2020 code of practice):
 
   - **(q)** clause 20(2) of Schedule 6 (disclosure of information about people to whom service provider’s contract applies).
 
@@ -55,3 +55,4 @@
 ## History
 
 - Section 418(1)﻿(i): repealed, on 1 April 2020, by section 7 of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 418(1)﻿(p): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

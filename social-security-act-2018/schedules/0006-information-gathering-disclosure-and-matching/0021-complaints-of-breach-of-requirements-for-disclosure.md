@@ -8,8 +8,12 @@
 
   - **(b)** regulations of the kind referred to in clause 20.
 
-- **(3)** Part 8 of the Privacy Act 1993—
+- **(3)** Parts 5 and 6 of the Privacy Act 2020—
 
-  - **(a)** applies to a complaint under subclause (1) as if the information-sharing agreement concerned were a code of practice issued under Part 6 of that Act; and
+  - **(a)** apply to a complaint under subclause (1) as if the information sharing agreement concerned were a code of practice issued under Part 3 of that Act; and
 
-  - **(b)** applies to a complaint under subclause (2) as if clause 18 and the regulations concerned together constituted a code of practice issued under Part 6 of that Act.
+  - **(b)** apply to a complaint under subclause (2) as if clause 18 and the regulations concerned together constituted a code of practice issued under Part 3 of that Act.
+
+## History
+
+- Schedule 6 clause 21(3): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
