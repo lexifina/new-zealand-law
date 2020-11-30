@@ -58,8 +58,13 @@
 
   - **(c)** whether the author consents to the removal of the specific content.
 
-- **(5)** An online content host must not disclose any personal information about the complainant or author under privacy principle 11(e)﻿(iv) in section 6 of the Privacy Act 1993, except by order of a District Court Judge or a High Court Judge made on an application under this subsection.
+- **(5)** An online content host must not disclose any personal information about the complainant or author under information privacy principle 11(1)﻿(e)﻿(iv) set out in section 22 of the Privacy Act 2020, except by order of a District Court Judge or a High Court Judge made on an application under this subsection.
 
-- **(6)** Nothing in subsection (5) affects the application of any other provision in the Privacy Act 1993.
+- **(6)** Nothing in subsection (5) affects the application of any other provision in the Privacy Act 2020.
 
 - **(7)** This section is subject to section 25(5).
+
+## History
+
+- Section 24(5): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 24(6): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
