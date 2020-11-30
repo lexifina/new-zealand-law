@@ -18,7 +18,7 @@
 
   - **(b)** a breach of Part 1A or Part 2 of the Human Rights Act 1993; or
 
-  - **(c)** an interference with the privacy of an individual (within the meaning of section 66 of the Privacy Act 1993)
+  - **(c)** an interference with the privacy of an individual (within the meaning of section 69 of the Privacy Act 2020)
 
   **Crown** includes a contractor or security contractor as defined in—
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 6(1)﻿(a)﻿(ii): amended (with effect on 4 June 2005), on 1 July 2013, by section 7 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 6(2) *a breach of, or interference with, a specified right* paragraph (c): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

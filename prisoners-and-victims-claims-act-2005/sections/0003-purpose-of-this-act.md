@@ -12,7 +12,7 @@
 
   - **(a)** the Legal Services Act 2011, which facilitates the granting of legal aid in respect of victims’ claims proceedings under subpart 2 of Part 2 of this Act; and
 
-  - **(b)** the Privacy Act 1993, which enables the Ministry of Justice to have access to Police records on offender identity and victim identity for the purpose of providing assistance to victims in accordance with this Act; and
+  - **(b)** the Privacy Act 2020, which enables the Ministry of Justice to have access to Police records on offender identity and victim identity for the purpose of providing assistance to victims in accordance with this Act; and
 
   - **(c)** the Victims' Rights Act 2002, which requires the Secretary for Justice to request, for the purposes of a notice under section 20 of this Act, the current address (including the full name) of a victim who has asked for notice of certain matters under that Act.
 
@@ -27,4 +27,5 @@
 ## History
 
 - Section 3(2A): inserted, on 1 July 2013, by section 5(1) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 3(2A)﻿(b): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 3(4): replaced, on 1 July 2013, by section 5(2) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
