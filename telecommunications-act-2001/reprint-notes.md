@@ -23,6 +23,8 @@ Urban Development Act 2020 (2020 No 42): section 300
 
 Telecommunications (Spark’s Resale Services) Order 2020
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Telecommunications (New Regulatory Framework) Amendment Act 2018
 
 Telecommunications (Property Access and Other Matters) Amendment Act 2017
