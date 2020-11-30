@@ -72,7 +72,7 @@ Definition of **law enforcement or regulatory agency** in section 4: add:
 
 Part 1 of Schedule 1: insert before the item relating to the Financial Advisers Act 2008 Auditor Regulation Act 2011.
 
-### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
+### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
 Section 2: insert in their appropriate alphabetical order:
 

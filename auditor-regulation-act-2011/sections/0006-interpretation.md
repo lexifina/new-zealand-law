@@ -60,7 +60,7 @@
 
   **group financial statements** has the same meaning as in section 7 of the Financial Reporting Act 2013
 
-  **Institute** means the New Zealand Institute of Chartered Accountants constituted under the New Zealand Institute of Chartered Accountants Act 1996
+  **Institute** means the New Zealand Institute of Chartered Accountants constituted under the New Zealand Institute of Chartered Accountants Act 1996
 
   **licence**—
 
