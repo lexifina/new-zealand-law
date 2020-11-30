@@ -26,7 +26,7 @@
 
 - **(5)** The FMA may impose any conditions in relation to communicating information to an agency to which this section applies, including (without limitation) conditions relating to—
 
-  - **(a)** maintaining the confidentiality of the information (in particular, information that is personal information within the meaning of the Privacy Act 1993):
+  - **(a)** maintaining the confidentiality of the information (in particular, information that is personal information within the meaning of the Privacy Act 2020):
 
   - **(b)** the storing of, use of, or access to the information:
 
@@ -41,4 +41,5 @@
 - Section 151(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 151(2): amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 151(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 151(5)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 151(5)﻿(d): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
