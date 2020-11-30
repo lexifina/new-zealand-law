@@ -22,4 +22,8 @@
 
   - **(b)** the publication of the information in that manner could not reasonably have been foreseen by the Authority or any employee of the Authority.
 
-- **(6)** Nothing in the Official Information Act 1982 or the Privacy Act 1993 requires the Authority to disclose information to which this section applies.
+- **(6)** Nothing in the Official Information Act 1982 or the Privacy Act 2020 requires the Authority to disclose information to which this section applies.
+
+## History
+
+- Section 38(6): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
