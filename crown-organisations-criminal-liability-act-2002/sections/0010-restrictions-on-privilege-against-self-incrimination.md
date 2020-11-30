@@ -10,7 +10,7 @@
 
     - **(ii)** section 19 of the Ombudsmen Act 1975; or
 
-    - **(iii)** section 91 of the Privacy Act 1993; or
+    - **(iii)** section 86 or 87 of the Privacy Act 2020; or
 
     - **(iv)** section 26 of the Public Finance Act 1977; or
 
@@ -33,6 +33,7 @@
 ## History
 
 - Section 10(1)﻿(b)﻿(i): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 10(1)﻿(b)﻿(iii): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 10(1)﻿(b)﻿(v): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 10(1)﻿(b)﻿(vi): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 10(1)﻿(b)﻿(vii): added, on 1 October 2009, by section 163(6) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
