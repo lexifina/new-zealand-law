@@ -14,8 +14,9 @@
 
   - **(f)** a health assessor who, in accordance with a direction under section 39(1), is to provide a second opinion on the subject.
 
-- **(2)** If, because of an order under section 45(3), a subject may not be shown a part of a report, the subject may not have access to that part of the report under the Official Information Act 1982 or the Privacy Act 1993.
+- **(2)** If, because of an order under section 45(3), a subject may not be shown a part of a report, the subject may not have access to that part of the report under the Official Information Act 1982 or the Privacy Act 2020.
 
 ## History
 
 - Section 46(1)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 46(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
