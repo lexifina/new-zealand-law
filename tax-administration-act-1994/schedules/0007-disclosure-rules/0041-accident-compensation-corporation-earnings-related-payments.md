@@ -36,6 +36,12 @@
 
 - **(8)** The provisions of this clause shall apply notwithstanding any other provision of this Act.
 
+- **(8A)** On or after 1 December 2020, no information may be disclosed under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(9)** In this clause, unless the context otherwise requires,—
 
   **authorised officer** means any officer, employee, or agent of the Corporation who is authorised by the Managing Director or chief executive of the Corporation to receive information supplied by the Commissioner under this clause
@@ -65,3 +71,4 @@
 ## History
 
 - Schedule 7 clause 41: inserted, on 18 March 2019, by section 111(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 41(8A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

@@ -12,12 +12,12 @@
 
 ### Approved information-sharing agreements
 
-- **(2)** The Commissioner may provide information under an information-sharing agreement approved by an Order in Council made under section 96J of the Privacy Act 1993.
+- **(2)** The Commissioner may provide information under an information-sharing agreement approved by an Order in Council made under section 145 of the Privacy Act 2020.
   The information-sharing agreement—
 
   - **(a)** may relate to information that is sensitive revenue information, being personal information and other non-personal information:
 
-  - **(b)** may extend a restricted information-sharing provision in an Inland Revenue Act, as contemplated by the Privacy Act 1993, without further authority than this section:
+  - **(b)** may extend a restricted information-sharing provision in an Inland Revenue Act, as contemplated by the Privacy Act 2020, without further authority than this section:
 
   - **(c)** includes an existing approved information-sharing agreement made under the authority of this Act that continues to be in force.
 
@@ -57,12 +57,11 @@
 
 ### Meaning of agency
 
-- **(6)** For the purposes of this section and section 18F, **agency**—
-
-  - **(a)** has the meaning given in section 2 of the Privacy Act 1993 as it applies for the purposes of Part 9A of that Act:
-
-  - **(b)** includes a private sector agency and a public sector agency as those terms are defined in section 96C of that Act.
+- **(6)** For the purposes of this section and section 18F, **agency** has the meaning given in section 138 of the Privacy Act 2020.
 
 ## History
 
 - Section 18E: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 18E(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 18E(2)﻿(b): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+- Section 18E(6): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

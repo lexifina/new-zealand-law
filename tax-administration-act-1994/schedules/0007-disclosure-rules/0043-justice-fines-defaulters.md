@@ -26,6 +26,12 @@
 
 - **(6)** For each item of information to be supplied under subclause (5), the Commissioner must include the date when the information was most recently updated.
 
+- **(6A)** On or after 1 December 2020, no information may be supplied under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(7)** The provisions of this clause apply despite any other provision of this Act.
 
 - **(8)** In this clause, unless the context otherwise requires,—
@@ -57,3 +63,4 @@
 ## History
 
 - Schedule 7 clause 43: inserted, on 18 March 2019, by section 111(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 43(6A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

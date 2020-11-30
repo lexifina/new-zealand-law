@@ -435,7 +435,7 @@
 - [Section 45B: AIM method information: approved AIM providers](sections/0045b-aim-method-information-approved-aim-providers.md)
 - [Section 45: New Zealand superannuitant to estimate other income](sections/0045-new-zealand-superannuitant-to-estimate-other-income.md) *(repealed)*
 - [Section 46: Employers to make returns as to employees](sections/0046-employers-to-make-returns-as-to-employees.md) *(repealed)*
-- [Section 46A: Accident Rehabilitation and Compensation Insurance Corporation to provide information as to recipients of weekly compensation](sections/0046a-accident-rehabilitation-and-compensation-insurance-corporation-to-prov.md)
+- [Section 46A: Accident Rehabilitation and Compensation Insurance Corporation to provide information as to recipients of weekly compensation](sections/0046a-accident-rehabilitation-and-compensation-insurance-corporation-to-prov.md) *(repealed)*
 
 *Fringe benefits*
 

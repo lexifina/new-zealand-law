@@ -1487,7 +1487,7 @@
 - Section 3(1) *record holder*: amended, on 1 April 2020, by section 261(18) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *Regional Controller of Inland Revenue* or *Regional Controller*: repealed, on 10 April 1995, by section 3(6) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *registered person*: replaced, on 29 March 2018, by section 261(19) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 3(1) *registration Act*: inserted, on 25 November 2003, by section 103(1) of the Taxation (GST, Trans-Tasman, Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3(1) *registration Act*: inserted, on 25 November 2003, by section 103(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 3(1) *registration Act to which the property is subject*: repealed, on 25 November 2003, by section 103(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 3(1) *reject*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(50) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *relative*: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 73(5) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -1630,7 +1630,7 @@
 - Section 3(1) *taxation law*: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *taxpayer*: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(62) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *taxpayer identification number*: inserted, on 21 February 2017, by section 9(12) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 3(1) *taxpayer's paying rate*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(62) of the Tax Administration Amendment Act (No 2) Act 1996 (1996 No 56).
+- Section 3(1) *taxpayer's paying rate*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(62) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *taxpayer's tax position*: replaced, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(e) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *taxpayer's tax position* paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 189(7)﻿(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *taxpayer’s tax position* paragraph (a)﻿(ii): replaced, on 1 April 2019, by section 5(66) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

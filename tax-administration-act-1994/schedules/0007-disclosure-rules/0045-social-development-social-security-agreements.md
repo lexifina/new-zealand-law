@@ -22,6 +22,12 @@
 
 - **(5)** Where the Commissioner has supplied information under subclause (4) to an authorised officer of the department for the time being responsible for the administration of the Social Security Act 1964, the department may supply that information to the competent institution of the Government of the other country in accordance with the mutual assistance provision of the social security agreement.
 
+- **(5A)** On or after 1 December 2020, no information may be supplied under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 - **(6)** The provisions of this clause apply despite any other provision of this Act.
 
 - **(7)** In this clause, unless the context otherwise requires,—
@@ -51,3 +57,4 @@
 ## History
 
 - Schedule 7 clause 45: inserted, on 18 March 2019, by section 111(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 45(5A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).

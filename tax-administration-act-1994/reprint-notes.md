@@ -27,6 +27,8 @@ Education and Training Act 2020 (2020 No 38): section 668
 
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): section 48
 
+Privacy Act 2020 (2020 No 31): sections 190, 217
+
 Racing Industry Act 2020 (2020 No 28): section 129
 
 Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21):
