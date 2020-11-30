@@ -52,7 +52,7 @@
 
   **publicly available information** means information that is contained in a publicly available publication
 
-  **publicly available publication** means a magazine, book, newspaper, website, or other publication that is or will be generally available to members of the public, and includes a public register as defined in section 2(1) of the Privacy Act 1993
+  **publicly available publication** means a publication (including a register, list, or roll of data) in printed or electronic form that is, or will be, generally available to members of the public free of charge or on payment of a fee
 
   **Registrar**—
 
@@ -82,6 +82,7 @@
 - Section 6(1) *defendant*: repealed, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) *prosecutor* paragraph (b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) *prosecutor* paragraph (c): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 6(1) *publicly available publication*: replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 6(1) *working day*: inserted, on 1 July 2013, by section 4 of the Criminal Disclosure Amendment Act 2013 (2013 No 28).
 - Section 6(1) *young person*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 6(3): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
