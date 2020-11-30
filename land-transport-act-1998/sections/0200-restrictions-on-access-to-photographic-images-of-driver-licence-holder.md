@@ -8,7 +8,7 @@
 
   - **(b)** section 141 of the Intelligence and Security Act 2017:
 
-  - **(c)** Part 10A of the Privacy Act 1993.
+  - **(c)** subpart 2 of Part 7 of the Privacy Act 2020.
 
 - **(2)** A person who is acting in the course of the person’s official duties as an employee of the Department of Internal Affairs may access or use any photographic image stored under section 28(5) to verify the identity of a particular individual.
 
@@ -45,3 +45,4 @@
 - Section 200: replaced, on 22 August 2017, by section 41 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 200(1): replaced, on 28 September 2017, by section 282 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 200(1A): inserted, on 28 September 2017, by section 282 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 200(1A)﻿(c): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

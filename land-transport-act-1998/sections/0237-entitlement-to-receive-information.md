@@ -24,10 +24,11 @@
 
     - **(i)** subsection (2)﻿(c); or
 
-    - **(ii)** subsection (2)﻿(d), but only if the enactment in question was the Official Information Act 1982 or the Privacy Act 1993; and
+    - **(ii)** subsection (2)﻿(d), but only if the enactment in question was the Official Information Act 1982 or the Privacy Act 2020; and
 
   - **(b)** the purpose of any such disclosure.
 
 ## History
 
 - Section 237: inserted, on 1 May 2011, by section 32(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 237(4)﻿(a)﻿(ii): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

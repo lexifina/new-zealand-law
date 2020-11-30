@@ -26,6 +26,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Land Transport (Rail) Legislation Act 2020 (2020 No 33): sections 18, 19
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Land Transport (Wheel Clamping) Amendment Act 2019
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
