@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Education and Training Act 2020 (2020 No 38): section 668
+Education and Training Act 2020 (2020 No 38): section 668
+
+Privacy Act 2020 (2020 No 31): section 217
 
 Treaty of Waitangi Amendment Act 2008 (2008 No 34): section 7
 
@@ -33,7 +35,7 @@ Waikato Raupatu Claims Settlement Act Commencement Order 1996
 
 Survey Amendment Act 1996 (1996 No 55): section 5
 
-Waikato Raupatu Claims Settlement Act Schedule 2 Order 1995
+Waikato Raupatu Claims Settlement Act Second Schedule Order 1995
 
 Waikato Raupatu Claims Settlement Act Commencement Order 1995
 

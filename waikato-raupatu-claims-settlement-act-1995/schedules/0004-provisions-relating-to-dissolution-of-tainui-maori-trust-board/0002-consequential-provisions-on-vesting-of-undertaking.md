@@ -16,7 +16,7 @@
 
     - **(i)** any enactment, rule of law, or contractual provision prohibiting, restricting, or regulating the assignment or transfer of any property; or
 
-    - **(ii)** the Privacy Act 1993 or any other enactment, rule of law, or contractual provision relating to the collection, use, or disclosure of any information; or
+    - **(ii)** the Privacy Act 2020 or any other enactment, rule of law, or contractual provision relating to the collection, use, or disclosure of any information; or
 
   - **(c)** shall release any surety wholly or in part from all or any of the surety's obligations; or
 
@@ -31,3 +31,7 @@
   - **(e)** shall invalidate or discharge any contract or security; or
 
   - **(f)** shall affect the rights of the successor in respect of any promise, covenant, warranty, or guarantee given to it by any person relating to the liabilities of the Trust Board.
+
+## History
+
+- Schedule 4 clause 2(2)﻿(b)﻿(ii): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

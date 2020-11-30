@@ -40,32 +40,32 @@
 
 - **(19)** All that piece of land in the Land Registration District of South Auckland containing 5.1644 hectares, more or less, situated in Block VII, Rangiriri Survey District, and being Allotment 356, Whangape Parish.
 
-> Schedule 2 item 5: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 5: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 6: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 6: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 7: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 7: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 8: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 8: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 9: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 9: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 10: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 10: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 11: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 11: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 12: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 12: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 13: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 13: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 14: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 14: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 15: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 15: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 16: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 16: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 17: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 17: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 18: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 18: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
-> Schedule 2 item 19: added, on 14 November 1995, by clause 2 of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+> Schedule 2 item 19: added, on 14 November 1995, by clause 2 of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
