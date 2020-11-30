@@ -23,6 +23,8 @@ Urban Development Act 2020 (2020 No 42): section 300
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Statutes Amendment Act 2019 (2019 No 56): section 53
 
 Land Transfer Act 2017 (2017 No 30): section 250
