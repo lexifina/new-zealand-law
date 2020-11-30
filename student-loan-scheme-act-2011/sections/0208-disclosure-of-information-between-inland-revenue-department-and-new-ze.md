@@ -26,7 +26,14 @@
 
 - **(4)** Subsection (2) applies despite any obligation as to secrecy or other restriction imposed by any enactment or otherwise on the disclosure of information.
 
+- **(5)** On or after 1 December 2020, no information may be disclosed under this section except under—
+
+  - **(a)** an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
+
+  - **(b)** an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
+
 ## History
 
 - Section 208(1): replaced, on 30 March 2013, by section 37 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 208(1)﻿(c): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 208(5): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
