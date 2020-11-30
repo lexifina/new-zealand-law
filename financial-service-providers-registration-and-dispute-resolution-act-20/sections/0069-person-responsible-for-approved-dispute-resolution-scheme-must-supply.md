@@ -6,4 +6,8 @@
 
   - **(b)** any information requested by the Minister about the scheme's compliance with the principles listed in section 52(2).
 
-- **(2)** In supplying the information to the Minister, the person must disclose personal information in accordance with the Privacy Act 1993 and protect information that is subject to an obligation of confidentiality.
+- **(2)** In supplying the information to the Minister, the person must disclose personal information in accordance with the Privacy Act 2020 and protect information that is subject to an obligation of confidentiality.
+
+## History
+
+- Section 69(2): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

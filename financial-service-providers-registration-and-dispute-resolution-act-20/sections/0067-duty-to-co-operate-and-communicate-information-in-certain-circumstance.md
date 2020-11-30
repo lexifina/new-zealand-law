@@ -2,7 +2,7 @@
 
 - **(1)** The person responsible for an approved dispute resolution scheme must—
 
-  - **(a)** co-operate with other approved dispute resolution schemes if a complaint involves members of those other schemes (disclosing personal information in accordance with the Privacy Act 1993 and protecting information that is subject to an obligation of confidence); and
+  - **(a)** co-operate with other approved dispute resolution schemes if a complaint involves members of those other schemes (disclosing personal information in accordance with the Privacy Act 2020 and protecting information that is subject to an obligation of confidence); and
 
   - **(b)** co-operate with the Registrar, including by communicating information to the Registrar in accordance with sections 17 and 34; and
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 67(1)﻿(a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 67(1)﻿(a): amended, on 1 July 2014, by section 38(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 67(1)﻿(ca): inserted, on 1 July 2014, by section 38(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 67(1)﻿(d): inserted, on 1 July 2010, by section 29 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
