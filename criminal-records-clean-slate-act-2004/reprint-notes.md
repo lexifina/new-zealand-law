@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy Act 2020 (2020 No 31): section 217
+
 Social Workers Registration Legislation Act 2019 (2019 No 3): section 149
 
 Children's Amendment Act 2018 (2018 No 58): section 10(1)

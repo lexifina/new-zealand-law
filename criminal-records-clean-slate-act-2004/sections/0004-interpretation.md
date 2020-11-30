@@ -72,7 +72,7 @@ In this Act, unless the context otherwise requires,—
 
 **law enforcement agency** means—
 
-- **(a)** an agency that holds or has access to information described in Schedule 5 of the Privacy Act 1993; and
+- **(a)** an agency that holds or has access to information described in Schedule 4 of the Privacy Act 2020; and
 
 - **(b)** the Department of Labour, the Inland Revenue Department, and the New Zealand Customs Service
 
@@ -229,6 +229,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *criminal record* paragraph (b)﻿(ii): amended, on 3 December 2018, by section 39(4) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4 *criminal record* paragraph (b)﻿(ii): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 4 *criminal record* paragraph (b)﻿(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 *law enforcement agency* paragraph (a): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 4 *non-custodial sentence*: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 *offence*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4 *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
