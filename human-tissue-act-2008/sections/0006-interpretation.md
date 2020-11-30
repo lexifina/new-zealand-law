@@ -148,9 +148,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in particular, includes use of that tissue in the development, making or preparation, and testing of controlled drugs, medicines, or both; and
 
-- **(c)** includes, whether or not that tissue is non-health-care tissue, and except as provided in paragraph (e), the use of that tissue (for example, the administration or transplantation of that tissue) in the carrying out of a health-care procedure; and
+- **(c)** includes, whether or not that tissue is non-health-care tissue, and except as provided in paragraph (e), the use of that tissue (for example, the administration or transplantation of that tissue) in the carrying out of a health-care procedure; and
 
-- **(d)** includes, except as provided in paragraphs (e) and (f), use of that tissue for a secondary purpose; but
+- **(d)** includes, except as provided in paragraphs (e) and (f), use of that tissue for a secondary purpose; but
 
 - **(e)** does not include use of that tissue in so far as it is, or is part of, a controlled drug, a medicine, or both; and
 

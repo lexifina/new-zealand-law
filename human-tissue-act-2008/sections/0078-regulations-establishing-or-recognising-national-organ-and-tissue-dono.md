@@ -12,7 +12,7 @@
 
 - **(3)** The regulations may also require the register to be capable of, and to be maintained for, recording 1 or more specified classes, descriptions, or kinds of other donor information.
 
-- **(4)** The regulations do not affect the application of the Privacy Act 1993 to the collection, use, and disclosure of personal information by and for the purposes of the register.
+- **(4)** The regulations do not affect the application of the Privacy Act 2020 to the collection, use, and disclosure of personal information by and for the purposes of the register.
 
 - **(5)** In particular, the regulations cannot authorise or require the recording in the register of personal information—
 
@@ -21,3 +21,7 @@
   - **(b)** until he or she cancels, or otherwise opts out of, the recording in the register of that information.
 
 - **(6)** Subsection (5) does not limit subsection (4).
+
+## History
+
+- Section 78(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

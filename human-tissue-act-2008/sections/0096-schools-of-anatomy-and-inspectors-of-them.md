@@ -4,9 +4,9 @@
 
 - **(2)** **Orders authorising the establishment of schools of anatomy** means the following orders under section 3 of the Anatomy Act 1875 or section 7 of the Human Tissue Act 1964:
 
-  - **(a)** Order in Council Authorising the Establishment of a School of Anatomy in connection with the University of Otago, 15 June 1876 *New Zealand Gazette* No 34 page 407:
+  - **(a)** Order in Council Authorising the Establishment of a School of Anatomy in connection with the University of Otago, 15 June 1876 *New Zealand Gazette* No 34 page 407:
 
-  - **(b)** Order in Council Authorising the Establishment of a School of Anatomy in connection with Auckland University College, 5 March 1888 *New Zealand Gazette* No 14 page 298:
+  - **(b)** Order in Council Authorising the Establishment of a School of Anatomy in connection with Auckland University College, 5 March 1888 *New Zealand Gazette* No 14 page 298:
 
   - **(c)** University of Otago School of Anatomy Order 1969 (SR 1969/278) (Wellington Hospital):
 
