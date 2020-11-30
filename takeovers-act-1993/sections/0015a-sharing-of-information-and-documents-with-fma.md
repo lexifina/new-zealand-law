@@ -10,8 +10,9 @@
 
 - **(3)** This section applies despite anything to the contrary in any contract, deed, or document.
 
-- **(4)** Nothing in this section limits the Privacy Act 1993.
+- **(4)** Nothing in this section limits the Privacy Act 2020.
 
 ## History
 
 - Section 15A: replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 15A(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).

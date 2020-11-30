@@ -10,8 +10,9 @@
 
 - **(3)** This section applies despite anything to the contrary in any contract, deed, or document.
 
-- **(4)** Nothing in this section limits the Privacy Act 1993.
+- **(4)** Nothing in this section limits the Privacy Act 2020.
 
 ## History
 
 - Section 15C: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 15C(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
