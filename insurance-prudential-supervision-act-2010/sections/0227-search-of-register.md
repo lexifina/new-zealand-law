@@ -30,4 +30,8 @@
 
   - **(b)** a person for the purpose of determining whether or not a person is banned under section 222 (and, if so, the nature and extent of the ban).
 
-- **(4)** A search of the register for personal information that has not been carried out in accordance with this section constitutes an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(4)** A search of the register for personal information that has not been carried out in accordance with this section constitutes an action that is an interference with the privacy of an individual under section 69 of the Privacy Act 2020.
+
+## History
+
+- Section 227(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
