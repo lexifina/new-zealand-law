@@ -11,6 +11,7 @@
 | ChlordeconeCAS No: 143-50-0 |  |  |  |  |  |  |
 | DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)CAS No: 50-29-3 |  |  |  |  |  |  |
 | Decabromodiphenyl ether (BDE-209) present in commercial decabromodiphenyl ether CAS No: 1163-19-5 |  | aparts for use in vehicles, including vehicles containing those parts:baircraft for which type approval has been applied for before December 2018 and has been received before December 2022 and spare parts for those aircraft:carticles where DecaBDE has been used as an additive in plastics (such as in electrical and electronic equipment, wires, cables, and pipes), in textiles (such as in carpets, upholstery, window blinds and curtains, and mattresses), and in adhesives, sealants, and coatings—present in New Zealand before 18 December 2018 |  |  |  | aend of the service life of vehicles or in 2036, whichever comes earlier:bend of the service life of those aircraft:c(no expiry date) |
+| Dicofol CAS No. 115-32-2 CAS No. 10606-46-9 |  |  |  |  |  |  |
 | DieldrinCAS No: 60-57-1 |  |  |  |  |  |  |
 | EndrinCAS No: 72-20-8 |  |  |  |  |  |  |
 | HeptachlorCAS No: 76-44-8 |  |  |  |  |  |  |
@@ -24,6 +25,8 @@
 | PentachlorobenzeneCAS No: 608-93-5 |  |  |  |  |  |  |
 | Pentachlorophenol and its salts and esters |  |  |  |  |  |  |
 | Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts, and any derivatives of the formula C8F17SO2X, where X = halide, amide, esters, and other derivatives including polymers |  |  |  |  |  |  |
+| Perfluorooctanoic acid (PFOA), its salts and PFOA-related compoundsPerfluorooctanoic acid (PFOA), its salts and PFOA-related compounds means the following: aperfluorooctanoic acid (PFOA; CAS No. 335-67-1), including any of its branched isomers:bits salts:cPFOA-related compounds which, for the purposes of the Stockholm Convention, are any substances that degrade to PFOA, including any substances (including salts and polymers) having a linear or branched perfluoroheptyl group with the moiety (C7F15)C as one of the structural elements |  | aphotographic coatings applied to films:bfire-fighting foam for liquid fuel vapour suppression and liquid fuel fires (Class B fires) in installed systems, including both mobile and fixed systems, in accordance with paragraph 2 of Part X of Annex A of the Stockholm Convention:carticles where PFOA, its salts and PFOA-related compounds have been in use, such as in coated textiles, papers, fluoropolymer membranes, or medical devices, in New Zealand on or before 3 December 2020 |  |  |  | a3 December 2025b3 December 2025cno expiry date |
+| The following compounds are not included as PFOA-related compounds:aC8F17-X, where X= F, Cl, Br:bfluoropolymers that are covered by CF3[CF2]n-R’, where R’=any group, n>16:cperfluoroalkyl carboxylic and phosphonic acids (including their salts, esters, halides and anhydrides) with ≥8 perfluorinated carbons:dperfluoroalkane sulfonic acids (including their salts, esters, halides and anhydrides) with ≥9 perfluorinated carbons:eperfluorooctane sulfonic acid (PFOS), its salts and perfluorooctane sulfonyl fluoride (PFOSF), as listed in Annex B to the Stockholm Convention |  |  |  |  |  |  |
 | Polychlorinated Biphenyls (PCB) |  | in accordance with an exemption—agranted under regulation 49I or regulation 49J of the Toxic Substances Regulations 1983; andbthat is in force immediately before the commencement of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 |  |  |  | at the expiry of—athe exemption; orban extension of the expiry of the exemption (being not later than the close of 2016) granted by the Authority |
 | Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF) |  |  |  |  |  |  |
 | Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene |  |  |  |  |  |  |
@@ -31,6 +34,8 @@
 | Technical endosulfan (CAS No: 115-29-7) and its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) |  |  |  |  |  |  |
 | Tetrabromodiphenyl ether and pentabromodiphenyl ether |  |  |  |  |  |  |
 | ToxapheneCAS No: 8001-35-2 |  |  |  |  |  |  |
+
+> Schedule 2A: amended, on 3 December 2020, by clause 5 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (SR 2020/286).
 
 > Schedule 2A: amended, on 18 December 2018, by clause 5(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 

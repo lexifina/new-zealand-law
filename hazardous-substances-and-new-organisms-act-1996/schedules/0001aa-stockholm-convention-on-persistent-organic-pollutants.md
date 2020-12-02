@@ -655,6 +655,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | None |  |
 | Decabromodiphenyl ether (BDE-209) present in commercial decabromodiphenyl ether CAS No: 1163-19-5 | Production | As allowed for the Parties listed in the Register |
 | Use | In accordance with Part IX of this Annex:Parts for use in vehicles specified in paragraph 2 of Part IX of this AnnexAircraft for which type approval has been applied for before December 2018 and has been received before December 2022 and spare parts for those aircraft Textile products that require anti-flammable characteristics, excluding clothing and toysAdditives in plastic housings and parts used for heating home appliances, irons, fans, immersion heaters that contain or are in direct contact with electrical parts or are required to comply with fire retardancy standards, at concentrations lower than 10 per cent by weight of the part Polyurethane foam for building insulation |  |
+| Dicofol CAS No. 115-32-2 CAS No. 10606-46-9 | Production | None |
+| Use | None |  |
 | Dieldrin*CAS No: 60-57-1 | Production | None |
 | Use | In agricultural operations |  |
 | Endrin*CAS No: 72-20-8 | Production | None |
@@ -679,6 +681,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | None |  |
 | Pentachlorophenol and its salts and esters | Production | As allowed for the parties listed in the Register in accordance with the provisions of Part VIII of this Annex |
 | Use | Pentachlorophenol for utility poles and cross-arms in accordance with the provisions of Part VIII of this Annex |  |
+| Perfluorooctanoic acid (PFOA), its salts and PFOA-related compoundsPerfluorooctanoic acid (PFOA), its salts and PFOA-related compounds means the following: iPerfluorooctanoic acid (PFOA; CAS No. 335-67-1), including any of its branched isomers:iiIts salts:iiiPFOA-related compounds which, for the purposes of the Convention, are any substances that degrade to PFOA, including any substances (including salts and polymers) having a linear or branched perfluoroheptyl group with the moiety (C7F15)C as one of the structural elements.The following compounds are not included as PFOA-related compounds:aC8F17-X, where X= F, Cl, Br;bFluoropolymers that are covered by CF3[CF2]n-R’, where R’=any group, n>16;cPerfluoroalkyl carboxylic and phosphonic acids (including their salts, esters, halides and anhydrides) with ≥8 perfluorinated carbons;dPerfluoroalkane sulfonic acids (including their salts, esters, halides and anhydrides) with ≥9 perfluorinated carbons;ePerfluorooctane sulfonic acid (PFOS), its salts and perfluorooctane sulfonyl fluoride (PFOSF), as listed in Annex B to the Convention. | Production | Fire-fighting foam: NoneFor other production, as allowed for the Parties listed in the Register in accordance with the provisions of Part X of this Annex |
+| Use | In accordance with the provisions of Part X of this Annex:Photolithography or etch processes in semiconductor manufacturingPhotographic coatings applied to filmsTextiles for oil and water repellency for the protection of workers from dangerous liquids that comprise risks to their health and safety Invasive and implantable medical devicesFire-fighting foam for liquid fuel vapour suppression and liquid fuel fires (Class B fires) in installed systems, including both mobile and fixed systems, in accordance with paragraph 2 of Part X of this AnnexUse of perfluorooctyl iodide for the production of perfluorooctyl bromide for the purpose of producing pharmaceutical products, in accordance with the provisions of paragraph 3 of Part X of this AnnexManufacture of polytetrafluoroethylene (PTFE) and polyvinylidene fluoride (PVDF) for the production of:High-performance, corrosion-resistant gas filter membranes, water filter membranes and membranes for medical textilesIndustrial waste heat exchanger equipmentIndustrial sealants capable of preventing leakage of volatile organic compounds and PM2.5 particulatesManufacture of polyfluoroethylene propylene (FEP) for the production of high-voltage electrical wire and cables for power transmissionManufacture of fluoroelastomers for the production of O-rings, v-belts and plastic accessories for car interiors |  |
 | Polychlorinated Biphenyls (PCB)* | Production | None |
 | Use | Articles in use in accordance with the provisions of Part II of this Annex |  |
 | Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene | Production | Intermediates in production of polyfluorinated naphthalenes, including octafluoronaphthalene |
@@ -716,6 +720,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 - **(vi)** Pentachlorophenol (CAS No: 87-86-5), sodium pentachlorophenate (CAS No: 131-52-2 and 27735-64-4 (as monohydrate) and pentachlorophenyl laurate (CAS No: 3772-94-9), when considered together with their transformation product pentachloroanisole (CAS No: 1825-21-4), were identified as persistent organic pollutants;
 
 - **(vii)** Note (i) does not apply to quantities of a chemical that has a plus sign (+) following its name in the Chemical column in Part I of this Annex that occurs in mixtures at concentrations greater than or equal to 1 per cent by weight.
+
+> Schedule 1AA Annex A Part I table: amended, on 3 December 2020, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (LI 2020/286).
 
 > Schedule 1AA Annex A Part I table: amended, on 18 December 2018, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 
@@ -899,6 +905,33 @@ The specific exemptions for parts specified in paragraph 2 (b) above shall expir
 
 The specific exemptions for spare parts for aircraft for which type approval has been applied for before December 2018 and has been received before December 2022 shall expire at the end of the service life of those aircraft.
 
+### Part X: Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds
+
+> Schedule 1AA Annex A Part X: inserted, on 3 December 2020, by clause 4(2) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (LI 2020/286).
+
+## 1.
+
+The production and use of perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds shall be eliminated except for Parties that have notified the Secretariat of their intention to produce and/or use them in accordance with Article 4 of the Convention.
+
+## 2.
+
+Each Party that has registered for a specific exemption pursuant to Article 4 for the use of PFOA, its salts and PFOA-related compounds for fire-fighting foam shall:
+
+- **(a)** Notwithstanding paragraph 2 of Article 3, ensure that fire-fighting foam that contains or may contain PFOA, its salts and PFOA-related compounds shall not be exported or imported except for the purpose of environmentally sound disposal as set forth in paragraph 1 (d) of Article 6;
+
+- **(b)** Not use fire-fighting foam that contains or may contain PFOA, its salts and PFOA-related compounds for training;
+
+- **(c)** Not use fire-fighting foam that contains or may contain PFOA, its salts and PFOA-related compounds for testing unless all releases are contained;
+
+- **(d)** By the end of 2022, if it has the capacity to do so, but no later than 2025, restrict uses of fire-fighting foam that contains or may contain PFOA, its salts and PFOA-related compounds to sites where all releases can be contained;
+
+- **(e)** Make determined efforts designed to lead to the environmentally sound management of fire-fighting foam stockpiles and wastes that contain or may contain PFOA, its salts and PFOA-related compounds, in accordance with paragraph 1 of Article 6, as soon as possible.
+
+## 3.
+
+With regard to the specific exemption for the use of perfluorooctyl iodide for the production of perfluorooctyl bromide for the purpose of producing pharmaceutical products, at its thirteenth ordinary meeting and at every second ordinary meeting thereafter, the Conference of the Parties shall review the continued need for this specific exemption.
+This specific exemption shall in any case expire at the latest in 2036.
+
 ### Annex B: Restriction
 
 ### Part I
@@ -909,11 +942,11 @@ The specific exemptions for spare parts for aircraft for which type approval has
 |  |  |  |  | *Specific exemption*:Intermediate in production of dicofolIntermediate |
 |  |  | Use |  | *Acceptable purpose*:Disease vector control in accordance with Part II of this Annex |
 |  |  |  |  | *Specific exemption*:Production of dicofolIntermediate |
-| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its saltsa and perfluorooctane sulfonyl fluoride (CAS No: 307-35-7) |  | Production |  | *Acceptable purpose*:In accordance with Part III of this Annex, production of other chemicals to be used solely for the uses below. Production for uses listed below. |
+| Perfluorooctane sulfonic acid (CAS No. 1763-23-1), its saltsa and perfluorooctane sulfonyl fluoride (CAS No. 307-35-7) |  | Production |  | *Acceptable purpose*: In accordance with Part III of this Annex, production of other chemicals to be used solely for the use below. Production for uses listed below. |
 |  |  |  |  |  |
-| aFor example: potassium perfluorooctane sulfonate (CAS No: 2795-39-3); lithium perfluorooctane sulfonate (CAS No: 29457-72-5); ammonium perfluorooctane sulfonate (CAS No: 29081-56-9); diethanolammonium perfluorooctane sulfonate (CAS No: 70225-14-8); tetraethylammonium perfluorooctane sulfonate (CAS No: 56773-42-3); didecyldimethylammonium perfluorooctane sulfonate (CAS No: 251099-16-8) |  |  |  | *Specific exemption*:As allowed for Parties listed in the Register |
-|  |  | Use | *Acceptable purpose*:In accordance with Part III of this Annex for the following acceptable purposes, or as an intermediate in the production of chemicals with the following acceptable purposes:Photo-imagingPhoto-resist and anti-reflective coatings for semiconductorsEtching agent for compound semiconductors and ceramic filtersAviation hydraulic fluidsMetal plating (hard metal plating) only in closed-loop systemsCertain medical devices (such as ethylene tetrafluoroethylene copolymer (ETFE) layers and radio-opaque ETFE production, in-vitro diagnostic medical devices, and CCD colour filters)Fire-fighting foamInsect baits for control of leaf-cutting ants from *Atta spp.* and *Acromyrmex spp.* |  |
-|  |  |  |  | *Specific exemption*:For the following specific uses, or as an intermediate in the production of chemicals with the following specific uses:Photo masks in the semiconductor and liquid crystal display (LCD) industriesMetal plating (hard metal plating)Metal plating (decorative plating)Electric and electronic parts for some colour printers and colour copy machinesInsecticides for control of red imported fire ants and termitesChemically driven oil productionCarpetsLeather and apparelTextiles and upholsteryPaper and packagingCoatings and coating additivesRubber and plastics |
+| aFor example: potassium perfluorooctane sulfonate (CAS No. 2795-39-3); lithium perfluorooctane sulfonate (CAS No. 29457-72-5); ammonium perfluorooctane sulfonate (CAS No. 29081-56-9); diethanolammonium perfluorooctane sulfonate (CAS No. 70225-14-8); tetraethylammonium perfluorooctane sulfonate (CAS No. 56773-42-3); didecyldimethylammonium perfluorooctane sulfonate (CAS No. 251099-16-8) |  |  |  | *Specific exemption*: None |
+|  |  | Use | *Acceptable purpose*:In accordance with Part III of this Annex for the following acceptable purpose, or as an intermediate in the production of chemicals with the following acceptable purpose:Insect baits with sulfluramid (CAS No. 4151-50-2) as an active ingredient for control of leaf-cutting ants from*Atta* spp. and*Acromyrmex* spp. for agricultural use only |  |
+|  |  |  |  | *Specific exemption*:Metal plating (hard-metal plating) only in closed-loop systemsFire-fighting foam for liquid fuel vapour suppression and liquid fuel fires (Class B fires) in installed systems, including both mobile and fixed systems, in accordance with paragraph 10 of Part III of this Annex |
 
 *Notes*:
 
@@ -935,6 +968,8 @@ The specific exemptions for spare parts for aircraft for which type approval has
 - **(iv)** All the specific exemptions in this Annex may be exercised by Parties that have registered in respect of them in accordance with Article 4.
 
 > Schedule 1AA Annex B Part I table: substituted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex B Part I table: amended, on 3 December 2020, by clause 4(3) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (SR 2020/286).
 
 ### Part II: DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)
 
@@ -1034,6 +1069,22 @@ The withdrawal shall take effect on the date specified in the notification.
 ## 9.
 
 The provisions of note (iii) of Part I of Annex B shall not apply to these chemicals.
+
+## 10.
+
+Each Party that has registered for an exemption pursuant to Article 4 for the use of PFOS, its salts and PFOSF for fire-fighting foam shall:
+
+- **(a)** Notwithstanding paragraph 2 of Article 3, ensure that fire-fighting foam that contains or may contain PFOS, its salts and PFOSF shall not be exported or imported except for the purpose of environmentally sound disposal as set forth in paragraph 1 (d) of Article 6;
+
+- **(b)** Not use fire-fighting foam that contains or may contain PFOS, its salts and PFOSF for training;
+
+- **(c)** Not use fire-fighting foam that contains or may contain PFOS, its salts and PFOSF for testing unless all releases are contained;
+
+- **(d)** By the end of 2022, if it has the capacity to do so, restrict uses of fire-fighting foam that contains or may contain PFOS, its salts and PFOSF to sites where all releases can be contained;
+
+- **(e)** Make determined efforts designed to lead to the environmentally sound management of fire-fighting foam stockpiles and wastes that contain or may contain PFOS, its salts and PFOSF, in accordance with paragraph 1 of Article 6, as soon as possible.
+
+> Schedule 1AA Annex B Part III paragraph 10: inserted, on 3 December 2020, by clause 4(4) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (LI 2020/286).
 
 ### Annex C: Unintentional production
 
