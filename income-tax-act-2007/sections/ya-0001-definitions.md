@@ -7172,7 +7172,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(gc)** section YD 3BA (Country of residence of joint trustees):
 
-- **(h)** sections 43B, 59, and 93B of the Tax Administration Act 1994
+- **(h)** sections 43B, 59, 59BA, 59BAB, and 93B of the Tax Administration Act 1994
 
 **trustee**,—
 
@@ -8696,6 +8696,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *trust rules* paragraph (gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 288(116) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *trust rules* paragraph (gc): inserted, on 23 March 2020, by section 185(30)﻿(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 *trust rules* paragraph (h): replaced (with effect on 1 October 2015), on 16 November 2015, by section 19(15) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 *trust rules* paragraph (h): amended, on 7 December 2020, by section 38 of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section YA 1 *trustee* paragraph (f): replaced, on 29 March 2018, by section 243(86) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 *turnover*: amended, on 1 April 2008, by section 23(14) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *UFTC*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(215) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

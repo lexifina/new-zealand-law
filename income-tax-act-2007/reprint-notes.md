@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65): sections 37, 38
+
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -47,8 +49,6 @@ Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5):
 Part 3
 
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): section 17
-
-Income Tax (Minimum Family Tax Credit) Order 2019
 
 Partnership Law Act 2019 (2019 No 53): section 86
 
