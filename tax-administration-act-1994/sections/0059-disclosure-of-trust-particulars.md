@@ -10,7 +10,7 @@
 
 - **(2)** Where any person resident in New Zealand at the time of settlement would be treated as having made a settlement to or for the benefit of a trust or on the terms of a trust but for the application of section YB 21 of the Income Tax Act 2007, and where at the time of settlement there was no trustee of that trust resident in New Zealand, that person shall disclose to the Commissioner in the prescribed form within 3 months of the date of settlement the fact of that settlement, the name and address of the person who is deemed to be the settlor of the trust under section YB 21 of that Act, and such further details as may be required by the Commissioner.
 
-- **(3)** The trustee of every trust must in every case make a return of all income derived by the trustee as trustee of the trust, and each return is treated as being separate and distinct from any return made by the trustee in respect of another trust or in the trustee's own right.
+- **(3)**
 
 - **(4)** Nothing in subsections (1) and (2) or in section 93B shall apply to any trust that is a superannuation fund, or to any person in respect of a superannuation fund.
 
@@ -21,6 +21,6 @@
 - Section 59(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 627(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 59(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 627(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 59(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 59(3): replaced, on 17 October 2002 (applying to 1997–98 and subsequent income years), by section 79(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 59(3): repealed, on 7 December 2020, by section 34 of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section 59(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 59(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

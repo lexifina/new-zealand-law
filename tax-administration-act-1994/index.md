@@ -143,6 +143,7 @@
 
 - [Section 17F: Commissioner may require information about offshore payments](sections/0017f-commissioner-may-require-information-about-offshore-payments.md)
 - [Section 17G: Commissioner may require information from large multinational groups](sections/0017g-commissioner-may-require-information-from-large-multinational-groups.md)
+- [Section 17GB: Commissioner may require information or production of documents for tax policy development](sections/0017gb-commissioner-may-require-information-or-production-of-documents-for-ta.md)
 - [Section 17H: Court may make order for provision of information](sections/0017h-court-may-make-order-for-provision-of-information.md)
 - [Section 17I: Commissioner may conduct inquiries](sections/0017i-commissioner-may-conduct-inquiries.md)
 - [Section 17J: Commissioner may apply for District Court Judge to conduct inquiries](sections/0017j-commissioner-may-apply-for-district-court-judge-to-conduct-inquiries.md)
@@ -465,6 +466,8 @@
 - [Section 57B: Requirements for multi-rate PIEs](sections/0057b-requirements-for-multi-rate-pies.md)
 - [Section 58: Returns of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0058-returns-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
 - [Section 59: Disclosure of trust particulars](sections/0059-disclosure-of-trust-particulars.md)
+- [Section 59BA: Annual return for trusts](sections/0059ba-annual-return-for-trusts.md)
+- [Section 59BAB: Commissioner may require trust information for period after 2013–14 income year](sections/0059bab-commissioner-may-require-trust-information-for-period-after-201314-inc.md)
 - [Section 59B: Foreign trust with resident foreign trustee: registration and disclosure](sections/0059b-foreign-trust-with-resident-foreign-trustee-registration-and-disclosur.md)
 - [Section 59C: Time limits for registration and disclosure of changes](sections/0059c-time-limits-for-registration-and-disclosure-of-changes.md)
 - [Section 59D: Annual return for foreign trust](sections/0059d-annual-return-for-foreign-trust.md)

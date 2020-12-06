@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65): sections 33–35
+
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): section 3
 
 Public Service Act 2020 (2020 No 40): section 135
