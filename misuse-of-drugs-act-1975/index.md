@@ -75,6 +75,18 @@
 - [Section 35C: Restrictions on surrender of offenders](sections/0035c-restrictions-on-surrender-of-offenders.md)
 - [Section 35D: Evidence](sections/0035d-evidence.md)
 
+*Drug and substance checking*
+
+- [Section 35DA: Drug and substance checking service providers](sections/0035da-drug-and-substance-checking-service-providers.md)
+- [Section 35DB: Functions of service provider](sections/0035db-functions-of-service-provider.md)
+- [Section 35DC: Possession or supply of controlled drug for purpose of performing functions](sections/0035dc-possession-or-supply-of-controlled-drug-for-purpose-of-performing-func.md)
+- [Section 35DD: Supplying or surrendering controlled drug to service provider](sections/0035dd-supplying-or-surrendering-controlled-drug-to-service-provider.md)
+- [Section 35DE: Offence relating to breach of terms or conditions of appointment](sections/0035de-offence-relating-to-breach-of-terms-or-conditions-of-appointment.md)
+- [Section 35DF: Offence to provide checking services, etc, without being appointed under section 35DA](sections/0035df-offence-to-provide-checking-services-etc-without-being-appointed-under.md)
+- [Section 35DG: Service providers not to collect, etc, personal information](sections/0035dg-service-providers-not-to-collect-etc-personal-information.md)
+- [Section 35DH: Protections from liabilities of service provider](sections/0035dh-protections-from-liabilities-of-service-provider.md)
+- [Section 35DI: Test result not admissible in criminal proceedings](sections/0035di-test-result-not-admissible-in-criminal-proceedings.md)
+
 *Review of certain provisions*
 
 - [Section 35E: Review and report on operation of sections 7(3A), 8(6A), and 13(1A)](sections/0035e-review-and-report-on-operation-of-sections-7-3a-8-6a-and-13-1a.md)

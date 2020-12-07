@@ -34,6 +34,8 @@
 
   **designated prescriber** has the same meaning as it has in section 2(1) of the Medicines Act 1981
 
+  **drug and substance checking service provider** or **service provider** means a person appointed as a drug and substance checking service provider under section 35DA
+
   **Medical Officer of Health** means a Medical Officer of Health within the meaning of the Health Act 1956; and includes the officers referred to in section 22 of that Act
 
   **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
@@ -94,6 +96,8 @@
 
   - **(f)** any other plant which is declared to be a prohibited plant by regulations made under this Act
 
+  **psychoactive substance** has the same meaning as in section 9 of the Psychoactive Substances Act 2013
+
   **registered health professional** means a health practitioner who is, or is deemed to be, registered with an authority established or continued by section 114 of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
 
   **registered nurse** means a health practitioner who—
@@ -141,6 +145,7 @@
 - Section 2(1) *controlled drug analogue* paragraph (d): inserted, on 18 December 2018, by section 4(2) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) *dentist*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) *drug and substance checking service provider* or *service provider*: inserted, on 8 December 2020, by section 5 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 2(1) *medical practitioner*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *non-psychoactive THC analogue*: inserted, on 18 December 2018, by section 4(1) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
@@ -152,6 +157,7 @@
 - Section 2(1) *precursor substance*: inserted, on 12 May 1998, by section 2 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 2(1) *precursor substance*: amended, on 22 June 2005, by section 3(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 2(1) *prohibited plant* paragraph (e): replaced, on 13 January 1988, by section 2(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 2(1) *psychoactive substance*: inserted, on 8 December 2020, by section 5 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 2(1) *registered health professional*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *registered midwife*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *registered nurse*: inserted, on 31 January 2018, by section 4(1) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
