@@ -26,6 +26,8 @@ In this Act, unless the context otherwise requires,—
 
 **approved evidence of age system** has the same meaning as in section 5(1) of the Sale and Supply of Alcohol Act 2012
 
+**approved laboratory** means a laboratory for the time being approved under section 87
+
 **approved product** means a psychoactive product approved by the Authority under section 37
 
 **Authority** means the Psychoactive Substances Regulatory Authority established by section 10
@@ -37,6 +39,8 @@ In this Act, unless the context otherwise requires,—
 **Customs officer** has the same meaning as in section 5(1) of the Customs and Excise Act 2018
 
 **district**, in relation to a territorial authority, has the same meaning as in section 5(1) of the Local Government Act 2002
+
+**drug and substance checking service provider** has the same meaning as in section 2(1) of the Misuse of Drugs Act 1975
 
 **enforcement officer** means a person appointed by the Authority under section 76
 
@@ -152,5 +156,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 8 *approved laboratory*: inserted, on 8 December 2020, by section 18 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 8 *Customs officer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8 *drug and substance checking service provider*: inserted, on 8 December 2020, by section 18 of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 8 *importation* and *importer*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
