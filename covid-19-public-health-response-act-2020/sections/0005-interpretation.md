@@ -30,7 +30,7 @@
 
   **MBIE** means the Ministry of Business, Innovation, and Employment
 
-  **Minister** means the Minister of Health
+  **Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
   **MIQF costs** means costs incurred by the New Zealand Government in respect of persons staying at MIQFs
 
@@ -57,6 +57,7 @@
 - Section 5(1) *COVID-19 order*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) *managed isolation or quarantine facility* or *MIQF*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) *MBIE*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) *Minister*: replaced, on 8 December 2020, by section 4 of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
 - Section 5(1) *MIQF costs*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) *prescribed charge*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) *relevant Minister*: inserted, on 6 August 2020, by section 5(1) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).

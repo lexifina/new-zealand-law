@@ -12,7 +12,11 @@
 
   - **(ba)** the Minister must be satisfied that the order does not limit or is a justified limit on the rights and freedoms in the New Zealand Bill of Rights Act 1990; and
 
-  - **(c)** the Minister must have consulted the Prime Minister and the Minister of Justice, and may have consulted any other Minister that the Minister of Health thinks fit; and
+  - **(c)** the Minister—
+
+    - **(i)** must have consulted the Prime Minister, the Minister of Justice, and the Minister of Health; and
+
+    - **(ii)** may have consulted any other Minister that the Minister (as defined in this Act) thinks fit; and
 
   - **(d)** before making the order, the Minister must be satisfied that the order is appropriate to achieve the purpose of this Act.
 
@@ -23,3 +27,4 @@
 - Section 9 heading: amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 9(1): amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 9(1)﻿(ba): inserted, on 6 August 2020, by section 6 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 9(1)﻿(c): replaced, on 8 December 2020, by section 5 of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
