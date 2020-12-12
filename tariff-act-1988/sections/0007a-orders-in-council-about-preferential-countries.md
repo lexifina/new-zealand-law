@@ -14,6 +14,8 @@
 
   - **(ba)** declare a country that is a party to the TPP to be a specified TPP party for the purposes of this Act:
 
+  - **(bb)** declare a country that is a party to the PACER Plus to be a specified PACER Plus party for the purposes of this Act:
+
   - **(c)** declare a country to be, or not to be, a least developed country for the purposes of this Act:
 
   - **(d)** declare a country to be, or not to be, a less developed country for the purposes of this Act.
@@ -24,7 +26,7 @@
 
   - **(b)** modify, in whole or in part, the Tariff rates of duty applicable to goods from that country.
 
-- **(3)** No modification under subsection (2)﻿(b) relating to a specified TPA party, a specified CPTPP party, a specified TPP party, or a specified AANZFTA party may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff, unless the Governor-General is satisfied that the modification is—
+- **(3)** No modification under subsection (2)﻿(b) relating to a specified TPA party, a specified CPTPP party, a specified TPP party, a specified PACER Plus party, or a specified AANZFTA party may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff, unless the Governor-General is satisfied that the modification is—
 
   - **(a)** necessary or advisable in the public interest; and
 
@@ -37,4 +39,6 @@
 - Section 7A: substituted, on 1 January 2010, by section 6 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 7A(1)﻿(baa): inserted, on 30 December 2018, by section 81(1) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 7A(1)﻿(ba): inserted, on 30 December 2018, by section 81(1) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 7A(1)﻿(bb): inserted, on 13 December 2020, by section 5(1) of the Tariff (PACER Plus) Amendment Act 2018 (2018 No 29).
+- Section 7A(3): amended, on 13 December 2020, by section 5(2) of the Tariff (PACER Plus) Amendment Act 2018 (2018 No 29).
 - Section 7A(3): amended, on 30 December 2018, by section 81(2) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).

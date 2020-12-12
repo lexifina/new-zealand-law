@@ -23,6 +23,9 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): section 4
 
+Tariff (PACER Plus) Amendment Act 2018 (2018 No 29):
+Part 1
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90):
