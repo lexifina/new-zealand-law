@@ -82,17 +82,11 @@
 
 > Heading: inserted, on 25 June 2020, by section 37 of the Arms Legislation Act 2020 (2020 No 23).
 
-> Heading: inserted, on 25 June 2020, by section 37 of the Arms Legislation Act 2020 (2020 No 23).
+> Heading: inserted, on 24 December 2020, by section 37 of the Arms Legislation Act 2020 (2020 No 23).
 
 > Heading: inserted, on 25 June 2020, by section 37 of the Arms Legislation Act 2020 (2020 No 23).
 
-> Heading: inserted, on 25 June 2020, by section 48 of the Arms Legislation Act 2020 (2020 No 23).
-
-> Heading: inserted, on 1 November 1992, by section 17 of the Arms Amendment Act 1992 (1992 No 95).
-
-> Heading: replaced, on 25 June 2020, by section 57 of the Arms Legislation Act 2020 (2020 No 23).
-
-> Heading: repealed, on 25 June 2020, by section 64 of the Arms Legislation Act 2020 (2020 No 23).
+> Heading: inserted, on 25 June 2020, by section 37 of the Arms Legislation Act 2020 (2020 No 23).
 
 
 *General restrictions on possession of firearms, airguns, magazines, parts, and ammunition*
@@ -106,10 +100,17 @@
 - [Section 20: Restriction on possession of non-prohibited firearms](sections/0020-restriction-on-possession-of-non-prohibited-firearms.md)
 - [Section 21: Restrictions on possession of airguns](sections/0021-restrictions-on-possession-of-airguns.md)
 - [Section 22: Exemptions](sections/0022-exemptions.md)
+- [Section 22A: Restriction on possession of non-prohibited magazines and non-prohibited parts](sections/0022a-restriction-on-possession-of-non-prohibited-magazines-and-non-prohibit.md)
+- [Section 22B: Restriction on possession of ammunition](sections/0022b-restriction-on-possession-of-ammunition.md)
 
 *Restrictions on possession of pistol carbine conversion kits*
 
 - [Section 22C: Restrictions on possession of pistol carbine conversion kits](sections/0022c-restrictions-on-possession-of-pistol-carbine-conversion-kits.md)
+
+*Restrictions on sale or supply of ammunition*
+
+- [Section 22D: Restrictions on selling or supplying ammunition](sections/0022d-restrictions-on-selling-or-supplying-ammunition.md)
+- [Section 22E: Ammunition seller to keep record of ammunition sales](sections/0022e-ammunition-seller-to-keep-record-of-ammunition-sales.md)
 
 *Restriction on ownership of firearms and restricted weapons by visitors*
 
@@ -118,15 +119,37 @@
 *Restriction on manufacture of prohibited items*
 
 - [Section 22G: Restriction on manufacture of prohibited items](sections/0022g-restriction-on-manufacture-of-prohibited-items.md)
+- [Section 22H: Persons disqualified from holding firearms licence](sections/0022h-persons-disqualified-from-holding-firearms-licence.md)
+
+### Part 5: Firearms licences, endorsements, and permits to possess
+
+> Part 5 heading: inserted, on 24 December 2020, by section 38 of the Arms Legislation Act 2020 (2020 No 23).
+
+> Heading: replaced, on 24 December 2020, by section 38 of the Arms Legislation Act 2020 (2020 No 23).
+
+> Heading: inserted, on 25 June 2020, by section 48 of the Arms Legislation Act 2020 (2020 No 23).
+
+> Heading: inserted, on 1 November 1992, by section 17 of the Arms Amendment Act 1992 (1992 No 95).
+
+> Heading: replaced, on 25 June 2020, by section 57 of the Arms Legislation Act 2020 (2020 No 23).
+
+> Heading: repealed, on 25 June 2020, by section 64 of the Arms Legislation Act 2020 (2020 No 23).
+
 
 *Firearms licences*
 
 - [Section 23: Application for firearms licence](sections/0023-application-for-firearms-licence.md)
 - [Section 24: Issue of firearms licence](sections/0024-issue-of-firearms-licence.md)
+- [Section 24A: Fit and proper person to possess firearm or airgun](sections/0024a-fit-and-proper-person-to-possess-firearm-or-airgun.md)
+- [Section 24B: General conditions of firearms licence](sections/0024b-general-conditions-of-firearms-licence.md)
+- [Section 24C: Special condition of firearms licence relating to sale or supply of ammunition](sections/0024c-special-condition-of-firearms-licence-relating-to-sale-or-supply-of-am.md)
+- [Section 24D: Breach of conditions to which firearms licence is subject](sections/0024d-breach-of-conditions-to-which-firearms-licence-is-subject.md)
 - [Section 25: Duration of firearms licence](sections/0025-duration-of-firearms-licence.md)
 - [Section 26: Production of firearms licence](sections/0026-production-of-firearms-licence.md)
 - [Section 27: Surrender and revocation of firearms licence](sections/0027-surrender-and-revocation-of-firearms-licence.md)
-- [Section 27A: Family violence and firearms licences](sections/0027a-family-violence-and-firearms-licences.md)
+- [Section 27A: Family violence and firearms licences](sections/0027a-family-violence-and-firearms-licences.md) *(repealed)*
+- [Section 27B: Revocation and surrender of licence if holder becomes disqualified](sections/0027b-revocation-and-surrender-of-licence-if-holder-becomes-disqualified.md)
+- [Section 27C: Revocation of suspended firearms licence](sections/0027c-revocation-of-suspended-firearms-licence.md)
 - [Section 28: Effect of revocation or surrender of firearms licence](sections/0028-effect-of-revocation-or-surrender-of-firearms-licence.md)
 
 *Endorsements*
@@ -178,7 +201,7 @@
 - [Section 43: Selling or supplying firearm or airgun to unlicensed person](sections/0043-selling-or-supplying-firearm-or-airgun-to-unlicensed-person.md)
 - [Section 43AA: Selling or supplying prohibited ammunition](sections/0043aa-selling-or-supplying-prohibited-ammunition.md)
 - [Section 43A: Mail order or Internet sale of arms items or ammunition](sections/0043a-mail-order-or-internet-sale-of-arms-items-or-ammunition.md)
-- [Section 43B: Restriction on sales of ammunition](sections/0043b-restriction-on-sales-of-ammunition.md)
+- [Section 43B: Restriction on sales of ammunition](sections/0043b-restriction-on-sales-of-ammunition.md) *(repealed)*
 - [Section 44: Selling or supplying pistol or restricted weapon to person who does not hold permit to import or permit to possess](sections/0044-selling-or-supplying-pistol-or-restricted-weapon-to-person-who-does-no.md)
 - [Section 44AA: Unlawful sale or supply of pistol carbine conversion kit](sections/0044aa-unlawful-sale-or-supply-of-pistol-carbine-conversion-kit.md)
 - [Section 44A: Offence to sell or supply prohibited firearm or prohibited magazine](sections/0044a-offence-to-sell-or-supply-prohibited-firearm-or-prohibited-magazine.md)
@@ -236,6 +259,8 @@
 
 > Heading: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
 
+> Heading: inserted, on 24 December 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
+
 > Heading: inserted, on 25 June 2020, by section 104 of the Arms Legislation Act 2020 (2020 No 23).
 
 
@@ -243,6 +268,10 @@
 
 - [Section 59A: Surrender by licensed dealer of firearms, etc](sections/0059a-surrender-by-licensed-dealer-of-firearms-etc.md)
 - [Section 59B: Voluntary delivery to Police of firearms, etc](sections/0059b-voluntary-delivery-to-police-of-firearms-etc.md)
+- [Section 60: Improvement notices](sections/0060-improvement-notices.md)
+- [Section 60A: Temporary suspension of licence pending possible revocation](sections/0060a-temporary-suspension-of-licence-pending-possible-revocation.md)
+- [Section 60B: Effect of temporary suspension of firearms licence](sections/0060b-effect-of-temporary-suspension-of-firearms-licence.md)
+- [Section 60C: Effect of temporary suspension of dealer’s licence](sections/0060c-effect-of-temporary-suspension-of-dealers-licence.md)
 
 *Search and seizure of firearms*
 
@@ -252,7 +281,10 @@
 
 *Appeals*
 
-- [Section 62: Right of appeal from official decisions](sections/0062-right-of-appeal-from-official-decisions.md)
+- [Section 62: Right of review of official decisions](sections/0062-right-of-review-of-official-decisions.md)
+- [Section 62A: How review to be conducted](sections/0062a-how-review-to-be-conducted.md)
+- [Section 62B: Right of appeal to District Court](sections/0062b-right-of-appeal-to-district-court.md)
+- [Section 62C: Further provisions relating to appeals](sections/0062c-further-provisions-relating-to-appeals.md)
 - [Section 63: Appeal to District Court Judge in respect of compensation](sections/0063-appeal-to-district-court-judge-in-respect-of-compensation.md)
 - [Section 64: Appeal on a question of law](sections/0064-appeal-on-a-question-of-law.md)
 
@@ -318,6 +350,10 @@
 - [Section 89: Operations of advisory group](sections/0089-operations-of-advisory-group.md)
 - [Section 90: Provisions relating to appointment of members of advisory group](sections/0090-provisions-relating-to-appointment-of-members-of-advisory-group.md)
 - [Section 91: Removal of members of advisory group](sections/0091-removal-of-members-of-advisory-group.md)
+
+*Medical assessments*
+
+- [Section 92: Health practitioners may give Police medical reports of persons unfit to use firearm](sections/0092-health-practitioners-may-give-police-medical-reports-of-persons-unfit.md)
 
 *Review of operation of this Act*
 

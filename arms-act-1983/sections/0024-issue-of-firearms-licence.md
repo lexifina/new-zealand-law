@@ -1,17 +1,31 @@
 # Section 24: Issue of firearms licence
 
-- **(1)** Subject to subsection (2), a firearms licence shall be issued if the member of the Police to whom the application is made is satisfied that the applicant—
+- **(1)** Subject to subsection (2), a firearms licence must be issued by a member of the Police to an applicant if the member of the Police is satisfied that—
 
-  - **(a)** is of or over the age of 16 years; and
+  - **(a)** the applicant—
 
-  - **(b)** is a fit and proper person to be in possession of a firearm or airgun.
+    - **(i)** is of or over the age of 16 years; and
 
-- **(2)** A firearms licence shall not be issued to a person if, in the opinion of a commissioned officer of Police, access to any firearm or airgun in the possession of that person is reasonably likely to be obtained by any person—
+    - **(ii)** is a fit and proper person to be in possession of a firearm or an airgun; and
 
-  - **(a)** whose application for a firearms licence or for a permit under section 7 of the Arms Act 1958, or for a certificate of registration under section 9 of the Arms Act 1958 has been refused on the ground that he is not a fit and proper person to be in possession of a firearm or airgun; or
+  - **(b)** either—
 
-  - **(b)** whose certificate of registration as the owner of a firearm has been revoked under section 10 of the Arms Act 1958 on the ground that he is not a fit and proper person to be in possession of a firearm; or
+    - **(i)** the applicant’s storage facilities for their firearms and ammunition have been inspected by a member of the Police and are compliant with the requirements for the secure storage of firearms and ammunition; or
 
-  - **(c)** whose firearms licence has been revoked on the ground that he is not a fit and proper person to be in possession of a firearm or airgun; or
+    - **(ii)** if the applicant is a visitor, a member of the Police is satisfied with the arrangements made by the applicant for the storage of the firearms and ammunition they will possess while in New Zealand.
 
-  - **(d)** who, in the opinion of a commissioned officer of Police, is not a fit and proper person to be in possession of a firearm or airgun.
+- **(2)** A firearms licence must not be issued to an applicant if, in the opinion of a commissioned officer of Police, access to any firearm or an airgun in possession of the applicant is reasonably likely to be obtained by any person who—
+
+  - **(a)** is disqualified from holding a firearms licence; or
+
+  - **(b)** has had their firearms licence revoked on the ground that they are not a fit and proper person to be in possession of a firearm or an airgun; or
+
+  - **(c)** is not a fit and proper person to be in possession of a firearm or an airgun.
+
+- **(3)** As soon as is reasonably practicable after issuing a firearms licence to a person, a member of the Police must notify the person’s health practitioner that a firearms licence has been issued to the person.
+
+- **(4)** Subsection (3) does not apply to an applicant who is a visitor.
+
+## History
+
+- Section 24: replaced, on 24 December 2020, by section 41 of the Arms Legislation Act 2020 (2020 No 23).

@@ -27,8 +27,6 @@ COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 1
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12):
 Part 1
 
-Family Violence Act 2018 (2018 No 46): section 259(1)
-
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 District Court Act 2016 (2016 No 49): section 261
@@ -60,8 +58,6 @@ Anti-Personnel Mines Prohibition Act 1998 (1998 No 111): sections 28, 30
 Postal Services Act 1998 (1998 No 2): section 62(1)
 
 Hazardous Substances and New Organisms Act 1996 (1996 No 30): section 149
-
-Domestic Violence Act 1995 (1995 No 86): section 130(1)
 
 Arms Amendment Act 1992
 
