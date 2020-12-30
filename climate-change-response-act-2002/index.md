@@ -888,6 +888,8 @@
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: United Nations Framework Convention on Climate Change](schedules/0001-united-nations-framework-convention-on-climate-change.md)
 - [Schedule 2: Kyoto Protocol to the United Nations Framework Convention on Climate Change](schedules/0002-kyoto-protocol-to-the-united-nations-framework-convention-on-climate-c.md)
+- [Schedule Annex A](schedules/annex-a.md)
+- [Schedule Annex B](schedules/annex-b.md)
 - [Schedule 2A: Paris Agreement](schedules/0002a-paris-agreement.md)
 - [Schedule 3: Activities with respect to which persons must be participants](schedules/0003-activities-with-respect-to-which-persons-must-be-participants.md)
 - [Schedule 4: Activities with respect to which persons may be participants](schedules/0004-activities-with-respect-to-which-persons-may-be-participants.md)
