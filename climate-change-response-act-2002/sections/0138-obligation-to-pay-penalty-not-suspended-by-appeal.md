@@ -1,12 +1,12 @@
 # Section 138: Obligation to pay penalty not suspended by appeal
 
-- **(1)** The obligation to pay and the right to receive and recover any excess emissions penalty or interest imposed under section 134, 134A, 136, or 137, and the obligation to transfer to a Crown holding account or surrender any additional units under section 136, are not suspended by any review or appeal.
+- **(1)** The obligation to pay and the right to receive and recover any penalty imposed under sections 134 to 134D or interest imposed under section 137 are not suspended by any review or appeal.
 
-- **(2)** If the applicant or appellant is successful in the review or appeal, the amount of any excess emissions penalty or interest paid by the applicant must be refunded to the applicant or appellant by the EPA, and any units not required to be transferred to a Crown holding account or surrendered must be reimbursed in accordance with the procedure specified in section 124.
+- **(2)** If the applicant or appellant is successful in the review or appeal, the amount of any penalty or interest paid by the applicant must be refunded to the applicant or appellant by the EPA, and any units not required to be transferred to a Crown holding account or surrendered must be reimbursed in accordance with the procedure specified in section 124.
 
 - **(3)** However, any obligation on the EPA under subsection (2) is suspended pending the outcome of any appeal filed under section 146.
 
-- **(4)** The EPA must pay interest on any refunded excess emissions penalty and interest calculated in accordance with the following formula:
+- **(4)** The EPA must pay interest on any refunded penalty and interest calculated in accordance with the following formula:
 
 > ((X × Y) ÷ 365) × Z
 
@@ -25,11 +25,12 @@
 ## History
 
 - Section 138: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 138(1): substituted, on 8 December 2009, by section 47(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 138(1): amended, on 1 January 2013, by section 55 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 138(1): replaced, on 1 January 2021, by section 222(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 138(2): substituted, on 8 December 2009, by section 47(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 138(2): amended, on 1 January 2021, by section 222(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 138(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 138(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 138(4): amended, on 1 January 2021, by section 222(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 138(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 138(4) formula item X paragraph (a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 138(4) formula item X paragraph (b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

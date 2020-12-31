@@ -92,9 +92,9 @@
 
   **deforest**, in relation to forest land,—
 
-  - **(a)** means to convert forest land to land that is not forest land; and
+  - **(a)** means to convert forest land to land that is not forest land (*see* section 181, for example); and
 
-  - **(b)** includes clearing forest land, where section 179 applies
+  - **(b)** includes deforestation after forest land is cleared, where section 179 applies
 
   **disposal facility** means any facility, including a landfill,—
 
@@ -679,7 +679,7 @@
 - Section 4(1) *Crown holding account*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *Crown land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *dairy processing*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *deforest*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *deforest*: replaced, on 1 January 2021, by section 211 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *designated operational entity*: repealed, on 23 June 2020, by section 9(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) *disposal facility*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *dispose*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

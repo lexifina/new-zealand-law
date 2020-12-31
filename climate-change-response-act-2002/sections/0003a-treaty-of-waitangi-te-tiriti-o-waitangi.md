@@ -26,6 +26,8 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
   - **(vi)** section 30M (infringement offences):
 
+  - **(via)** section 30W(1)﻿(a) (price of carbon):
+
   - **(vii)** section 60 (exemptions in respect of activities listed in Schedule 3):
 
   - **(viii)** section 60A (exemptions for participants in activity listed in Part 1 of Schedule 4):
@@ -87,6 +89,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3A(ad): inserted, on 14 November 2019, by section 5 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(ae): inserted, on 14 November 2019, by section 5 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(b): replaced, on 23 June 2020, by section 7(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3A(b)﻿(via): inserted, on 1 January 2021, by section 209 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(c): repealed, on 23 June 2020, by section 7(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(d)﻿(i): amended, on 1 January 2013, by section 6 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 3A(e): repealed, on 23 June 2020, by section 7(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

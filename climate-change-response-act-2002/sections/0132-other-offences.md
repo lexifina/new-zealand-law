@@ -6,7 +6,7 @@
 
   - **(b)** refuses to answer any question when required to do so under section 95; or
 
-  - **(c)** is a participant in any year and knowingly fails to comply with section 62 (requirement to collect data or other information, calculate emissions and removals, and keep records); or
+  - **(c)** is a participant in any year and knowingly fails to comply with section 62 (other than by submitting an emissions return containing incorrect calculations); or
 
   - **(d)** knowingly fails to submit an emissions return when required to do so; or
 
@@ -37,6 +37,7 @@
 ## History
 
 - Section 132: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 132(1)﻿(c): amended, on 1 January 2021, by section 219 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(1)﻿(d): amended, on 23 June 2020, by section 117(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 132(1)﻿(da): inserted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 132(1)﻿(da): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

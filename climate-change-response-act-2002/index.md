@@ -275,6 +275,12 @@
 - [Section 30U: Payment of infringement fees](sections/0030u-payment-of-infringement-fees.md)
 - [Section 30V: Reminder notices](sections/0030v-reminder-notices.md)
 
+#### Subpart 4: Regulations setting price of carbon
+
+> Subpart 4: inserted, on 1 January 2021, by section 212 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+- [Section 30W: Regulations setting price of carbon](sections/0030w-regulations-setting-price-of-carbon.md)
+
 ### Part 3: Inventory agency
 
 > Part 3 heading: inserted, on 26 September 2008, by section 35 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -459,6 +465,7 @@
 - [Section 118: Submission of final emissions returns](sections/0118-submission-of-final-emissions-returns.md)
 - [Section 119: Power to extend date for emissions returns](sections/0119-power-to-extend-date-for-emissions-returns.md)
 - [Section 120: Amendment to emissions returns by EPA](sections/0120-amendment-to-emissions-returns-by-epa.md)
+- [Section 120A: Liabilities, penalties, and interest when emissions returns amended](sections/0120a-liabilities-penalties-and-interest-when-emissions-returns-amended.md)
 - [Section 121: Assessment if default made in submitting emissions return](sections/0121-assessment-if-default-made-in-submitting-emissions-return.md)
 - [Section 122: Amendment or assessment presumed to be correct](sections/0122-amendment-or-assessment-presumed-to-be-correct.md)
 - [Section 123: Effect of amendment or assessment](sections/0123-effect-of-amendment-or-assessment.md)
@@ -477,10 +484,14 @@
 - [Section 131: Offence for failure to provide information or documents](sections/0131-offence-for-failure-to-provide-information-or-documents.md)
 - [Section 132: Other offences](sections/0132-other-offences.md)
 - [Section 133: Evasion or similar offences](sections/0133-evasion-or-similar-offences.md)
-- [Section 134: Penalty for failing to surrender or repay units](sections/0134-penalty-for-failing-to-surrender-or-repay-units.md)
-- [Section 134A: Penalty for failing to surrender or repay units when required by notice given under section 134(3)](sections/0134a-penalty-for-failing-to-surrender-or-repay-units-when-required-by-notic.md)
-- [Section 135: Reductions in penalty](sections/0135-reductions-in-penalty.md)
-- [Section 136: Additional penalty for knowing failure to comply](sections/0136-additional-penalty-for-knowing-failure-to-comply.md)
+- [Section 134: Penalty for failing to surrender or repay units by due date](sections/0134-penalty-for-failing-to-surrender-or-repay-units-by-due-date.md)
+- [Section 134A: Penalty for failing to submit emissions return by due date](sections/0134a-penalty-for-failing-to-submit-emissions-return-by-due-date.md)
+- [Section 134B: Penalty for failing to submit annual or closing allocation adjustment by due date](sections/0134b-penalty-for-failing-to-submit-annual-or-closing-allocation-adjustment.md)
+- [Section 134C: Penalty for submitting incorrect emissions return](sections/0134c-penalty-for-submitting-incorrect-emissions-return.md)
+- [Section 134D: Penalty for providing incorrect information in allocation application or adjustment](sections/0134d-penalty-for-providing-incorrect-information-in-allocation-application.md)
+- [Section 135: Date for payment of penalty](sections/0135-date-for-payment-of-penalty.md)
+- [Section 135A: Deferred payment arrangements for payments of penalties](sections/0135a-deferred-payment-arrangements-for-payments-of-penalties.md)
+- [Section 136: Penalties are debt due to Crown](sections/0136-penalties-are-debt-due-to-crown.md)
 - [Section 137: Interest for late payment](sections/0137-interest-for-late-payment.md)
 - [Section 138: Obligation to pay penalty not suspended by appeal](sections/0138-obligation-to-pay-penalty-not-suspended-by-appeal.md)
 - [Section 138A: Penalties to be paid into Crown account](sections/0138a-penalties-to-be-paid-into-crown-account.md)

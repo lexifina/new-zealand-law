@@ -8,7 +8,7 @@
 
   - **(c)** the right of the person to seek a review of the decision under section 144.
 
-- **(2)** A notice under subsection (1) must, if relevant, be accompanied by a penalty notice under section 134(3)﻿(b).
+- **(2)** A notice under subsection (1) must, if relevant, be accompanied by a penalty notice under section 134A or 134C or required by section 120A.
 
 - **(3)** If the amendment or assessment results in a liability for the person to surrender units or any additional units, the participant must surrender those units within 60 working days of the date of the notice under subsection (1).
 
@@ -26,6 +26,7 @@
 
 - Section 123: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 123(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 123(2): amended, on 1 January 2021, by section 216 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 123(3): amended, on 1 January 2013, by section 48(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 123(4): amended, on 1 January 2013, by section 48(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 123(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -24,6 +24,8 @@
 
     - **(ii)** decrease the number of New Zealand units to which the participant is entitled in respect of removal activities.
 
+  - **(c)** if a person submits an emissions return on receiving a notice from the EPA under section 134A(1), the period of 4 or 7 years in which the EPA may amend an emissions return under subsection (1)﻿(a) or (b) starts from the date of submission of the emissions return.
+
 - **(3)** Without limiting subsection (2)﻿(b), that paragraph applies in respect of all emissions returns by a person for an activity if the EPA is satisfied that the person’s application to be registered was fraudulent or wilfully misleading.
 
 ## History
@@ -34,4 +36,5 @@
 - Section 127(1)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 127(1)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 127(2): replaced, on 23 June 2020, by section 115(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 127(2)﻿(c): inserted, on 1 January 2021, by section 217 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 127(3): inserted, on 23 June 2020, by section 115(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

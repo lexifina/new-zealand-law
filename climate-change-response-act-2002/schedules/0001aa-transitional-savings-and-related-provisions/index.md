@@ -39,6 +39,14 @@
 
 - [Clause 14: Cancellation of historic approved overseas units](0014-cancellation-of-historic-approved-overseas-units.md)
 
+#### Subpart 3: Provisions that commence on 1 January 2021
+
+> Schedule 1AA subpart 3: inserted, on 1 January 2021, by section 232(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+- [Clause 15: Existing regulations about price of carbon](0015-existing-regulations-about-price-of-carbon.md)
+- [Clause 16: Penalties](0016-penalties.md)
+- [Clause 17: Penalties for forestry activities before 2023 with liability for lower amounts](0017-penalties-for-forestry-activities-before-2023-with-liability-for-lower.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 14 November 2019, by section 9 of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).

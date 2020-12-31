@@ -18,7 +18,7 @@
 
   - **(d)** the total quantity of emissions and removals reported in emissions returns; and
 
-  - **(e)** subject to subsection (4), the total quantity of emissions by activity and the total quantity of removals by activity reported in emissions returns; and
+  - **(e)**
 
   - **(f)** the number of participants who failed to comply with their obligation to—
 
@@ -36,17 +36,43 @@
 
   - **(k)** the total sum of money paid by the EPA in accordance with section 178A(2)﻿(b)﻿(ii) or (iii).
 
+- **(1A)** The EPA must, for each reporting year, publish information about—
+
+  - **(a)** each qualifying penalty imposed in that reporting year; and
+
+  - **(b)** each qualifying penalty imposed in a previous reporting year that has any amount still owing at any time in that reporting year.
+
+- **(1B)** The information required for each of those penalties is—
+
+  - **(a)** the name of the person on whom the penalty was imposed; and
+
+  - **(b)** the section under which the penalty was imposed; and
+
+  - **(c)** the amount of the penalty; and
+
+  - **(d)** the date on which the last payment for the penalty was due and, if the penalty has been paid in full, the date on which it was paid in full; and
+
+  - **(e)** in the case of a penalty imposed under section 134, the provision under which the person was liable to surrender or repay units; and
+
+  - **(f)** in the case of a penalty imposed under sections 134A to 134D, whether the penalty was imposed for behaviour that was grossly careless or behaviour that was knowing.
+
+- **(1C)** In subsection (1A), **qualifying penalty** means—
+
+  - **(a)** a penalty imposed under section 134; or
+
+  - **(b)** a penalty imposed under sections 134A to 134D, if the EPA is satisfied that the penalty was imposed for behaviour that was grossly careless or knowing.
+
 - **(2)** The EPA—
 
-  - **(a)** must publish the information specified in subsection (1) as soon as practicable after the end of the reporting year; and
+  - **(a)** must publish the information specified in subsections (1) to (1B) as soon as practicable after the end of the reporting year; and
 
-  - **(b)** may publish the information specified in subsection (1), in whole or in part, at any other time and in whatever manner and format that the EPA considers appropriate.
+  - **(b)** may publish the information specified in subsections (1) to (1B), in whole or in part, at any other time and in whatever manner and format that the EPA considers appropriate.
 
 - **(2A)** In this section, **reporting year** means a 12-month period starting on 1 July of one year and ending with the close of 30 June of the following year.
 
 - **(3)**
 
-- **(4)** The EPA is only required to publish the total quantity of emissions and the total quantity of removals in aggregate for the activities in Part 1 of Schedule 4.
+- **(4)**
 
 ## History
 
@@ -54,15 +80,19 @@
 - Section 89 heading: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 89(1): amended, on 23 June 2020, by section 96(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 89(1)﻿(e): amended, on 23 June 2020, by section 96(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 89(1)﻿(e): repealed, on 1 January 2021, by section 213(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(1)﻿(f)﻿(i): amended, on 23 June 2020, by section 96(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(1)﻿(f)﻿(ii): amended, on 23 June 2020, by section 96(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(1)﻿(i): substituted, on 8 December 2009, by section 34(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 89(1)﻿(i): amended, on 1 January 2013, by section 41(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 89(1)﻿(j): inserted, on 1 January 2013, by section 41(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 89(1)﻿(k): inserted, on 1 January 2013, by section 41(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 89(1A): inserted, on 1 January 2021, by section 213(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 89(1B): inserted, on 1 January 2021, by section 213(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 89(1C): inserted, on 1 January 2021, by section 213(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(2): replaced, on 1 January 2013, by section 41(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 89(2)﻿(a): amended, on 1 January 2021, by section 213(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 89(2)﻿(b): amended, on 1 January 2021, by section 213(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 89(2A): inserted, on 1 January 2013, by section 41(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 89(3): repealed, on 23 June 2020, by section 96(5) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 89(4): added, on 8 December 2009, by section 34(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 89(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 89(4): repealed, on 1 January 2021, by section 213(4) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

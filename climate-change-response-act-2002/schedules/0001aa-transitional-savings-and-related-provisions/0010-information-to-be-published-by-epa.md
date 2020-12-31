@@ -18,6 +18,9 @@
 
   - **(b)** does not apply in respect of any other emissions returns in relation to post-1989 forest land during a mandatory emissions returns period commencing before 1 January 2023.
 
+- **(4)** Section 89(1A) and (1B) does not apply in respect of failures or errors made by a person before 1 January 2021.
+
 ## History
 
 - Schedule 1AA clause 10: inserted, on 23 June 2020, by section 198 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 10(4): inserted, on 1 January 2021, by section 232(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

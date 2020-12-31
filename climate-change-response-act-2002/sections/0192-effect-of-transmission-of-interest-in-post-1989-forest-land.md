@@ -19,8 +19,8 @@
 | *Part B* |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | *Existing participant* |  | *Interest entered into* |  | *New participant* |  | *New activity in Part 1 of Schedule 4* |
-| Landowner of post-1989 forest land |  | Registered forestry right over post-1989 forest land in respect of which the person is recorded as a participant |  | Holder of a registered forestry right over post-1989 forest land |  | Being the holder of a registered forestry right over post-1989 forest land |
-| Landowner of post-1989 forest land |  | Registered lease of post-1989 forest land in respect of which the person is recorded as a participant |  | Lessee under a registered lease of post-1989 forest land |  | Being a lessee under a registered lease of post-1989 forest land |
+| Landowner of post-1989 forest land |  | Registered forestry right over post-1989 forest land in respect of which the person is recorded as a participant |  | Holder of a registered forestry right over post-1989 forest land (only if agreed under subsection (1A)) |  | Being the holder of a registered forestry right over post-1989 forest land (only if agreed under subsection (1A)) |
+| Landowner of post-1989 forest land |  | Registered lease of post-1989 forest land in respect of which the person is recorded as a participant |  | Lessee under a registered lease of post-1989 forest land (only if agreed under subsection (1A)) |  | Being a lessee under a registered lease of post-1989 forest land (only if agreed under subsection (1A)) |
 | Landowner of Crown land that is post-1989 forest land |  | Crown conservation contract over post-1989 forest land in respect of which the person is recorded as a participant |  | Party to the Crown conservation contract |  | Being a party to a Crown conservation contract |
 
 | *Part C* |  |  |  |  |  |  |
@@ -30,7 +30,13 @@
 | Leaseholder under a registered lease of post-1989 forest land |  | Registered lease over post-1989 forest land in respect of which the person is recorded as a participant |  | Landowner of the post-1989 forest land |  | Owning post-1989 forest land |
 | Party to a Crown conservation contract |  | Crown conservation contract over post-1989 forest land in respect of which the person is recorded as a participant |  | Landowner of the post-1989 forest land |  | Owning post-1989 forest land. |
 
-- **(2)** In subsections (1) and (3) to (7) and section 193,—
+- **(1A)** Despite subsection (1)﻿(b), if a transferor covered by that paragraph grants a registered forestry right or registered lease described in the second column of Part B of the table in that subsection, this section applies only if, before the date of transmission,—
+
+  - **(a)** the transferor and the transferee have agreed in writing that the transferee is to become the participant in relation to the post-1989 forest land to which the transmitted interest relates; and
+
+  - **(b)** the transferor has given written notice of the agreement to the EPA.
+
+- **(2)** In subsections (1), (1A), and (3) to (7) and section 193,—
 
   - **(a)** **affected carbon accounting area**—
 
@@ -141,6 +147,9 @@
 ## History
 
 - Section 192: substituted, on 8 December 2009, by section 66 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 192(1) table Part B: amended, on 1 January 2021, by section 228(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 192(1A): inserted, on 1 January 2021, by section 228(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 192(2): amended, on 1 January 2021, by section 228(3) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 192(3)﻿(a)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 192(5A): inserted, on 23 June 2020, by section 170 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 192(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

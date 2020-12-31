@@ -12,6 +12,8 @@
 
   - **(e)** section 30M (infringement offences):
 
+  - **(ea)** section 30W(1)﻿(a) (price of carbon):
+
   - **(f)** section 60 (exemptions in respect of activities listed in Schedule 3), unless the Crown has signed a negotiated greenhouse agreement with the person exempted:
 
   - **(g)** section 60A (exemptions for participants in activity listed in Part 1 of Schedule 4):
@@ -42,7 +44,7 @@
 
   - **(r)** section 216 (voluntary reporting or surrender for animals–farmer or fertiliser–farmer activity):
 
-  - **(s)** section 233(4)﻿(a) (methodology for specifying price of carbon):
+  - **(s)**
 
   - **(t)** section 244 (exemptions from payment of synthetic greenhouse gas levy):
 
@@ -81,3 +83,5 @@
 ## History
 
 - Section 3B: inserted, on 23 June 2020, by section 8 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(ea): inserted, on 1 January 2021, by section 210(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)﻿(s): repealed, on 1 January 2021, by section 210(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).

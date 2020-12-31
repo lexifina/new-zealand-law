@@ -136,7 +136,7 @@
 
     - **(i)** surrender units, surrender those units; or
 
-    - **(ii)** repay units, repay those units, by transferring the number of units required to be transferred to a Crown holding account designated by the EPA, and the provisions of sections 134 and 135 apply, with any necessary modifications, as if—
+    - **(ii)** repay units, repay those units, by transferring the number of units required to be transferred to a Crown holding account designated by the EPA, and the provisions of sections 134, 134A, and 134C apply, with any necessary modifications, as if—
 
       - **(A)** the units the person is required to repay were units transferred to the person in error; and
 
@@ -176,6 +176,7 @@
 - Section 189(7A): inserted, on 8 December 2009, by section 65(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(8)﻿(b): amended, on 30 November 2020, by section 206 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 189(8)﻿(d)﻿(i): amended, on 23 June 2020, by section 167(1) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 189(8)﻿(d)﻿(ii): amended, on 1 January 2021, by section 227 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 189(8)﻿(d)﻿(ii): amended, on 23 June 2020, by section 167(2) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 189(8)﻿(d)﻿(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 189(8A): amended, on 1 January 2013, by section 86(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
