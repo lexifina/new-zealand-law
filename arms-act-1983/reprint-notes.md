@@ -67,4 +67,4 @@ Crimes Amendment Act (No 2) 1986 (1986 No 71): section 7
 
 Arms Amendment Act 1985 (1985 No 5)
 
-Arms Act 1983 (1983 No 44): section 65H(1)﻿(a)
+Arms Act 1983 (1983 No 44): sections 65H(1)﻿(a), 74C(3)﻿(a)
