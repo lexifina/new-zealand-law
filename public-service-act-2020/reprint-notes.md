@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service (Border Executive Board) Order 2020
+
 Equal Pay Amendment Act 2020 (2020 No 45): sections 30–32

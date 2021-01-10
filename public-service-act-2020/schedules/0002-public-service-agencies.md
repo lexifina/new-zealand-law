@@ -83,8 +83,14 @@ The Treasury
 
 | *Interdepartmental executive board* |  | *Departments in board’s remit (*see* section 26(2)﻿(b))* |  | *Servicing department* |
 | --- | --- | --- | --- | --- |
+| Border Executive Board |  | Ministry of Business, Innovation, and Employment |  | New Zealand Customs Service |
+|  |  | Ministry of Foreign Affairs and Trade |  |  |
+|  |  | Ministry of Health |  |  |
+|  |  | Ministry for Primary Industries |  |  |
+|  |  | Ministry of Transport |  |  |
+|  |  | New Zealand Customs Service |  |  |
 
-No interdepartmental executive boards have been established as at the date of enactment.
+> Schedule 2 Part 3: amended, on 11 January 2021, by clause 3 of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
 
 ### Part 4: Interdepartmental ventures
 
