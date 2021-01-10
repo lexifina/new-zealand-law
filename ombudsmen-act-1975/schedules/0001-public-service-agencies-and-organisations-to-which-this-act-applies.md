@@ -283,10 +283,11 @@ Treasury
 
 > Schedule 1 Part 1B: inserted, on 7 August 2020, by section 116(2) of the Public Service Act 2020 (2020 No 40).
 
-|  | *Interdepartmental executive board* |  | *Servicing department* |
+| *Interdepartmental executive board* |  | *Servicing department* |  |
 | --- | --- | --- | --- |
+| Border Executive Board |  | New Zealand Customs Service |  |
 
-No interdepartmental executive boards have been established as at the date on which this schedule was inserted into this Act by section 116 of the Public Service Act 2020.
+> Schedule 1 Part 1B: amended, on 11 January 2021, by clause 3 of the Ombudsmen (Border Executive Board) Order 2020 (LI 2020/306).
 
 ### Part 1C: Interdepartmental ventures
 
