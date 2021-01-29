@@ -16,7 +16,7 @@
 
     - **(ii)** provision for consequential amendments to the Treaty of Waitangi Act 1975; and
 
-    - **(iii)** miscellaneous matters relating to the settlement, namely, the exclusion of the law against perpetuities and the timing of actions or matters provided for in this Act.
+    - **(iii)** miscellaneous matters relating to the settlement, namely, the exclusion of the limit on the duration of a trust and the timing of actions or matters provided for in this Act.
 
 - **(4)** Part 2 provides cultural redress for Te Arawa by vesting 14 Te Arawa lakebeds in the Trustees, and includes provisions relating to—
 
@@ -66,4 +66,5 @@
 
 ## History
 
+- Section 5(3)﻿(c)﻿(iii): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 5(4): amended, on 24 October 2019, by section 157 of the Statutes Amendment Act 2019 (2019 No 56).

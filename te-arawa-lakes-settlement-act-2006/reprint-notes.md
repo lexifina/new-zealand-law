@@ -22,12 +22,14 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2019 (2019 No 56):
 Part 44
 
-Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
+Trusts Act 2019 (2019 No 38): section 161
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Maritime Transport Amendment Act 2013 (2013 No 84): section 90
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 
-Treaty of Waitangi Amendment Act 2008 (2008 No 34): section 7
+Treaty of Waitangi Amendment Act 2008 (2008 No 34): section 7
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
