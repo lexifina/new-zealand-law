@@ -18,7 +18,7 @@
 
     - **(iii)** a statement of the effect of the settlement on certain memorials; and
 
-    - **(iv)** miscellaneous matters relating to the settlement, namely, the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
+    - **(iv)** miscellaneous matters relating to the settlement, namely, the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
 
 - **(4)** Parts 2 and 3 provide for cultural redress and include provisions relating to the following matters:
 
@@ -65,3 +65,7 @@
   - **(f)** describe the cultural redress properties:
 
   - **(g)** describe other land related to the cultural redress properties.
+
+## History
+
+- Section 5(3)﻿(c)﻿(iv): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
