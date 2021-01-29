@@ -14,7 +14,7 @@
 
   - **(c)** a statement of the effect of the settlement on certain resumptive memorials; and
 
-  - **(d)** miscellaneous matters relating to the settlement, namely, the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and the fees of the Registrar-General.
+  - **(d)** miscellaneous matters relating to the settlement, namely, the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and the fees of the Registrar-General.
 
 - **(5)** Part 4 authorises the actions necessary to implement certain aspects of the commercial redress.
 
@@ -43,3 +43,7 @@
   - **(b)** a description of the areas over which statutory acknowledgements are made and those for which deeds of recognition may be entered into; and
 
   - **(c)** the texts of the statements by Ngati Tama of their association with the statutory areas.
+
+## History
+
+- Section 5(4)﻿(d): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

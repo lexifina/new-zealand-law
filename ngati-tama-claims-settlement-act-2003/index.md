@@ -45,10 +45,12 @@
 
 #### Subpart 2: Miscellaneous matters
 
+> Heading: replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 
-*Perpetuities*
 
-- [Section 16: Rule against perpetuities does not apply](sections/0016-rule-against-perpetuities-does-not-apply.md)
+*No limit on duration of trusts*
+
+- [Section 16: Limit on duration of trusts does not apply](sections/0016-limit-on-duration-of-trusts-does-not-apply.md)
 
 *Date when actions or matters must occur*
 
