@@ -43,7 +43,7 @@
 - [Section 20: Trust deed for land holding trust](sections/0020-trust-deed-for-land-holding-trust.md)
 - [Section 21: Vesting of Te Rapa and Hopuhopu land in name of Pootatau Te Wherowhero](sections/0021-vesting-of-te-rapa-and-hopuhopu-land-in-name-of-pootatau-te-wherowhero.md)
 - [Section 22: Land holding trust not subject to Te Ture Whenua Maori Act 1993](sections/0022-land-holding-trust-not-subject-to-te-ture-whenua-maori-act-1993.md)
-- [Section 23: Land holding trust not subject to rule against perpetuities](sections/0023-land-holding-trust-not-subject-to-rule-against-perpetuities.md)
+- [Section 23: Land holding trust not subject to maximum duration rule](sections/0023-land-holding-trust-not-subject-to-maximum-duration-rule.md)
 - [Section 24: Establishment of land acquisition trust](sections/0024-establishment-of-land-acquisition-trust.md)
 
 *Appointments to Conservation Board*

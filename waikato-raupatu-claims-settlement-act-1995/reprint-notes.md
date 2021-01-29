@@ -23,6 +23,8 @@ Education and Training Act 2020 (2020 No 38): section 668
 
 Privacy Act 2020 (2020 No 31): section 217
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Treaty of Waitangi Amendment Act 2008 (2008 No 34): section 7
 
 Housing Corporation Amendment Act 2001 (2001 No 37): section 24(1)
