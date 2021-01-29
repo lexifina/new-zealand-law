@@ -16,7 +16,7 @@
 
     - **(iii)** the effect of the settlement on certain resumptive memorials; and
 
-    - **(iv)** miscellaneous matters relating to the settlement, including the exclusion of the law against perpetuities and the timing of actions or matters provided for in this Act.
+    - **(iv)** miscellaneous matters relating to the settlement, including the exclusion of the limit on the duration of a trust and the timing of actions or matters provided for in this Act.
 
 - **(3)** Part 2 provides for cultural redress and includes provisions relating to the following matters:
 
@@ -43,3 +43,7 @@
   - **(b)** describe the areas over which statutory acknowledgements are made:
 
   - **(c)** specify the place names to be altered and assigned.
+
+## History
+
+- Section 5(2)﻿(c)﻿(iv): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
