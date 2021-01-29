@@ -16,7 +16,7 @@
 
 - **(5)** Except as provided by subsection (4), nothing in this section shall be construed to authorise the Māori Trustee to act otherwise than in accordance with the terms and conditions governing his administration of any land or of the proceeds thereof.
 
-- **(6)** A committee recognised by the Māori Trustee pursuant to this section shall not be or be deemed to be an advisory trustee in terms of section 49 of the Trustee Act 1956.
+- **(6)** A committee recognised by the Māori Trustee pursuant to this section shall not be or be deemed to be a special trust adviser in terms of section 74 of the Trusts Act 2019.
 
 ## History
 
@@ -27,4 +27,5 @@
 - Section 14A(3): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 14A(4): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 14A(5): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 14A(6): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 14A(6): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

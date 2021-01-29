@@ -1,6 +1,6 @@
 # Section 28: Investment of Common Fund
 
-- **(1)** Any moneys in the Common Fund may be invested in any securities in which trust funds may be invested by trustees in accordance with the Trustee Act 1956 or in accordance with any other statutory authority:
+- **(1)** Any moneys in the Common Fund may be invested in accordance with the Trusts Act 2019 or in accordance with any other statutory authority:
 
   provided that no moneys shall be invested under the authority of this section on the security of an undivided interest in Maori freehold land.
 
@@ -10,6 +10,6 @@
 
 ## History
 
+- Section 28(1): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 28(1): amended, on 1 October 1989, by section 13(1) of the Maori Affairs Restructuring Act 1989 (1989 No 68).
-- Section 28(1): amended, on 1 January 1957, pursuant to section 89(1) of the Trustee Act 1956 (1956 No 61).
 - Section 28(3): replaced, on 1 July 2009, by section 12 of the Māori Trustee Amendment Act 2009 (2009 No 12).

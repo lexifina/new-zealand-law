@@ -13,7 +13,7 @@
 
 - **(6)** Nothing in this section shall be construed to require payment to the Māori Trustee of money which is retained by any person with the express authority of the person beneficially entitled to the money or which is held subject to any trust or obligation other than a trust or obligation to pay it to that person.
 
-- **(7)** The provisions of this section shall apply notwithstanding any provision of the Unclaimed Money Act 1971, the Lawyers and Conveyancers Act 2006, the Trustee Act 1956, the Real Estate Agents Act 2008, or of any other enactment.
+- **(7)** The provisions of this section shall apply notwithstanding any provision of the Unclaimed Money Act 1971, the Lawyers and Conveyancers Act 2006, the Trusts Act 2019, the Real Estate Agents Act 2008, or of any other enactment.
 
 ## History
 
@@ -25,6 +25,7 @@
 - Section 45A(4): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 45A(5): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 45A(6): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 45A(7): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 45A(7): amended, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 45A(7): amended, on 1 August 2008, pursuant to section 349 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 45A(7): amended (with effect on 1 June 1971), on 16 October 1971, pursuant to section 15(1)﻿(a) of the Unclaimed Money Act 1971 (1971 No 28).

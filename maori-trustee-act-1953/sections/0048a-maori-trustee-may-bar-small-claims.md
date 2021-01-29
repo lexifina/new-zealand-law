@@ -6,7 +6,7 @@
 
 - **(3)** This section shall apply to every such claim, whether arising or made before or after the commencement of this section, and whether the claim is or may be made by any person as creditor or next of kin or beneficiary or otherwise.
 
-- **(4)** The powers given by this section shall be in addition to the powers conferred by section 75 of the Trustee Act 1956.
+- **(4)** The powers given by this section shall be in addition to the powers conferred by section 135 of the Trusts Act 2019.
 
 ## History
 
@@ -14,3 +14,4 @@
 - Section 48A heading: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 48A(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 48A(2): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 48A(4): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

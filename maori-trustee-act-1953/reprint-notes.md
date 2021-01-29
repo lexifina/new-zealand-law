@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Māori Trustee Amendment Act 2009
 
 Real Estate Agents Act 2008 (2008 No 66): section 173
@@ -81,7 +83,5 @@ Public Works Amendment Act 1962 (1962 No 41): section 6(4)
 Maori Purposes Act 1961 (1961 No 129): section 16(1)–(3)
 
 Maori Purposes Act 1960 (1960 No 120): section 21(1)
-
-Trustee Act 1956 (1956 No 61): section 89(1)
 
 Maori Purposes Act 1955 (1955 No 106): section 10
