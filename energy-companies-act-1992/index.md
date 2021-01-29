@@ -23,7 +23,7 @@
 - [Section 11: Voting at meetings](sections/0011-voting-at-meetings.md)
 - [Section 12: Procedure](sections/0012-procedure.md)
 - [Section 13: Application of certain Acts to interim trustees](sections/0013-application-of-certain-acts-to-interim-trustees.md)
-- [Section 14: Trustee Act 1956, etc, not to apply to interim trustees](sections/0014-trustee-act-1956-etc-not-to-apply-to-interim-trustees.md)
+- [Section 14: Trusts Act 2019, etc, not to apply to interim trustees](sections/0014-trusts-act-2019-etc-not-to-apply-to-interim-trustees.md)
 - [Section 15: Board may meet costs and expenses of interim trustees](sections/0015-board-may-meet-costs-and-expenses-of-interim-trustees.md)
 - [Section 16: Salaries and allowances](sections/0016-salaries-and-allowances.md)
 - [Section 17: Amounts of salaries and meeting allowances](sections/0017-amounts-of-salaries-and-meeting-allowances.md)

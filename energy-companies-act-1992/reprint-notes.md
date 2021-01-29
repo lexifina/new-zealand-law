@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Companies Amendment Act 2013 (2013 No 111): section 14

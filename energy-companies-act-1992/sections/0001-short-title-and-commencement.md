@@ -20,4 +20,4 @@
 
 - Section 1(4): section 95 brought into force, on 1 October 1993, by clause 3 of the Energy Companies Act Commencement Order 1993 (SR 1993/322).
 - Section 1(4): section 79 brought into force, on 26 October 1993, by clause 2 of the Energy Companies Act Commencement Order 1993 (SR 1993/322).
-- Section 1(4): sections 89 and 96 brought into force, on 7 October 1994, by the Energy Companies Act Commencement Order 1994 (SR 1994/196).
+- Section 1(4): sections 89 and 96 brought into force, on 7 October 1994, by clause 2 of the Energy Companies Act Commencement Order 1994 (SR 1994/196).
