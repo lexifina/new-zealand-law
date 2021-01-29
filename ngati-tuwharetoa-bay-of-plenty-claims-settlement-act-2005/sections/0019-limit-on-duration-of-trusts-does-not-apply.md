@@ -1,6 +1,6 @@
-# Section 19: Rule against perpetuities does not apply
+# Section 19: Limit on duration of trusts does not apply
 
-Neither the rule against perpetuities nor any relevant provisions of the Perpetuities Act 1964—
+No rule of law or provisions of an Act limiting the duration of a trust, including section 16 of the Trusts Act 2019,—
 
 - **(a)** prescribe or restrict the period during which the governance entity may—
 
@@ -9,3 +9,8 @@ Neither the rule against perpetuities nor any relevant provisions of the Perpetu
   - **(ii)** deal with property (including income derived from property); or
 
 - **(b)** apply to a document entered into to give effect to the deed of settlement (including the deeds that grant rights of first refusal referred to in clauses 6.4.2 and 6.5.1 of the deed of settlement) if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
+
+## History
+
+- Section 19 heading: replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
+- Section 19: amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

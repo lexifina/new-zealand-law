@@ -14,7 +14,7 @@
 
   - **(c)** the effect of the settlement on certain resumptive memorials; and
 
-  - **(d)** miscellaneous matters relating to the settlement, such as the exclusion of the law against perpetuities and the timing of actions or matters provided for in the Act.
+  - **(d)** miscellaneous matters relating to the settlement, such as the exclusion of the limit on the duration of a trust and the timing of actions or matters provided for in the Act.
 
 - **(5)** Part 4 includes provisions relating to the following matters:
 
@@ -43,3 +43,7 @@
   - **(c)** describe the Nohoanga site for the purposes of subpart 5 of Part 4; and
 
   - **(d)** describe the Owhakatihi for the purposes of subpart 6 of Part 4 and set out the Ngāti Tuwharetoa (Bay of Plenty) values relating to the Owhakatihi.
+
+## History
+
+- Section 5(4)﻿(d): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
