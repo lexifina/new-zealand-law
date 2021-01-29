@@ -26,7 +26,7 @@
 - [Section 11: Enactments relating to resumptive memorials on land subject to Ngāti Tūrangitukua claims no longer to apply](sections/0011-enactments-relating-to-resumptive-memorials-on-land-subject-to-ngati-t.md)
 - [Section 12: Removal of resumptive memorials](sections/0012-removal-of-resumptive-memorials.md)
 - [Section 13: Settlement for benefit of Ngāti Tūrangitukua collectively](sections/0013-settlement-for-benefit-of-ngati-turangitukua-collectively.md)
-- [Section 14: Rule against perpetuities not to apply](sections/0014-rule-against-perpetuities-not-to-apply.md)
+- [Section 14: Limit on duration of trusts does not apply](sections/0014-limit-on-duration-of-trusts-does-not-apply.md)
 
 ### Part 4: Transfer of settlement properties
 

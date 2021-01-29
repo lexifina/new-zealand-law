@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 
 Treaty of Waitangi Amendment Act 2008 (2008 No 34): section 7
