@@ -2,7 +2,7 @@
 
 - **(1)** The supervisor of a registered scheme must—
 
-  - **(a)** act honestly in acting as a supervisor; and
+  - **(a)** act honestly and in good faith in acting as a supervisor; and
 
   - **(b)** in exercising its powers and performing its duties as a supervisor, act in the best interests of the scheme participants; and
 
@@ -27,3 +27,7 @@
   - **(b)** the supervisor has the same duties and liability in the performance of its functions as supervisor as it would if it performed those functions as a trustee (except to the extent that those duties are altered by or are inconsistent with this Act).
 
 - **(5)** The duty in subsection (2)﻿(b) is subject to any order of the court made under section 210.
+
+## History
+
+- Section 153(1)﻿(a): amended, on 30 January 2021, by section 169 of the Trusts Act 2019 (2019 No 38).

@@ -24,7 +24,7 @@
 
   - **(c)** a qualified statutory accountant:
 
-  - **(d)** a trustee corporation (as defined in section 2(1) of the Trustee Act 1956):
+  - **(d)** a trustee corporation (as defined in section 2 of the Protection of Personal and Property Rights Act 1988):
 
   - **(e)** a registered bank:
 
@@ -34,3 +34,4 @@
 
 - Section 372(2A): inserted, on 9 August 2017, by section 72 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 372(3)﻿(c): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 372(3)﻿(d): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

@@ -214,6 +214,8 @@
 
 #### Subpart 1: Governance of debt securities
 
+> Heading: inserted, on 30 January 2021, by section 166 of the Trusts Act 2019 (2019 No 38).
+
 - [Section 103: Need for governing document and supervisor for regulated offer of debt security](sections/0103-need-for-governing-document-and-supervisor-for-regulated-offer-of-debt.md)
 
 *Governing document requirements*
@@ -225,6 +227,10 @@
 - [Section 108: Changes to trust deed](sections/0108-changes-to-trust-deed.md)
 - [Section 109: Power to make FMA-approved changes to trust deeds](sections/0109-power-to-make-fma-approved-changes-to-trust-deeds.md)
 - [Section 110: Lodging of changes to trust deed](sections/0110-lodging-of-changes-to-trust-deed.md)
+
+*Application of Trusts Act 2019*
+
+- [Section 110A: Application of Trusts Act 2019](sections/0110a-application-of-trusts-act-2019.md)
 
 *Role of supervisor*
 
@@ -249,6 +255,8 @@
 - [Section 123: Lodging of notice of change of supervisor](sections/0123-lodging-of-notice-of-change-of-supervisor.md)
 
 #### Subpart 2: Governance of managed investment products
+
+> Heading: inserted, on 30 January 2021, by section 170 of the Trusts Act 2019 (2019 No 38).
 
 - [Section 124: Overview](sections/0124-overview.md)
 
@@ -297,6 +305,10 @@
 - [Section 153: General duties applying in exercise of supervisor's functions](sections/0153-general-duties-applying-in-exercise-of-supervisor-s-functions.md)
 - [Section 154: Duty of supervisor to comply with professional standard of care](sections/0154-duty-of-supervisor-to-comply-with-professional-standard-of-care.md)
 - [Section 155: Power of supervisor to engage expert](sections/0155-power-of-supervisor-to-engage-expert.md)
+
+*Application of Trusts Act 2019*
+
+- [Section 155A: Application of Trusts Act 2019](sections/0155a-application-of-trusts-act-2019.md)
 
 *Custodianship of scheme property*
 

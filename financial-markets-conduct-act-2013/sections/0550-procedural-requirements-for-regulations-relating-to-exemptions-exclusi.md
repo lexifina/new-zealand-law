@@ -8,7 +8,9 @@
 
   - **(c)** subsection (2)﻿(c), (d), (da), (db), and (f), be satisfied that the extent of the exemption or exclusion is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
 
-  - **(d)** subsection (2)﻿(g), be satisfied that the extent to which the application of section 534 is reduced is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+  - **(d)** subsection (2)﻿(g), be satisfied that the extent to which the application of section 534 is reduced is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
+
+  - **(e)** subsection (2)﻿(h), have regard to the purpose and principles of the Trusts Act 2019 and be satisfied that the extent to which that Act is disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
 - **(2)** The provisions are—
 
@@ -28,14 +30,19 @@
 
   - **(f)** section 548(1)﻿(d)﻿(i), (ii), and (v) (regulations relating to definitions):
 
-  - **(g)** section 548(1)﻿(h) (regulations may prescribe circumstances in which section 534 does not apply).
+  - **(g)** section 548(1)﻿(h) (regulations may prescribe circumstances in which section 534 does not apply):
+
+  - **(h)** section 548(1)﻿(ha) (regulations may disapply provisions of Trusts Act 2019).
 
 - **(3)** The Minister must, before making a recommendation in relation to section 548(1)﻿(d)﻿(iii) (regulations relating to definition of retirement scheme) in relation to any enactment, have regard to the purposes of that enactment and be satisfied that the extent of the exclusion is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
 ## History
 
 - Section 550(1)﻿(c): amended, on 9 April 2019, by section 50(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 550(1)﻿(d): amended, on 30 January 2021, by section 172(1) of the Trusts Act 2019 (2019 No 38).
+- Section 550(1)﻿(e): inserted, on 30 January 2021, by section 172(2) of the Trusts Act 2019 (2019 No 38).
 - Section 550(2)﻿(b): amended, on 9 August 2017, by section 93 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 550(2)﻿(d): amended, on 9 April 2019, by section 50(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)﻿(da): inserted, on 9 April 2019, by section 50(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)﻿(db): inserted, on 9 April 2019, by section 50(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 550(2)﻿(h): inserted, on 30 January 2021, by section 172(3) of the Trusts Act 2019 (2019 No 38).

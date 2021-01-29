@@ -2,7 +2,7 @@
 
 - **(1)** The supervisor of a debt security must—
 
-  - **(a)** act honestly in acting as a supervisor; and
+  - **(a)** act honestly and in good faith in acting as a supervisor; and
 
   - **(b)** in exercising its powers and performing its duties as a supervisor, act in the best interests of the holders of the debt security; and
 
@@ -21,3 +21,7 @@
 - **(3)** The supervisor is not liable for anything done, or omitted to be done, in good faith in giving effect to a direction to it by holders of the debt security.
 
 - **(4)** The duty in subsection (2)﻿(b) is subject to any order of the court made under section 210.
+
+## History
+
+- Section 112(1)﻿(a): amended, on 30 January 2021, by section 167 of the Trusts Act 2019 (2019 No 38).

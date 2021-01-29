@@ -42,6 +42,14 @@
 
   - **(h)** prescribing circumstances for the purposes of section 534(2):
 
+### Trusts Act 2019 disapplied
+
+  - **(ha)** providing that specified provisions of the Trusts Act 2019 do not apply to a trust, or a class of trusts,—
+
+    - **(i)** that is or will be regulated by or under this Act:
+
+    - **(ii)** that would be regulated by or under this Act except for the fact that an exclusion under Schedule 1 applies:
+
 ### Schedule 3 schemes
 
   - **(i)** prescribing the information that must be prepared and provided under clause 6 of Schedule 3, the times or events referred to in that clause, and the manner of providing the information (including prescribing the manner in which the information is to be presented, calculated, or prepared):
@@ -108,7 +116,7 @@
 
   - **(u)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Subsection (1)﻿(b), (d)﻿(i), (ii), (iii), and (v), and (h) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
+- **(2)** Subsection (1)﻿(b), (d)﻿(i), (ii), (iii), and (v), (h), and (ha) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
 
 - **(3)** Subsection (1)﻿(d)﻿(iii) is repealed on 1 April 2017 (but any regulations made under that subparagraph continue in force despite that repeal).
 
@@ -120,4 +128,7 @@
 - Section 548(1)﻿(d)﻿(ia): inserted, on 9 April 2019, by section 49(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 548(1)﻿(d)﻿(iii): repealed, on 1 April 2017, by section 548(3).
 - Section 548(1)﻿(d)﻿(iva): inserted, on 9 April 2019, by section 49(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 548(1)﻿(ha) heading: inserted, on 30 January 2021, by section 171(1) of the Trusts Act 2019 (2019 No 38).
+- Section 548(1)﻿(ha): inserted, on 30 January 2021, by section 171(1) of the Trusts Act 2019 (2019 No 38).
 - Section 548(1)﻿(ja): inserted, on 9 April 2019, by section 49(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 548(2): amended, on 30 January 2021, by section 171(2) of the Trusts Act 2019 (2019 No 38).
