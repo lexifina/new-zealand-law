@@ -48,10 +48,12 @@
 
 #### Subpart 4: Other matters
 
+> Heading: replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 
-*Perpetuities*
 
-- [Section 18: Rule against perpetuities does not apply](sections/0018-rule-against-perpetuities-does-not-apply.md)
+*No limit on duration of trusts*
+
+- [Section 18: Limit on duration of trusts does not apply](sections/0018-limit-on-duration-of-trusts-does-not-apply.md)
 
 *Timing of actions or matters*
 

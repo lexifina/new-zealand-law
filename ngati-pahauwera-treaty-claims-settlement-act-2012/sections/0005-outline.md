@@ -20,7 +20,7 @@
 
     - **(iii)** the effect of the settlement on certain memorials; and
 
-    - **(iv)** the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
+    - **(iv)** the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
 
 - **(3)** Part 2 provides for cultural redress, including—
 
@@ -57,3 +57,7 @@
   - **(c)** describe the other cultural redress properties that are vested in the trustees of the Ngāti Pāhauwera Tiaki Trust:
 
   - **(d)** set out the requirements for giving notice in relation to the RFR properties.
+
+## History
+
+- Section 5(2)﻿(e)﻿(iv): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
