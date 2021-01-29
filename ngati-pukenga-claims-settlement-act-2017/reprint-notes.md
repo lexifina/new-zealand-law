@@ -21,4 +21,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39): section 11(3)
