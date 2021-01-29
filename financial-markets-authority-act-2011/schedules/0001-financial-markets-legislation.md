@@ -52,6 +52,10 @@ Trustee Companies Act 1967
 
 Trustee Companies Management Act 1975
 
+Trusts Act 2019
+
+> Schedule 1 Part 2: amended, on 30 January 2021, by section 180 of the Trusts Act 2019 (2019 No 38).
+
 > Schedule 1 Part 2: amended, on 30 May 2017, by section 45 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 > Schedule 1 Part 2: amended, on 1 December 2014, by section 72(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
