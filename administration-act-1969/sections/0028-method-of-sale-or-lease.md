@@ -1,7 +1,13 @@
 # Section 28: Method of sale or lease
 
-The provisions of sections 14 to 18 of the Trustee Act 1956 shall, so far as they are applicable and with any necessary modifications, apply to any sale or lease under sections 26 and 27 as if the sale or lease were under the said sections 14 to 18 of the Trustee Act 1956:
+- **(1)** An administrator exercising a power to sell or lease an estate or part of an estate under section 26 or 27 has all of the powers necessary to give effect to the sale or lease.
 
-provided that nothing in this section shall restrict the term of any lease which may be granted under section 26:
+- **(2)** However,—
 
-provided also that land of any value may be sold or leased under section 26, or may be sold under section 27 without the consent of the court.
+  - **(a)** nothing in this section restricts the term of a lease granted under section 26; and
+
+  - **(b)** land of any value may be sold or leased under section 26 or sold under section 27 without the consent of the court.
+
+## History
+
+- Section 28: replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

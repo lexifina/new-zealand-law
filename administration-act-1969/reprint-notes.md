@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): section 55

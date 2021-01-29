@@ -8,6 +8,8 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
 - [Section 4: Application of Parts 1, 2, and 4](sections/0004-application-of-parts-1-2-and-4.md)
+- [Section 4A: Age of majority](sections/0004a-age-of-majority.md)
+- [Section 4B: Application of Trusts Act 2019](sections/0004b-application-of-trusts-act-2019.md)
 
 ### Part 1: Administration by administrator
 

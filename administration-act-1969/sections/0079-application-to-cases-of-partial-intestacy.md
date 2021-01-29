@@ -14,7 +14,7 @@
 
   - **(b)** as not including a reference to a beneficial interest in any personal chattels.
 
-- **(4)** For the purposes of the foregoing provisions of this section the administrator may ascertain and fix the value of the said beneficial interest in accordance with section 28 of the Trustee Act 1956, and no action shall lie against the administrator if he or she distributes the estate in accordance with the value that he or she has honestly and reasonably so fixed.
+- **(4)** For the purposes of the foregoing provisions of this section the administrator may ascertain and fix the value of the said beneficial interest, and no action shall lie against the administrator if he or she distributes the estate in accordance with the value that he or she has honestly and reasonably so fixed.
 
 ## History
 
@@ -23,3 +23,4 @@
 - Section 79(2): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2001 (2001 No 6).
 - Section 79(2)﻿(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2005 (2005 No 4).
 - Section 79(2)﻿(a): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 79(4): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

@@ -16,6 +16,8 @@
 
   **estate** means real and personal property of every kind, including things in action
 
+  **full age** means 18 years or older
+
   **goods** has the same meaning as in the Credit Contracts and Consumer Finance Act 2003
 
   **hire purchase agreement** means an agreement under which goods are let or hired with an option to purchase and an agreement for the purchase of goods by instalment payments (whether the agreement describes the payments as rent or hire or otherwise) under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid; and—
@@ -32,6 +34,8 @@
 
   **Maori** means a Maori within the meaning of Te Ture Whenua Maori Act 1993
 
+  **minor** means a person who is under 18 years, and **minority** has a corresponding meaning
+
   **personal chattels**, in relation to any person who has died, means all vehicles, boats, and aircraft and their accessories, garden effects, horses, stable furniture and effects, domestic animals, plate, plated articles, linen, china, glass, books, pictures, prints, furniture, jewellery, articles of household or personal use or ornament, musical and scientific instruments and apparatus, wines, liquors, and consumable stores, which immediately before his or her death were owned by him or her or in which immediately before his or her death he or she had an interest as debtor under a security interest as defined in the Personal Property Securities Act 1999, or as purchaser under a hire purchase agreement; but does not include any chattels used exclusively or principally at the death of the deceased for business purposes or money or securities for money
 
   **real estate** means lands, tenements, and hereditaments, corporeal or incorporeal, and whether in possession, reversion, remainder, or expectancy; and any estate or interest in them or any of them, whether freehold or chattel interests; and any possibility, right, or title of entry or action in or concerning them or any of them
@@ -43,6 +47,8 @@
   **securities** includes stocks, funds, shares, and convertible notes
 
   **surviving de facto partner**, in relation to a deceased person, means a person who was living in a de facto relationship with the deceased person at the date of his or her death
+
+  **testamentary expense** includes any fee or amount that is payable to a trustee in respect of the administration of the estate of a deceased person
 
   **trustee company** means a trustee company within the meaning of the Trustee Companies Act 1967
 
@@ -58,12 +64,15 @@
 
 - Section 2(1) *court*: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2(1) *de facto relationship*: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 4 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 2(1) *full age*: inserted, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 2(1) *goods*: inserted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) *hire purchase agreement*: inserted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) *Maori*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) *minor*: inserted, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 2(1) *personal chattels*: amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) *personal chattels*: amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 2(1) *personal chattels*: amended, on 1 January 1971, by section 2 of the Administration Amendment Act 1970 (1970 No 45).
 - Section 2(1) *Registrar*: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2(1) *surviving de facto partner*: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 4 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 2(1) *testamentary expense*: inserted, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 2(1) *trustee corporation*: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
