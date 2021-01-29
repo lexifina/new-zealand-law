@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
