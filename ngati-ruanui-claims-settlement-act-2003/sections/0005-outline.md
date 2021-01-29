@@ -14,7 +14,7 @@
 
   - **(c)** the effect of the settlement on certain resumptive memorials; and
 
-  - **(d)** miscellaneous matters relating to the settlement, such as the exclusion of the law against perpetuities and the timing of actions and matters provided for in the Act.
+  - **(d)** miscellaneous matters relating to the settlement, such as the exclusion of the limit on the duration of a trust and the timing of actions and matters provided for in the Act.
 
 - **(5)** Part 4 sets out provisions relating to the transfer of commercial redress properties and related matters.
 
@@ -53,3 +53,7 @@
   - **(e)** the place name to be altered and place names to be assigned; and
 
   - **(f)** Ngati Ruanui statements of association with Nga Taonga a Tane raua ko Tangaroa and purangi.
+
+## History
+
+- Section 5(4)﻿(d): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
