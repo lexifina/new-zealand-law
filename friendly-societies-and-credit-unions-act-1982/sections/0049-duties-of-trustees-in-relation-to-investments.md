@@ -2,7 +2,7 @@
 
 - **(1)** The trustees of a registered society or branch may, with the consent given either generally or specifically by the committee or by a resolution of a majority of the members of the society or branch entitled to vote and voting on the matter, from time to time invest the funds of the society or branch or any part of them in accordance with this Act.
 
-- **(2)** Without limiting the matters to which a trustee may have regard pursuant to Part 2 of the Trustee Act 1956, in the exercise of his powers of investment a trustee of a registered society or branch shall have regard—
+- **(2)** Without limiting the matters to which a trustee may have regard under section 59 of the Trusts Act 2019, in the exercise of his powers of investment a trustee of a registered society or branch shall have regard—
 
   - **(a)** to the need to ensure that sufficient funds are readily available to meet the operating expenses and other outgoings of the society or branch:
 
@@ -21,4 +21,5 @@
 ## History
 
 - Section 49(1): amended, on 30 May 2017, by section 103 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 49(2): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 49(2): amended, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).

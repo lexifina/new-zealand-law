@@ -25,6 +25,8 @@ COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 1
 
 Partnership Law Act 2019 (2019 No 53): section 86
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Friendly Societies and Credit Unions (Specified Date) Order 2018
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018
