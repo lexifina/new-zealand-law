@@ -14,4 +14,8 @@
 
   - **(b)** in any way represents that the person is ready to carry, or is carrying, on the business of motor vehicle trading.
 
-- **(3)** Subsection (1)﻿(b) does not apply to any trustee corporation (within the meaning of section 2(1) of the Trustee Act 1956) acting in the capacity of executor, administrator, trustee, guardian, committee, manager, agent, attorney, or liquidator, or in any fiduciary capacity, unless the trustee corporation is acting on behalf of the same person or estate.
+- **(3)** Subsection (1)﻿(b) does not apply to any trustee corporation (within the meaning of section 9 of the Trusts Act 2019) acting in the capacity of executor, administrator, trustee, guardian, committee, manager, agent, attorney, or liquidator, or in any fiduciary capacity, unless the trustee corporation is acting on behalf of the same person or estate.
+
+## History
+
+- Section 8(3): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

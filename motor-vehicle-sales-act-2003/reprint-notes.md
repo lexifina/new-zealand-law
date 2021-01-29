@@ -28,6 +28,8 @@ Part 24
 
 Partnership Law Act 2019 (2019 No 53): section 86
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 13
 
