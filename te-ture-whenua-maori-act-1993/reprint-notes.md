@@ -27,6 +27,8 @@ Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
 Contempt of Court Act 2019 (2019 No 44): section 29
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Māori Purposes Act 2017 (2017 No 18):

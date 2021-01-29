@@ -10,13 +10,13 @@
 
     - **(iii)** circumstances in which those trustees or any of them may be removed from office by the court:
 
-    - **(iv)** powers, authorities, and discretions that may be exercised by those trustees (in addition to those conferred on them by this Act) and the manner in which those trustees or any of them may exercise their powers, authorities, and discretions (including those conferred on them by this Act or the Trustee Act 1956 or both):
+    - **(iv)** powers, authorities, and discretions that may be exercised by those trustees (in addition to those conferred on them by this Act) and the manner in which those trustees or any of them may exercise their powers, authorities, and discretions (including those conferred on them by this Act or the Trusts Act 2019 or both):
 
-    - **(v)** powers, authorities, and discretions conferred by the Trustee Act 1956 that may not be exercised by those trustees:
+    - **(v)** powers, authorities, and discretions conferred by the Trusts Act 2019 that may not be exercised by those trustees:
 
     - **(vi)** conditions that must be complied with by those trustees:
 
-  - **(b)** authorise the court to exercise in relation to those trustees (but not to the exclusion of the High Court) any of the powers and authorities conferred on the High Court by the Trustee Act 1956.
+  - **(b)** authorise the court to exercise in relation to those trustees (but not to the exclusion of the High Court) any of the powers and authorities conferred on the High Court by the Trusts Act 2019.
 
 - **(2)** Nothing in subsection (1) limits—
 
@@ -27,3 +27,6 @@
 ## History
 
 - Section 338A: inserted, on 11 April 2001, by section 18 of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 338A(1)﻿(a)﻿(iv): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
+- Section 338A(1)﻿(a)﻿(v): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
+- Section 338A(1)﻿(b): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

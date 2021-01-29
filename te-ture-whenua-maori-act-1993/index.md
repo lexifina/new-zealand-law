@@ -432,7 +432,7 @@
 - [Section 232: Reports of trustees of kai tiaki trusts](sections/0232-reports-of-trustees-of-kai-tiaki-trusts.md)
 - [Section 233: Reports required where Māori Trustee trustee of kai tiaki trust](sections/0233-reports-required-where-maori-trustee-trustee-of-kai-tiaki-trust.md)
 - [Section 234: Kai tiaki trusts to be reviewed periodically](sections/0234-kai-tiaki-trusts-to-be-reviewed-periodically.md)
-- [Section 235: Trusts not subject to rule against perpetuities](sections/0235-trusts-not-subject-to-rule-against-perpetuities.md)
+- [Section 235: Trusts not subject to limit on duration](sections/0235-trusts-not-subject-to-limit-on-duration.md)
 
 *Provisions relating to trusts generally*
 
