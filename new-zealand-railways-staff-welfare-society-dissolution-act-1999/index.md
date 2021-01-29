@@ -19,7 +19,7 @@
 - [Section 7: Trustees](sections/0007-trustees.md)
 - [Section 8: Matters to be included in trust deed](sections/0008-matters-to-be-included-in-trust-deed.md)
 - [Section 9: Purposes of charitable trust](sections/0009-purposes-of-charitable-trust.md)
-- [Section 10: Charitable trust subject to Trustee Act 1956](sections/0010-charitable-trust-subject-to-trustee-act-1956.md)
+- [Section 10: Charitable trust subject to Trusts Act 2019](sections/0010-charitable-trust-subject-to-trusts-act-2019.md)
 
 *Other matters*
 

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 New Zealand Railways Staff Welfare Society Dissolution Act Commencement Order 1999
