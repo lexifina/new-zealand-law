@@ -14,7 +14,7 @@
 
   - **(c)** the effect of the settlement of the Ngāti Awa historical claims on certain resumptive memorials; and
 
-  - **(d)** miscellaneous matters relating to the settlement of the Ngāti Awa historical claims and the ancillary claims, such as the exclusion of the law against perpetuities and the timing of actions and matters provided for in the Act.
+  - **(d)** miscellaneous matters relating to the settlement of the Ngāti Awa historical claims and the ancillary claims, such as the exclusion of the limit on the duration of a trust and the timing of actions and matters provided for in the Act.
 
 - **(5)** Part 4 deals with cultural redress in relation to the Ngāti Awa historical claims, and includes provisions relating to the following matters:
 
@@ -58,3 +58,7 @@
   - **(d)** list place names to be altered and a place name to be assigned:
 
   - **(e)** describe Pukaahu, the Rangitaiki 60C settlement land, and the Waiohau settlement land for the purposes of the ancillary claims.
+
+## History
+
+- Section 5(4)﻿(d): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
