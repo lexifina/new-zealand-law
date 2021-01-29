@@ -20,7 +20,7 @@
 
   - **(h)** a territorial authority (whether or not expressly authorised by an enactment other than this Act to hold a licence); or
 
-  - **(i)** a trustee within the meaning of the Trustee Act 1956.
+  - **(i)** a trustee within the meaning of the Trusts Act 2019.
 
 - **(2)** A manager acting for a person pursuant to a property order made under the Protection of Personal and Property Rights Act 1988 can hold an on-licence, an off-licence, a special licence, or licences of 2 or all of those kinds, if the order authorises the manager to do so.
 
@@ -40,3 +40,4 @@
 
 - Section 28(1)﻿(ba): inserted, on 13 December 2016, by section 5(1) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
 - Section 28(1)﻿(f): amended, on 13 December 2016, by section 5(2) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
+- Section 28(1)﻿(i): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

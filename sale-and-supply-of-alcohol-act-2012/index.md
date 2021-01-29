@@ -660,7 +660,7 @@
 *Miscellaneous*
 
 - [Section 393: Liability of community trust to taxes](sections/0393-liability-of-community-trust-to-taxes.md)
-- [Section 394: Application of Trustee Act 1956](sections/0394-application-of-trustee-act-1956.md)
+- [Section 394: Application of Trusts Act 2019](sections/0394-application-of-trusts-act-2019.md)
 - [Section 395: Application of Local Authorities (Members' Interests) Act 1968](sections/0395-application-of-local-authorities-members-interests-act-1968.md)
 - [Section 396: Application of Local Government Official Information and Meetings Act 1987](sections/0396-application-of-local-government-official-information-and-meetings-act.md)
 
