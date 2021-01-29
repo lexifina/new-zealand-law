@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): section 161
+
 New Zealand Horticulture Export Authority Amendment Act 2016
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
@@ -43,7 +45,7 @@ New Zealand Horticulture Export Authority Amendment Act 1992
 
 Judicature Amendment Act 1991 (1991 No 60): section 3(5)
 
-National Provident Fund Restructuring Act 1990 (1990 No 126): section 80
+National Provident Fund Restructuring Act 1990 (1990 No 126): section 80
 
 Land Tax Amendment Act 1989 (1989 No 50): section 10
 
