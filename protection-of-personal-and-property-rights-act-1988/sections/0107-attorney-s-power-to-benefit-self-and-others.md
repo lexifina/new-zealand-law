@@ -12,7 +12,7 @@
 
     - **(ii)** any payments of a kind described in subsection (2):
 
-    - **(iii)** if acting under an enduring power of attorney in relation to the donor's property, any loan or advance or other investment of the donor's property that a trustee could make of trust funds under section 13A of the Trustee Act 1956.
+    - **(iii)** if acting under an enduring power of attorney in relation to the donor's property, any loan or advance or other investment of the donor's property that a trustee could make of trust property under section 58 of the Trusts Act 2019.
 
 - **(2)** The payments referred to in subsection (1)﻿(c)﻿(ii) are payments (being payments for which receipts or other evidence are provided by the attorney) of—
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 107: substituted, on 25 September 2008, by section 22 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 107(1)﻿(c)﻿(iii): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

@@ -23,6 +23,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): section 97
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Courts Matters Act 2018 (2018 No 50):
 Part 4 subpart 10
 
