@@ -47,7 +47,7 @@
 
 *Miscellaneous matters*
 
-- [Section 20: Rule against perpetuities does not apply](sections/0020-rule-against-perpetuities-does-not-apply.md)
+- [Section 20: Limit on duration of trusts does not apply](sections/0020-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 21: Access to deed of settlement](sections/0021-access-to-deed-of-settlement.md)
 
 ### Part 2: Cultural redress
