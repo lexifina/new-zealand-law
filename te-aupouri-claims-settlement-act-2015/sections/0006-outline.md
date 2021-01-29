@@ -24,7 +24,7 @@
 
     - **(iii)** the effect of the settlement on certain memorials; and
 
-    - **(iv)** the exclusion of the law against perpetuities; and
+    - **(iv)** the exclusion of the limit on the duration of a trust; and
 
     - **(v)** access to the deed of settlement.
 
@@ -71,3 +71,7 @@
   - **(e)** Schedule 5 sets out provisions that apply to notices given in relation to RFR land:
 
   - **(f)** Schedule 6 provides for the transfer of certain assets of Te Aupouri Maori Trust Board.
+
+## History
+
+- Section 6(2)﻿(g)﻿(iv): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

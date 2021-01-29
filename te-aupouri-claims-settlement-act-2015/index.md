@@ -46,7 +46,7 @@
 
 *Miscellaneous matters*
 
-- [Section 19: Rule against perpetuities does not apply](sections/0019-rule-against-perpetuities-does-not-apply.md)
+- [Section 19: Limit on duration of trusts does not apply](sections/0019-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 20: Access to deed of settlement](sections/0020-access-to-deed-of-settlement.md)
 - [Section 21: Provisions of other Acts that have same effect](sections/0021-provisions-of-other-acts-that-have-same-effect.md)
 
