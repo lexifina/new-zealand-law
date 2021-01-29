@@ -16,4 +16,8 @@ Be it therefore enacted as follows:
 
 - **(2)** All money paid into the Fund as aforesaid shall, except for the purpose of investment as hereinafter provided, be retained in the Fund for all time as an endowment in aid of the Council's General Account.
 
-- **(3)** The money in the Fund shall as soon as practicable be invested by the Council in investments authorised for the time being as trustee investments under the Trustee Act 1956, and the income earned from any such investment shall be transferred to the District Fund Account of the Council to the credit of the General Account and be used for the general purposes of the Borough.
+- **(3)** The money in the Fund shall as soon as practicable be invested by the Council, and the income earned from any such investment shall be transferred to the District Fund Account of the Council to the credit of the General Account and be used for the general purposes of the Borough.
+
+## History
+
+- Section 7(3): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
