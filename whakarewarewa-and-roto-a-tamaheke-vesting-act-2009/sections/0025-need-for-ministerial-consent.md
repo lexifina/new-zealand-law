@@ -10,7 +10,7 @@
 
   - **(d)** the Reserve or Reserves in question (**relevant Reserves**) remain reserves under the Reserves Act 1977 at the time of the subdivision and transfer.
 
-- **(2)** The Minister of Māori Affairs must give the certificate required by subsection (1)(c) if he or she is satisfied that the subdivision and transfer complies with the conditions set out in the vesting deed, but no more than 1 certificate may be given for the purposes of this section.
+- **(2)** The Minister of Māori Affairs must give the certificate required by subsection (1)﻿(c) if he or she is satisfied that the subdivision and transfer complies with the conditions set out in the vesting deed, but no more than 1 certificate may be given for the purposes of this section.
 
 - **(3)** If this section applies, section 11 and Part 10 of the Resource Management Act 1991 do not apply to the subdivision and transfer or to any matter incidental to or required for the purpose of it.
 

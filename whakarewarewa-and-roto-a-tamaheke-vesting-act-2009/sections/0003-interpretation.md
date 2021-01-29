@@ -12,7 +12,7 @@ In this Act, unless the context otherwise requires,—
 
 **closed roads** means the land described by that name in Schedule 1
 
-**existing Arikikapakapa lease** means the lease held in computer interest register SA2021/47, as varied by the registrable variation of lease mentioned in section 108(9)(b) of the Affiliate Te Arawa Act and entered into between the Crown and MACI in accordance with that Act
+**existing Arikikapakapa lease** means the lease held in computer interest register SA2021/47, as varied by the registrable variation of lease mentioned in section 108(9)﻿(b) of the Affiliate Te Arawa Act and entered into between the Crown and MACI in accordance with that Act
 
 **existing Arikikapakapa section 101 lease** means the registrable lease of the Arikikapakapa section 101 land granted by the Crown to MACI in accordance with the Affiliate Te Arawa Act
 

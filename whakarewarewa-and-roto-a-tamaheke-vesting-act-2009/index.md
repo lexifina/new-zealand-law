@@ -52,7 +52,7 @@
 
 *Miscellaneous*
 
-- [Section 22: Rule against perpetuities does not apply to joint trust](sections/0022-rule-against-perpetuities-does-not-apply-to-joint-trust.md)
+- [Section 22: Limit on duration of trusts does not apply to joint trust](sections/0022-limit-on-duration-of-trusts-does-not-apply-to-joint-trust.md)
 - [Section 23: Election of joint trustees to become Māori authority](sections/0023-election-of-joint-trustees-to-become-maori-authority.md)
 - [Section 24: Application of intra-Crown payments](sections/0024-application-of-intra-crown-payments.md)
 
@@ -78,7 +78,7 @@
 
 *Miscellaneous*
 
-- [Section 33: Rule against perpetuities does not apply to first transferees](sections/0033-rule-against-perpetuities-does-not-apply-to-first-transferees.md)
+- [Section 33: Limit on duration of trusts does not apply to first transferees](sections/0033-limit-on-duration-of-trusts-does-not-apply-to-first-transferees.md)
 - [Section 34: Election of first transferees to become Māori authorities](sections/0034-election-of-first-transferees-to-become-maori-authorities.md)
 
 ### Schedules

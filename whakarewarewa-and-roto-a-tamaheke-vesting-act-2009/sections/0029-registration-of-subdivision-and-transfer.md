@@ -16,7 +16,7 @@
 
 - **(3)** Subsection (1) is subject to the completion of any survey necessary to create the computer freehold register for the resulting parcel of land.
 
-- **(4)** Without prejudice to the generality of subsection (1)(b), the Registrar-General must, for each resulting parcel of land,—
+- **(4)** Without prejudice to the generality of subsection (1)﻿(b), the Registrar-General must, for each resulting parcel of land,—
 
   - **(a)** amend the notification recording that the land is subject to the relevant suspension provision, so that it has effect subject to section 27 of this Act; and
 

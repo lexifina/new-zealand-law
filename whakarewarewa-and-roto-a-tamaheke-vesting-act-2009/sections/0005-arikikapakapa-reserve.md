@@ -22,6 +22,6 @@
 
     - **(ii)** the Tourist and Health Resorts Control Act 1908 ceases to apply to the Southern Arikikapakapa Reserve.
 
-- **(5)** Sections 24 and 25 of the Reserves Act 1977 (which relate to the revocation of reserves) do not apply to the revocation under subsection (4)(a).
+- **(5)** Sections 24 and 25 of the Reserves Act 1977 (which relate to the revocation of reserves) do not apply to the revocation under subsection (4)﻿(a).
 
 - **(6)** The reference in Schedule 2 of the Tourist and Health Resorts Control Act 1908 to the Arikikapakapa Reserve is to be read subject to the provisions of this section.

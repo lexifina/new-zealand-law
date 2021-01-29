@@ -24,12 +24,12 @@
 
   - **(d)** that the land is subject to section 20 of this Act.
 
-- **(5)** A notification made under subsection (4)(a) is to be treated as having been made in compliance with section 24D(1) of the Conservation Act 1987.
+- **(5)** A notification made under subsection (4)﻿(a) is to be treated as having been made in compliance with section 24D(1) of the Conservation Act 1987.
 
 - **(6)** If the reservation of the Southern Arikikapakapa Reserve under this Part is revoked in relation to the whole of the land comprised in the Reserve,—
 
-  - **(a)** the Director-General of Conservation must apply in writing to the Registrar-General of Land to remove the notifications made under subsection (4)(b), (c), and (d) from the computer freehold register for the Southern Arikikapakapa Reserve; and
+  - **(a)** the Director-General of Conservation must apply in writing to the Registrar-General of Land to remove the notifications made under subsection (4)﻿(b), (c), and (d) from the computer freehold register for the Southern Arikikapakapa Reserve; and
 
   - **(b)** the Registrar-General must comply with any such application.
 
-- **(7)** If the reservation of the Southern Arikikapakapa Reserve under this Part is revoked in relation to a part of the land comprised in the Reserve, the Registrar-General of Land must ensure that the notifications made under subsection (4)(b), (c), and (d) remain only on the computer freehold register for the part of the land that remains a reserve.
+- **(7)** If the reservation of the Southern Arikikapakapa Reserve under this Part is revoked in relation to a part of the land comprised in the Reserve, the Registrar-General of Land must ensure that the notifications made under subsection (4)﻿(b), (c), and (d) remain only on the computer freehold register for the part of the land that remains a reserve.

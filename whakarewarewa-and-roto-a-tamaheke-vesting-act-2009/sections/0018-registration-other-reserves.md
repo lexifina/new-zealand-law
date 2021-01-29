@@ -18,8 +18,8 @@
 
 - **(3)** If the reservation under the Affiliate Te Arawa Act of either of those Reserves is revoked in relation to the whole of the land comprised in the Reserve,—
 
-  - **(a)** the Director-General of Conservation must apply in writing to the Registrar-General of Land to remove the notification made under subsection (2)(b) from the computer freehold register for that Reserve; and
+  - **(a)** the Director-General of Conservation must apply in writing to the Registrar-General of Land to remove the notification made under subsection (2)﻿(b) from the computer freehold register for that Reserve; and
 
   - **(b)** the Registrar-General must comply with any such application.
 
-- **(4)** If the reservation under the Affiliate Te Arawa Act of either of those Reserves is revoked in relation to a part of the land comprised in the Reserve, the Registrar-General of Land must ensure that the notification made under subsection (2)(b) remains only on the computer freehold register for the part of the land comprised in that Reserve that remains a reserve.
+- **(4)** If the reservation under the Affiliate Te Arawa Act of either of those Reserves is revoked in relation to a part of the land comprised in the Reserve, the Registrar-General of Land must ensure that the notification made under subsection (2)﻿(b) remains only on the computer freehold register for the part of the land comprised in that Reserve that remains a reserve.
