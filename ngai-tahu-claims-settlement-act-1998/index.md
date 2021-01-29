@@ -700,7 +700,7 @@
 - [Section 463: Enactments relating to resumptive memorials on land within Ngāi Tahu claim area no longer to apply](sections/0463-enactments-relating-to-resumptive-memorials-on-land-within-ngai-tahu-c.md)
 - [Section 464: Removal of resumptive memorials](sections/0464-removal-of-resumptive-memorials.md)
 - [Section 465: Maori Trust Boards Act 1955](sections/0465-maori-trust-boards-act-1955.md)
-- [Section 466: Rule against perpetuities not to apply](sections/0466-rule-against-perpetuities-not-to-apply.md)
+- [Section 466: Limit on duration of trusts does not apply](sections/0466-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 467: Settlement for benefit of Ngāi Tahu Whānui collectively](sections/0467-settlement-for-benefit-of-ngai-tahu-whanui-collectively.md)
 
 ### Part 17: Miscellaneous
