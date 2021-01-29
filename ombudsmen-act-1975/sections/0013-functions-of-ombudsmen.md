@@ -22,7 +22,7 @@
 
     provided that the Ombudsman may conduct an investigation (not being an investigation relating to any decision, recommendation, act, or omission to which any other paragraph of this subsection applies) notwithstanding that the complainant has or had such right if by reason of special circumstances it would be unreasonable to expect him to resort or have resorted to it:
 
-  - **(b)** any decision, recommendation, act, or omission of any person in his capacity as a trustee within the meaning of the Trustee Act 1956:
+  - **(b)** any decision, recommendation, act, or omission of any person in his capacity as a trustee within the meaning of the Trusts Act 2019:
 
   - **(c)** any decision, recommendation, act, or omission of any person acting as legal adviser to the Crown pursuant to the rules for the time being approved by the Government for the conduct of Crown legal business, or acting as counsel for the Crown in relation to any proceedings:
 
@@ -41,6 +41,7 @@
 - Section 13(1): amended, on 7 August 2020, by section 114(1) of the Public Service Act 2020 (2020 No 40).
 - Section 13(1): amended, on 7 August 2020, by section 114(2) of the Public Service Act 2020 (2020 No 40).
 - Section 13(2): amended, on 7 August 2020, by section 114(2) of the Public Service Act 2020 (2020 No 40).
+- Section 13(7)﻿(b): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 13(7)﻿(d): replaced, on 1 April 1989, by section 39(1) of the Independent Police Conduct Authority Act 1988 (1988 No 2).
 - Section 13(7)﻿(d): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 13(9): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

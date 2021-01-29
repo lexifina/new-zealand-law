@@ -55,7 +55,7 @@
 - Section 19(2)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 19(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 19(4): replaced, on 1 April 1987, by section 24(1) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 19(5A): inserted, on 17 September 1997, by section 2 of the Ombudsman Amendment Act 1997 (1997 No 72).
+- Section 19(5A): inserted, on 17 September 1997, by section 2 of the Ombudsmen Amendment Act 1997 (1997 No 72).
 - Section 19(5A): amended, on 15 December 2005, by section 3 of the Ombudsmen Amendment Act 2005 (2005 No 109).
 - Section 19(5B): inserted, on 17 September 1997, by section 2 of the Ombudsmen Amendment Act 1997 (1997 No 72).
 - Section 19(7): amended, on 1 July 1983, by section 3(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).

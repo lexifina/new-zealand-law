@@ -48,6 +48,8 @@ New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): sectio
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Education Amendment Act 2018 (2018 No 40): section 24
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): section 12
