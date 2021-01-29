@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 29
 
