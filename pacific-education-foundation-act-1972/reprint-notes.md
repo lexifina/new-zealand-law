@@ -21,21 +21,21 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Education Legislation Act 2016 (2016 No 72):
 Part 2 subpart 3
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
-Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
-Local Government Act 2002 (2002 No 84): section 262
+Local Government Act 2002 (2002 No 84): section 262
 
-Public Trust Act 2001 (2001 No 100): section 170(1)
+Public Trust Act 2001 (2001 No 100): section 170(1)
 
-Public Audit Act 2001 (2001 No 10): sections 52, 53
+Public Audit Act 2001 (2001 No 10): sections 52, 53
 
-Trustee Amendment Act 1988 (1988 No 119): section 14(1)
+Pacific Islands Polynesian Education Foundation Amendment Act 1975 (1975 No 96)
 
-Pacific Islands Polynesian Education Foundation Amendment Act 1975 (1975 No 96)
-
-Payroll Tax Repeal Act 1973 (1973 No 21): section 2(2)﻿(c)
+Payroll Tax Repeal Act 1973 (1973 No 21): section 2(2)﻿(c)
