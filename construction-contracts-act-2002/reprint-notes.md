@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Partnership Law Act 2019 (2019 No 53): section 86
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
 Part 4
 
