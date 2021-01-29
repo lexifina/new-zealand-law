@@ -39,7 +39,7 @@
 - [Section 17: Trustee to negotiate outstanding claims of Ngāti Whātua Ōrākei](sections/0017-trustee-to-negotiate-outstanding-claims-of-ngati-whatua-orakei.md)
 - [Section 18: Participation in certain Waitangi Tribunal matters unaffected](sections/0018-participation-in-certain-waitangi-tribunal-matters-unaffected.md)
 - [Section 19: The Crown not prevented from providing other similar redress](sections/0019-the-crown-not-prevented-from-providing-other-similar-redress.md)
-- [Section 20: Rule against perpetuities does not apply](sections/0020-rule-against-perpetuities-does-not-apply.md)
+- [Section 20: Limit on duration of trusts does not apply](sections/0020-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 21: Access to deed of settlement](sections/0021-access-to-deed-of-settlement.md)
 
 ### Part 2: Cultural redress

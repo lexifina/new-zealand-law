@@ -27,7 +27,7 @@
 
   - **(k)** preserves the right of the Crown to provide redress to other persons; and
 
-  - **(l)** provides for the exclusion of the law against perpetuities; and
+  - **(l)** provides for the exclusion of the limit on the duration of a trust; and
 
   - **(m)** provides for access to the deed of settlement.
 
@@ -76,3 +76,7 @@
   - **(d)** Schedule 4 sets out matters relating to the procedures of the Ngāti Whātua Ōrākei Reserves Board and its members:
 
   - **(e)** Schedule 5 sets out consequential amendments to enactments.
+
+## History
+
+- Section 5(2)﻿(l): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
