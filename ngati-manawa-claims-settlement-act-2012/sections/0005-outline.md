@@ -18,7 +18,7 @@
 
     - **(iii)** the effect of the settlement on certain memorials; and
 
-    - **(iv)** the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
+    - **(iv)** the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
 
 - **(4)** Sections 20 to 129 provide for cultural redress, including—
 
@@ -49,3 +49,7 @@
   - **(b)** describe the 27 pou rāhui sites; and
 
   - **(c)** describe the 20 cultural redress properties and 2 non-cultural redress properties (including 4 jointly vested sites).
+
+## History
+
+- Section 5(3)﻿(c)﻿(iv): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
