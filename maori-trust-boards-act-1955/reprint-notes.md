@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Social Security Act 2018 (2018 No 32): section 459
 
 Te Aupouri Claims Settlement Act 2015 (2015 No 77): section 206
