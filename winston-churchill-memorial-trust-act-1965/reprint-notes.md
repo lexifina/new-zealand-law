@@ -24,6 +24,8 @@ Public Service Act 2020 (2020 No 40): section 135
 Statutes Amendment Act 2019 (2019 No 56):
 Part 47
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
@@ -35,8 +37,6 @@ Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 National Provident Fund Restructuring Act 1990 (1990 No 126): section 80
 
 Winston Churchill Memorial Trust Amendment Act 1988 (1988 No 220)
-
-Trustee Amendment Act 1988 (1988 No 119): section 14(1)
 
 Winston Churchill Memorial Trust Amendment Act 1985 (1985 No 47)
 
