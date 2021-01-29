@@ -115,7 +115,7 @@
 - [Section 58: Regulations and bylaws](sections/0058-regulations-and-bylaws.md)
 - [Section 59: Limitation on regulations and bylaws](sections/0059-limitation-on-regulations-and-bylaws.md)
 - [Section 60: Accords](sections/0060-accords.md)
-- [Section 61: Rule against perpetuities](sections/0061-rule-against-perpetuities.md)
+- [Section 61: Limit on duration of trusts does not apply](sections/0061-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 62: Authority and Trusts: public bodies, entities, and authorities](sections/0062-authority-and-trusts-public-bodies-entities-and-authorities.md)
 
 ### Schedules
