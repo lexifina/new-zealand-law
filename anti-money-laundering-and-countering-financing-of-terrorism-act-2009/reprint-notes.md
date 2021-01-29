@@ -30,6 +30,8 @@ Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): section 
 Statutes Amendment Act 2019 (2019 No 56):
 Part 1
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 2
 

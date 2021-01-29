@@ -600,7 +600,7 @@
 
   **trust and company service provider** means a person (other than a law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accounting practice, or a real estate agent) who carries out any of the activities described in paragraphs (a)﻿(i) to (vi) of the definition of designated non-financial business or profession
 
-  **trustee** has the same meaning as in section 2(1) of the Trustee Act 1956
+  **trustee** has the same meaning as in section 9 of the Trusts Act 2019
 
   **verification information** means information obtained under sections 16, 20, 24, and 28
 
@@ -694,6 +694,7 @@
 - Section 5(1) *transaction* paragraph (c)﻿(i): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 5(1) *transaction* paragraph (c)﻿(ii): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 5(1) *trust and company service provider*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *trustee*: amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 5(1) *wire transfer*: replaced, on 11 August 2017, by section 5(11) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *workplace savings scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(2): inserted, on 11 August 2017, by section 5(12) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
