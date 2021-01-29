@@ -14,7 +14,7 @@ Replace section 46(4) with:
 
   - **(d)** the retiring trustee has provided security to the satisfaction of the court for its indemnity under paragraph (c).
 
-- **(6)** For the purposes of subsection (5)(a), and without limiting the meaning of reasonable endeavours, a retiring trustee has not made reasonable endeavours to obtain a replacement trustee if it has not both—
+- **(6)** For the purposes of subsection (5)﻿(a), and without limiting the meaning of reasonable endeavours, a retiring trustee has not made reasonable endeavours to obtain a replacement trustee if it has not both—
 
   - **(a)** undertaken to indemnify the proposed replacement trustee for its reasonable fees and expenses in undertaking the appointment; and
 
