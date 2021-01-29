@@ -249,7 +249,7 @@
 
 *Miscellaneous matters*
 
-- [Section 90: Rule against perpetuities does not apply](sections/0090-rule-against-perpetuities-does-not-apply.md)
+- [Section 90: Limit on duration of trusts does not apply](sections/0090-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 91: Access to deed of settlement](sections/0091-access-to-deed-of-settlement.md)
 
 ### Part 5: Te Hoeroa––Governance reorganisation and transitional taxation matters
