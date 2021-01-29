@@ -68,7 +68,7 @@
 
 #### Subpart 4: Other matters
 
-- [Section 29: Rule against perpetuities does not apply](sections/0029-rule-against-perpetuities-does-not-apply.md)
+- [Section 29: Limit on duration of trusts does not apply](sections/0029-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 30: Access to deeds of settlement](sections/0030-access-to-deeds-of-settlement.md)
 - [Section 31: Provisions of other Acts that have same effect](sections/0031-provisions-of-other-acts-that-have-same-effect.md)
 
