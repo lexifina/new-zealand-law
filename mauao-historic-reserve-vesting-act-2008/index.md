@@ -36,7 +36,7 @@
 *Particular application of other enactments and general law*
 
 - [Section 11: Application of other enactments](sections/0011-application-of-other-enactments.md)
-- [Section 12: Rule against perpetuities does not apply](sections/0012-rule-against-perpetuities-does-not-apply.md)
+- [Section 12: Limit on duration of trusts does not apply](sections/0012-limit-on-duration-of-trusts-does-not-apply.md)
 
 *Waitaha statement of recognition*
 

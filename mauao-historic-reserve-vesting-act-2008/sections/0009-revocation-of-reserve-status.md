@@ -6,7 +6,7 @@
 
   - **(b)** sections 7 and 8 of this Act cease to apply to the reserve (or the part of it that ceases to be reserve).
 
-- **(2)** To avoid doubt, and without limiting subsection (1)(b), Mauao historic reserve (or the part of it that ceases to be reserve) does not become—
+- **(2)** To avoid doubt, and without limiting subsection (1)﻿(b), Mauao historic reserve (or the part of it that ceases to be reserve) does not become—
 
   - **(a)** Crown land available for disposal under the Land Act 1948 in accordance with section 25 of the Reserves Act 1977; or
 

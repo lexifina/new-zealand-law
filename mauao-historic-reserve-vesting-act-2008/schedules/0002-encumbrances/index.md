@@ -1,6 +1,6 @@
 # Schedule 2: Encumbrances
 
-*Made under s 5(1)(b)*
+*Made under s 5(1)﻿(b)*
 
 ## Contents
 

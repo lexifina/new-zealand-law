@@ -24,7 +24,7 @@
 
     - **(ii)** is subject to this Act, including a specific reference to sections 5(1) and 11(3).
 
-- **(4)** The Registrar-General of Land complies with subsection (2)(a) or (3)(a) by registering the trustees as the proprietors using the words the trustees for the time being of Mauao Trust.
+- **(4)** The Registrar-General of Land complies with subsection (2)﻿(a) or (3)﻿(a) by registering the trustees as the proprietors using the words the trustees for the time being of Mauao Trust.
 
 - **(5)** Subsection (3) applies subject to any survey necessary to facilitate the creation of the computer freehold register being completed.
 
