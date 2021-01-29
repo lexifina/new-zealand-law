@@ -27,7 +27,7 @@
 - [Section 12: Application of Te Ture Whenua Maori Act 1993](sections/0012-application-of-te-ture-whenua-maori-act-1993.md)
 - [Section 13: Certain enactments do not apply](sections/0013-certain-enactments-do-not-apply.md)
 - [Section 14: Removal of memorials](sections/0014-removal-of-memorials.md)
-- [Section 15: Rule against perpetuities does not apply](sections/0015-rule-against-perpetuities-does-not-apply.md)
+- [Section 15: Limit on duration of trusts does not apply](sections/0015-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 16: Access to collective deed](sections/0016-access-to-collective-deed.md)
 
 ### Part 2: Cultural redress

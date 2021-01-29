@@ -6,7 +6,7 @@
 
   - **(b)** 1 or more of the Rangitoto Island properties; or
 
-  - **(c)** RFR land (other than land subject to an application under section 41(e) of the Public Works Act 1981); or
+  - **(c)** RFR land (other than land subject to an application under section 41(1)﻿(e) of the Public Works Act 1981); or
 
   - **(d)** land transferred to any of the following persons as the result of a contract formed under section 127 while the land remains in the ownership of the person:
 

@@ -21,7 +21,7 @@
 
     - **(ii)** for the removal of certain memorials from certain land transferred by or under this Act or the collective deed; and
 
-    - **(iii)** for the exclusion of the law against perpetuities; and
+    - **(iii)** for the exclusion of the limit on the duration of a trust; and
 
     - **(iv)** for access to the collective deed.
 
@@ -76,3 +76,7 @@
   - **(e)** Schedule 5 sets out provisions that apply to notices given in relation to RFR land:
 
   - **(f)** Schedule 6 sets out the matters to apply in respect of Maungauika on the transfer of its administration from the Crown to the Tūpuna Maunga o Tāmaki Makaurau Authority, and includes specified modifications to certain provisions of this Act (which will come into force when the transfer of administration takes place).
+
+## History
+
+- Section 6(2)﻿(f)﻿(iii): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
