@@ -119,7 +119,7 @@
 
 > Heading: repealed, on 1 April 1986, pursuant to section 11(a) of the Insurance Law Reform Act 1985 (1985 No 117).
 
-> Heading: inserted, on 1 February 1977, by section 56 of the Matrimonial Property Act 1976 (1976 No 166).
+> Heading: replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 
 > Heading: repealed, on 3 November 1964, pursuant to section 4(1) of the Administration Amendment Act 1964 (1964 No 24).
 
@@ -190,9 +190,9 @@
 
 - [Section 75: Insurances by minors and dealings by minors with policies](sections/0075-insurances-by-minors-and-dealings-by-minors-with-policies.md) *(repealed)*
 
-*Insurances by married women*
+*Insurances for benefit of others*
 
-- [Section 75A: Wife may insure her own or her husband's life for her own benefit](sections/0075a-wife-may-insure-her-own-or-her-husband-s-life-for-her-own-benefit.md)
+- [Section 75A: Person may insure own life for benefit of spouse, partner, or children](sections/0075a-person-may-insure-own-life-for-benefit-of-spouse-partner-or-children.md)
 
 *Payments without probate*
 

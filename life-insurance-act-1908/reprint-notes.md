@@ -12,6 +12,8 @@ This reprint is not an official version of the legislation under section 18 of t
 
 ### 3: Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Interest on Money Claims Act 2016 (2016 No 51): section 29
