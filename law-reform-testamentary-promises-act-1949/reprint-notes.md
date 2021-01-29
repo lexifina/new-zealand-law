@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): section 161
+
 District Court Act 2016 (2016 No 49): section 261
 
 Succession (Homicide) Act 2007 (2007 No 95): section 17
