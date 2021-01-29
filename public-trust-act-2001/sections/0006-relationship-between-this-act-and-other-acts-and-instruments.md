@@ -1,6 +1,6 @@
 # Section 6: Relationship between this Act and other Acts and instruments
 
-- **(1)** The provisions of the Trustee Act 1956 and the Administration Act 1969 are to be read and applied—
+- **(1)** The provisions of the Trusts Act 2019 and the Administration Act 1969 are to be read and applied—
 
   - **(a)** so as not to affect any of the express provisions of this Act; and
 
@@ -30,5 +30,6 @@
 
 ## History
 
+- Section 6(1): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 6(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

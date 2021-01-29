@@ -14,4 +14,8 @@
 
   - **(b)** Public Trust may proceed to administer and distribute the estate disregarding the claim.
 
-- **(4)** The powers given by this section are in addition to the powers conferred by section 75 of the Trustee Act 1956.
+- **(4)** The powers given by this section are in addition to the powers conferred by section 135 of the Trusts Act 2019.
+
+## History
+
+- Section 127(4): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

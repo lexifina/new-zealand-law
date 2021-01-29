@@ -1,15 +1,21 @@
 # Section 73: Examination of group investment funds
 
-Section 83A of the Trustee Act 1956 applies in respect of the examination of a group investment fund as if it were an estate, except that—
+- **(1)** A solicitor or an accountant authorised in writing by an interested person is entitled to examine at any reasonable time the accounts, books, and vouchers of the group investment fund that relate to—
 
-- **(a)** an examination made under that section is to be restricted to an examination of—
+  - **(a)** the investments and funds comprising the group investment fund; and
 
-  - **(i)** the investments and funds comprising the group investment fund; and
+  - **(b)** the income of the fund; and
 
-  - **(ii)** the income of the fund; and
+  - **(c)** the expenses and management fees payable out of the fund; and
 
-  - **(iii)** the expenses and management fees payable out of the fund; and
+  - **(d)** the proportion to which the person who required the examination, or the estate in which the person is a beneficiary, is entitled.
 
-  - **(iv)** the proportion to which the person who required the examination, or the estate in which the person is a beneficiary, is entitled; and
+- **(2)** In this section, **interested person** means a person who has—
 
-- **(b)** access to Public Trust's accounts, books, and vouchers is restricted accordingly.
+  - **(a)** an entitlement in the group investment fund; or
+
+  - **(b)** an interest in an estate that has an entitlement in the fund.
+
+## History
+
+- Section 73: replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

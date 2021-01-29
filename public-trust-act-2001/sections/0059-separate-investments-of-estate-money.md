@@ -1,6 +1,6 @@
 # Section 59: Separate investments of estate money
 
-- **(1)** Public Trust may, at its discretion, separately invest any estate money on account of the estate in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds, rather than including it in the common fund.
+- **(1)** Public Trust may, at its discretion, separately invest any estate money on account of the estate in accordance with the Trusts Act 2019, rather than including it in the common fund.
 
 - **(2)** Subsection (1) does not authorise an investment if the making of that investment, or an investment of that class, is expressly forbidden by—
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 59(1): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 59(3)﻿(b): substituted, on 10 September 2008, by section 14(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
