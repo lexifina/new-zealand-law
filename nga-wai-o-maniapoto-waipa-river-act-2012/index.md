@@ -58,7 +58,7 @@
 
 - [Section 32: Regulations and bylaws](sections/0032-regulations-and-bylaws.md)
 - [Section 33: Accords](sections/0033-accords.md)
-- [Section 34: Rule against perpetuities](sections/0034-rule-against-perpetuities.md)
+- [Section 34: Limit on duration of trusts does not apply](sections/0034-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 35: Trust: public body and public authority](sections/0035-trust-public-body-and-public-authority.md)
 
 *Transitional provision*
