@@ -14,7 +14,7 @@
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  **trustee** means a trustee within the meaning of section 2(1) of the Trustee Act 1956
+  **trustee** means a trustee within the meaning of section 9 of the Trusts Act 2019
 
   **trustee company** means a trustee company within the meaning of section 2 of the Trustee Companies Act 1967.
 
@@ -25,4 +25,5 @@
 - Section 2(1) *High Court*: inserted, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2(1) *Minister*: replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) *Supreme Court*: repealed, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 2(1) *trustee*: amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 2(2): replaced, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
