@@ -48,7 +48,7 @@
 
 #### Subpart 4: Miscellaneous matters
 
-- [Section 18: Rule against perpetuities does not apply](sections/0018-rule-against-perpetuities-does-not-apply.md)
+- [Section 18: Limit on duration of trusts does not apply](sections/0018-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 19: Timing of actions or matters](sections/0019-timing-of-actions-or-matters.md)
 - [Section 20: Access to deed of settlement](sections/0020-access-to-deed-of-settlement.md)
 
