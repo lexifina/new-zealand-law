@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
@@ -34,7 +36,5 @@ Interpretation Act 1999 (1999 No 85): section 38(1)
 Status of Children Act 1969 (1969 No 18): section 12(2)
 
 Deaths by Accidents Compensation Amendment Act 1964 (1964 No 40)
-
-Trustee Act 1956 (1956 No 61): section 89(1)
 
 Mental Health Amendment Act 1954 (1954 No 66): section 2(3)

@@ -5,8 +5,8 @@
   Where moneys are advanced by way of loan, the court may give such directions as it thinks fit in respect of the security to be taken, and may either prescribe the conditions upon or subject to which the moneys are to be advanced or authorize the trustee to prescribe the conditions at his discretion.
   The conditions may include power to the trustee to remit interest and principal moneys or any part thereof to the extent of the amount or value of any maintenance, education, advancement, or benefit which the dependant to whom the moneys are advanced may provide for any other dependants.
 
-- **(2)** The court may exercise any power under section 64 of the Trustee Act 1956 (which relates to dealings with trust property) either on the creation of any trust under any of the provisions of this Part or from time to time during the continuance of any such trust.
+- **(2)** The court may exercise any power under section 130 of the Trusts Act 2019 (which relates to variation or extension of trustees’ powers in relation to property) either on the creation of any trust under any of the provisions of this Part or from time to time during the continuance of any such trust.
 
 ## History
 
-- Section 16(2): amended, on 1 January 1957, pursuant to section 89(1) of the Trustee Act 1956 (1956 No 61).
+- Section 16(2): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
