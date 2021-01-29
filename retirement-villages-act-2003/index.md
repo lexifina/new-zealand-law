@@ -204,6 +204,7 @@
 - [Section 103: Regulations defining retirement villages](sections/0103-regulations-defining-retirement-villages.md)
 - [Section 104: Regulations prescribing criteria for exemptions under section 41](sections/0104-regulations-prescribing-criteria-for-exemptions-under-section-41.md)
 - [Section 105: Regulations prescribing criteria for exemptions under section 93](sections/0105-regulations-prescribing-criteria-for-exemptions-under-section-93.md)
+- [Section 105A: Regulations exempting from provisions of Trusts Act 2019](sections/0105a-regulations-exempting-from-provisions-of-trusts-act-2019.md)
 - [Section 106: Notices](sections/0106-notices.md)
 - [Section 107: Acts not to apply](sections/0107-acts-not-to-apply.md)
 - [Section 108: Amendment to Corporations (Investigation and Management) Act 1989](sections/0108-amendment-to-corporations-investigation-and-management-act-1989.md)

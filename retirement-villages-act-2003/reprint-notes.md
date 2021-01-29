@@ -24,6 +24,8 @@ Public Service Act 2020 (2020 No 40): section 135
 Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64):
 Part 2
 
+Trusts Act 2019 (2019 No 38): section 184
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): section 340(2)
 
 Land Transfer Act 2017 (2017 No 30): section 250
