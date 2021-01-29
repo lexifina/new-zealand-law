@@ -24,7 +24,7 @@
 
     - **(iii)** the effect of the settlement on certain memorials; and
 
-    - **(iv)** the exclusion of the law against perpetuities; and
+    - **(iv)** the exclusion of the limit on the duration of a trust; and
 
     - **(v)** access to the deed of settlement.
 
@@ -47,3 +47,7 @@
   - **(a)** Schedule 1 describes the statutory areas to which the statutory acknowledgement relates and, in some cases, for which a deed of recognition is issued:
 
   - **(b)** Schedule 2 describes the cultural redress properties.
+
+## History
+
+- Section 6(2)﻿(g)﻿(iv): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
