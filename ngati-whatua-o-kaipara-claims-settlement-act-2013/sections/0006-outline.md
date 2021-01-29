@@ -16,7 +16,7 @@
 
     - **(iii)** the effect of the settlement on certain memorials; and
 
-  - **(d)** in subpart 4, provides for the exclusion of the law against perpetuities and for access to the deed of settlement.
+  - **(d)** in subpart 4, provides for the exclusion of the limit on the duration of a trust and for access to the deed of settlement.
 
 - **(3)** Part 2 provides for cultural redress, including,—
 
@@ -49,3 +49,7 @@
   - **(d)** Schedule 3 sets out the statutory areas:
 
   - **(e)** Schedule 4 sets out the notice requirements for the RFR process.
+
+## History
+
+- Section 6(2)﻿(d): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
