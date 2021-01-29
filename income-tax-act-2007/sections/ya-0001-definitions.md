@@ -465,6 +465,8 @@ Australian wine producer rebate) for the purposes of that section
 
 **author** is defined in section EI 3(6) (Assigning or granting copyright) for the purposes of that section
 
+**authorised investment** is defined in section HR 3 (definitions for section HR 2: group investment funds) for the purposes of that section
+
 **authorised savings institution**
 
 **available capital distribution amount** means the amount calculated for a share in a company under section CD 44 (Available capital distribution amount)
@@ -7146,7 +7148,27 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **trans-Tasman imputation group** means the group described in section FN 8(1) (Trans-Tasman imputation groups and resident imputation subgroups)
 
-**trust**, in the definitions of **superannuation scheme** and **unit trust**, has the meaning given by the Trustee Act 1956
+**trust**, in the definitions of **superannuation scheme** and **unit trust**, does not include the duties incidental to an estate conveyed by mortgage, but with that exception it extends—
+
+- **(a)** to implied and constructive trusts; and
+
+- **(b)** to cases where the trustee has a beneficial interest in the trust property; and
+
+- **(c)** to the duties incidental to the office of—
+
+  - **(i)** an administrator within the meaning of the Administration Act 1969; or
+
+  - **(ii)** a manager or person authorised to administer the estate of any person under the Protection of Personal and Property Rights Act 1988; or
+
+  - **(iii)** a manager of a protected estate appointed under the Protection of Personal and Property Rights Act 1988,—
+
+and **trustee** has a corresponding meaning and includes—
+
+- **(a)** a trustee corporation; and
+
+- **(b)** every other corporation in which property subject to a trust is vested; and
+
+- **(c)** every person who immediately before the commencement of the Trustee Act 1956 was a trustee of the settlement or in any way a trustee under the Settled Land Act 1908
 
 **trust rules** means—
 
@@ -7474,6 +7496,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *Australian complying superannuation scheme*: inserted, on 1 July 2013, by section 117(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *Australian ICA company*: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 127(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *Australian non-attributing shares*: inserted, on 17 July 2013, by section 98(5) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 *authorised investment*: inserted, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section YA 1 *authorised savings institution*: repealed, on 2 June 2016, by section 71(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *available tax loss* paragraph (c): added (with effect on 1 April 2008), on 29 August 2011, by section 130(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *available tax loss* paragraph (d): added (with effect on 1 April 2008), on 29 August 2011, by section 130(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -8690,6 +8713,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *transfer of value* paragraph (cb): inserted, on 23 March 2020, by section 185(28)﻿(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 *transfer pricing arrangement*: amended, on 1 July 2018, by section 49(29) (and see section 49(31) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *transitional period*: inserted, on 1 April 2008, by section 550(66) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *trust*: replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section YA 1 *trust rules* paragraph (aa): inserted (with effect on 1 April 2008), on 23 March 2020, by section 185(29) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 *trust rules* paragraph (a): repealed, on 1 April 2011, by section 117(30) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *trust rules* paragraph (ab): inserted, on 23 March 2020, by section 185(30)﻿(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

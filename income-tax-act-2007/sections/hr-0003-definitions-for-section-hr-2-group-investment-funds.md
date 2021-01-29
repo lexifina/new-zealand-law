@@ -58,9 +58,31 @@
 
 - **(6)** **Designated group investment fund** means a group investment fund whose investments and funds are invested wholly—
 
-  - **(a)** in investments authorised under section 4(1)﻿(a) to (j) of the Trustee Act 1956, which is interpreted as if the Trustee Amendment Act 1988 had not been enacted, and are not investments authorised solely by the instrument creating the trust under which the fund is established; or
+  - **(a)** in authorised investments; or
 
   - **(b)** in, and for the purposes of, the carrying on of a forestry business on land in New Zealand, to the extent to which the investments and funds are invested in the land that the fund owned or otherwise held on 22 June 1983 for the purposes of the forestry business.
+
+- **(6A)** In subsection (6)﻿(a), **authorised investment** means any of the following:
+
+  - **(a)** any investment authorised by the instrument (if any) creating the trust:
+
+  - **(b)** an investment in New Zealand Government securities or securities of any Australian government or of the Government of Fiji:
+
+  - **(c)** an investment in a mortgage on land in New Zealand:
+
+  - **(d)** an investment in securities issued under any general or special statutory authority by a local authority, public utility, harbour board, drainage board, or transport board:
+
+  - **(e)** an investment in a deposit with, or securities issued by, a trustee bank’s successor company:
+
+  - **(f)** an investment in securities issued by the Housing New Zealand Corporation:
+
+  - **(g)** an investment in debentures issued by any dairy finance company:
+
+  - **(h)** an investment in a deposit with any building society or in the National Provident Fund:
+
+  - **(i)** an investment in securities guaranteed by the Government of New Zealand:
+
+  - **(j)** an investment in a deposit with any dealer in the short-term money market approved by the Reserve Bank of New Zealand as a short-term money market dealer, only if there are mortgaged to the trustee (or held by any bank on behalf of the trustee) by that dealer investments described in paragraphs (a) to (i) that have at the time of the deposit a redemption value not less than the amount deposited.
 
 ### Designated source investments
 
@@ -79,3 +101,5 @@
 ## History
 
 - Section HR 3(5)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 193(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HR 3(6)﻿(a): replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
+- Section HR 3(6A): inserted, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

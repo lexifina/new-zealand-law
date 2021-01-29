@@ -58,6 +58,8 @@ Income Tax (Provincial Growth Fund Limited) Order 2019
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): sections 43 to 80
 
 Income Tax (New Zealand Green Investment Finance Limited) Order 2019
