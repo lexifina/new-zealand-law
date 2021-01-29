@@ -38,7 +38,7 @@
 
   - **(p)** supervisor (as defined in section 4(1) of the Financial Markets Supervisors Act 2011) in respect of a financial product or scheme the supervision of which is covered by the trustee company's licence under that Act:
 
-  - **(q)** custodian trustee under section 50 of the Trustee Act 1956:
+  - **(q)** custodian under section 67 of the Trusts Act 2019:
 
   - **(r)** share or debenture or note registrar for any company carrying on business in New Zealand:
 
@@ -58,5 +58,6 @@
 - Section 7(2)﻿(m): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)﻿(o): repealed, on 1 July 2003, by section 266 of the Local Government Act 2002 (2002 No 84).
 - Section 7(2)﻿(p): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 7(2)﻿(q): replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 7(2)﻿(t): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 7(2)﻿(u): replaced, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).

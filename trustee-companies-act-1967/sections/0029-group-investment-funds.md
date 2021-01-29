@@ -7,7 +7,7 @@
 
   - **(a)** in any class or classes of investments authorised by the instrument (if any) creating the trust under which the funds are held; or
 
-  - **(b)** in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds.
+  - **(b)** in accordance with the Trusts Act 2019.
 
 - **(3)** Subject to the provisions of this section, a trustee company may invest any trust funds in its possession, whether at the time in a state of investment or not, whether they came into its possession before or after the commencement of this Act, whether the trust estate to which they belong is under administration by the trustee company or by any other trustee or trustees, and whether they comprise the whole or part of that trust estate, either—
 
@@ -43,4 +43,5 @@
 ## History
 
 - Section 29(2): replaced, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 29(2)﻿(b): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 29(3)﻿(b): amended, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).

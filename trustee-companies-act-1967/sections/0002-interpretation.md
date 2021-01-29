@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in relation to any other trustee company, means the secretary of the company
 
-**trust** and **trustee** have the meanings specified in the Trustee Act 1956
+**trustee** has the meaning given in section 9 of the Trusts Act 2019
 
 **trustee company** means any of the following companies, namely, Trustees Executors Limited, AMP Perpetual Trustee Company N.Z. Limited, PGG Trust Limited, New Zealand Permanent Trustees Limited, and The New Zealand Guardian Trust Company Limited
 
@@ -56,6 +56,8 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *court*: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2 *Minister*: inserted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2 *portfolio investment entity*: inserted, on 1 October 2007, by section 243 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2 *trust* and *trustee*: repealed, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
+- Section 2 *trustee*: inserted, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 2 *trustee company*: amended, on 1 July 2006, by section 10(2) of the Trustees Executors Limited Amendment Act 2006 (2006 No 2 (P)).
 - Section 2 *trustee company*: amended, on 1 September 1991, by section 16(1) of the New Zealand Permanent Trustees Limited Act 1991 (1991 No 2 (P)).
 - Section 2 *trustee company*: amended, on 1 May 1989, by section 19(1) of the PGG Trust Limited Act 1989 (1989 No 1 (P)).

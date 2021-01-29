@@ -2,7 +2,7 @@
 
 - **(1)** In any case where a fund is raised by public or private subscriptions for the benefit or relief of any person or class of persons, the following provisions shall apply:
 
-  - **(a)** the fund may be placed with any trustee company to be administered by the company and to be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds:
+  - **(a)** the fund may be placed with any trustee company to be administered by the company and to be invested in accordance with the Trusts Act 2019:
 
   - **(b)** the company may recognise as a committee any persons whom it believes to have organised the appeal for the subscriptions or to have been appointed or authorised or recognised as a committee by a substantial number of the subscribers:
 
@@ -35,6 +35,7 @@
 ## History
 
 - Section 15(1)﻿(a): replaced, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 15(1)﻿(a): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 15(1)﻿(c): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 15(3): amended, on 27 November 2002, by section 3 of the Trustee Companies Amendment Act 2002 (2002 No 48).
 - Section 15(3)﻿(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
