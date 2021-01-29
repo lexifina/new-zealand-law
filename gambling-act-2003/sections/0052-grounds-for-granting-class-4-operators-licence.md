@@ -54,7 +54,7 @@
 
     - **(iv)** a licence or a site approval issued under a previous gaming Act; and
 
-    - **(d)** any other matter that the Secretary considers relevant.
+  - **(d)** any other matter that the Secretary considers relevant.
 
 - **(5)** The Secretary may take into account matters of a similar nature to those listed in subsection (4) that occurred outside New Zealand.
 

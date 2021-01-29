@@ -27,6 +27,8 @@ Racing Industry Act 2020 (2020 No 28): section 129
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Gambling (Problem Gambling Levy) Regulations 2019 (LI 2019/134): regulation 5
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
