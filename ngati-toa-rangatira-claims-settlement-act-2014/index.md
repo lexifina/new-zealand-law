@@ -47,7 +47,7 @@
 
 #### Subpart 4: Other matters
 
-- [Section 20: Rule against perpetuities does not apply](sections/0020-rule-against-perpetuities-does-not-apply.md)
+- [Section 20: Limit on duration of trusts does not apply](sections/0020-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 21: Access to deed of settlement](sections/0021-access-to-deed-of-settlement.md)
 - [Section 22: Provisions of other Acts that have same effect](sections/0022-provisions-of-other-acts-that-have-same-effect.md)
 - [Section 23: Amendment to Fisheries (South Island Customary Fishing) Regulations 1999](sections/0023-amendment-to-fisheries-south-island-customary-fishing-regulations-1999.md)
