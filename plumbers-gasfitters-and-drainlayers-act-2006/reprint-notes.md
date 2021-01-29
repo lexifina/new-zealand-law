@@ -30,6 +30,8 @@ Part 31
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): section 43
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 23
 
