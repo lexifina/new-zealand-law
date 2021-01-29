@@ -33,7 +33,7 @@
 - [Section 18: Treaty of Waitangi Act 1975 amended](sections/0018-treaty-of-waitangi-act-1975-amended.md) *(repealed)*
 - [Section 19: Enactments relating to resumptive memorials on land subject to Te Uri o Hau historical claims no longer to apply](sections/0019-enactments-relating-to-resumptive-memorials-on-land-subject-to-te-uri.md)
 - [Section 20: Removal of resumptive memorials](sections/0020-removal-of-resumptive-memorials.md)
-- [Section 21: Rule against perpetuities does not apply](sections/0021-rule-against-perpetuities-does-not-apply.md)
+- [Section 21: Limit on duration of trusts does not apply](sections/0021-limit-on-duration-of-trusts-does-not-apply.md)
 
 ### Part 4: Cultural redress properties
 

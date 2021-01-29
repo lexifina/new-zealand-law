@@ -14,7 +14,7 @@
 
   - **(c)** who benefits from the settlement; and
 
-  - **(d)** the exclusion of the law against perpetuities.
+  - **(d)** the exclusion of the limit on the duration of a trust.
 
 - **(5)** Part 4 vests in Te Uri o Hau governance entity the following properties:
 
@@ -77,3 +77,7 @@
   - **(e)** set out the statement by Te Uri o Hau of the association of Te Uri o Hau with indigenous species; and
 
   - **(f)** list changes to place names required by the deed of settlement.
+
+## History
+
+- Section 5(4)﻿(d): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
