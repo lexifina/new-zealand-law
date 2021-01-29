@@ -1,6 +1,6 @@
 # Section 15: Investment of broking money
 
-- **(1)** Subject to subsection (2), money in an insurance broking client account may be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds, except that no money may be invested in equity securities within the meaning of that term in section 8 of the Financial Markets Conduct Act 2013.
+- **(1)** Subject to subsection (2), money in an insurance broking client account may be invested in accordance with the Trusts Act 2019, except that no money may be invested in equity securities within the meaning of that term in section 8 of the Financial Markets Conduct Act 2013.
 
 - **(2)** No money paid by or on behalf of an insured by way of premium in connection with a contract of insurance that is to be arranged or effected shall be invested until the risk to which the contract relates is accepted by or on behalf of the insurer.
 
@@ -20,5 +20,6 @@
 
 ## History
 
+- Section 15(1): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 15(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 15(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

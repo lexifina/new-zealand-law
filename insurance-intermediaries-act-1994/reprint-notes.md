@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
