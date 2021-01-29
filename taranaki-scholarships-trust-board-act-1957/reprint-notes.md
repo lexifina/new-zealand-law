@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 20(2)

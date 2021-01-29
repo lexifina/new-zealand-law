@@ -4,9 +4,9 @@
 
   - **(a)** to engage and employ on such terms and conditions as it thinks fit such servants and agents as it from time to time thinks fit on such terms and conditions as to remuneration and otherwise as it thinks fit; and from time to time to terminate any such engagement or employment and to vary the terms and conditions thereof:
 
-  - **(b)** to invest such part as it thinks fit of any funds for the time being vested in the Board in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds, and from time to time to realise, alter, or vary any such investments:
+  - **(b)** to invest such part as it thinks fit of any funds for the time being vested in the Board in accordance with the Trusts Act 2019, and from time to time to realise, alter, or vary any such investments:
 
-  - **(c)** subject to the terms of any instrument creating a trust affecting the same, to sell or lease or let any real or personal property for the time being vested in the Board; and to apply the proceeds of sale either immediately or at any time thereafter either in the purchase of other property or in any investment authorised by paragraph (b):
+  - **(c)** subject to the terms of any instrument creating a trust affecting the same, to sell or lease or let any real or personal property for the time being vested in the Board; and to apply the proceeds of sale either immediately or at any time thereafter either in the purchase of other property or in any investment under paragraph (b):
 
   - **(d)** to take on lease or as a tenant any premises for the time being required by the Board for the exercise of its powers, duties, and functions under this Act:
 
@@ -25,5 +25,7 @@
 ## History
 
 - Section 16(1)﻿(b): replaced, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 16(1)﻿(b): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
+- Section 16(1)﻿(c): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 16(2): inserted, on 18 November 1961, by section 2 of the Taranaki Scholarships Trust Board Amendment Act 1961 (1961 No 63).
 - Section 16(3): inserted, on 18 November 1961, by section 2 of the Taranaki Scholarships Trust Board Amendment Act 1961 (1961 No 63).
