@@ -24,6 +24,8 @@ Public Service Act 2020 (2020 No 40): section 135
 Statutes Amendment Act 2019 (2019 No 56):
 Part 4
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Burial and Cremation Amendment Act 2016

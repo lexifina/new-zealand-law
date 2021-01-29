@@ -68,6 +68,8 @@
 
   **private burial ground** means a parcel of land declared to be a private burial ground under the provisions of the Cemeteries Amendment Act 1912
 
+  **registered bank** has the same meaning as in section 2 of the Reserve Bank of New Zealand Act 1989
+
   **religious denomination** means the adherents of any religion and includes any church, sect, or other subdivision of such adherents
 
   **specified not-for-profit entity** has the same meaning as in section 46 of the Financial Reporting Act 2013
@@ -103,6 +105,7 @@
 - Section 2(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *non-GAAP standard*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *nurse practitioner*: inserted, on 31 January 2018, by section 4(2) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 2(1) *registered bank*: inserted, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 2(1) *specified not-for-profit entity*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *stillborn child*: substituted, on 28 July 1997, by section 2 of the Burial and Cremation Amendment Act 1997 (1997 No 36).
 - Section 2(1) *stillborn child*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
