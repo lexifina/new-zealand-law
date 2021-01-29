@@ -6,6 +6,10 @@
 
 - **(3)** In exercising its investment powers, the trustee must—
 
-  - **(a)** act in accordance with the applicable provisions of Part 2 of the Trustee Act 1956; and
+  - **(a)** act in accordance with the Trusts Act 2019; and
 
   - **(b)** have due regard to the object.
+
+## History
+
+- Schedule 5 clause 8(3)﻿(a): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

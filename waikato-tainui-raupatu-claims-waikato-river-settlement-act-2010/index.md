@@ -173,7 +173,7 @@
 
 *Miscellaneous*
 
-- [Section 92: Rule against perpetuities](sections/0092-rule-against-perpetuities.md)
+- [Section 92: Limit on duration of trusts does not apply](sections/0092-limit-on-duration-of-trusts-does-not-apply.md)
 - [Section 93: Regulations and bylaws](sections/0093-regulations-and-bylaws.md)
 - [Section 94: Accords](sections/0094-accords.md)
 - [Section 95: Authority and Trust: public bodies, entities, and authorities](sections/0095-authority-and-trust-public-bodies-entities-and-authorities.md)
