@@ -20,7 +20,7 @@
 
     - **(iii)** the effect of the settlement on certain memorials; and
 
-    - **(iv)** the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
+    - **(iv)** the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
 
 - **(4)** Part 2 provides for cultural redress, including—
 
@@ -41,3 +41,7 @@
   - **(a)** describe the 9 statutory areas to which the statutory acknowledgement relates:
 
   - **(b)** describe the 17 cultural redress properties.
+
+## History
+
+- Section 5(3)﻿(d)﻿(iv): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
