@@ -476,7 +476,7 @@
 - [Section 260: Veterans’ Medical Research Trust Fund](sections/0260-veterans-medical-research-trust-fund.md)
 - [Section 261: Income to be applied for grants and awards](sections/0261-income-to-be-applied-for-grants-and-awards.md)
 - [Section 262: Annual report and audit of fund](sections/0262-annual-report-and-audit-of-fund.md)
-- [Section 263: Capital to be invested in accordance with Trustee Act 1956](sections/0263-capital-to-be-invested-in-accordance-with-trustee-act-1956.md)
+- [Section 263: Investment of capital and income](sections/0263-investment-of-capital-and-income.md)
 
 ### Part 9: Miscellaneous
 

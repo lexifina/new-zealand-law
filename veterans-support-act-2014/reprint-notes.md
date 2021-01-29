@@ -31,6 +31,8 @@ Part 2
 Statutes Amendment Act 2019 (2019 No 56):
 Part 46
 
+Trusts Act 2019 (2019 No 38): section 161
+
 Veterans' Support Amendment Act 2019
 
 Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23):
