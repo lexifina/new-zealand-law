@@ -1,3 +1,7 @@
 # Section 11: Trustee investment
 
-On and after the appointed day shares in the capital of the Bank shall, for the purposes of the Trustee Act 1956, be investments in which a trustee may invest trust funds.
+*[repealed]*
+
+## History
+
+- Section 11: repealed, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

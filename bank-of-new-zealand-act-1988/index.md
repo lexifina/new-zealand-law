@@ -14,6 +14,6 @@
 - [Section 8: Crown not liable for debts of Bank](sections/0008-crown-not-liable-for-debts-of-bank.md)
 - [Section 9: Annual report](sections/0009-annual-report.md)
 - [Section 10: Auditors](sections/0010-auditors.md)
-- [Section 11: Trustee investment](sections/0011-trustee-investment.md)
+- [Section 11: Trustee investment](sections/0011-trustee-investment.md) *(repealed)*
 - [Section 12: Status of directors and employees of Bank](sections/0012-status-of-directors-and-employees-of-bank.md)
 - [Section 13: Repeals and savings](sections/0013-repeals-and-savings.md)

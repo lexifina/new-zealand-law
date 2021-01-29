@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
+
+Trusts Act 2019 (2019 No 38): section 161
 
 Bank of New Zealand Amendment Act 1989 (1989 No 53)
 
