@@ -8,10 +8,11 @@
 
   - **(b)** the constitution; and
 
-  - **(c)** the Trustee Act 1956 or any other enactment; and
+  - **(c)** the Trusts Act 2019 or any other enactment; and
 
   - **(d)** any rule of law.
 
 ## History
 
 - Section 13: inserted, on 12 May 2017, by section 9 of the Māori Purposes Act 2017 (2017 No 18).
+- Section 13(2)﻿(c): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

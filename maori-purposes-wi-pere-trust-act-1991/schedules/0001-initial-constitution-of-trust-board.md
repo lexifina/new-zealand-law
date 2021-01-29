@@ -433,9 +433,11 @@ Headings are for ease of reference only and must be ignored in interpreting this
 - **(10.5)** If the members and parties to the dispute are unable to resolve the matter by discussion and negotiation and do not wish to proceed to a mediation, the dispute must be referred to an Annual General Meeting for further discussion and negotiation or, if the requirements of clause 1.3 of Appendix 4 are met, the dispute must be referred to a Special General Meeting.
   If the dispute is not resolved at an Annual General Meeting or Special General Meeting, the board, members, or any party to the dispute may apply to any court with jurisdiction for such intervention or orders as may be necessary.
 
-- **(10.6)** The provisions of this clause do not derogate from the rights or obligations of the trust or any beneficiary pursuant to the Trustee Act 1956 or any other act or provision of law or equity.
+- **(10.6)** The provisions of this clause do not derogate from the rights or obligations of the trust or any beneficiary pursuant to the Trusts Act 2019 or any other act or provision of law or equity.
 
 > Schedule 1 clause 10: inserted, on 12 May 2017, by section 10 of the Māori Purposes Act 2017 (2017 No 18).
+
+> Schedule 1 clause 10.6: amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 
 ## 11: Execution of documents
 
@@ -485,13 +487,15 @@ Headings are for ease of reference only and must be ignored in interpreting this
 
   - **(a)** correct a minor mistake in this constitution, provided the correction will not materially change the effect of the relevant provision or provisions of the constitution; or
 
-  - **(b)** give effect to the Act or any other legislation affecting the operation of the trust (such as the Trustee Act 1956 and Te Ture Whenua Maori Act 1993), provided that the amendment, revocation, or addition to this constitution will not materially change the meaning or effect of the relevant clause or clauses of this constitution; and
+  - **(b)** give effect to the Act or any other legislation affecting the operation of the trust (such as the Trusts Act 2019 and Te Ture Whenua Maori Act 1993), provided that the amendment, revocation, or addition to this constitution will not materially change the meaning or effect of the relevant clause or clauses of this constitution; and
 
   - **(c)** the beneficiaries are subsequently notified of that amendment, revocation, or addition.
 
 - **(13.3)** The board must keep a record of any amendments made to this constitution in accordance with this clause, including records of any special resolution and notification to beneficiaries.
 
 > Schedule 1 clause 13: inserted, on 12 May 2017, by section 10 of the Māori Purposes Act 2017 (2017 No 18).
+
+> Schedule 1 clause 13.2(b): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 
 ## 14: Commencement date
 

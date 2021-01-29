@@ -31,7 +31,7 @@
 *Continuation of trust*
 
 - [Section 4: Trust continues](sections/0004-trust-continues.md)
-- [Section 5: Trust subject to Trustee Act 1956 and jurisdiction of High Court](sections/0005-trust-subject-to-trustee-act-1956-and-jurisdiction-of-high-court.md)
+- [Section 5: Trust subject to Trusts Act 2019 and jurisdiction of High Court](sections/0005-trust-subject-to-trusts-act-2019-and-jurisdiction-of-high-court.md)
 
 *Establishment of trust board*
 
@@ -41,7 +41,7 @@
 - [Section 9: Transfer of trust property to trust board](sections/0009-transfer-of-trust-property-to-trust-board.md)
 - [Section 10: Tax](sections/0010-tax.md)
 - [Section 11: Trust board holds property on trust for purpose of trust](sections/0011-trust-board-holds-property-on-trust-for-purpose-of-trust.md)
-- [Section 12: Trust not subject to rule against perpetuities](sections/0012-trust-not-subject-to-rule-against-perpetuities.md)
+- [Section 12: Trust not subject to limit on maximum duration](sections/0012-trust-not-subject-to-limit-on-maximum-duration.md)
 
 *Trust board*
 

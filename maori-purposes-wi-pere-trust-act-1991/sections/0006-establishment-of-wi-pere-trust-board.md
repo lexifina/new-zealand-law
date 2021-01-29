@@ -14,7 +14,7 @@
 
     - **(ii)** by the constitution; or
 
-    - **(iii)** by the Trustee Act 1956 or any other enactment; or
+    - **(iii)** by the Trusts Act 2019 or any other enactment; or
 
     - **(iv)** by any rule of law.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 6: inserted, on 12 May 2017, by section 9 of the Māori Purposes Act 2017 (2017 No 18).
+- Section 6(3)﻿(b)﻿(iii): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
