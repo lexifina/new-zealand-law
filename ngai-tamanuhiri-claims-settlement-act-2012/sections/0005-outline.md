@@ -18,7 +18,7 @@
 
     - **(iii)** the effect of the settlement on certain memorials; and
 
-    - **(iv)** the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
+    - **(iv)** the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
 
 - **(3)** Part 2 provides for cultural redress, including,—
 
@@ -47,3 +47,7 @@
   - **(b)** Schedule 2 describes the 3 cultural redress properties:
 
   - **(c)** Schedule 3 sets out requirements for giving notice in relation to RFR land.
+
+## History
+
+- Section 5(2)﻿(d)﻿(iv): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
