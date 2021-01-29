@@ -224,6 +224,8 @@
 
 > Heading: replaced, on 1 April 2014, by section 41 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
+> Heading: inserted, on 30 January 2021, by section 177 of the Trusts Act 2019 (2019 No 38).
+
 > Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 > Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -263,6 +265,10 @@
 - [Section 77RA: Broker must report on client money and client property](sections/0077ra-broker-must-report-on-client-money-and-client-property.md)
 - [Section 77S: Restrictions on use of client money and client property](sections/0077s-restrictions-on-use-of-client-money-and-client-property.md)
 - [Section 77T: Protection of client money and client property held on trust](sections/0077t-protection-of-client-money-and-client-property-held-on-trust.md)
+
+*Application of Trusts Act 2019*
+
+- [Section 77TA: Application of Trusts Act 2019](sections/0077ta-application-of-trusts-act-2019.md)
 
 *Persons acting in course of business of employers or principals*
 

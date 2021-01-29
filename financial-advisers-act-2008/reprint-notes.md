@@ -29,6 +29,9 @@ Privacy Act 2020 (2020 No 31): section 217
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
 
+Trusts Act 2019 (2019 No 38):
+Part 9 subpart 3
+
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): section 367
 
 Electronic Interactions Reform Act 2017 (2017 No 50):

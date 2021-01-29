@@ -44,6 +44,8 @@
 
     - **(iv)** provisions regulating the delivery of client money or client property to the person on whose behalf they are held, and other steps to be taken or provisions to apply, in connection with the termination of any broking service:
 
+  - **(la)** providing that specified provisions of the Trusts Act 2019 do not apply to a trust, or class of trusts, that are or will be regulated by or under this Act:
+
   - **(m)** prescribing the form of an application for authorisation:
 
   - **(n)** prescribing the form of an application for the grant of QFE status:
@@ -74,6 +76,12 @@
 
   - **(c)** the extent of the exemption, or the extent to which requirements are disapplied, under the regulations is not broader than what is reasonably necessary to address the matters that gave rise to the regulations.
 
+- **(5A)** The Minister must not recommend the making of regulations under subsection (1)﻿(la) unless the Minister has had regard to the purpose of the Trusts Act 2019 and is satisfied that—
+
+  - **(a)** the regulations are consistent with the purposes of this Act; and
+
+  - **(b)** the extent to which the Trusts Act 2019 is disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+
 - **(6)** The Minister must not recommend the making of regulations under paragraph (r) or (s) of subsection (1) unless the Minister is satisfied that the regulations—
 
   - **(a)** are necessary or desirable for the orderly implementation of this Act or the Financial Service Providers (Registration and Dispute Resolution) Act 2008; and
@@ -98,6 +106,7 @@
 - Section 154(1)﻿(l)﻿(ii): replaced, on 1 April 2014, by section 61(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(1)﻿(l)﻿(iii): amended, on 1 April 2014, by section 61(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(1)﻿(l)﻿(iv): inserted, on 1 April 2014, by section 61(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(la): inserted, on 30 January 2021, by section 178(1) of the Trusts Act 2019 (2019 No 38).
 - Section 154(1)﻿(r): repealed, on 1 July 2013, by section 154(7).
 - Section 154(1)﻿(s): repealed, on 1 July 2013, by section 154(7).
 - Section 154(4): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -105,3 +114,4 @@
 - Section 154(5)﻿(a): amended, on 1 April 2014, by section 61(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(5)﻿(b): amended, on 1 April 2014, by section 61(9) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(5)﻿(c): replaced, on 1 April 2014, by section 61(10) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(5A): inserted, on 30 January 2021, by section 178(2) of the Trusts Act 2019 (2019 No 38).
