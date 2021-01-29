@@ -33,7 +33,7 @@
 
 *Miscellaneous*
 
-- [Section 18: Rule against perpetuities not to apply](sections/0018-rule-against-perpetuities-not-to-apply.md)
+- [Section 18: Limit on duration of trusts does not apply](sections/0018-limit-on-duration-of-trusts-does-not-apply.md)
 
 ### Part 4: General provisions as to transfer and vesting of settlement properties
 
