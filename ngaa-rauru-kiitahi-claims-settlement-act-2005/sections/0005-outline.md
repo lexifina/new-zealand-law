@@ -14,7 +14,7 @@
 
   - **(c)** a statement of the effect of the settlement on certain resumptive memorials; and
 
-  - **(d)** miscellaneous matters relating to the settlement, namely, the exclusion of the law against perpetuities and the timing of actions or matters provided for in this Act.
+  - **(d)** miscellaneous matters relating to the settlement, namely, the exclusion of the limit on the duration of a trust and the timing of actions or matters provided for in this Act.
 
 - **(5)** Part 4 provides for cultural redress and includes provisions relating to the following matters:
 
@@ -47,3 +47,7 @@
   - **(e)** set out the text of the Ngaa Rauru Kiitahi values in relation to the Toopuni site; and
 
   - **(f)** list the place name to be altered.
+
+## History
+
+- Section 5(4)﻿(d): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).

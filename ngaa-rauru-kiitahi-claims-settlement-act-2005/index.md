@@ -48,10 +48,12 @@
 
 #### Subpart 2: Settlement of historical claims
 
+> Heading: replaced, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 
-*Perpetuities*
 
-- [Section 19: Rule against perpetuities does not apply](sections/0019-rule-against-perpetuities-does-not-apply.md)
+*Limit on duration of trusts does not apply*
+
+- [Section 19: Limit on duration of trusts does not apply](sections/0019-limit-on-duration-of-trusts-does-not-apply.md)
 
 *Date on which actions or matters must occur*
 
