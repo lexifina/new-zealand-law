@@ -23,8 +23,6 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Resource Management Amendment Act 2020 (2020 No 30): section 109
 
-Remuneration Authority (COVID-19 Measures) Amendment Act 2020
-
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83):
 Part 1
 
@@ -142,3 +140,5 @@ Higher Salaries Commission Amendment Act 1983 (1983 No 125)
 Higher Salaries Commission Amendment Act 1982 (1982 No 40)
 
 Higher Salaries Commission Act Commencement Order 1978
+
+Remuneration Authority Act 1977 (1977 No 110): section 19A(10)
