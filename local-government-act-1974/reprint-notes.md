@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): section 97
+
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): sections 42, 43
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):

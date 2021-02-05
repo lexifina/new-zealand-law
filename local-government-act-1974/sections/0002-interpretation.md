@@ -269,7 +269,7 @@
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *member*: replaced, on 1 November 1989, by section 2(9) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *navigation bylaws*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 2(1) *navigational aid*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment (No 2) 1999 (1999 No 24).
+- Section 2(1) *navigational aid*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
 - Section 2(1) *net capital value*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) *occupier*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) *out-district*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).

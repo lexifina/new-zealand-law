@@ -36,7 +36,13 @@
 
 - **(6)** The council must not vote on a motion to undertake the proposed work until at least 20 working days after the summary of proposal is first publicised under subsection (5)﻿(d).
 
-- **(7)** An owner or occupier of land who may be affected by the work may apply to the District Court for an order under subsection (8) at any time between the publicising of the summary of proposal under subsection (5)﻿(d) and 10 days after a resolution of the council is made under subsection (6).
+- **(7)** An owner or occupier of land who may be affected by the work may apply to the court for an order under subsection (8) at any time between the publicising of the summary of proposal under subsection (5)﻿(d) and 10 days after a resolution of the council is made under subsection (6).
+
+- **(7A)** The application must be made to—
+
+  - **(a)** the District Court, unless paragraph (b) applies:
+
+  - **(b)** the Maori Land Court, if the application relates only to Maori land (as defined by section 4 of Te Ture Whenua Maori Act 1993).
 
 - **(8)** The court may make an order or orders—
 
@@ -46,7 +52,13 @@
 
   - **(c)** prohibiting the council from undertaking the work.
 
-- **(9)** Despite subsections (5) to (8), a council may, at any time, undertake temporary works for abating a nuisance in a water-course if the medical officer of health, or 2 medical practitioners, has certified in writing that immediate action in relation to the watercourse is necessary in the interests of public health.
+- **(8A)** The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to the other court referred to in subsection (7A) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+- **(8B)** The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+- **(8C)** Any appeal from an order made under subsection (8) must be made to the High Court (even for an order of the Maori Land Court).
+
+- **(9)** Despite subsections (5) to (8C), a council may, at any time, undertake temporary works for abating a nuisance in a water-course if the medical officer of health, or 2 medical practitioners, has certified in writing that immediate action in relation to the watercourse is necessary in the interests of public health.
 
 ## History
 
@@ -54,7 +66,13 @@
 - Section 446(5): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(6): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(7): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(7): amended, on 6 February 2021, by section 97(1) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 446(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 446(7A): inserted, on 6 February 2021, by section 97(2) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 446(8): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(8A): inserted, on 6 February 2021, by section 97(3) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 446(8B): inserted, on 6 February 2021, by section 97(3) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 446(8C): inserted, on 6 February 2021, by section 97(3) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 446(9): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(9): amended, on 6 February 2021, by section 97(4) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 446(9): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
