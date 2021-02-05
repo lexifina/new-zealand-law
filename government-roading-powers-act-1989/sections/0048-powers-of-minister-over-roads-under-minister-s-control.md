@@ -54,7 +54,13 @@
 
   - **(h)** the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-- **(6)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the office of the District Court nearest to the land concerned, and the court may thereupon summon the Minister or officer to appear before the court at a time and place to be named in the summons.
+- **(6)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the court, and the court may thereupon summon the Minister or officer to appear before the court at a time and place to be named in the summons.
+
+- **(6A)** The application must be made to—
+
+  - **(a)** the District Court, unless paragraph (b) applies:
+
+  - **(b)** the Maori Land Court, if the application relates only to Maori land (as defined by section 4 of Te Ture Whenua Maori Act 1993).
 
 - **(7)** If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
@@ -64,6 +70,12 @@
 
   and all persons concerned shall be bound by any such order.
 
+- **(7A)** The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to the other court referred to in subsection (6A) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+- **(7B)** The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+- **(7C)** Any appeal from an order or a direction made under subsection (7) must be made to the High Court (even for an order or a direction of the Maori Land Court).
+
 - **(8)** Nothing in this section (other than any provision of this section that is relied on in an emergency) shall derogate from the provisions of the Resource Management Act 1991.
 
 ## History
@@ -71,5 +83,9 @@
 - Section 48(2): amended, on 17 December 2016, by section 52 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 48(3A): inserted, on 6 August 2010, by section 22 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 48(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 48(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 48(6): amended, on 6 February 2021, by section 88(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 48(6A): inserted, on 6 February 2021, by section 88(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 48(7A): inserted, on 6 February 2021, by section 88(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 48(7B): inserted, on 6 February 2021, by section 88(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 48(7C): inserted, on 6 February 2021, by section 88(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 48(8): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): sections 88–93
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Land Transport Amendment Act 2017 (2017 No 34): section 102
