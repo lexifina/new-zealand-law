@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): section 95
+
 Trusts Act 2019 (2019 No 38): section 161
 
 District Court Act 2016 (2016 No 49): section 261
