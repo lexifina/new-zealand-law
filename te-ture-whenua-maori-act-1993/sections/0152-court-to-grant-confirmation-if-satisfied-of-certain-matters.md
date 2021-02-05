@@ -16,7 +16,7 @@
 
   - **(e)** that the purchase money (if any) has been paid to, or secured to the satisfaction of, the Māori Trustee or court appointed agent or trustees in accordance with section 159; and
 
-  - **(f)** that, if section 147A applies to the alienation, the alienating owners have discharged the obligation in that section.
+  - **(f)** that, if section 147A applies to the alienation, the alienating owners have discharged the obligations in that section.
 
 - **(2)** Before granting confirmation, the court may, with the consent of the parties, vary the terms of the instrument of alienation or resolution.
 
@@ -26,4 +26,5 @@
 
 - Section 152: substituted, on 1 July 2002, by section 25 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 152(1)﻿(e): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 152(1)﻿(f): amended, on 6 February 2021, by section 45 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 152(3): substituted, on 25 August 2005, by section 74 of the Overseas Investment Act 2005 (2005 No 82).

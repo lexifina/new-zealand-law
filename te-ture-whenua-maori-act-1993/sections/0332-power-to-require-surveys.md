@@ -1,23 +1,29 @@
 # Section 332: Power to require surveys
 
-- **(1)** Where—
+- **(1)** The court may make an order requiring the survey of any Maori land if, in the court’s opinion, the survey is necessary or expedient for—
 
-  - **(a)** the court is of the opinion that a survey of any Maori land is necessary or expedient for the completion of any order of the court or for the exercise of any powers or jurisdiction of the court in relation to that land; or
+  - **(a)** the completion of any order of the court; or
 
-  - **(b)** the court, on the application of any owner of any Maori land, makes an order requiring a survey of any Maori land to be made for any purpose,—
+  - **(b)** the exercise of any powers or jurisdiction of the court in relation to the land.
 
-  the court or the Registrar may transmit to the Chief Surveyor of the district in which the land is situated a requisition for such a survey, together with such particulars as to the nature or purpose of the survey as may be necessary.
+- **(2)** Alternatively, the court may make an order requiring the survey of any Maori land for any purpose—
 
-- **(2)** The court shall not make an order under subsection (1)﻿(b) unless it is satisfied that—
+  - **(a)** on the application of an owner of any Maori land; but
 
-  - **(a)** the owners of the land have had sufficient opportunity to discuss and consider the proposal that the survey be made; and
+  - **(b)** only if the court is satisfied that—
 
-  - **(b)** there is a sufficient degree of support among the owners for the making of the survey.
+    - **(i)** the owners of the land to be surveyed have had sufficient notice of the proposal for the survey and sufficient opportunity to discuss and consider it; and
 
-- **(3)** In any requisition transmitted under subsection (1) the court or the Registrar may nominate a duly authorised surveyor to make the required survey.
+    - **(ii)** there is a sufficient degree of support for the survey among the owners.
 
-- **(4)** On the receipt of any such requisition, it shall be the duty of the Chief Surveyor to take all proper steps to procure a survey of the land in accordance with the requisition.
+- **(3)** However, an order must not be made under this section unless the court is satisfied that the cost of the proposed survey has been paid or has been sufficiently secured.
 
-- **(5)** If a surveyor is not nominated by the court or the Registrar, the Chief Surveyor shall appoint or authorise any surveyor that he or she thinks fit to make the required survey.
+- **(4)** An order may—
 
-- **(6)** Notwithstanding anything in subsections (1) to (4), the Chief Surveyor shall not appoint or authorise any surveyor to make a survey under this section unless the Chief Surveyor is satisfied that the cost of the proposed survey has been paid or has been sufficiently secured.
+  - **(a)** include any details about the nature or purpose of the survey; and
+
+  - **(b)** nominate a surveyor to carry out the survey.
+
+## History
+
+- Section 332: replaced, on 6 February 2021, by section 73 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

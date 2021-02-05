@@ -4,6 +4,12 @@
 
 - **(2)** Upon registration under the Land Transfer Act 2017, an aggregation order made under this section shall take effect according to its tenor to vest the land described in the order in the persons and in the shares named in the order.
 
+- **(2A)** However, if the land is vested in trustees by an order made under section 132(6), then, despite the rest of this section and section 309,—
+
+  - **(a)** an aggregation order may be made only if the same type of trust holds all the land (either an ahu whenua trust or a whenua topu trust); and
+
+  - **(b)** the court must vest the areas of land in the trustees of a trust of that type for beneficial owners or beneficiaries that combine the classes of persons from the land whose ownership is being aggregated, as if vesting it under section 132(6).
+
 - **(3)** Any Crown land that, pursuant to this section, is vested in any Maori shall thereupon become Maori freehold land and the aggregation order shall so state.
 
 - **(4)** Subject to subsection (5), the court may at any time cancel any aggregation order made under this section or under the corresponding provisions of any former enactment, whether or not that order has been registered under the Land Transfer Act 2017; and, in every such case,—
@@ -27,6 +33,7 @@
 ## History
 
 - Section 308(2): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 308(2A): inserted, on 6 February 2021, by section 67 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 308(4): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 308(4): amended, on 11 April 2001, by section 15(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 308(5): added, on 11 April 2001, by section 15(2) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).

@@ -12,6 +12,12 @@
 
   - **(b)** the member has contravened any of the provisions of this Part or of the constitution of the incorporation, or has otherwise acted in a manner that is incompatible with membership of the committee; or
 
+  - **(ba)** the member is prohibited from being a director or promoter of, or being concerned or taking part in the management of,—
+
+    - **(i)** a company under the Companies Act 1993; or
+
+    - **(ii)** an incorporated or unincorporated body under the Financial Markets Conduct Act 2013 or the Takeovers Act 1993; or
+
   - **(c)** it is otherwise in the best interests of the incorporation that the member be removed from office,—
 
   and the court, on being satisfied that sufficient cause has been shown, may remove that member from office accordingly.
@@ -25,3 +31,7 @@
   - **(b)** declare the election invalid and order a new election to be held.
 
 - **(7)** Except as may be provided by the incorporation’s constitution, and subject to any conditions that may be imposed on the committee by resolution passed at a general meeting of shareholders, the committee may regulate its procedures as it thinks fit.
+
+## History
+
+- Section 269(4)﻿(ba): inserted, on 6 February 2021, by section 57 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

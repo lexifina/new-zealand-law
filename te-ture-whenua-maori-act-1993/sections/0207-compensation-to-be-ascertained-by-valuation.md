@@ -6,9 +6,9 @@
 
   - **(b)** notify the lessee in writing of the name of the registered valuer.
 
-- **(1A)** If the lessee does not object to the registered valuer within 14 days after being notified of the nomination, that valuer may conduct the valuation.
+- **(1A)** If the lessee does not object to the registered valuer within 10 working days after being notified of the nomination, that valuer may conduct the valuation.
 
-- **(1B)** If the lessee does object within 14 days after the notification, and no agreement as to who should conduct the valuation can be reached, the valuation is to be conducted by a registered valuer nominated by the President of the New Zealand Institute of Valuers.
+- **(1B)** If the lessee does object within 10 working days after the notification, and no agreement as to who should conduct the valuation can be reached, the valuation is to be conducted by a registered valuer nominated by the President of the New Zealand Institute of Valuers.
 
 - **(2)** On the completion of a special valuation under this section, the registered valuer shall cause to be prepared a certificate setting forth the following particulars:
 
@@ -43,7 +43,9 @@
 - Section 207(1): substituted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 207(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 207(1A): inserted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 207(1A): amended, on 6 February 2021, by section 49 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 207(1B): inserted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 207(1B): amended, on 6 February 2021, by section 49 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 207(2): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 207(3): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 207(5): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).

@@ -20,6 +20,10 @@
 
   - **(h)** every special resolution.
 
-- **(3)** Where a special resolution is made at a meeting of the shareholders of a Maori incorporation, the Secretary of the incorporation shall, within 21 days after the date of the meeting, transmit to the Registrar of the Maori Land Court district, for inclusion in the register of Maori incorporations, a copy of the special resolution, together with particulars of the date and place of the meeting.
+- **(3)** Where a special resolution is made at a meeting of the shareholders of a Maori incorporation, the Secretary of the incorporation shall, within 15 working days after the date of the meeting, transmit to the Registrar of the Maori Land Court district, for inclusion in the register of Maori incorporations, a copy of the special resolution, together with particulars of the date and place of the meeting.
 
 - **(4)** Every register kept pursuant to this section shall, during office hours, be open to public inspection on payment of the fee (if any) prescribed in respect of such inspection.
+
+## History
+
+- Section 279(3): amended, on 6 February 2021, by section 62 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

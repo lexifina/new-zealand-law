@@ -16,7 +16,7 @@
 
   - **(b)** that there is no meritorious objection to the application among the owners, having regard to the nature and importance of the matter.
 
-- **(5)** The land, money, and other assets of an ahu whenua trust shall be held in trust for the persons beneficially entitled to the land in proportion to their several interests in the land.
+- **(5)** The land, money, and other assets of an ahu whenua trust shall be held in trust for the persons beneficially entitled to the land and, except for land vested in trustees by an order made under section 132(6), in proportion to their several interests in the land.
 
 - **(6)** Notwithstanding anything in subsection (5), the court may, either on the constitution of an ahu whenua trust or on application at any time thereafter, empower the trustees to apply the whole or any part of any specified portion of the trust income for Maori community purposes or for such Maori community purposes as the court may specify, and, in such a case, the trustees may apply any part of such specified portion of the trust income in accordance with section 218.
 
@@ -26,4 +26,5 @@
 
 ## History
 
+- Section 215(5): amended, on 6 February 2021, by section 50 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 215(5): amended, on 1 July 1994, by section 12 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).

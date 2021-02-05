@@ -8,9 +8,9 @@
 
   - **(b)** notify the lessee in writing of the name of the valuer.
 
-- **(2A)** If the lessee does not object to the registered valuer within 14 days after being notified of the nomination, that valuer may conduct the valuation.
+- **(2A)** If the lessee does not object to the registered valuer within 10 working days after being notified of the nomination, that valuer may conduct the valuation.
 
-- **(2B)** If the lessee does object within 14 days after the notification, and no agreement as to who should conduct the valuation can be reached, the valuation is to be conducted by a registered valuer nominated by the President of the New Zealand Institute of Valuers.
+- **(2B)** If the lessee does object within 10 working days after the notification, and no agreement as to who should conduct the valuation can be reached, the valuation is to be conducted by a registered valuer nominated by the President of the New Zealand Institute of Valuers.
 
 - **(3)** A person who requests a valuation for the purposes of this section must supply to the registered valuer either an original or counterpart copy of the lease, or a copy verified by statutory declaration as being a true copy of the clauses of the lease relating to the revision of the rent, or the renewal of the lease, as the case may require, the area of the land, the term of the lease, the original rent, and any record contained in the lease identifying improvements existing on the land at the commencement of the lease and in respect of which no capital payment has been made by the lessee at the commencement of the lease.
 
@@ -25,6 +25,8 @@
 - Section 201(2): substituted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 201(2): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 201(2A): inserted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 201(2A): amended, on 6 February 2021, by section 47 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 201(2B): inserted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 201(2B): amended, on 6 February 2021, by section 47 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 201(3): substituted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 201 compare note: substituted, on 16 September 2011, by section 12 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).

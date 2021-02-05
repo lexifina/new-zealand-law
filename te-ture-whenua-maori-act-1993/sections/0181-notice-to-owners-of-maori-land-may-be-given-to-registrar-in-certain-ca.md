@@ -10,4 +10,8 @@
 
   - **(a)** not begin to run until the court has appointed an agent to represent the owners under section 183 or, where no agent is appointed, until the date of the court’s decision under that section; and
 
-  - **(b)** be extended by 14 days.
+  - **(b)** be extended by 10 working days.
+
+## History
+
+- Section 181(4)﻿(b): amended, on 6 February 2021, by section 46 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

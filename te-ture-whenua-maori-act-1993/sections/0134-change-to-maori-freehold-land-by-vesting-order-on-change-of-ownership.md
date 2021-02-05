@@ -24,7 +24,7 @@
 
     - **(i)** the Minister of the Crown under whose control the land is held or administered; or
 
-    - **(ii)** the chief executive of the department within the meaning of section 2 of the Survey Act 1986; or
+    - **(ii)** the chief executive within the meaning of section 4 of the Cadastral Survey Act 2002; or
 
     - **(iii)** the local authority or public body by which the land was acquired; or
 
@@ -52,4 +52,4 @@
 
 ## History
 
-- Section 134(3)﻿(c)﻿(ii): substituted, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 134(3)﻿(c)﻿(ii): replaced, on 6 February 2021, by section 37 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

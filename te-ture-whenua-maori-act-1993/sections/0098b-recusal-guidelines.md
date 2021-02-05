@@ -4,4 +4,4 @@ The Chief Judge must, in consultation with the Chief Justice, develop and publis
 
 ## History
 
-- Section 98B: inserted, on 1 March 2017, by section 10 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 98B: inserted, on 1 March 2017, by section 10 of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).

@@ -18,15 +18,21 @@
 
   - **(f)** providing for the appointment and public notification of sitting days of the court, empowering any Judge to appoint special sittings of the court at such places and times as the Judge thinks fit, and authorising any Judge to hold a sitting of the court at any place where the court does not usually sit:
 
+  - **(fa)** prescribing the class or classes of proceedings that relate to Maori land for which 1 or 2 additional members with relevant knowledge and experience of tikanga Maori or whakapapa may be appointed to the court under section 32A:
+
   - **(g)** providing for the public notification of applications to the court, and prescribing the circumstances in which any application or class of applications may be disposed of without public notification and without a hearing:
 
   - **(h)** prescribing the manner in which and the procedure by which witnesses are to be summoned to appear before the court:
 
   - **(i)** prescribing the circumstances and manner in which and the procedure by which any Registrar may take evidence for use in any proceedings before the court:
 
+  - **(ia)** prescribing any matters relating to the resolution of disputes under Part 3A, such as criteria for the court, Judge, or Registrar to consider in deciding whether to refer a matter to a mediator under that Part:
+
   - **(j)** authorising a Registrar to hear and determine any uncontested proceedings, or to conduct and report upon any inquiry:
 
   - **(k)** prescribing the class or classes of proceedings in which the jurisdiction and powers of the court may be exercised by a Registrar in accordance with section 39:
+
+  - **(ka)** providing for any matter of practice or procedure for the purposes of section 113A(5) or 235A(6):
 
   - **(l)** prescribing, according to the nature of the proceedings and the amount involved, the costs and charges to be paid by any party in any proceedings before the court to any other party, in addition to the money paid out of pocket:
 
@@ -44,5 +50,8 @@
 
 - Section 95(3)﻿(b): substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 95(3)﻿(b): amended, on 16 September 2011, by section 12 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 95(3)﻿(fa): inserted, on 6 February 2021, by section 20(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 95(3)﻿(ia): inserted, on 6 February 2021, by section 20(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 95(3)﻿(ka): inserted, on 6 February 2021, by section 20(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 95(3)﻿(m): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 95(3)﻿(m): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

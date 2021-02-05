@@ -50,8 +50,8 @@
 - Section 7(2): amended, on 13 December 2006, by section 4 of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
 - Section 7(2AA): inserted, on 20 May 2004, by section 3(1) of Te Ture Whenua Maori Amendment Act 2004 (2004 No 48).
 - Section 7(2A): inserted, on 1 July 2002, by section 6 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 7(3): replaced, on 1 March 2017, by section 5(1) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7(3): replaced, on 1 March 2017, by section 5(1) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 7(4): amended, on 6 March 2007, by section 4 of Te Ture Whenua Maori Amendment Act 2007 (2007 No 4).
-- Section 7(6): replaced, on 1 March 2017, by section 5(2) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
-- Section 7(7): replaced, on 1 March 2017, by section 5(2) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
-- Section 7(8): inserted, on 1 March 2017, by section 5(2) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7(6): replaced, on 1 March 2017, by section 5(2) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7(7): replaced, on 1 March 2017, by section 5(2) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7(8): inserted, on 1 March 2017, by section 5(2) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).

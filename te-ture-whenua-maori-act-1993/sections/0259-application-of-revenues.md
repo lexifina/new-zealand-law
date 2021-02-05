@@ -15,3 +15,15 @@
 - **(3)** The payments made under paragraph (c) or paragraph (d) of subsection (1) in any financial year shall not exceed the amount determined by the committee of management as being available in that financial year for the purposes of that paragraph, after prudent and adequate provision has been made for the payment or reservation of other amounts that are properly to be paid or reserved from the revenues of the incorporation, including the reservation of an adequate amount for the meeting of claims established in respect of unclaimed dividends that have become the absolute property of the incorporation under section 267.
 
 - **(4)** Upon the passing by a general meeting of shareholders of any lawful resolution authorising the payment of any amount under paragraph (c) or paragraph (d) of subsection (1), the amount specified in the resolution shall be deemed to be appropriated to the purpose or purposes specified, and shall be deemed to be held by the incorporation in trust to make payments accordingly to the shareholders in their respective shares or to such other persons as may be entitled to receive payment, and the necessary entries shall be made in the incorporation’s books of account.
+
+- **(5)** If a Maori incorporation pays any dividend to the shareholders (under subsection (1)﻿(c)), the incorporation must keep a record of—
+
+  - **(a)** the name of each shareholder to whom a dividend is paid; and
+
+  - **(b)** the amount paid to each shareholder; and
+
+  - **(c)** the date of each payment.
+
+## History
+
+- Section 259(5): inserted, on 6 February 2021, by section 56 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

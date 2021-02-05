@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51):
+Part 1
+
 Urban Development Act 2020 (2020 No 42): section 300
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -127,8 +130,6 @@ Stamp Duty Abolition Act 1999 (1999 No 61): section 7
 Rating Valuations Act 1998 (1998 No 69): section 54(1)
 
 Te Ture Whenua Maori Amendment Act (No 2) 1996 (1996 No 153)
-
-Survey Amendment Act 1996 (1996 No 55): section 5
 
 Te Ture Whenua Maori Amendment Act 1996 (1996 No 35)
 

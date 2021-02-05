@@ -14,7 +14,9 @@
 
     - **(ii)** the persons who together own at least 50% of the beneficial freehold interest in the land.
 
-- **(2)** Subsection (1) and section 147A do not apply if the court is satisfied that it is necessary for the trustees to sell part of the Maori freehold land to make minor boundary adjustments.
+- **(1A)** However, for land vested in trustees by an order made under section 132(6) (for which a class of persons are the beneficial owners or beneficiaries), the trustees cannot alienate that Maori freehold land by sale or gift.
+
+- **(2)** Subsections (1) and (1A) and section 147A do not apply if the court is satisfied that it is necessary for the trustees to sell part of the Maori freehold land to make minor boundary adjustments.
 
 - **(3)** The trustees of a trust constituted under Part 12 who execute an instrument of alienation of Maori freehold land must,—
 
@@ -31,6 +33,8 @@
 ## History
 
 - Section 150A: inserted, on 1 July 2002, by section 24 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 150A(1A): inserted, on 6 February 2021, by section 42(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 150A(2): amended, on 6 February 2021, by section 42(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 150A(3)﻿(b): amended, on 16 September 2011, by section 8(1) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 - Section 150A(3)﻿(b)﻿(i): added, on 16 September 2011, by section 8(2) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 - Section 150A(3)﻿(b)﻿(ii): added, on 16 September 2011, by section 8(2) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).

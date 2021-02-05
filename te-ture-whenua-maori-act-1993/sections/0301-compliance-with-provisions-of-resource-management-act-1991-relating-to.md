@@ -10,6 +10,9 @@
 
   - **(b)** sections 120 and 121 of the Resource Management Act 1991 (relating to appeals to the Environment Court) shall apply to any decision of a territorial authority in relation to any application for a subdivision consent that is required by this section.
 
+- **(4)** However, section 230(3) to (5) of the Resource Management Act 1991 does not apply to the subdivision (so that an esplanade reserve is not set aside and an esplanade strip is not created).
+
 ## History
 
 - Section 301(3)﻿(b): amended, on 1 July 2002, by section 45 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 301(4): inserted, on 6 February 2021, by section 65 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

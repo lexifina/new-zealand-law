@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 7AA: inserted, on 1 March 2017, by section 6 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7AA: inserted, on 1 March 2017, by section 6 of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).

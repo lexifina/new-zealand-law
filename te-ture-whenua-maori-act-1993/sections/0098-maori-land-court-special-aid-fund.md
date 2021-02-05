@@ -14,7 +14,7 @@
 
 - **(3A)**
 
-- **(4)** A duplicate of any order made by the court under subsection (3) shall be forwarded by post to the Legal Services Commissioner as soon as practicable after the making of the order.
+- **(4)** A duplicate of any order made by the court under subsection (3) shall be forwarded to the Legal Services Commissioner as soon as practicable after the making of the order.
 
 - **(5)** No person in whose favour an order has been made under subsection (3) may apply for or be granted assistance under the Legal Services Act 2000 in respect of the same matter.
 
@@ -44,6 +44,7 @@
 
 - Section 98(3)﻿(c): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 98(3A): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 98(4): amended, on 6 February 2021, by section 21 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 98(4): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 98(5): amended, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
 - Section 98(7): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

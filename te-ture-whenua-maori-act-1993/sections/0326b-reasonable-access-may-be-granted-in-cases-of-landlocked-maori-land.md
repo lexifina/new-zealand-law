@@ -12,15 +12,19 @@
 
 - **(3)** For the purposes of subsection (2), the court may, if in its opinion notice of the application or proposal should be given to any person mentioned in that subsection, direct that such notice as it thinks fit must be given to that person by the applicant or by any other person.
 
-- **(4)** In considering an application under this section, the court must have regard to—
+- **(4)** In considering an application under this section, the court must have regard to,—
 
-  - **(a)** the nature and quality of the access (if any) to the landlocked land that existed when the applicant purchased or otherwise acquired the land; and
+  - **(a)** if the applicant purchased the land, the nature and quality of the access (if any) to the landlocked land that existed when the applicant purchased the land; and
 
   - **(b)** the circumstances in which the landlocked land became landlocked; and
 
   - **(c)** the conduct of the applicant and the other parties, including any attempts that they may have made to negotiate reasonable access to the landlocked land; and
 
   - **(d)** the hardship that would be caused to the applicant by the refusal to make an order in relation to the hardship that would be caused to any other person by the making of the order; and
+
+  - **(da)** the relationship that the applicant has with the landlocked land and with any water, site, place of cultural or traditional significance, or other taonga associated with the land; and
+
+  - **(db)** the culture and traditions of the applicant with respect to the landlocked land; and
 
   - **(e)** the requirements of Part 3B of the Conservation Act 1987, if the application affects a conservation area; and
 
@@ -37,5 +41,9 @@
 ## History
 
 - Section 326B: inserted, on 1 July 2002, by section 51 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 326B(4): amended, on 6 February 2021, by section 70(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 326B(4)﻿(a): replaced, on 6 February 2021, by section 70(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 326B(4)﻿(da): inserted, on 6 February 2021, by section 70(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 326B(4)﻿(db): inserted, on 6 February 2021, by section 70(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 326B(4)﻿(f): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 326B(5)﻿(b): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

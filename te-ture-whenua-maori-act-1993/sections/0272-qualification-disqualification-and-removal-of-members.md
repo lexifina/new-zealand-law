@@ -4,9 +4,13 @@
 
 - **(2)** Without limiting the powers of the court under section 269(4), no person shall be appointed or elected or shall continue to hold office as a member of a committee of management who is or becomes—
 
-  - **(a)** a person who is subject to a personal order or a property order made under the Protection of Personal and Property Rights Act 1988 or for whom a trustee corporation is acting as manager under section 32 or 33 of that Act; or
+  - **(a)** a person who—
 
-  - **(b)** a bankrupt who has not obtained an order of discharge, or whose order of discharge is suspended for a term not yet expired or is subject to conditions not yet fulfilled; or
+    - **(i)** is subject to an order appointing a manager under section 31 of the Protection of Personal and Property Rights Act 1988; or
+
+    - **(ii)** has a trustee corporation managing the person’s property under section 32 or 33 of that Act; or
+
+  - **(b)** an undischarged bankrupt; or
 
   - **(c)** a person convicted of any offence punishable by imprisonment for a term of 6 months or more, unless that person has served the sentence or otherwise suffered the penalty imposed upon that person.
 
@@ -24,7 +28,7 @@
 
 ## History
 
-- Section 272(2)﻿(a): substituted, on 10 September 2008, by section 21(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 272(2)﻿(b): amended, on 1 July 2002, by section 37 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 272(2)﻿(a): replaced, on 6 February 2021, by section 58 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 272(2)﻿(b): replaced, on 6 February 2021, by section 58 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 272(3): added, on 10 September 2008, by section 21(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 272(4): added, on 10 September 2008, by section 21(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

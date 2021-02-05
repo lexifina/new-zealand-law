@@ -54,8 +54,6 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Justice** has the meaning given by section 4(1) of the Senior Courts Act 2016
 
-**Chief Surveyor** has the meaning given to that term by section 2 of the Survey Act 1986
-
 **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **court** means, as the case may require, the Maori Land Court or the Maori Appellate Court or both
@@ -113,6 +111,8 @@ In this Act, unless the context otherwise requires,—
 **Maori incorporation** or **incorporation** means a body corporate that is established under Part 13 of this Act, or that was established under or continued in existence by the provisions of Part 4 of the Maori Affairs Amendment Act 1967 and is still in existence
 
 **Maori land** means Maori customary land and Maori freehold land
+
+**Maori reservation** means a Maori reservation set apart under section 338 or the corresponding provisions of any former enactment
 
 **Maori reserve** means any lands that are for the time being vested in the Māori Trustee as or for the purposes of a Maori reserve; and, in particular, includes all lands that are for the time being subject to the provisions of the Maori Reserved Land Act 1955
 
@@ -186,7 +186,7 @@ In this Act, unless the context otherwise requires,—
 
 **subdivision consent** has the same meaning as in section 2(1) of the Resource Management Act 1991 and includes a certificate of compliance as defined in that Act
 
-**Surveyor-General** has the meaning given to that term by section 2 of the Survey Act 1986
+**Surveyor-General** has the meaning given by section 4 of the Cadastral Survey Act 2002
 
 **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
@@ -211,7 +211,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *alienation* paragraph (c)﻿(iv): amended, on 11 April 2001, by section 3(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 4 *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *applicable financial reporting standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 4 *Chief Justice*: inserted, on 1 March 2017, by section 4 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 4 *Chief Surveyor*: repealed, on 6 February 2021, by section 4(1) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 4 *Chief Justice*: inserted, on 1 March 2017, by section 4 of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 *District Land Registrar*: repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 4 *financial statements*: replaced, on 12 May 2017, by section 19(1) of the Māori Purposes Act 2017 (2017 No 18).
@@ -223,8 +224,9 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *land*: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 *land* paragraph (b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 *large*: inserted, on 12 May 2017, by section 19(4) of the Māori Purposes Act 2017 (2017 No 18).
-- Section 4 *lawyer*: inserted, on 1 March 2017, by section 4 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 4 *lawyer*: inserted, on 1 March 2017, by section 4 of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 *long-term lease*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *Maori reservation*: inserted, on 6 February 2021, by section 4(2) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 4 *Maori reserve*: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 *Māori Trustee*: substituted, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 *non-GAAP standard*: repealed, on 12 May 2017, by section 19(2) of the Māori Purposes Act 2017 (2017 No 18).
@@ -238,6 +240,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *State Loan Department* paragraph (a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 4 *State Loan Department* paragraph (b): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 4 *State Loan Department* paragraph (c): amended, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 *Surveyor-General*: replaced, on 6 February 2021, by section 4(3) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *tikanga Maori*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *tipuna*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

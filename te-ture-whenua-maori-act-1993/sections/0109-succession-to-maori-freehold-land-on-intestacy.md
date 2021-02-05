@@ -8,14 +8,14 @@
 
   - **(c)** where the deceased leaves no issue and no brothers and sisters, the persons entitled to succeed shall be ascertained always by reference to the derivation of entitlement by the deceased and shall be the issue, living at the deceased’s death, of the person nearest in the chain of title to the deceased who has issue living at the deceased’s death, that issue to take through all degrees, according to their stocks, in equal shares if more than 1.
 
-- **(2)** Where the owner of a beneficial interest in any Maori freehold land dies intestate leaving a person who is the owner’s surviving spouse or civil union partner, that person is, subject to subsection (4), entitled as of right to an interest in that interest for life, or until he or she remarries or enters into a civil union or a de facto relationship.
+- **(2)** A beneficial interest to which subsection (1) applies is subject to any rights of the owner’s spouse, civil union partner, or de facto partner under section 109AA.
 
-- **(3)** Such a surviving spouse or civil union partner may, on the death of the deceased or at any time thereafter, surrender in writing his or her entitlement under subsection (2), whereupon the court shall vest the interest absolutely in the persons entitled to succeed to the interest.
+- **(3)**
 
-- **(4)** A surviving spouse or civil union partner shall not be entitled under subsection (2) if, at the date of the death of the owner, a separation order, or a separation agreement made by deed or other writing, is in force in respect of the marriage or civil union between the surviving spouse or civil union partner and the owner.
+- **(4)**
 
 ## History
 
-- Section 109(2): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 109(3): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 109(4): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 109(2): replaced, on 6 February 2021, by section 26 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 109(3): repealed, on 6 February 2021, by section 26 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 109(4): repealed, on 6 February 2021, by section 26 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

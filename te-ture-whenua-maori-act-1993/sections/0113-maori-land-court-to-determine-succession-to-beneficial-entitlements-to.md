@@ -1,4 +1,4 @@
-# Section 113: Maori Land Court to determine beneficial entitlements to Maori land
+# Section 113: Maori Land Court to determine succession to beneficial entitlements to Maori freehold land
 
 - **(1)** On an application by the administrator or by any person interested or by the Registrar, the court shall determine the persons (in this section referred to as the **beneficiaries**) who are legally entitled to succeed to any beneficial freehold interest in Maori freehold land belonging to any estate to which this Part applies, and shall define the proportions of the several beneficiaries.
 
@@ -11,3 +11,7 @@
 - **(5)** Until the court has made a determination under this section in respect of any beneficial freehold interest in Maori freehold land belonging to any estate, no vesting order may be made in respect of that interest under section 117 or section 118.
 
 - **(6)** The making of a determination under this section shall not absolve the executor or administrator from any liability incurred by the executor or administrator in respect of his or her duties.
+
+## History
+
+- Section 113 heading: replaced, on 6 February 2021, by section 28 of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).

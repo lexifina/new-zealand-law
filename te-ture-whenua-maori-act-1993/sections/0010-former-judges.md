@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 10(3A): inserted, on 1 March 2017, by section 8 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
-- Section 10(3B): inserted, on 1 March 2017, by section 8 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 10(3A): inserted, on 1 March 2017, by section 8 of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 10(3B): inserted, on 1 March 2017, by section 8 of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
