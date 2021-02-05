@@ -18,6 +18,10 @@
 - **(6)** Part 5 contains a miscellaneous group of provisions.
   These include a provision making it an offence to solicit or attempt to improperly influence public service leaders and a provision that provides immunity for good-faith actions or omissions by public service chief executives and employees.
 
-- **(7)** Parts 6 and 7 contain provisions that repeal, revoke, and amend enactments to give effect to changes made by this Act across the statute book.
+- **(7)**
 
 - **(8)** This guide is for explanation only and does not affect the provisions referred to in it.
+
+## History
+
+- Section 4(7): repealed, on 6 February 2021, by section 133(1).

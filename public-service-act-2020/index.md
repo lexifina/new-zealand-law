@@ -234,63 +234,83 @@
 
 ### Part 6: Amendments to enactments, repeals, and revocations
 
+> Part 6: repealed, on 6 February 2021, by section 133(1).
+
+> Heading: repealed, on 6 February 2021, by section 133(1).
+
+> Heading: repealed, on 6 February 2021, by section 133(1).
+
+> Heading: repealed, on 6 February 2021, by section 133(1).
+
+> Heading: repealed, on 6 February 2021, by section 133(1).
+
+> Heading: repealed, on 6 February 2021, by section 133(1).
+
+> Heading: repealed, on 6 February 2021, by section 133(1).
+
+> Heading: repealed, on 6 February 2021, by section 133(1).
+
+> Heading: repealed, on 6 February 2021, by section 133(1).
+
+> Heading: repealed, on 6 February 2021, by section 133(1).
+
 
 *Amendments to Clerk of the House of Representatives Act 1988*
 
-- [Section 106: Amendments to Clerk of the House of Representatives Act 1988](sections/0106-amendments-to-clerk-of-the-house-of-representatives-act-1988.md)
-- [Section 107: Section 17 amended (Functions of State Services Commissioner in relation to Office)](sections/0107-section-17-amended-functions-of-state-services-commissioner-in-relatio.md)
-- [Section 108: Section 22 amended (Review of appointments)](sections/0108-section-22-amended-review-of-appointments.md)
-- [Section 109: Section 26 amended (Negotiation of conditions of employment)](sections/0109-section-26-amended-negotiation-of-conditions-of-employment.md)
+- [Section 106: Amendments to Clerk of the House of Representatives Act 1988](sections/0106-amendments-to-clerk-of-the-house-of-representatives-act-1988.md) *(repealed)*
+- [Section 107: Section 17 amended (Functions of State Services Commissioner in relation to Office)](sections/0107-section-17-amended-functions-of-state-services-commissioner-in-relatio.md) *(repealed)*
+- [Section 108: Section 22 amended (Review of appointments)](sections/0108-section-22-amended-review-of-appointments.md) *(repealed)*
+- [Section 109: Section 26 amended (Negotiation of conditions of employment)](sections/0109-section-26-amended-negotiation-of-conditions-of-employment.md) *(repealed)*
 
 *Amendments to Crown Organisations (Criminal Liability) Act 2002*
 
-- [Section 110: Amendments to Crown Organisations (Criminal Liability) Act 2002](sections/0110-amendments-to-crown-organisations-criminal-liability-act-2002.md)
+- [Section 110: Amendments to Crown Organisations (Criminal Liability) Act 2002](sections/0110-amendments-to-crown-organisations-criminal-liability-act-2002.md) *(repealed)*
 
 *Amendments to Official Information Act 1982*
 
-- [Section 111: Amendments to Official Information Act 1982](sections/0111-amendments-to-official-information-act-1982.md)
+- [Section 111: Amendments to Official Information Act 1982](sections/0111-amendments-to-official-information-act-1982.md) *(repealed)*
 
 *Amendments to Ombudsmen Act 1975*
 
-- [Section 112: Amendments to Ombudsmen Act 1975](sections/0112-amendments-to-ombudsmen-act-1975.md)
-- [Section 113: Section 2 amended (Interpretation)](sections/0113-section-2-amended-interpretation.md)
-- [Section 114: Section 13 amended (Functions of Ombudsmen)](sections/0114-section-13-amended-functions-of-ombudsmen.md)
-- [Section 115: Section 32 amended (Power to amend Schedule 1 by Order in Council)](sections/0115-section-32-amended-power-to-amend-schedule-1-by-order-in-council.md)
-- [Section 116: Schedule 1 amended](sections/0116-schedule-1-amended.md)
+- [Section 112: Amendments to Ombudsmen Act 1975](sections/0112-amendments-to-ombudsmen-act-1975.md) *(repealed)*
+- [Section 113: Section 2 amended (Interpretation)](sections/0113-section-2-amended-interpretation.md) *(repealed)*
+- [Section 114: Section 13 amended (Functions of Ombudsmen)](sections/0114-section-13-amended-functions-of-ombudsmen.md) *(repealed)*
+- [Section 115: Section 32 amended (Power to amend Schedule 1 by Order in Council)](sections/0115-section-32-amended-power-to-amend-schedule-1-by-order-in-council.md) *(repealed)*
+- [Section 116: Schedule 1 amended](sections/0116-schedule-1-amended.md) *(repealed)*
 
 *Amendments to Parliamentary Service Act 2000*
 
-- [Section 117: Amendments to Parliamentary Service Act 2000](sections/0117-amendments-to-parliamentary-service-act-2000.md)
+- [Section 117: Amendments to Parliamentary Service Act 2000](sections/0117-amendments-to-parliamentary-service-act-2000.md) *(repealed)*
 
 *Amendments to Privacy Act 1993 and Privacy Act 2020*
 
-- [Section 118: Amendments to Privacy Act 1993](sections/0118-amendments-to-privacy-act-1993.md)
-- [Section 119: Section 2 amended (Interpretation)](sections/0119-section-2-amended-interpretation.md)
-- [Section 120: Section 3 amended (Information held by agency)](sections/0120-section-3-amended-information-held-by-agency.md)
-- [Section 121: Section 23 amended (Privacy officers)](sections/0121-section-23-amended-privacy-officers.md)
-- [Section 122: Section 96C amended (Interpretation)](sections/0122-section-96c-amended-interpretation.md)
-- [Section 123: New section 120A inserted (Responsibility under this Part for interdepartmental executive board)](sections/0123-new-section-120a-inserted-responsibility-under-this-part-for-interdepa.md)
-- [Section 124: Amendments to Privacy Act 2020](sections/0124-amendments-to-privacy-act-2020.md)
-- [Section 125: Section 7 amended (Interpretation)](sections/0125-section-7-amended-interpretation.md)
-- [Section 126: Section 10 amended (Personal information held by agency if held by officer, employee, or member of agency)](sections/0126-section-10-amended-personal-information-held-by-agency-if-held-by-offi.md)
-- [Section 127: Section 138 amended (Interpretation)](sections/0127-section-138-amended-interpretation.md)
-- [Section 128: Section 201 amended (Privacy officers)](sections/0128-section-201-amended-privacy-officers.md)
-- [Section 129: New section 201A inserted (Responsibility under this Part for interdepartmental executive board)](sections/0129-new-section-201a-inserted-responsibility-under-this-part-for-interdepa.md)
+- [Section 118: Amendments to Privacy Act 1993](sections/0118-amendments-to-privacy-act-1993.md) *(repealed)*
+- [Section 119: Section 2 amended (Interpretation)](sections/0119-section-2-amended-interpretation.md) *(repealed)*
+- [Section 120: Section 3 amended (Information held by agency)](sections/0120-section-3-amended-information-held-by-agency.md) *(repealed)*
+- [Section 121: Section 23 amended (Privacy officers)](sections/0121-section-23-amended-privacy-officers.md) *(repealed)*
+- [Section 122: Section 96C amended (Interpretation)](sections/0122-section-96c-amended-interpretation.md) *(repealed)*
+- [Section 123: New section 120A inserted (Responsibility under this Part for interdepartmental executive board)](sections/0123-new-section-120a-inserted-responsibility-under-this-part-for-interdepa.md) *(repealed)*
+- [Section 124: Amendments to Privacy Act 2020](sections/0124-amendments-to-privacy-act-2020.md) *(repealed)*
+- [Section 125: Section 7 amended (Interpretation)](sections/0125-section-7-amended-interpretation.md) *(repealed)*
+- [Section 126: Section 10 amended (Personal information held by agency if held by officer, employee, or member of agency)](sections/0126-section-10-amended-personal-information-held-by-agency-if-held-by-offi.md) *(repealed)*
+- [Section 127: Section 138 amended (Interpretation)](sections/0127-section-138-amended-interpretation.md) *(repealed)*
+- [Section 128: Section 201 amended (Privacy officers)](sections/0128-section-201-amended-privacy-officers.md) *(repealed)*
+- [Section 129: New section 201A inserted (Responsibility under this Part for interdepartmental executive board)](sections/0129-new-section-201a-inserted-responsibility-under-this-part-for-interdepa.md) *(repealed)*
 
 *Amendments to Orders in Council*
 
-- [Section 130: Amendment to State Sector (Ministry for Primary Industries) Order 2012](sections/0130-amendment-to-state-sector-ministry-for-primary-industries-order-2012.md)
-- [Section 131: Amendment to State Sector (New Zealand Food Safety Authority) Order 2010](sections/0131-amendment-to-state-sector-new-zealand-food-safety-authority-order-2010.md)
+- [Section 130: Amendment to State Sector (Ministry for Primary Industries) Order 2012](sections/0130-amendment-to-state-sector-ministry-for-primary-industries-order-2012.md) *(repealed)*
+- [Section 131: Amendment to State Sector (New Zealand Food Safety Authority) Order 2010](sections/0131-amendment-to-state-sector-new-zealand-food-safety-authority-order-2010.md) *(repealed)*
 
 *Repeals and revocations*
 
-- [Section 132: Repeals](sections/0132-repeals.md)
+- [Section 132: Repeals](sections/0132-repeals.md) *(repealed)*
 - [Section 133: Repeal of certain provisions of this Act](sections/0133-repeal-of-certain-provisions-of-this-act.md)
-- [Section 134: Legislative instruments revoked](sections/0134-legislative-instruments-revoked.md)
+- [Section 134: Legislative instruments revoked](sections/0134-legislative-instruments-revoked.md) *(repealed)*
 
 *Consequential amendments*
 
-- [Section 135: Consequential amendments to enactments](sections/0135-consequential-amendments-to-enactments.md)
+- [Section 135: Consequential amendments to enactments](sections/0135-consequential-amendments-to-enactments.md) *(repealed)*
 
 ### Schedules
 
@@ -303,5 +323,5 @@
 - [Schedule 7: Appointment and performance review of public service chief executives](schedules/0007-appointment-and-performance-review-of-public-service-chief-executives/index.md)
 - [Schedule 8: Employment provisions](schedules/0008-employment-provisions/index.md)
 - [Schedule 9: Reorganisations in public service](schedules/0009-reorganisations-in-public-service/index.md)
-- [Schedule 10: Legislative instruments revoked](schedules/0010-legislative-instruments-revoked.md)
-- [Schedule 11: Consequential amendments](schedules/0011-consequential-amendments.md)
+- [Schedule 10: Legislative instruments revoked](schedules/0010-legislative-instruments-revoked.md) *(repealed)*
+- [Schedule 11: Consequential amendments](schedules/0011-consequential-amendments.md) *(repealed)*

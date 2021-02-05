@@ -1,5 +1,7 @@
 # Section 108: Section 22 amended (Review of appointments)
 
-- **(1)** In section 22(1), delete , after consultation with the State Services Commission,.
+*[repealed]*
 
-- **(2)** In section 22(3), delete after consultation with the State Services Commission and.
+## History
+
+- Section 108: repealed, on 6 February 2021, by section 133(1).

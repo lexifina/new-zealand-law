@@ -22,3 +22,5 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Public Service (Border Executive Board) Order 2020
 
 Equal Pay Amendment Act 2020 (2020 No 45): sections 30–32
+
+Public Service Act 2020 (2020 No 40): section 133(1)
