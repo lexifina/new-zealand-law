@@ -439,6 +439,8 @@ Medicines Classification Committee
 
 Medicines Review Committee
 
+Mental Health and Wellbeing Commission
+
 Meteorological Service of New Zealand Limited
 
 Mortality review committees
@@ -890,6 +892,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Medicines Classification Committee: inserted, on 1 August 1984, by section 113(a) of the Medicines Act 1981 (1981 No 118).
 
 > Schedule 1 Part 2 Medicines Review Committee: inserted, on 1 August 1984, by section 113(a) of the Medicines Act 1981 (1981 No 118).
+
+> Schedule 1 Part 2 Mental Health and Wellbeing Commission: inserted, on 9 February 2021, by section 18 of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 
 > Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by section 7(2) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 
