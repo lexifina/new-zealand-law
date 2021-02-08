@@ -27,6 +27,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
 
+Mental Health and Wellbeing Commission Act 2020 (2020 No 32): section 18
+
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): section 78(1)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): section 17

@@ -157,6 +157,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Human Rights Commission |  |  |  |  |  |  |  |
 | Independent Police Conduct Authority |  |  |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |  |  |
+| Mental Health and Wellbeing Commission |  |  |  |  |  |  |  |
 | New Zealand Productivity Commission |  |  |  |  |  |  |  |
 | Office of Film and Literature Classification |  |  |  |  |  |  |  |
 | Privacy Commissioner |  |  |  |  |  |  |  |
@@ -184,6 +185,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 3 Financial Markets Authority: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+> Schedule 1 Part 3 Mental Health and Wellbeing Commission: inserted, on 9 February 2021, by section 18 of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 
 > Schedule 1 Part 3 New Zealand Productivity Commission: inserted, on 21 December 2010, by section 16 of the New Zealand Productivity Commission Act 2010 (2010 No 136).
 
