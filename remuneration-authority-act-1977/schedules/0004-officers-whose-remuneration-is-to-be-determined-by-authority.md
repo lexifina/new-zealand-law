@@ -34,6 +34,8 @@ The Commissioners of Intelligence Warrants
 
 The Controller and Auditor-General and the Deputy Controller and Auditor-General
 
+The Deputy Health and Disability Commissioners
+
 The Health and Disability Commissioner
 
 The Inspector-General of Intelligence and Security and the Deputy Inspector-General of Intelligence and Security
@@ -58,6 +60,8 @@ The members of the Independent Police Conduct Authority
 
 The members of the Law Commission
 
+The members of the Mental Health and Wellbeing Commission
+
 The members of the Sports Tribunal of New Zealand
 
 The members of the Takeovers Panel
@@ -65,8 +69,6 @@ The members of the Takeovers Panel
 The members of the Transport Accident Investigation Commission
 
 The members of the Waitangi Tribunal
-
-The Mental Health Commissioner and the Deputy Health and Disability Commissioners
 
 The Ombudsmen (including the Chief Ombudsman)
 
@@ -90,6 +92,8 @@ The Solicitor-General
 
 > Schedule 4 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
+> Schedule 4: amended, on 9 February 2021, by section 18 of Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
+
 > Schedule 4: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 > Schedule 4: amended, on 13 January 2020, by section 10(2) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
@@ -101,8 +105,6 @@ The Solicitor-General
 > Schedule 4: amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 
 > Schedule 4: amended, on 28 September 2017, by section 326 of the Intelligence and Security Act 2017 (2017 No 10).
-
-> Schedule 4: amended, on 1 July 2012, by section 7(1) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 
 > Schedule 4: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 

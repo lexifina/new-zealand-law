@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Public Service Act 2020 (2020 No 40): section 135
+Public Service Act 2020 (2020 No 40): section 135
+
+Mental Health and Wellbeing Commission Act 2020 (2020 No 32): section 18
 
 Resource Management Amendment Act 2020 (2020 No 30): section 109
 
@@ -52,8 +54,6 @@ Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): sectio
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Legislation Act 2012 (2012 No 119): section 77(3)
-
-Mental Health Commission Amendment Act 2012 (2012 No 42): section 7(1)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
