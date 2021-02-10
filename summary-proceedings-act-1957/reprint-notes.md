@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): section 30
 
+Residential Tenancies Amendment Act 2020 (2020 No 59): section 82
+
 Privacy Act 2020 (2020 No 31): section 217
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): section 279

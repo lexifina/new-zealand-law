@@ -126,6 +126,8 @@
 
   - **(je)** section 96B of the Wine Act 2003; or
 
+  - **(jea)** section 126C of the Residential Tenancies Act 1986; or
+
   - **(jf)** section 30Q of the Climate Change Response Act 2002; or
 
   - **(jg)** section 89 of the Smokefree Environments and Regulated Products Act 1990; or
@@ -186,6 +188,7 @@
 - Section 2(1) *infringement notice* paragraph (jca): inserted, on 2 March 2018, by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 2(1) *infringement notice* paragraph (jd): inserted, on 2 March 2018, by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 2(1) *infringement notice* paragraph (je): inserted, on 2 March 2018, by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 2(1) *infringement notice* paragraph (jea): inserted, on 11 February 2021, by section 82 of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 2(1) *infringement notice* paragraph (jf): inserted, on 23 June 2020, by section 279 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 2(1) *infringement notice* paragraph (jg): inserted, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *infringement notice* paragraph (k): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
