@@ -45,3 +45,6 @@ Social Security (Winter Energy Payment) Amendment Act 2019
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51):
 Part 1 subpart 20
+
+Social Security Act 2018 (2018 No 32):
+Schedule 1 clause 80

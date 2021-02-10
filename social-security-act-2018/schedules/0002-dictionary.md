@@ -198,18 +198,6 @@ In this Act, unless the context otherwise requires,—
 
 **corresponding assistance** is defined in clause 4 of Schedule 1 for the purposes of that clause
 
-**COVID-19 income relief payment** means all or a portion of a payment under the COVID-19 Income Relief Payment Programme
-
-**COVID-19 Income Relief Payment Programme** means—
-
-- **(a)** that programme as approved and established under section 101; or
-
-- **(b)** if that programme is revoked, a programme—
-
-  - **(i)** also approved and established under section 101; and
-
-  - **(ii)** that, with or without modification, replaces, or that corresponds to, that programme
-
 **CPI** is defined in section 453(6) for the purposes of section 453
 
 **custody in prison** is defined in section 217(2) for the purposes of sections 217 and 218
@@ -1068,9 +1056,9 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *average ordinary time weekly earnings*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
-> Schedule 2 *COVID-19 income relief payment*: inserted, on 8 June 2020, by section 4 of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
+> Schedule 2 *COVID-19 income relief payment*: repealed, on 11 February 2021, by clause 80(2) of Schedule 1.
 
-> Schedule 2 *COVID-19 Income Relief Payment Programme*: inserted, on 8 June 2020, by section 4 of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
+> Schedule 2 *COVID-19 Income Relief Payment Programme*: repealed, on 11 February 2021, by clause 80(2) of Schedule 1.
 
 > Schedule 2 *debtor’s payer* paragraph (c): replaced, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
