@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Residential Tenancies Amendment Act 2020 (2020 No 59): section 82
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
 Residential Tenancies Amendment Act 2019 (2019 No 37): section 25
