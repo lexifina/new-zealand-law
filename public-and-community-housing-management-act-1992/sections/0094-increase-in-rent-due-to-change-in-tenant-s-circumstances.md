@@ -18,7 +18,7 @@
 
 - **(4)** A registered community housing provider must change the rent charged following receipt of a notification from the agency unless, in the provider’s opinion, it would not result in a material difference to the rent charged for the housing concerned.
 
-- **(5)** Section 24(1)﻿(c) to (h) and 24(1A) and (2) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
+- **(5)** Section 24(1)﻿(c) to (h) and 24(1A) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
 
 - **(6)** Amounts recoverable under subsection (2) are not rent in arrear for the purposes of the Residential Tenancies Act 1986.
 
@@ -42,3 +42,4 @@
 ## History
 
 - Section 94: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 94(5): amended, on 11 February 2021, by section 82 of the Residential Tenancies Amendment Act 2020 (2020 No 59).

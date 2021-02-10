@@ -18,7 +18,7 @@
 
 - **(4)** Kāinga Ora–Homes and Communities must change the rent charged following receipt of a notification from the agency unless, in the opinion of Kāinga Ora–Homes and Communities, it would not result in a material difference to the rent charged for the housing concerned.
 
-- **(5)** Section 24(1)﻿(c) to (h) and 24(1A) and (2) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
+- **(5)** Section 24(1)﻿(c) to (h) and 24(1A) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
 
 - **(6)** Amounts recoverable under subsection (3) are not rent in arrear for the purpose of the Residential Tenancies Act 1986.
 
@@ -47,4 +47,5 @@
 - Section 74(1)﻿(c): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 74(2): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 74(4): amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 74(5): amended, on 11 February 2021, by section 82 of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 74 example: amended, on 1 October 2019, by section 32 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
