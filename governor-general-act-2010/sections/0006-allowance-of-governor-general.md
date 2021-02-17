@@ -14,9 +14,9 @@
 
 - **(3)** An Order in Council made under this section comes into force on the date specified in the order, which may be a date that is before, on, or after the date the order is made.
 
-- **(4)** An Order in Council made under this section is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An Order in Council made under this section is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
-- Section 6: $31,210 per annum is the allowance payable under this section (with effect on 1 October 2016), on 16 February 2017, by clause 3 of the Governor-General (Allowance) Order 2017 (LI 2017/10).
+- Section 6: $33,358 per annum is the allowance payable under this section (with effect on 1 October 2020), on 18 February 2021, by clause 3 of the Governor-General (Allowance) Order 2021 (LI 2021/10).
 - Section 6(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

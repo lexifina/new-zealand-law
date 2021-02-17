@@ -10,7 +10,7 @@
 
 - **(5)** A determination made under this section comes into force on the date specified in the determination, which may be a date that is before, on, or after the date the determination is made.
 
-- **(6)** A determination made under this section is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(6)** A determination made under this section is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Governor-General (Allowance) Order 2017 (LI 2017/10): clause 3
+Governor-General (Allowance) Order 2021 (LI 2021/10): clause 3
 
 District Court Act 2016 (2016 No 49): section 261
 

@@ -1,8 +1,8 @@
 # Section 24: Salary or wages
 
-- **(1)** The heading above section RD 5(5) is amended by omitting *members of Parliament and* and substituting *Governor-General, members of Parliament, and*.
+- **(1)** The heading above section RD 5(5) is amended by omitting *members of Parliament and* and substituting *Governor-General, members of Parliament, and*.
 
-- **(2)** Section RD 5(5) is amended by inserting the following paragraph before paragraph (a):
+- **(2)** Section RD 5(5) is amended by inserting the following paragraph before paragraph (a):
 
   - **(aa)** salary made to the Governor-General:
 
