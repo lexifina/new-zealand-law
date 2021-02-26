@@ -2,9 +2,9 @@
 
 - **(1)** An interim practising certificate—
 
-  - **(a)** may only be issued pursuant to a direction under section 33(3)﻿(a); and
+  - **(a)** may only be issued pursuant to a direction under section 33(4); and
 
-  - **(b)** may be issued subject to any conditions the Board thinks fit.
+  - **(b)** may be issued with conditions in the person’s individual scope of practice as the Board thinks fit.
 
 - **(1A)** An interim practising certificate may be issued either in hard copy or electronically.
 
@@ -20,5 +20,7 @@
 
 ## History
 
+- Section 37(1)﻿(a): amended, on 27 February 2021, by section 56(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 37(1)﻿(b): amended, on 27 February 2021, by section 56(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 37(1A): inserted, on 28 February 2019, by section 55(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 37(4): amended, on 28 February 2019, by section 55(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

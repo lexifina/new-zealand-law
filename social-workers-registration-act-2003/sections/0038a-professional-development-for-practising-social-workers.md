@@ -20,6 +20,9 @@
 
 - **(4)** When recognising ways of undertaking professional development or requiring that a particular form of professional development be undertaken, the Board must be guided by the principle that professional development should not impose undue costs on practising social workers or their employers.
 
+- **(5)** In this section, **appropriate standard of competence**, in relation to a social worker, means the standard of competence to be expected of a social worker practising under their individual scope of practice.
+
 ## History
 
 - Section 38A: inserted, on 28 February 2019, by section 58 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 38A(5): inserted, on 27 February 2021, by section 59 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

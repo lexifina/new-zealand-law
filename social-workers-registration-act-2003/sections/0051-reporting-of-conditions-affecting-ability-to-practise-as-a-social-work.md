@@ -1,4 +1,4 @@
-# Section 51: Reporting of conditions affecting ability to practise social work
+# Section 51: Reporting of conditions affecting ability to practise as a social worker
 
 - **(1)** A person who believes that a social worker may be unable to satisfactorily perform the functions required to practise as a social worker may report that belief to the Board.
 
@@ -22,6 +22,7 @@
 
 ## History
 
+- Section 51 heading: amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 51 heading: amended, on 28 February 2019, by section 74(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 51(1): replaced, on 28 February 2019, by section 74(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 51(1A): inserted, on 28 February 2019, by section 74(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

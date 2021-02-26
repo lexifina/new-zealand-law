@@ -24,27 +24,13 @@
 
 - **(3)** The following information must also be entered in the Register in respect of a person who is registered:
 
-  - **(a)** any current conditions subject to which the person is registered:
+  - **(a)** the scope of practice of the social work profession for which the person is registered and the social work services the person is permitted to perform or not permitted to perform under that scope of practice:
 
-  - **(b)** any current conditions subject to which the person is registered:
+  - **(b)** any condition (including any applicable general condition) to which the person’s individual scope of practice is subject (including any ordered by the Tribunal):
 
-  - **(c)** if the person's registration is suspended,—
+  - **(c)** particulars of any practising certificate issued to the person:
 
-    - **(i)** the fact that it is suspended; and
-
-    - **(ii)** any current conditions relating to its suspension:
-
-  - **(d)** any current conditions imposed under section 77(1)﻿(b) or section 83(1)﻿(a)﻿(ii) on the person's ability to practise as a social worker:
-
-  - **(e)** particulars of all practising certificates issued to the person:
-
-  - **(f)** any conditions to which the person's current practising certificate is subject:
-
-  - **(g)** if the person's current practising certificate is suspended,—
-
-    - **(i)** the fact that it is suspended; and
-
-    - **(ii)** any current conditions relating to its suspension.
+  - **(d)** if a person’s registration or practising certificate is suspended (including if ordered by the Tribunal), the fact that it is suspended and any conditions relating to that suspension.
 
 - **(4)** The Registrar must, if satisfied that any of the following information has changed or is incorrect, make all amendments to the Register necessary to reflect—
 
@@ -55,9 +41,7 @@
 ## History
 
 - Section 123(1)﻿(ba): inserted, on 28 February 2019, by section 123(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 123(3)﻿(b): amended, on 28 February 2019, by section 123(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 123(3)﻿(d): amended, on 28 February 2019, by section 123(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 123(3)﻿(f): amended, on 28 February 2019, by section 123(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 123(3): replaced, on 27 February 2021, by section 124 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 123(4): amended, on 28 February 2019, by section 123(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 123(4)﻿(a): amended, on 28 February 2019, by section 123(5) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 123(4)﻿(b): amended, on 28 February 2019, by section 123(5) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

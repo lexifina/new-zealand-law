@@ -1,7 +1,7 @@
 # Section 25: Practising registered social workers to hold practising certificates
 
-A person registered under this Act may practise as a social worker only if he or she holds a current practising certificate.
+*[repealed]*
 
 ## History
 
-- Section 25: amended, on 28 February 2019, by section 36 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 25: repealed, on 27 February 2021, by section 37 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

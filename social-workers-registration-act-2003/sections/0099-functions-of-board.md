@@ -8,7 +8,7 @@
 
   - **(c)** to maintain the Register:
 
-  - **(d)** if it thinks fit, to adopt conditions subject to which all practising certificates, or the practising certificates of all social workers of a particular description, must be issued:
+  - **(d)** if it thinks fit, to adopt conditions subject to which the individual scopes of practice of all social workers, or of all social workers of a particular description, must be issued:
 
   - **(e)** to consider applications for practising certificates referred to it by the Registrar:
 
@@ -56,7 +56,7 @@
 
 ## History
 
-- Section 99(1)﻿(d): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)﻿(d): amended, on 27 February 2021, by section 113 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)﻿(f): amended, on 28 February 2019, by section 112(1)) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)﻿(ga): inserted, on 28 February 2019, by section 112(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)﻿(h): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

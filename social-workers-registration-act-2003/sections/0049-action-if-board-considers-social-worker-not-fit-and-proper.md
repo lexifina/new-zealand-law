@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to a social worker if, after receiving a report under section 47A or being notified of a determination under section 71(1)﻿(a) that the Board should review his or her fitness, the Board—
 
-  - **(a)** has considered whether he or she is a fit and proper person to practise social work; and
+  - **(a)** has considered whether he or she is a fit and proper person to practise as a social worker; and
 
-  - **(b)** determines that he or she may not be a fit and proper person to practise social work.
+  - **(b)** determines that he or she may not be a fit and proper person to practise as a social worker.
 
 - **(2)** If this section applies to a social worker, the Board may—
 
@@ -28,7 +28,7 @@
 
   - **(a)** it has given the social worker a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 
-  - **(b)** it is satisfied that the social worker is not a fit and proper person to practise social work.
+  - **(b)** it is satisfied that the social worker is not a fit and proper person to practise as a social worker.
 
 - **(6)** The Registrar must take all reasonably practicable steps to ensure that a copy of the direction is given to the social worker as soon as is possible after it is given.
 
@@ -45,8 +45,11 @@
 - Section 49 heading: amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(1): amended, on 28 February 2019, by section 72(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 49(1)﻿(a): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 49(1)﻿(b): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(2): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(3): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(3)﻿(b): amended, on 28 February 2019, by section 72(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 49(5)﻿(b): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(7): amended, on 28 February 2019, by section 72(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(10): inserted, on 28 February 2019, by section 72(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

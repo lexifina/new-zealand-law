@@ -2,7 +2,7 @@
 
 - **(1)** The Registrar may at any time, and must if the Board directs, ask whether a social worker—
 
-  - **(a)** has stopped practising social work; or
+  - **(a)** has stopped practising as a social worker; or
 
   - **(b)** is living, or intends to continue to live, overseas; or
 
@@ -25,6 +25,7 @@
 ## History
 
 - Section 129(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 129(1)﻿(a): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 129(1)﻿(c): amended, on 28 February 2019, by section 128(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 129(2): replaced, on 28 February 2019, by section 128(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 129(3): replaced, on 28 February 2019, by section 128(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

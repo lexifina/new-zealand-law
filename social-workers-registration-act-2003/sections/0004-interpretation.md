@@ -24,6 +24,8 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
+**practise as a social worker** means to do so within the person’s individual scope of practice
+
 **practising certificate**—
 
 - **(a)** means a practising certificate issued under section 28(1) or section 33(3)﻿(b); and
@@ -32,15 +34,17 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed qualification** means a qualification prescribed by the Board under section 5B
 
-**recognised New Zealand qualification** means a New Zealand educational qualification for the time being recognised by the Board as appropriate for social workers working in New Zealand
-
 **Register** means the register of social workers kept under section 121
 
 **Registrar** means the Registrar of the Register of Social Workers for the time being holding office under section 137(1)
 
 **registration** means the entry in the Register of the information stated in section 123(1) in respect of a person; and **re-registration** has a corresponding meaning
 
-**scope of practice**, in relation to the social work profession, means 1 or more social work services performed by the social work profession that are described as a scope of practice by the Board under section 5A
+**scope of practice**,—
+
+- **(a)** in relation to the social work profession, means 1 or more social work services performed by the social work profession that are described as a scope of practice by the Board under section 5A:
+
+- **(b)** in relation to an individual social worker, means 1 or more social work services (described in a scope of practice under section 5A) that the social worker is permitted to perform or not permitted to perform by an authorisation under section 8A, subject to any condition (including any applicable general condition) imposed by the Board or the Tribunal
 
 **social work service** means a service provided for the purpose of assessing, supporting, improving, or protecting the well-being of individuals, families, groups, or communities
 
@@ -62,11 +66,15 @@ In this Act, unless the context otherwise requires,—
 
 > Section 4 *particular condition*: repealed, on 28 February 2019, by section 5(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
+> Section 4 *practise as a social worker*: inserted, on 27 February 2021, by section 6(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
 > Section 4 *prescribed qualification*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Section 4 *recognised New Zealand qualification*: repealed, on 27 February 2021, by section 6(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 > Section 4 *registered social worker*: repealed, on 28 February 2019, by section 5(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
-> Section 4 *scope of practice*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+> Section 4 *scope of practice*: replaced, on 27 February 2021, by section 6(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 > Section 4 *social work service*: inserted, on 28 February 2019, by section 5(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 

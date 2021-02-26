@@ -2,7 +2,9 @@
 
 - **(1)** As soon as is reasonably practicable after a complaint or notice of conviction is referred to a professional conduct committee, it must determine whether—
 
-  - **(a)** the Board should review the competence or fitness of the social worker concerned to practise social work (or both); or
+  - **(a)** the Board should review the competence or fitness of the social worker concerned to practise as a social worker (or both); or
+
+  - **(ab)** the Board should review the social worker’s individual scope of practice; or
 
   - **(b)** in the case of a complaint, the committee should—
 
@@ -71,5 +73,7 @@
 - Section 71 heading: amended, on 28 February 2019, by section 96(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71 heading: amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 71(1)﻿(a): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)﻿(a): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 71(1)﻿(ab): inserted, on 27 February 2021, by section 97 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)﻿(b): replaced, on 28 February 2019, by section 96(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

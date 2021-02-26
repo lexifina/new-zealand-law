@@ -1,6 +1,6 @@
 # Section 50: Board to ask for Police vet, and consider convictions and other information
 
-- **(1)** In order to help determine whether a person is a fit and proper person to practise social work for the purposes of this Act, the Board—
+- **(1)** In order to help determine whether a person is a fit and proper person to practise as a social worker for the purposes of this Act, the Board—
 
   - **(a)** must obtain a Police vet from the Police Vetting Service; and
 
@@ -13,6 +13,7 @@
 ## History
 
 - Section 50(1) heading: replaced, on 28 February 2019, by section 73(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 50(1): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 50(1): amended, on 28 February 2019, by section 73(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 50(1)﻿(a): replaced, on 28 February 2019, by section 73(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 50(1)﻿(aa): inserted, on 28 February 2019, by section 73(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

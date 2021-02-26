@@ -2,7 +2,7 @@
 
 - **(1)** Subsections (2) and (3) apply if the Board decides that it should consider whether to direct the Registrar to—
 
-  - **(a)** issue a practising certificate subject to conditions; or
+  - **(a)** issue a practising certificate with conditions in the applicant’s individual scope of practice; or
 
   - **(b)** refuse to issue a practising certificate.
 
@@ -12,7 +12,7 @@
 
   - **(a)** written notice that—
 
-    - **(i)** the Board is considering whether to direct the Registrar to issue a practising certificate subject to conditions, or to direct the Registrar to refuse to issue a practising certificate; and
+    - **(i)** the Board is considering whether to direct the Registrar to issue a practising certificate with conditions in the applicant’s individual scope of practice, or to direct the Registrar to refuse to issue a practising certificate; and
 
     - **(ii)** the applicant has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 
@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 32(1)﻿(a): amended, on 28 February 2019, by section 45(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 32(3)﻿(a)﻿(i): amended, on 28 February 2019, by section 45(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 32(1)﻿(a): amended, on 27 February 2021, by section 46(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 32(3)﻿(a)﻿(i): amended, on 27 February 2021, by section 46(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 32(3)﻿(b): amended, on 28 February 2019, by section 45(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

@@ -6,7 +6,11 @@
 
   - **(b)** the Board may direct the Registrar to—
 
-    - **(i)** make the social worker's registration or practising certificate, or both, subject to conditions stated by the Board; or
+    - **(i)** make either or both of the following changes to the social worker’s individual scope of practice as the Board thinks fit:
+
+      - **(A)** change the social work service or services that the social worker is permitted to perform or not permitted to perform:
+
+      - **(B)** include a new condition or cancel or vary an existing condition; or
 
     - **(ii)** suspend the social worker's registration (if it is not already suspended) or practising certificate.
 
@@ -44,6 +48,7 @@
 
 - Section 45 heading: amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 45(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 45(1)﻿(b)﻿(i): replaced, on 27 February 2021, by section 67 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 45(2): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 45(2)﻿(c): amended, on 28 February 2019, by section 66(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 45(9): inserted, on 28 February 2019, by section 66(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

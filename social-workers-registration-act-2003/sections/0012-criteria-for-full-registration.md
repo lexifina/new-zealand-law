@@ -1,7 +1,7 @@
 # Section 12: Criteria for full registration
 
-The Board must decide that the applicant should be registered fully if he or she meets the criteria in section 6 or section 7.
+*[repealed]*
 
 ## History
 
-- Section 12: amended, on 28 February 2019, by section 22 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 12: repealed, on 27 February 2021, by section 23 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

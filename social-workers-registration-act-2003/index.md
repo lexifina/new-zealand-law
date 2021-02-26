@@ -22,36 +22,54 @@
 - [Section 5B: Prescribed qualifications](sections/0005b-prescribed-qualifications.md)
 - [Section 5C: Provisions relating to sections 5A and 5B](sections/0005c-provisions-relating-to-sections-5a-and-5b.md)
 
-### Part 2: Registration and practising certificates
+### Part 2: Registration, authorisation to practise within scope of practice, and practising certificates
+
+> Part 2 heading: replaced, on 27 February 2021, by section 9 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Heading: replaced, on 27 February 2021, by section 10 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Heading: repealed, on 27 February 2021, by section 23 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Heading: repealed, on 27 February 2021, by section 30 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 > Heading: inserted, on 28 February 2019, by section 32 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 
-*Entitlement to registration*
+*Key provisions*
 
-- [Section 6: Entitlement to registration of New Zealand-qualified social workers](sections/0006-entitlement-to-registration-of-new-zealand-qualified-social-workers.md)
-- [Section 7: Entitlement to registration of overseas-qualified social workers](sections/0007-entitlement-to-registration-of-overseas-qualified-social-workers.md)
+- [Section 6AA: Unregistered person must not claim to be social worker](sections/0006aa-unregistered-person-must-not-claim-to-be-social-worker.md)
+- [Section 6AAB: Key requirements for practising as social worker](sections/0006aab-key-requirements-for-practising-as-social-worker.md)
+- [Section 6: Entitlement of New Zealand-qualified applicants to registration within scope of practice](sections/0006-entitlement-of-new-zealand-qualified-applicants-to-registration-within.md)
+- [Section 7: Entitlement of overseas-qualified applicants to registration within scope of practice](sections/0007-entitlement-of-overseas-qualified-applicants-to-registration-within-sc.md)
 
 *Applications*
 
-- [Section 8: Applications for registration](sections/0008-applications-for-registration.md)
-- [Section 9: Consideration of applications by Board](sections/0009-consideration-of-applications-by-board.md)
+- [Section 8: Applications for registration and authorisation to practise within scope of practice of social work profession](sections/0008-applications-for-registration-and-authorisation-to-practise-within-sco.md)
+- [Section 8A: Board may authorise individual scope of practice for applicant or change to individual scope of practice for social worker](sections/0008a-board-may-authorise-individual-scope-of-practice-for-applicant-or-chan.md)
+- [Section 8B: Contents of authorisation of individual scope of practice](sections/0008b-contents-of-authorisation-of-individual-scope-of-practice.md)
+- [Section 8C: Assessment of social workers practising under supervision](sections/0008c-assessment-of-social-workers-practising-under-supervision.md)
+- [Section 8D: Board may require applicant to take and pass examination or assessment](sections/0008d-board-may-require-applicant-to-take-and-pass-examination-or-assessment.md)
+- [Section 8E: Board must inform applicant that it proposes to depart from indicated scope of practice or to decline application](sections/0008e-board-must-inform-applicant-that-it-proposes-to-depart-from-indicated.md)
+- [Section 8F: Decisions of Board on registration](sections/0008f-decisions-of-board-on-registration.md)
+- [Section 8G: Decisions of Board on change to individual scope of practice](sections/0008g-decisions-of-board-on-change-to-individual-scope-of-practice.md)
+- [Section 8H: Board may adopt general conditions](sections/0008h-board-may-adopt-general-conditions.md)
+- [Section 9: Consideration of applications by Board](sections/0009-consideration-of-applications-by-board.md) *(repealed)*
 - [Section 10: Provisional registration](sections/0010-provisional-registration.md)
 - [Section 11: Temporary registration](sections/0011-temporary-registration.md)
 
 *Criteria*
 
-- [Section 12: Criteria for full registration](sections/0012-criteria-for-full-registration.md)
+- [Section 12: Criteria for full registration](sections/0012-criteria-for-full-registration.md) *(repealed)*
 - [Section 13: Board may recognise practical experience in certain cases](sections/0013-board-may-recognise-practical-experience-in-certain-cases.md)
 - [Section 14: Criteria for provisional registration](sections/0014-criteria-for-provisional-registration.md)
 - [Section 15: Criteria for temporary registration](sections/0015-criteria-for-temporary-registration.md)
 - [Section 16: Applications by certain people previously registered](sections/0016-applications-by-certain-people-previously-registered.md)
-- [Section 17: Board to give reasons](sections/0017-board-to-give-reasons.md)
+- [Section 17: Board to give reasons](sections/0017-board-to-give-reasons.md) *(repealed)*
 
 *Registration generally*
 
-- [Section 18: Registrar to register successful applicants](sections/0018-registrar-to-register-successful-applicants.md)
-- [Section 19: Registrar to notify unsuccessful applicants](sections/0019-registrar-to-notify-unsuccessful-applicants.md)
+- [Section 18: Registrar to register successful applicants](sections/0018-registrar-to-register-successful-applicants.md) *(repealed)*
+- [Section 19: Registrar to notify unsuccessful applicants](sections/0019-registrar-to-notify-unsuccessful-applicants.md) *(repealed)*
 
 *Certificates of registration*
 
@@ -66,17 +84,18 @@
 
 *Practising certificates*
 
-- [Section 25: Practising registered social workers to hold practising certificates](sections/0025-practising-registered-social-workers-to-hold-practising-certificates.md)
+- [Section 25: Practising registered social workers to hold practising certificates](sections/0025-practising-registered-social-workers-to-hold-practising-certificates.md) *(repealed)*
 - [Section 26: Applications for practising certificates](sections/0026-applications-for-practising-certificates.md)
 - [Section 27: Effect of making compliant application](sections/0027-effect-of-making-compliant-application.md)
 - [Section 28: Issue of practising certificates](sections/0028-issue-of-practising-certificates.md)
-- [Section 29: Board may adopt general conditions](sections/0029-board-may-adopt-general-conditions.md)
+- [Section 29: Board may adopt general conditions](sections/0029-board-may-adopt-general-conditions.md) *(repealed)*
 - [Section 30: Restrictions on issue of practising certificates](sections/0030-restrictions-on-issue-of-practising-certificates.md)
 - [Section 31: Board to consider certain applications](sections/0031-board-to-consider-certain-applications.md)
 - [Section 32: Procedure for consideration](sections/0032-procedure-for-consideration.md)
 - [Section 33: Decisions of Board as to practising certificates](sections/0033-decisions-of-board-as-to-practising-certificates.md)
 - [Section 34: Currency of practising certificates](sections/0034-currency-of-practising-certificates.md)
-- [Section 35: Conditions on practising certificates](sections/0035-conditions-on-practising-certificates.md)
+- [Section 35: Conditions on practising certificates](sections/0035-conditions-on-practising-certificates.md) *(repealed)*
+- [Section 35A: Scope of practice must be endorsed on practising certificates](sections/0035a-scope-of-practice-must-be-endorsed-on-practising-certificates.md)
 - [Section 36: Surrender of practising certificates](sections/0036-surrender-of-practising-certificates.md)
 - [Section 37: Interim practising certificates](sections/0037-interim-practising-certificates.md)
 
@@ -84,17 +103,21 @@
 
 > Heading: replaced, on 28 February 2019, by section 68 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
+> Heading: amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
 > Heading: inserted, on 28 February 2019, by section 82 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+
+> Heading: amended, on 27 February 2021, by section 83 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 > Heading: inserted, on 28 February 2019, by section 87 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 
 *Competence*
 
-- [Section 38: Competence to practise social work](sections/0038-competence-to-practise-social-work.md)
+- [Section 38: Competence to practise as a social worker](sections/0038-competence-to-practise-as-a-social-worker.md)
 - [Section 38A: Professional development for practising social workers](sections/0038a-professional-development-for-practising-social-workers.md)
 - [Section 38B: Mandatory requirement for employers to report to Board if social worker believed not to be competent](sections/0038b-mandatory-requirement-for-employers-to-report-to-board-if-social-worke.md)
-- [Section 39: Reviews of competence to practise social work](sections/0039-reviews-of-competence-to-practise-social-work.md)
+- [Section 39: Reviews of competence to practise as a social worker](sections/0039-reviews-of-competence-to-practise-as-a-social-worker.md)
 - [Section 40: Form of review](sections/0040-form-of-review.md)
 - [Section 41: Actions after review of competence](sections/0041-actions-after-review-of-competence.md)
 
@@ -108,27 +131,27 @@
 
 *Fitness to practise and serious misconduct*
 
-- [Section 47: Fitness to practise social work](sections/0047-fitness-to-practise-social-work.md)
+- [Section 47: Fitness to practise as a social worker](sections/0047-fitness-to-practise-as-a-social-worker.md)
 - [Section 47A: Mandatory requirement for employers to report serious misconduct allegations to Board](sections/0047a-mandatory-requirement-for-employers-to-report-serious-misconduct-alleg.md)
-- [Section 48: Consideration of fitness to practise social work](sections/0048-consideration-of-fitness-to-practise-social-work.md)
+- [Section 48: Consideration of fitness to practise as a social worker](sections/0048-consideration-of-fitness-to-practise-as-a-social-worker.md)
 - [Section 49: Action if Board considers social worker not fit and proper](sections/0049-action-if-board-considers-social-worker-not-fit-and-proper.md)
 - [Section 50: Board to ask for Police vet, and consider convictions and other information](sections/0050-board-to-ask-for-police-vet-and-consider-convictions-and-other-informa.md)
 
-*Conditions affecting ability to practise social work*
+*Conditions affecting ability to practise as a social worker*
 
-- [Section 51: Reporting of conditions affecting ability to practise social work](sections/0051-reporting-of-conditions-affecting-ability-to-practise-social-work.md)
+- [Section 51: Reporting of conditions affecting ability to practise as a social worker](sections/0051-reporting-of-conditions-affecting-ability-to-practise-as-a-social-work.md)
 - [Section 52: Power to seek medical advice](sections/0052-power-to-seek-medical-advice.md)
 - [Section 53: Report to be put before chairperson](sections/0053-report-to-be-put-before-chairperson.md)
 - [Section 54: Interim suspensions](sections/0054-interim-suspensions.md) *(repealed)*
 - [Section 55: Power to order medical examination](sections/0055-power-to-order-medical-examination.md)
 - [Section 56: Conduct and consequences of examination](sections/0056-conduct-and-consequences-of-examination.md)
-- [Section 57: Conditions may be imposed because of condition](sections/0057-conditions-may-be-imposed-because-of-condition.md)
+- [Section 57: Individual scope of practice may be changed or registration or practising certificate may be suspended because of mental or physical condition](sections/0057-individual-scope-of-practice-may-be-changed-or-registration-or-practis.md)
 
-*Interim suspension of registration or practising certificate or both or imposition of conditions on registration or practising certificate or both while Board considers competence, fitness, or serious misconduct issue*
+*Interim suspension of registration or practising certificate or both or change to individual scope of practice while Board considers competence, fitness, or serious misconduct issue*
 
-- [Section 57A: Interim suspension of registration or practising certificate or both or imposition of conditions on registration or practising certificate or both](sections/0057a-interim-suspension-of-registration-or-practising-certificate-or-both-o.md)
+- [Section 57A: Interim suspension of registration or practising certificate or both or change to individual scope of practice](sections/0057a-interim-suspension-of-registration-or-practising-certificate-or-both-o.md)
 - [Section 57B: Notice of direction under section 57A to be given to social worker](sections/0057b-notice-of-direction-under-section-57a-to-be-given-to-social-worker.md)
-- [Section 58: Revocation of suspension or conditions](sections/0058-revocation-of-suspension-or-conditions.md)
+- [Section 58: Revocation of suspension or change to individual scope of practice](sections/0058-revocation-of-suspension-or-change-to-individual-scope-of-practice.md)
 
 *Setting conditions on revocation of suspension of registration or practising certificate*
 
@@ -253,7 +276,7 @@
 - [Section 137: Board to appoint Registrar](sections/0137-board-to-appoint-registrar.md)
 - [Section 138: Registrar to comply with directions of Board](sections/0138-registrar-to-comply-with-directions-of-board.md)
 - [Section 139: Registrar may refuse to act if fine or costs outstanding, or fee not paid](sections/0139-registrar-may-refuse-to-act-if-fine-or-costs-outstanding-or-fee-not-pa.md)
-- [Section 140: Notice of conditions imposed on registration or practising certificate](sections/0140-notice-of-conditions-imposed-on-registration-or-practising-certificate.md)
+- [Section 140: Notice of conditions in individual scope of practice](sections/0140-notice-of-conditions-in-individual-scope-of-practice.md)
 
 ### Part 8: Miscellaneous, transitional, and consequential provisions
 
@@ -267,6 +290,8 @@
 - [Section 145: Notice and service of documents](sections/0145-notice-and-service-of-documents.md)
 - [Section 146: Publication of orders](sections/0146-publication-of-orders.md)
 - [Section 147: Regulations](sections/0147-regulations.md)
+- [Section 147A: Power to obtain information](sections/0147a-power-to-obtain-information.md)
+- [Section 147B: Privilege](sections/0147b-privilege.md)
 - [Section 148: Offences](sections/0148-offences.md)
 - [Section 148A: Failure by employer to report to Board not offence](sections/0148a-failure-by-employer-to-report-to-board-not-offence.md)
 

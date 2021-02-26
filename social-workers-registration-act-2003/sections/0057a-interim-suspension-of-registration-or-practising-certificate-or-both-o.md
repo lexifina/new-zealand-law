@@ -1,4 +1,4 @@
-# Section 57A: Interim suspension of registration or practising certificate or both or imposition of conditions on registration or practising certificate or both
+# Section 57A: Interim suspension of registration or practising certificate or both or change to individual scope of practice
 
 - **(1)** This section applies whenever and however an issue of competence, fitness, or serious misconduct comes to the attention of the Board unless, in the particular case, a medical examination is ordered under section 55.
 
@@ -10,7 +10,13 @@
 
   - **(c)** an investigation under this Act or the Health and Disability Commissioner Act 1994, or a criminal proceeding, relating to the social worker is underway and a reasonable doubt is raised about that person’s competence or whether the person is a fit and proper person to practise as a social worker.
 
-- **(3)** The Board may, if the requirements of subsection (2) are met, instead of directing the suspension of a social worker’s registration or practising certificate or both, direct the Registrar to make the social worker’s registration or practising certificate or both subject to conditions stated by the Board.
+- **(3)** The Board may, if the requirements of subsection (2) are met, instead of directing the suspension of a social worker’s registration or practising certificate or both, direct the Registrar to make changes to the social worker’s individual scope of practice under subsection (3A).
+
+- **(3A)** The Board may, as it thinks fit, direct that either or both of the following changes be made to a social worker’s individual scope of practice:
+
+  - **(a)** change the social work service or services that the social worker is permitted to perform or not permitted to perform:
+
+  - **(b)** include a new condition or cancel or vary an existing condition.
 
 - **(4)** A direction under this section may be made—
 
@@ -27,3 +33,6 @@
 ## History
 
 - Section 57A: inserted, on 28 February 2019, by section 82 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 57A heading: amended, on 27 February 2021, by section 84(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 57A(3): amended, on 27 February 2021, by section 84(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 57A(3A): inserted, on 27 February 2021, by section 84(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

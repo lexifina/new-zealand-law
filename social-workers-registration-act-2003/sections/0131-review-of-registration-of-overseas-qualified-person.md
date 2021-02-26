@@ -42,7 +42,7 @@
 
   - **(b)** the Board is satisfied that he or she intends to reside in New Zealand.
 
-- **(8)** The direction to restore the entry may be made subject to the person's competence to practise social work being found satisfactory under Part 3.
+- **(8)** The direction to restore the entry may be made subject to the person's competence to practise as a social worker being found satisfactory under Part 3.
 
 ## History
 
@@ -51,3 +51,4 @@
 - Section 131(2): amended, on 28 February 2019, by section 129(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 131(3)﻿(a)﻿(iii): amended, on 28 February 2019, by section 129(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 131(7): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 131(8): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

@@ -6,7 +6,7 @@
 
     - **(i)** the registration of the social worker concerned be cancelled, or their registration or practising certificate be suspended for a period of not more than 3 years; or
 
-    - **(ii)** for a period of not more than 3 years, he or she may practise as a social worker only in accordance with stated conditions (as to employment, supervision, or otherwise):
+    - **(ii)** for a period of not more than 3 years, he or she may practise as a social worker only in accordance with stated conditions in their individual scope of practice (as to employment, supervision, or otherwise):
 
   - **(b)** an order that he or she is censured:
 
@@ -26,7 +26,7 @@
 
     - **(iv)** the hearing concerned.
 
-- **(2)** The Tribunal must not make an order cancelling a social worker’s registration unless it has first considered suspension or the imposition of conditions on the person’s registration or practising certificate.
+- **(2)** The Tribunal must not make an order cancelling a social worker’s registration unless it has first considered suspension of the person’s registration or practising certificate or the imposition of conditions in their individual scope of practice.
 
 - **(3)** In dealing with a matter that constitutes an offence for which the social worker has been convicted by a court, the Tribunal must not impose a fine.
 
@@ -36,13 +36,18 @@
 
   - **(b)** the amount of any fine.
 
+- **(5)** In this section, **stated conditions or imposition of conditions** includes stating or imposing a new condition or varying or cancelling an existing condition.
+
 ## History
 
 - Section 83(1)﻿(a)﻿(i): amended, on 28 February 2019, by section 109(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)﻿(a)﻿(i): amended, on 28 February 2019, by section 109(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)﻿(a)﻿(i): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)﻿(a)﻿(ii): amended, on 27 February 2021, by section 110(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)﻿(a)﻿(ii): amended, on 28 February 2019, by section 109(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)﻿(ca): inserted, on 28 February 2019, by section 109(4) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)﻿(e)﻿(ii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)﻿(e)﻿(iii): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(2): replaced, on 28 February 2019, by section 109(5) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(2): amended, on 27 February 2021, by section 110(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(5): inserted, on 27 February 2021, by section 110(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

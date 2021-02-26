@@ -1,4 +1,4 @@
-# Section 47: Fitness to practise social work
+# Section 47: Fitness to practise as a social worker
 
 - **(1)** The Board may find a person (*A*) is not a fit and proper person to practise as a social worker only if it is satisfied that there are grounds on which a reasonable person would reach that conclusion.
 
@@ -22,7 +22,7 @@
 
   - **(i)** the Board is satisfied on reasonable grounds that A may endanger the health or safety of a member or members of the public.
 
-- **(3)** In the case only of an applicant for registration, the Board may reserve its decision on whether he or she is a fit and proper person to practise social work if it is satisfied—
+- **(3)** In the case only of an applicant for registration, the Board may reserve its decision on whether he or she is a fit and proper person to practise as a social worker if it is satisfied—
 
   - **(a)** that—
 
@@ -32,9 +32,12 @@
 
     - **(iii)** the Health and Disability Commissioner is making investigations that may lead to the taking of professional disciplinary proceedings against him or her; and
 
-  - **(b)** that the circumstances suggest a reasonable possibility that he or she is not a fit and proper person to practise social work.
+  - **(b)** that the circumstances suggest a reasonable possibility that he or she is not a fit and proper person to practise as a social worker.
 
 ## History
 
+- Section 47 heading: amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 47(1): replaced, on 28 February 2019, by section 69 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 47(2): replaced, on 28 February 2019, by section 69 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 47(3): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 47(3)﻿(b): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

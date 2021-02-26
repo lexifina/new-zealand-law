@@ -1,6 +1,6 @@
-# Section 48: Consideration of fitness to practise social work
+# Section 48: Consideration of fitness to practise as a social worker
 
-The Board must consider whether a person is a fit and proper person to practise social work—
+The Board must consider whether a person is a fit and proper person to practise as a social worker—
 
 - **(a)** promptly after receiving from the Registrar a valid application for registration made by the person; or
 
@@ -10,6 +10,8 @@ The Board must consider whether a person is a fit and proper person to practise 
 
 ## History
 
+- Section 48 heading: amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 48: amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 48(a): amended, on 28 February 2019, by section 71(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 48(aa): inserted, on 28 February 2019, by section 71(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 48(b): amended, on 28 February 2019, by section 71(3) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

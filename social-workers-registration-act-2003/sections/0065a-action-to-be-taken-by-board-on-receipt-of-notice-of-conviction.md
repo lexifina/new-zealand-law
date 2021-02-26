@@ -38,7 +38,11 @@
 
   - **(a)** decide to take no further action in respect of the notice of conviction; or
 
-  - **(b)** impose a new condition on or cancel or vary an existing condition of the person’s registration or practising certificate; or
+  - **(b)** make either or both of the following changes to the social worker’s individual scope of practice if the Board is satisfied that the social worker is able to practise as a social worker (within the relevant scope of practice) only if the changes are made:
+
+    - **(i)** change the social work service or services that the social worker is permitted to perform or not permitted to perform:
+
+    - **(ii)** include a new condition or cancel or vary an existing condition; or
 
   - **(c)** refer the notice of conviction to a professional conduct committee.
 
@@ -47,3 +51,4 @@
 ## History
 
 - Section 65A: inserted, on 28 February 2019, by section 91 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 65A(7)﻿(b): replaced, on 27 February 2021, by section 92 of the Social Workers Registration Legislation Act 2019 (2019 No 3).

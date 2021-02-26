@@ -1,12 +1,12 @@
 # Section 40: Form of review
 
-- **(1)** When reviewing a social worker’s competence to practise social work, the Board must—
+- **(1)** When reviewing a social worker’s competence to practise as a social worker, the Board must—
 
   - **(a)** give the social worker written notice—
 
-    - **(i)** stating why his or her competence to practise social work is being reviewed; and
+    - **(i)** stating why his or her competence to practise as a social worker is being reviewed; and
 
-    - **(ii)** describing any information relating to his or her competence to practise social work it has in its possession; and
+    - **(ii)** describing any information relating to his or her competence to practise as a social worker it has in its possession; and
 
     - **(iii)** stating that he or she has a reasonable opportunity to make written submissions and to be heard on the review, either personally or by a representative; and
 
@@ -22,4 +22,7 @@
 
 ## History
 
+- Section 40(1): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 40(1): amended, on 28 February 2019, by section 144(1) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 40(1)﻿(a)﻿(i): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 40(1)﻿(a)﻿(ii): amended, on 27 February 2021, by section 144(2) of the Social Workers Registration Legislation Act 2019 (2019 No 3).

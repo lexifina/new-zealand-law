@@ -1,6 +1,6 @@
 # Section 38B: Mandatory requirement for employers to report to Board if social worker believed not to be competent
 
-- **(1)** An employer who employs 1 or more social workers must, as soon as practicable after becoming aware that a social worker may not be competent to practise as a social worker, investigate whether the social worker is competent to do so.
+- **(1)** An employer who employs 1 or more social workers must, as soon as practicable after becoming aware that a social worker may not be competent to practise as a social worker within the relevant scope of practice, investigate whether the social worker is competent to do so.
 
 - **(2)** If, after that investigation, the employer believes that the social worker needs assistance to improve their competency, the employer must, as soon as practicable, take reasonable steps to provide that assistance, including by way of professional development.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 38B: inserted, on 28 February 2019, by section 58 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 38B(1): amended, on 27 February 2021, by section 60 of the Social Workers Registration Legislation Act 2019 (2019 No 3).
