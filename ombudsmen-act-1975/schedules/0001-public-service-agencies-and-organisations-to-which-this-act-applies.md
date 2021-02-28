@@ -549,6 +549,8 @@ Takeovers Panel
 
 Tāmaki Redevelopment Company Limited
 
+Taumata Arowai–the Water Services Regulator
+
 Te Mātāwai
 
 Te Pūkenga—New Zealand Institute of Skills and Technology
@@ -1144,6 +1146,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Takeovers Panel: inserted, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
 
 > Schedule 1 Part 2 Tāmaki Redevelopment Company Limited: inserted, on 31 August 2012, by clause 3 of the Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/251).
+
+> Schedule 1 Part 2 Taumata Arowai–the Water Services Regulator: inserted, on 1 March 2021, by section 21 of the Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52).
 
 > Schedule 1 Part 2 Te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(6)﻿(b) of the Maori Language Amendment Act 1991 (1991 No 40).
 
