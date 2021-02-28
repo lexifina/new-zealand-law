@@ -35,6 +35,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Real Estate Agents Authority |  |  |  |  |  |  |  |
 | Social Workers Registration Board |  |  |  |  |  |  |  |
 | Sport and Recreation New Zealand |  |  |  |  |  |  | ✓ |
+| Taumata Arowai–the Water Services Regulator |  |  |  |  |  |  |  |
 | Tertiary Education Commission |  |  |  |  |  |  |  |
 | WorkSafe New Zealand |  |  |  |  |  |  | ✓ |
 
@@ -83,6 +84,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 1 Real Estate Agents Authority: inserted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 
 > Schedule 1 Part 1 Residual Health Management Unit: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+
+> Schedule 1 Part 1 Taumata Arowai–the Water Services Regulator: inserted, on 1 March 2021, by section 21 of the Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52).
 
 > Schedule 1 Part 1 Transit New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 

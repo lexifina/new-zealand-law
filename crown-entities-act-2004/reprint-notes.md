@@ -23,6 +23,8 @@ Education (Name Change for NZIST) Order 2020 (LI 2020/260): clause 4(2)
 
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): section 3
 
+Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52): section 21
+
 Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
