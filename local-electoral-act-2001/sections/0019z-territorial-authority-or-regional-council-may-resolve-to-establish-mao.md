@@ -10,15 +10,19 @@
 
   - **(b)** in any other case, takes effect, subject to paragraph (c), for the purposes of the next but one triennial general election; and
 
-  - **(c)** in either case, takes effect for 2 triennial general elections of the territorial authority or regional council, and any associated election, and continues in effect after that until either—
+  - **(c)** in either case, takes effect for 2 triennial general elections of the territorial authority or regional council, and for any associated election, and continues in effect after that until a further resolution under this section takes effect.
 
-    - **(i)** a further resolution under this section takes effect; or
+- **(4)** This section—
 
-    - **(ii)** a poll of electors of the territorial authority or regional council held under section 19ZF takes effect.
+  - **(a)** is subject to clauses 2(5) and 4(4) of Schedule 1A; and
 
-- **(4)** This section is subject to section 19ZE and to clauses 2(5) and 4(4) of Schedule 1A.
+  - **(b)** does not apply in relation to a territorial authority or regional council if another enactment requires,—
 
-- **(5)** In this section and in sections 19ZB to 19ZG, **associated election**, in relation to any 2 successive triennial general elections of a territorial authority or regional council, means—
+    - **(i)** in the case of a territorial authority, that the district be divided into 1 or more Māori wards; or
+
+    - **(ii)** in the case of a regional council, that the region be divided into 1 or more Māori constituencies.
+
+- **(5)** In this section, **associated election**, in relation to any 2 successive triennial general elections of a territorial authority or regional council, means—
 
   - **(a)** any election to fill an extraordinary vacancy in the membership of the body concerned that is held—
 
@@ -35,5 +39,7 @@
 ## History
 
 - Section 19Z: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 19Z(4): amended, on 28 June 2006, by section 4 of the Local Electoral Amendment Act 2006 (2006 No 25).
+- Section 19Z(3)﻿(c): replaced, on 2 March 2021, by section 6(1) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+- Section 19Z(4): replaced, on 2 March 2021, by section 6(2) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+- Section 19Z(5): amended, on 2 March 2021, by section 6(3) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 - Section 19Z(5)﻿(b): amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).

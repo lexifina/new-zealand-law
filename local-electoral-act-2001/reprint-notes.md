@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Local Electoral Act 2001 (2001 No 35): section 5AA
+Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
@@ -63,4 +63,4 @@ Local Government Act 2002 (2002 No 84): section 262
 
 Local Electoral Act Commencement Order 2001
 
-Local Electoral Act 2001 (2001 No 35): section 145
+Local Electoral Act 2001 (2001 No 35): sections 5AA, 145

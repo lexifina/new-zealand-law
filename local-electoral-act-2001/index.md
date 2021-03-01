@@ -14,6 +14,7 @@
 > Heading: inserted, on 7 July 2004, by section 6 of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 - [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 5AA: Transitional, savings, and related provisions](sections/0005aa-transitional-savings-and-related-provisions.md)
 - [Section 5AA: Temporary definition of public notice as result of outbreak of COVID-19](sections/0005aa-temporary-definition-of-public-notice-as-result-of-outbreak-of-covid-1.md) *(repealed)*
 - [Section 5A: General description of First Past the Post electoral system](sections/0005a-general-description-of-first-past-the-post-electoral-system.md)
 - [Section 5B: General description of Single Transferable Voting electoral system](sections/0005b-general-description-of-single-transferable-voting-electoral-system.md)
@@ -87,13 +88,13 @@
 *Māori wards and Māori constituencies*
 
 - [Section 19Z: Territorial authority or regional council may resolve to establish Māori wards or Māori constituencies](sections/0019z-territorial-authority-or-regional-council-may-resolve-to-establish-mao.md)
-- [Section 19ZA: Public notice of right to demand poll](sections/0019za-public-notice-of-right-to-demand-poll.md)
-- [Section 19ZB: Electors may demand poll](sections/0019zb-electors-may-demand-poll.md)
-- [Section 19ZC: Requirements for valid demand](sections/0019zc-requirements-for-valid-demand.md)
-- [Section 19ZD: Territorial authority or regional council may resolve to hold poll](sections/0019zd-territorial-authority-or-regional-council-may-resolve-to-hold-poll.md)
-- [Section 19ZE: Limitation on division into Māori wards or Māori constituencies](sections/0019ze-limitation-on-division-into-maori-wards-or-maori-constituencies.md)
-- [Section 19ZF: Poll of electors](sections/0019zf-poll-of-electors.md)
-- [Section 19ZG: Effect of poll](sections/0019zg-effect-of-poll.md)
+- [Section 19ZA: Public notice of right to demand poll](sections/0019za-public-notice-of-right-to-demand-poll.md) *(repealed)*
+- [Section 19ZB: Electors may demand poll](sections/0019zb-electors-may-demand-poll.md) *(repealed)*
+- [Section 19ZC: Requirements for valid demand](sections/0019zc-requirements-for-valid-demand.md) *(repealed)*
+- [Section 19ZD: Territorial authority or regional council may resolve to hold poll](sections/0019zd-territorial-authority-or-regional-council-may-resolve-to-hold-poll.md) *(repealed)*
+- [Section 19ZE: Limitation on division into Māori wards or Māori constituencies](sections/0019ze-limitation-on-division-into-maori-wards-or-maori-constituencies.md) *(repealed)*
+- [Section 19ZF: Poll of electors](sections/0019zf-poll-of-electors.md) *(repealed)*
+- [Section 19ZG: Effect of poll](sections/0019zg-effect-of-poll.md) *(repealed)*
 - [Section 19ZH: Basis of election of territorial authority and regional council](sections/0019zh-basis-of-election-of-territorial-authority-and-regional-council.md)
 
 *Guidelines*
@@ -415,6 +416,7 @@
 
 ### Schedules
 
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: New Zealand method of counting single transferable votes](schedules/0001-new-zealand-method-of-counting-single-transferable-votes.md) *(repealed)*
 - [Schedule 1A: Provisions relating to Māori wards and Māori constituencies](schedules/0001a-provisions-relating-to-maori-wards-and-maori-constituencies/index.md)
 - [Schedule 2: Return of electoral donations and expenses](schedules/0002-return-of-electoral-donations-and-expenses.md)
