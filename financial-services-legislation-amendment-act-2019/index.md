@@ -18,7 +18,7 @@
 - [Section 9: Section 18 amended (Interpretation in this Part)](sections/0009-section-18-amended-interpretation-in-this-part.md)
 - [Section 10: Section 28 amended (Certain conduct does not contravene various provisions)](sections/0010-section-28-amended-certain-conduct-does-not-contravene-various-provisi.md)
 - [Section 11: Section 34 amended (Prohibition of offers in course of unsolicited meetings with persons acting otherwise than in trade)](sections/0011-section-34-amended-prohibition-of-offers-in-course-of-unsolicited-meet.md)
-- [Section 12: Section 351 amended (Regulations modifying this Part or Part 7 for licensed markets)](sections/0012-section-351-amended-regulations-modifying-this-part-or-part-7-for-lice.md)
+- [Section 12: Section 351 amended (Regulations modifying this Part or Part 7 for licensed markets)](sections/0012-section-351-amended-regulations-modifying-this-part-or-part-7-for-lice.md) *(repealed)*
 - [Section 13: Section 386 amended (Overview)](sections/0013-section-386-amended-overview.md)
 - [Section 14: Section 387 amended (Territorial scope for licensing of certain market services)](sections/0014-section-387-amended-territorial-scope-for-licensing-of-certain-market.md)
 - [Section 15: New section 387A inserted (Other provisions relating to financial advice services and client money or property services)](sections/0015-new-section-387a-inserted-other-provisions-relating-to-financial-advic.md)
@@ -40,7 +40,7 @@
 - [Section 31: Section 446 replaced (Certain broker obligations of Financial Advisers Act 2008 may be enforced also under this Act)](sections/0031-section-446-replaced-certain-broker-obligations-of-financial-advisers.md)
 - [Section 32: Section 449 amended (Part 6 services provisions)](sections/0032-section-449-amended-part-6-services-provisions.md)
 - [Section 33: Section 451 amended (Meaning of FMC reporting entity)](sections/0033-section-451-amended-meaning-of-fmc-reporting-entity.md)
-- [Section 34: Section 452 amended (Company that issues equity securities not FMC reporting entity if fewer than 50 shareholders)](sections/0034-section-452-amended-company-that-issues-equity-securities-not-fmc-repo.md)
+- [Section 34: Section 452 amended (Company that issues equity securities not FMC reporting entity if fewer than 50 shareholders)](sections/0034-section-452-amended-company-that-issues-equity-securities-not-fmc-repo.md) *(repealed)*
 - [Section 35: Section 462 amended (When FMA may make stop orders)](sections/0035-section-462-amended-when-fma-may-make-stop-orders.md)
 - [Section 36: Section 469 amended (Terms of direction orders)](sections/0036-section-469-amended-terms-of-direction-orders.md)
 - [Section 37: Section 475 amended (FMA must follow steps before making orders)](sections/0037-section-475-amended-fma-must-follow-steps-before-making-orders.md)

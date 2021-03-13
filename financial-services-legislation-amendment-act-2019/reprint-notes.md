@@ -21,5 +21,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Financial Services Legislation Amendment Act Commencement Order (No 2) 2019
 
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): section 52
+
 Trusts Act 2019 (2019 No 38):
 Part 9 subpart 5

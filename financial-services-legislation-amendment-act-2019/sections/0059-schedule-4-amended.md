@@ -8,8 +8,12 @@
 
   - **(f)** Part 6 provides for transitional provisions relating to the Financial Services Legislation Amendment Act 2019.
 
-- **(4)** In Schedule 4, clause 20(2A), replace 451(a) with 451(1)﻿(a).
+- **(4)**
 
 - **(5)** In Schedule 4, after clause 70, insert the Part 6 set out in Part 1 of Schedule 1 of this Act.
 
 - **(6)** In Schedule 4, after clause 80 (as inserted by subsection (5)), insert the subpart 4 of Part 6 set out in Part 2 of Schedule 1 of this Act.
+
+## History
+
+- Section 59(4): repealed, on 14 March 2021, by section 52 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

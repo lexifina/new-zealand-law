@@ -1,6 +1,6 @@
 # Section 24: Section 403 amended (When FMA may impose permitted conditions)
 
-- **(1)** In section 403(2), replace subsection (3) with subsections (3) and (4).
+- **(1)**
 
 - **(2)** In section 403(3)﻿(a), replace financial products, issuers, or investors, or classes of financial products, issuers, or investors, with financial products or other financial advice products, issuers, investors, or clients, or classes of financial products or other financial advice products, issuers, investors, or clients,.
 
@@ -23,3 +23,7 @@
     - **(c)** if the licence includes an authorisation under paragraph (b), impose limits or restrictions on that authorisation (including, for example, by requiring the entity or an interposed person to be authorised by a licence (whether as licensee or an authorised body) to provide a financial advice service, or to be registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008, or both):
 
     - **(d)** prohibit (whether absolutely, in specified circumstances, or unless specified requirements are met) P from engaging a financial adviser to give regulated financial advice on P’s behalf if P knows or ought to know that the financial adviser is also engaged by another financial advice provider to give regulated financial advice on that other provider’s behalf.
+
+## History
+
+- Section 24(1): repealed, on 14 March 2021, by section 52 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

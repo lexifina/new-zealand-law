@@ -28,6 +28,8 @@
 
     - **(v)** acting as a provider of prescribed intermediary services:
 
+    - **(vi)** acting as an administrator of a financial benchmark:
+
 - **(5)** After section 5(1)﻿(m), insert:
 
   - **(ma)** providing a prescribed service—
@@ -39,3 +41,7 @@
 - **(6)** Replace section 5(2) with:
 
   - **(2)** Any term or expression that is defined in the Financial Markets Conduct Act 2013 and used in this section, but not defined in this Act, has the same meaning as in the Financial Markets Conduct Act 2013.
+
+## History
+
+- Section 63(4): amended, on 14 March 2021, by section 52 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
