@@ -32,6 +32,8 @@
 
     - **(vii)** prescribing matters for the purposes of section 8(4)﻿(a)﻿(ii):
 
+    - **(viii)** excluding (whether by class or in a particular case) a price, estimate, rate, index, or value from being a financial benchmark for the purposes of section 6(7):
+
   - **(e)** prescribing kinds of schemes and deposit products for the purposes of section 11(2) and specifying conduct for the purposes of section 11(2)﻿(c)﻿(iv) (definitions relating to issued and issuer):
 
   - **(f)** prescribing circumstances for the purposes of section 13(3):
@@ -116,7 +118,7 @@
 
   - **(u)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Subsection (1)﻿(b), (d)﻿(i), (ii), (iii), and (v), (h), and (ha) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
+- **(2)** Subsection (1)﻿(b), (d)﻿(i), (ii), (iii), (v), and (viii), (h), and (ha) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
 
 - **(3)** Subsection (1)﻿(d)﻿(iii) is repealed on 1 April 2017 (but any regulations made under that subparagraph continue in force despite that repeal).
 
@@ -128,7 +130,9 @@
 - Section 548(1)﻿(d)﻿(ia): inserted, on 9 April 2019, by section 49(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 548(1)﻿(d)﻿(iii): repealed, on 1 April 2017, by section 548(3).
 - Section 548(1)﻿(d)﻿(iva): inserted, on 9 April 2019, by section 49(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 548(1)﻿(d)﻿(viii): inserted, on 14 March 2021, by section 49(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 548(1)﻿(ha) heading: inserted, on 30 January 2021, by section 171(1) of the Trusts Act 2019 (2019 No 38).
 - Section 548(1)﻿(ha): inserted, on 30 January 2021, by section 171(1) of the Trusts Act 2019 (2019 No 38).
 - Section 548(1)﻿(ja): inserted, on 9 April 2019, by section 49(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 548(2): amended, on 14 March 2021, by section 49(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 548(2): amended, on 30 January 2021, by section 171(2) of the Trusts Act 2019 (2019 No 38).

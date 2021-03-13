@@ -36,6 +36,8 @@
 
     - **(iv)** in the case of a licence relating to a financial advice service, conditions of a kind described in section 403(4):
 
+    - **(v)** in the case of a licence to act as an administrator of a financial benchmark, conditions of a kind described in section 403(5):
+
   - **(e)** stating whether a condition imposed on a market services licence by the regulations is a Part 6 services provision that gives rise to civil liability under section 449(4):
 
 ### Reporting
@@ -136,6 +138,7 @@
 - Section 546(1)﻿(c): replaced, on 9 April 2019, by section 48(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(ca): inserted, on 9 April 2019, by section 48(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)﻿(d)﻿(iv): inserted, on 9 April 2019, by section 48(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 546(1)﻿(d)﻿(v): inserted, on 14 March 2021, by section 48 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 546(1)﻿(ka): inserted, on 9 August 2017, by section 92 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 546(1)﻿(kb): inserted, on 9 August 2017, by section 92 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 546(1)﻿(kc): inserted, on 9 August 2017, by section 92 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

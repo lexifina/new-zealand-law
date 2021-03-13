@@ -14,6 +14,8 @@
 
   **administration manager**, in relation to a managed investment scheme, means a person to whom a manager of the scheme has contracted some or all of the administration of the scheme
 
+  **administrator of a financial benchmark** means a person that controls the generation and operation of a financial benchmark, including administering and applying the rules or procedures by which a financial benchmark is generated
+
   **advertisement**,—
 
   - **(a)** in relation to an offer, or intended offer, of financial products, means any form of communication made to the public or a section of the public for the purpose of promoting the offer or intended offer:
@@ -92,7 +94,7 @@
 
   **continuous issuer** means an issuer that in the ordinary course of its business continuously offers financial products
 
-  **contributor** means a person who makes a contribution to, or investment in, a KiwiSaver scheme, superannuation scheme, or any other scheme referred to in section 11(2)﻿(a) (whether or not that person is a scheme participant)
+  **contributor**, in relation to a financial benchmark, has the meaning set out in section 448C(4)
 
   **controlling owner**, in relation to any person, has the meaning set out in section 4 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (applied to that person as if it were a financial service provider even if it is not)
 
@@ -207,6 +209,8 @@
   **equity security** has the meaning set out in section 8(2)
 
   **exhibiting films to the public** means to exhibit to the public films within the meaning of section 2 of the Films, Videos, and Publications Classification Act 1993
+
+  **financial benchmark** has the meaning set out subsections (6) and (7)
 
   **financial markets**—
 
@@ -412,7 +416,9 @@
 
   - **(e)** acting as a custodian in respect of a registered scheme or a discretionary investment management service:
 
-  - **(f)** acting as a provider of prescribed intermediary services
+  - **(f)** acting as a provider of prescribed intermediary services:
+
+  - **(g)** acting as an administrator of a financial benchmark
 
   **market services licence** means a licence issued under Part 6
 
@@ -726,14 +732,39 @@
 
     - **(iii)** required to be fixed by a suitably qualified person who is not associated with or interested in the entity or manager of the scheme.
 
+- **(6)** In this Act, a **financial benchmark** is a price, estimate, rate, index, or value that is—
+
+  - **(a)** referenced or otherwise used for purposes that include 1 or more of the following:
+
+    - **(i)** calculating the interest, or other amounts, payable under financial products or other securities:
+
+    - **(ii)** calculating the price at which a financial product or other security may be traded, redeemed, or dealt in:
+
+    - **(iii)** calculating the value of a financial product or other security:
+
+    - **(iv)** measuring the performance of a financial product or other security; and
+
+  - **(b)** made available to users (whether or not for a fee); and
+
+  - **(c)** generated periodically from 1 or more—
+
+    - **(i)** transactions, instruments, currencies, prices, estimates, rates (including an interest rate or exchange rate), indices, values, financial products or other securities; or
+
+    - **(ii)** other interests or property (whether tangible or intangible).
+
+- **(7)** A **financial benchmark** does not include any price, estimate, rate, index, or value that is excluded (whether by class or in a particular case) by the regulations.
+
 ## History
 
 - Section 6(1) *accounting period*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *administrator of a financial benchmark*: inserted, on 14 March 2021, by section 33(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *applicable financial reporting standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *balance date*: replaced, on 1 April 2014, by section 46(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *chartered accountant*: repealed, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 6(1) *contributor*: replaced, on 14 March 2021, by section 33(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) *disclosure document* paragraph (b): amended, on 9 August 2017, by section 47(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) *financial benchmark*: inserted, on 14 March 2021, by section 33(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) *financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *FMC reporting entity*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -742,9 +773,12 @@
 - Section 6(1) *issuer obligation* paragraph (f): replaced, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) *licensed insurer*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *limited disclosure document*: inserted, on 9 August 2017, by section 47(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) *market service* paragraph (g): inserted, on 14 March 2021, by section 33(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) *NBDT*: inserted, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) *Part 7 financial reporting provision*: replaced, on 1 April 2014, by section 46(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *qualified auditor*: replaced, on 1 April 2014, by section 46(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *qualified statutory accountant*: inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) *register entry*: replaced, on 9 August 2017, by section 47(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) *subsidiary*: replaced, on 1 April 2014, by section 46(5) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(6): inserted, on 14 March 2021, by section 33(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 6(7): inserted, on 14 March 2021, by section 33(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

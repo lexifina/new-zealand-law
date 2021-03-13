@@ -14,7 +14,7 @@
 
 - **(2)** The provisions referred to in subclause (1) apply with all necessary modifications as if the security had been offered and allotted under a regulated offer under this Act.
 
-- **(2A)** For the purposes of subclause (1), the security must, on and after the effective date, be treated as being a regulated product under section 451(a) and, accordingly, the issuer must be treated as being an FMC reporting entity (unless section 452 applies).
+- **(2A)** For the purposes of subclause (1), the security must, on and after the effective date, be treated as being a regulated product under section 451(1)﻿(a) and, accordingly, the issuer must be treated as being an FMC reporting entity (unless section 452 applies).
 
 - **(2B)** *See* section 56 of the Financial Reporting Act 2013 (which provides for the former law to generally continue to apply to accounting periods that commence before the commencement of that Act).
 
@@ -31,4 +31,5 @@
 ## History
 
 - Schedule 4 clause 20(2A): inserted, on 1 April 2014, by section 61(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 4 clause 20(2A): amended, on 14 March 2021, by section 51 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Schedule 4 clause 20(2B): inserted, on 1 April 2014, by section 61(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

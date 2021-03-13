@@ -27,6 +27,9 @@ Partnership Law Act 2019 (2019 No 53): section 86
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46):
+Part 2
+
 Trusts Act 2019 (2019 No 38): sections 161, 166–175
 
 Financial Services Legislation Amendment Act 2019 (2019 No 8):

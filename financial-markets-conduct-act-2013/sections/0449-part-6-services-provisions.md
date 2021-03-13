@@ -46,6 +46,8 @@
 
   - **(k)** section 440 (general prohibition on transactions giving related party benefits):
 
+  - **(ka)** section 448C, 448D, or 448G (directions to a contributor or an administrator of a financial benchmark):
+
   - **(l)** those conditions imposed on a market services licence by the regulations that are stated by those regulations to be Part 6 services provisions:
 
   - **(m)** those provisions of the regulations made under subpart 7 that are stated by those regulations to be Part 6 services provisions.
@@ -55,3 +57,4 @@
 - Section 449(3)﻿(c): amended, on 30 March 2018, by section 79(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 449(4)﻿(g): amended, on 30 March 2018, by section 79(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 449(4)﻿(ga): inserted, on 30 March 2018, by section 79(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 449(4)﻿(ka): inserted, on 14 March 2021, by section 44 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

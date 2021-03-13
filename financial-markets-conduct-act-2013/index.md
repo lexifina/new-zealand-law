@@ -812,6 +812,21 @@
 - [Section 447: Application of regulations made under this subpart](sections/0447-application-of-regulations-made-under-this-subpart.md)
 - [Section 448: Regulations regulating holding and application of investor funds and property by derivatives issuers](sections/0448-regulations-regulating-holding-and-application-of-investor-funds-and-p.md)
 
+#### Subpart 7A: Additional regulation of licences relating to financial benchmarks
+
+> Subpart 7A: inserted, on 14 March 2021, by section 43 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+- [Section 448A: Application of subpart](sections/0448a-application-of-subpart.md)
+- [Section 448B: Additional purposes for licences relating to financial benchmarks](sections/0448b-additional-purposes-for-licences-relating-to-financial-benchmarks.md)
+- [Section 448C: FMA’s powers to direct contributor to provide information or data](sections/0448c-fmas-powers-to-direct-contributor-to-provide-information-or-data.md)
+- [Section 448D: FMA’s powers to direct administration of financial benchmark](sections/0448d-fmas-powers-to-direct-administration-of-financial-benchmark.md)
+- [Section 448E: Duration of direction](sections/0448e-duration-of-direction.md)
+- [Section 448F: FMA must follow steps for giving direction](sections/0448f-fma-must-follow-steps-for-giving-direction.md)
+- [Section 448G: FMA may give interim direction pending exercise of power](sections/0448g-fma-may-give-interim-direction-pending-exercise-of-power.md)
+- [Section 448H: FMA must give notice after giving interim direction](sections/0448h-fma-must-give-notice-after-giving-interim-direction.md)
+- [Section 448I: General provisions on FMA’s directions](sections/0448i-general-provisions-on-fmas-directions.md)
+- [Section 448J: Protection for persons in respect of provision of material, information, or data under this subpart](sections/0448j-protection-for-persons-in-respect-of-provision-of-material-information.md)
+
 #### Subpart 8: Miscellaneous provisions
 
 

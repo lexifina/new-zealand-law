@@ -16,6 +16,12 @@
 
   - **(g)** subpart 7 provides for the making of regulations on the holding and application of investors' funds and property by derivatives issuers (whether or not they are licensed or are making regulated offers of derivatives):
 
+  - **(ga)** subpart 7A provides for additional purposes relating to licences to act as an administrator of a financial benchmark, and additional powers in respect of licensees, authorised bodies, or contributors to financial benchmarks:
+
   - **(h)** subpart 8 identifies the civil liability provisions under this Part.
 
 - **(2)** This section is a guide only to the general scheme and effect of this Part.
+
+## History
+
+- Section 386(1)﻿(ga): inserted, on 14 March 2021, by section 36 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

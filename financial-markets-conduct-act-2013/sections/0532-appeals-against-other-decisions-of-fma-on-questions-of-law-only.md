@@ -14,4 +14,10 @@ An aggrieved person that considers that any of the following decisions of the FM
 
 - **(f)** a decision under section 361 (direction to a licensed market operator):
 
+- **(fa)** a decision under section 448C, 448D, or 448G (directions to a contributor or an administrator of a financial benchmark):
+
 - **(g)** a decision under subpart 1 (FMA's enforcement powers).
+
+## History
+
+- Section 532(fa): inserted, on 14 March 2021, by section 47 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

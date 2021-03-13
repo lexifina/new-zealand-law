@@ -28,7 +28,7 @@
 
   - **(e)** section 546(1)﻿(o) (regulations may prescribe circumstances in which requirements do not apply):
 
-  - **(f)** section 548(1)﻿(d)﻿(i), (ii), and (v) (regulations relating to definitions):
+  - **(f)** section 548(1)﻿(d)﻿(i), (ii), (v), and (viii) (regulations relating to definitions):
 
   - **(g)** section 548(1)﻿(h) (regulations may prescribe circumstances in which section 534 does not apply):
 
@@ -45,4 +45,5 @@
 - Section 550(2)﻿(d): amended, on 9 April 2019, by section 50(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)﻿(da): inserted, on 9 April 2019, by section 50(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)﻿(db): inserted, on 9 April 2019, by section 50(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 550(2)﻿(f): amended, on 14 March 2021, by section 50 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 550(2)﻿(h): inserted, on 30 January 2021, by section 172(3) of the Trusts Act 2019 (2019 No 38).
