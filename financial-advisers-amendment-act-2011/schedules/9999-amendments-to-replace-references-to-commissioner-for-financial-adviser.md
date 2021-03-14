@@ -20,20 +20,20 @@ Section 92(1) and (4)
 
 Section 94(1)
 
-Section 95(1)(b)
+Section 95(1)﻿(b)
 
 Section 96(2)
 
 ### 2: Replacing “Commissioner's” with “FMA's”
 
-Section 83(4)(a) and (b)
+Section 83(4)﻿(a) and (b)
 
 Heading to section 88
 
-Section 89(1)(b)
+Section 89(1)﻿(b)
 
 Heading to section 90
 
-Section 90(2)(a)
+Section 90(2)﻿(a)
 
 Heading to section 91
