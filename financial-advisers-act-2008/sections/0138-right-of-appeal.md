@@ -8,7 +8,7 @@
 
     - **(ii)** decline QFE status under section 67(4); or
 
-    - **(iii)** take any action referred to in section 59(2) or 71(2); or
+    - **(iii)** take any action referred to in section 59(2) or 75D(2); or
 
     - **(iv)** give a direction under section 49, 61, 75F, or 77V; or
 

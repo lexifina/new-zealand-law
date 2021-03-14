@@ -32,6 +32,8 @@ Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No
 Trusts Act 2019 (2019 No 38):
 Part 9 subpart 3
 
+Financial Services Legislation Amendment Act 2019 (2019 No 8): section 97(1)
+
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): section 367
 
 Electronic Interactions Reform Act 2017 (2017 No 50):
