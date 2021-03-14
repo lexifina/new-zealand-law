@@ -182,6 +182,20 @@
 
 - [Clause 80: Code may be prepared before commencement](0080-code-may-be-prepared-before-commencement.md)
 
+#### Subpart 4: Miscellaneous transitional provisions
+
+> Schedule 4 Part 6 subpart 4: inserted, on 15 March 2021, by section 59(6) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+- [Clause 81: New competency requirements do not prevent certain persons from continuing to give certain advice](0081-new-competency-requirements-do-not-prevent-certain-persons-from-contin.md)
+- [Clause 82: Former QFE advisers not prevented from providing certain services](0082-former-qfe-advisers-not-prevented-from-providing-certain-services.md)
+- [Clause 83: Nominated representatives not prevented from providing certain services](0083-nominated-representatives-not-prevented-from-providing-certain-service.md)
+- [Clause 84: Financial advisers treated as holding DIMS licence](0084-financial-advisers-treated-as-holding-dims-licence.md)
+- [Clause 85: How service disclosure statement for existing DIMS is made available to existing clients](0085-how-service-disclosure-statement-for-existing-dims-is-made-available-t.md)
+- [Clause 86: Code working group continues as code committee](0086-code-working-group-continues-as-code-committee.md)
+- [Clause 87: Certification for eligible investors under Financial Advisers Act 2008 continues under this Act](0087-certification-for-eligible-investors-under-financial-advisers-act-2008.md)
+- [Clause 88: Disciplinary committee continues](0088-disciplinary-committee-continues.md)
+- [Clause 89: Continuation of pending investigations and disciplinary proceedings](0089-continuation-of-pending-investigations-and-disciplinary-proceedings.md)
+
 #### Subpart 5: Transitional and savings regulations
 
 > Schedule 4 Part 6 subpart 5: inserted, on 9 April 2019, by section 59(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

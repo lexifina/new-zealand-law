@@ -12,6 +12,10 @@
 
   - **(e)** subpart 5 requires there to be client agreements for certain services:
 
+  - **(ea)** subpart 5A regulates the giving of financial advice and the provision of financial advice services:
+
+  - **(eb)** subpart 5B provides disclosure and conduct obligations for providers of client money or property services:
+
   - **(f)** subpart 6 regulates the provision of retail discretionary investment management services under a licence and the provision of related custodial services by a custodian:
 
   - **(g)** subpart 7 provides for the making of regulations on the holding and application of investors' funds and property by derivatives issuers (whether or not they are licensed or are making regulated offers of derivatives):
@@ -24,4 +28,6 @@
 
 ## History
 
+- Section 386(1)﻿(ea): inserted, on 15 March 2021, by section 13 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 386(1)﻿(eb): inserted, on 15 March 2021, by section 13 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 386(1)﻿(ga): inserted, on 14 March 2021, by section 36 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

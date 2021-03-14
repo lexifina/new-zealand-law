@@ -28,15 +28,17 @@
 
     - **(iv)** does not comply with this Act or the regulations; or
 
-  - **(g)** disclosure relating to financial products under subpart 4 of Part 3, or a disclosure statement relating to market services required under subpart 4 of Part 6,—
+  - **(g)** disclosure relating to financial products under subpart 4 of Part 3, or a disclosure document relating to market services under subpart 4, 5A, or 5B of Part 6,—
 
     - **(i)** is false or misleading, or is likely to mislead or confuse, in a material particular; or
 
-    - **(ii)** does not comply with this Act or the regulations; or
+    - **(ii)** contains any material misdescription or material error or any material matter that is not clearly legible; or
+
+    - **(iii)** does not comply with this Act or the regulations; or
 
   - **(ga)** an issuer of financial products, or a person that provides a licensed market service, has contravened any provision of Part 7; or
 
-  - **(h)** any provision of section 388, 391, or 423 has been, or is likely to be, contravened in respect of the supply of market services.
+  - **(h)** any provision of section 388, 391, 423, 431G, 431O, or 431X has been, or is likely to be, contravened in respect of the supply of market services.
 
 - **(2)** If the FMA is satisfied that a provision referred to in subsection (1)﻿(b) to (d) or (h) is likely to be contravened by a person (**A**) in the future, the FMA may make a stop order—
 
@@ -47,4 +49,6 @@
 ## History
 
 - Section 462(1)﻿(a): amended, on 9 August 2017, by section 83 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 462(1)﻿(g): replaced, on 15 March 2021, by section 35(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 462(1)﻿(ga): inserted, on 1 April 2014, by section 49 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 462(1)﻿(h): amended, on 15 March 2021, by section 35(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

@@ -4,6 +4,10 @@
 
   - **(a)** being a director or promoter of, or in any way (whether directly or indirectly) being concerned or taking part in the management of, an entity (other than an overseas company, or other entity, that does not carry on business in New Zealand):
 
-  - **(b)** providing financial adviser services or broking services (within the meaning of those terms in section 5 of the Financial Advisers Act 2008), or contributing, as employee or agent, to the provision of those services.
+  - **(b)** providing financial advice services or client money or property services, or contributing, as employee or agent, to the provision of those services.
 
 - **(2)** The court may make a banning order permanent or for a period longer than 10 years only in the most serious of cases for which a banning order may be made.
+
+## History
+
+- Section 518(1)﻿(b): replaced, on 15 March 2021, by section 45 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

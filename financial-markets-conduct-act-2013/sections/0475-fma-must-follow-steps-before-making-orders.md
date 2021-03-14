@@ -19,3 +19,9 @@
   - **(a)** the FMA may shorten these steps in accordance with section 476; and
 
   - **(b)** in the case of a stop order under section 463(c), the FMA does not have to give the notice referred to in subsection (1)﻿(a) to any associated persons of the issuer, offeror, or service provider.
+
+- **(3)** In the case of a direction order under section 469(2), the financial adviser that is the subject of the order is the person referred to in subsection (1)﻿(a) and (d) and section 477(1)﻿(a).
+
+## History
+
+- Section 475(3): inserted, on 15 March 2021, by section 37 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

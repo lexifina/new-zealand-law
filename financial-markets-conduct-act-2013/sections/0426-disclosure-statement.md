@@ -1,6 +1,6 @@
 # Section 426: Disclosure statement
 
-- **(1)** A disclosure statement may be combined with other disclosure statements under section 423 (and may be combined with other disclosure statements under this Act, the Financial Advisers Act 2008, or the Reserve Bank of New Zealand Act 1989) except in the prescribed circumstances.
+- **(1)** A disclosure statement may be combined with other disclosure statements under section 423 (and may be combined with other disclosure statements under this Act or the Reserve Bank of New Zealand Act 1989) except in the prescribed circumstances.
 
 - **(2)** A disclosure statement must—
 
@@ -19,3 +19,7 @@
 - **(3)** The disclosure statement must comply with all requirements of the regulations relating to the form and presentation of the statement.
 
 - **(4)** Subsection (2) does not apply to the minimum prescribed disclosure statement referred to in section 424(3)﻿(a).
+
+## History
+
+- Section 426(1): amended, on 15 March 2021, by section 28 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

@@ -1,5 +1,7 @@
 # Section 389: Exemptions from need for market services licence
 
+### General exemptions
+
 - **(1)** A person is exempt from the licensing requirement under section 388 to the extent that the person—
 
   - **(a)** carries out activities that are covered by a financial product market licence:
@@ -8,19 +10,36 @@
 
   - **(c)** carries out activities as a participant in a licensed market, or in another prescribed overseas market, in the prescribed circumstances.
 
-- **(2)** A person is exempt from the licensing requirement under section 388(c) in respect of a service (unless a declaration applies under subpart 3 of Part 9) to the extent that—
+### Exemptions for financial advice service
+
+- **(2)** A person is exempt from the licensing requirement under section 388(ba) in respect of a service (unless a declaration applies under subpart 3 of Part 9) to the extent that—
+
+  - **(a)** the service is not provided to any retail clients; or
+
+> Example
+>
+> A service provider may provide a financial advice service to a number of clients.
+> As long as the service provider has no retail clients for that service, the provider need not be licensed as a financial advice provider.
+
+  - **(b)** the service is a prescribed exempt service.
+
+### Exemptions for DIMS
+
+- **(3)** A person is exempt from the licensing requirement under section 388(c) in respect of a service (unless a declaration applies under subpart 3 of Part 9) to the extent that—
 
   - **(a)** the service is not a retail service (*see* clause 35 of Schedule 1); or
 
 > Example
 >
-> A financial services firm may provide a discretionary investment management service to a number of investors using a model portfolio.
-> As long as no retail investor is within the relevant class of investors, the firm need not be a DIMS licensee (and, as a result of section 14(1)﻿(ka)﻿(ii) of the Financial Advisers Act 2008, the firm need not come within sections 17 to 20 of the Financial Advisers Act 2008 either).
+> A service provider may provide a discretionary investment management service to a number of investors using a model portfolio.
+> As long as no retail investor is within the relevant class of investors, the provider need not be a DIMS licensee.
 
-  - **(b)** the person provides the service under sections 17 to 20 of the Financial Advisers Act 2008; or
+  - **(b)** the service is a prescribed exempt service.
 
-> Example
->
-> An authorised financial adviser may, under section 18 of the Financial Advisers Act 2008, provide a personalised service that is a discretionary investment management service to a retail client (as defined in that Act) and need not be a DIMS licensee.
+## History
 
-  - **(c)** the service is a prescribed exempt service.
+- Section 389(1) heading: inserted, on 15 March 2021, by section 17(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(2) heading: inserted, on 15 March 2021, by section 17(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(2): replaced, on 15 March 2021, by section 17(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(3) heading: inserted, on 15 March 2021, by section 17(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(3): inserted, on 15 March 2021, by section 17(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

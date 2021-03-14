@@ -1,0 +1,21 @@
+# Clause 51: Membership of disciplinary committee
+
+- **(1)** The Minister may at any time appoint a member of the disciplinary committee.
+
+- **(2)** The appointment of a member of the disciplinary committee must be for a specified period.
+
+- **(3)** The Minister must appoint one of the members of the disciplinary committee as the chairperson of the disciplinary committee.
+
+- **(4)** The disciplinary committee must have not less than 4 members and not more than 6 members including the chairperson, and the Minister must ensure that the number of current members does not fall below 4.
+
+- **(5)** Apart from the chairperson, the Minister must appoint as members of the disciplinary committee—
+
+  - **(a)** at least 1 member who works or has worked in the financial advice industry; and
+
+  - **(b)** at least 1 member who is independent of the financial advice industry; and
+
+  - **(c)** at least 1 member who is a lawyer with not less than 7 years' legal experience.
+
+## History
+
+- Schedule 5 clause 51: inserted, on 15 March 2021, by section 60 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

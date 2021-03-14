@@ -26,7 +26,7 @@
 
 ### Discretionary investment management services
 
-  - **(b)** a discretionary investment management service supplied by a DIMS licensee or by an authorised financial adviser who is authorised to provide that service under the Financial Advisers Act 2008:
+  - **(b)** a discretionary investment management service supplied by a DIMS licensee:
 
 ### Insurance contracts
 
@@ -37,3 +37,7 @@
 - **(3)** In subsection (2), **pure risk contract of insurance** means a contract of insurance that does not, and never will, have a value on its cancellation or surrender that is greater than the sum of premiums paid to the insurer.
 
 - **(4)** A managed investment scheme as defined in subsection (1) also includes a scheme declared to be a managed investment scheme under subpart 3 of Part 9.
+
+## History
+
+- Section 9(2)﻿(b): replaced, on 15 March 2021, by section 7 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

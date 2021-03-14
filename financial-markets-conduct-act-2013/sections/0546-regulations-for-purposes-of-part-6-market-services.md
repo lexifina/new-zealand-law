@@ -74,7 +74,7 @@
 
   - **(mb)** prescribing eligibility criteria for the purposes of section 431I:
 
-  - **(mc)** prescribing the information that must be made available under section 431O, and when and the manner in which it must be made available:
+  - **(mc)** prescribing the information that must be made available under section 431O, and when and the manner in which it must be made available:
 
   - **(md)** prescribing the information that must be disclosed under section 431X and the manner in which it must be disclosed (including prescribing the manner in which the information is to be presented, calculated, or prepared):
 

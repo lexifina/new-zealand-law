@@ -46,9 +46,13 @@
 
   - **(f)** Part 6 regulates certain financial market services, including—
 
-    - **(i)** the licensing of certain financial market service providers (for example, managers of registered schemes, certain issuers of derivatives, and providers of intermediary services):
+    - **(i)** the licensing of certain financial market service providers (for example, providers of financial advice services, managers of registered schemes, certain issuers of derivatives, and providers of intermediary services):
 
     - **(ii)** providing for disclosure obligations and the need for client agreements in connection with some of those financial market services:
+
+    - **(iia)** imposing other obligations on providers of financial advice services and persons who give financial advice:
+
+    - **(iib)** providing for disclosure and conduct obligations for providers of client money or property services:
 
     - **(iii)** imposing other conduct obligations on providers of discretionary investment management services and on their custodians:
 
@@ -64,7 +68,7 @@
 
     - **(iii)** offences:
 
-    - **(iv)** providing for appeals against the FMA's decisions:
+    - **(iv)** providing for appeals against the FMA's decisions or (in the case of financial advisers) the disciplinary committee’s decisions:
 
   - **(i)** Part 9 provides for—
 
@@ -75,3 +79,10 @@
 - **(2)** This section is only a guide to the general scheme and effect of this Act.
 
 - **(3)** In addition, the Financial Markets (Repeals and Amendments) Act 2013 repeals and revokes the legislation replaced by this Act and makes amendments to other enactments.
+
+## History
+
+- Section 5(1)﻿(f)﻿(i): amended, on 15 March 2021, by section 4(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)﻿(f)﻿(iia): inserted, on 15 March 2021, by section 4(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)﻿(f)﻿(iib): inserted, on 15 March 2021, by section 4(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)﻿(h)﻿(iv): amended, on 15 March 2021, by section 4(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

@@ -10,7 +10,9 @@
 
   - **(b)** includes, in Part 5, agreeing to acquire; and
 
-  - **(c)** in relation to a derivative, includes entering into the legal relationship that constitutes the derivative
+  - **(c)** in relation to a derivative, a contract of insurance, a consumer credit contract, or a DIMS facility, includes entering into the legal relationship that constitutes the derivative, contract, or facility; and
+
+  - **(d)** in relation to a renewal or variation of the terms or conditions of an existing financial advice product, includes entering into the legal relationship that provides for the renewal or variation
 
   **administration manager**, in relation to a managed investment scheme, means a person to whom a manager of the scheme has contracted some or all of the administration of the scheme
 
@@ -36,9 +38,7 @@
 
   **audio or visual service** means an audio or visual service provided to users of the service by means of telecommunications
 
-  **authorised body**, in relation to a market services licence, means a related body corporate of a licensee that is authorised under section 400 to provide a market service under the licence
-
-  **authorised financial adviser** has the same meaning as in section 5 of the Financial Advisers Act 2008
+  **authorised body**, in relation to a market services licence, means an entity that is authorised under section 400 to provide a market service under the licence
 
   **balance date** has the same meaning as in section 41 of the Financial Reporting Act 2013
 
@@ -52,13 +52,17 @@
 
   **business rules** means the rules for a financial product market that deal with the matters set out in section 328(4)﻿(a) to (d)
 
-  **category 2 product** has the same meaning as in section 5 of the Financial Advisers Act 2008
-
   **civil liability order** has the meaning set out in section 484
 
   **civil liability provision** has the meaning set out in section 485
 
   **class**, in relation to financial products, has the meaning set out in subsection (3)
+
+  **client**, in relation to a financial advice service or client money or property service, has the meaning set out in clause 2 of Schedule 5
+
+  **client money or property service** has the meaning set out in section 431W(1)
+
+  **code of conduct** or **code** means the code of professional conduct in force under clause 39 of Schedule 5
 
   **company**—
 
@@ -80,6 +84,8 @@
 
   - **(b)** in the case of any other entity, the documents or instruments constituting or defining the constitution of the entity
 
+  **consumer credit contract** has the same meaning as in section 11 of the Credit Contracts and Consumer Finance Act 2003
+
   **continuous disclosure exemption** means an exemption or a waiver of a continuous disclosure provision or provisions of the listing rules of the licensed market
 
   **continuous disclosure obligation** means an obligation under section 270 and any listing rules with which that section requires compliance
@@ -94,6 +100,8 @@
 
   **continuous issuer** means an issuer that in the ordinary course of its business continuously offers financial products
 
+  **contract of insurance** has the same meaning as in section 7 of the Insurance (Prudential Supervision) Act 2010
+
   **contributor**, in relation to a financial benchmark, has the meaning set out in section 448C(4)
 
   **controlling owner**, in relation to any person, has the meaning set out in section 4 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (applied to that person as if it were a financial service provider even if it is not)
@@ -105,6 +113,8 @@
   **court** means, in relation to any matter, the court before which the matter is to be determined (*see* section 538, which confers exclusive jurisdiction on the High Court in proceedings other than proceedings for offences)
 
   **credit union** has the same meaning as in section 2 of the Friendly Societies and Credit Unions Act 1982
+
+  **custodial service** has the meaning set out in section 431W(2)
 
   **custodian** means,—
 
@@ -138,7 +148,9 @@
 
   **derivatives issuer** means a person that is in the business of entering into derivatives
 
-  **DIMS licensee** has the meaning set out in section 392
+  **DIMS facility** means an agreement for the provision of a discretionary investment management service
+
+  **DIMS licensee** has the meaning set out in section 432A(3)
 
   **direction order** means an order under section 468
 
@@ -154,6 +166,8 @@
 
   - **(e)** in relation to any other person, that person
 
+  **disciplinary committee** means the disciplinary committee established under clause 49 of Schedule 5
+
   **disclosure document** means any of the following:
 
   - **(a)** a PDS:
@@ -162,15 +176,17 @@
 
   - **(c)** information made available under subpart 4 of Part 3:
 
-  - **(d)** a disclosure statement or other information made available under subpart 4 of Part 6
+  - **(d)** a disclosure statement or other information made available under subpart 4, 5A, or 5B of Part 6
 
-  **discretionary investment management service** has the meaning set out in section 392
+  **discretionary investment management service** or **DIMS** has the meaning set out in section 432A(1)
 
   **dispose of**—
 
   - **(a)** includes dispose of by issuing, selling, assigning, or transferring; and
 
-  - **(b)** includes withdrawing from, terminating, or closing out the legal relationship that constitutes the financial product; and
+  - **(b)** includes withdrawing from, terminating, or closing out the legal relationship that constitutes the financial product or other financial advice product; and
+
+  - **(ba)** in relation to a renewal or variation of the terms or conditions of an existing financial advice product, includes withdrawing from or terminating the product or refusing to agree to the renewal or variation; and
 
   - **(c)** includes agreeing to dispose of
 
@@ -185,6 +201,8 @@
   **employee share purchase scheme** means a scheme established by an entity under which employees or directors of the entity or of any of its subsidiaries (or other eligible persons referred to in clause 8 of Schedule 1) may acquire specified financial products (as defined in that clause) that are issued by the entity
 
   **encourage**, in subpart 2 of Part 5, includes incite, counsel, or procure
+
+  **engaged**, in relation to a person who gives financial advice, has the meaning set out in section 431E
 
   **engaging in conduct** means doing or refusing to do an act, and includes—
 
@@ -209,6 +227,32 @@
   **equity security** has the meaning set out in section 8(2)
 
   **exhibiting films to the public** means to exhibit to the public films within the meaning of section 2 of the Films, Videos, and Publications Classification Act 1993
+
+  **financial advice** has the meaning set out in section 431C(1)
+
+  **financial advice product** means—
+
+  - **(a)** a financial product (as defined in section 7); or
+
+  - **(b)** a DIMS facility; or
+
+  - **(c)** a contract of insurance; or
+
+  - **(d)** a consumer credit contract; or
+
+  - **(e)** any other product declared by the regulations to be a financial advice product; or
+
+  - **(f)** a renewal or variation of the terms or conditions of an existing financial advice product
+
+  **financial advice provider** means a person that provides a financial advice service (*see* section 431D)
+
+  **financial advice service** means the service of giving regulated financial advice as referred to in section 431D
+
+  **financial adviser**—
+
+  - **(a)** means an individual who is registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 in relation to a financial advice service; but
+
+  - **(b)** does not include a financial advice provider
 
   **financial benchmark** has the meaning set out subsections (6) and (7)
 
@@ -308,7 +352,7 @@
 
   **interim stop order** has the meaning set out in section 465
 
-  **investment authority** has the meaning set out in section 392
+  **investment authority** has the meaning set out in section 432A(3)
 
   **investment manager** means, in relation to a managed investment scheme, a person to whom a manager of the scheme has contracted the investment of some or all of the scheme property
 
@@ -416,6 +460,10 @@
 
   - **(e)** acting as a custodian in respect of a registered scheme or a discretionary investment management service:
 
+  - **(ea)** acting as a provider of a financial advice service:
+
+  - **(eb)** providing a client money or property service:
+
   - **(f)** acting as a provider of prescribed intermediary services:
 
   - **(g)** acting as an administrator of a financial benchmark
@@ -451,6 +499,8 @@
   **NBDT** has the same meaning as in section 5 of the Non-bank Deposit Takers Act 2013
 
   **New Zealand resident for tax purposes** means a person that is a New Zealand resident, as determined under sections YD 1 and YD 2 of the Income Tax Act 2007
+
+  **nominated representative** means an individual who is nominated by a financial advice provider under section 431T
 
   **non-quoted financial products** means financial products that are not quoted
 
@@ -494,13 +544,21 @@
 
   - **(c)** in the case of a derivative, any party to the derivative that did not make a regulated offer of the derivative
 
+  **product provider**, in relation to a financial advice product, means,—
+
+  - **(a)** for a financial product, the issuer:
+
+  - **(b)** for a DIMS facility, the person to whom the investment authority is granted:
+
+  - **(c)** for a contract of insurance, the insurer:
+
+  - **(d)** for a consumer credit contract, the creditor:
+
+  - **(e)** for any other financial advice product, the person specified in the regulations
+
   **protected disclosure** has the meaning set out in section 214(4)
 
-  **provider of a discretionary investment management service** has the meaning set out in section 392
-
-  **QFE** or **qualifying financial entity** has the same meaning as in section 5 of the Financial Advisers Act 2008
-
-  **QFE adviser** has the same meaning as in section 5 of the Financial Advisers Act 2008
+  **provider of a discretionary investment management service** has the meaning set out in section 432A(3)
 
   **qualified auditor** has the meaning set out in section 461E
 
@@ -529,6 +587,10 @@
   **registered scheme** means a managed investment scheme that is registered on the register of managed investment schemes
 
   **Registrar** means the Registrar of Financial Service Providers appointed under section 35 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
+
+  **regulated client money or property service** has the meaning set out in section 431W(4)
+
+  **regulated financial advice** has the meaning set out in section 431C(3)
 
   **regulated offer** has the meaning set out in section 41
 
@@ -571,6 +633,8 @@
   **restricted communication** has the meaning set out in section 464
 
   **restricted scheme** means a scheme that is registered on the register of managed investment schemes as a KiwiSaver scheme, a superannuation scheme, or a workplace savings scheme and that is identified as a restricted scheme on that register
+
+  **retail client**, in relation to a financial advice service or a client money or property service, has the meaning set out in clause 3 of Schedule 5
 
   **retail investor** has the meaning set out in clause 35 of Schedule 1
 
@@ -688,6 +752,8 @@
 
     - **(vi)** during the liquidation of the entity
 
+  **wholesale client**, in relation to a financial advice service or a client money or property service, has the meaning set out in clause 4 of Schedule 5
+
   **wholesale investor**—
 
   - **(a)** has the meaning set out in clause 3(2) and (3) of Schedule 1, in relation to an offer of financial products; and
@@ -757,28 +823,65 @@
 ## History
 
 - Section 6(1) *accounting period*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *acquire* paragraph (c): replaced, on 15 March 2021, by section 5(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *acquire* paragraph (d): inserted, on 15 March 2021, by section 5(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *administrator of a financial benchmark*: inserted, on 14 March 2021, by section 33(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *applicable financial reporting standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *authorised body*: replaced, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *authorised financial adviser*: repealed, on 15 March 2021, by section 5(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *balance date*: replaced, on 1 April 2014, by section 46(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *category 2 product*: repealed, on 15 March 2021, by section 5(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *chartered accountant*: repealed, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 6(1) *client*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *client money or property service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *code of conduct* or *code*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *consumer credit contract*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *contract of insurance*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *contributor*: replaced, on 14 March 2021, by section 33(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 6(1) *custodial service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *DIMS facility*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *DIMS licensee*: amended, on 15 March 2021, by section 5(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *disciplinary committee*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *disclosure document* paragraph (b): amended, on 9 August 2017, by section 47(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) *disclosure document* paragraph (d): amended, on 15 March 2021, by section 5(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *discretionary investment management service*: repealed, on 15 March 2021, by section 5(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *discretionary investment management service* or *DIMS*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *dispose of* paragraph (b): amended, on 15 March 2021, by section 5(6) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *dispose of* paragraph (ba): inserted, on 15 March 2021, by section 5(7) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *engaged*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *financial advice*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *financial advice product*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *financial advice provider*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *financial advice service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *financial adviser*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *financial benchmark*: inserted, on 14 March 2021, by section 33(2) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) *financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *FMC reporting entity*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *group*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *group financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *investment authority*: amended, on 15 March 2021, by section 5(8) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *issuer obligation* paragraph (f): replaced, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) *licensed insurer*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *limited disclosure document*: inserted, on 9 August 2017, by section 47(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) *market service* paragraph (ea): inserted, on 15 March 2021, by section 5(9) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *market service* paragraph (eb): inserted, on 15 March 2021, by section 5(9) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *market service* paragraph (g): inserted, on 14 March 2021, by section 33(1) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) *NBDT*: inserted, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 6(1) *nominated representative*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *Part 7 financial reporting provision*: replaced, on 1 April 2014, by section 46(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *product provider*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *provider of a discretionary investment management service*: amended, on 15 March 2021, by section 5(10) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *QFE* or *qualifying financial entity*: repealed, on 15 March 2021, by section 5(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *QFE adviser*: repealed, on 15 March 2021, by section 5(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *qualified auditor*: replaced, on 1 April 2014, by section 46(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *qualified statutory accountant*: inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) *register entry*: replaced, on 9 August 2017, by section 47(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) *regulated client money or property service*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *regulated financial advice*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) *retail client*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) *subsidiary*: replaced, on 1 April 2014, by section 46(5) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *wholesale client*: inserted, on 15 March 2021, by section 5(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(6): inserted, on 14 March 2021, by section 33(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(7): inserted, on 14 March 2021, by section 33(3) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).

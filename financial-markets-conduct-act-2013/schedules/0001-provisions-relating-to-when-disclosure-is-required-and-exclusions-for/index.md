@@ -66,7 +66,7 @@
 
 *Exclusion for registered banks*
 
-- [Clause 21: Offers of category 2 products or debt securities by registered banks](0021-offers-of-category-2-products-or-debt-securities-by-registered-banks.md)
+- [Clause 21: Offers of prescribed financial products or debt securities by registered banks](0021-offers-of-prescribed-financial-products-or-debt-securities-by-register.md)
 
 *Exclusion for the Crown, etc*
 

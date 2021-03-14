@@ -6,9 +6,9 @@
 
   - **(a)** the offer does not require disclosure under Part 3 because of an exclusion under Part 1 of Schedule 1 (other than an exclusion under clause 12 or 16 of that schedule); or
 
-  - **(b)** the offer is through an authorised financial adviser or a QFE adviser who is acting in the ordinary course of business as a financial adviser; or
+  - **(b)** the offer is through a financial advice provider that is acting in the ordinary course of business as a financial advice provider; or
 
-  - **(c)** the offer is an offer of quoted financial products made to A through a person who, under the Financial Advisers Act 2008, is permitted to give personalised financial advice to A in respect of those products (including as a result of an exemption by or under that Act); or
+  - **(c)**
 
   - **(d)** the offer is an offer of the financial products of a co-operative where becoming a holder of those products is—
 
@@ -39,3 +39,8 @@
   - **(b)** an industrial and provident society; or
 
   - **(c)** an entity of a prescribed kind.
+
+## History
+
+- Section 34(2)﻿(b): replaced, on 15 March 2021, by section 11 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 34(2)﻿(c): repealed, on 15 March 2021, by section 11 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

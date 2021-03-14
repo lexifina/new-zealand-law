@@ -697,7 +697,8 @@
 ### Part 6: Licensing and other regulation of market services
 
 - [Section 386: Overview](sections/0386-overview.md)
-- [Section 387: Territorial scope for licensing of certain market services](sections/0387-territorial-scope-for-licensing-of-certain-market-services.md)
+- [Section 387: Territorial scope for licensing and other regulation of certain market services](sections/0387-territorial-scope-for-licensing-and-other-regulation-of-certain-market.md)
+- [Section 387A: Other provisions relating to financial advice services and client money or property services](sections/0387a-other-provisions-relating-to-financial-advice-services-and-client-mone.md)
 
 #### Subpart 1: Key provisions
 
@@ -705,7 +706,7 @@
 - [Section 389: Exemptions from need for market services licence](sections/0389-exemptions-from-need-for-market-services-licence.md)
 - [Section 390: When providers of other market services may be licensed](sections/0390-when-providers-of-other-market-services-may-be-licensed.md)
 - [Section 391: Prohibitions on holding out](sections/0391-prohibitions-on-holding-out.md)
-- [Section 392: Meaning of discretionary investment management service and related terms](sections/0392-meaning-of-discretionary-investment-management-service-and-related-ter.md)
+- [Section 392: Meaning of discretionary investment management service and related terms](sections/0392-meaning-of-discretionary-investment-management-service-and-related-ter.md) *(repealed)*
 
 #### Subpart 2: Issue of licences, conditions, and duration
 
@@ -719,7 +720,7 @@
 - [Section 397: Procedural requirements](sections/0397-procedural-requirements.md)
 - [Section 398: Notice of decision](sections/0398-notice-of-decision.md)
 - [Section 399: Licence must be issued for particular market services](sections/0399-licence-must-be-issued-for-particular-market-services.md)
-- [Section 400: Licence may cover related bodies corporate as authorised bodies](sections/0400-licence-may-cover-related-bodies-corporate-as-authorised-bodies.md)
+- [Section 400: Licence may cover authorised bodies](sections/0400-licence-may-cover-authorised-bodies.md)
 - [Section 401: FMA must send licence details to Registrar](sections/0401-fma-must-send-licence-details-to-registrar.md)
 
 *Conditions of licence*
@@ -729,6 +730,7 @@
 - [Section 404: Licensee may apply for variation of conditions](sections/0404-licensee-may-apply-for-variation-of-conditions.md)
 - [Section 405: Procedure for variation of conditions](sections/0405-procedure-for-variation-of-conditions.md)
 - [Section 406: Consequences of contravening conditions](sections/0406-consequences-of-contravening-conditions.md)
+- [Section 406A: Effect of condition requiring giver of advice or interposed person to be authorised by licence or registered](sections/0406a-effect-of-condition-requiring-giver-of-advice-or-interposed-person-to.md)
 
 *Expiry, suspension, or cancellation of licences*
 
@@ -780,9 +782,116 @@
 - [Section 430: Need for client agreement](sections/0430-need-for-client-agreement.md)
 - [Section 431: Contents, form, and effect of client agreement](sections/0431-contents-form-and-effect-of-client-agreement.md)
 
+#### Subpart 5A: Additional regulation of financial advice and financial advice services
+
+> Subpart 5A: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+
+*Preliminary matters*
+
+- [Section 431A: Overview of financial advice and financial advice services regime](sections/0431a-overview-of-financial-advice-and-financial-advice-services-regime.md)
+- [Section 431B: Additional purpose of subpart](sections/0431b-additional-purpose-of-subpart.md)
+
+*Interpretation*
+
+- [Section 431C: Meaning of financial advice and regulated financial advice](sections/0431c-meaning-of-financial-advice-and-regulated-financial-advice.md)
+- [Section 431D: When financial advice service is provided](sections/0431d-when-financial-advice-service-is-provided.md)
+- [Section 431E: Meaning of engaged](sections/0431e-meaning-of-engaged.md)
+
+*Limitations on giving regulated financial advice and holding out*
+
+- [Section 431F: Limitation on who can give regulated financial advice to retail clients on behalf of financial advice provider](sections/0431f-limitation-on-who-can-give-regulated-financial-advice-to-retail-client.md)
+- [Section 431G: Prohibitions on holding out in relation to giving financial advice](sections/0431g-prohibitions-on-holding-out-in-relation-to-giving-financial-advice.md)
+
+*Duties on persons giving regulated financial advice*
+
+- [Section 431H: Liability for duties](sections/0431h-liability-for-duties.md)
+- [Section 431I: Duty to meet standards of competence, knowledge, and skill](sections/0431i-duty-to-meet-standards-of-competence-knowledge-and-skill.md)
+- [Section 431J: Duty to ensure client understands nature and scope of advice](sections/0431j-duty-to-ensure-client-understands-nature-and-scope-of-advice.md)
+- [Section 431K: Duty to give priority to client’s interests](sections/0431k-duty-to-give-priority-to-clients-interests.md)
+- [Section 431L: Duty to exercise care, diligence, and skill](sections/0431l-duty-to-exercise-care-diligence-and-skill.md)
+- [Section 431M: Duty to comply with code of conduct](sections/0431m-duty-to-comply-with-code-of-conduct.md)
+- [Section 431N: Duty relating to offer that contravenes Act or regulations](sections/0431n-duty-relating-to-offer-that-contravenes-act-or-regulations.md)
+- [Section 431O: Duty to make prescribed information available](sections/0431o-duty-to-make-prescribed-information-available.md)
+- [Section 431P: False or misleading statements and omissions](sections/0431p-false-or-misleading-statements-and-omissions.md)
+
+*Additional duties on financial advice providers and interposed persons that engage others to give advice*
+
+- [Section 431Q: Persons engaging others to give advice must ensure compliance with duties](sections/0431q-persons-engaging-others-to-give-advice-must-ensure-compliance-with-dut.md)
+- [Section 431R: Duties of persons who engage nominated representatives](sections/0431r-duties-of-persons-who-engage-nominated-representatives.md)
+
+*Miscellaneous provisions*
+
+- [Section 431S: Protection of individual who reports breach](sections/0431s-protection-of-individual-who-reports-breach.md)
+- [Section 431T: Nomination of nominated representatives](sections/0431t-nomination-of-nominated-representatives.md)
+- [Section 431U: Limitation on pecuniary penalty orders against financial advice providers](sections/0431u-limitation-on-pecuniary-penalty-orders-against-financial-advice-provid.md)
+
+#### Subpart 5B: Regulation of client money or property services
+
+> Subpart 5B: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 29 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+- [Section 431V: Overview of client money or property services regime](sections/0431v-overview-of-client-money-or-property-services-regime.md)
+
+*Interpretation*
+
+- [Section 431W: Meaning of client money or property service and certain other terms](sections/0431w-meaning-of-client-money-or-property-service-and-certain-other-terms.md)
+
+*Disclosure obligations for services for retail clients*
+
+- [Section 431X: Provider must make disclosure before receiving client money or client property from retail client](sections/0431x-provider-must-make-disclosure-before-receiving-client-money-or-client.md)
+- [Section 431Y: False or misleading statements and omissions](sections/0431y-false-or-misleading-statements-and-omissions.md)
+
+*Conduct obligations*
+
+- [Section 431Z: Application of conduct obligations](sections/0431z-application-of-conduct-obligations.md)
+- [Section 431ZA: Provider must exercise care, diligence, and skill](sections/0431za-provider-must-exercise-care-diligence-and-skill.md)
+- [Section 431ZB: Provider must not receive client money if offer contravenes Act or regulations](sections/0431zb-provider-must-not-receive-client-money-if-offer-contravenes-act-or-reg.md)
+
+*Obligations for handling client money and client property*
+
+- [Section 431ZC: Provider must pay client money into separate trust account and hold client property on trust](sections/0431zc-provider-must-pay-client-money-into-separate-trust-account-and-hold-cl.md)
+- [Section 431ZD: Provider must account for client money and client property](sections/0431zd-provider-must-account-for-client-money-and-client-property.md)
+- [Section 431ZE: Provider must keep records of client money and client property](sections/0431ze-provider-must-keep-records-of-client-money-and-client-property.md)
+- [Section 431ZF: Provider must report on client money and client property](sections/0431zf-provider-must-report-on-client-money-and-client-property.md)
+- [Section 431ZG: Restrictions on use of client money and client property](sections/0431zg-restrictions-on-use-of-client-money-and-client-property.md)
+- [Section 431ZH: Protection of client money and client property held on trust](sections/0431zh-protection-of-client-money-and-client-property-held-on-trust.md)
+
+*Persons acting in course of business of employers or principals*
+
+- [Section 431ZI: Who is responsible for obligations](sections/0431zi-who-is-responsible-for-obligations.md)
+
+*Application of Trusts Act 2019*
+
+- [Section 431ZJ: Application of Trusts Act 2019](sections/0431zj-application-of-trusts-act-2019.md)
+
 #### Subpart 6: Additional regulation of discretionary investment management services
 
 - [Section 432: Application of subpart](sections/0432-application-of-subpart.md)
+- [Section 432A: Meaning of discretionary investment management service and related terms](sections/0432a-meaning-of-discretionary-investment-management-service-and-related-ter.md)
 
 *Duties of DIMS licensee*
 
@@ -805,7 +914,7 @@
 
 - [Section 444: Meaning of investor money and investor property](sections/0444-meaning-of-investor-money-and-investor-property.md)
 - [Section 445: Requirements for custodian](sections/0445-requirements-for-custodian.md)
-- [Section 446: Certain broker obligations of Financial Advisers Act 2008 may be enforced also under this Act](sections/0446-certain-broker-obligations-of-financial-advisers-act-2008-may-be-enfor.md)
+- [Section 446: Certain client money or property service obligations under subpart 5B apply](sections/0446-certain-client-money-or-property-service-obligations-under-subpart-5b.md)
 
 #### Subpart 7: Holding and application of investor funds and property by derivatives issuers
 
@@ -1070,6 +1179,9 @@
 
 - [Section 531: Appeals against market services licence decisions](sections/0531-appeals-against-market-services-licence-decisions.md)
 - [Section 532: Appeals against other decisions of FMA on questions of law only](sections/0532-appeals-against-other-decisions-of-fma-on-questions-of-law-only.md)
+- [Section 532A: Appeals against decisions of disciplinary committee](sections/0532a-appeals-against-decisions-of-disciplinary-committee.md)
+- [Section 532B: Orders as to publication of names](sections/0532b-orders-as-to-publication-of-names.md)
+- [Section 532C: Appeal on question of law](sections/0532c-appeal-on-question-of-law.md)
 
 #### Subpart 10: Miscellaneous
 
@@ -1188,3 +1300,4 @@
 - [Schedule 2: Registers](schedules/0002-registers/index.md)
 - [Schedule 3: Schedule 3 schemes](schedules/0003-schedule-3-schemes/index.md)
 - [Schedule 4: Transitional, savings, and related provisions](schedules/0004-transitional-savings-and-related-provisions/index.md)
+- [Schedule 5: Other provisions relating to financial advice services and client money or property services](schedules/0005-other-provisions-relating-to-financial-advice-services-and-client-mone/index.md)

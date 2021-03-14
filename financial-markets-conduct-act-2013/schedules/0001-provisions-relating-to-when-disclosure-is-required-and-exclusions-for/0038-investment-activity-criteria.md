@@ -20,8 +20,12 @@
 
 - **(4)** In this clause, **specified financial products**, in relation to A, means financial products other than—
 
-  - **(a)** category 2 products:
+  - **(a)** financial products of a kind prescribed for the purposes of this paragraph:
 
   - **(b)** interests in a retirement scheme:
 
   - **(c)** financial products issued by an associated person of A.
+
+## History
+
+- Schedule 1 clause 38(4)﻿(a): replaced, on 15 March 2021, by section 56(7) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

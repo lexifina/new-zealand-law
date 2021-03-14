@@ -4,7 +4,7 @@ Section 14 of the Trusts Act 2019 (sole trustee cannot be sole beneficiary) does
 
 - **(a)** an approved Schedule 3 scheme; or
 
-- **(b)** a scheme that has been or will be constituted with the intention that the scheme will be approved as a Schedule 3 scheme.
+- **(b)** a scheme that has been or will be constituted with the intention that the scheme will be approved as a Schedule 3 scheme.
 
 ## History
 

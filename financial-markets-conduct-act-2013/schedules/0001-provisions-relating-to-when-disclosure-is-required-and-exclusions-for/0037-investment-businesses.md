@@ -8,9 +8,9 @@
 
     - **(ii)** acting as an underwriter; or
 
-    - **(iii)** providing a financial adviser service (within the meaning of section 9 of the Financial Advisers Act 2008) in relation to financial products; or
+    - **(iii)** providing a financial advice service; or
 
-    - **(iv)** providing a broking service (within the meaning of section 77B of the Financial Advisers Act 2008) in relation to financial products; or
+    - **(iv)** providing a client money or property service; or
 
     - **(v)** trading in financial products on behalf of other persons; or
 
@@ -24,7 +24,7 @@
 
   - **(f)** a derivatives issuer that holds a market services licence; or
 
-  - **(g)** a QFE or an authorised financial adviser.
+  - **(g)** a financial adviser.
 
 - **(2)** Subclause (1)﻿(a) does not apply to an entity if the entity was established or acquired with a view to using it as an entity to which offers of financial products may be made in reliance upon the exclusion in clause 3.
 
@@ -32,4 +32,7 @@
 
 ## History
 
+- Schedule 1 clause 37(1)﻿(a)﻿(iii): replaced, on 15 March 2021, by section 56(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 clause 37(1)﻿(a)﻿(iv): replaced, on 15 March 2021, by section 56(5) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 1 clause 37(1)﻿(c): replaced, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Schedule 1 clause 37(1)﻿(g): replaced, on 15 March 2021, by section 56(6) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
