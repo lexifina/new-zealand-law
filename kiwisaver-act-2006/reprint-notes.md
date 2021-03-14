@@ -30,6 +30,8 @@ KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019
 
 Trusts Act 2019 (2019 No 38): section 161
 
+Financial Services Legislation Amendment Act 2019 (2019 No 8): section 98
+
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): sections 308–321
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): sections 374–389

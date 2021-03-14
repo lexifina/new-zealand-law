@@ -399,7 +399,7 @@
 - [Section 159: Annual report by FMA](sections/0159-annual-report-by-fma.md)
 - [Section 160: Offence to supply false or misleading information, etc](sections/0160-offence-to-supply-false-or-misleading-information-etc.md)
 - [Section 161: No Crown guarantee of KiwiSaver schemes or products](sections/0161-no-crown-guarantee-of-kiwisaver-schemes-or-products.md)
-- [Section 162: Factual description of, or transmission of information about, KiwiSaver scheme not financial adviser service](sections/0162-factual-description-of-or-transmission-of-information-about-kiwisaver.md)
+- [Section 162: Factual description of, or transmission of information about, KiwiSaver scheme not financial advice service](sections/0162-factual-description-of-or-transmission-of-information-about-kiwisaver.md)
 - [Section 163: Amendments to register](sections/0163-amendments-to-register.md) *(repealed)*
 - [Section 164: Duty to notify changes to FMA](sections/0164-duty-to-notify-changes-to-fma.md) *(repealed)*
 - [Section 165: Form of notice under section 164](sections/0165-form-of-notice-under-section-164.md) *(repealed)*

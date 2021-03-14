@@ -160,13 +160,15 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
   - **(a)** an inducement or incentive or other form of reward to contribute to, or be a member of, the scheme; or
 
-  - **(b)** a reduction or rebate of the fees or commission payable to a financial adviser, or for financial adviser services, that takes into account the member's accumulation; or
+  - **(b)** a reduction or rebate of the fees or commission payable to a financial advice provider, or for financial advice services, that takes into account the member's accumulation; or
 
   - **(c)** rewards such as discounts on fees payable in respect of non-KiwiSaver services or products.
 
 - **(4)** In this clause, **associated person** has the same meaning as in section 12 of the Financial Markets Conduct Act 2013.
 
 > Schedule 1 clause 4A: inserted, on 1 December 2014, by section 106 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 4A(3)﻿(b): amended, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 ## 4B: Amounts from Australian complying superannuation schemes
 

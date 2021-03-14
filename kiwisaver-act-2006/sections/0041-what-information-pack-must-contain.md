@@ -10,7 +10,7 @@ Every information pack supplied by the Commissioner under this subpart must cont
 
 - **(d)** a description of how to access information about KiwiSaver schemes; and
 
-- **(e)** a statement that people should seek financial advice from a professional financial adviser (rather than an employer) if they want information in relation to—
+- **(e)** a statement that people should seek financial advice from a financial advice provider (rather than an employer) if they want information in relation to—
 
   - **(i)** their personal financial circumstances; or
 
@@ -28,4 +28,5 @@ Every information pack supplied by the Commissioner under this subpart must cont
 
 ## History
 
+- Section 41(e): amended, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 41(g): replaced, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
