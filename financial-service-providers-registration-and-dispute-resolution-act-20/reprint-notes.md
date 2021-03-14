@@ -23,7 +23,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Privacy Act 2020 (2020 No 31): section 217
 
-Financial Services Legislation Amendment Act 2019 (2019 No 8): sections 88, 94, and 95
+Financial Services Legislation Amendment Act 2019 (2019 No 8):
+Part 2
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): section 368
 
@@ -44,8 +45,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): section 61
-
-Financial Markets Authority Act 2011 (2011 No 5): section 84(1)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 242
 

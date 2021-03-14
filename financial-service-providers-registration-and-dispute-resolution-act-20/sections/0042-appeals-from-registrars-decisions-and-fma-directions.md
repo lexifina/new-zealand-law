@@ -1,12 +1,14 @@
 # Section 42: Appeals from Registrar’s decisions and FMA directions
 
-- **(1)** A financial service provider who is not satisfied with any of the following decisions of the Registrar may appeal to the High Court:
+- **(1)** A person (**A**) who is not satisfied with any of the following decisions of the Registrar may appeal to the High Court:
 
-  - **(a)** not registering an applicant as a financial service provider under section 16:
+  - **(a)** a decision not to register A as a financial service provider under section 16 or 22C:
 
-  - **(b)** a deregistration under section 18:
+  - **(b)** a decision to deregister A under section 18:
 
-  - **(c)** a decision of the Registrar or a person authorised by the Registrar under section 37.
+  - **(c)** a decision of the Registrar or a person authorised by the Registrar under section 37 to require A to do something.
+
+- **(1AA)** This section does not apply to a decision that may be appealed under subpart 9 of Part 8 of the Financial Markets Conduct Act 2013.
 
 - **(1A)** A financial service provider who is not satisfied with any direction given by the FMA under section 15B or 18B may appeal to the High Court.
 
@@ -23,6 +25,8 @@
 ## History
 
 - Section 42 heading: amended, on 1 July 2014, by section 26(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 42(1): replaced, on 15 March 2021, by section 87 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 42(1AA): inserted, on 15 March 2021, by section 87 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 42(1A): inserted, on 1 July 2014, by section 26(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 42(2): amended, on 1 July 2014, by section 26(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 42(3)﻿(a): amended, on 1 July 2014, by section 26(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

@@ -8,10 +8,6 @@ In this Act, unless the context otherwise requires,—
 
 **approved dispute resolution scheme** has the meaning given by section 50
 
-**broker** has the meaning given by section 77A of the Financial Advisers Act 2008
-
-**broking service** has the meaning given by section 77B of the Financial Advisers Act 2008
-
 **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
 
 **chief executive** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
@@ -44,6 +40,8 @@ In this Act, unless the context otherwise requires,—
 
 **director** has the meaning given by section 6(1) of the Financial Markets Conduct Act 2013
 
+**disciplinary committee** means the disciplinary committee established under Part 5 of Schedule 5 of the Financial Markets Conduct Act 2013
+
 **document** means—
 
 - **(a)** any material, whether or not it is signed or otherwise authenticated, that bears symbols (including words and figures), images, or sounds, or from which symbols, images, or sounds can be derived, and includes—
@@ -58,6 +56,8 @@ In this Act, unless the context otherwise requires,—
 
 **due date**, in relation to an annual confirmation, means the date allocated to a registered financial service provider by the Registrar under section 16(1)﻿(b)
 
+**engaged**, in relation to a person who gives financial advice, has the meaning given by section 431E of the Financial Markets Conduct Act 2013 (but *see* section 44A, which relates to when a person is engaged to give advice through an interposed person)
+
 **family trust** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003
 
 **FATF** means the Financial Action Task Force on Money Laundering established in Paris in 1989
@@ -70,7 +70,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** Special Recommendation IX on Terrorist Financing adopted by FATF at its plenary meeting between 20 and 22 October 2004
 
-**financial adviser service** has the meaning given by section 9 of the Financial Advisers Act 2008
+**financial advice provider** has the meaning given by section 6(1) of the Financial Markets Conduct Act 2013
+
+**financial advice service** has the meaning given by section 6(1) of the Financial Markets Conduct Act 2013
+
+**financial markets legislation** has the meaning given by section 4 of the Financial Markets Authority Act 2011
 
 **financial service** has the meaning given by section 5
 
@@ -102,7 +106,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** hold out that the person provides the service
 
-**licensing authority** means a body, identified in Schedule 2, that licenses, registers, authorises, or otherwise approves a person to be a licensed provider
+**licensing authority** means a body or person, identified in Schedule 2, that licenses, registers, authorises, or otherwise approves a person to be a licensed provider (but *see* section 44B in relation to operators of financial product markets)
 
 **licensing enactment** means an enactment identified in Schedule 2
 
@@ -130,6 +134,10 @@ In this Act, unless the context otherwise requires,—
 
 **Registrar** means the Registrar of Financial Service Providers appointed under section 35
 
+**regulated client money or property service** has the meaning given by section 431W(4) of the Financial Markets Conduct Act 2013
+
+**regulated financial advice** has the meaning given by section 431C(3) of the Financial Markets Conduct Act 2013
+
 **related company** has the meaning given by section 2(3) of the Companies Act 1993
 
 **retail client** has the meaning set out in section 49
@@ -143,8 +151,8 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *affiliated entity*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 4 *broker*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 4 *broking service*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *broker*: repealed, on 15 March 2021, by section 62(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 4 *broking service*: repealed, on 15 March 2021, by section 62(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 *chartered accountant*: repealed, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 4 *contract of insurance*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *conveyancing practitioner*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
@@ -152,7 +160,12 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *credit contract* paragraph (b)﻿(iii): amended, on 1 July 2014, by section 6(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *creditor*: inserted, on 1 July 2014, by section 6(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *director*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 *financial adviser service*: amended, on 1 July 2010, by section 7(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *disciplinary committee*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 4 *engaged*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 4 *financial advice provider*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 4 *financial advice service*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 4 *financial adviser service*: repealed, on 15 March 2021, by section 62(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 4 *financial markets legislation*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 *FMA*: inserted, on 1 July 2014, by section 6(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *incorporated law firm*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *insurance business*: repealed, on 1 July 2010, by section 7(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
@@ -160,9 +173,12 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *levy*: inserted, on 1 July 2014, by section 6(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *licensed*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *licensed service*: replaced, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *licensing authority*: replaced, on 15 March 2021, by section 62(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 *licensing enactment*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *person*: amended, on 1 July 2010, by section 7(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *qualified statutory accountant*: inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 4 *regulated client money or property service*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 4 *regulated financial advice*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 *reserve scheme*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *responsible financial service provider*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *retail client*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

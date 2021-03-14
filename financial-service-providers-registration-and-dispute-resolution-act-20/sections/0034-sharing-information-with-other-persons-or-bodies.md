@@ -12,7 +12,11 @@
 
 - **(4)** The persons or bodies to which this section applies are—
 
-  - **(a)** a licensing authority identified in Schedule 2:
+  - **(a)** the Financial Markets Authority:
+
+  - **(ab)** the Reserve Bank of New Zealand:
+
+  - **(ac)** any other licensing authority identified in Schedule 2:
 
   - **(b)** the New Zealand Police:
 
@@ -20,10 +24,16 @@
 
   - **(d)** the Commerce Commission:
 
+  - **(da)** the disciplinary committee:
+
   - **(e)** a prescribed agency that carries out supervisory or enforcement functions relating to money laundering or terrorist financing:
 
   - **(f)** a prescribed overseas agency that is the equivalent of the Registrar or of a body referred to in paragraphs (a) to (c), but only where there is a written agreement between the overseas agency and the Minister about sharing the information.
 
 ## History
 
+- Section 34(4)﻿(a): replaced, on 15 March 2021, by section 85(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 34(4)﻿(ab): inserted, on 15 March 2021, by section 85(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 34(4)﻿(ac): inserted, on 15 March 2021, by section 85(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 34(4)﻿(d): replaced, on 1 July 2014, by section 24 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 34(4)﻿(da): inserted, on 15 March 2021, by section 85(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

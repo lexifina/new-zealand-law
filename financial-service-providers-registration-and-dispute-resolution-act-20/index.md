@@ -14,27 +14,33 @@
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Meaning of financial service](sections/0005-meaning-of-financial-service.md)
 - [Section 6: Meaning of in the business of providing a financial service](sections/0006-meaning-of-in-the-business-of-providing-a-financial-service.md)
-- [Section 7: Application of Act](sections/0007-application-of-act.md)
+- [Section 7: Persons who are not in business of providing financial service](sections/0007-persons-who-are-not-in-business-of-providing-financial-service.md)
+- [Section 7A: Application of Act](sections/0007a-application-of-act.md)
 - [Section 8: Act binds the Crown](sections/0008-act-binds-the-crown.md)
-- [Section 8A: Territorial scope](sections/0008a-territorial-scope.md)
+- [Section 8A: Transitional, savings, and related provisions](sections/0008a-transitional-savings-and-related-provisions.md)
 
 ### Part 2: Registration
 
 - [Section 9: Purpose of this Part](sections/0009-purpose-of-this-part.md)
 - [Section 10: Registration and deregistration](sections/0010-registration-and-deregistration.md)
 
-#### Subpart 1: No holding out or being in business of providing financial service unless registered and member of approved dispute resolution scheme
+#### Subpart 1: Requirements for registration and being member of approved dispute resolution scheme and prohibition against holding out
 
 > Subpart 1: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by clause 3 of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 
 > Subpart 1: brought into force (in respect of financial adviser services), on 1 April 2011, by clause 4 of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 
-> Subpart 1 heading: amended, on 1 July 2014, by section 9 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+> Subpart 1 heading: replaced, on 15 March 2021, by section 69 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
-- [Section 11: No being in business of providing financial service unless registered and member of approved dispute resolution scheme](sections/0011-no-being-in-business-of-providing-financial-service-unless-registered.md)
+- [Section 11: Person in business of providing financial service must be registered and member of approved dispute resolution scheme](sections/0011-person-in-business-of-providing-financial-service-must-be-registered-a.md)
 - [Section 12: No holding out that in business of providing financial service unless registered and member of approved dispute resolution scheme](sections/0012-no-holding-out-that-in-business-of-providing-financial-service-unless.md)
+- [Section 12A: Registration for certain overlapping services not required](sections/0012a-registration-for-certain-overlapping-services-not-required.md)
 
 #### Subpart 2: Registration of financial service provider
+
+> Heading: inserted, on 15 March 2021, by section 81 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+> Heading: inserted, on 15 March 2021, by section 81 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 > Heading: repealed, on 1 July 2014, by section 20 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
@@ -66,6 +72,16 @@
 *Reregistration of financial service provider*
 
 - [Section 22: Reregistration of financial service provider](sections/0022-reregistration-of-financial-service-provider.md)
+- [Section 22A: Registrar must not reregister financial adviser if direction has been made](sections/0022a-registrar-must-not-reregister-financial-adviser-if-direction-has-been.md)
+
+*Suspension of registration*
+
+- [Section 22B: Suspension of registration](sections/0022b-suspension-of-registration.md)
+
+*Registration of financial advisers*
+
+- [Section 22C: Registration of financial advisers](sections/0022c-registration-of-financial-advisers.md)
+- [Section 22D: Financial adviser may be deregistered if not engaged by provider for extended period](sections/0022d-financial-adviser-may-be-deregistered-if-not-engaged-by-provider-for-e.md)
 
 *Responsible financial service provider*
 
@@ -112,6 +128,8 @@
 - [Section 42: Appeals from Registrar’s decisions and FMA directions](sections/0042-appeals-from-registrars-decisions-and-fma-directions.md)
 - [Section 43: Decisions or directions continue in effect until appeal](sections/0043-decisions-or-directions-continue-in-effect-until-appeal.md)
 - [Section 44: Regulations under Part 1 and this Part](sections/0044-regulations-under-part-1-and-this-part.md)
+- [Section 44A: Who financial adviser is treated as engaged by when engaged indirectly](sections/0044a-who-financial-adviser-is-treated-as-engaged-by-when-engaged-indirectly.md)
+- [Section 44B: FMA acts as licensing authority in relation to operators of financial product markets](sections/0044b-fma-acts-as-licensing-authority-in-relation-to-operators-of-financial.md)
 
 *Review and report on operation of this Part*
 
@@ -125,6 +143,7 @@
 #### Subpart 1: Financial service provider must be member of dispute resolution scheme
 
 - [Section 48: Financial service provider must be member of dispute resolution scheme](sections/0048-financial-service-provider-must-be-member-of-dispute-resolution-scheme.md)
+- [Section 48A: When financial adviser is exempt from being member](sections/0048a-when-financial-adviser-is-exempt-from-being-member.md)
 - [Section 49: Who are retail clients](sections/0049-who-are-retail-clients.md)
 - [Section 49A: Who are eligible investors](sections/0049a-who-are-eligible-investors.md)
 - [Section 49B: Acceptance of certification](sections/0049b-acceptance-of-certification.md)

@@ -18,7 +18,11 @@
 
     - **(ii)** whether any remedial action imposed on that provider by the scheme has not been carried out; and
 
-    - **(iii)** whether there is any unresolved complaint about that provider.
+    - **(iii)** whether there is any unresolved complaint about that provider:
+
+  - **(d)** a financial advice provider, if the provider engages a financial adviser:
+
+  - **(e)** a financial advice provider that is recorded on the register as having engaged a financial adviser, if the financial adviser is no longer engaged by the provider.
 
 - **(1A)** To avoid doubt, the notification obligations in subsection (1)﻿(c) apply in relation to an approved dispute resolution scheme or a reserve scheme that has been discontinued (whether as a result of approval being withdrawn or for any other reason).
 
@@ -26,7 +30,7 @@
 
 - **(3)** A financial service provider who breaches subsection (1)﻿(a) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-- **(4)** A person who breaches subsection (1)﻿(c) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+- **(4)** A person who breaches subsection (1)﻿(c), (d), or (e) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 ## History
 
@@ -34,7 +38,10 @@
 - Section 17(1)﻿(a)﻿(iii): replaced, on 1 July 2014, by section 17(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 17(1)﻿(b): replaced, on 1 July 2010, by section 16 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 17(1)﻿(c): replaced, on 1 July 2014, by section 17(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 17(1)﻿(d): inserted, on 15 March 2021, by section 76(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 17(1)﻿(e): inserted, on 15 March 2021, by section 76(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 17(1A): inserted, on 1 July 2014, by section 17(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 17(2): amended, on 1 July 2014, by section 17(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 17(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 17(4): amended, on 15 March 2021, by section 76(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 17(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

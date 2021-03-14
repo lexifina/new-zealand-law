@@ -8,13 +8,9 @@
 
   - **(b)**
 
-  - **(c)** an entity to which at least 1 of the following applied at the end of each of the last 2 completed accounting periods:
+  - **(c)**
 
-    - **(i)** at the balance date, the net assets of the entity exceeded $1 million:
-
-    - **(ii)** the turnover of the entity for the accounting period exceeded $1 million:
-
-  - **(d)** a related body corporate (within the meaning of section 12(2) of the Financial Markets Conduct Act 2013) of an entity to which paragraph (c) applies:
+  - **(d)**
 
   - **(e)** a person who is a wholesale investor (within the meaning of clause 3(2) of Schedule 1 of the Financial Markets Conduct Act 2013, except that the relevant time for the purpose of applying that schedule under this paragraph must be treated as the time immediately before the service is received by the client):
 
@@ -26,7 +22,7 @@
 
   - **(g)** an eligible investor under section 49A:
 
-  - **(h)** if the financial service is a financial adviser service or a broking service, a person who is a wholesale client in respect of that service under the Financial Advisers Act 2008.
+  - **(h)** if the financial service is a financial advice service or a regulated client money or property service, a person who is a wholesale client in respect of that service under clause 4 of Schedule 5 of the Financial Markets Conduct Act 2013.
 
 - **(3)** If subsection (2) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
 
@@ -42,9 +38,11 @@
 
 - Section 49: replaced, on 1 July 2010, by section 27 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 49(2)﻿(b): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 49(2)﻿(d): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)﻿(c): repealed, on 15 March 2021, by section 92(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 49(2)﻿(d): repealed, on 15 March 2021, by section 92(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 49(2)﻿(e): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 49(2)﻿(f): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 49(2)﻿(fa): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 49(2)﻿(fb): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)﻿(h): replaced, on 15 March 2021, by section 92(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 49(4) *private offer of securities*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
