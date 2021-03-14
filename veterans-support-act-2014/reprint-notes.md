@@ -43,6 +43,8 @@ Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): sect
 Accident Compensation Amendment Act 2019 (2019 No 10):
 Part 2 subpart 2
 
+Financial Services Legislation Amendment Act 2019 (2019 No 8): section 98
+
 Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45):
 Part 2
 

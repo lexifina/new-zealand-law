@@ -12,7 +12,7 @@
 
   - **(b)** if the payment is equal to or greater than the prescribed amount.
 
-- **(2)** VANZ must provide or meet the cost of providing the veteran with financial advice from an authorised financial adviser under the Financial Advisers Act 2008 for the purpose of enabling the veteran to make an informed decision about investing the lump sum.
+- **(2)** VANZ must provide or meet the cost of providing the veteran with financial advice from a financial advice provider under the Financial Markets Conduct Act 2013 for the purpose of enabling the veteran to make an informed decision about investing the lump sum.
 
 - **(3)** Regulations may be made under section 265 that specify—
 
@@ -24,4 +24,9 @@
 
   - **(d)** whether VANZ will arrange for the provision of financial advice in all cases or meet the costs of financial advice in all cases or a combination of both.
 
-- **(4)** To avoid doubt, VANZ is under no liability for advice provided by an authorised financial adviser under this section.
+- **(4)** To avoid doubt, VANZ is under no liability for advice provided by a financial advice provider under this section.
+
+## History
+
+- Section 157(2): amended, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 157(4): amended, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
