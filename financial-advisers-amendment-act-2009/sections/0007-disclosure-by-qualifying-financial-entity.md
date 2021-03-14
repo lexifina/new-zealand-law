@@ -22,6 +22,6 @@ Section 26 is amended by repealing subsection (1) and substituting the following
 
 - **(1A)** In this section, **the financial adviser service** means a financial adviser service referred to in—
 
-  - **(a)** subsection (1)(a)(iii); or
+  - **(a)** subsection (1)﻿(a)﻿(iii); or
 
-  - **(b)** subsection (1)(b)(iii).
+  - **(b)** subsection (1)﻿(b)﻿(iii).
