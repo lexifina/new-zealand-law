@@ -124,8 +124,6 @@
 
   **wholesale client** has the meaning set out in section 5C
 
-  .
-
 - **(2)** Section 5 is amended by repealing the definitions of **advertisement**, **approved dispute resolution scheme**, **call debt security**, **category 1 product**, **category 2 product**, **client**, **conduct obligation**, **disclosure obligation**, **entity**, **financial adviser service**, **qualifying financial entity**, **registered**, and **security** and inserting the following definitions in their appropriate alphabetical order:
 
   **advertisement** means a form of communication that is to be, or has been, distributed to a person and—
@@ -216,7 +214,7 @@
 
   **financial adviser service** has the meaning set out in section 9
 
-  **QFE** or **qualifying financial entity** means an entity described in section 63(1)(a) or a number of partner entities described in section 63(1)(b)
+  **QFE** or **qualifying financial entity** means an entity described in section 63(1)﻿(a) or a number of partner entities described in section 63(1)﻿(b)
 
   **registered** means registered under the FSP Act in respect of a financial adviser service, and **registration** has a corresponding meaning
 
@@ -235,7 +233,5 @@
     - **(ii)** an investment-linked contract of insurance; or
 
     - **(iii)** a life insurance policy (within the meaning of section 2(1) of the Securities Act 1978) issued before 1 January 2009
-
-  .
 
 - **(3)** Section 5 is amended by repealing the definitions of **authorised advertisement**, **financial planning service**, **investment transaction**, **life insurance policy**, **related company**, and **trust account**.

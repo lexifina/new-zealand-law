@@ -10,4 +10,4 @@ The following section is added:
 
 - **(3)** An authorisation granted in reliance on subsection (2) is subject to the condition that it ceases to have effect if, before the expiry of the transitional period, the Commission notifies the applicant for authorisation that he or she is, given section 54(b), ineligible to be authorised.
 
-- **(4)** If, at any time after the expiry of the transitional period, the Commission is satisfied that an authorised financial adviser is, given section 54(b), ineligible to be authorised, but that the adviser has been granted authorisation in reliance on subsection (2), section 59(1)(a) applies to that adviser as if he or she had ceased to be eligible for authorisation.
+- **(4)** If, at any time after the expiry of the transitional period, the Commission is satisfied that an authorised financial adviser is, given section 54(b), ineligible to be authorised, but that the adviser has been granted authorisation in reliance on subsection (2), section 59(1)﻿(a) applies to that adviser as if he or she had ceased to be eligible for authorisation.

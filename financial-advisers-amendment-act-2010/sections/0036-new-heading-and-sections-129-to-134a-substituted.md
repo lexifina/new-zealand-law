@@ -56,7 +56,7 @@ If a QFE fails to comply with a direction of the Commission given under section 
 
 ## 133: Offence of failing to comply with obligations in relation to authorised financial advisers
 
-If a QFE or a partner entity contravenes section 76(1)(e), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $50,000:
+If a QFE or a partner entity contravenes section 76(1)﻿(e), each of the following persons commits an offence and is liable on summary conviction to a fine not exceeding $50,000:
 
 - **(a)** the QFE:
 

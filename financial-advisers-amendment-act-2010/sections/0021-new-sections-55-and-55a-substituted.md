@@ -36,7 +36,7 @@ Section 55 is repealed and the following sections are substituted:
 
     - **(ii)** the applicant’s right of appeal against the decision.
 
-- **(6)** Subsection (1)(d) does not limit or affect anything in section 18.
+- **(6)** Subsection (1)﻿(d) does not limit or affect anything in section 18.
 
 ## 55A: Variation of terms and conditions and period of authorisation
 
@@ -64,4 +64,4 @@ Section 55 is repealed and the following sections are substituted:
 
   - **(c)** propose further terms and conditions by giving the authorised financial adviser a notice under subsection (3).
 
-- **(8)** The Commission must give the authorised financial adviser notice of any decision taken under subsection (7)(a) or (b).
+- **(8)** The Commission must give the authorised financial adviser notice of any decision taken under subsection (7)﻿(a) or (b).

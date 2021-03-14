@@ -28,7 +28,7 @@ The heading before section 21 and sections 21 to 25 are repealed and the followi
 
   - **(a)** for authorised financial advisers, in relation to any or all of the matters referred to in subsection (2).
 
-  - **(b)** for other financial advisers, in relation to any or all of the matters referred to in subsection (2)(a) to (g).
+  - **(b)** for other financial advisers, in relation to any or all of the matters referred to in subsection (2)﻿(a) to (g).
 
 - **(2)** The matters are—
 

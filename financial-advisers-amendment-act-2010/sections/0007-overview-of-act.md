@@ -5,5 +5,3 @@
 - **(2)** Section 4 is amended by inserting the following paragraph after paragraph (c):
 
   - **(ca)** Part 3A (Brokers' disclosure and conduct obligations):
-
-  .

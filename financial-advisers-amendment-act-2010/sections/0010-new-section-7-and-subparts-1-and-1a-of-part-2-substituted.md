@@ -140,7 +140,7 @@ Section 7 and subpart 1 of Part 2 are repealed and the following section and sub
 
     - **(ii)** is exempt from Part 2 (other than sections 38B and 58) of that Act under section 5(2CB) or 5(2CBA) of that Act:
 
-  - **(n)** a person providing a relevant service in the course of carrying on a business of dealing in futures contracts within the scope of an authorisation under section 38(1)(a) of the Securities Markets Act 1988 or an approval under section 38(1)(b) of that Act:
+  - **(n)** a person providing a relevant service in the course of carrying on a business of dealing in futures contracts within the scope of an authorisation under section 38(1)﻿(a) of the Securities Markets Act 1988 or an approval under section 38(1)﻿(b) of that Act:
 
 ### Documents required by law
 
@@ -236,7 +236,7 @@ Under this Act, there are the following types of financial adviser:
 
     - **(iii)** a QFE adviser.
 
-- **(2)** Subsection (1)(a)(ii) is subject to any limitation on the scope of services that may be provided by the QFE adviser under the terms and conditions for the QFE under section 67A or a determination under section 75B(4).
+- **(2)** Subsection (1)﻿(a)﻿(ii) is subject to any limitation on the scope of services that may be provided by the QFE adviser under the terms and conditions for the QFE under section 67A or a determination under section 75B(4).
 
 ## 19: Who is permitted to provide class service to retail clients
 

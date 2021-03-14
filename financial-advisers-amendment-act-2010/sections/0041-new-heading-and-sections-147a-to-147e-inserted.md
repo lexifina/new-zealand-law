@@ -48,9 +48,9 @@ The following heading and sections are inserted after section 147:
 
     - **(ii)** specifying a period within which any person may make a written submission to the Commission on the proposed standard conditions and, if applicable, on the date on which the standard condition is to be incorporated.
 
-- **(2)** If the Commission proposes that any standard condition should be incorporated on a specified date, the notice given under subsection (1)(d) must also state why the Commission considers that the standard condition should apply to current authorisations of financial advisers or to current grants of QFE status ahead of the renewal of those authorisations or grants.
+- **(2)** If the Commission proposes that any standard condition should be incorporated on a specified date, the notice given under subsection (1)﻿(d) must also state why the Commission considers that the standard condition should apply to current authorisations of financial advisers or to current grants of QFE status ahead of the renewal of those authorisations or grants.
 
-- **(3)** The Commission must consider any submissions received within the period specified under subsection (1)(d)(ii).
+- **(3)** The Commission must consider any submissions received within the period specified under subsection (1)﻿(d)﻿(ii).
 
 ## 147C: Variation or revocation of standard conditions
 

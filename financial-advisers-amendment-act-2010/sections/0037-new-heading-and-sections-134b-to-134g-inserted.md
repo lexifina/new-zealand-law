@@ -1,6 +1,6 @@
 # Section 37: New heading and sections 134B to 134G inserted
 
-The following heading and sections are inserted after section 134:
+The following heading and sections are inserted after section 134:
 
 ### Offences: broking services only
 

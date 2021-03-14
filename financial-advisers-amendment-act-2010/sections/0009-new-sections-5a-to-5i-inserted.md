@@ -46,7 +46,7 @@ A **retail client** is a client of a financial adviser or broker who is not a wh
 
   - **(e)** a related body corporate of an entity to which paragraph (d) applies:
 
-  - **(f)** a local authority, a Crown entity, a State enterprise, the Reserve Bank of New Zealand, and the National Provident Fund (and a company appointed under clause 3(1)(b) of Schedule 4 of the National Provident Fund Restructuring Act 1990):
+  - **(f)** a local authority, a Crown entity, a State enterprise, the Reserve Bank of New Zealand, and the National Provident Fund (and a company appointed under clause 3(1)﻿(b) of Schedule 4 of the National Provident Fund Restructuring Act 1990):
 
   - **(g)** a person who falls within 1 or more of the categories listed in section 3(2), 5(2CB), or 5(2CBA) of the Securities Act 1978 if the service relates to securities that may be offered to that person, or that have been subscribed for by that person, in a private offer of securities:
 
@@ -74,9 +74,9 @@ A **retail client** is a client of a financial adviser or broker who is not a wh
 
   - **(c)** a financial adviser, a QFE, or a broker signs a written acceptance of the certification in accordance with section 5E.
 
-- **(2)** A certification may be specific to a particular service or class of services or may be general (but is effective only in relation to services provided after all of the requirements of subsection (1)(a) to (c) are met).
+- **(2)** A certification may be specific to a particular service or class of services or may be general (but is effective only in relation to services provided after all of the requirements of subsection (1)﻿(a) to (c) are met).
 
-- **(3)** A certification relating only to a discretionary investment management service or a broking service (or both) does not need to certify as to the matters referred to in subsection (1)(a)(i).
+- **(3)** A certification relating only to a discretionary investment management service or a broking service (or both) does not need to certify as to the matters referred to in subsection (1)﻿(a)﻿(i).
 
 ## 5E: Acceptance of certification
 

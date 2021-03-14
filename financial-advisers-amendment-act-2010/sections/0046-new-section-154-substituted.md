@@ -20,7 +20,7 @@ Section 154 is repealed and the following section substituted:
 
   - **(g)** prescribing the form of disclosure that (in addition to the matters set out in subsection (2)) may include a maximum length of a form and that some or all of the information that must be disclosed must be included in 1 disclosure statement:
 
-  - **(h)** specifying, for the purposes of section 55(1)(d), cases in which an authorisation under that paragraph may be granted:
+  - **(h)** specifying, for the purposes of section 55(1)﻿(d), cases in which an authorisation under that paragraph may be granted:
 
   - **(i)** providing for disclosure by brokers under sections 77E and 77F:
 
@@ -58,7 +58,7 @@ Section 154 is repealed and the following section substituted:
 
 - **(4)** The Minister must consult with the Commission before making a recommendation under subsection (1).
 
-- **(5)** The Minister must not recommend the making of regulations under subsection (1)(a) unless the Minister is satisfied that—
+- **(5)** The Minister must not recommend the making of regulations under subsection (1)﻿(a) unless the Minister is satisfied that—
 
   - **(a)** the exemption is consistent with the purposes of the Act; and
 

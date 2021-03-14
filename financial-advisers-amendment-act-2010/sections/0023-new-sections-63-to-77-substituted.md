@@ -10,7 +10,7 @@ Sections 63 to 77 are repealed and the following sections substituted:
 
   - **(b)** a number of partner entities that are each registered and jointly have QFE status.
 
-- **(2)** For the purposes of any powers or rights conferred, or obligations or liabilities imposed, on QFEs by this Act, a QFE described in subsection (1)(b) is taken to be a separate entity and a person.
+- **(2)** For the purposes of any powers or rights conferred, or obligations or liabilities imposed, on QFEs by this Act, a QFE described in subsection (1)﻿(b) is taken to be a separate entity and a person.
 
 - **(3)** Subsection (2) does not limit any obligation or liability imposed on a partner entity.
 
@@ -56,7 +56,7 @@ An application may be made to the Commission by—
 
     - **(iii)** maintain procedures to ensure that retail clients of the QFE receive adequate consumer protection.
 
-- **(2)** In determining under subsection (1)(c) whether clients receive adequate consumer protection, the Commission must, in relation to QFE advisers who provide personalised services that relate to category 1 products,—
+- **(2)** In determining under subsection (1)﻿(c) whether clients receive adequate consumer protection, the Commission must, in relation to QFE advisers who provide personalised services that relate to category 1 products,—
 
   - **(a)** consider whether the clients will receive protection of a similar standard to that provided by advisers who are subject to the code; and
 
@@ -248,7 +248,7 @@ The status of an associated entity terminates when—
 
   - **(d)** the Commission cancels its QFE status under section 75D(2).
 
-- **(2)** The Commission must notify the Registrar in writing of the termination of QFE status under subsection (1)(a), (b), or (d).
+- **(2)** The Commission must notify the Registrar in writing of the termination of QFE status under subsection (1)﻿(a), (b), or (d).
 
 ## 75B: Commission may designate certain QFE products as beyond scope of QFE advisers
 
@@ -312,9 +312,9 @@ The status of an associated entity terminates when—
 
   - **(g)** take no further action.
 
-- **(3)** The Commission may take only 1 of the actions specified in subsection (2), except that it may order the QFE to pay a fine not exceeding $50,000 in addition to taking an action under subsection (2)(d) or (f).
+- **(3)** The Commission may take only 1 of the actions specified in subsection (2), except that it may order the QFE to pay a fine not exceeding $50,000 in addition to taking an action under subsection (2)﻿(d) or (f).
 
-- **(4)** All partner entities of a QFE are jointly and severally liable for the payment of a fine that the QFE is ordered to pay under subsection (2)(e).
+- **(4)** All partner entities of a QFE are jointly and severally liable for the payment of a fine that the QFE is ordered to pay under subsection (2)﻿(e).
 
 - **(5)** The Commission must not order the QFE to pay a fine in relation to an act or omission that constitutes an offence for which the QFE or any partner entity of the QFE has been convicted by a court.
 
@@ -352,7 +352,7 @@ The Commission must not take any of the actions specified in section 75D(2) unle
 
 ## 75G: Other provisions concerning Commission's powers in relation to QFE default
 
-- **(1)** A fine imposed by the Commission under section 75D(2)(e) is recoverable in any court as a debt due to the Commission.
+- **(1)** A fine imposed by the Commission under section 75D(2)﻿(e) is recoverable in any court as a debt due to the Commission.
 
 - **(2)** At the end of a period of suspension of QFE status, a QFE's status is immediately revived, unless its QFE status has been further suspended or has been cancelled.
 
@@ -386,7 +386,7 @@ The Commission must not take any of the actions specified in section 75D(2) unle
 
   - **(i)** comply with its other obligations under this Act and the regulations.
 
-- **(2)** A contravention of subsection (1)(e) gives rise to the offences described in section 133.
+- **(2)** A contravention of subsection (1)﻿(e) gives rise to the offences described in section 133.
 
 ## 77: QFE must provide annual report to Commission
 

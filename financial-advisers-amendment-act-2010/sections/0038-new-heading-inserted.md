@@ -4,6 +4,4 @@
 
 ### Miscellaneous offences
 
-  .
-
 - **(2)** The heading above section 136 is repealed.

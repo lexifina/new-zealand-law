@@ -1,6 +1,6 @@
 # Section 12: Disclosure by 2 or more financial advisers in joint disclosure statement
 
-Section 31(2)(c) is repealed and the following paragraph substituted:
+Section 31(2)﻿(c) is repealed and the following paragraph substituted:
 
 - **(c)** be—
 

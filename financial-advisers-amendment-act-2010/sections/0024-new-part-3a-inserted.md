@@ -34,7 +34,7 @@ The following Part is inserted after Part 3:
 
   - **(c)** an operator of a designated settlement system under section 156N of the Reserve Bank of New Zealand Act 1989 providing a relevant service by the receipt, holding, payment, or transfer of money or property in accordance with the rules of that settlement system:
 
-  - **(d)** a person providing a relevant service in the course of carrying on the business of dealing in futures contracts within the scope of an authorisation under section 38(1)(a) of the Securities Markets Act 1988 or an approval under section 38(1)(b) of that Act:
+  - **(d)** a person providing a relevant service in the course of carrying on the business of dealing in futures contracts within the scope of an authorisation under section 38(1)﻿(a) of the Securities Markets Act 1988 or an approval under section 38(1)﻿(b) of that Act:
 
   - **(e)** an employer providing a relevant service to an employee in connection with a financial product made available through the person's workplace:
 
