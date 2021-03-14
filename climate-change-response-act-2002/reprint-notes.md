@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4):
+Part 1
+
 Climate Change (Kyoto Protocol) Order 2020
 
 Public Service Act 2020 (2020 No 40): section 135

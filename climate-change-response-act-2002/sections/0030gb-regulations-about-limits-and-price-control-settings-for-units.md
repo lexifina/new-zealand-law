@@ -38,7 +38,7 @@
 
     - **(ii)** the 1 or more trigger prices, unless the reserve amount is zero:
 
-    - **(iii)** the minimum price at which units may be sold by auction, which may be zero.
+    - **(iii)** the minimum price below which units must not be sold by auction, which may be zero.
 
 - **(3)** The Minister must recommend the making of regulations under this section so that,—
 
@@ -95,3 +95,4 @@
 ## History
 
 - Section 30GB: replaced, on 23 June 2020, by section 50 of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30GB(2)﻿(e)﻿(iii): replaced, on 15 March 2021, by section 5 of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
