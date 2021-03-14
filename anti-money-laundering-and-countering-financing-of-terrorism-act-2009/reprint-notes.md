@@ -32,6 +32,8 @@ Part 1
 
 Trusts Act 2019 (2019 No 38): section 161
 
+Financial Services Legislation Amendment Act 2019 (2019 No 8): section 98
+
 Statutes Amendment Act 2018 (2018 No 27):
 Part 2
 

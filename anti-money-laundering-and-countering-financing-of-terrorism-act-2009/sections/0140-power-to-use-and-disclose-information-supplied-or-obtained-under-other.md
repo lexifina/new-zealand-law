@@ -12,7 +12,7 @@
 
   - **(d)** the Customs and Excise Act 1996:
 
-  - **(e)** the Financial Advisers Act 2008:
+  - **(e)**
 
   - **(f)** the Financial Markets Authority Act 2011:
 
@@ -61,6 +61,7 @@
 - Section 140(1): amended, on 11 August 2017, by section 52(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2): replaced, on 11 August 2017, by section 52(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2)﻿(c): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 140(2)﻿(e): repealed, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 140(2)﻿(h): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 140(2)﻿(ha): inserted, on 24 October 2019, by section 5 of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 140(2)﻿(pa): inserted, on 16 June 2020, by section 58 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

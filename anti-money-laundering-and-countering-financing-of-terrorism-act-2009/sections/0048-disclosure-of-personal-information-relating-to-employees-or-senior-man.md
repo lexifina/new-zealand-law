@@ -8,7 +8,7 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 
   - **(i)** the Companies Act 1993:
 
-  - **(ii)** the Financial Advisers Act 2008:
+  - **(ii)**
 
   - **(iii)** the Financial Service Providers (Registration and Dispute Resolution) Act 2008:
 
@@ -21,3 +21,4 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 ## History
 
 - Section 48: replaced, on 11 August 2017, by section 25 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 48(b)﻿(ii): repealed, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).

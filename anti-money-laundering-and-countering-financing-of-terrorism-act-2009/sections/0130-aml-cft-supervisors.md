@@ -14,7 +14,7 @@
 
   - **(a)** persons registered, or required to be registered, under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 by virtue of providing any of the services referred to in—
 
-    - **(i)** section 5(1)﻿(a), (ab), (d), or (i) to (id) of that Act; or
+    - **(i)** section 5(1)﻿(a), (ab), (d), (i) to (id), and (ma) of that Act; or
 
     - **(ii)** section 5(1)﻿(k) of that Act (but only to the extent that it relates to the service of trading in financial products on behalf of other persons):
 
@@ -44,3 +44,4 @@
 - Section 130(1)﻿(d): inserted, on 11 August 2017, by section 46 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 130(1)﻿(d): amended, on 1 August 2020, by section 129 of the Racing Industry Act 2020 (2020 No 28).
 - Section 130(1A): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 130(1A)﻿(a)﻿(i): replaced, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
