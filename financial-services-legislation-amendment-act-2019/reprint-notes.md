@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Services Legislation Amendment Act Commencement Order 2020
+
 Financial Services Legislation Amendment Act Commencement Order (No 2) 2019
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): section 52
