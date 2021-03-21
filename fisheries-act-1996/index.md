@@ -158,7 +158,7 @@
 - [Section 57F: Who are relevant overseas persons, and individuals with control, for overseas investments](sections/0057f-who-are-relevant-overseas-persons-and-individuals-with-control-for-ove.md)
 - [Section 57G: Criteria for overseas investments in fishing quota](sections/0057g-criteria-for-overseas-investments-in-fishing-quota.md)
 - [Section 57H: Factors for determining whether or not overseas investment in fishing quota is in national interest](sections/0057h-factors-for-determining-whether-or-not-overseas-investment-in-fishing.md)
-- [Section 57I: Applying good character and Immigration Act 2009 criteria](sections/0057i-applying-good-character-and-immigration-act-2009-criteria.md)
+- [Section 57I: Applying good character and Immigration Act 2009 criteria](sections/0057i-applying-good-character-and-immigration-act-2009-criteria.md) *(repealed)*
 - [Section 57J: Who administers overseas investment fishing provisions](sections/0057j-who-administers-overseas-investment-fishing-provisions.md)
 - [Section 57K: No person in breach becomes entitled to provisional catch history](sections/0057k-no-person-in-breach-becomes-entitled-to-provisional-catch-history.md)
 - [Section 58: Interest in fishing quota that is overseas investment in fishing quota to be forfeit](sections/0058-interest-in-fishing-quota-that-is-overseas-investment-in-fishing-quota.md)

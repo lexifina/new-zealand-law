@@ -91,8 +91,6 @@ Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 N
 
 Fisheries Amendment Act 2010
 
-Immigration Act 2009 (2009 No 51): section 406(1)
-
 Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325): clause 8
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): section 861
