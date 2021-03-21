@@ -40,8 +40,6 @@ Search and Surveillance Act 2012 (2012 No 24): section 286
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Immigration Act 2009 (2009 No 51): section 406(1)
-
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Overseas Investment Act Commencement Order 2005

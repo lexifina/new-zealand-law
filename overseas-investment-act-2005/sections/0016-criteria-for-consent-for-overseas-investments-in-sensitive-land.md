@@ -48,17 +48,9 @@
 
   - **(g)** if the overseas investment in sensitive land is a transaction of national interest, the Minister has not declined consent to the transaction (*see* section 20C).
 
-- **(2)** For the purposes of this section, the investor test is met if the relevant Ministers are satisfied that—
+- **(2)**
 
-  - **(a)** the relevant overseas person has, or (if that person is not an individual) the individuals with control of the relevant overseas person collectively have, business experience and acumen relevant to that overseas investment; and
-
-  - **(b)** the relevant overseas person has demonstrated financial commitment to the overseas investment; and
-
-  - **(c)** the relevant overseas person is, or (if that person is not an individual) all the individuals with control of the relevant overseas person are, of good character; and
-
-  - **(d)** the relevant overseas person is not, or (if that person is not an individual) each individual with control of the relevant overseas person is not, an individual of a kind referred to in section 15 or 16 of the Immigration Act 2009 (which sections list certain persons not eligible for visas or entry permission under that Act).
-
-- **(3)** Subsection (1)﻿(a) (the investor test) does not apply to an overseas investment in sensitive land if either of the following circumstances applies:
+- **(3)** The investor test does not apply to an overseas investment in sensitive land if either of the following circumstances applies:
 
   - **(a)** *Circumstance 1*:
 
@@ -78,7 +70,7 @@
 
 - **(4)** *See also* clause 4(5) of Schedule 2 (which relates to the commitment to reside in New Zealand test and relationship property) for a circumstance in which an individual with control of the relevant overseas person can be disregarded in determining whether the investor test is met.
 
-- **(5)** *See* section 19 in relation to subsection (2)﻿(c) and (d).
+- **(5)**
 
 ## History
 
@@ -94,8 +86,9 @@
 - Section 16(1)﻿(e): replaced, on 22 October 2018, by section 12(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16(1)﻿(g) heading: inserted, on 16 June 2020, by section 12(6) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)﻿(g): inserted, on 16 June 2020, by section 12(6) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 16(2): replaced, on 22 October 2018, by section 12(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(2): repealed, on 22 March 2021, by section 12(7) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(3): inserted, on 22 October 2018, by section 12(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(3): amended, on 22 March 2021, by section 12(8) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(3)﻿(b)﻿(iii): amended, on 16 June 2020, by section 12(9) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(4): inserted, on 22 October 2018, by section 12(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 16(5): inserted, on 22 October 2018, by section 12(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(5): repealed, on 22 March 2021, by section 12(7) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

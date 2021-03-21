@@ -55,8 +55,9 @@
 - [Section 16B: Conditions for consents relating to sensitive land that is residential land: benefit to New Zealand test](sections/0016b-conditions-for-consents-relating-to-sensitive-land-that-is-residential.md)
 - [Section 16C: Conditions for consents relating to sensitive land that will be used for forestry activities](sections/0016c-conditions-for-consents-relating-to-sensitive-land-that-will-be-used-f.md)
 - [Section 17: Factors for assessing benefit of overseas investments in sensitive land](sections/0017-factors-for-assessing-benefit-of-overseas-investments-in-sensitive-lan.md)
-- [Section 18: Criteria for overseas investments in significant business assets](sections/0018-criteria-for-overseas-investments-in-significant-business-assets.md)
-- [Section 19: Applying good character and Immigration Act 2009 criteria](sections/0019-applying-good-character-and-immigration-act-2009-criteria.md)
+- [Section 18: Criteria for consent for overseas investments in significant business assets](sections/0018-criteria-for-consent-for-overseas-investments-in-significant-business.md)
+- [Section 18A: Investor test](sections/0018a-investor-test.md)
+- [Section 19: Applying good character and Immigration Act 2009 criteria](sections/0019-applying-good-character-and-immigration-act-2009-criteria.md) *(repealed)*
 - [Section 20: Exemptions from farm land offer criterion](sections/0020-exemptions-from-farm-land-offer-criterion.md)
 
 *Transactions of national interest*

@@ -174,7 +174,7 @@
 
   **interest** includes a legal or equitable interest
 
-  **investor test**, in relation to an overseas investment in sensitive land, means the test set out in section 16(2)
+  **investor test** means the test set out in section 18A
 
   **investor test factors** means the factors set out in section 18A(4)
 
@@ -575,7 +575,7 @@
 - Section 6(1) *increased housing test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *intelligence or security agency*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *interim direction order*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 6(1) *investor test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) *investor test*: replaced, on 22 March 2021, by section 6(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *investor test factors*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *involved*: replaced, on 16 June 2020, by section 6(5) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *listed issuer*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
