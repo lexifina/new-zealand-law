@@ -11,3 +11,7 @@
 - **(3)** In subsection (2), 1 or more orders may be made appointing different dates for different provisions and for different purposes.
 
 - **(4)** In this section, **provision** includes any item, or any part of an item, in any of the schedules.
+
+## History
+
+- Section 2(2)﻿(a): sections 6(4), 12(7) and (8), 14(2), 15, 16, and 63(2) to (4) brought into force, on 22 March 2021, by clause 2 of the Overseas Investment (Urgent Measures) Amendment Act Commencement Order 2021 (LI 2021/8).
