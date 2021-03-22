@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021
+
 Privacy Act 2020 (2020 No 31): section 217
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33

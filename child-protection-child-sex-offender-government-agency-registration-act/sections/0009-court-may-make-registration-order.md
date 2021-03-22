@@ -2,7 +2,7 @@
 
 - **(1)** If a court imposes on a person a non-custodial sentence in respect of a conviction for a qualifying offence, the court may order that the person must be placed on the register and must comply with the reporting obligations of this Act.
 
-- **(1A)** For the purposes of subsection (1), the date on which the person was charged with the offence is irrelevant.
+- **(1A)**
 
 - **(2)** A court may make an order under this section (a **registration order**) only if the court is satisfied that the person poses a risk to the lives or sexual safety of 1 or more children, or of children generally.
 
@@ -37,4 +37,4 @@
 ## History
 
 - Section 9(1): amended (with effect on 14 October 2016), on 8 March 2017, by section 6(1) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
-- Section 9(1A): inserted (with effect on 14 October 2016), on 8 March 2017, by section 6(2) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Section 9(1A): repealed, on 23 March 2021, by section 4 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
