@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Child Support Amendment Act 2021 (2021 No 6): section 4(2)
+
 Education and Training Act 2020 (2020 No 38): section 668
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): sections 25–29

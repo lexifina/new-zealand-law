@@ -158,6 +158,8 @@
 
   - **(b)** a person who is entitled to receive child support under section 58(1) or 68(1)
 
+  **social security beneficiary** means a person who is in receipt of a social security benefit
+
   **social security benefit** means—
 
   - **(a)** sole parent support under section 29 of the Social Security Act 2018:
@@ -276,6 +278,7 @@
 - Section 2(1) *receiving carer*: replaced, on 25 February 2016, by section 4(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *relevant average weekly earnings amount*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *shared custody child*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *social security beneficiary*: inserted (with effect on 26 November 2018), on 24 March 2021, by section 4(2) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) *social security benefit*: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) *social security benefit* paragraph (e): inserted (with effect on 20 April 2020), on 30 April 2020, by section 25(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(1) *social security benefit* paragraph (f): inserted (with effect on 20 April 2020), on 30 April 2020, by section 25(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
