@@ -183,7 +183,7 @@
 | After section 225B(1) |  | Insert:2An order under subsection (1)—ais [*standard text*]; andbmust be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019). |  | LI/SL |
 | Section 225BA |  | Repeal |  | N |
 | Section 225C |  | Insert:2An order under this section is [*standard text*]. |  | LI/SL |
-| After section 225D(3) |  | Insert:4Regulations under this section—aare [*standard text*]: butbcommence in accordance with subsection (3), even if they are not yet published. |  | LI/SL |
+| After section 225D(3) |  | Insert:4Regulations under this section—aare [*standard text*]; butbcommence in accordance with subsection (3), even if they are not yet published. |  | LI/SL |
 | After section 226(2) |  | Insert:3An order under this section is [*standard text*]. |  | LI/SL |
 | After section 226C(4) |  | Insert:5An order under subsection (4) is [*standard text*]. |  | LI/SL |
 | Section 226D(4) |  | Repeal |  | LI/SL |

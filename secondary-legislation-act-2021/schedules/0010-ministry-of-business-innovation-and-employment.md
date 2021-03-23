@@ -955,7 +955,7 @@
 | After section 9(3) |  | Insert:4An order under this section is [*standard text*]. |  | LI/SL |
 | Section 10(1) |  | Delete public |  | –/SL |
 | Section 10(2) |  | Delete public |  | –/SL |
-| After section 10(4) |  | Replace with:4A notice under this section is [*standard text*]. |  | –/SL |
+| Section 10(4) |  | Replace with:4A notice under this section is [*standard text*]. |  | –/SL |
 | Section 10(5) |  | Replace In this section **public notice** means a notice published— with The Minister may also publish a summary of the matters contained in the notice— |  | –/SL |
 | Section 10(5)﻿(a) |  | Repeal |  | –/SL |
 | Section 12 |  | Replace or in accordance with the Legislation Act 2012 of any petroleum demand restraint regulations, or of any Order in Council, with of anyAfter or other act of authority, insert other than the making of any secondary legislation |  | –/SL |

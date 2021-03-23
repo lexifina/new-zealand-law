@@ -239,7 +239,7 @@
 | After section 360(4) |  | Insert:5The following are [*standard text*]:aregulations under subsection (1):ba notice under subsection (2):can amendment under subsection (2C). |  | LI/SL–/SL |
 | After section 360A(3) |  | Insert:4An order under this section is [*standard text*]. |  | LI/SL |
 | After section 360F(3) |  | Insert:4Regulations under this section are [*standard text*]. |  | LI/SL |
-| Schedule 1, after clause 78(6) |  | Insert:7A direction under this section is [*standard text*]. |  | XD/SL |
+| Schedule 1, after clause 78(6) |  | Insert:7A direction under this clause is [*standard text*]. |  | XD/SL |
 | Schedule 1, clause 79 |  | Repeal |  | XD/SL |
 | Schedule 1AA, clause 2(2) |  | Delete in the *Gazette* |  | –/SL |
 | Schedule 1AA, after clause 2(3) |  | Insert:4A notice under this clause is [*standard text*]. |  | –/SL |

@@ -75,7 +75,7 @@
 | After section 91T(3) |  | Insert:4The following are [*standard text*]:aan order under subsection (1):bregulations under subsection (3). |  | LI/SL |
 | After section 96(6) |  | Insert:7Regulations under subsection (3) are [*standard text*]. |  | LI/SL |
 | Section 96A(2) |  | Delete in the *Gazette* |  | –/SL |
-| After section 96A(6) |  | 7A notice under subsection (2) is [*standard text*]. |  | –/SL |
+| After section 96A(6) |  | Insert:7A notice under subsection (2) is [*standard text*]. |  | –/SL |
 | Section 99A |  | Insert:2Regulations under this section are [*standard text*]. |  | LI/SL |
 | After section 100(5) |  | Insert:6Regulations under this section are [*standard text*]. |  | LI/SL |
 | Section 107(3) |  | Replace with:3An order under this section is [*standard text*]. |  | LI/SL |

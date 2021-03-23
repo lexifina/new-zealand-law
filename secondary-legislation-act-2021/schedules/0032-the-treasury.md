@@ -169,7 +169,7 @@
 | After section 37A(3) |  | Insert:4The list is [*standard text*]. |  | –/SL |
 | After section 37B(3) |  | Insert:4Regulations under this section are [*standard text*]. |  | LI/SL |
 | Section 51B(2) and (3) |  | Replace with:2The notice is [*standard text*]. |  | XD/SL |
-| After section 61(2) |  | Insert:3Regulations under this section are [*standard text*]. |  | LI/SL |
+| After section 61(4) |  | Insert:5Regulations under this section are [*standard text*]. |  | LI/SL |
 | After section 61A(5) |  | Insert:6Regulations under this section are [*standard text*]. |  | LI/SL |
 | After section 61C(2) |  | Insert:3Regulations under this section are [*standard text*]. |  | LI/SL |
 | After section 86(2) |  | Insert:3Regulations under this section are [*standard text*]. |  | LI/SL |
@@ -177,7 +177,7 @@
 | After section 95(4) |  | Insert:5An order under this section is [*standard text*]. |  | LI/SL |
 | After section 101(4) |  | Insert:5An order under this section is [*standard text*]. |  | LI/SL |
 | After section 106(3) |  | Insert:4An order under this section is [*standard text*]. |  | LI/SL |
-| After section 126(8) |  | Insert:9Regulations under this section are [*standard text*]. |  | LI/SL |
+| After section 126(9) |  | Insert:10Regulations under this section are [*standard text*]. |  | LI/SL |
 | After section 127(4) |  | Insert:5Regulations under this section are [*standard text*]. |  | LI/SL |
 | Schedule 1AA, after clause 26(2) |  | Insert:2ARegulations under this clause are [*standard text*]. |  | LI/SL |
 

@@ -252,7 +252,7 @@
 | *Location* |  | *Amendment* |  | *Code* |
 | --- | --- | --- | --- | --- |
 | After section 34(4) |  | Insert:5The following are [*standard text*]:aan instrument under subsection (4) that prescribes fees:bregulations under subsection (4). |  | LI/SL |
-| Section 53(3) |  | Replace with:3The regulations must be submitted to the Governor-Governor in Council for approval. |  | –/SL |
+| Section 53(3) |  | Replace with:3The regulations must be submitted to the Governor-General in Council for approval. |  | –/SL |
 | After section 53(5) |  | Insert:6Regulations approved under subsection (3) are [*standard text*]. |  | –/SL |
 
 ### Department of Justice (Restructuring) Act 1995 (1995 No 39)

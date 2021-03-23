@@ -62,7 +62,7 @@ After subsection (4), insert:
 
 - **(6)** If this subsection applies,—
 
-  - **(a)** the instrument by which the person approves or prescribes the form is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+  - **(a)** the instrument by which the person approves or prescribes the form is secondary legislation (*see* Part 3 of this Act for publication requirements); and
 
   - **(b)** the secondary legislation referred to in subsection (5)﻿(b) must contain a statement to that effect.
 

@@ -13,7 +13,7 @@
 | *Location* |  | *Amendment* |  | *Code* |
 | --- | --- | --- | --- | --- |
 | Section 18 |  | Insert:2A notice under this section is [*standard text*]. |  | XD/SL |
-| After section 19(7) |  | Insert:8A notice or order under this section [*standard text*]. |  | LI/SLXD/SL |
+| After section 19(7) |  | Insert:8A notice or order under this section is [*standard text*]. |  | LI/SLXD/SL |
 | Section 20(1) and (3)﻿(a) |  | Replace in the *Gazette* with under the Legislation Act 2019 |  | XD/SL |
 | Section 20(2) |  | Replace with:2The Auckland Council must send a copy of the notice to the Amenities Board. |  | LI/SLXD/SL |
 | Section 20(5) |  | Repeal |  | N |
