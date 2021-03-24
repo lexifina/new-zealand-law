@@ -12,4 +12,8 @@
 
   - **(d)** any order made under section 36C(3) of the Legislation Act 2012 as if made under section 147(1)﻿(d):
 
-  - **(e)** any direction given under section 36E(4) of the Legislation Act 2012 as if made under section 76.
+  - **(e)** any direction given under section 36E or 36F of the Legislation Act 2012 as if made under section 76.
+
+## History
+
+- Section 11(2)﻿(e): amended, on 25 March 2021, by section 6(3) of the Secondary Legislation Act 2021 (2021 No 7).

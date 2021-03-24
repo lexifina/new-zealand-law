@@ -54,7 +54,7 @@ Replace sections 69 to 77, and the cross-heading above section 73, with the foll
 
   - **(d)** minimum legislative information for all secondary legislation.
 
-- **(2)** However, if exemptions of the following type apply (whether under section 77, the empowering legislation, or other legislation), the following sections and obligations do not apply:
+- **(2)** However, if exemptions of the following type apply (whether under section 77, Schedule 3, or other legislation), the following sections and obligations do not apply:
 
 | *If there is the following type of exemption...* | *...the following do not apply* |
 | --- | --- |
@@ -122,7 +122,11 @@ Replace sections 69 to 77, and the cross-heading above section 73, with the foll
 
 - **(4)** However, this section does not apply if—
 
-  - **(a)** the empowering legislation or any other Act expressly authorises the legislation to commence despite it not being published or at a time that is before the relevant publication requirement is practicably capable of being met; or
+  - **(a)** the empowering legislation or any other enactment expressly authorises the legislation or part to commence—
+
+    - **(i)** even if it is not yet published; or
+
+    - **(ii)** on or after a particular date or event; or
 
   - **(b)** a list exemption applies; or
 
@@ -130,7 +134,7 @@ Replace sections 69 to 77, and the cross-heading above section 73, with the foll
 
 - **(5)** In this section,—
 
-  **commencement date** means the date or time when the secondary legislation or part would otherwise commence (including as a result of sections 25 to 29)
+  **commencement date** means the date or time when the secondary legislation or part would otherwise commence (including as a result of sections 26 to 29)
 
   **relevant publication requirement**, in relation to any secondary legislation or part, means—
 
@@ -203,6 +207,12 @@ Replace sections 69 to 77, and the cross-heading above section 73, with the foll
 - **(4)** The Chief Parliamentary Counsel’s reasons for granting the exemption, including why it is appropriate, must be published with the exemption.
 
 - **(5)** An exemption under this section is secondary legislation (*see* this Part for publication requirements).
+
+> Schedule 2 new section 69(2): amended, on 25 March 2021, by section 6(4) of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Schedule 2 new section 73(4)﻿(a): replaced, on 25 March 2021, by section 6(5) of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Schedule 2 new section 73(5) *commencement date*: amended, on 25 March 2021, by section 6(6) of the Secondary Legislation Act 2021 (2021 No 7).
 
 ### Section 80
 
