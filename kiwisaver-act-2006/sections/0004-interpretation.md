@@ -146,7 +146,7 @@
 
     - **(i)** their deduction rate:
 
-    - **(ii)** whether they are on a contribution holiday:
+    - **(ii)** whether they are on a savings suspension:
 
     - **(iii)** whether they wish to cease deductions under section 112B(1) of the KiwiSaver Act 2006:
 
@@ -343,6 +343,7 @@
 - Section 4(1) *KiwiSaver scheme rules*: amended, on 1 December 2014, by section 75(9) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *KiwiSaver schemes register*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *KiwiSaver status*: inserted, on 1 April 2019, by section 374(1)﻿(d) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 4(1) *KiwiSaver status* paragraph (b)﻿(ii): amended (with effect on 1 April 2019), on 30 March 2021, by section 192(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 4(1) *managed investment scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *manager*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *member's accumulation*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
