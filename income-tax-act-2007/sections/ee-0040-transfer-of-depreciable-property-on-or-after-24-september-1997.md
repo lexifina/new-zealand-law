@@ -69,9 +69,13 @@
 
   - **(b)** when person A uses a depreciation method for the item that is different from the method the associated person used for it, the annual rate must be no more than a rate equivalent to the rate that the associated person applied to it, as determined by schedule 10 (Straight-line equivalents of diminishing value rates of depreciation).
 
+### Statutory change: exception
+
+- **(9B)** Subsection (9) does not apply when person A may, due to a change of annual rate by a statute, apply an annual rate that is more than the annual rate that the associated person applied.
+
 ### Fixed life intangible property
 
-- **(10)** Subsection (6) does not apply to an item of fixed life intangible property whose rate is set in section EE 33.
+- **(10)** Subsection (9) does not apply to an item of fixed life intangible property whose rate is set in section EE 33.
 
 ### Relationship with section EE 41 and subpart FC
 
@@ -82,3 +86,9 @@
   - **(b)** does not apply to a bequest of property when subpart FC (Distribution, transmission, and gifts of property) applies to it and the property is disposed of at market value.
 
 *Defined in this Act: acquire, amount, annual rate, assessable income, associated person, business, Commissioner, deduction, depreciable intangible property, depreciation loss, depreciation method, fixed life intangible property, income, income year, property, settlement of relationship property*
+
+## History
+
+- Section EE 40(9B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 35(1) (and see section 35(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EE 40(9B): inserted (with effect on 1 April 2020), on 30 March 2021, by section 35(1) (and see section 35(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EE 40(10): amended (with effect on 1 April 2008), on 30 March 2021, by section 35(2) (and see section 35(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

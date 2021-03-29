@@ -14,7 +14,7 @@
 
 - **(4)** Routine software and computer maintenance.
 
-- **(5)** Prospecting for, exploring for, or drilling for, minerals, petroleum, natural gas, or geothermal energy.
+- **(5)**
 
 - **(6)** Market research, market testing, market development, or sales promotion, including consumer surveys.
 
@@ -54,6 +54,8 @@
 
 - **(24)** If section 68CB of the Tax Administration Act 1994 applies for the person, activities that are not approved under that section.
 
+> Schedule 21 Part A clause 5: repealed (with effect on 1 April 2019), on 30 March 2021, by section 136(1) (and see section 136(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
 ### B: Activities that are excluded from the definition of *supporting research and development activity*
 
 > Schedule 21 Part B: inserted, on 1 April 2019, by section 22 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
@@ -66,7 +68,7 @@
 
 - **(4)** Routine software and computer maintenance.
 
-- **(5)** Prospecting for, exploring for, or drilling for, minerals, petroleum, natural gas, or geothermal energy.
+- **(5)**
 
 - **(6)** Market research, market testing, market development, or sales promotion, including consumer surveys.
 
@@ -82,7 +84,9 @@
 
 - **(12)** If section 68CB of the Tax Administration Act 1994 applies for the person, activities that are not approved under that section.
 
-> Schedule 21 Part B item 12: inserted (with effect on 1 April 2019), on 23 March 2020, by section 187(1) (and see section 187(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+> Schedule 21 Part B clause 5: repealed (with effect on 1 April 2019), on 30 March 2021, by section 136(2) (and see section 136(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+> Schedule 21 Part B clause 12: inserted (with effect on 1 April 2019), on 23 March 2020, by section 187(1) (and see section 187(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 ## History
 

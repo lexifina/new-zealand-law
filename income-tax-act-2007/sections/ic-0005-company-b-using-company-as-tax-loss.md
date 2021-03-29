@@ -8,7 +8,7 @@
 
   - **(b)** company A meets the residence requirements of section IC 7; and
 
-  - **(c)** company A has the required continuity of ownership under section IC 2(1) and, if it applies, section IC 10(2)﻿(a); and
+  - **(c)** company A has the required continuity of ownership or business activities under section IC 2(1) and, if it applies, section IC 10(2)﻿(a); and
 
   - **(d)** the amount falls within the limits set by section IC 8(1) and (2); and
 
@@ -51,3 +51,7 @@
   - **(c)** subsection (1)﻿(a) for a tax loss component that arises in tax years before the 1981–82 tax year.
 
 *Defined in this Act: amount, Commissioner, company, dividend, net income, notify, pay, tax loss, tax loss component, tax year*
+
+## History
+
+- Section IC 5(1)﻿(c): amended (with effect on 1 April 2020), on 30 March 2021, by section 101(1) (and see section 101(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

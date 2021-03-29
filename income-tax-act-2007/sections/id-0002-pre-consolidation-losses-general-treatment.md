@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies in a tax year when a company that meets the requirements of section IA 5 (Restrictions on companies’ loss balances carried forward) and is part of a consolidated group has a pre-consolidation loss balance carried forward to the tax year.
+- **(1)** This section applies in a tax year when a company that meets the requirements of section IA 5(2) and (3) or IB 3(2) (which relate to the carrying forward of tax losses for companies) and is part of a consolidated group has a pre-consolidation loss balance carried forward to the tax year.
 
 ### First use
 
@@ -28,3 +28,7 @@
   Sections ID 3 to ID 5 override this section.
 
 *Defined in this Act: amount, company, consolidated group, net income, loss balance, tax year*
+
+## History
+
+- Section ID 2(1): amended (with effect on 1 April 2020), on 30 March 2021, by section 105(1) (and see section 105(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

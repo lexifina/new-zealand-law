@@ -4,7 +4,7 @@
 
 - **(1)** For an amount of a person's attributed CFC net loss or FIF net loss to be carried forward to a tax year,—
 
-  - **(a)** the person, if a company, must meet the requirements of section IA 5 (Restrictions on companies’ loss balances carried forward); and
+  - **(a)** the person, if a company, must meet the requirements of section IA 5(2) and (3) or IB 3(2) (which relate to the carrying forward of tax losses for companies); and
 
   - **(b)** the amount must be used in the order required by section IA 9 (Ordering rules); and
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section IQ 1(1): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 93(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 1(1)﻿(a): amended (with effect on 1 April 2020), on 30 March 2021, by section 111(1) (and see section 111(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

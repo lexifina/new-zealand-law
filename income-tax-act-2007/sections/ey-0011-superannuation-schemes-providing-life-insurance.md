@@ -42,7 +42,7 @@
 
 ### No avoidance effect
 
-- **(8)** The fund must not have been established, and must not be being used at any time in the income year, in a way that has the effect of defeating the intent and application of the life insurance rules.
+- **(8)** The fund must not have been established, and must not be being used at any time in the income year, in a way that has the effect of defeating the intent and application of the rules for life insurers.
 
 ### FMA approval required
 
@@ -82,7 +82,7 @@
 
   - **(b)** a relative or dependent of an employee, in the case of benefits arising from the employee’s or former employee’s membership in the fund.
 
-*Defined in this Act: apply, associated, company, employee, employer, income year, life insurance, life insurance rules, related by employment, relative, superannuation contribution, superannuation fund, superannuation scheme, trustee*
+*Defined in this Act: apply, associated, company, employee, employer, income year, life insurance, related by employment, relative, superannuation contribution, superannuation fund, superannuation scheme, trustee*
 
 ## History
 
@@ -91,6 +91,7 @@
 - Section EY 11(5): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 11(7) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 11(8): amended (with effect on 2 November 2012), on 30 March 2021, by section 55(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EY 11(9) heading: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(9): amended, on 2 June 2016, by section 39(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 11(9): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -103,4 +104,5 @@
 - Section EY 11(13): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11(13A): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11 list of defined terms *apply*: inserted, on 2 June 2016, by section 39(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EY 11 list of defined terms *life insurance rules*: repealed (with effect on 2 November 2012), on 30 March 2021, by section 55(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EY 11 list of defined terms *superannuation contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 188(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

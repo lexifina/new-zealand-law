@@ -69,9 +69,9 @@
 
   - **(a)** a distribution made before the beginning of the electing year has the taxation consequences that it would have in the absence of the election:
 
-  - **(b)** a distribution made after the beginning of the electing year from income derived by the trustee before the effective date is treated as being a distribution by a trust having the status, of foreign trust or non-complying trust or complying trust, that the distributing trust has when the income is derived:
+  - **(b)** a distribution made after the beginning of the electing year from an amount derived by the trustee before the effective date is treated as being a distribution by a trust having the status, of foreign trust or non-complying trust or complying trust, that the distributing trust has when the amount is derived:
 
-  - **(c)** a distribution made after the beginning of the electing year from income derived on or after the effective date is treated as being made by the trustee as trustee of—
+  - **(c)** a distribution made after the beginning of the electing year from an amount derived on or after the effective date is treated as being made by the trustee as trustee of—
 
     - **(i)** a complying trust, if the requirements of section HC 10(1)﻿(ab) are met for the trustee income derived on or after the effective date:
 
@@ -81,7 +81,7 @@
 
     - **(i)** the amount derived before the effective date in the income year, if the person making the election does not choose to rely on subparagraph (ii); or
 
-    - **(ii)** a proportion of the income derived in the income year equal to the proportion of the days in the income year that are before the effective date.
+    - **(ii)** a proportion of the amount derived in the income year equal to the proportion of the days in the income year that are before the effective date.
 
 ### No liability for penalties from increased assessments in some circumstances
 
@@ -117,6 +117,10 @@
 - Section HC 33(4): amended, on 23 March 2020, by section 144(7) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(5) heading: inserted, on 23 March 2020, by section 144(8) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(5): inserted, on 23 March 2020, by section 144(8) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(5)﻿(b): amended (with effect on 23 March 2020), on 30 March 2021, by section 90(1)﻿(a) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 33(5)﻿(b): amended (with effect on 23 March 2020), on 30 March 2021, by section 90(1)﻿(b) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 33(5)﻿(c): amended (with effect on 23 March 2020), on 30 March 2021, by section 90(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 33(5)﻿(d)﻿(ii): amended (with effect on 23 March 2020), on 30 March 2021, by section 90(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 33(6) heading: inserted, on 23 March 2020, by section 144(8) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(6): inserted, on 23 March 2020, by section 144(8) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33 list of defined terms *complying trust*: inserted (with effect on 1 April 2008), on 24 February 2016, by section 188(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

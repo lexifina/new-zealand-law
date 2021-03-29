@@ -28,7 +28,7 @@
 
 ### Order in Council increasing amount
 
-- **(4)** In subsection (3)﻿(a), the amount referred to may be increased as prescribed by the Governor-General by Order in Council under section MF 7 (Orders in Council).
+- **(4)**
 
 ### Modification where 70-day period crosses 2 tax years and credit paid in lump sum
 
@@ -50,6 +50,8 @@
 - Section MD 12(2) formula: amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 7(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 12(3)﻿(a): replaced, on 1 April 2015 (applying for dependent children born on or after that date), by section 7(2) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 12(3)﻿(b): replaced (with effect on 1 April 2008), on 30 March 2017, by section 171(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section MD 12(4) heading: repealed, on 30 March 2021, pursuant to section 122 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MD 12(4): repealed, on 30 March 2021, by section 122 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MD 12(5) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 171(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 12(5) heading: amended (with effect on 1 April 2015 and applying for dependent children born on or after that date), on 30 March 2017, by section 171(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 12(5): inserted (with effect on 1 April 2008), on 30 March 2017, by section 171(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

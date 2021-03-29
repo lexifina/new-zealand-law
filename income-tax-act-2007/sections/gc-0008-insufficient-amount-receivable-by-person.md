@@ -14,9 +14,13 @@
 
 - **(2)** This section does not apply when—
 
-  - **(a)** the taxpayer is neither resident in New Zealand nor entering into the arrangement for the purposes of a business carried on in New Zealand through a fixed establishment in New Zealand; and
+  - **(a)** the taxpayer is neither resident in New Zealand nor entering into the transfer pricing arrangement for the purposes of a business carried on in New Zealand through a fixed establishment in New Zealand; and
 
-  - **(b)** the amount receivable is a deduction of the other party or, in the case of an interest-free loan, would be a deduction but for the application of subpart FE (Interest apportionment on thin capitalisation) if an arm’s length amount of interest were substituted; and
+  - **(b)** the increase under subsection (1) in the amount receivable by the taxpayer—
+
+    - **(i)** produces an increase in the amount that is a deduction of the other party, or would be a deduction of the other party in the absence of sections FH 5, FH 8, and FH 9 (which deny deductions arising from some mismatch situations); or
+
+    - **(ii)** if the transfer pricing arrangement is an interest-free loan, would produce an increase in the income of the borrower under subpart FE (Interest apportionment on thin capitalisation) or an increase in the amount that would be a deduction of the borrower in the absence of subpart FH (Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements); and
 
   - **(c)** the amount receivable is interest, royalties, or an insurance premium to which section YD 8 (Apportionment of premiums derived by non-resident general insurers) applies.
 
@@ -33,3 +37,5 @@
 ## History
 
 - Section GC 8(1)﻿(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 246(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 8(2)﻿(a): amended (with effect on 1 July 2018), on 30 March 2021, by section 80(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 8(2)﻿(b): replaced (with effect on 1 July 2018), on 30 March 2021, by section 80(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

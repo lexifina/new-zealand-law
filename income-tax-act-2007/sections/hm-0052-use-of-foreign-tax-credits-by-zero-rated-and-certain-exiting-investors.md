@@ -13,6 +13,15 @@
 - **(2)** The investor may use the tax credit under section LS 3 or LS 4 (which relate to the use of tax credits) to satisfy their income tax liability for the tax year.
   The amount of the credit is determined under subsection (3) or (4).
 
+### PIE schedular tax adjustments for natural person investors
+
+- **(2B)** Subsection (2) does not apply to an investor who is a natural person resident in New Zealand.
+  In this case,—
+
+  - **(a)** the amount of the investor’s tax credit calculated under this section may only be used in making a PIE schedular tax adjustment under section HM 36B; and
+
+  - **(b)** the total amount of the tax credit that may be used is limited to the extent of the investor’s tax liability on their PIE schedular income.
+
 ### Amount
 
 - **(3)** The total amount of the credits able to be used is the lesser of—
@@ -33,11 +42,14 @@
 
   - **(b)** a proxy for an investor in a multi-rate PIE.
 
-*Defined in this Act: amount, attributed PIE income, attribution period, exit period, income tax liability, investor, multi-rate PIE, notified investor rate, notify, PIE, tax credit, tax year, zero-rated investor*
+*Defined in this Act: amount, attributed PIE income, attribution period, exit period, income tax liability, investor, multi-rate PIE, notified investor rate, notify, PIE, PIE schedular income, tax credit, tax year, zero-rated investor*
 
 ## History
 
 - Section HM 52: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 52(2B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 92(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 52(2B): inserted (with effect on 1 April 2020), on 30 March 2021, by section 92(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HM 52(3)﻿(b): amended, on 1 October 2010, by section 7(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section HM 52(3)﻿(b)﻿(i): amended, on 1 October 2010, by section 7(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section HM 52 list of defined terms *foreign tax*: repealed, on 30 March 2017, by section 142 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HM 52 list of defined terms *PIE schedular income*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 92(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

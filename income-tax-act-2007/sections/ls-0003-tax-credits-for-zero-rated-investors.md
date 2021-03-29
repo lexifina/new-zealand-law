@@ -10,7 +10,7 @@
 
 ### Credit for PIE's foreign tax
 
-- **(3)** A zero-rated investor also has a tax credit for the tax year for the amount determined under section HM 52 (Use of foreign tax credits by zero-rated and certain exiting investors) for foreign income tax paid by the PIE.
+- **(3)** A zero-rated investor also has a tax credit for the tax year for the amount determined under section HM 52 (Use of foreign tax credits by zero-rated investors) for foreign income tax paid by the PIE.
 
 ### Credit for PIE's other tax credits
 
@@ -26,3 +26,4 @@
 
 - Section LS 3: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 348(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 3(2): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 93(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LS 3(3): amended (with effect on 1 April 2020), on 30 March 2021, by section 118 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

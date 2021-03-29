@@ -6,7 +6,7 @@
 
 ### Residential land
 
-- **(2)** Section CB 6A (Disposal within 5 years: bright-line test for residential land) does not apply to the transfer of the residential land, including any intervening transfer to an executor or administrator.
+- **(2)** Section CB 6A and CZ 39 (which relate to the bright-line test for residential land) do not apply to the transfer of the residential land, including any intervening transfer to an executor or administrator.
 
 ### Cost of residential land
 
@@ -21,4 +21,4 @@
 ## History
 
 - Section FC 9: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 15(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section FC 9(2): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 95(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FC 9(2): amended (with effect on 27 March 2021), on 30 March 2021, by section 62 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

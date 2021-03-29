@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person wants a refund of some or all of the amount in their main income equalisation account, and none of sections EH 8, EH 10, EH 15, EH 17, EH 19, EH 23, and EH 25 applies.
+- **(1)** This section applies when a person wants a refund of some or all of the amount in their main income equalisation account, and none of sections EH 8, EH 10, EH 15, EH 17, EH 19, EH 23, EH 25, EZ 80, and EZ 81 applies.
 
 ### Refund
 
@@ -14,4 +14,5 @@
 ## History
 
 - Section EH 13 heading: amended, on 2 June 2016, by section 18(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 13(1): amended, on 30 March 2021, by section 38 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EH 13 list of defined terms *apply*: inserted, on 2 June 2016, by section 18(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

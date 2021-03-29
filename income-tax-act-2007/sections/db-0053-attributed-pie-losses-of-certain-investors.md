@@ -6,23 +6,40 @@
 
   - **(a)** an amount of attributed PIE loss is attributed under section HM 36 (Calculating amounts attributed to investors) to an investor for an attribution period in a tax year; and
 
-  - **(b)** either the investor is—
+  - **(b)** the investor is—
 
-    - **(i)** a zero-rated investor; or
+    - **(i)** resident in New Zealand:
 
-    - **(ii)** treated under section HM 61 (Certain exiting investors zero-rated) as zero-rated.
+    - **(ii)** a trustee who has chosen a prescribed investor rate referred to in schedule 6, table 1, row 5 or 7.
 
 ### Deduction
 
 - **(2)** The investor is allowed a deduction for the amount allocated to the investor's income year in which the PIE's tax year ends.
+
+### When this section also applies
+
+- **(2B)** This section also applies for the purposes of an adjustment under section HM 36B (Calculating PIE schedular adjustments for natural person investors) when a natural person who is resident in New Zealand—
+
+  - **(a)** is an investor in a multi-rate PIE; and
+
+  - **(b)** in relation to an amount attributed to them by the PIE, has a rate of tax applied that is not equal to their prescribed investor rate for the income year; and
+
+  - **(c)** has an amount of attributed PIE loss for the income year.
 
 ### Link with subpart DA
 
 - **(3)** This section supplements the general permission.
   The general limitations still apply.
 
-*Defined in this Act: amount, attributed PIE loss, attribution period, deduction, exit period, general limitation, general permission, income tax liability, income year, investor, multi-rate PIE, PIE, quarter, tax year, zero-rated portfolio investor*
+*Defined in this Act: amount, attributed PIE loss, attribution period, deduction, exit period, general limitation, general permission, income tax liability, income year, investor, multi-rate PIE, natural person, PIE, prescribed investor rate, quarter, resident in New Zealand, tax year*
 
 ## History
 
 - Section DB 53: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 77(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 53(1)﻿(b): replaced (with effect on 1 April 2020), on 30 March 2021, by section 31(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53(2B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 31(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53(2B): inserted (with effect on 1 April 2020), on 30 March 2021, by section 31(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53 list of defined terms *natural person*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 31(3)﻿(b) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53 list of defined terms *prescribed investor rate*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 31(3)﻿(b) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53 list of defined terms *resident in New Zealand*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 31(3)﻿(b) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section DB 53 list of defined terms *zero-rated portfolio investor*: repealed (with effect on 1 April 2020), on 30 March 2021, by section 31(3)﻿(a) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

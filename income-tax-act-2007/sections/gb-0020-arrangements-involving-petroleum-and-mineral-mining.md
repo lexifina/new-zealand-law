@@ -8,7 +8,7 @@
 
     - **(i)** the disposal of a petroleum mining asset or a mineral mining asset (the *mining asset*); or
 
-    - **(ii)** the incurring of petroleum exploration expenditure or 1 or more of the classes of mineral mining expenditure referred to in section DU 8 (Classes of mineral mining expenditure) (the *mining expenditure*):
+    - **(ii)** the incurring of petroleum exploration expenditure or 1 or more of the classes of mineral mining expenditure referred to in section DU 8 (Classes of mineral mining expenditure) (the *mining expenditure*); or
 
     - **(iii)** a farm-out arrangement; and
 
@@ -75,3 +75,4 @@
 ## History
 
 - Section GB 20: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 78(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section GB 20(1)﻿(a)﻿(ii): amended (with effect on 1 April 2014), on 30 March 2021, by section 77 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

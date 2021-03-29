@@ -24,7 +24,7 @@
 
 ### Exclusions
 
-- **(5)** The following sections set out the properties that are excluded from the definition of *residential rental property*:
+- **(5)** The following sections set out the properties to which the deduction allocation rule in section EL 4 does not apply:
 
   - **(a)** section EL 9: the person’s main home:
 
@@ -56,3 +56,4 @@
 ## History
 
 - Section EL 2: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EL 2(5): amended (with effect on 1 April 2019), on 30 March 2021, by section 45(1) (and see section 45(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

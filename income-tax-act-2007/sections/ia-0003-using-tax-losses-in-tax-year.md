@@ -26,6 +26,10 @@
 
 - **(5)** Sections IA 3B, IA 5, IA 8, and IA 10 override this section.
 
+### Relationship with section IB 3
+
+- **(6)** Section IB 3 (When tax loss components of companies carried forward despite ownership continuity breach) modifies the application of this section when the person is a company.
+
 *Defined in this Act: amount, company, corresponding income year, loss balance, net income, non-complying trust, pay, shortfall penalty, tax loss, tax year, taxable distribution*
 
 ## History
@@ -36,5 +40,7 @@
 - Section IA 3(5) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by section 55(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 3(5): amended, on 30 March 2017, by section 147(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 3(5): amended (with effect on 1 April 2008), on 7 December 2009, by section 55(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 3(6) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 95 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IA 3(6): inserted (with effect on 1 April 2020), on 30 March 2021, by section 95 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IA 3 list of defined terms *FDP*: repealed, on 1 April 2017, by section 147(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 3 list of defined terms *foreign dividend*: repealed, on 1 April 2017, by section 147(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

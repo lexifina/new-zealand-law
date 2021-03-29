@@ -62,7 +62,7 @@
 
 - **(6)** For the purposes of the calculation in subsection (4), the result of the formula is treated as more than 90% if—
 
-  - **(a)** the item *accumulated accruals* is zero:
+  - **(a)** the item *accumulated accruals* is equal to the item *hybrid deductions*:
 
   - **(b)** the date in subsection (5)﻿(b)﻿(ii) occurs before the date in subsection (5)﻿(b)﻿(i).
 
@@ -95,6 +95,7 @@
 - Section RF 2C: inserted, on 30 March 2017, by section 274 (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2C(4) formula: amended, on 1 July 2018, by section 46(1) (and see section 46(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section RF 2C(5)﻿(c): inserted, on 1 July 2018, by section 46(2) (and see section 46(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section RF 2C(6)﻿(a): replaced (with effect on 1 July 2018), on 30 March 2021, by section 133(1) (and see section 133(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RF 2C list of defined terms *approved issuer*: repealed, on 18 March 2019, by section 262 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RF 2C list of defined terms *arrangement*: inserted, on 1 July 2018, by section 46(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section RF 2C list of defined terms *ring-fenced tax loss*: inserted, on 1 July 2018, by section 46(3) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

@@ -8,7 +8,7 @@
 
   - **(a)** to the extent to which the income is derived from employment during all or part of the income year, it is treated as derived at a uniform daily rate during the period of the employment; and
 
-  - **(b)** to the extent to which the income is derived as an income-tested benefit, it is treated as derived at a uniform daily rate during the period in the income year for which the benefit is paid to the person; and
+  - **(b)** to the extent to which the income is derived as a main benefit, it is treated as derived at a uniform daily rate during the period in the income year for which the benefit is paid to the person; and
 
   - **(c)** despite section 38(1) of the Tax Administration Act 1994,—
 
@@ -73,12 +73,13 @@
 
 - **(7)** The amounts described in section MZ 2 (Calculation of child tax credit) are not included in the person’s family scheme income.
 
-*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income tax, income-tested benefit, income year, listed PIE, main income equalisation account, main income equalisation deposit, main income equalisation refund, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement savings scheme, retirement scheme contribution, salary or wages, shareholder, superannuation fund, tax credit, tax loss, tax year*
+*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income tax, income year, listed PIE, main benefit, main income equalisation account, main income equalisation deposit, main income equalisation refund, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement savings scheme, retirement scheme contribution, salary or wages, shareholder, superannuation fund, tax credit, tax loss, tax year*
 
 ## History
 
 - Section MB 1(1) heading: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 108(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 1(1): amended, on 1 April 2014 (applying for the 2014–15 and later income years), by section 108(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 1(1)﻿(b): amended, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MB 1(2): substituted, on 1 April 2011, by section 111(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(2)﻿(a): amended, on 17 July 2013, by section 75 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1(4) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -100,10 +101,12 @@
 - Section MB 1(6): repealed, on 1 April 2011, by section 111(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms *business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1 list of defined terms *depreciation loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section MB 1 list of defined terms *income tax*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms *income statement*: repealed, on 2 November 2012, by section 121 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MB 1 list of defined terms *income tax*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 1 list of defined terms *income-tested benefit*: repealed, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MB 1 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1 list of defined terms *listed PIE*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 1 list of defined terms *main benefit*: inserted, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MB 1 list of defined terms *main income equalisation account*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms *main income equalisation deposit*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 206(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 1 list of defined terms *main income equalisation refund*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 206(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

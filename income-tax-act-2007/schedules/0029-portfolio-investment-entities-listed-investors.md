@@ -26,17 +26,21 @@
 
 - **(7)** A local authority.
 
-- **(7B)** A company in which a local authority holds—
-
-  - **(a)** a voting interest of 100%; and
-
-  - **(b)** if a market value circumstance exists for the company, a market value interest of 100%.
+- **(7B)**
 
 - **(8)** A boutique investor class, treating interests combined under section HM 16 as held by 1 person.
 
 - **(9)** A community trust.
 
 - **(10)**
+
+- **(11)** A lines trust.
+
+- **(12)** A company in which a local authority or a lines trust holds—
+
+  - **(a)** a voting interest of 100%; and
+
+  - **(b)** if a market value circumstance exists for the company, a market value interest of 100%.
 
 > Schedule 29 part A item 4: replaced, on 23 October 2015, by section 7 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 
@@ -50,11 +54,15 @@
 
 > Schedule 29 part A item 7: replaced, on 18 March 2019, by section 290(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-> Schedule 29 part A item 7B: inserted, on 18 March 2019, by section 290(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+> Schedule 29 part A item 7B: repealed, on 30 March 2021, by section 138(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 > Schedule 29 part A item 9: added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 123(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Schedule 29 part A item 10: repealed, on 18 March 2019, by section 290(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+> Schedule 29 part A item 11: inserted, on 30 March 2021, by section 138(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+> Schedule 29 part A item 12: inserted, on 30 March 2021, by section 138(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 ### B
 

@@ -20,11 +20,11 @@
 
 ### Link with subpart DA
 
-- **(3)** Subsection (1) overrides the capital limitation but the general permission must still be satisfied.
+- **(3)** Subsection (1) supplements the general permission and overrides the capital limitation and the private limitation.
   Subsection (2) overrides the general permission.
   The other general limitations still apply.
 
-*Defined in this Act: associated mining operations, capital limitation, deduction, general limitation, general permission, land, life insurer, mineral miner, mining operations, policyholder base allowable deduction, revenue account property*
+*Defined in this Act: associated mining operations, capital limitation, deduction, general limitation, general permission, land, life insurer, mineral miner, mining operations, policyholder base allowable deduction, private limitation, revenue account property*
 
 ## History
 
@@ -35,6 +35,7 @@
 - Section DB 23(2)﻿(c): inserted (with effect on 1 July 2010 and applying for income years that include 1 July 2010 and later income years), on 30 March 2017, by section 49(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 23(2B) heading: inserted, on 1 April 2014, by section 32(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23(2B): inserted, on 1 April 2014, by section 32(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 23(3): replaced (with effect on 1 April 2008), on 30 March 2021, by section 27(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section DB 23 list of defined terms *associated mining operations*: inserted, on 1 April 2014, by section 32(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23 list of defined terms *land*: inserted, on 1 April 2014, by section 32(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23 list of defined terms *life insurer*: inserted (with effect on 1 July 2010), on 30 March 2017, by section 49(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -42,3 +43,4 @@
 - Section DB 23 list of defined terms *mining operations*: inserted, on 1 April 2014, by section 32(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23 list of defined terms *policyholder base allowable deduction*: inserted (with effect on 1 July 2010), on 30 March 2017, by section 49(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 23 list of defined terms *portfolio investment entity*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 73(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 23 list of defined terms *private limitation*: inserted (with effect on 1 April 2008), on 30 March 2021, by section 27(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

@@ -18,9 +18,9 @@
 
 - **(2)** The tax treatment of a payment under the payment instrument meets the requirements of this subsection if—
 
-  - **(a)** no country or territory outside New Zealand recognises an amount of the payment (the *unrecognised amount*) as giving rise to ordinary income of the payee under subsection (9); and
+  - **(a)** no country or territory recognises an amount of the payment (the *unrecognised amount*) as giving rise to ordinary income of the payee under subsection (9); and
 
-  - **(b)** the unrecognised amount would be recognised by the tax law of the payee jurisdiction as giving rise to ordinary income of the payee under subsection (9) if the classification of the payment or payment instrument were varied and the payee had the usual tax status for a person or entity of the payee’s class.
+  - **(b)** the unrecognised amount would be recognised by the taxation law of the payee jurisdiction as giving rise to ordinary income of the payee under subsection (9) if the classification of the payment or payment instrument were varied and the payee had the usual tax status for a person or entity of the payee’s class.
 
 ### Delayed recognition of amount
 
@@ -81,4 +81,6 @@
 ## History
 
 - Section FH 3: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) and (3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 3(2)﻿(a): amended (with effect on 1 July 2018), on 30 March 2021, by section 67(1) (and see section 67(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FH 3(2)﻿(b): amended (with effect on 1 July 2018), on 30 March 2021, by section 67(2) (and see section 67(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FH 3(5)﻿(b)﻿(i): amended (with effect on 1 July 2018), on 18 March 2019, by section 195(1) (and see section 195(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

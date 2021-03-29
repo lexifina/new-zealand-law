@@ -20,9 +20,10 @@
 
 - **(5)** Sections CX 40, and DV 1 to DV 4 (which relate to superannuation funds) override this section.
 
-*Defined in this Act: beneficiary income, cash basis person, deduction, income tax liability, minor, tax credit, taxable income, trustee, trustee income*
+*Defined in this Act: beneficiary income, deduction, income tax liability, minor, tax credit, taxable income, trustee, trustee income*
 
 ## History
 
 - Section HC 24(2) heading: replaced (with effect on 1 April 2009), on 2 November 2012 (applying for the 2009–10 and later income years), by section 83(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HC 24(2): replaced (with effect on 1 April 2009), on 2 November 2012 (applying for the 2009–10 and later income years), by section 83(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HC 24 list of defined terms *cash basis person*: repealed (with effect on 1 April 2009), on 30 March 2021, by section 87 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

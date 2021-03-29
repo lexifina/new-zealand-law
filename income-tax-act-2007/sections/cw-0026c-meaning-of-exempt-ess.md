@@ -89,7 +89,7 @@
 
     - **(i)** a period of 3 years starting on the date the employee acquired the shares, or the period of repayment of a loan made to them under the scheme for this purpose, whichever is longer; and
 
-    - **(ii)** a period starting on the date the employer acquired the shares and ending on the date the employee ends their employment with the company that employs them, or a company in the same group of companies if the employee is transferred; or
+    - **(ii)** a period starting on the date the employee acquired the shares and ending on the date the employee ends their employment with the company that employs them, or a company in the same group of companies if the employee is transferred; or
 
   - **(b)** if the employee has acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of other than as part of a takeover or similar share reorganisation, and that period of restriction is no longer than the shorter of—
 
@@ -141,6 +141,7 @@
 - Section CW 26C(3B) heading: inserted (with effect on 29 March 2018), on 23 March 2020, by section 95(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 26C(3B): inserted (with effect on 29 March 2018), on 23 March 2020, by section 95(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 26C(7)﻿(a): amended (with effect on 29 March 2018), on 23 March 2020, by section 95(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 26C(7)﻿(a)﻿(ii): amended (with effect on 29 March 2018), on 30 March 2021, by section 19 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CW 26C(7)﻿(b): amended (with effect on 29 March 2018), on 23 March 2020, by section 95(3) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 26C(8) heading: replaced (with effect on 29 March 2018), on 23 March 2020, by section 95(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 26C(8): replaced (with effect on 29 March 2018), on 23 March 2020, by section 95(4) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

@@ -30,6 +30,10 @@
 
 ### Amounts available only for refunds
 
-- **(5)** The only payments that may be made from a person’s main income equalisation account are refunds under any of sections EH 8, EH 10, EH 13, EH 15, EH 17, EH 19, EH 23, and EH 25.
+- **(5)** The only payments that may be made from a person’s main income equalisation account are refunds under any of sections EH 8, EH 10, EH 13, EH 15, EH 17, EH 19, EH 23, EH 25, EZ 80, and EZ 81.
 
 *Defined in this Act: amount, Commissioner, deposit, interest, liquidation, main income equalisation account, pay, person*
+
+## History
+
+- Section EH 5(5): amended, on 30 March 2021, by section 37 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

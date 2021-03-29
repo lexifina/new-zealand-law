@@ -14,7 +14,7 @@
 
   - **(b)** increase the amounts appearing as items in the formula for the in-work tax credit set out in section MD 10(3) (Calculation of in-work tax credit):
 
-  - **(c)** increase the amount appearing as an item in the formula for the parental tax credit set out in section MD 12(3) (Calculation of parental tax credit):
+  - **(c)**
 
   - **(cb)** increase the amounts appearing as the amount of the threshold set out in section MD 13(3):
 
@@ -64,9 +64,9 @@
 
 - **(3)** An Order in Council made under this section must be made no later than 1 December in each year and must apply from 1 April following that date.
 
-### Review of in-work tax credit and parental tax credit
+### Review of in-work tax credit
 
-- **(4)** The Minister responsible for the Inland Revenue Department, in consultation with the Minister responsible for the department currently responsible for administering the Social Security Act 2018, must cause a review to be undertaken of the amounts of the in-work tax credit and the parental tax credit allowable under subparts MB to MF and MZ.
+- **(4)** The Minister responsible for the Inland Revenue Department, in consultation with the Minister responsible for the department currently responsible for administering the Social Security Act 2018, must cause a review to be undertaken of the amounts of the in-work tax credit allowable under subparts MB to MF and MZ.
 
 ### Timing of review
 
@@ -76,7 +76,7 @@
 
   - **(b)** in the case of subsequent reviews, not later than 30 June in the third year after each preceding review.
 
-*Defined in this Act: amount, family tax credit, in-work tax credit, minimum family tax credit, parental tax credit*
+*Defined in this Act: amount, family tax credit, in-work tax credit, minimum family tax credit*
 
 ## History
 
@@ -87,6 +87,7 @@
 - Section MF 7(1)﻿(a)﻿(i): replaced, on 1 April 2018, by section 56(1) (and see section 56(4) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(1)﻿(ab): repealed (with effect on 1 July 2018), on 18 March 2019, by section 241(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(1)﻿(b): amended, on 1 April 2008, by section 489(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)﻿(c): repealed, on 30 March 2021, by section 123(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(1)﻿(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by section 94(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)﻿(d): amended, on 1 April 2008, by section 489(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)﻿(db): inserted, on 1 July 2018, by section 21(1) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -101,10 +102,13 @@
 - Section MF 7(2B): amended, on 1 July 2018, by section 21(3) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2C) heading: repealed (with effect on 1 July 2018), on 18 March 2019, pursuant to section 241(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(2C): repealed (with effect on 1 July 2018), on 18 March 2019, by section 241(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MF 7(4) heading: amended, on 30 March 2021, by section 123(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(4) heading: amended, on 1 April 2008, by section 489(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(4): amended, on 30 March 2021, by section 123(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(4): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section MF 7(4): amended, on 1 April 2008, by section 489(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *family support*: repealed, on 1 April 2008, by section 489(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 489(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 489(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 489(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7 list of defined terms *parental tax credit*: repealed, on 30 March 2021, by section 123(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

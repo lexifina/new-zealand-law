@@ -20,7 +20,7 @@
 
   - **(b)** the borrower has debt under cross-border related borrowings including the loan, of $10 million or more; and
 
-  - **(c)** the borrower’s New Zealand group under subpart FE (Interest apportionment on thin capitalisation) has a debt percentage under section FE 12(3) (Calculation of debt percentages) of 40% or more, or, for each lender on the latest calculation date,—
+  - **(c)** the borrower’s New Zealand group under subpart FE (Interest apportionment on thin capitalisation) has a debt percentage under section FE 12(3) (Calculation of debt percentages) of 40% or more or has a debt percentage equal to zero, or, for each lender on the latest calculation date,—
 
     - **(i)** there is no ultimate owner having an ownership interest in the lender, determined under sections FE 38 to FE 41, of 50% or more that is resident in the same country or territory as the lender; and
 
@@ -34,7 +34,7 @@
 
   - **(a)** the borrower has debt under cross-border related borrowings including the loan, of $10 million or more; and
 
-  - **(b)** the borrower’s New Zealand group under subpart FE has a debt percentage under section FE 12(3) that is 40% or more and the borrower does not show that the debt percentage is less than 110% of the debt percentage of the borrower’s worldwide group under subpart FE, or, for each lender on the latest calculation date,—
+  - **(b)** the borrower’s New Zealand group under subpart FE has a debt percentage under section FE 12(3) that is 40% or more, or has a debt percentage equal to zero, and the borrower does not show that the debt percentage is less than 110% of the debt percentage of the borrower’s worldwide group under subpart FE, or, for each lender on the latest calculation date,—
 
     - **(i)** there is no ultimate owner having an ownership interest in the lender, determined under sections FE 38 to FE 41, of 50% or more that is resident in the same country or territory as the lender; and
 
@@ -84,7 +84,11 @@
 
     - **(ii)** if the member has a credit rating of BBB+ or higher, 2 notches:
 
-  - **(ab)** if no member of the borrower’s worldwide group under subpart FE has long-term senior unsecured debt, the credit rating of the member of the borrower’s worldwide group with the highest credit rating, which may be determined without considering the credit ratings of members that are reasonably considered to be unlikely to have the highest credit rating:
+  - **(ab)** if no member of the borrower’s worldwide group under subpart FE has long-term senior unsecured debt, the credit rating of the member of the borrower’s worldwide group with the highest credit rating, which may be determined without considering the credit ratings of members that are reasonably considered to be unlikely to have the highest credit rating, reduced by,—
+
+    - **(i)** if the member has a credit rating lower than BBB+, 1 notch:
+
+    - **(ii)** if the member has a credit rating of BBB+ or higher, 2 notches:
 
   - **(b)** the credit rating for long-term senior unsecured debt that the borrower would have under section GC 13 in the absence of this section and section GC 15.
 
@@ -101,8 +105,10 @@
 ## History
 
 - Section GC 16: inserted, on 1 July 2018, by section 42(1) (and see section 42(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 16(3)﻿(c): amended (with effect on 1 July 2018), on 30 March 2021, by section 81(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 16(4)﻿(b): amended (with effect on 1 July 2018), on 30 March 2021, by section 81(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section GC 16(5): amended (with effect on 1 July 2018), on 23 March 2020, by section 130(1) (and see section 130(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section GC 16(10)﻿(a): amended (with effect on 1 July 2018), on 18 March 2019, by section 206(1) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section GC 16(10)﻿(ab): inserted (with effect on 1 July 2018), on 18 March 2019, by section 206(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section GC 16(10)﻿(ab): replaced (with effect on 1 July 2018), on 30 March 2021, by section 81(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section GC 16(11)﻿(a): amended (with effect on 1 July 2018), on 18 March 2019, by section 206(3)﻿(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section GC 16(11)﻿(b): amended (with effect on 1 July 2018), on 18 March 2019, by section 206(3)﻿(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

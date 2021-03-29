@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section IA 4 (Using loss balances carried forward to tax year) if a breach occurs in the requirements for continuity of ownership of section IA 5 (Restrictions on companies’ loss balances carried forward) that enable a tax loss component included in a company’s loss balance to be carried forward to or from a tax year.
+- **(1)** This section applies for the purposes of section IA 4 (Using loss balances carried forward to tax year) if a breach occurs in the requirements for continuity of ownership of section IA 5 (Restrictions on companies’ loss balances carried forward: continuity of ownership) that enable a tax loss component included in a company’s loss balance to be carried forward to or from a tax year.
 
 ### Tax loss components for earlier income years
 
@@ -37,3 +37,7 @@
   - **(c)** if the company has a net loss for year A, the company’s net loss for year A.
 
 *Defined in this Act: amount, Commissioner, company, continuity period, corresponding income year, income year, loss balance, net income, net loss, tax loss component, tax year*
+
+## History
+
+- Section IP 3(1): amended (with effect on 1 April 2020), on 30 March 2021, by section 110 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

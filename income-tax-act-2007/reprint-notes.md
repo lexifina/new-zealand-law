@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8):
+Part 2
+
 Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1):
 Part 2
 

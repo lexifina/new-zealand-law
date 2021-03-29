@@ -24,7 +24,7 @@
 
     - **(i)** the amount set by the Governor-General by Order in Council as the threshold amount for the purposes of this subsection; or
 
-    - **(ii)** $416,667 multiplied by the number of months beginning on or after 1 July 2005 in the income year that includes that date, if no threshold is set under subparagraph (i):
+    - **(ii)** $416,667 multiplied by the number of months beginning on or after 1 July 2005 in the income year that includes that date, if no threshold is set under subparagraph (i); or:
 
     - **(iii)** $5,000,000 if no threshold amount is set under subparagraph (i) or (ii):
 
@@ -42,4 +42,5 @@
 
 ## History
 
+- Section FE 22(3)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 30 March 2021, by section 66 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 22(3)﻿(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

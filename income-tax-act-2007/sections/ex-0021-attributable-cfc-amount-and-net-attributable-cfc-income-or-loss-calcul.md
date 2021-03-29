@@ -126,7 +126,7 @@
 
   - **(i)** section GB 5 (Arrangements involving trust beneficiaries):
 
-  - **(j)** sections IA 2 to IA 9, subpart IC, and sections IP 3 to IP 7, IZ 4, and IZ 5 (which relate to the use of tax losses).
+  - **(j)** sections IA 2 to IA 9, subparts IB and IC, and sections IP 3 to IP 7, IZ 4, and IZ 5 (which relate to the use of tax losses).
 
 ### Business treated as if carried on in New Zealand
 
@@ -207,7 +207,7 @@
 
 ### Policyholders
 
-- **(26)** If the test in subsection (25) is met, the life insurance rules do not apply and the net attributable CFC income or loss of the CFC is the amount actuarially determined to be the part of the CFC’s net attributable CFC income or loss to which shareholders, and not policyholders in either the CFC or the parent company, are entitled.
+- **(26)** If the test in subsection (25) is met, the net attributable CFC income or loss of the CFC is the amount actuarially determined to be the part of the CFC’s net attributable CFC income or loss to which shareholders, and not policyholders in either the CFC or the parent company, are entitled.
 
 ### When subsection (26) does not apply
 
@@ -261,7 +261,7 @@
 
 - **(35)**
 
-*Defined in this Act: absolute value, accounting period, adjusted tax value, amount, annual gross income, arrangement, associated person, attributable CFC amount, attributable FIF income method, attributed CFC income, attributed CFC loss, attributing interest, branch equivalent loss, business, CFC, close of trading spot exchange rate, Commissioner, consideration, consolidation rules, deduction, depreciation loss, dividend, exempt income, FIF, FIF income, finance lease, financial arrangement, financial arrangements rules, foreign company, GST, GST payable, income, income interest, income tax, income year, input tax, lease, life insurance, life insurance rules, loss, mineral, net attributable CFC income, net attributable CFC loss, net income, net loss, New Zealand, New Zealand resident, non-attributing active CFC, non-complying trust, non-resident, output tax, pay, petroleum, request, resident in New Zealand, share, shareholder, specified lease, tax, taxable distribution, trading stock, variable principal debt instrument*
+*Defined in this Act: absolute value, accounting period, adjusted tax value, amount, annual gross income, arrangement, associated person, attributable CFC amount, attributable FIF income method, attributed CFC income, attributed CFC loss, attributing interest, branch equivalent loss, business, CFC, close of trading spot exchange rate, Commissioner, consideration, consolidation rules, deduction, depreciation loss, dividend, exempt income, FIF, FIF income, finance lease, financial arrangement, financial arrangements rules, foreign company, GST, GST payable, income, income interest, income tax, income year, input tax, lease, life insurance, loss, mineral, net attributable CFC income, net attributable CFC loss, net income, net loss, New Zealand, New Zealand resident, non-attributing active CFC, non-complying trust, non-resident, output tax, pay, petroleum, request, resident in New Zealand, share, shareholder, specified lease, tax, taxable distribution, trading stock, variable principal debt instrument*
 
 ## History
 
@@ -278,6 +278,7 @@
 - Section EX 21(13)﻿(dc): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(13)﻿(f): amended (with effect on 1 April 2011), on 17 July 2013, by section 51(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 21(13)﻿(f): amended (with effect on 1 April 2011), on 17 July 2013, by section 51(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 21(13)﻿(j): amended (with effect on 1 April 2020), on 30 March 2021, by section 51(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EX 21(14)﻿(a): amended, on 1 April 2018, by section 83(1) (and see section 83(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 21(15): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 161(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(15): amended (with effect on 1 April 2008), on 6 October 2009, by section 161(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -286,9 +287,10 @@
 - Section EX 21(17) heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(17): repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(24)﻿(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(26): amended (with effect on 2 November 2012), on 30 March 2021, by section 51(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EX 21(26): amended (with effect on 1 April 2008), on 7 December 2009, by section 26(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(11)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(11)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21(26): amended (with effect on 1 April 2008), on 7 December 2009, by section 26(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21(28): amended, on 1 April 2014, by section 52 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EX 21(29): amended, on 1 April 2018, by section 83(2) (and see section 83(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 21(31): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 23(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -304,6 +306,7 @@
 - Section EX 21 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 23(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21 list of defined terms *attributed repatriation*: repealed, on 24 February 2016, by section 139(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 21 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(16)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *life insurance rules*: repealed (with effect on 2 November 2012), on 30 March 2021, by section 51(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EX 21 list of defined terms *net attributable CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms *net attributable CFC loss*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms *non-attributing active CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

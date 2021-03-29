@@ -6,7 +6,7 @@
 
 ### Treatment as tax loss component
 
-- **(1B)** For the purposes of the application of sections IA 5, IA 6, IA 9, and IA 10, a ring-fenced tax loss under this section is treated as if it were a tax loss component.
+- **(1B)** For the purposes of the application of sections IA 5, IA 6, IA 9, and IA 10, and subpart IB (Carrying forward companies’ loss balances: continuity of business activities), a ring-fenced tax loss under this section is treated as if it were a tax loss component.
 
 ### Tax losses of LAQCs
 
@@ -57,6 +57,7 @@
 
 - Section IA 7(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 59(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 59(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 7(1B): amended (with effect on 1 April 2020), on 30 March 2021, by section 97(1) (and see section 97(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8)
 - Section IA 7(2) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7(2): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7(3) heading: repealed, on 1 July 2010, pursuant to section 296(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

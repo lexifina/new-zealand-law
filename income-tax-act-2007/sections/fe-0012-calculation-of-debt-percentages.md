@@ -7,13 +7,13 @@
 
 ### Requirement for worldwide group
 
-- **(2)** If the debt percentage of the New Zealand group is, as applicable, more than 60% as described in section FE 5(1)﻿(a), or more than 75% as described in section FE 5(1)﻿(b), then the entity must calculate the debt percentage of their worldwide group under the rules set out in sections FE 17 and FE 18.
+- **(2)** If the debt percentage of the New Zealand group is, as applicable, more than 60% as described in section FE 5(1)﻿(a) or (ab), or more than 75% as described in section FE 5(1)﻿(b), then the entity must calculate the debt percentage of their worldwide group under the rules set out in sections FE 17 and FE 18.
 
 ### Debt percentage of group
 
-- **(3)** A debt percentage of a group is the amount calculated, on a consolidated basis and for an income year or accounting year as applicable, using the formula—
+- **(3)** A group has a debt percentage equal to zero, except if the amount of the item group assets given by subsection (3B)﻿(b) exceeds the amount of the item non-debt liabilities given by subsection (3B)﻿(c), when the group has a debt percentage calculated, on a consolidated basis for an income year or accounting year as applicable, using the formula—
 
-> group debt ÷ (group assets − non-debt liabilities).
+> group debt ÷ (group assets – non-debt liabilities).
 
 ### Definition of items in formula
 
@@ -52,10 +52,11 @@
 
 - Section FE 12(1): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 46(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 12(1): amended (with effect on 30 June 2009), on 6 October 2009, by section 212(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12(2): amended (with effect on 1 July 2018), on 30 March 2021, by section 65(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 12(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 89(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 12(2): amended (with effect on 30 June 2009), on 6 October 2009, by section 212(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(3) heading: replaced, on 1 July 2018, by section 27(1) (and see section 27(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section FE 12(3): replaced, on 1 July 2018, by section 27(1) (and see section 27(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 12(3): replaced (with effect on 1 July 2018), on 30 March 2021, by section 65(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 12(3B) heading: inserted, on 1 July 2018, by section 27(1) (and see section 27(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 12(3B): inserted, on 1 July 2018, by section 27(1) (and see section 27(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 12(5) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 212(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

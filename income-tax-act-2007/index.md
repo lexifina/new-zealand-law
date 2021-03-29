@@ -100,7 +100,7 @@
 
 *Land*
 
-- [Section CB 6A: Disposal within 5 years: bright-line test for residential land](sections/cb-0006a-disposal-within-5-years-bright-line-test-for-residential-land.md)
+- [Section CB 6A: Disposal within 10 years: bright-line test for residential land](sections/cb-0006a-disposal-within-10-years-bright-line-test-for-residential-land.md)
 - [Section CB 6: Disposal: land acquired for purpose or with intention of disposal](sections/cb-0006-disposal-land-acquired-for-purpose-or-with-intention-of-disposal.md)
 - [Section CB 7: Disposal: land acquired for purposes of business relating to land](sections/cb-0007-disposal-land-acquired-for-purposes-of-business-relating-to-land.md)
 - [Section CB 8: Disposal: land used for landfill, if notice of election](sections/cb-0008-disposal-land-used-for-landfill-if-notice-of-election.md)
@@ -123,7 +123,7 @@
 
 *Exclusions for residential land*
 
-- [Section CB 16A: Main home exclusion for disposal within 5 years](sections/cb-0016a-main-home-exclusion-for-disposal-within-5-years.md)
+- [Section CB 16A: Main home exclusion for disposal within 10 years](sections/cb-0016a-main-home-exclusion-for-disposal-within-10-years.md)
 - [Section CB 16: Residential exclusion from sections CB 6 to CB 11](sections/cb-0016-residential-exclusion-from-sections-cb-6-to-cb-11.md)
 - [Section CB 17: Residential exclusion from sections CB 12 and CB 13](sections/cb-0017-residential-exclusion-from-sections-cb-12-and-cb-13.md)
 - [Section CB 18: Residential exclusion from section CB 14](sections/cb-0018-residential-exclusion-from-section-cb-14.md)
@@ -197,6 +197,8 @@
 
 #### Subpart CC: Income from holding property (excluding equity)
 
+> Heading: inserted (with effect on 1 January 2019), on 30 March 2021, by section 14(1) (and see section 14(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
 
 *Land use*
 
@@ -228,6 +230,10 @@
 *Hire purchase agreements*
 
 - [Section CC 13: Amounts paid in income years after hire purchase agreement ends](sections/cc-0013-amounts-paid-in-income-years-after-hire-purchase-agreement-ends.md)
+
+*IFRS leases*
+
+- [Section CC 14: NZ IFRS 16 leases](sections/cc-0014-nz-ifrs-16-leases.md)
 
 #### Subpart CD: Income from equity
 
@@ -391,6 +397,8 @@
 
 > Heading: inserted, on 1 July 2018, by section 6(1) (and see section 6(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
+> Heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 18(1) (and see section 18(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
 
 *Matching rules: revenue account property, prepayments, and deferred payments*
 
@@ -428,6 +436,10 @@
 *Financial instruments and hybrid mismatches*
 
 - [Section CH 12: Income from hybrid mismatch arrangement](sections/ch-0012-income-from-hybrid-mismatch-arrangement.md)
+
+*Feasibility expenditure clawback*
+
+- [Section CH 13: Feasibility expenditure clawback](sections/ch-0013-feasibility-expenditure-clawback.md)
 
 #### Subpart CO: Income from voluntary activities
 
@@ -958,6 +970,10 @@
 - [Section CZ 35: Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years](sections/cz-0035-treatment-of-backdated-payments-for-social-rehabilitation-200809-to-20.md) *(repealed)*
 - [Section CZ 35: Amounts derived by Te Kōwhatu Tū Moana](sections/cz-0035-amounts-derived-by-te-kowhatu-tu-moana.md)
 - [Section CZ 36: Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years](sections/cz-0036-treatment-of-backdated-payments-for-social-rehabilitation-200809-to-20.md)
+- [Section CZ 37: Income equalisation schemes](sections/cz-0037-income-equalisation-schemes.md)
+- [Section CZ 38: Disposals of trading stock to non-associates without business purpose](sections/cz-0038-disposals-of-trading-stock-to-non-associates-without-business-purpose.md)
+- [Section CZ 39: Disposal within 5 years: bright-line test for residential land: acquisition on or after 29 March 2018](sections/cz-0039-disposal-within-5-years-bright-line-test-for-residential-land-acquisit.md)
+- [Section CZ 40: Main home exclusion for bright-line: acquisition on or after 29 March 2018](sections/cz-0040-main-home-exclusion-for-bright-line-acquisition-on-or-after-29-march-2.md)
 
 ### Part D: Deductions
 
@@ -980,6 +996,8 @@
 
 > Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Heading: inserted (with effect on 1 January 2019), on 30 March 2021, by section 30(1) (and see section 30(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
 > Heading: repealed (with effect on 30 June 2009 and applying for a person and income years beginning on or after 1 July 2009, except if the person meets the following requirements: applying for a person and the 2015–16 and later income years if the person takes a tax position, for an income year beginning on or after 1 July 2009, inconsistent with section 49(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014, and in a tax return filed before 22 November 2013), on 30 June 2014, pursuant to section 49(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 > Heading: inserted, on 1 July 2018, by section 10(1) (and see section 10(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -991,6 +1009,8 @@
 > Heading: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 50(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 > Heading: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 76(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 32(1) (and see section 32(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 
 *Taxes and other amounts*
@@ -1044,6 +1064,7 @@
 
 - [Section DB 23: Cost of revenue account property](sections/db-0023-cost-of-revenue-account-property.md)
 - [Section DB 23B: Revenue account property: certain intra-group transactions](sections/db-0023b-revenue-account-property-certain-intra-group-transactions.md)
+- [Section DB 23C: Revenue account property: cost of some residential land reduced](sections/db-0023c-revenue-account-property-cost-of-some-residential-land-reduced.md)
 - [Section DB 24: Share losses](sections/db-0024-share-losses.md)
 - [Section DB 25: Cancellation of shares held as revenue account property](sections/db-0025-cancellation-of-shares-held-as-revenue-account-property.md)
 - [Section DB 26: Amount from profit-making undertaking or scheme and not already in income](sections/db-0026-amount-from-profit-making-undertaking-or-scheme-and-not-already-in-inc.md)
@@ -1103,6 +1124,10 @@
 
 - [Section DB 51B: Adjustments for leases that become finance leases](sections/db-0051b-adjustments-for-leases-that-become-finance-leases.md)
 
+*IFRS leases*
+
+- [Section DB 51C: NZ IFRS 16 leases](sections/db-0051c-nz-ifrs-16-leases.md)
+
 *Change to accounting practice*
 
 - [Section DB 52: Adjustment for change to accounting practice](sections/db-0052-adjustment-for-change-to-accounting-practice.md)
@@ -1155,6 +1180,11 @@
 
 - [Section DB 64: Capital contributions](sections/db-0064-capital-contributions.md)
 - [Section DB 65: Allowance for certain commercial buildings](sections/db-0065-allowance-for-certain-commercial-buildings.md) *(repealed)*
+
+*Feasibility expenditure*
+
+- [Section DB 66: Feasibility expenditure: spread deduction](sections/db-0066-feasibility-expenditure-spread-deduction.md)
+- [Section DB 67: Feasibility expenditure: immediate deduction](sections/db-0067-feasibility-expenditure-immediate-deduction.md)
 
 #### Subpart DC: Employee or contractor expenditure
 
@@ -2051,6 +2081,7 @@
 *Leases*
 
 - [Section EJ 10: Personal property lease payments](sections/ej-0010-personal-property-lease-payments.md)
+- [Section EJ 10B: IFRS leases](sections/ej-0010b-ifrs-leases.md)
 - [Section EJ 11: Amount paid by lessee for non-compliance with covenant for repair](sections/ej-0011-amount-paid-by-lessee-for-non-compliance-with-covenant-for-repair.md)
 
 *Petroleum mining*
@@ -2631,7 +2662,9 @@
 
 > Heading: inserted, on 30 March 2017 (applying for the 2015–16 and later income years), by section 93(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-> Heading: inserted, on 18 March 2019, by section 191 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+> Heading: inserted (with effect on 1 April 2017), on 30 March 2021, by section 57(1) (and see section 57(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+> Heading: repealed (with effect on 18 March 2019), on 30 March 2021, by section 58 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 
 *Life insurance*
@@ -2646,6 +2679,7 @@
 *Livestock*
 
 - [Section EZ 4: Valuation of livestock bailed or leased as at 2 September 1992](sections/ez-0004-valuation-of-livestock-bailed-or-leased-as-at-2-september-1992.md)
+- [Section EZ 4B: Cattle destroyed because of *Mycoplasma bovis*: spreading](sections/ez-0004b-cattle-destroyed-because-of-mycoplasma-bovis-spreading.md)
 - [Section EZ 5: Reduction: bloodstock not previously used for breeding in New Zealand: pre-1 August 2006](sections/ez-0005-reduction-bloodstock-not-previously-used-for-breeding-in-new-zealand-p.md)
 - [Section EZ 6: Reduction: broodmare previously used for breeding in New Zealand: pre-1 August 2006](sections/ez-0006-reduction-broodmare-previously-used-for-breeding-in-new-zealand-pre-1.md)
 - [Section EZ 6B: National minimum price threshold for 2019 calendar year](sections/ez-0006b-national-minimum-price-threshold-for-2019-calendar-year.md)
@@ -2787,9 +2821,14 @@
 - [Section EZ 78: Insurance for Hurunui/Kaikōura earthquake damage of property: treatment as disposal and reacquisition](sections/ez-0078-insurance-for-hurunui-kaikoura-earthquake-damage-of-property-treatment.md)
 - [Section EZ 79: Insurance for Hurunui/Kaikōura earthquake damage of property: limit on depreciation recovery income](sections/ez-0079-insurance-for-hurunui-kaikoura-earthquake-damage-of-property-limit-on.md)
 
+*Income equalisation schemes*
+
+- [Section EZ 80: Refund of excess deposit in main income equalisation account as consequence of election under section EZ 4B](sections/ez-0080-refund-of-excess-deposit-in-main-income-equalisation-account-as-conseq.md)
+- [Section EZ 81: Refund of excess deposit in adverse event income equalisation account as consequence of election under section EZ 4B](sections/ez-0081-refund-of-excess-deposit-in-adverse-event-income-equalisation-account.md)
+
 *Adverse event income equalisation accounts*
 
-- [Section EZ 80: Transfers of deposits when adverse event income equalisation accounts abolished](sections/ez-0080-transfers-of-deposits-when-adverse-event-income-equalisation-accounts.md)
+- [Section EZ 82: Transfers of deposits when adverse event income equalisation accounts abolished](sections/ez-0082-transfers-of-deposits-when-adverse-event-income-equalisation-accounts.md)
 
 ### Part F: Recharacterisation of certain transactions
 
@@ -3171,6 +3210,8 @@
 
 > Heading: inserted, on 1 July 2018, by section 36 of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
+> Heading: inserted (with effect on 17 March 2020), on 30 March 2021, by section 74 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
 
 *Debentures*
 
@@ -3197,6 +3238,10 @@
 *Interest apportionment rules*
 
 - [Section FZ 8: Transition period for amendments to interest apportionment rules](sections/fz-0008-transition-period-for-amendments-to-interest-apportionment-rules.md)
+
+*Trading stock*
+
+- [Section FZ 9: Transfers of trading stock to non-associates, donee organisations, or public authorities](sections/fz-0009-transfers-of-trading-stock-to-non-associates-donee-organisations-or-pu.md)
 
 ### Part G: Avoidance and non-market transactions
 
@@ -3239,7 +3284,10 @@
 
 *Arrangements involving tax losses*
 
-- [Section GB 3: Arrangements for carrying forward loss balances: companies](sections/gb-0003-arrangements-for-carrying-forward-loss-balances-companies.md)
+- [Section GB 3: Arrangements for carrying forward loss balances: companies’ ownership](sections/gb-0003-arrangements-for-carrying-forward-loss-balances-companies-ownership.md)
+- [Section GB 3BA: Arrangements for carrying forward loss balances: companies’ business activities](sections/gb-0003ba-arrangements-for-carrying-forward-loss-balances-companies-business-act.md)
+- [Section GB 3BAB: Arrangements to inject income into companies carrying forward loss balances](sections/gb-0003bab-arrangements-to-inject-income-into-companies-carrying-forward-loss-bal.md)
+- [Section GB 3BAC: Arrangements to shift expenditure from companies carrying forward loss balances](sections/gb-0003bac-arrangements-to-shift-expenditure-from-companies-carrying-forward-loss.md)
 - [Section GB 3B: Arrangements for carrying back net losses: companies](sections/gb-0003b-arrangements-for-carrying-back-net-losses-companies.md)
 - [Section GB 4: Arrangements for grouping tax losses: companies](sections/gb-0004-arrangements-for-grouping-tax-losses-companies.md)
 
@@ -3425,6 +3473,8 @@
 - [Section GZ 1: Limitation on section GB 20: petroleum and mineral mining arrangements](sections/gz-0001-limitation-on-section-gb-20-petroleum-and-mineral-mining-arrangements.md)
 - [Section GZ 2: Arrangements involving cancellation of conduit tax relief credits](sections/gz-0002-arrangements-involving-cancellation-of-conduit-tax-relief-credits.md) *(repealed)*
 - [Section GZ 3: Donations of trading stock for relief of Canterbury earthquakes](sections/gz-0003-donations-of-trading-stock-for-relief-of-canterbury-earthquakes.md)
+- [Section GZ 4: Disposals of trading stock to donee organisations or public authorities](sections/gz-0004-disposals-of-trading-stock-to-donee-organisations-or-public-authoritie.md)
+- [Section GZ 5: Disposals of trading stock to non-associates](sections/gz-0005-disposals-of-trading-stock-to-non-associates.md)
 
 ### Part H: Taxation of certain entities
 
@@ -4069,12 +4119,22 @@
 - [Section IA 3: Using tax losses in tax year](sections/ia-0003-using-tax-losses-in-tax-year.md)
 - [Section IA 3B: Tax losses and procedures under Insolvency Act 2006](sections/ia-0003b-tax-losses-and-procedures-under-insolvency-act-2006.md)
 - [Section IA 4: Using loss balances carried forward to tax year](sections/ia-0004-using-loss-balances-carried-forward-to-tax-year.md)
-- [Section IA 5: Restrictions on companies’ loss balances carried forward](sections/ia-0005-restrictions-on-companies-loss-balances-carried-forward.md)
+- [Section IA 5: Restrictions on companies’ loss balances carried forward: continuity of ownership](sections/ia-0005-restrictions-on-companies-loss-balances-carried-forward-continuity-of.md)
 - [Section IA 6: Restrictions on companies grouping tax losses](sections/ia-0006-restrictions-on-companies-grouping-tax-losses.md)
 - [Section IA 7: Restrictions relating to ring-fenced tax losses](sections/ia-0007-restrictions-relating-to-ring-fenced-tax-losses.md)
 - [Section IA 8: Restrictions relating to schedular income](sections/ia-0008-restrictions-relating-to-schedular-income.md)
 - [Section IA 9: Ordering rules](sections/ia-0009-ordering-rules.md)
 - [Section IA 10: Amended assessments](sections/ia-0010-amended-assessments.md)
+
+#### Subpart IB: Carrying forward companies’ loss balances: continuity of business activities
+
+> Subpart IB: inserted (with effect on 1 April 2020), on 30 March 2021, by section 99(1) (and see section 99(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+- [Section IB 1: Purpose](sections/ib-0001-purpose.md)
+- [Section IB 2: Meaning of ownership continuity breach](sections/ib-0002-meaning-of-ownership-continuity-breach.md)
+- [Section IB 3: When tax loss components of companies carried forward despite ownership continuity breach](sections/ib-0003-when-tax-loss-components-of-companies-carried-forward-despite-ownershi.md)
+- [Section IB 4: Business continuity period](sections/ib-0004-business-continuity-period.md)
+- [Section IB 5: When group companies treated as single company](sections/ib-0005-when-group-companies-treated-as-single-company.md)
 
 #### Subpart IC: Grouping tax losses
 
@@ -4840,7 +4900,7 @@
 - [Section OB 49: ICA replacement payment by company under share-lending arrangement](sections/ob-0049-ica-replacement-payment-by-company-under-share-lending-arrangement.md)
 - [Section OB 50: ICA returning share transfer](sections/ob-0050-ica-returning-share-transfer.md)
 - [Section OB 51: ICA credit transfer by company](sections/ob-0051-ica-credit-transfer-by-company.md)
-- [Section OB 52: ICA imputation credit of consolidated imputation group](sections/ob-0052-ica-imputation-credit-of-consolidated-imputation-group.md)
+- [Section OB 52: ICA transfer to consolidated imputation group](sections/ob-0052-ica-transfer-to-consolidated-imputation-group.md)
 - [Section OB 53: ICA debit on resident’s restricted amalgamation](sections/ob-0053-ica-debit-on-residents-restricted-amalgamation.md)
 - [Section OB 54: ICA tax advantage arrangement](sections/ob-0054-ica-tax-advantage-arrangement.md)
 - [Section OB 55: ICA retrospective imputation credit](sections/ob-0055-ica-retrospective-imputation-credit.md)
@@ -5418,7 +5478,7 @@
 - [Section OP 19: Consolidated ICA transfer from group’s FDP account](sections/op-0019-consolidated-ica-transfer-from-groups-fdp-account.md) *(repealed)*
 - [Section OP 20: Consolidated ICA transfer from group company’s policyholder credit account](sections/op-0020-consolidated-ica-transfer-from-group-companys-policyholder-credit-acco.md) *(repealed)*
 - [Section OP 21: Consolidated ICA transfer from group’s policyholder credit account](sections/op-0021-consolidated-ica-transfer-from-groups-policyholder-credit-account.md) *(repealed)*
-- [Section OP 22: Consolidated ICA group company’s credit](sections/op-0022-consolidated-ica-group-companys-credit.md)
+- [Section OP 22: Consolidated ICA transfer from group company’s ICA](sections/op-0022-consolidated-ica-transfer-from-group-companys-ica.md)
 - [Section OP 23: Consolidated ICA elimination of double debit](sections/op-0023-consolidated-ica-elimination-of-double-debit.md)
 - [Section OP 24: Consolidated ICA reversal of tax advantage arrangement](sections/op-0024-consolidated-ica-reversal-of-tax-advantage-arrangement.md)
 - [Section OP 25: Consolidated ICA non-resident withholding tax withheld](sections/op-0025-consolidated-ica-non-resident-withholding-tax-withheld.md)

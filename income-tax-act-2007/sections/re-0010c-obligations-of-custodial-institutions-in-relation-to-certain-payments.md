@@ -17,7 +17,7 @@
 
 ### Obligation to withhold
 
-- **(3)** At the time the payment or transfer is made and to the extent to which the amount of tax has not already been withheld, the custodial institution that makes the payment to the end investor must withhold RWT for the payment and pay it to the Commissioner.
+- **(3)** At the time the payment or transfer is made and to the extent to which the amount of tax has not already been withheld, the custodial institution that makes the payment to the end investor must withhold the amount of tax for the payment and pay it to the Commissioner.
 
 ### Agreements to transfer withholding obligations: outsourcing withholding
 
@@ -35,11 +35,7 @@
 
   - **(a)** that holds financial assets or financial instruments as a bare trustee on account for another person; and
 
-  - **(b)** whose activities,—
-
-    - **(i)** for a resident entity, are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Reserve Bank of New Zealand Act 1989:
-
-    - **(ii)** for a non-resident entity, other than an institution that is carrying on a business in New Zealand through a fixed establishment in New Zealand, are supervised or regulated under corresponding legislation in the relevant jurisdiction, or legislation that is substantially similar.
+  - **(b)** whose activities are supervised or regulated under the Financial Markets Conduct Act 2013, the Financial Markets Authority Act 2011, the Financial Advisers Act 2008, or the Reserve Bank of New Zealand Act 1989, or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 ### Meaning of end investor
 
@@ -72,3 +68,5 @@
 ## History
 
 - Section RE 10C: inserted, on 1 April 2020, by section 181 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RE 10C(3): amended (with effect on 1 April 2020), on 30 March 2021, by section 132(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section RE 10C(6)﻿(b): replaced (with effect on 1 April 2020), on 30 March 2021, by section 132(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

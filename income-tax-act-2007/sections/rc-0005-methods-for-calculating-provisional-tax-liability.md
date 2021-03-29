@@ -78,10 +78,10 @@
 
 ### Life insurance business
 
-- **(8)** A person who carries on a business of providing life insurance and who is liable for income tax under the life insurance rules, must at the time they determine their provisional tax liability provide the Commissioner with details of the calculation of that liability.
+- **(8)** A person who carries on a business of providing life insurance and who is liable for income tax under the rules for life insurers, must at the time they determine their provisional tax liability provide the Commissioner with details of the calculation of that liability.
   In particular, they must detail the extent to which the amount of provisional tax relates to the policyholder base.
 
-*Defined in this Act: AIM-capable accounting system, amount, annual gross income, business, Commissioner, corresponding income year, GST ratio, income tax, instalment date, large business AIM-capable system, life insurance, life insurance rules, notify, pay, policyholder base, provisional tax, residual income tax, return of income, shortfall penalty, tax year, taxpayer, transitional year*
+*Defined in this Act: AIM-capable accounting system, amount, annual gross income, business, Commissioner, corresponding income year, GST ratio, income tax, instalment date, large business AIM-capable system, life insurance, notify, pay, policyholder base, provisional tax, residual income tax, return of income, shortfall penalty, tax year, taxpayer, transitional year*
 
 ## History
 
@@ -96,9 +96,11 @@
 - Section RC 5(5B)﻿(a): replaced, on 1 April 2019, by section 248(1) (and see section 248(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RC 5(5C) heading: inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5(5C): inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5(8): amended (with effect on 2 November 2012), on 30 March 2021, by section 129(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RC 5 list of defined terms *AIM-capable accounting system*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
 - Section RC 5 list of defined terms *annual gross income*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
 - Section RC 5 list of defined terms *large business AIM-capable system*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms *life insurance rules*: repealed (with effect on 2 November 2012), on 30 March 2021, by section 129(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RC 5 list of defined terms *shortfall penalty*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
 - Section RC 5 list of defined terms *taxpayer*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
 - Section RC 5 list of defined terms *transitional year*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)

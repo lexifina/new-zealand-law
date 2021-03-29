@@ -2,7 +2,7 @@
 
 ### Terms used in this section
 
-- **(1)** This section provides that a person who has taxable income in the 2018–19 or 2019–20 income year and a net loss in the following income year may choose to reduce the taxable income in the first year by an amount, which is treated as being an available tax loss that can be used in the first income year, and subtracting the same amount from the net loss that would otherwise be available in the second income year, subject to restrictions that are expressed in terms of—
+- **(1)** This section provides that a person who has taxable income in the 2018–19 or 2019–20 income year, or is in a group of companies with a person who has taxable income in 1 of those years, and has a net loss in the following income year may choose to reduce the taxable income in the first year by an amount, which is treated as being an available tax loss that can be used in the first income year, and subtracting the same amount from the net loss that would otherwise be available in the second income year, subject to restrictions that are expressed in terms of—
 
   - **(a)** the *offset years*, which refers to the period of 2 years that is affected by the election and begins with either the 2018–19 or the 2019–20 income year:
 
@@ -24,7 +24,7 @@
 
 ### Who may make election under this section: general rule
 
-- **(2)** A person, other than a person who is a member of a wholly-owned group of companies during the offset ownership period, may make an election under this section for the period consisting of 2 income years beginning with the 2018–19 or the 2019–2020 income year if,—
+- **(2)** A person, other than a person who is a member of a group of companies during the offset ownership period, may make an election under this section for the period consisting of 2 income years beginning with the 2018–19 or the 2019–2020 income year if,—
 
   - **(a)** in the absence of an election under this section, the person would have an amount of taxable income remaining in the taxable income year after subtracting the total amount of charitable donations for which the person has a tax credit for the taxable year under subpart LD (Tax credits for gifts and donations); and
 
@@ -34,13 +34,13 @@
 
   - **(d)** when the person is a company, the person meets the requirements relating to continuity of ownership given by section IA 5 or IP 3 (which give the requirements for companies to carry forward loss balances) during the offset ownership period.
 
-### Who may make election under this section: rule for member of wholly-owned group
+### Who may make election under this section: rule for member of group of companies
 
-- **(3)** A person who is a member of a wholly-owned group of companies during the offset ownership period may make an election under this section for the offset years if,—
+- **(3)** A person who is a member of a group of companies during the offset ownership period may make an election under this section for the offset years if,—
 
   - **(a)** in the absence of an election under this section, the person would have a net loss in the net loss year; and
 
-  - **(b)** in the absence of an election under this section, an excess of net loss would remain for the loss ownership period if the total amount of the net loss of the person and the other group members were reduced by the total amount of the net income of the person and the other group members for which the other group members have not used non-refundable tax credits to meet income tax liabilities; and
+  - **(b)** for a person who is a member of a wholly-owned group, in the absence of an election under this section, an excess of net loss would remain for the loss ownership period if the total amount of the net loss of the person and the other members of the wholly-owned group were reduced by the total amount of the net income of the person and the other members of the wholly-owned group for which the other members of the wholly-owned group have not used non-refundable tax credits to meet income tax liabilities; and
 
   - **(c)** the person meets the requirements relating to continuity of ownership given by section IA 5 or IP 3 during the offset ownership period.
 
@@ -133,7 +133,13 @@
 ## History
 
 - Section IZ 8: inserted (with effect on 15 April 2020), on 30 April 2020, by section 11(1) (and see section 11(2) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section IZ 8(1): amended (with effect on 15 April 2020), on 30 March 2021, by section 114(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IZ 8(1): amended (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8(2): amended (with effect on 15 April 2020), on 30 March 2021, by section 114(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IZ 8(2)﻿(c): amended (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section IZ 8(3) heading: amended (with effect on 15 April 2020), on 30 March 2021, by section 114(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IZ 8(3): amended (with effect on 15 April 2020), on 30 March 2021, by section 114(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IZ 8(3)﻿(b): amended (with effect on 15 April 2020), on 30 March 2021, by section 114(5) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section IZ 8(3)﻿(b): amended (with effect on 15 April 2020), on 30 March 2021, by section 114(6) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IZ 8(8)﻿(c): amended (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section IZ 8 list of defined terms *qualifying individual*: repealed (with effect on 15 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).

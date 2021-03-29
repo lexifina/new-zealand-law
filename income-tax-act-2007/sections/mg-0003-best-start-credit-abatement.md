@@ -26,8 +26,9 @@
 
 - **(3)** The amounts in subsection (2)﻿(a) may be changed as prescribed by the Governor-General by Order in Council under section MF 7 (Orders in Council).
 
-*Defined in this Act: amount, Best Start credit abatement, Best Start tax credit, civil union partner, de facto partner, dependent child, entitlement period, family scheme income, income-tested benefit, protected Best Start tax credit, relationship period, spouse*
+*Defined in this Act: amount, Best Start credit abatement, Best Start tax credit, civil union partner, de facto partner, dependent child, entitlement period, family scheme income, protected Best Start tax credit, relationship period, spouse*
 
 ## History
 
 - Section MG 3: inserted, on 1 July 2018, by section 22 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MG 3 list of defined terms *income-tested benefit*: repealed, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

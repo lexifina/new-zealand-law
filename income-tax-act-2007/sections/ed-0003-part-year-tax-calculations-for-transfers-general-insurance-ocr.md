@@ -20,7 +20,7 @@
 
 ### Part-year calculations for transfers: description
 
-- **(3)** For calculating their income tax liability for the tax year that corresponds to the income year, the transferor and transferee treat references, in sections CR 4 and DW 4 and in the new life insurance rules, to an income year or a tax year as if they are references to 2 separate tax years and corresponding income years (the *part-years*) within that tax year.
+- **(3)** For calculating their income tax liability for the tax year that corresponds to the income year, the transferor and transferee treat references, in sections CR 4 and DW 4 and in the rules for life insurers, to an income year or a tax year as if they are references to 2 separate tax years and corresponding income years (the *part-years*) within that tax year.
 
 ### Part-year calculations for transfers: effect
 
@@ -36,3 +36,4 @@
 - Section ED 3(1B): inserted, on 1 April 2014, by section 47(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section ED 3(2): amended, on 1 April 2014, by section 47(3)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section ED 3(2): amended, on 1 April 2014, by section 47(3)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section ED 3(3): amended (with effect on 2 November 2012), on 30 March 2021, by section 34 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

@@ -30,24 +30,41 @@
 
   - **(b)** the part is to be allocated equally to the income year in which they incurred the expenditure and the following income years in which the person carried on the business.
 
-### Notice
+### How elections made
 
-- **(5)** The following provisions apply to an allocation for the purposes of subsections (2) and (4):
+- **(5)** An election under this section is made as follows:
 
-  - **(a)** for subsection (2), the person must give the Commissioner notice of the allocation within the time within which the person is required to file a return of income for the income year to which they allocated the expenditure:
+  - **(a)** a person makes an election under subsection (2) by taking a tax position on that basis in their return of income for the income year to which they choose to allocate some or all of the expenditure:
 
-  - **(b)** for subsection (4), the person must give the Commissioner notice of the allocation within the time within which the person is required to file a return of income for the income year in which the person ceases to carry on the business:
+  - **(b)** a person makes an election under subsection (4),—
 
-  - **(c)** for subsection (2) or (4), the Commissioner may allow a longer time in any case or class of cases:
+    - **(i)** paragraph (a), by taking a tax position on that basis in their return of income for the income year in which the person ceases to carry on the business:
 
-  - **(d)** for subsection (2), the person must not revoke the allocation.
+    - **(ii)** paragraph (b), by notifying the Commissioner of the allocation within the time within which the person is required to file a return of income for the income year in which the person ceases to carry on the business.
+
+### Extension of time: elections under subsection (4)﻿(b)
+
+- **(5B)** The Commissioner may extend the time limit imposed under subsection (5)﻿(b)﻿(ii) in any case or class of cases.
 
 ### Personal representative
 
 - **(6)** An election under subsection (4) may be made by a deceased’s personal representative.
 
-*Defined in this Act: business, Commissioner, deduction, income year, New Zealand, notice, return of income*
+### Elections under subsection (2) irrevocable
+
+- **(7)** An election made under subsection (2) cannot be revoked.
+
+*Defined in this Act: business, Commissioner, deduction, income year, New Zealand, notify, return of income, tax position*
 
 ## History
 
 - Section EJ 3(1)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EJ 3(5) heading: replaced (with effect on 1 April 2020), on 30 March 2021, by section 42(1) (and see section 42(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3(5): replaced (with effect on 1 April 2020), on 30 March 2021, by section 42(1) (and see section 42(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3(5B) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 42(1) (and see section 42(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3(5B): inserted (with effect on 1 April 2020), on 30 March 2021, by section 42(1) (and see section 42(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3(7) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 42(2) (and see section 42(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3(7): inserted (with effect on 1 April 2020), on 30 March 2021, by section 42(2) (and see section 42(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3 list of defined terms *notice*: repealed (with effect on 1 April 2020), on 30 March 2021, by section 42(3)﻿(b) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3 list of defined terms *notify*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 42(3)﻿(a) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 3 list of defined terms *tax position*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 42(3)﻿(a) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

@@ -72,7 +72,7 @@
 
   - **(a)** a gratuitous payment as described in paragraph (a) of the definition of **pension** in section CF 1(2) (Benefits, pensions, compensation, and government grants):
 
-  - **(b)** an income-tested benefit:
+  - **(b)** a main benefit:
 
   - **(bb)** a veteran's pension, other than a veteran's pension paid under section 182 of the Veterans' Support Act 2014:
 
@@ -106,7 +106,7 @@
 
 - **(10)** An unrepaid PAYE income overpayment that is treated as salary or wages under section RD 8B(2)﻿(a) is included in salary or wages.
 
-*Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employee, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, New Zealand superannuation, pay, salary or wages, schedular payment, unrepaid PAYE income overpayment, veteran’s pension*
+*Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employee, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, main benefit, New Zealand superannuation, pay, salary or wages, schedular payment, unrepaid PAYE income overpayment, veteran’s pension*
 
 ## History
 
@@ -125,7 +125,7 @@
 - Section RD 5(5B) heading: inserted (with effect on 1 April 2013), on 27 February 2014, by section 123(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RD 5(5B): inserted, on 23 November 2010, by section 24(3) of the Governor-General Act 2010 (2010 No 122).
 - Section RD 5(6)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 5(6)﻿(b): substituted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 5(6)﻿(b): replaced, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 5(6)﻿(bb): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)﻿(bb): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section RD 5(6)﻿(bc): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -148,5 +148,7 @@
 - Section RD 5 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 504(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms *employee*: inserted (with effect on 1 April 2008), on 27 February 2014, by section 123(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RD 5 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 504(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5 list of defined terms *income-tested benefit*: repealed, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 5 list of defined terms *living alone payment*: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section RD 5 list of defined terms *main benefit*: inserted, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RD 5 list of defined terms *unrepaid PAYE income overpayment*: inserted, on 1 April 2019, by section 252(4) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -58,15 +58,15 @@
 
     - **(i)** through the application of either of sections CW 9 and CW 10 (which relate to income from equity); or
 
-    - **(ii)** under section CW 27 (Certain income derived by transitional resident); or
+    - **(ii)** under section CW 27 (Certain income derived by transitional resident):
 
     - **(iii)**
 
-  - **(b)** an amount treated as a dividend under—
+  - **(b)** an amount—
 
-    - **(i)** section CB 34(5)﻿(a) (Amounts derived by members from mutual associations); or
+    - **(i)** of an association rebate that is excluded from being a dividend by section CB 34(5)﻿(a) (Amounts derived by members from mutual associations); or
 
-    - **(ii)** sections GB 23 to GB 25 (which relate to excessive remuneration):
+    - **(ii)** that is payable to a person by a company and is treated as being a dividend by sections GB 23 to GB 25 (which relate to excessive remuneration):
 
   - **(bb)** a dividend from a portfolio investment entity:
 
@@ -107,7 +107,7 @@
 - **(8)** The RWT substitution payment is treated as an amount of resident passive income that is beneficiary income, with the same nature as the RPI beneficiary income.
   There is no liability or obligation to withhold RWT in relation to the RWT substitution payment.
 
-*Defined in this Act: amount, beneficiary, beneficiary income, building society, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, fully imputed, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT-exempt status, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share*
+*Defined in this Act: amount, association rebate, beneficiary, beneficiary income, building society, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, fully imputed, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT-exempt status, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share*
 
 ## History
 
@@ -119,6 +119,7 @@
 - Section RE 2(3)﻿(i): inserted, on 30 June 2014, by section 140(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RE 2(5)﻿(a)﻿(i): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 127(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RE 2(5)﻿(a)﻿(iii): repealed, on 1 April 2020, by section 218(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 2(5)﻿(b): replaced (with effect on 1 April 2008), on 30 March 2021, by section 131(1) (and see section 131(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RE 2(5)﻿(bb): inserted (with effect from 1 April 2008), on 29 May 2008, by section 44(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2(5)﻿(c): repealed (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 146(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 2(5)﻿(d): amended, on 1 April 2020, by section 218(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -134,6 +135,7 @@
 - Section RE 2(7): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by section 124(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RE 2(8) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by section 124(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RE 2(8): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by section 124(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RE 2 list of defined terms *association rebate*: inserted (with effect on 1 April 2008), on 30 March 2021, by section 131(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RE 2 list of defined terms *attributed repatriation*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RE 2 list of defined terms *beneficiary*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 124(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RE 2 list of defined terms *combined imputation and FDP ratio*: repealed, on 1 April 2017, by section 265(4)﻿(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

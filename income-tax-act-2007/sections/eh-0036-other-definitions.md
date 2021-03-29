@@ -22,7 +22,7 @@ In the main income equalisation scheme,—
 
 - **(a)** means a main deposit; and
 
-- **(b)** includes, for the purposes of sections EH 6(2) to (4) and EH 10 to EH 33, interest that is added to a main deposit under section EH 6(5)
+- **(b)** includes, for the purposes of sections EH 6(2) to (4), EH 10 to EH 33, and EZ 80(3) and (7)﻿(b), interest that is added to a main deposit under section EH 6(5)
 
 **fishing business** includes a business of—
 
@@ -46,4 +46,5 @@ In the main income equalisation scheme,—
 
 ## History
 
+- Section EH 36 *deposit* paragraph (b): amended, on 30 March 2021, by section 40 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EH 36 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

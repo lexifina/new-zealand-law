@@ -2,7 +2,7 @@
 
 In this subpart,—
 
-**land sales provisions** means sections CB 6A to CB 15 (which relate to amounts derived from disposals of land)
+**land sales provisions** means sections CB 6A to CB 15 and CZ 39 (which relate to amounts derived from disposals of land)
 
 **residential income** means the following amounts that a person derives for an income year in relation to residential land:
 
@@ -36,12 +36,16 @@ In this subpart,—
 
 - **(a)** means residential land for which a person who owns the land is allowed a deduction relating to the use or disposal of the land; and
 
-- **(b)** includes land that, for a time in an income year, is residential land.
+- **(b)** includes land that, for a time in an income year, is residential land; and
+
+- **(c)** does not include properties that are excluded from the application of section EL 4 by sections EL 9, EL 10, EL 11, EL 12, and EL 13.
 
 *Defined in this Act: acquire, amount, close company, deduction, depreciation recovery income, dispose, income, income year, land sales provisions, look-through company, net income, own, partnership, residential income, residential land, residential land-rich entity, residential portfolio, residential rental property, tax year, trustee*
 
 ## History
 
 - Section EL 3: inserted (with effect on 1 April 2019), on 26 June 2019, by section 62(1) (and see section 62(2) and (3) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section EL 3 *land sales provisions*: amended (with effect on 1 April 2019), on 23 March 2020, by section 106(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 3 *land sales provisions*: amended (with effect on 27 March 2021), on 30 March 2021, by section 46(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EL 3 *residential income* paragraph (d): amended (with effect on 1 April 2019), on 23 March 2020, by section 106(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section EL 3 *residential rental property* paragraph (b): amended (with effect on 1 April 2019), on 30 March 2021, by section 46(2)﻿(a) (and see section 46(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EL 3 *residential rental property* paragraph (c): inserted (with effect on 1 April 2019), on 30 March 2021, by section 46(2)﻿(b) (and see section 46(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

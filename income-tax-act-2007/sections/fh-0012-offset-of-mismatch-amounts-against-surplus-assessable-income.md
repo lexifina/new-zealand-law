@@ -12,7 +12,7 @@
 
 - **(3)** The person has an amount of surplus assessable income, for the mismatch situation and the income year, equal to the greater of zero and the amount calculated using the formula—
 
-> earlier + assessable + exempt − unrecognised − protected − deductions + status.
+> earlier + assessable + deductionless − unrecognised − protected − deductions + status.
 
 ### Definition of items in formula
 
@@ -22,9 +22,9 @@
 
   - **(b)** *assessable* is the amount of assessable income derived from the mismatch situation by the person in the income year:
 
-  - **(c)** *exempt* is zero, except for a person that is a hybrid entity resident in New Zealand and owned by a non-resident, for which it is the amount of income of the hybrid entity that—
+  - **(c)** *deductionless* is zero, except for a person that is a hybrid entity resident in New Zealand and owned by a non-resident, for which it is the amount of income of the hybrid entity that—
 
-    - **(i)** is exempt income under section CW 10 (Dividend within New Zealand wholly-owned group); and
+    - **(i)** is exempt income under section CW 10 (Dividend within New Zealand wholly-owned group) or excluded income under section CX 60 (Intra-group transactions); and
 
     - **(ii)** for an owner of the hybrid entity, is income subject to tax under the taxation law of another country or territory without a credit for tax, other than a withholding tax on the dividend, paid by the person paying the dividend:
 
@@ -66,7 +66,7 @@
 
 ### Offset of mismatch amount against surplus assessable income of group company
 
-- **(10)** A company (the *offset company*) resident in New Zealand may set off in an income year a mismatch amount from a mismatch situation against surplus assessable income of another company (the *group company*) resident in New Zealand from another mismatch situation (the *income situation*) if—
+- **(10)** A company (the *offset company*) may set off in an income year a mismatch amount from a mismatch situation against surplus assessable income of another company (the *group company*) from another mismatch situation (the *income situation*) if—
 
   - **(a)** the companies are in the same wholly-owned group when the mismatch amount and the surplus assessable income arise; and
 
@@ -79,4 +79,8 @@
 ## History
 
 - Section FH 12: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 12(3) formula: amended (with effect on 1 July 2018), on 30 March 2021, by section 69(1) (and see section 69(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FH 12(4)﻿(c): amended (with effect on 1 July 2018), on 30 March 2021, by section 69(2) (and see section 69(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FH 12(4)﻿(c)﻿(i): amended (with effect on 1 July 2018), on 30 March 2021, by section 69(3) (and see section 69(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FH 12(4)﻿(d): amended (with effect on 1 July 2018), on 18 March 2019, by section 199(1) (and see section 199(2) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FH 12(10): amended (with effect on 1 July 2018), on 30 March 2021, by section 69(4) (and see section 69(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

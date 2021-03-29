@@ -18,6 +18,8 @@ Electricity Corporation of New Zealand Limited
 
 Government Property Services Limited
 
+Housing New Zealand Build Limited
+
 Housing New Zealand Limited
 
 Kāinga Ora–Homes and Communities
@@ -49,6 +51,8 @@ Works and Development Services Corporation (NZ)
 > Schedule 36 Part A Crown Forestry Management Limited: repealed, on 1 December 2015, by section 23 of the Finance Act (No 2) 1988 (1988 No 128).
 
 > Schedule 36 Part A Genesis Energy Limited: repealed, on 7 March 2014, by section 10(1) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+
+> Schedule 36 Part A Housing New Zealand Build Limited: inserted (with effect on 23 May 2018), on 30 March 2021, by section 140 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 > Schedule 36 Part A Housing New Zealand Corporation: repealed (with effect on 1 October 2019), on 23 March 2020, by section 190 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 

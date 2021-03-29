@@ -30,6 +30,8 @@
 
   - **(a)** an amount of income derived by a trustee of a trust in an income year in which the trust is a superannuation fund; or
 
+  - **(ab)** an amount of income derived by a trustee of a trust in an income year in which the trust is an approved unit trust referred to in clause 2 of the Income Tax Act (Exempt Unit Trusts) Order 1990; or
+
   - **(b)** an amount of income derived by a trustee that is income to which sections CC 3(2) (Financial arrangements) and EW 50 (Income when debt forgiven to trustee) apply; or
 
   - **(c)** an amount by which a tax credit of a beneficiary for resident withholding tax is reduced under section LB 3(6) (Tax credits for resident withholding tax); or
@@ -52,6 +54,7 @@
 - Section HC 6(1B) heading: inserted (with effect on 1 April 2009), on 7 December 2009, by section 43(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(1B): inserted (with effect on 1 April 2009), on 7 December 2009, by section 43(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(1C): inserted, on 29 March 2018 (with effect on 1 April 2008), by section 114(1) (and see section 114(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HC 6(2)﻿(ab): inserted, on 30 March 2021, by section 85(1) (and see section 85(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 6(2)﻿(b): amended, on 29 March 2018 (with effect on 1 April 2008), by section 114(2) (and see section 114(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 6(2)﻿(c): inserted, on 29 March 2018 (with effect on 1 April 2008), by section 114(2) (and see section 114(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 6(2)﻿(d): inserted, on 29 March 2018 (with effect on 1 April 2008), by section 114(2) (and see section 114(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

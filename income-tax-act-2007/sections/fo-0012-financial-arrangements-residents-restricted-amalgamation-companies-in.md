@@ -10,7 +10,7 @@
 
   - **(c)** the method of calculating income and expenditure from the financial arrangement does not change after the amalgamation, and the amalgamated company’s return of income for the corresponding tax year is made on this basis; and
 
-  - **(d)** sections IA 3 to IA 6 and subpart ID (which relate to tax losses of companies and consolidated groups) do not apply to allow the amalgamating company to carry a loss balance forward from an earlier tax year for use in the tax year corresponding to the income year except if section IE 2 (Treatment of tax losses by amalgamating company) allows all tax losses included in the loss balance, and arising from earlier tax years, to be attributed to the amalgamated company as a tax loss.
+  - **(d)** sections IA 3 to IA 6 and subparts IB and ID (which relate to tax losses of companies and consolidated groups) do not apply to allow the amalgamating company to carry a loss balance forward from an earlier tax year for use in the tax year corresponding to the income year except if section IE 2 (Treatment of tax losses by amalgamating company) allows all tax losses included in the loss balance, and arising from earlier tax years, to be attributed to the amalgamated company as a tax loss.
 
 ### Amalgamated company’s election
 
@@ -39,5 +39,6 @@
 
 ## History
 
+- Section FO 12(1)﻿(d): amended (with effect on 1 April 2020), on 30 March 2021, by section 72(1) (and see section 72(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FO 12(1)﻿(d): amended (with effect on 1 April 2008 and applying for the 2008–09 and later tax years), on 30 March 2017, by section 114(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FO 12 list of defined terms *consolidated group*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

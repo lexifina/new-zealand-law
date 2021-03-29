@@ -30,7 +30,11 @@
 
   - **(h)** section LS 3 (Tax credits for zero-rated investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 
-  - **(i)** section LS 4 (Tax credits for certain exiting investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
+  - **(i)** section LS 4 (Tax credits for certain exiting investors) and the person is not a natural person, or is a natural person who—
+
+    - **(i)** has the tax credit as a beneficiary of the trust:
+
+    - **(ii)** uses the tax credit in the calculation of their PIE schedular income under section HM 36B:
 
   - **(ib)** subpart LT (Tax credits for petroleum miners):
 
@@ -68,7 +72,7 @@
 - Section LA 6(1)﻿(f): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 308(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6(1)﻿(g): replaced, on 1 April 2020, by section 156(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LA 6(1)﻿(h): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section LA 6(1)﻿(i): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)﻿(i): replaced (with effect on 1 April 2020), on 30 March 2021, by section 115 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section LA 6(1)﻿(ib): inserted, on 1 April 2018, by section 152(1) (and see section 152(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LA 6(1)﻿(j): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 102(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section LA 6(2)﻿(d): amended, on 29 March 2018 (with effect on 1 April 2017), by section 152(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

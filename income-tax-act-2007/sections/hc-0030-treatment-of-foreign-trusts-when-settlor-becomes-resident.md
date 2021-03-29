@@ -37,11 +37,19 @@
 
   - **(a)** as a foreign trust to the extent to which the distribution consists of an amount that is derived by the trustee before the election expiry date and does not give rise on or after the transition date to an income tax liability:
 
-  - **(b)** as a non-complying trust to the extent to which the distribution consists of an amount that is derived by the trustee—
+  - **(ab)** as a complying trust to the extent to which the distribution consists of an amount derived by the trustee that gives rise on or after the transition date to an income tax liability meeting the requirements of subsection (4B) or section HC 10(1)﻿(ab):
 
-    - **(i)** before the election expiry date and gives rise on or after the transition date to an income tax liability; or
+  - **(b)** as a non-complying trust to the extent to which the distribution consists of an amount derived by the trustee that gives rise on or after the transition date to an income tax liability that is not satisfied before the distribution is made.
 
-    - **(ii)** on or after the election expiry date:
+### Tax shortfall voluntarily disclosed
+
+- **(4B)** An income tax liability meets the requirements of this subsection if—
+
+  - **(a)** the income tax liability is satisfied before the distribution is made, other than for the trust as a complying trust under an election under section HC 33; and
+
+  - **(b)** the income tax liability gives rise to a tax shortfall for the trustee for an income year ending before the distribution is made; and
+
+  - **(c)** where a shortfall penalty arises for the tax shortfall, the shortfall penalty is satisfied before the distribution is made.
 
 ### Election expiry date
 
@@ -65,4 +73,8 @@
 - Section HC 30(3)﻿(b): replaced, on 18 March 2019, by section 212(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 30(3)﻿(c): replaced, on 18 March 2019, by section 212(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 30(4)﻿(a): replaced, on 18 March 2019, by section 212(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section HC 30(4)﻿(b): replaced, on 18 March 2019, by section 212(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 30(4)﻿(ab): inserted (with effect on 23 March 2020), on 30 March 2021, by section 89(1) (and see section 89(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 30(4)﻿(ab): amended (with effect on 23 March 2020), on 30 March 2021, by section 89(2) (and see section 89(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 30(4)﻿(b): replaced (with effect on 23 March 2020), on 30 March 2021, by section 89(1) (and see section 89(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 30(4B) heading: inserted (with effect on 23 March 2020), on 30 March 2021, by section 89(3) (and see section 89(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 30(4B): inserted (with effect on 23 March 2020), on 30 March 2021, by section 89(3) (and see section 89(4) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

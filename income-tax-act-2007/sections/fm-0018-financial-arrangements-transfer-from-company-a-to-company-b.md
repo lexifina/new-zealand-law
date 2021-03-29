@@ -8,7 +8,7 @@
 
   - **(b)** the method of calculating income and expenditure from the financial arrangement does not change after the transfer, and the consolidated group’s return of income is made on that basis; and
 
-  - **(c)** neither company A nor company B is entitled to use under sections IA 4 and IA 5 (which relate to the use of loss balances by companies) a loss balance carried forward unless subpart ID (Use of tax losses by consolidated groups) applies.
+  - **(c)** neither company A nor company B is entitled to use under sections IA 4, IA 5, and IB 3 (which relate to the use of loss balances by companies) a loss balance carried forward unless subpart ID (Use of tax losses by consolidated groups) applies.
 
 ### Treatment of companies
 
@@ -23,3 +23,7 @@
 - **(3)** This section overrides sections EW 38 (Consideration when disposal for no, or inadequate, consideration) and GB 21 (Dealing that defeats intention of financial arrangements rules).
 
 *Defined in this Act: company, consolidated group, financial arrangement, financial arrangements rules, income, income year, loss balance, return of income*
+
+## History
+
+- Section FM 18(1)﻿(c): amended (with effect on 1 April 2020), on 30 March 2021, by section 70(1) (and see section 70(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

@@ -6,7 +6,7 @@
 
 ### First year part-year calculations: description
 
-- **(2)** For calculating their income tax liability for the tax year that corresponds to the income year that includes 1 July 2010, where 1 July 2010 is not the first day of the income year, the life insurer treats references, in the new life insurance rules and in the rules they replace, to an income year or a tax year as if they are references to 2 separate tax years and corresponding income years (the *part-years*) within that first tax year, divided by 1 July 2010 (for example: a rule to calculate an amount of policyholder income for an income year under the replaced rules means the calculation is done for the relevant part-year before 1 July 2010.
+- **(2)** For calculating their income tax liability for the tax year that corresponds to the income year that includes 1 July 2010, where 1 July 2010 is not the first day of the income year, the life insurer treats references, in the rules for life insurers, to an income year or a tax year as if they are references to 2 separate tax years and corresponding income years (the *part-years*) within that first tax year, divided by 1 July 2010 (for example: a rule to calculate an amount of policyholder income for an income year under the replaced rules means the calculation is done for the relevant part-year before 1 July 2010.
   A rule to calculate an opening reserve amount under sections EY 23 to EY 27 at the beginning of an income year under the new rules means the calculation is done on 1 July 2010, at the beginning of the relevant part-year).
 
 ### *Part-year* calculations: effect
@@ -54,6 +54,7 @@
 ## History
 
 - Section EY 5: substituted, on 1 July 2010, by section 185(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 5(2): amended (with effect on 1 July 2010), on 30 March 2021, by section 53 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EY 5(3) heading: amended (with effect on 1 July 2010), on 7 September 2010, by section 45(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 5(3B) heading: inserted, on 1 April 2014, by section 57(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(3B): inserted, on 1 April 2014, by section 57(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

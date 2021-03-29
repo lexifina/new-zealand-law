@@ -16,6 +16,8 @@
 
     - **(ii)** a person makes an election meeting the requirements of section HC 33(1) and for all income years beginning on or after the date on which the election applies to the trust and before the time of distribution, the trustee’s tax obligations relating to the trustee’s income tax liability for the trustee income, determined consistently with section HC 33(1C), are satisfied; or
 
+    - **(ac)** the requirements of paragraph (a) are not met and the distribution meets the requirements of section HC 30(4)﻿(ab); or
+
   - **(b)** it is a superannuation fund.
 
 ### Foreign trust choosing to become complying trust
@@ -43,6 +45,7 @@
 ## History
 
 - Section HC 10(1)﻿(ab): replaced, on 23 March 2020, by section 135(1) (and see section 135(3) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 10(1)﻿(ac): inserted (with effect on 23 March 2020), on 30 March 2021, by section 86(1) (and see section 86(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 10(2)﻿(a)﻿(ii): replaced, on 18 March 2019, by section 208 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 10(3): amended, on 23 March 2020, by section 135(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 10(4): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 185(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

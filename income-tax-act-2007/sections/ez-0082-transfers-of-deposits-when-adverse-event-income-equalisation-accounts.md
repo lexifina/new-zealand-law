@@ -1,4 +1,4 @@
-# Section EZ 80: Transfers of deposits when adverse event income equalisation accounts abolished
+# Section EZ 82: Transfers of deposits when adverse event income equalisation accounts abolished
 
 ### When this section applies
 
@@ -20,4 +20,5 @@
 
 ## History
 
-- Section EZ 80: inserted, on 18 March 2019, by section 191 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 82: inserted, as section EZ 80, on 18 March 2019, by section 191 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EZ 82: renumbered (with effect on 18 March 2019), on 30 March 2021, by section 59 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

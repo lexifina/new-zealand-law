@@ -2,6 +2,8 @@
 
 *Made under ss DB 41, DV 12, LD 3, YA 1*
 
+Active Hearts Foundation
+
 ADC Incorporated (Aotearoa Development Cooperative)
 
 Adullam Humanitarian Aid Trust
@@ -130,6 +132,8 @@ Kailakuri Health Care Project – New Zealand Link
 
 Karunai Illam Trust
 
+Kiwilink
+
 Kyrgyzstan New Zealand Rural Trust
 
 L Women of Africa Fund
@@ -214,6 +218,8 @@ School Aid:
 Global Partnerships Through Schools
 
 ShelterBox New Zealand Charitable Trust
+
+Shimshal Trust
 
 Siphala Foundation
 
@@ -312,6 +318,8 @@ Zimbabwe Rural Schools Library Trust
 
 Zonta International District 16 (New Zealand) Charitable Trust
 
+> Schedule 32 *Active Hearts Foundation*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 139(1) (and see section 139(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
 > Schedule 32 *ADC Incorporated (Aotearoa Development Cooperative)*: inserted (with effect on 20 June 2014), on 24 February 2016, by section 240(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 > Schedule 32 *Adullam Humanitarian Aid Trust*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -404,6 +412,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Kailakuri Health Care Project – New Zealand Link*: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 129(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
+> Schedule 32 *Kiwilink*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 139(1) (and see section 139(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
 > Schedule 32 *Kyrgyzstan New Zealand Rural Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *L Women of Africa Fund*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -469,6 +479,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *School Aid: Global Partnerships Through Schools*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 168(1)﻿(e) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 32 *ShelterBox New Zealand Charitable Trust*: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 240(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+> Schedule 32 *Shimshal Trust*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 139(1) (and see section 139(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 > Schedule 32 *Siphala Foundation*: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by section 297(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 

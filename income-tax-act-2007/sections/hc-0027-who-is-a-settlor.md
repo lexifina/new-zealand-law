@@ -20,6 +20,8 @@
 
   - **(b)** provides financial assistance to the trust or for the benefit of the trust with an obligation to pay on demand, and the right to demand is not exercised or is deferred:
 
+  - **(bb)** is a beneficiary of the trust who is owed money by the trustee and does not meet the requirements of subsection (6):
+
   - **(c)** is treated as a settlor under section HC 28.
 
 ### Trusts for retirement benefits for employees
@@ -54,13 +56,21 @@
 
 - **(5)** The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
 
-### Amounts owing to beneficiaries
+### Beneficiaries owed money by trustee
 
 - **(6)** When a trustee of a trust owes an amount to a beneficiary of the trust, the beneficiary does not become a settlor of the trust under subsection (2) solely as a result of being owed the amount if—
 
-  - **(a)** the amount owing at the end of the income year is not more than $25,000, after adjustments to include the effect of transactions that are made after the end of the income year and by the date given for the income year by section HC 6(1B) and are included in the financial statements of the trust for the income year:
+  - **(a)** the amount owing at the end of the income year is not more than $25,000:
 
-  - **(b)** the trustee pays to the beneficiary, for each income year in which the amount is owing and by the date given for the income year by section HC 6(1B), interest on the amount at a rate equal to the prescribed rate of interest or the market rate.
+  - **(b)** the amount owing at the end of the income year is more than $25,000 and the trustee pays to the beneficiary, for each income year in which the amount is owing and by the date given for the income year by section HC 6(1B), interest on the amount at a rate equal to the prescribed rate of interest or the market rate.
+
+### Determining amount owed to beneficiary
+
+- **(7)** For the purposes of subsection (6), the amount of money owing to a beneficiary at the end of an income year is the amount of the debt at that time, adjusted to include the effect of transactions that are—
+
+  - **(a)** made after the end of the income year and by the date given for the income year by section HC 6(1B); and
+
+  - **(b)** included in the financial statements of the trust for the income year.
 
 *Defined in this Act: amount, assessable income, Commissioner, distribution, employee, employer, foreign superannuation scheme, income, income year, interest, non-resident, pay, prescribed rate of interest, resident in New Zealand, settlor, share, superannuation fund, transfer of value, trust rules, trustee*
 
@@ -70,6 +80,7 @@
 - Section HC 27(1): repealed (with effect on 1 April 2014), on 24 February 2016, by section 186(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 27(2)﻿(ab): inserted (with effect on 1 April 2008), on 18 March 2019, by section 211(1) (and see section 211(5) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27(2)﻿(ab): amended, on 18 March 2019, by section 211(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 27(2)﻿(bb): inserted (with effect on 1 April 2020), on 30 March 2021, by section 88(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 264(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3B) heading: repealed, on 29 September 2018, pursuant to section 115(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 27(3B): repealed, on 29 September 2018, by section 115(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -78,11 +89,14 @@
 - Section HC 27(3D) heading: inserted, on 18 March 2019, by section 211(3) (and see section 211(6) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27(3D): inserted, on 18 March 2019, by section 211(3) (and see section 211(6) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HC 27(4): replaced, on 23 March 2020, by section 141(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section HC 27(6) heading: replaced, on 1 April 2020 (after being inserted on this date by section 67(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33)), by section 141(2)﻿(a) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 27(6) heading: replaced (with effect on 1 April 2020), on 30 March 2021, by section 88(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 27(6): inserted, on 1 April 2020, by section 67(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section HC 27(6): amended, on 1 April 2020, by section 141(2)﻿(b) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section HC 27(6)﻿(a): replaced, on 1 April 2020, by section 141(2)﻿(c) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 27(6)﻿(a): replaced (with effect on 1 April 2020), on 30 March 2021, by section 88(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 27(6)﻿(b): replaced, on 1 April 2020, by section 141(2)﻿(c) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 27(6)﻿(b): amended (with effect on 1 April 2020), on 30 March 2021, by section 88(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 27(7) heading: inserted (with effect on 1 April 2020), on 30 March 2021, by section 88(5) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 27(7): inserted (with effect on 1 April 2020), on 30 March 2021, by section 88(5) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HC 27 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *assessable income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

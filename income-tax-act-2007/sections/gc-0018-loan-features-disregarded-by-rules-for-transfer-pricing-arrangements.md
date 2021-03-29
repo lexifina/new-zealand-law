@@ -36,7 +36,15 @@
 
 ### Term of loan
 
-- **(4)** A term of more than 5 years for a cross-border related borrowing may be adjusted under subsection (8) if the exception in subsection (10) does not apply.
+- **(4)** A term of more than 5 years for a cross-border related borrowing (the *borrowing*) may be adjusted under subsection (8) if—
+
+  - **(a)** the borrower is referred to as an insuring or lending person in section GC 15(2)﻿(a), (b), or (c), or is associated with such a person, and the exception in subsection (10) does not apply:
+
+  - **(b)** the borrower is not referred to as an insuring or lending person in section GC 15(2)﻿(a), (b), or (c), and is not associated with such a person and, for the borrowing, either or both—
+
+    - **(i)** the term of the borrowing is more than the period that is the weighted average of the terms of the financial arrangements included in the total group debt of the borrower’s worldwide group under subpart FE (Interest apportionment on thin capitalisation):
+
+    - **(ii)** the amount of the borrowing is more than the amount that is 4 times the total value of the financial arrangements included in the total group debt of the borrower’s worldwide group under subpart FE.
 
 ### Quantities affecting adjustment to term
 
@@ -44,15 +52,15 @@
 
   - **(a)** the figure (the *threshold term*) calculated using the formula in subsection (6) for financial arrangements having a term of more than 5 years—
 
-    - **(i)** included in the total group debt of the borrower’s worldwide group under subpart FE (Interest apportionment on thin capitalisation); or
+    - **(i)** included in the total group debt of the borrower’s worldwide group under subpart FE; or
 
-    - **(ii)** between members of the borrower’s New Zealand group under subpart FE and persons other than associated persons:
+    - **(ii)** between members of the borrower’s New Zealand group under subpart FE and persons other than associated persons excluding cross-border related borrowing:
 
   - **(b)** the value of the financial arrangements used in calculating the threshold term, expressed as a fraction (the *threshold fraction*) of—
 
     - **(i)** the total group debt of the borrower’s worldwide group, if the threshold term is calculated under paragraph (a)﻿(i); or
 
-    - **(ii)** the total value of loans to members of the borrower’s New Zealand group by persons other than associated persons, if the threshold term is calculated under paragraph (a)﻿(ii).
+    - **(ii)** the total value of loans to members of the borrower’s New Zealand group by persons other than associated persons excluding cross-border related borrowing, if the threshold term is calculated under paragraph (a)﻿(ii).
 
 ### Threshold term
 
@@ -72,7 +80,7 @@
 
     - **(i)** the total group debt having a term of more than 5 years of the borrower’s worldwide group, if the threshold term is calculated for financial arrangements described in subsection (5)﻿(a)﻿(i); or
 
-    - **(ii)** the total value of loans having a term of more than 5 years to members of the borrower’s New Zealand group by persons other than associated persons, if the threshold term is calculated for financial arrangements described in subsection (5)﻿(a)﻿(ii).
+    - **(ii)** the total value of loans having a term of more than 5 years to members of the borrower’s New Zealand group by persons other than associated persons excluding cross-border related borrowing, if the threshold term is calculated for financial arrangements described in subsection (5)﻿(a)﻿(ii).
 
 ### Term of loan: adjustment
 
@@ -82,15 +90,15 @@
 
     - **(i)** the term of the loan exceeds the threshold term; and
 
-    - **(ii)** the total value of loans to members of the borrower’s New Zealand group by associated persons and having a term of more than 5 years, expressed as a proportion of the total value of loans to members of the borrower’s New Zealand group by associated persons, does not exceed the threshold fraction under subsection (5)﻿(b); or
+    - **(ii)** the total value of loans that are cross-border related borrowing or are to members of the borrower’s New Zealand group by associated persons, and having a term of more than 5 years, expressed as a proportion of the total value of loans that are cross-border related borrowing or are to members of the borrower’s New Zealand group by associated persons, does not exceed the threshold fraction under subsection (5)﻿(b); or
 
-  - **(b)** 5 years, if when the loan is included, the total value of loans to members of the borrower’s New Zealand group by associated persons and having a term of more than 5 years,—
+  - **(b)** 5 years, if when the loan is included, the total value of loans that are cross-border related borrowing or are to members of the borrower’s New Zealand group by associated persons, and having a term of more than 5 years,—
 
-    - **(i)** expressed as a proportion of the total value of loans to members of the borrower’s New Zealand group by associated persons, exceeds the threshold fraction under subsection (5)﻿(b):
+    - **(i)** expressed as a proportion of the total value of loans that are cross-border related borrowing or are to members of the borrower’s New Zealand group by associated persons, exceeds the threshold fraction under subsection (5)﻿(b):
 
     - **(ii)** is more than 4 times the total value of financial arrangements with the feature that are included in total group debt of the borrower’s worldwide group, when the threshold fraction is determined under subsection (5)﻿(b)﻿(i):
 
-    - **(iii)** is more than 4 times the total value of financial arrangements with the feature that are included in the debt that is financial arrangements between members of the borrower’s New Zealand group and persons other than associated persons, when the threshold fraction is determined under subsection (5)﻿(b)﻿(ii).
+    - **(iii)** is more than 4 times the total value of financial arrangements with the feature that are included in the debt that is financial arrangements between members of the borrower’s New Zealand group and persons other than associated persons excluding cross-border related borrowing, when the threshold fraction is determined under subsection (5)﻿(b)﻿(ii).
 
 ### Exceptions for features reflecting other borrowing
 
@@ -100,15 +108,15 @@
 
     - **(i)** included in the total group debt of the borrower’s worldwide group under subpart FE; or
 
-    - **(ii)** between members of the borrower’s New Zealand group under subpart FE and persons other than associated persons; and
+    - **(ii)** between members of the borrower’s New Zealand group under subpart FE and persons other than associated persons excluding cross-border related borrowing; and
 
-  - **(b)** the feature is included in financial arrangements, between members of the borrower’s New Zealand group under subpart FE and associated persons, having a total value when the loan is included that,—
+  - **(b)** the feature is included in financial arrangements, between members of the borrower’s New Zealand group under subpart FE and associated persons or that are cross-border related borrowing, having a total value when the loan is included that,—
 
     - **(i)** as a fraction of the total value of financial arrangements between the members of the borrower’s New Zealand group and associated persons, is less than or equal to the feature fraction; and
 
     - **(ii)** if the feature fraction is determined under paragraph (a)﻿(i), is less than or equal to 4 times the total value of financial arrangements with the feature that are included in total group debt of the borrower’s worldwide group; and
 
-    - **(iii)** if the feature fraction is determined under paragraph (a)﻿(ii), is less than or equal to 4 times the total value of financial arrangements with the feature that are included in the debt that is financial arrangements between members of the borrower’s New Zealand group and persons other than associated persons.
+    - **(iii)** if the feature fraction is determined under paragraph (a)﻿(ii), is less than or equal to 4 times the total value of financial arrangements with the feature that are included in the debt that is financial arrangements between members of the borrower’s New Zealand group and persons other than associated persons excluding cross-border related borrowing.
 
 ### Exceptions for borrowing required for some insuring or lending persons
 
@@ -149,3 +157,17 @@
 ## History
 
 - Section GC 18: inserted, on 1 July 2018, by section 42(1) (and see section 42(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 18(4): replaced (with effect on 1 July 2018), on 30 March 2021, by section 82(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(5)﻿(a)﻿(i): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(5)﻿(a)﻿(ii): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(3) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(5)﻿(b)﻿(ii): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(4) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(7)﻿(c)﻿(ii): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(5) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)﻿(a)﻿(ii): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(6) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)﻿(a)﻿(ii): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(7) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)﻿(b): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(8) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)﻿(b): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(9) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)﻿(b)﻿(i): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(10) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(8)﻿(b)﻿(iii): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(11) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(9)﻿(a)﻿(ii): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(12) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(9)﻿(b): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(13) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 18(9)﻿(b)﻿(iii): amended (with effect on 1 July 2018), on 30 March 2021, by section 82(14) (and see section 82(15) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

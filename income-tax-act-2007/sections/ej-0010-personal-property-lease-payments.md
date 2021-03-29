@@ -8,7 +8,9 @@
 
   - **(b)** is not a finance lease; and
 
-  - **(c)** is not a specified lease.
+  - **(c)** is not a specified lease; and
+
+  - **(d)** is not an operating lease to which section EJ 10B applies.
 
 ### Payments
 
@@ -30,4 +32,9 @@
 
   - **(c)** **total of payments** is the total amount of the personal property lease payments.
 
-*Defined in this Act: finance lease, income year, lease, lessee, pay, personal property lease asset, personal property lease payment, specified lease, term of the lease*
+*Defined in this Act: finance lease, income year, lease, lessee, operating lease, pay, personal property lease asset, personal property lease payment, specified lease, term of the lease*
+
+## History
+
+- Section EJ 10(1)﻿(d): inserted (with effect on 1 January 2019), on 30 March 2021, by section 43(1) (and see section 43(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EJ 10 list of defined terms *operating lease*: inserted (with effect on 1 January 2019), on 30 March 2021, by section 43(2) (and see section 43(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

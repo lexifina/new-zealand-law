@@ -4,7 +4,7 @@
 
 - **(1)** This section applies for a natural person, for a period (the *credit period*) in a tax year when the person—
 
-  - **(a)** is not receiving an income-tested benefit; and
+  - **(a)** is not receiving a main benefit; and
 
   - **(b)** is not receiving a veteran's pension; and
 
@@ -51,8 +51,11 @@
 
 - **(6)** *Credit period months* is the number of whole months in the credit period.
 
-*Defined in this Act: amount, civil union partner, de facto partner, income-tested benefit, net income, New Zealand superannuation, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit*
+*Defined in this Act: amount, civil union partner, de facto partner, main benefit, net income, New Zealand superannuation, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit*
 
 ## History
 
 - Section LC 13: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section LC 13(1)﻿(a): amended, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LC 13 list of defined terms *income-tested benefit*: repealed, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LC 13 list of defined terms *main benefit*: inserted, on 30 March 2021, by section 141 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

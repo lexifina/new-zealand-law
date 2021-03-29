@@ -46,7 +46,7 @@
 
 ### Meaning of tax loss component
 
-- **(7)** For the purposes of this subpart, a **tax loss component**, for a tax year,—
+- **(7)** A **tax loss component**, for a tax year,—
 
   - **(a)** means an amount included in a tax loss for the tax year under subsection (3) or (4):
 
@@ -73,6 +73,7 @@
 - Section IA 2(6) heading: repealed (with effect on 1 April 2008), on 7 December 2009, pursuant to section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(6): repealed (with effect on 1 April 2008), on 7 December 2009, by section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(7): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(7): amended (with effect on 1 April 2008), on 30 March 2021, by section 94(1) (and see section 94(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IA 2 list of defined terms *corresponding income year*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2 list of defined terms *schedular income*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2 list of defined terms *schedular income tax liability*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

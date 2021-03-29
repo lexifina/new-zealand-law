@@ -1,8 +1,8 @@
 # Section EY 7: Meaning of claim
 
-### Meaning in life insurance rules
+### Meaning in rules for life insurers
 
-- **(1)** In the life insurance rules, **claim**—
+- **(1)** In the rules for life insurers, **claim**—
 
   - **(a)** means the amount that a life insurer is liable to pay under a life insurance policy because the contingency against which the life insured is covered under the policy has occurred; subsections (2) to (5) expand on the amount that a life insurer is liable to pay:
 
@@ -48,8 +48,11 @@
 
 - **(5)** For the purposes of subsection (1)﻿(a), the amount that a life insurer is liable to pay may be zero.
 
-*Defined in this Act: actuarial reserves, amount, business, claim, interest, life insurance, life insurance policy, life insurance rules, life insured, life insurer, pay, premium*
+*Defined in this Act: actuarial reserves, amount, business, claim, interest, life insurance, life insurance policy, life insured, life insurer, pay, premium*
 
 ## History
 
+- Section EY 7(1) heading: amended (with effect on 1 July 2010), on 30 March 2021, by section 54(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EY 7(1): amended (with effect on 1 July 2010), on 30 March 2021, by section 54(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EY 7(1)﻿(b): amended, on 1 July 2010, by section 187(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 7 list of defined terms *life insurance rules*: repealed (with effect on 1 July 2010), on 30 March 2021, by section 54(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

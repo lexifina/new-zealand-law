@@ -25,6 +25,8 @@ The Part provides for—
 
 - **(gb)** the payment of retirement scheme contribution tax (RSCT), *see* subpart RH; and
 
+- **(gc)** the payment of residential land withholding tax (RWLT), *see* subpart RL; and
+
 - **(h)** the treatment of refunds by the Commissioner, *see* subpart RM; and
 
 - **(i)** the use of intermediaries in the tax system, *see* subpart RP.
@@ -35,6 +37,7 @@ The Part provides for—
 
 - Section RA 1(g): repealed (with effect on 30 June 2009), on 6 October 2009, by section 488(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 1(gb): inserted, on 1 April 2008, by section 521(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 1(gc): inserted (with effect on 1 July 2016), on 30 March 2021, by section 128 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RA 1 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 488(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 1 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 521(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 1 list of defined terms *RSCT*: inserted, on 1 April 2008, by section 521(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

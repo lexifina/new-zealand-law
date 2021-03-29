@@ -30,9 +30,11 @@
 
     - **(ii)** has control of the company by any other means:
 
+  - **(cd)** the trustee of a trust on which a non-resident makes a settlement in or before the income year and for which 50% or more of the value of settlements made on the trust in or before the income year is from settlements made by the non-resident or by a person who is associated with the non-resident in the income year:
+
   - **(d)** the trustee of a trust if 50% or more of the value of settlements made on the trust is from settlements made by—
 
-    - **(i)** a non-resident or an associated person of a non-resident:
+    - **(i)**
 
     - **(ii)** a person who is described in paragraphs (a) to (cc) or would be described by this paragraph or paragraph (db) if settlements made by the trustee and powers of appointment or removal held by the trustee were ignored:
 
@@ -82,13 +84,13 @@
 
 - **(3)** For the purposes of this section, a company resident in New Zealand is treated as being a non-resident company if it is treated under a double tax agreement as not being resident in New Zealand.
 
-### Associated persons
+### Association between person and non-resident relative for subsection (1)
 
 - **(4)** A resident of New Zealand and a relative who is a non-resident are not associated persons—
 
-  - **(a)** in relation to a company for the purposes of subsection (1)﻿(b)﻿(ii), if the non-resident does not have a direct or indirect ownership interest in the company:
+  - **(a)** in relation to a company for the purposes of subsection (1)﻿(b)﻿(ii), if the non-resident does not have a direct or indirect ownership interest in the company.
 
-  - **(b)** in relation to a trust for the purposes of subsection (1)﻿(d)﻿(i), if the non-resident has not made a settlement on the trust.
+  - **(b)**
 
 ### New Zealand banking group of Crown-owned registered bank
 
@@ -101,7 +103,9 @@
 - Section FE 2(1)﻿(cb): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(1)﻿(cb)﻿(i): replaced (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 171(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FE 2(1)﻿(cc): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)﻿(cd): inserted (with effect on 1 April 2015), on 30 March 2021, by section 63(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 2(1)﻿(d): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)﻿(d)﻿(i): repealed (with effect on 1 April 2015), on 30 March 2021, by section 63(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 2(1)﻿(db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(1)﻿(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(1)﻿(f): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -111,7 +115,9 @@
 - Section FE 2(1B) heading: inserted, on 30 March 2017, by section 101(1) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FE 2(1B): inserted, on 30 March 2017, by section 101(1) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FE 2(1B)﻿(a): amended, on 29 March 2018 (with effect on 30 March 2017), by section 97 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FE 2(4) heading: replaced (with effect on 1 April 2015), on 30 March 2021, by section 63(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 2(4): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(4)﻿(b): repealed (with effect on 1 April 2015), on 30 March 2021, by section 63(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 2(5) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(5): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 51(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

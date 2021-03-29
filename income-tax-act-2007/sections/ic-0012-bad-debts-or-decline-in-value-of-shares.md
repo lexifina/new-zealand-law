@@ -19,7 +19,7 @@
 ### Limitation on loss grouping
 
 - **(2)** The amount of company A's tax loss cannot be made available to another company in the group to use except to the extent to which the amount of the tax loss is more than the total amount of the deductions referred to in subsection (1)﻿(a).
-  To that extent, company A may choose to make the excess amount available to a group company to use under section IA 3(2) and IA 5 (which relate to using and carrying forward tax losses) if the requirements for grouping tax losses are met.
+  To that extent, company A may choose to make the excess amount available to a group company to use under sections IA 3(2), IA 5, and IB 3 (which relate to using and carrying forward tax losses) if the requirements for grouping tax losses are met.
 
 ### Determining decline in value of shares
 
@@ -36,4 +36,5 @@
 - Section IC 12(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 83(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 12(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 83(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 12(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 83(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 12(2): amended (with effect on 1 April 2020), on 30 March 2021, by section 103(1) (and see section 103(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section IC 12 list of defined terms *loan*: inserted (with effect on 1 April 2008), on 7 September 2010, by section 83(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

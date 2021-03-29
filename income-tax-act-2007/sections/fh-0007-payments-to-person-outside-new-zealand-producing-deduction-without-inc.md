@@ -8,19 +8,19 @@
 
   - **(b)** under the taxation law of the payee jurisdiction, the amount is treated as being—
 
-    - **(i)** received in a country or territory outside the payee jurisdiction:
+    - **(i)** received by the payee in a country or territory outside the payee jurisdiction:
 
-    - **(ii)** income of a person who is in the same control group as the payer; and
+    - **(ii)** income of a person who is not the payee; and
+
+  - **(bb)** if the amount does not meet the requirements of paragraph (b)﻿(i) and meets the requirements of paragraph (b)﻿(ii) by being treated as the income of a person who is not the payee, the person is in the same control group as the payer or the amount is a payment under a structured arrangement; and
 
   - **(c)** the payment is made under a structured arrangement or the payer is in the same control group as the payee when the expenditure is incurred; and
 
   - **(d)** under the taxation law of New Zealand and of the countries and territories outside New Zealand, the amount received by the payee is not subject to taxation as income and is not recognised as CFC attributed income, or the equivalent of attributed CFC income, of a person in the same control group as the payee; and
 
-  - **(e)** an equivalent payment by the payer would have been subject to taxation—
+  - **(e)** if the amount meets the requirements of paragraph (b)﻿(i), an equivalent payment by the payer would have been subject to taxation as income of the payee under the taxation law of the payee jurisdiction if the equivalent payment were treated as being received by the payee in the payee jurisdiction; and
 
-    - **(i)** as income of the payee, under the taxation law of the payee jurisdiction if the equivalent payment were treated as being received by the payee in the payee jurisdiction:
-
-    - **(ii)** as income of a person who is in the same control group as the payer, under the taxation law of a country or territory, outside New Zealand and the payee jurisdiction, if the equivalent payment were treated as being received by the person in that country or territory.
+  - **(f)** if the amount meets the requirements of paragraphs (b)﻿(ii) and (bb), an equivalent payment by the payer would have been subject to taxation as income of the person who is treated as deriving the income under the taxation law of the payee jurisdiction if the equivalent payment were treated as being received by the person in the country or territory where that person is resident.
 
 ### Amount of deduction denied
 
@@ -31,4 +31,8 @@
 ## History
 
 - Section FH 7: inserted, on 1 July 2018, by section 35(1) (and see section 35(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 7(1)﻿(b): replaced (with effect on 1 July 2018), on 30 March 2021, by section 68(1) (and see section 68(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FH 7(1)﻿(bb): inserted (with effect on 1 July 2018), on 30 March 2021, by section 68(1) (and see section 68(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FH 7(1)﻿(d): amended (with effect on 1 July 2018), on 23 March 2020, by section 124(1) (and see section 124(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FH 7(1)﻿(e): replaced (with effect on 1 July 2018), on 30 March 2021, by section 68(2) (and see section 68(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section FH 7(1)﻿(f): inserted (with effect on 1 July 2018), on 30 March 2021, by section 68(2) (and see section 68(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

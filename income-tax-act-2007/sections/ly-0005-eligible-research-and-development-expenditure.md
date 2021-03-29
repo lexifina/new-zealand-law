@@ -4,7 +4,13 @@
 
 - **(1)** For the purposes of this subpart, **eligible research and development expenditure**—
 
-  - **(a)** means expenditure or loss, described in schedule 21B, part A, to the extent to which the expenditure or loss is incurred on a research and development activity for the income year; but
+  - **(a)** means expenditure or loss, described in schedule 21B, part A, if, for the income year, the expenditure or loss—
+
+    - **(i)** directly relates to a research and development activity; and
+
+    - **(ii)** is required for a research and development activity; and
+
+    - **(iii)** is integral to a research and development activity; but
 
   - **(b)** does not include expenditure or loss, to the extent to which the expenditure or loss is described in schedule 21B, part B:
 
@@ -31,3 +37,4 @@
 ## History
 
 - Section LY 5: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 5(1)﻿(a): replaced (with effect on 1 April 2019), on 30 March 2021, by section 120(1) (and see section 120(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
