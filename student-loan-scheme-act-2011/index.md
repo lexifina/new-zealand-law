@@ -84,7 +84,7 @@
 - [Section 37: Deduction rates that apply to standard deductions from salary or wages](sections/0037-deduction-rates-that-apply-to-standard-deductions-from-salary-or-wages.md)
 - [Section 38: Employer or PAYE intermediary must make Commissioner deductions from salary or wages](sections/0038-employer-or-paye-intermediary-must-make-commissioner-deductions-from-s.md)
 - [Section 39: Employer or PAYE intermediary must make borrower deductions from salary or wages](sections/0039-employer-or-paye-intermediary-must-make-borrower-deductions-from-salar.md)
-- [Section 40: Deductions from income-tested benefits](sections/0040-deductions-from-income-tested-benefits.md)
+- [Section 40: Deductions from main benefits](sections/0040-deductions-from-main-benefits.md)
 
 *Unused repayment threshold may be allocated to secondary employment earnings*
 
