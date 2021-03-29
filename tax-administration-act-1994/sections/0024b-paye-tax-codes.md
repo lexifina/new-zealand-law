@@ -20,11 +20,11 @@
 
   - **(b)** an extra pay, *see* sections RD 7 and RD 17 of the Income Tax Act 2007.
 
-### Income-tested benefits, New Zealand superannuation, and veteran’s pension
+### Main benefits, New Zealand superannuation, and veteran’s pension
 
 - **(3)** The amount of tax for a payment of any of the following is determined under section RD 11(3) of the Income Tax Act 2007:
 
-  - **(a)** an income-tested benefit:
+  - **(a)** a main benefit:
 
   - **(b)** New Zealand superannuation:
 
@@ -44,7 +44,9 @@
 - Section 24B(1) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(2) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(3) heading: replaced, on 9 November 2020, by section 48 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 24B(3) heading: amended, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 24B(3): replaced, on 9 November 2020, by section 48 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 24B(3)﻿(a): replaced, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 24B(3B) heading: inserted, on 9 November 2020, by section 48 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 24B(3B): inserted, on 9 November 2020, by section 48 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 24B(4) heading: inserted, on 1 April 2019, by section 18 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

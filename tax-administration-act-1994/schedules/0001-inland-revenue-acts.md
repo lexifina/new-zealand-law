@@ -36,6 +36,10 @@ Tax Administration Act 1994
 
 Taxation Review Authorities Act 1994
 
+Unclaimed Money Act 1971
+
+> Schedule 1: amended (with effect on 1 March 2021), on 30 March 2021, by section 178 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
 > Schedule 1: amended (with effect on 1 April 2012), on 30 March 2013, by section 52(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 > Schedule 1: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

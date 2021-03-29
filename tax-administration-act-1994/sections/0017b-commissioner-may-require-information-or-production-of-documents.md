@@ -10,7 +10,7 @@
 
 ### Documents included
 
-- **(2)** In this section and in sections 17, 17G, and 17H, a requirement to provide information includes a requirement to produce a document.
+- **(2)** In this section and in sections 17 and 17G to 17H, a requirement to provide information includes a requirement to produce a document.
 
 ### Requirements
 
@@ -32,8 +32,10 @@
 
 ### Particular requirements for information demands and inquiries
 
-- **(5)** Sections 17F to 17K set out some particular requirements for information demands and inquiries.
+- **(5)** Sections 17F, 17G, and 17H to 17K set out some particular requirements for information demands and inquiries.
 
 ## History
 
 - Section 17B: inserted, on 18 March 2019, by section 10 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17B(2): amended (with effect on 7 December 2020), on 30 March 2021, by section 146(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 17B(5): amended (with effect on 7 December 2020), on 30 March 2021, by section 146(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

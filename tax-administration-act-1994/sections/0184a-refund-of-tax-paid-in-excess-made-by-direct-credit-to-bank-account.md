@@ -28,7 +28,13 @@
 
   - **(h)** an amount in an income equalisation account:
 
-  - **(i)** an amount in an environmental restoration account.
+  - **(i)** an amount in an environmental restoration account:
+
+  - **(j)** an amount of the problem gambling levy payable under—
+
+    - **(i)** Part 4, subpart 4 of the Gambling Act 2003 and regulations made under section 319 of that Act:
+
+    - **(ii)** section 101 of the Racing Industry Act 2020.
 
 - **(6)** This section applies to the direct crediting of a type of tax once an Order in Council has been promulgated specifying the date from which the type of tax may be refunded by direct credit.
 
@@ -44,4 +50,5 @@
 - Section 184A(5)﻿(g): inserted, on 23 March 2020, by section 237 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 184A(5)﻿(h): inserted, on 23 March 2020, by section 237 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 184A(5)﻿(i): inserted, on 23 March 2020, by section 237 of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 184A(5)﻿(j): inserted, on 30 March 2021, by section 175 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 184A(6): inserted, on 8 September 1999 (applying on and after 8 September 1999), by section 75(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).

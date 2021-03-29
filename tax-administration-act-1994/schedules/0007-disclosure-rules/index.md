@@ -23,6 +23,7 @@
 - [Clause 12: Residential land withholding tax](0012-residential-land-withholding-tax.md)
 - [Clause 13: Publishing certain items](0013-publishing-certain-items.md)
 - [Clause 13B: Publication of details related to COVID-19 resurgence support payments scheme](0013b-publication-of-details-related-to-covid-19-resurgence-support-payments.md)
+- [Clause 13C: Unclaimed money](0013c-unclaimed-money.md)
 
 ### Part B: Disclosures to persons or their representatives
 

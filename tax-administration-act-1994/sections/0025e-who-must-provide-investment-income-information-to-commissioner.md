@@ -14,9 +14,9 @@
 
   - **(e)** a Maori authority that makes a taxable distribution to a member of the authority, other than a retirement scheme contribution, *see* section 25I:
 
-  - **(f)** a multi-rate PIE, other than a superannuation fund or retirement savings scheme, that attributes income to an investor or a proxy for an investor, *see* section 25J:
+  - **(f)** a multi-rate PIE that attributes income to an investor or a proxy for an investor, *see* section 25J:
 
-  - **(g)** a multi-rate PIE that is a superannuation fund or retirement savings scheme that attributes income to an investor or a proxy for an investor, *see* section 25K:
+  - **(g)**
 
   - **(h)** a public unit trust that pays an amount that is treated as a taxable dividend on a withdrawal from the trust, *see* section 25L:
 
@@ -46,6 +46,8 @@
 
 - Section 25E: inserted, on 1 April 2020, by section 287 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 25E(1) heading: inserted, on 1 April 2020, by section 26 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25E(1)﻿(f): amended (with effect on 1 April 2020), on 30 March 2021, by section 154(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25E(1)﻿(g): repealed (with effect on 1 April 2020), on 30 March 2021, by section 154(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 25E(1)﻿(ib): inserted, on 1 April 2020, by section 200(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 25E(2) heading: inserted, on 1 April 2020, by section 26 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 25E(3): inserted, on 1 April 2020, by section 200(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).

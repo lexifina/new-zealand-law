@@ -306,8 +306,8 @@
 - [Section 25G: Information on dividends](sections/0025g-information-on-dividends.md)
 - [Section 25H: Information on royalties paid to non-residents](sections/0025h-information-on-royalties-paid-to-non-residents.md)
 - [Section 25I: Information on Maori authority distributions](sections/0025i-information-on-maori-authority-distributions.md)
-- [Section 25J: Information on attributed PIE income: non-locked-in funds](sections/0025j-information-on-attributed-pie-income-non-locked-in-funds.md)
-- [Section 25K: Information on attributed PIE income: locked-in funds](sections/0025k-information-on-attributed-pie-income-locked-in-funds.md)
+- [Section 25J: Information on attributed PIE income](sections/0025j-information-on-attributed-pie-income.md)
+- [Section 25K: Information on attributed PIE income: locked-in funds](sections/0025k-information-on-attributed-pie-income-locked-in-funds.md) *(repealed)*
 - [Section 25L: Information from public unit trusts](sections/0025l-information-from-public-unit-trusts.md)
 - [Section 25M: Information from emigrating companies](sections/0025m-information-from-emigrating-companies.md)
 - [Section 25MB: Information from custodial institutions](sections/0025mb-information-from-custodial-institutions.md)
@@ -580,7 +580,7 @@
 
 - [Section 80KN: Payment of tax credit by chief executive](sections/0080kn-payment-of-tax-credit-by-chief-executive.md)
 - [Section 80KO: Determining WFF tax credit](sections/0080ko-determining-wff-tax-credit.md)
-- [Section 80KP: When entitlement to income-tested benefit ends](sections/0080kp-when-entitlement-to-income-tested-benefit-ends.md)
+- [Section 80KP: When entitlement to main benefit ends](sections/0080kp-when-entitlement-to-main-benefit-ends.md)
 - [Section 80KQ: No authority to pay WFF tax credit](sections/0080kq-no-authority-to-pay-wff-tax-credit.md)
 - [Section 80KR: Request by chief executive to stop payment of WFF tax credit](sections/0080kr-request-by-chief-executive-to-stop-payment-of-wff-tax-credit.md)
 - [Section 80KS: Request by person to stop or re-start payment of tax credit](sections/0080ks-request-by-person-to-stop-or-re-start-payment-of-tax-credit.md)
@@ -929,7 +929,7 @@
 - [Section 120J: Purpose of specific provisions](sections/0120j-purpose-of-specific-provisions.md)
 - [Section 120K: Instalments of and due dates for provisional tax](sections/0120k-instalments-of-and-due-dates-for-provisional-tax.md) *(repealed)*
 - [Section 120KB: Provisional tax instalments and due dates generally](sections/0120kb-provisional-tax-instalments-and-due-dates-generally.md)
-- [Section 120KBB: Interest for most standard method and some estimation method provisional taxpayers](sections/0120kbb-interest-for-most-standard-method-and-some-estimation-method-provision.md)
+- [Section 120KBB: Interest for most standard method provisional taxpayers](sections/0120kbb-interest-for-most-standard-method-provisional-taxpayers.md)
 - [Section 120KBC: Interest for AIM method provisional taxpayers](sections/0120kbc-interest-for-aim-method-provisional-taxpayers.md)
 - [Section 120KC: Residual income tax of new provisional taxpayer](sections/0120kc-residual-income-tax-of-new-provisional-taxpayer.md)
 - [Section 120KD: Provisional tax instalments in transitional years](sections/0120kd-provisional-tax-instalments-in-transitional-years.md)
@@ -1277,6 +1277,7 @@
 - [Section 173S: Transfers of interest on overpaid tax](sections/0173s-transfers-of-interest-on-overpaid-tax.md)
 - [Section 173T: Application of excess tax if taxpayer has unsatisfied tax liability](sections/0173t-application-of-excess-tax-if-taxpayer-has-unsatisfied-tax-liability.md)
 - [Section 173U: Transfers of excess financial support](sections/0173u-transfers-of-excess-financial-support.md)
+- [Section 173V: Transfer of unclaimed money on request](sections/0173v-transfer-of-unclaimed-money-on-request.md)
 
 ### Part 11: Remission, relief, and refunds
 
@@ -1433,6 +1434,7 @@
 - [Section 225: Regulations](sections/0225-regulations.md)
 - [Section 225AA: Regulations: co-operative dairy and marketing companies](sections/0225aa-regulations-co-operative-dairy-and-marketing-companies.md)
 - [Section 225A: Power to make interim payments of WFF tax credit](sections/0225a-power-to-make-interim-payments-of-wff-tax-credit.md)
+- [Section 225ABA: Orders in Council: periods for purposes of certain provisions of Income Tax Act 2007 relating to disposals of trading stock](sections/0225aba-orders-in-council-periods-for-purposes-of-certain-provisions-of-income.md)
 - [Section 225AB: Order in Council amending schedule 18B of Income Tax Act 2007](sections/0225ab-order-in-council-amending-schedule-18b-of-income-tax-act-2007.md)
 - [Section 225B: Order in Council amending Schedule 27](sections/0225b-order-in-council-amending-schedule-27.md)
 - [Section 225BA: Order under section 225B is confirmable instrument](sections/0225ba-order-under-section-225b-is-confirmable-instrument.md)
@@ -1454,6 +1456,7 @@
 - [Section 227EB: Transitional provisions: publication requirements related to RWT-exempt status and certain exemption certificates](sections/0227eb-transitional-provisions-publication-requirements-related-to-rwt-exempt.md)
 - [Section 227F: Transitional provisions related to information disclosures](sections/0227f-transitional-provisions-related-to-information-disclosures.md)
 - [Section 227G: Transitional provision related to individuals’ income information](sections/0227g-transitional-provision-related-to-individuals-income-information.md)
+- [Section 227H: Transitional provision relating to annual return for trusts](sections/0227h-transitional-provision-relating-to-annual-return-for-trusts.md)
 - [Section 228: Commissioner and department](sections/0228-commissioner-and-department.md)
 - [Section 229: References to department, etc](sections/0229-references-to-department-etc.md)
 

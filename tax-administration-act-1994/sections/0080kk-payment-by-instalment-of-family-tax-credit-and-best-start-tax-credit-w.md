@@ -16,7 +16,7 @@
 
   - **(a)** starts on the day following the day that the chief executive says is the last day that the person is entitled to—
 
-    - **(i)** an income-tested benefit, an orphan’s benefit, or an unsupported child’s benefit; or
+    - **(i)** a main benefit, an orphan’s benefit, or an unsupported child’s benefit; or
 
     - **(ii)** a WFF tax credit paid under section 80KN; and
 
@@ -47,6 +47,7 @@
 - Section 80KK(2)﻿(a): inserted, on 1 July 2018, by section 31(3) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(2)﻿(b): inserted, on 1 July 2018, by section 31(3) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(3)﻿(a)﻿(i): replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
+- Section 80KK(3)﻿(a)﻿(i): amended, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 80KK(3)﻿(a)﻿(i): amended (with effect on 20 April 2020), on 30 April 2020, by section 20 of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 80KK(3)﻿(a)﻿(ii): amended, on 1 April 2008, by section 212(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KK(4): amended, on 1 July 2018, by section 31(4) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).

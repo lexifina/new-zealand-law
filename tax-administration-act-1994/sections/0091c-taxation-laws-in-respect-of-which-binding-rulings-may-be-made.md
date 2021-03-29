@@ -10,6 +10,8 @@
 
   - **(d)** the Stamp and Cheque Duties Act 1971; or
 
+  - **(db)** the Unclaimed Money Act 1971; or
+
   - **(e)** the Income Tax Act 1994, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 the subject of a determination of the Commissioner under—
 
     - **(i)** sections 90 or 90AC of this Act in relation to a financial arrangement; or
@@ -110,6 +112,7 @@
 ## History
 
 - Section 91C: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91C(1)﻿(db): inserted, on 30 March 2021, by section 167 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 91C(1)﻿(e): amended (with effect on 1 April 2008), on 8 December 2009, by section 139(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)﻿(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91C(1)﻿(e)﻿(i): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 76(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

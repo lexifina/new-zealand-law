@@ -1,6 +1,6 @@
 # Section 54C: Information in relation to payment of RLWT
 
-- **(1)** This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line date for the residential land is within 5 years of—
+- **(1)** This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line date for the residential land is either within 5 years if section CZ 39 applies, or within 10 years if section CB 6A applies, of—
 
   - **(a)** the date on which the instrument to transfer the land to the person was registered under the Land Transfer Act 1952; or
 
@@ -38,4 +38,4 @@
 ## History
 
 - Section 54C: inserted, on 1 July 2016, by section 80 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 54C(1): amended, on 29 March 2018, by section 321(1) (see section 321(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 54C(1): amended (with effect on 27 March 2021), on 30 March 2021, by section 158 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

@@ -1,7 +1,7 @@
 # Section 57B: Requirements for multi-rate PIEs
 
 - **(1)** This section sets out the responsibilities for a multi-rate PIE or a proxy for an investor in the PIE.
-  Sections 25J and 25K set out how and when investment income information on attributed PIE income must be delivered to the Commissioner.
+  Section 25J sets out how and when investment income information on attributed PIE income must be delivered to the Commissioner.
 
 - **(2)** The responsibilities for each period are—
 
@@ -9,7 +9,7 @@
 
     - **(i)** showing the amount of the tax liability of the entity for the period; and
 
-    - **(ii)** providing the investment income information required under sections 25J and 25K, as applicable; and
+    - **(ii)** providing the investment income information required under section 25J; and
 
     - **(iii)** providing further information that the Commissioner considers relevant; and
 
@@ -48,7 +48,9 @@
 - Section 57B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by section 626(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 57B heading: amended, on 1 April 2020, by section 325(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 57B(1): replaced, on 1 April 2020, by section 325(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(1): amended (with effect on 1 April 2020), on 30 March 2021, by section 161(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 57B(2)﻿(a): replaced, on 1 April 2020, by section 325(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(2)﻿(a)﻿(ii): amended (with effect on 1 April 2020), on 30 March 2021, by section 161(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 57B(5B): inserted, on 2 November 2012, by section 188 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 57B(7): repealed, on 1 April 2020, by section 325(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 57B(8): inserted, on 1 April 2020, by section 325(6) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

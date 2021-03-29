@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 142, 144–180
+
 Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1):
 Part 1
 
@@ -38,8 +40,6 @@ Racing Industry Act 2020 (2020 No 28): section 129
 
 Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21):
 Part 2 subpart 3
-
-Tax Administration (Write Off Amount) Order 2020
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
 
@@ -155,8 +155,6 @@ Part 3
 Taxation (Budget Measures) Act 2010 (2010 No 27): sections 42, 43, 55, 56, 73, 100
 
 Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3): sections 28, 29
-
-Accident Compensation Amendment Act 2010 (2010 No 1): sections 5(1)﻿(b), 49
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63):
 Part 2

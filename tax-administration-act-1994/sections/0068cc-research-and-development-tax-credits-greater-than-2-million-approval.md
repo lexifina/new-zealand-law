@@ -18,7 +18,7 @@
 
     - **(iii)** there is no material change in the provisions in subpart LY of the Income Tax Act 2007 and any associated provisions; and
 
-    - **(iv)** has, for the income year, given to the Commissioner a research and development certificate with the person’s research and development supplementary return (*see:* sections 33E and 124ZI).
+    - **(iv)** the person has, for the income year, given to the Commissioner a research and development certificate with the person’s research and development supplementary return (*see:* sections 33E and 124ZI).
 
 - **(3)** The Commissioner may, in accordance with this section, approve a person’s criteria and methodologies for an income year (the *first income year*) and up to 2 further consecutive income years, if the person makes an application in accordance with subsection (4) on or before the 7th day of the 2nd month after the end of the first income year.
 
@@ -49,3 +49,4 @@
 
 - Section 68CC: replaced, on 1 April 2020, by section 45 (and see section 38 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 68CC(2)﻿(a): repealed, on 1 April 2020, by section 207(1) (and see section 207(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 68CC(2)﻿(b)﻿(iv): amended (with effect on 1 April 2020), on 30 March 2021, by section 164(1) (and see section 164(3) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

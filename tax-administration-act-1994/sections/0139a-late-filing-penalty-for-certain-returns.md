@@ -1,6 +1,6 @@
 # Section 139A: Late filing penalty for certain returns
 
-- **(1)** This section applies to tax returns required to be furnished under sections 33, 41 to 44, and 79 (in this Part, **annual tax returns**), the annual ICA return required to be furnished under section 69(1) and (2)﻿(a) by an Australian ICA company that is not required to furnish a return of income for a tax year, the reconciliation statement required to be provided under regulation 3 of the Accident Rehabilitation and Compensation Insurance (Earnings Definitions) Regulations 1992 or regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or any successor to that regulation made under the Accident Compensation Act 2001, the statement required to be provided under section 54B of this Act, and the employment income information required to be provided under sections 23E to 23J.
+- **(1)** This section applies to tax returns required to be furnished under sections 33, 41 to 44, and 79 (in this Part, **annual tax returns**), the annual ICA return required to be furnished under section 69(1) and (2)﻿(a) by an Australian ICA company that is not required to furnish a return of income for a tax year, the statement required to be provided under section 54B of this Act, and the employment income information required to be provided under sections 23E to 23J.
 
 - **(2)** A taxpayer is liable to pay a late filing penalty if—
 
@@ -10,7 +10,7 @@
 
     - **(ii)** an annual ICA return required to be furnished under section 69(1) and (2)﻿(a):
 
-    - **(iii)** a reconciliation statement:
+    - **(iii)**
 
     - **(iiib)** a return required to be furnished under section 57B:
 
@@ -65,15 +65,15 @@
 - Section 139A: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139A heading: amended (with effect on 1 April 1999), on 19 December 2007 (applying for employer monthly schedules due on or after 1 April 1999), by section 241(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139A(1): replaced, on 7 October 1998 (applying to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for 1999–2000 and subsequent income years), by section 32(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 139A(1): amended, on 30 March 2021, by section 171(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 139A(1): amended, on 1 April 2019, by section 352(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139A(1): amended, on 1 July 2016, by section 82(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 139A(1): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 139A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 139A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 139A(1): amended (with effect on 1 April 2003), on 25 November 2003, by section 128(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 139A(1): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 139A(2)﻿(a): replaced (with effect on 1 April 2003), on 25 November 2003, by section 128(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 139A(2)﻿(a)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 139A(2)﻿(a)﻿(iii): repealed, on 30 March 2021, by section 171(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 139A(2)﻿(a)﻿(iiib): inserted, on 1 October 2007, by section 198 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 139A(2)﻿(a)﻿(iiic): inserted, on 1 July 2016, by section 82(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 139A(2)﻿(a)﻿(iv): amended, on 1 April 2019, by section 352(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

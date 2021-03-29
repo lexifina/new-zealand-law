@@ -4,9 +4,9 @@
 
 - **(2)** A disclosure under subsection (1) of a description of tax contextual information from a document must be made—
 
-  - **(a)** if the requirement to disclose information is under section 17 or under section 17 or 17C, by the date that is determined by the Commissioner:
+  - **(a)** if the requirement to disclose information is under section 17 or under section 17 and 17C, by the date that is determined by the Commissioner:
 
-  - **(b)** if the requirement to disclose information is under section 17B or 17C and the requirement is accompanied or followed by a requirement for disclosure of a description of tax contextual information, by the date that is the later of—
+  - **(b)** if the requirement to disclose information is under section 17B or 17GB and the requirement is accompanied or followed by a requirement for disclosure of a description of tax contextual information, by the date that is the later of—
 
     - **(i)** the date that is given by the Commissioner in the requirement for disclosure of the description:
 
@@ -63,7 +63,9 @@
 - Section 20F: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of the requirement is given after 21 June 2005), by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 20F(1): amended, on 29 August 2011, by section 154(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20F(2): amended, on 29 August 2011, by section 154(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20F(2)﻿(a): amended (with effect on 7 December 2020), on 30 March 2021, by section 153(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20F(2)﻿(a): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20F(2)﻿(b): amended (with effect on 7 December 2020), on 30 March 2021, by section 153(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20F(2)﻿(b): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20F(2)﻿(c): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20F(2)﻿(d): amended, on 18 March 2019, by section 113 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

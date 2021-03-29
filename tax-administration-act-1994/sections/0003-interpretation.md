@@ -266,7 +266,9 @@
 
   - **(b)** goods and services tax, payable (as defined in section 20A(1) of the Goods and Services Tax Act 1985) by the person on a due date, in relation to which the person makes a competent objection under Part 8 or that the person challenges under Part 8A:
 
-  - **(c)** an amount of tax assessed under a tax law as payable by the person and described in section RP 17B(3)﻿(bb) of the Income Tax Act 2007
+  - **(c)** an amount of tax assessed under a tax law as payable by the person and described in section RP 17B(3)﻿(bb) of the Income Tax Act 2007:
+
+  - **(d)** an amount of tax for which the person’s liability depends on the liability of another person (the *disputant*) for an amount of tax and the disputant has a current dispute with the Commissioner concerning the disputant’s liability after making a competent objection or challenge that meets the requirements of paragraph (a) or (b) for the disputant or entering an agreement with the Commissioner referred to in section RP 17B(3)﻿(bb) of the Income Tax Act 2007
 
   **department** means the Inland Revenue Department
 
@@ -535,6 +537,8 @@
   - **(b)** for the purposes of sections 177 and 177A, includes a natural person who is acting in the capacity of trustee
 
   **new provisional taxpayer** means a person who has an initial provisional tax liability as described in section YA 1 of the Income Tax Act 2007
+
+  **New Zealand superannuation qualification age** means the age at which a person becomes entitled to receive New Zealand superannuation under the New Zealand Superannuation and Retirement Income Act 2001
 
   **nominated person** means a person who—
 
@@ -936,6 +940,10 @@
 
     - **(xiv)** a fee described in section 226C:
 
+    - **(xv)** a registration fee referred to in section 59B:
+
+    - **(xvi)** a return filing fee referred to in section 59D:
+
   - **(ab)** for the purposes of the application of this Act in relation to a regulation made under section CV 8 of the Income Tax Act 2007, includes an Australian wine producer rebate:
 
   - **(b)** for the purposes of section 4A and Parts 7, 8, 8A, 9, 10, and 11, also includes a civil penalty:
@@ -958,7 +966,7 @@
 
   - **(cb)** for the purposes of sections 156 to 165, includes a combined tax and earner-related payment:
 
-  - **(cc)** for the purposes of sections 6, 6A, 6B, 156 to 165, 174AA, 176, 177, and 177A to 177CA, includes an amount payable in relation to a loan made under the small business cashflow scheme:
+  - **(cc)** for the purposes of Part 10B, and sections 6, 6A, 6B, 156 to 165, 174AA, 176, 177, and 177A to 177CA, includes an amount payable in relation to a loan made under the small business cashflow scheme:
 
   - **(cd)** for the purposes of sections 6 to 6B, 156 to 165, 173L, 173M, 173S, 173T, 174AA, and 176 to 177CA, includes an amount payable in relation to a grant made under the COVID-19 resurgence support payments scheme:
 
@@ -1024,7 +1032,7 @@
 
   **tax law** means—
 
-  - **(a)** a provision of the Inland Revenue Acts or an Act that an Inland Revenue Act replaces:
+  - **(a)** a provision of an Inland Revenue Act other than the Unclaimed Money Act 1971, or an Act that such an Inland Revenue Act replaces:
 
   - **(b)** an Order in Council or a regulation made under another tax law:
 
@@ -1278,6 +1286,8 @@
 - Section 3(1) *debtor*: repealed, on 31 August 2017, by section 299(10) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *debtor information*: repealed, on 31 August 2017, by section 299(11) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *deferrable tax*: replaced, on 24 February 2016, by section 245(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 3(1) *deferrable tax* paragraph (c): amended, on 30 March 2021, by section 144(2)﻿(a) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 3(1) *deferrable tax* paragraph (d): inserted, on 30 March 2021, by section 144(2)﻿(b) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *deficient tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(14) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *Deputy Commissioner of Inland Revenue* or *Deputy Commissioner*: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *determination*: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -1412,6 +1422,7 @@
 - Section 3(1) *natural person*: inserted, on 29 March 2018, by section 261(11) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *new provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *new return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(1) *New Zealand superannuation qualification age*: inserted (with effect on 1 April 2020), on 30 March 2021, by section 144(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *New Zealand tax*: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *nominated person*: inserted, on 18 March 2019, by section 5(35) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *non-exempt person*: repealed, on 1 April 2020, by section 261(12) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -1576,6 +1587,8 @@
 - Section 3(1) *tax* paragraph (a)﻿(xii): inserted, on 8 September 1999 (applying on or after 20 May 1999), by section 58(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 3(1) *tax* paragraph (a)﻿(xiii): repealed, on 1 April 2020, by section 261(24) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *tax* paragraph (a)﻿(xiv): inserted, on 29 August 2011, by section 142(10) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 3(1) *tax* paragraph (a)﻿(xv): inserted (with effect on 21 February 2017), on 30 March 2021, by section 144(4)﻿(d) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 3(1) *tax* paragraph (a)﻿(xvi): inserted (with effect on 21 February 2017), on 30 March 2021, by section 144(4)﻿(d) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *tax* paragraph (ab): inserted, on 21 December 2005, by section 9 of the Taxation (Urgent Measures) Act 2005 (2005 No 121).
 - Section 3(1) *tax* paragraph (ab): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax* paragraph (c): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -1584,6 +1597,7 @@
 - Section 3(1) *tax* paragraph (ca)﻿(iii): repealed, on 1 April 2019, by section 5(62)﻿(b) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *tax* paragraph (cb): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax* paragraph (cc): inserted (with effect on 30 April 2020), on 16 May 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 3(1) *tax* paragraph (cc): amended, on 30 March 2021, by section 144(4)﻿(e) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *tax* paragraph (cd): inserted, on 18 February 2021, by section 4(4) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section 3(1) *tax* paragraph (d): inserted, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by section 60(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1) *tax* paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by section 73(7)﻿(b) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -1608,6 +1622,7 @@
 - Section 3(1) *tax file number*: inserted, on 1 October 2015, by section 4(3) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) *tax form*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *tax law*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *tax law* paragraph (a): replaced, on 30 March 2021, by section 144(5) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *tax law* paragraph (d): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) *tax law* paragraph (d): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 3(1) *tax law* paragraph (d): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
