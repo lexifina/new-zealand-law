@@ -1,7 +1,7 @@
 # Section 7: Holder to notify Commissioner and owners of entries in register of unclaimed money
 
-- **(1)** Not later than 30 June in each year, every holder shall, by letter addressed to the last known place of business or abode of the owner, post to every owner in respect of whom an entry as the owner of unclaimed money was required to be made on the first day of that month in the register kept by the holder pursuant to section 6, a notice specifying the amount of that money and the fact that it is entered in the register as unclaimed money, and the holder shall thereupon enter in that register the date of posting of the notice.
+*[repealed]*
 
-- **(2)** Not later than 30 September in each year, every holder shall furnish to the Commissioner a copy of every entry made, on or after 1 June in that year, in the register kept by the holder pursuant to section 6, and shall indicate to the Commissioner which, if any, of the unclaimed money in respect of which the entry was so made, has, on or after that 1 June, been paid to the owner thereof.
+## History
 
-- **(3)** Nothing in this section shall apply to any unclaimed money in respect of which special provisions are made by or under any other Act.
+- Section 7: repealed, on 30 March 2021, by section 209 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

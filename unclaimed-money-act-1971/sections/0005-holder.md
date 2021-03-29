@@ -28,13 +28,15 @@
 
   provided that where any holder referred to in paragraph (e) or paragraph (g) or paragraph (h) or paragraph (i) or paragraph (k) is a company, nothing in those paragraphs shall derogate from the provisions of paragraphs (a) and (b) in relation to that holder.
 
-- **(2)** Any person, firm, body, or institution may elect to be the holder in respect of such money held or owing by him or it as he or it thinks fit, not being—
+- **(2)** A person, firm, body, or institution (the *elective holder*) who holds or owes an amount of money is the holder of the money under this subsection if—
 
-  - **(a)** unclaimed money in respect of which he or it is the holder under subsection (1); or
+  - **(a)** the money is not unclaimed money under section 4(2) or (7) of which the elective holder is the holder under subsection (1); and
 
-  - **(b)** except where subsection (3) of section 4 applies, money to which subsection (2) of that section applies;—
+  - **(b)** if the money is excluded from being unclaimed money by section 4(5), the money meets the requirements of section 4(7); and
 
-  and in that case he or it shall be deemed to be the holder in respect of that money.
+  - **(c)** the elective holder chooses to be treated as the holder of the money.
+
+- **(3)** A department or office of Parliament or Crown entity, as defined in the Public Finance Act 1989, or an organisation or company listed in Schedule 4 or 4A of that Act, is excluded from being a holder under this Act.
 
 ## History
 
@@ -44,3 +46,5 @@
 - Section 5(1)﻿(ha): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 5(1)﻿(j): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1)﻿(k): replaced, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 5(2): replaced, on 30 March 2021, by section 207(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 5(3): inserted, on 30 March 2021, by section 207(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

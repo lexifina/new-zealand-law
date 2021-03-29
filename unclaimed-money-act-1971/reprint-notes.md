@@ -19,13 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-District Court Act 2016 (2016 No 49): section 261
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 205–217
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Auctioneers Act 2013 (2013 No 148): section 28(3)
-
-Companies Amendment Act 2013 (2013 No 111): section 14
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
@@ -45,8 +43,6 @@ Unclaimed Money Amendment Act 1990 (1990 No 65)
 
 Public Finance Act 1989 (1989 No 44): section 83(7)
 
-Unclaimed Money Amendment Act 1988 (1988 No 9)
-
 Government Life Insurance Corporation Act 1987 (1987 No 70): section 34(3)
 
 State Services Conditions of Employment Amendment Act 1987 (1987 No 17): section 16(4)
@@ -54,5 +50,3 @@ State Services Conditions of Employment Amendment Act 1987 (1987 No 17): sectio
 Constitution Act 1986 (1986 No 114): section 29(2)
 
 Law Practitioners Act 1982 (1982 No 123): section 193(1)
-
-District Courts Amendment Act 1979 (1979 No 125): section 18(2)
