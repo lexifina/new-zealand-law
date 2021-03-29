@@ -8,7 +8,7 @@ Replace schedule 1, part D, table 2 with:
 | 2 | The payer of the interest— |  |  |  |
 |  | (a) |  | has been supplied with the tax file number of a person; and |  |
 |  | (b) |  | has not received a payment rate election from the recipient of the interest; and |  |
-|  | (c) |  | is not required to use a rate notified by the Commissioner under section 26B of the Tax Administration Act 1994. | 0.390 |
+|  | (c) |  | is not required to use a rate notified by the Commissioner under section 26B of the Tax Administration Act 1994. | 0.330 |
 | 3 | The payer of the interest— |  |  |  |
 |  | (a) |  | has been supplied with the tax file number of a person who is paid the interest; and |  |
 |  | (b) |  | has received a payment rate election from the recipient of the interest choosing the 0.390 payment rate. | 0.390 |
@@ -29,3 +29,7 @@ Replace schedule 1, part D, table 2 with:
 |  | (a) |  | has been supplied with the tax file number of a person who is paid the interest as a trustee of a testamentary trust to which section HC 37 applies; and |  |
 |  | (b) |  | has received a payment rate election from the recipient of the interest choosing the 0.105 payment rate. | 0.105 |
 | How to use this table: Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
+
+## History
+
+- Section 19: amended, on 30 March 2021, by section 220 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
