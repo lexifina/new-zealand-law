@@ -2,15 +2,17 @@
 
 In this section and sections 350 to 352,—
 
-**income-tested benefit** has the same meaning as in whichever of the following apply:
+**main benefit** means any of the following:
 
-- **(a)** section 2 of the Income Tax Act 1976; or
+- **(a)** a main benefit as defined in section YA 1 of the Income Tax Act 2007:
 
-- **(b)** section OB 1 of the Income Tax Act 1994; or
+- **(b)** an income-tested benefit, as that term is defined in whichever of the following apply:
 
-- **(c)** section OB 1 of the Income Tax Act 2004; or
+  - **(i)** section 2 of the Income Tax Act 1976; or
 
-- **(d)** section YA 1 of the Income Tax Act 2007
+  - **(ii)** section OB 1 of the Income Tax Act 1994; or
+
+  - **(iii)** section OB 1 of the Income Tax Act 2004
 
 **source deduction payment** means a payment that is—
 
@@ -35,3 +37,8 @@ In this section and sections 350 to 352,—
 - **(d)** section NC 6(1D) of the Income Tax Act 2004; or
 
 - **(e)** section RD 11(3) of the Income Tax Act 2007.
+
+## History
+
+- Section 349 *income-tested benefit*: repealed, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 349 *main benefit*: inserted, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

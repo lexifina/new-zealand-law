@@ -673,7 +673,7 @@
 *Tax on benefits*
 
 - [Section 349: Interpretation](sections/0349-interpretation.md)
-- [Section 350: MSD may pay tax on income-tested benefit other than by tax deduction from source deduction payment](sections/0350-msd-may-pay-tax-on-income-tested-benefit-other-than-by-tax-deduction-f.md)
+- [Section 350: MSD may pay tax on main benefit other than by tax deduction from source deduction payment](sections/0350-msd-may-pay-tax-on-main-benefit-other-than-by-tax-deduction-from-sourc.md)
 - [Section 351: Status of amount for income tax paid by MSD](sections/0351-status-of-amount-for-income-tax-paid-by-msd.md)
 - [Section 352: Recovery amount paid in excess of amount properly payable](sections/0352-recovery-amount-paid-in-excess-of-amount-properly-payable.md)
 

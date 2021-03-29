@@ -502,8 +502,6 @@ In this Act, unless the context otherwise requires,—
 
 **Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $90 a week
 
-**income-tested benefit** is defined in section 349 for the purposes of sections 349, 350, 351, and 352
-
 **institution for the treatment of alcoholism or drug addiction** is defined in section 208(3) for the purposes of section 208(1)
 
 **institutional care** is defined in section 40(3) for the purposes of subpart 4 of Part 2 (supported living payment)
@@ -514,21 +512,25 @@ In this Act, unless the context otherwise requires,—
 
 **living with a parent** is defined in clause 8 of, for the purposes of clause 1(a)﻿(i) of, Part 1 of Schedule 4 (rates of jobseeker support)
 
-**main benefit under this Act** or **main benefit**, means a benefit under this Act that is—
+**main benefit under this Act** or **main benefit**,—
 
-- **(a)** jobseeker support; or
+- **(a)** means a benefit under this Act that is—
 
-- **(b)** sole parent support; or
+  - **(i)** jobseeker support; or
 
-- **(c)** a supported living payment on the ground of restricted work capacity or total blindness, under section 34; or
+  - **(ii)** sole parent support; or
 
-- **(d)** a supported living payment on the ground of caring for another person, under section 40; or
+  - **(iii)** a supported living payment on the ground of restricted work capacity or total blindness, under section 34; or
 
-- **(e)** a youth payment; or
+  - **(iv)** a supported living payment on the ground of caring for another person, under section 40; or
 
-- **(f)** a young parent payment; or
+  - **(v)** a youth payment; or
 
-- **(g)** an emergency benefit
+  - **(vi)** a young parent payment; or
+
+  - **(vii)** an emergency benefit:
+
+- **(b)** is defined in section 349 for the purposes of sections 349 to 352
 
 **maintenance debt** is defined in clause 49 of Schedule 1 for the purposes of that clause
 
@@ -1090,7 +1092,11 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *Income Test 4*: amended, on 1 April 2020, by clause 3(7) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 
+> Schedule 2 *income-tested benefit*: repealed, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
 > Schedule 2 *information-matching programme*: repealed, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
+
+> Schedule 2 *main benefit under this Act* or *main benefit*: replaced, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 > Schedule 2 *MSD* paragraph (b)﻿(ii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
