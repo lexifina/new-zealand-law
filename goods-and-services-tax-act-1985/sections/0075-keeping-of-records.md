@@ -102,7 +102,7 @@
 - Section 75(3F): amended, on 1 December 2019, by section 40(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(3F)﻿(a): amended, on 26 June 2019, by section 40(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(4)﻿(a): amended, on 2 June 2016, by section 201(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 75(4)﻿(b): amended (with effect on 1 July 1994), on 14 September 1994, by section 9 of the Goods and Services Amendment Act 1994 (1994 No 77).
+- Section 75(4)﻿(b): amended (with effect on 1 July 1994), on 14 September 1994, by section 9 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 75(5): added, on 1 April 1992, by section 10(2) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 75(5): amended, on 2 June 2016, by section 201(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(6): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

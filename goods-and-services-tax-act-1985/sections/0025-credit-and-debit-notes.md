@@ -6,15 +6,15 @@
 
   - **(aa)** the nature of that supply of goods and services has been fundamentally varied or altered; or
 
-  - **(aab)** section 8(4D) or (4E) was incorrectly applied to the treatment of the supply, so that the goods or services were treated as having been supplied in New Zealand when they should have been treated as being supplied outside New Zealand, for a supply—
+  - **(aab)**
 
-    - **(i)** made by a non-resident supplier of goods to which section 8(3)﻿(ab) applies or of services to which section 8(3)﻿(c) applies; and
+  - **(ab)** the supplier—
 
-    - **(ii)** for which no election was subsequently made under section 24(5B); or
+    - **(i)** incorrectly applied this Act to the treatment of the supply, so that the supply was charged with tax at an incorrect rate, or charged with tax when it should not have been, or not charged with tax when it should have been; and
 
-  - **(ab)** section 11(1)﻿(mb) was incorrectly applied to the treatment of the supply, so that the supply was either zero-rated when it should not have been, or not zero-rated when it should have been; or
+    - **(ii)** did not subsequently make an election under section 24(5B) for the supply; or
 
-  - **(abb)** section 11A(1)﻿(x) was incorrectly applied to the treatment of the supply, so that the supply was not zero-rated when it should have been, and the supplier did not subsequently make an election under section 24(5B); or
+  - **(abb)**
 
   - **(b)** the previously agreed consideration for that supply of goods and services has been altered (except as provided in subsection (1B)), whether due to the offer of a discount or otherwise; or
 
@@ -90,7 +90,17 @@
 
   - **(e)** a supplier shall not be required to provide a recipient with a credit note pursuant to paragraph (a) in any case where and to the extent that the amount of the excess referred to in that paragraph arises as a result of the recipient taking up a prompt payment discount offered by the supplier and that the terms of the prompt payment discount offer are clearly stated on the face of the tax invoice:
 
-  - **(f)** in the case of a supply to which subsection (1)﻿(ab) applies, a credit note may not be issued after 7 years from the date of settlement of the transaction relating to the supply.
+  - **(f)** a credit note in relation to a supply may not be issued after the earlier of the following, as applicable:
+
+    - **(i)** in the case of a supply to which section 11(1)﻿(mb) was incorrectly applied to the treatment of, so that the supply was not zero-rated when it should have been, 7 years from the date of settlement of the transaction relating to the supply:
+
+    - **(ii)** 4 years from the end of the 4-year period referred to in the relevant subsection of section 45, in the case of a supply that results in an overpayment of tax that is—
+
+      - **(A)** referred to in section 45(1), (2), or (3); and
+
+      - **(B)** the result of a clear mistake or simple oversight of the supplier:
+
+    - **(iii)** in the case of a supply other than a supply described in subparagraph (ii), 4 years from the end of the taxable period in which the return was provided by the supplier for the taxable period in which the supply was made.
 
 - **(3A)** Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a credit note or a debit note in respect of a supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a credit note or, as the case may be, a debit note provided by the supplier under subsection (3) where—
 
@@ -141,13 +151,10 @@
 ## History
 
 - Section 25(1)﻿(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(1)﻿(aab): inserted, on 1 October 2016, by section 64(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 25(1)﻿(aab): amended, on 1 December 2019, by section 28(2)﻿(a) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 25(1)﻿(aab): amended, on 1 December 2019, by section 28(2)﻿(b) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 25(1)﻿(aab): amended (with effect on 1 October 2016), on 26 June 2019, by section 28(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 25(1)﻿(aab)﻿(i): amended, on 1 December 2019, by section 28(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 25(1)﻿(ab): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 25(1)﻿(abb): inserted, on 1 October 2016, by section 64(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 25(1)﻿(aab): repealed (with effect on 1 October 2016), on 30 March 2021, by section 186(1) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25(1)﻿(ab): replaced (with effect on 1 October 2016), on 30 March 2021, by section 186(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25(1)﻿(ab): replaced (with effect on 1 April 2012), on 30 March 2021, by section 186(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25(1)﻿(abb): repealed (with effect on 1 October 2016), on 30 March 2021, by section 186(4) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 25(1)﻿(b): amended, on 1 July 2018, by section 400(1) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 25(1)﻿(bb): inserted, on 1 December 2019, by section 28(4) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 25(1B): inserted, on 1 July 2018, by section 400(2) (and see section 400(4) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -162,7 +169,8 @@
 - Section 25(3)﻿(c): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3)﻿(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3)﻿(e): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(3)﻿(f): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 25(3)﻿(f): replaced (with effect on 4 June 2020), on 30 March 2021, by section 186(6) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25(3)﻿(f): replaced (with effect on 1 April 2012), on 30 March 2021, by section 186(5) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 25(3A): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3B): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3C): inserted, on 19 December 1989, by section 12 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

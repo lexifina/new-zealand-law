@@ -164,11 +164,11 @@
 
 - **(8D)** For the purposes of the zero-rating of land rules,—
 
-  - **(a)** a supply that is an assignment or surrender of an interest in land is a supply under subsection (1)﻿(mb) if it meets the requirements set out in that subsection and paragraph (b) does not apply:
+  - **(a)** a supply that wholly or partly consists of an assignment or surrender of an interest in land is a supply under subsection (1)﻿(mb) if it meets the requirements set out in that subsection:
 
-  - **(ab)** a supply that is a surrender of a right to a payment under an agreement for the supply of an interest in land is a supply under subsection (1)﻿(mb) if the supply of the interest in land meets the requirements set out in that subsection:
+  - **(ab)** a supply that wholly or partly consists of a surrender of a right to a payment under an agreement for the supply of an interest in land is a supply under subsection (1)﻿(mb) if the supply of the interest in land meets the requirements set out in that subsection:
 
-  - **(b)** a supply of an interest in land that meets the requirements of subsection (1)﻿(mb), and is made under an agreement providing for periodic payments for supplies of the interest in land, is not a supply under that subsection for the purposes of a payment for the supply paid or payable under the agreement if—
+  - **(b)** a supply that is wholly or partly of an interest in land that meets the requirements of subsection (1)﻿(mb), and is made under an agreement providing for periodic payments for supplies of the interest in land, is not a supply under that subsection for the purposes of a payment for the supply paid or payable under the agreement if—
 
     - **(i)** each amount payable under the agreement that is not a regular payment is anticipated, when the agreement is entered, to be 25% or less of the consideration specified in the agreement (the *term consideration*) for all supplies of the interest in land during the period referred to in subparagraph (iv); and
 
@@ -182,7 +182,7 @@
 
     - **(i)** the supply is to a person who is not the lessor supplying an interest in land under the lease agreement to the lessee; and
 
-    - **(ii)** the supply is made under an arrangement that involves the lessee’s surrender of the interest in land to the lessor and the supply by the lessor of the interest in land under another lease agreement to a person other than the lessee; and
+    - **(ii)** the supply is made under an arrangement that wholly or partly consists of the lessee’s surrender of the interest in land to the lessor, or the lessor’s cancellation of the supply of the interest in land to the lessee, and the supply by the lessor of the interest in land under another lease agreement to a person other than the lessee; and
 
     - **(iii)** the supplies of the interest in land under the lease agreements meet the requirements set out in subsection (1)﻿(mb):
 
@@ -262,8 +262,14 @@
 - Section 11(8C): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 238(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 11(8D): replaced (with effect on 30 June 2014), on 30 March 2017, by section 352(5) (and see section 352(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11(8D)﻿(a): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(1)﻿(a) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 11(8D)﻿(a): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(1)﻿(b) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(8D)﻿(ab): inserted (with effect on 1 April 2011), on 30 March 2017, by section 352(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11(8D)﻿(ab): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(2) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(8D)﻿(b): replaced (with effect on 1 April 2011), on 30 March 2017, by section 352(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11(8D)﻿(b): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(3) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 11(8D)﻿(c)﻿(ii): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(4)﻿(a) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 11(8D)﻿(c)﻿(ii): amended (with effect on 30 June 2014), on 30 March 2021, by section 184(4)﻿(b) (and see section 184(5) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(8D)﻿(c)﻿(iii): amended, on 30 March 2017, by section 352(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(8D)﻿(d): inserted, on 30 March 2017, by section 352(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(8D)﻿(d): amended, on 18 March 2019, by section 300 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 182–187
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
 
 Education and Training Act 2020 (2020 No 38): section 668
 
