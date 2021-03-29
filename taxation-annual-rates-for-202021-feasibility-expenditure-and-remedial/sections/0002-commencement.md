@@ -79,3 +79,7 @@
   - **(a)** the day that is 1 year after this Act receives the Royal assent:
 
   - **(b)** the day specified in the relevant notes exchanged by the Governments of Australia and New Zealand, as provided by clause 17 of the Arrangement between them on trans-Tasman retirement savings portability.
+
+## History
+
+- Section 2(38)﻿(b): sections 135(4) and 192(2) brought into force, on 8 December 2021.

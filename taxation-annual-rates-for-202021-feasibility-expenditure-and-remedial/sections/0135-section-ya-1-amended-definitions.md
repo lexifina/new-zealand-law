@@ -108,7 +108,7 @@
 
   - **(a)** includes 1 person:
 
-  - **(b)** is defined in section CB 16A(2C) (Main home exclusion for disposal within 5 years) for the purposes of that section:
+  - **(b)** is defined in section CB 16A(5) (Main home exclusion for disposal within 5 years) for the purposes of that section:
 
   - **(c)** is defined in section CB 16(5) (Residential exclusion from sections CB 6 to CB 11) for the purposes of that section:
 
