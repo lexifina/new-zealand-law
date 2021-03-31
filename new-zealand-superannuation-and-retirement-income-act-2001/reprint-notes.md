@@ -19,10 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15): clauses 5, 6(2)
+
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36):
 Part 1
-
-Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): clauses 5, 6(2)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2019
 
