@@ -8,6 +8,26 @@ COC7A
 
 COC7B
 
+CRA1
+
+CRA2
+
+CRA3
+
+CRA4
+
+CRA5
+
+CRA6
+
+CRA7
+
+CRA8
+
+CRA9
+
+CRA10
+
 LFE11
 
 LFE12
@@ -54,7 +74,7 @@ SFE16
 
 SFE17
 
-> Schedule 5A: amended, on 1 April 2020, by clause 3 of the Fisheries (Schedule 5A—Rock Lobster) Order 2020 (LI 2020/37).
+> Schedule 5A: amended, on 1 April 2021, by clause 4 of the Fisheries (Schedule 5A—Rock Lobster) Order 2020 (LI 2020/37).
 
 > Schedule 5A: amended, on 1 February 2017 (applies on and from 1 February 2017), by clause 14(2) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 
