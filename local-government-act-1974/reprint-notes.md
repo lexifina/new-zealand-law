@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): section 97
 
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): section 175(1)
+
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): sections 42, 43
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
@@ -75,8 +77,6 @@ Public Records Act 2005 (2005 No 40): section 66(b)
 Railways Act 2005 (2005 No 37): section 103(3)
 
 Maritime Transport Amendment Act 2004 (2004 No 98): section 11(3)
-
-Land Transport Management Amendment Act 2004 (2004 No 97): section 19(1)
 
 Building Act 2004 (2004 No 72): sections 414, 415(1)
 
