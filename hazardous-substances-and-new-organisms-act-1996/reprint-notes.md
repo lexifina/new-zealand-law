@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020
 
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): section 175(1)
+
 Public Service Act 2020 (2020 No 40): section 135
 
 Privacy Act 2020 (2020 No 31): section 217

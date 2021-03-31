@@ -6,9 +6,9 @@
 
   - **(b)** WorkSafe must ensure that the provisions of this Act are enforced in, on, at, or around any distribution system, gas installation, or gas appliance:
 
-  - **(c)** the New Zealand Transport Agency may enforce the provisions of this Act in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
+  - **(c)** the New Zealand Transport Agency or the Director of Land Transport may enforce the provisions of this Act in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
 
-  - **(d)** the Commissioner of Police (after consultation with the New Zealand Transport Agency) shall ensure that the provisions of this Act are enforced in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
+  - **(d)** the Commissioner of Police (after consultation with the New Zealand Transport Agency or the Director of Land Transport) shall ensure that the provisions of this Act are enforced in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
 
   - **(da)** in relation to the retail sale of fireworks, the Commissioner of Police must ensure that any restrictions and prohibitions imposed under this Act are enforced:
 
@@ -51,8 +51,10 @@
 - Section 97(1): amended, on 30 October 2003, by section 44 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 97(1)﻿(a): replaced, on 1 December 2017, by section 37(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 97(1)﻿(b): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97(1)﻿(c): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 97(1)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97(1)﻿(c): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 97(1)﻿(d): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 97(1)﻿(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97(1)﻿(d): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 97(1)﻿(da): inserted, on 1 December 2017, by section 37(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
