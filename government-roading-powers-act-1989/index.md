@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 3A: Act is land transport Act](sections/0003a-act-is-land-transport-act.md)
 
 ### Part 1A: Transfund New Zealand
 
