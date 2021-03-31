@@ -13,6 +13,7 @@
 - [Section 4: Overview](sections/0004-overview.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
+- [Section 6A: Act is land transport Act](sections/0006a-act-is-land-transport-act.md)
 
 ### Part 2: Road user charges
 
