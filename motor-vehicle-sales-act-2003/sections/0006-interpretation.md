@@ -106,7 +106,7 @@
 
   - **(a)** means a motor vehicle running on 2 wheels, or on not more than 3 wheels when fitted with a sidecar; and
 
-  - **(b)** includes any vehicle with motor cycle controls declared by the New Zealand Transport Agency to be a motor cycle; but
+  - **(b)** includes any vehicle with motor cycle controls declared by the Director of Land Transport to be a motor cycle; but
 
   - **(c)** does not include a moped
 
@@ -271,7 +271,7 @@
 - Section 6(1) *licensed car wrecker*: inserted, on 1 October 2010, by section 4 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 6(1) *mobility device*: inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *moped*: substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 6(1) *motor cycle* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 6(1) *motor cycle* paragraph (b): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(i): repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(vi): amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)﻿(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).

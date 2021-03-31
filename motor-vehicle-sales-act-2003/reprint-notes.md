@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): section 175(1)
+
 Public Service Act 2020 (2020 No 40): section 135
 
 Privacy Act 2020 (2020 No 31): sections 190; 217
@@ -53,15 +55,13 @@ Motor Vehicle Sales Amendment Act 2010
 
 Limitation Act 2010 (2010 No 110): section 58
 
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
 Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 10
-
-Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
