@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): section 61
+
 Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40): section 33
 
 Ship Registration Act 1992 (1992 No 89): section 88(2)

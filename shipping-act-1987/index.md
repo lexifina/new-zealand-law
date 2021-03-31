@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Act is maritime Act](sections/0002a-act-is-maritime-act.md)
 
 ### Part 1: Shipping policy and practices
 
