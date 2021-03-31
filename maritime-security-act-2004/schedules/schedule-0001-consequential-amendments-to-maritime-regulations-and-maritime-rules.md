@@ -1,4 +1,4 @@
-# Schedule: Consequential amendments to Maritime Regulations and Maritime Rules
+# Schedule 1: Consequential amendments to Maritime Regulations and Maritime Rules
 
 *Made under s 81(9), (10)*
 
@@ -35,3 +35,7 @@ The owner of a ship must ensure that the ship is permanently marked with the shi
 ## 40B﻿.﻿36: Ship security alert system
 
 The owner of a ship must ensure that the ship is fitted with a ship security alert system in accordance with regulation 6 of Chapter XI-2 of SOLAS (as amended in December 2002).
+
+## History
+
+- Schedule 1 schedule number: inserted, on 1 April 2021, by section 28 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).

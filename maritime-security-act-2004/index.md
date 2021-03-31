@@ -13,6 +13,8 @@
 - [Section 4: Application](sections/0004-application.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
+- [Section 6A: Act is maritime Act](sections/0006a-act-is-maritime-act.md)
+- [Section 6B: Transitional, savings, and related provisions](sections/0006b-transitional-savings-and-related-provisions.md)
 
 ### Part 2: Ship and port facility security
 
@@ -131,4 +133,5 @@
 
 ### Schedules
 
-- [Schedule: Consequential amendments to Maritime Regulations and Maritime Rules](schedules/schedule-consequential-amendments-to-maritime-regulations-and-maritime-rules.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1: Consequential amendments to Maritime Regulations and Maritime Rules](schedules/schedule-0001-consequential-amendments-to-maritime-regulations-and-maritime-rules.md)

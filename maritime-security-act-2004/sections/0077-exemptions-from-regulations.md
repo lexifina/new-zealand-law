@@ -1,23 +1,35 @@
 # Section 77: Exemptions from regulations
 
-- **(1)** The chief executive may, if he or she considers it appropriate and on the conditions that he or she considers appropriate, exempt any person, ship, or port facility from any requirement specified in regulations made under this Act.
+- **(1)** The chief executive may, if the chief executive thinks it appropriate,—
 
-- **(2)** The chief executive may not grant an exemption under subsection (1) unless he or she is satisfied in the circumstances that—
+  - **(a)** exempt 1 or more named or specified persons, ships, port facilities, or other things from 1 or more specified requirements in a regulation made under this Act; or
 
-  - **(a)** the exemption will not breach New Zealand's international obligations under any maritime convention; and
+  - **(b)** exempt any class of person, ship, port facility, or other thing from 1 or more specified requirements in a regulation made under this Act.
 
-  - **(b)** 1 or more of the following applies:
+- **(2)** The chief executive must not grant an exemption unless satisfied that—
 
-    - **(i)** the prescribed requirements have been substantially complied with and that further compliance is unnecessary; or
+  - **(a)** granting the exemption will not breach New Zealand’s obligations under any convention; and
 
-    - **(ii)** the action taken or provision made in respect of the matter to which the prescribed requirements relate is as effective or more effective than actual compliance with the prescribed requirements; or
+  - **(b)** one of the following applies:
 
-    - **(iii)** the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
+    - **(i)** the requirement has been substantially complied with and further compliance is unnecessary:
 
-    - **(iv)** events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case; and
+    - **(ii)** the manner in which the requirement has been, or is sought to be, fulfilled is as effective as or more effective than actual compliance with the requirement:
 
-  - **(c)** the risk to safety will not be significantly increased by the granting of the exemption.
+    - **(iii)** the requirement is clearly unreasonable or inappropriate in this particular case:
 
-- **(3)** The number and nature of any exemptions granted under subsection (1) must be notified as soon as practicable in the *Gazette*.
+    - **(iv)** events have occurred that make the requirement unnecessary or inappropriate in this particular case; and
 
-- **(4)** Nothing in this section applies in any case where the Maritime Rules specify that exemptions may not be granted.
+  - **(c)** the risk to security will not be significantly increased by granting the exemption.
+
+- **(3)** The power under subsection (1) must not be used to provide an exemption from a requirement of a regulation if the relevant regulation specifically provides that no exemptions from the requirement may be granted.
+
+- **(4)** This section does not limit or affect any other power of exemption conferred on any person under this Act or any other maritime Act.
+
+- **(5)** Sections 40AA(5), (7), and (8) and 40AB, and subpart 2 of Part 3 of Schedule 1AA of the Maritime Transport Act 1994 apply with any necessary modifications to exemptions granted under subsection (1), but, to avoid doubt, the definition of class exemption in section 40AA(8) of that Act must be read as referring to a class exemption granted under subsection (1)﻿(b) of this section.
+
+- **(6)** An exemption granted under subsection (1)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 77: replaced, on 1 April 2021, by section 26 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).

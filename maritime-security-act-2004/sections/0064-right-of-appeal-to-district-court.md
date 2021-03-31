@@ -1,6 +1,6 @@
 # Section 64: Right of appeal to District Court
 
-- **(1)** A person has a right of appeal to the District Court if affected by a decision of the chief executive under section 23, section 25, section 41, or section 43.
+- **(1)** A person has a right of appeal to the District Court if affected by a decision of the chief executive under section 23, section 25, section 41, section 43, or section 77 (other than any decision made in relation to a class exemption under section 77, including a decision to grant (or not to grant), to amend, or to revoke a class exemption).
 
 - **(2)** The court may confirm, reverse, or modify the decision appealed against.
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 64(1): amended, on 1 April 2021, by section 24 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 64(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
