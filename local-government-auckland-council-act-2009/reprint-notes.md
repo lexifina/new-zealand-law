@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): section 175(1)
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
 
 Privacy Act 2020 (2020 No 31): section 217
 

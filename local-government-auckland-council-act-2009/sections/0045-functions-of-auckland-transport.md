@@ -16,7 +16,7 @@ The functions of Auckland Transport are to—
 
 - **(e)** without limiting paragraph (d), undertake any transport functions expressly conferred on the Auckland Council by any enactment (for example, under a local Act) that the Council may lawfully direct it to perform or delegate to it; and
 
-- **(f)** undertake or exercise any functions, powers, and duties in respect of State highways that the New Zealand Transport Agency may lawfully delegate to it; and
+- **(f)** undertake or exercise any functions, powers, and duties in respect of State highways that the New Zealand Transport Agency or the Director of Land Transport may lawfully delegate to it; and
 
 - **(g)** undertake any other functions that are given to it by this Act or any other enactment, or that are incidental and related to, or consequential upon, any of its functions under this Act or any other enactment.
 
@@ -24,3 +24,4 @@ The functions of Auckland Transport are to—
 
 - Section 45: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 45(a): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 45(f): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
