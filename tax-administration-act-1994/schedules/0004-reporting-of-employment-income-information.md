@@ -14,7 +14,7 @@
 |  | b | the tax file number, if supplied to the employer |
 |  | c | the tax code for a PAYE income payment that is not an extra pay |
 |  | d | the amount of gross earnings, including the value of a benefit arising under an employee share scheme |
-|  | e | the name of every person who is an employee who receives an extra pay at a rate less than the rate set out in schedule 2, part B, table 1, row 2 of the Income Tax Act 2007 |
+|  | e | the name of every person who is an employee who receives an extra pay at a rate less than the rate set out in schedule 2, part B, table 1, row 3 of the Income Tax Act 2007 |
 |  | f | the total amount of tax withheld before any tax credits are taken into account |
 |  | g | the amount of earnings not liable to the earner levy, including the value of a benefit arising under an employee share scheme |
 | 5 | Particulars of the following amounts for every person who is an employee, as applicable: |  |
@@ -57,6 +57,8 @@
 | 4 | The name of the employee |
 | 5 | The date on which the employee stops being an employee of the employer |
 | 6 | The tax file number of the employee, if supplied to the employer |
+
+> Schedule 4 table 1 row 4 item e: amended, on 1 April 2021, by section 29 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 > Schedule 4 table 1 row 4 item g: amended, on 1 April 2019, by section 108 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 

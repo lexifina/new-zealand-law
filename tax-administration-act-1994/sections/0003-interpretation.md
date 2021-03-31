@@ -906,9 +906,9 @@
 
       - **(CB)** an amount required to be deducted under subpart 1 of Part 3 of the KiwiSaver Act 2006:
 
-      - **(CC)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
+      - **(CC)** KiwiSaver Act 2006 employer contributions:
 
-      - **(CD)** an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of the KiwiSaver Act 2006:
+      - **(CD)** an amount of compulsory employer contributions unpaid, specified in a notice under section 141(5) of the KiwiSaver Act 2006:
 
       - **(D)** a salary or wage deduction (as defined in section 4(1) of the Student Loan Scheme Act 2011), or an amount recovered in accordance with section 193 of that Act:
 
@@ -926,7 +926,7 @@
 
     - **(vii)** subject to paragraph (b), a civil penalty:
 
-    - **(viii)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
+    - **(viii)**
 
     - **(ix)** financial support (as defined in section 2(1) of the Child Support Act 1991):
 
@@ -1576,11 +1576,12 @@
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(B): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(f) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(CB): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 3(1) *tax* paragraph (a)﻿(iii)﻿(CC): inserted, on 1 April 2008, by section 14(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) *tax* paragraph (a)﻿(iii)﻿(CC): replaced, on 1 April 2021, by section 144(4)﻿(a) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(CD): inserted, on 1 April 2008, by section 14(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) *tax* paragraph (a)﻿(iii)﻿(CD): amended, on 1 April 2021, by section 144(4)﻿(b) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(D): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) *tax* paragraph (a)﻿(v)﻿(A): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(g) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 3(1) *tax* paragraph (a)﻿(viii): replaced, on 1 April 2008, by section 14(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) *tax* paragraph (a)﻿(viii): repealed, on 1 April 2021, by section 144(4)﻿(c) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) *tax* paragraph (a)﻿(x): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) *tax* paragraph (a)﻿(x): amended (with effect on 1 April 2012), on 30 March 2013, by section 52(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 3(1) *tax* paragraph (a)﻿(xi): repealed, on 1 April 2019, by section 5(62)﻿(a) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

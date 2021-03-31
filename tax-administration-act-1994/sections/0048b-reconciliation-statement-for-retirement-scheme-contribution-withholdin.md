@@ -32,7 +32,7 @@
 
   - **(l)** the amount of RSCT on the retirement scheme contribution paid other than by the use of imputation credits and Maori authority credits; and
 
-  - **(m)** the tax file number, if a rate of less than 33% is used to calculate the RSCT on a retirement scheme contribution; and
+  - **(m)** the tax file number, if a rate of less than 39% is used to calculate the RSCT on a retirement scheme contribution; and
 
   - **(n)** the amount of the imputation credits or Maori authority credits attached to the retirement scheme contribution that are not used to meet the liability for RSCT; and
 
@@ -69,7 +69,7 @@
 - Section 48B(2)﻿(j): amended, on 1 April 2008, by section 206(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)﻿(k): amended, on 1 April 2008, by section 206(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)﻿(l): amended, on 1 April 2008, by section 206(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)﻿(m): amended (with effect on 1 October 2010), on 26 June 2019, by section 99 of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 48B(2)﻿(m): amended, on 1 April 2021, by section 28 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section 48B(2)﻿(m): amended, on 1 April 2008, by section 206(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)﻿(n): amended, on 1 April 2008, by section 206(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)﻿(o): amended, on 1 April 2008, by section 206(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

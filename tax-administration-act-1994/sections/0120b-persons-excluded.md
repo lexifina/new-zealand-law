@@ -8,7 +8,7 @@ Nothing in this Part applies to—
 
 - **(b)** a liable person in relation to child support (both as defined in the Child Support Act 1991):
 
-- **(bb)** an employer in relation to amounts of compulsory employer contributions that must be paid under Part 3, subpart 3A of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of that Act:
+- **(bb)** an employer in relation to amounts of compulsory employer contributions unpaid and specified in a notice under section 141(5) of the KiwiSaver Act 2006:
 
 - **(c)** a borrower in relation to repayment obligation (both as defined in the Student Loan Scheme Act 2011).
 
@@ -17,5 +17,5 @@ Nothing in this Part applies to—
 - Section 120B: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 120B(aa): repealed, on 1 April 2016, by section 263 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 120B(aa): inserted, on 1 April 2016, by section 200 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 120B(bb): inserted, on 1 April 2008, by section 19 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 120B(bb): replaced, on 1 April 2021, by section 169 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 120B(c): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

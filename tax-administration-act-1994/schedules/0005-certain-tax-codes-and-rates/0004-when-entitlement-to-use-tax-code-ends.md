@@ -18,7 +18,8 @@
 | 3 | *SB* | for secondary employment earnings for an employee whose total PAYE income payments are not more than $14,000 |
 | 4 | *S* | for secondary employment earnings for an employee whose total PAYE income payments are more than $14,000 but not more than $48,000 |
 | 5 | *SH* | for secondary employment earnings for an employee whose total PAYE income payments are more than $48,000 but not more than $70,000 |
-| 6 | *ST* | for secondary employment earnings for an employee whose total PAYE income payments are more than $70,000 |
+| 6 | *ST* | for secondary employment earnings for an employee whose total PAYE income payments are more than $70,000 but not more than $180,000 |
+| 6B | *SA* | for secondary employment earnings for an employee whose total PAYE income payments are more than $180,000 |
 | 7 | *CAE* | for salary or wages for employment as a casual agricultural employee |
 | 8 | *EDW* | for salary or wages for employment as an election day worker |
 | 9 | *NSW* | for salary or wages for employment as a non-resident seasonal worker |
@@ -26,4 +27,8 @@
 ## History
 
 - Schedule 5 Part A clause 4: inserted, on 1 April 2019, by section 372(1)﻿(c) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 5 Part A clause 4 table: amended, on 1 April 2019, by section 109(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 4 table row 3: amended, on 1 April 2019, by section 109(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 4 table row 4: amended, on 1 April 2019, by section 109(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 4 table row 5: amended, on 1 April 2019, by section 109(2) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 4 table row 6: replaced, on 1 April 2021, by section 31 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Schedule 5 Part A clause 4 table row 6B: inserted, on 1 April 2021, by section 31 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
