@@ -18,6 +18,7 @@
 - [Section 7: Act binds the Crown](sections/0007-act-binds-the-crown.md)
 - [Section 7A: Application of Act to Chatham Islands](sections/0007a-application-of-act-to-chatham-islands.md)
 - [Section 7B: Transfer of responsibilities between regional councils and territorial authorities](sections/0007b-transfer-of-responsibilities-between-regional-councils-and-territorial.md)
+- [Section 7C: Act is land transport Act](sections/0007c-act-is-land-transport-act.md)
 
 ### Part 2: Planning and funding of land transport system
 
@@ -291,6 +292,7 @@
 *Functions of Agency under this subpart*
 
 - [Section 65N: Functions of Agency under this subpart](sections/0065n-functions-of-agency-under-this-subpart.md)
+- [Section 65NA: Functions of Director under this subpart](sections/0065na-functions-of-director-under-this-subpart.md)
 
 *Liability to tax*
 
@@ -335,7 +337,7 @@
 
 *Administration and enforcement*
 
-- [Section 65ZF: Agency and Auditor-General may require information](sections/0065zf-agency-and-auditor-general-may-require-information.md)
+- [Section 65ZF: Agency, Director, and Auditor-General may require information](sections/0065zf-agency-director-and-auditor-general-may-require-information.md)
 - [Section 65ZG: Inspection of records or other information](sections/0065zg-inspection-of-records-or-other-information.md)
 - [Section 65ZH: Power to issue search warrant in respect of alleged offence](sections/0065zh-power-to-issue-search-warrant-in-respect-of-alleged-offence.md)
 
@@ -498,6 +500,8 @@
 
 > Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
+> Heading: inserted, on 1 April 2021, by section 18 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
 
 *Savings provisions*
 
@@ -506,6 +510,9 @@
 - [Section 94: Objective of Agency](sections/0094-objective-of-agency.md)
 - [Section 95: Functions of Agency](sections/0095-functions-of-agency.md)
 - [Section 96: Operating principles](sections/0096-operating-principles.md)
+- [Section 96A: Agency must adopt and publish regulatory strategy](sections/0096a-agency-must-adopt-and-publish-regulatory-strategy.md)
+- [Section 96B: Interests of persons in relation to committees that Agency required to establish under rules](sections/0096b-interests-of-persons-in-relation-to-committees-that-agency-required-to.md)
+- [Section 96C: Delegation restrictions and other matters relating to committees that Agency required to establish under rules](sections/0096c-delegation-restrictions-and-other-matters-relating-to-committees-that.md)
 - [Section 97: Agency must consider delegating or contracting out functions and powers](sections/0097-agency-must-consider-delegating-or-contracting-out-functions-and-power.md)
 - [Section 98: Agency’s board](sections/0098-agencys-board.md)
 - [Section 99: Use of certain words](sections/0099-use-of-certain-words.md)
@@ -515,6 +522,12 @@
 - [Section 102A: Monitoring and reporting on matters relating to rail network investment programme](sections/0102a-monitoring-and-reporting-on-matters-relating-to-rail-network-investmen.md)
 - [Section 103: Agency may declare State highways](sections/0103-agency-may-declare-state-highways.md)
 - [Section 104: Government Superannuation Fund](sections/0104-government-superannuation-fund.md)
+
+*Director of Land Transport*
+
+- [Section 104A: Director of Land Transport](sections/0104a-director-of-land-transport.md)
+- [Section 104B: Functions, powers, and duties of Director](sections/0104b-functions-powers-and-duties-of-director.md)
+- [Section 104C: Delegation of Director’s functions and powers](sections/0104c-delegation-of-directors-functions-and-powers.md)
 
 #### Subpart 2: Regional transport committees
 

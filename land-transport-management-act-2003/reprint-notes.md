@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): section 57
+
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48):
 Part 1
 

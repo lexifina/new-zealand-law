@@ -5,9 +5,9 @@
 
 - **(2)** If an RF taxpayer has failed to file a return in accordance with section 65V for any month in respect of which regional fuel tax is payable,—
 
-  - **(a)** a filing penalty of up to 10%, as determined by the Agency, of the regional fuel tax for that month is payable by the RF taxpayer and must be paid together with the regional fuel tax for that month; and
+  - **(a)** a filing penalty of up to 10%, as determined by the Director, of the regional fuel tax for that month is payable by the RF taxpayer and must be paid together with the regional fuel tax for that month; and
 
-  - **(b)** the Agency must determine what the amount, if any, of the filing penalty will be, taking into account the following principles:
+  - **(b)** the Director must determine what the amount, if any, of the filing penalty will be, taking into account the following principles:
 
     - **(i)** a higher amount of penalty is more likely to be appropriate in any case of a repeated failure to file a return:
 
@@ -24,3 +24,5 @@
 ## History
 
 - Section 65W: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65W(2)﻿(a): amended, on 1 April 2021, by section 9 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65W(2)﻿(b): amended, on 1 April 2021, by section 9 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

@@ -8,7 +8,7 @@
 
   - **(c)** the basis on which the Agency will approve procurement procedures under section 25:
 
-  - **(d)** any directions under section 95(1)﻿(j) or under Part 3 of the Crown Entities Act 2004:
+  - **(d)** any directions under section 95(1)﻿(t) or under Part 3 of the Crown Entities Act 2004:
 
   - **(e)** a statement as to how the Agency will implement the principles, systems, and procedures in section 96:
 
@@ -22,3 +22,4 @@
 
 - Section 100: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(1)﻿(a): amended, on 13 June 2013, by section 63 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 100(1)﻿(d): amended, on 1 April 2021, by section 17 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

@@ -86,6 +86,8 @@
 
   **Crown Bank Account** has the same meaning as in the Public Finance Act 1989
 
+  **Director** means the Director of Land Transport appointed under section 104A
+
   **district** means—
 
   - **(a)** the district of a territorial authority:
@@ -141,6 +143,12 @@
   **land transport Act** has the meaning given in section 2(1) of the Land Transport Act 1998
 
   **land transport disbursement account** means an account kept under section 24
+
+  **land transport document** means—
+
+  - **(a)** a land transport document within the meaning of section 2(1) of the Land Transport Act 1998; and
+
+  - **(b)** a rail document within the meaning of section 4(1) of the Railways Act 2005
 
   **land transport options and alternatives** includes land transport demand management options and alternatives
 
@@ -340,12 +348,6 @@
 
   - **(d)** land that becomes a State highway under section 88(2) of the Government Roading Powers Act 1989
 
-  **statutorily independent function** means,—
-
-  - **(a)** in the case of the Agency, a function specified in section 95(2):
-
-  - **(b)** a matter in respect of which this Act provides must be carried out independently
-
   **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
   **toll** means a toll that is payable under Part 2, and includes different levels of tolls if more than 1 level is set in respect of the same road
@@ -415,6 +417,7 @@
 - Section 5(1) *concession agreement*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *concession road*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *concessionaire*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *Director*: inserted, on 1 April 2021, by section 4(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 5(1) *entity*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *event*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *excise duty*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
@@ -431,6 +434,7 @@
 - Section 5(1) *KiwiRail*: inserted, on 1 July 2020, by section 4(1) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) *land transport*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *land transport Act*: inserted, on 1 September 2020, by section 4(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 5(1) *land transport document*: inserted, on 1 April 2021, by section 4(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 5(1) *land transport programme*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *large passenger service vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *listed company*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -488,10 +492,7 @@
 - Section 5(1) *State highway* paragraph (c): amended, on 13 June 2013, by section 6(12) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *State highway* paragraph (c): amended, on 13 June 2013, by section 6(13) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *State highway* paragraph (d): inserted, on 13 June 2013, by section 6(14) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)﻿(a) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)﻿(b) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *statutorily independent function* paragraph (b): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *statutorily independent function*: repealed, on 1 April 2021, by section 4(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 5(1) *taxi service*: repealed, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) *toll payment point*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *traffic management*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).

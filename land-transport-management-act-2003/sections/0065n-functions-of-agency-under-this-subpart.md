@@ -14,10 +14,11 @@ The Agency’s functions under this subpart include—
 
 - **(d)** transferring the net revenue from an RFT scheme to the appropriate regional council; and
 
-- **(e)** monitoring the revenues and costs of RFT schemes, and fuel prices and volumes related to the schemes; and
+- **(e)** monitoring the revenues and costs of RFT schemes, and fuel prices and volumes related to the schemes.
 
-- **(f)** prosecuting offences under section 65ZI.
+- **(f)**
 
 ## History
 
 - Section 65N: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65N(f): repealed, on 1 April 2021, by section 7 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

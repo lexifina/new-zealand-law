@@ -1,6 +1,6 @@
 # Section 9: The Crown’s authority to incur certain land transport expenses and capital expenditure
 
-- **(1)** In accordance with any regulations made under section 109(b)﻿(i), the Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in a financial year up to an amount agreed by the responsible Minister and the Minister of Finance that is not more than the excise duty and excise-equivalent duty estimated to have been paid by users of pleasure craft (within the meaning of section 2(1) of the Maritime Transport Act 1994) in that financial year, for the following activities and services:
+- **(1)** In accordance with any regulations made under section 109(b)﻿(i), the Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in a financial year up to an amount agreed by the responsible Minister and the Minister of Finance that is not more than the excise duty and excise-equivalent duty estimated to have been paid by users of pleasure craft (within the meaning of section 2(1) of the Maritime Transport Act 1994) and users of aircraft in recreational aviation in that financial year, for the following activities and services:
 
   - **(a)** search and rescue activities, whether in relation to pleasure craft or otherwise; and
 
@@ -8,7 +8,11 @@
 
   - **(c)** maritime safety services that benefit the users of pleasure craft; and
 
-  - **(d)** administration by the Secretary in relation to the activities and services described in paragraphs (a) to (c).
+  - **(ca)** recreational aviation safety and safety awareness activities and services; and
+
+  - **(cb)** aviation safety services that benefit recreational aviation; and
+
+  - **(d)** administration by the Secretary in relation to the activities and services described in paragraphs (a) to (cb).
 
 - **(1A)** The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in a financial year up to an amount agreed between the Minister of Transport and the Minister of Finance to fund the Agency’s regulatory functions and the Ministry’s associated monitoring functions.
 
@@ -74,9 +78,27 @@
 
   - **(c)** is the calculated amount.
 
+- **(6)** To avoid doubt, the Agency’s regulatory functions referred to in subsection (1A) include—
+
+  - **(a)** any function of the Director under this Act or any other Act; and
+
+  - **(b)** any regulatory function of the Agency under this Act or any other Act (including the functions referred to in section 95(1)﻿(b) to (g)); and
+
+  - **(c)** any function of the Agency that relates to—
+
+    - **(i)** a function of the Director referred to in paragraph (a); or
+
+    - **(ii)** a function of the Agency referred to in paragraph (b).
+
+- **(7)** In subsection (1), **recreational aviation** means the use of aircraft for private sport and recreation operations, including flight training.
+
 ## History
 
 - Section 9: substituted, on 1 August 2008, by section 12 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(1): amended, on 1 April 2021, by section 57(3) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 9(1)﻿(ca): inserted, on 1 April 2021, by section 57(4) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 9(1)﻿(cb): inserted, on 1 April 2021, by section 57(4) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 9(1)﻿(d): amended, on 1 April 2021, by section 57(5) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 9(1A): inserted, on 1 September 2020, by section 5(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(1B): inserted, on 1 September 2020, by section 5(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(1C): inserted, on 1 September 2020, by section 5(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -86,3 +108,5 @@
 - Section 9(2)﻿(c): inserted, on 1 July 2020, by section 7(2) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 9(3): amended, on 1 September 2020, by section 5(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(5) formula, item b: amended, on 1 September 2020, by section 5(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 9(6): inserted, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 9(7): inserted, on 1 April 2021, by section 57(6) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).

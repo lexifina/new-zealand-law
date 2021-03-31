@@ -16,7 +16,7 @@
 
 - **(4)** Subsections (1) and (2) are subject to any other Act.
 
-- **(5)** In relation to personal information, this section applies subject to the Privacy Act 1993.
+- **(5)** In relation to personal information, this section applies subject to the Privacy Act 2020.
 
 - **(6)** This section applies despite anything to the contrary in any contract, deed, or document.
 
@@ -57,3 +57,4 @@
 ## History
 
 - Section 109B: inserted, on 1 September 2020, by section 21 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 109B(5): amended, on 1 April 2021, by section 57(9) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
