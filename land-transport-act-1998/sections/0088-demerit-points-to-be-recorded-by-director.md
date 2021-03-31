@@ -1,8 +1,8 @@
-# Section 88: Demerit points to be recorded by Agency
+# Section 88: Demerit points to be recorded by Director
 
-- **(1)** If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Agency must record in respect of that person such number of points (**demerit points**) as may be prescribed for that offence.
+- **(1)** If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (**demerit points**) as may be prescribed for that offence.
 
-- **(2)** The Registrar of the court must send to the Agency particulars of convictions to which subsection (1) applies.
+- **(2)** The Registrar of the court must send to the Director particulars of convictions to which subsection (1) applies.
 
 - **(3)** If a person is convicted of 2 or more offences arising out of the same set of circumstances,—
 
@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 88 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 88(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 88(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 88 heading: amended, on 1 April 2021, by section 79(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 88(1): amended, on 1 April 2021, by section 79(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 88(2): amended, on 1 April 2021, by section 79(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 88(5): substituted, on 23 July 2011, by section 6 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 88(6): added, on 23 July 2011, by section 6 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 88(6)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

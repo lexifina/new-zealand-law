@@ -22,11 +22,12 @@
 
 - **(4)** In proceedings for an offence against section 42, the court must, in determining whether or not the operator of a vehicle has been at fault, have regard to any of the following provisions if the court considers the operator was or should have been aware of them:
 
-  - **(a)** the provisions of any code of practice issued by the Agency (or any amendment or addition to any such code):
+  - **(a)** the provisions of any code of practice issued by the Agency or the Director (or any amendment or addition to any such code):
 
   - **(b)** the provisions of the rules.
 
 ## History
 
+- Section 134(4)﻿(a): amended, on 1 April 2021, by section 107 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 134(4)﻿(a): amended, on 29 June 2009, by section 24 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 134(4)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

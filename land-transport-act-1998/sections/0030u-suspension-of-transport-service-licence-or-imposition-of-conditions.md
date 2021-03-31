@@ -1,6 +1,6 @@
 # Section 30U: Suspension of transport service licence or imposition of conditions
 
-- **(1)** The Agency may suspend or impose conditions on a licence if—
+- **(1)** The Director may suspend or impose conditions on a licence if—
 
   - **(a)** the holder of a transport service licence, or any person who has control of the service, does not hold a certificate required by the regulations or the rules; or
 
@@ -12,9 +12,9 @@
 
     - **(ii)** a representative who lives in New Zealand.
 
-- **(2)** A suspension ceases immediately when the Agency is satisfied that subsection (1)﻿(a), (b), or (c) no longer applies.
+- **(2)** A suspension ceases immediately when the Director is satisfied that subsection (1)﻿(a), (b), or (c) no longer applies.
 
-- **(2A)** Any conditions imposed are immediately removed when the Agency is satisfied that subsection (1)﻿(a), (b), or (c) no longer applies.
+- **(2A)** Any conditions imposed are immediately removed when the Director is satisfied that subsection (1)﻿(a), (b), or (c) no longer applies.
 
 - **(3)** Subpart 5 applies to a decision to suspend a transport service licence.
 
@@ -25,8 +25,11 @@
 - Section 30U: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30U heading: amended, on 1 September 2020, by section 53(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(1): replaced, on 1 October 2017, by section 72 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30U(1): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(1): amended, on 1 September 2020, by section 53(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(1)﻿(b): amended, on 1 September 2020, by section 53(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(2): replaced, on 1 October 2017, by section 72 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30U(2): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(2A): inserted, on 1 September 2020, by section 53(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30U(2A): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(4): inserted, on 1 September 2020, by section 53(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

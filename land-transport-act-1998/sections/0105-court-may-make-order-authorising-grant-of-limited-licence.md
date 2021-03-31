@@ -36,13 +36,13 @@
 
   - **(b)** otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
-- **(6)** Subject to subsection (6A) and section 30(5), if the court makes an order under this section, the Agency must, subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the order even though—
+- **(6)** Subject to subsection (6A) and section 30(5), if the court makes an order under this section, the Director must, subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the order even though—
 
   - **(a)** the person's driver licence is suspended under section 90; or
 
   - **(b)** the person is disqualified from holding or obtaining a driver licence.
 
-- **(6A)** If, after the court makes an order under this section, the Agency becomes aware that the applicant is not entitled to apply for or be granted a limited licence in accordance with sections 103 and 104, the Agency may—
+- **(6A)** If, after the court makes an order under this section, the Director becomes aware that the applicant is not entitled to apply for or be granted a limited licence in accordance with sections 103 and 104, the Director may—
 
   - **(a)** decline to issue the limited licence; and
 
@@ -60,7 +60,7 @@
 
   - **(b)** may, when a driver licence stop order is cancelled under section 91G or terminated under section 91H, be reissued or issued (as the case may be) unless the person is otherwise disqualified from holding a limited licence.
 
-- **(8)** The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Agency.
+- **(8)** A person who holds a limited licence that is revoked under subsection (7) must immediately surrender their photographic driver licence to the court by which the person was convicted, to an enforcement officer, or at an office of the Agency (whether or not demand is made on the person).
 
 - **(8A)** The holder of a limited licence that is revoked under subsection (7A) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to an employee or agent of the Ministry of Justice or at an office of that Ministry or at the court.
 
@@ -71,10 +71,11 @@
 - Section 105(2)﻿(ab): inserted, on 10 May 2011, by section 66(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 105(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 105(6): substituted, on 23 July 2011, by section 11(1) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(6): amended, on 1 April 2021, by section 96(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 105(6A): inserted, on 10 May 2011, by section 66(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 105(6A): amended, on 1 April 2021, by section 96(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 105(7)﻿(a): amended, on 23 July 2011, by section 11(2) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(7A): inserted, on 1 November 2013, by section 11(3) of the Land Transport Amendment Act 2011 (2011 No 31).
-- Section 105(8): amended, on 1 November 2013, by section 11(4) of the Land Transport Amendment Act 2011 (2011 No 31).
-- Section 105(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(8): replaced, on 1 April 2021, by section 96(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 105(8A): inserted, on 1 November 2013, by section 11(5) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(9): added, on 22 June 2005, by section 59 of the Land Transport Amendment Act 2005 (2005 No 77).

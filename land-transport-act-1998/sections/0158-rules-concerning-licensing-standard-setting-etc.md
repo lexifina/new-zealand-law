@@ -58,9 +58,9 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
   - **(viic)** provide incentives and rewards for transport service operators that meet specified levels of performance:
 
-  - **(viii)** empower the Agency to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or other certificates:
+  - **(viii)** empower the Agency or the Director to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or other certificates:
 
-  - **(ix)** specify the circumstances in which the Agency can require an applicant for, or the holder of, a certificate of knowledge of law and practice or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
+  - **(ix)** specify the circumstances in which the Agency or the Director can require an applicant for, or the holder of, a certificate of knowledge of law and practice or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
 
   - **(x)** specify the drivers involved in transport services that must display or wear a photographic identification card and the details of such a card:
 
@@ -100,9 +100,11 @@ Without limiting the general power to make rules under section 152, ordinary rul
 - Section 158(b)﻿(viic): inserted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 158(b)﻿(viic): amended, on 1 October 2017, by section 87(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)﻿(viii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)﻿(viii): amended, on 1 April 2021, by section 114 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 158(b)﻿(viii): amended, on 1 October 2017, by section 87(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)﻿(viii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 158(b)﻿(ix): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)﻿(ix): amended, on 1 April 2021, by section 114 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 158(b)﻿(ix): amended, on 1 October 2017, by section 87(5) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)﻿(ix): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 158(b)﻿(x): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).

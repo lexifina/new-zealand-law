@@ -18,6 +18,8 @@
 
     - **(ii)** the Agency:
 
+    - **(iia)** the Director:
+
     - **(iii)** the Secretary:
 
     - **(iv)** any combination of the persons listed in subparagraphs (i) to (iii).
@@ -35,3 +37,4 @@
 ## History
 
 - Section 159A: inserted, on 1 September 2020, by section 116 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 159A(2)﻿(c)﻿(iia): inserted, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

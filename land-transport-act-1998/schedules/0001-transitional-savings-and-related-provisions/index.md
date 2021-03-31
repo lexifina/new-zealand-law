@@ -31,6 +31,35 @@
 - [Clause 9: Transitional arrangement for taxi stands and transit lanes](0009-transitional-arrangement-for-taxi-stands-and-transit-lanes.md)
 - [Clause 10: Existing passenger service licences and applications unaffected by subpart 5 of Part 1 of amendment Act](0010-existing-passenger-service-licences-and-applications-unaffected-by-sub.md)
 
+### Part 2: Provisions relating to Land Transport (NZTA) Legislation Amendment Act 2020
+
+> Schedule 2 Part 2: inserted, on 1 April 2021, by section 128 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+- [Clause 11: Interpretation](0011-interpretation.md)
+- [Clause 12: Matters, documents, decisions, etc, not affected by transfer of Director functions](0012-matters-documents-decisions-etc-not-affected-by-transfer-of-director-f.md)
+- [Clause 13: Personal information](0013-personal-information.md)
+- [Clause 14: References to Agency in documents](0014-references-to-agency-in-documents.md)
+
+### Part 3: Provisions relating to Regulatory Systems (Transport) Amendment Act 2021
+
+> Schedule 1 Part 3: inserted, on 1 April 2021, by section 21(2)﻿(a) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+
+#### Subpart 1: Pre-existing exemptions
+
+> Schedule 1 Part 3 subpart 1: inserted, on 1 April 2021, by section 21(2)﻿(a) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+- [Clause 15: Interpretation](0015-interpretation.md)
+- [Clause 16: Pre-existing exemptions from requirements in rules made under Part 11](0016-pre-existing-exemptions-from-requirements-in-rules-made-under-part-11.md)
+
+#### Subpart 2: Provisions relating to Legislation Act 2019
+
+> Schedule 1 Part 3 subpart 2: inserted, on 1 April 2021, by section 21(2)﻿(a) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+- [Clause 17: Application of subpart](0017-application-of-subpart.md)
+- [Clause 18: Exemptions granted under section 168D](0018-exemptions-granted-under-section-168d.md)
+- [Clause 19: Transport instruments](0019-transport-instruments.md)
+
 ## History
 
 - Schedule 1: inserted, on 11 August 2017, by section 109(1) of the Land Transport Amendment Act 2017 (2017 No 34).

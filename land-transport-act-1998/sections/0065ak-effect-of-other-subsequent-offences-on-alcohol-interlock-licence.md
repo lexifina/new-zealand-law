@@ -10,8 +10,9 @@
 
 - **(3)** Sections 65AG, 65AJ, and this section continue to apply to the new alcohol interlock licence as if it were the previous alcohol interlock licence and the previous alcohol interlock licence had not been interrupted by the disqualification.
 
-- **(4)** When the person applies under section 100A(1) in relation to the new alcohol interlock licence, the Agency must accept any compliance with the requirements of section 65AG in relation to the person’s previous alcohol interlock licence as compliance with the requirements of section 65AG in relation to the person’s new alcohol interlock licence.
+- **(4)** When the person applies under section 100A(1) in relation to the new alcohol interlock licence, the Director must accept any compliance with the requirements of section 65AG in relation to the person’s previous alcohol interlock licence as compliance with the requirements of section 65AG in relation to the person’s new alcohol interlock licence.
 
 ## History
 
 - Section 65AK: inserted, on 1 July 2018, by section 26 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 65AK(4): amended, on 1 April 2021, by section 62 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

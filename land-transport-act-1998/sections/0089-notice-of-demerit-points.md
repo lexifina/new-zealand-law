@@ -1,6 +1,6 @@
 # Section 89: Notice of demerit points
 
-- **(1)** If 50 or more demerit points have been recorded against a person, the Agency must, when reasonably practicable, send that person a notice in writing telling the person—
+- **(1)** If 50 or more demerit points have been recorded against a person, the Director must, when reasonably practicable, send that person a notice in writing telling the person—
 
   - **(a)** the number of demerit points recorded against that person; and
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 89(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 89(1): amended, on 1 April 2021, by section 80 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

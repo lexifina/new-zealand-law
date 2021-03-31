@@ -24,7 +24,7 @@
 
     - **(i)** the defendant is disqualified from holding or obtaining a driver licence (including any limited licence) until the driver licence stop order is cancelled in accordance with section 91G or terminated in accordance with section 91H; and
 
-    - **(ii)** if the defendant is authorised to obtain a limited licence, the limited licence may not be issued by the Agency until the driver licence stop order is so cancelled or terminated.
+    - **(ii)** if the defendant is authorised to obtain a limited licence, the limited licence may not be issued by the Director until the driver licence stop order is so cancelled or terminated.
 
 - **(4)** When the order is issued for service, the defendant becomes liable to pay a single fee for the order, and that single fee—
 
@@ -44,3 +44,4 @@
 - Section 91E(3)﻿(b): replaced, on 14 November 2018, by section 150(3) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91E(3)﻿(e): replaced, on 14 November 2018, by section 150(4) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91E(3)﻿(f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 91E(3)﻿(g)﻿(ii): amended, on 1 April 2021, by section 83 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

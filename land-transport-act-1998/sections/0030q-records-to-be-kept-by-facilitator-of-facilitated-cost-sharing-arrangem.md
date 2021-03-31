@@ -12,10 +12,12 @@
 
   - **(a)** keep each record for 12 months from the date it is made; and
 
-  - **(b)** make all records referred to in subsection (1) in the possession or control of that person available for immediate inspection on demand at any reasonable time by the Agency.
+  - **(b)** make all records referred to in subsection (1) in the possession or control of that person available for immediate inspection on demand at any reasonable time by the Director.
 
-- **(3)** A person employed by the Agency to whom records are made available for inspection under subsection (2)﻿(b) is entitled to make copies of those records.
+- **(3)** The Director may make copies of records made available under subsection (2)﻿(b).
 
 ## History
 
 - Section 30Q: replaced, on 1 October 2017, by section 69 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30Q(2)﻿(b): amended, on 1 April 2021, by section 50(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30Q(3): replaced, on 1 April 2021, by section 50(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

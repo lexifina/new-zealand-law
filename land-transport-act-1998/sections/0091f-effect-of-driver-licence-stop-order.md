@@ -16,8 +16,9 @@
 
   - **(c)** if the defendant's driver licence is suspended under paragraph (a), the defendant may not hold or obtain another driver licence, including any limited licence under section 105.
 
-- **(4)** The chief executive of the Ministry of Justice must notify the Agency and may notify the Commissioner of the driver licence stop order and of the date and time when it took effect.
+- **(4)** The chief executive of the Ministry of Justice must notify the Director and may notify the Commissioner of the driver licence stop order and of the date and time when it took effect.
 
 ## History
 
 - Section 91F: inserted, on 1 November 2013, by section 7 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91F(4): amended, on 1 April 2021, by section 84 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

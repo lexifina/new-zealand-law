@@ -1,6 +1,6 @@
 # Section 24A: Authorised persons may request driver licences for certain persons
 
-- **(1)** Despite section 23, the following persons may make a written request to the Agency to create and issue a driver licence for an assumed identity:
+- **(1)** Despite section 23, the following persons may make a written request to the Director to create and issue a driver licence for an assumed identity:
 
   - **(a)** the Commissioner, for the purpose of protecting a person who—
 
@@ -18,15 +18,15 @@
 
     - **(ii)** approved by the chief executive to undertake activities for the Ministry.
 
-- **(2)** The Agency may create and issue a driver licence for an assumed identity if the Agency receives a request under subsection (1)﻿(a), (b), or (c).
+- **(2)** The Director may create and issue a driver licence for an assumed identity if the Director receives a request under subsection (1)﻿(a), (b), or (c).
 
-- **(3)** New identity information is created by the Agency by omitting, amending, or adding to—
+- **(3)** New identity information is created by the Director by omitting, amending, or adding to—
 
   - **(a)** birth information, description information, name change information, or address information (including, if necessary, the creation of other identities to support the person's new identity information); and
 
   - **(b)** operational or administrative information as necessary, so that it supports the information described in paragraph (a).
 
-- **(4)** The Agency may omit, amend, or add information as necessary if the Agency receives notification that the driver licence is no longer required, or has been compromised, from—
+- **(4)** The Director may omit, amend, or add information as necessary if the Director receives notification that the driver licence is no longer required, or has been compromised, from—
 
   - **(a)** the Commissioner, in relation to the driver licence created as a result of a request under subsection (1)﻿(a); or
 
@@ -57,7 +57,11 @@
 ## History
 
 - Section 24A: inserted, on 10 May 2011, by section 11 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 24A(1): amended, on 1 April 2021, by section 31(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 24A(1)﻿(b): replaced, on 28 September 2017, by section 281(1) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(2): amended, on 1 April 2021, by section 31(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 24A(3): amended, on 1 April 2021, by section 31(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 24A(4): amended, on 1 April 2021, by section 31(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 24A(4)﻿(b): replaced, on 28 September 2017, by section 281(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 24A(5) *Director-General of an intelligence and security agency*: inserted, on 28 September 2017, by section 281(4) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 24A(5) *Director of Security*, *employee*, and *officer*: repealed, on 28 September 2017, by section 281(3) of the Intelligence and Security Act 2017 (2017 No 10).

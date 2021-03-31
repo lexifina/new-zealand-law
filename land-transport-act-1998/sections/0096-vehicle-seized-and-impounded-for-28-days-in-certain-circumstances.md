@@ -148,11 +148,11 @@
 
 - **(8)** Nothing in subsection (1) applies to a person driving a vehicle if—
 
-  - **(a)** he or she has been ordered by a court to attend an approved course or programme; and
+  - **(a)** the person has been ordered by a court to attend an approved course or programme; and
 
-  - **(b)** the driving occurs in the course of his or her attendance at that course or programme, either,—
+  - **(b)** the driving occurs in the course of the person’s attendance at that course or programme, either,—
 
-    - **(i)** in the case of a motorcyclist, under the supervision of a person who holds a current certificate of approval as a driving instructor issued by the Agency under the regulations or the rules:
+    - **(i)** in the case of a motorcyclist, under the supervision of a person who holds a current certificate of approval as a driving instructor issued by the Director under the regulations or the rules:
 
     - **(ii)** in any other case, while accompanied by a person who holds a certificate referred to in subparagraph (i).
 
@@ -185,7 +185,9 @@
 - Section 96(6)﻿(b): substituted, on 23 July 2011, by section 8 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 96(6A): inserted, on 16 January 2006, by section 50(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(6B): inserted, on 11 August 2017, by section 42(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 96(8)﻿(a): amended, on 1 April 2021, by section 90(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96(8)﻿(a): amended, on 16 January 2006, by section 50(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(8)﻿(b): amended, on 1 April 2021, by section 90(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96(8)﻿(b): amended, on 16 January 2006, by section 50(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 96(8)﻿(b)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96(8)﻿(b)﻿(i): amended, on 1 April 2021, by section 90(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96(9): added, on 2 May 2003, by section 8(5) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

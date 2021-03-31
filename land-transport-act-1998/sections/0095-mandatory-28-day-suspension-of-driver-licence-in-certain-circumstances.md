@@ -20,7 +20,7 @@
 
   - **(c)** driven a motor vehicle on a road at a speed exceeding—
 
-    - **(i)** the applicable permanent posted speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment); or
+    - **(i)** the permanent speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment); or
 
     - **(ii)** any other speed limit by more than 50 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment).
 
@@ -74,6 +74,7 @@
 - Section 95(1)﻿(a)﻿(i): amended, on 10 May 2011, by section 57(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 95(1)﻿(a)﻿(ii)﻿(B): amended, on 10 May 2011, by section 57(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 95(1)﻿(c): substituted, on 16 January 2006, by section 49(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1)﻿(c)﻿(i): amended, on 1 April 2021, by section 89 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 95(1A): inserted, on 29 December 2001, by section 10(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(1A): amended, on 16 January 2006, by section 49(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A)﻿(b): amended, on 16 January 2006, by section 49(4) of the Land Transport Amendment Act 2005 (2005 No 77).

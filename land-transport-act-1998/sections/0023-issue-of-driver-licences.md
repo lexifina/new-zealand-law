@@ -1,10 +1,10 @@
 # Section 23: Issue of driver licences
 
-- **(1)** The Agency must issue driver licences in accordance with the regulations and the rules.
+- **(1)** The Director must issue driver licences in accordance with the regulations and the rules.
 
 - **(2)** Except as provided in subsection (3), a driver licence may be issued for a period not exceeding 10 years and, unless the licence is extended under that subsection or for any reason ceases to have effect on an earlier date, the licence expires on the expiry date specified on the licence.
 
-- **(3)** The Agency may—
+- **(3)** The Director may—
 
   - **(a)** issue licences for a period not exceeding 11 years in cases provided for by the rules:
 
@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 23(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 23(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 23(1): amended, on 1 April 2021, by section 29 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 23(3): amended, on 1 April 2021, by section 29 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

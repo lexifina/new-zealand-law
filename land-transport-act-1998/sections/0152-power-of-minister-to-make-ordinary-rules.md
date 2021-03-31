@@ -26,6 +26,8 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
 
   - **(iv)** the Agency’s functions under section 95 of the Land Transport Management Act 2003:
 
+  - **(v)** the Director’s functions under section 104B of the Land Transport Management Act 2003:
+
 - **(h)** any other matter contemplated by a provision of this Act.
 
 ## History
@@ -33,3 +35,4 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
 - Section 152: substituted, on 1 December 2004, by section 4 of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 152(ba): inserted, on 11 August 2017, by section 57 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 152(g): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 152(g)﻿(v): inserted, on 1 April 2021, by section 112 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

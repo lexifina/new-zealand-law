@@ -6,7 +6,7 @@
 
 - **(3)** Subject to subsections (4) and (5), all infringement fees received under this Act by an enforcement authority or recovered under the Summary Proceedings Act 1957 must be paid into a Crown Bank Account, except that the enforcement authority may retain any portion of the fees so received that the Minister of Finance from time to time approves as being the expenses incidental to their collection.
 
-- **(4)** An enforcement authority that is the Agency or a local authority may retain the portion of the infringement fees received by it under this Act—
+- **(4)** An enforcement authority that is the Agency, the Director, or a local authority may retain the portion of the infringement fees received by it under this Act—
 
   - **(a)** that the Minister of Finance from time to time approves; and
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 141: substituted, on 10 May 2011, by section 77 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 141(4): amended, on 1 April 2021, by section 109 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

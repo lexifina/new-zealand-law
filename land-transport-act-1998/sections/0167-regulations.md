@@ -54,7 +54,7 @@
 
     - **(ii)** a person with an alcohol interlock licence must meet to apply for the removal of an alcohol interlock device from the person's vehicle:
 
-  - **(ib)** specifying the circumstances in which the Agency may authorise the removal of an alcohol interlock device, whether or not the relevant person has met any criteria specified under paragraph (ia)﻿(ii):
+  - **(ib)** specifying the circumstances in which the Director may authorise the removal of an alcohol interlock device, whether or not the relevant person has met any criteria specified under paragraph (ia)﻿(ii):
 
   - **(j)** specifying the matters for which fees or charges are to be paid under this Act or any other land transport Act:
 
@@ -79,6 +79,8 @@
   - **(ma)** exempting any service or class or category of service from being a transport service for the purposes of Part 4A and Part 6A:
 
   - **(mb)** exempting any vehicle or class or category of vehicle from being a transport service vehicle for the purposes of Part 4A and Part 6A:
+
+  - **(mba)** specifying for the purpose of section 168D(2)﻿(b) those requirements of the regulations to which sections 168D and 168E apply:
 
   - **(mc)** specifying that a substance, preparation, mixture, or article is not a qualifying drug for the purposes of this Act:
 
@@ -115,9 +117,11 @@
 - Section 167(1)﻿(i): substituted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)﻿(ia): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)﻿(ib): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 167(1)﻿(ib): amended, on 1 April 2021, by section 118(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 167(1)﻿(j): amended, on 1 September 2020, by section 118(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 167(1)﻿(ma): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)﻿(mb): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 167(1)﻿(mba): inserted, on 1 April 2021, by section 10 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 167(1)﻿(mc): inserted, on 1 November 2009, by section 25 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(1)﻿(mc): amended, on 1 November 2009, by section 34 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 167(1)﻿(md): inserted, on 2 January 2020, by section 6 of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).

@@ -8,10 +8,12 @@
 
   - **(b)** has completely discharged the enforceable undertaking.
 
-- **(3)** The Agency may accept an enforceable undertaking in relation to a contravention or alleged contravention before proceedings in relation to that contravention or alleged contravention have been completed.
+- **(3)** The Director may accept an enforceable undertaking in relation to a contravention or alleged contravention before proceedings in relation to that contravention or alleged contravention have been completed.
 
-- **(4)** If the Agency accepts an enforceable undertaking before the proceedings are completed, the Agency must take all reasonable steps to have the proceedings discontinued as soon as practicable.
+- **(4)** If the Director accepts an enforceable undertaking before the proceedings are completed, the Director must take all reasonable steps to have the proceedings discontinued as soon as practicable.
 
 ## History
 
 - Section 112G: inserted, on 1 September 2020, by section 102 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112G(3): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 112G(4): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

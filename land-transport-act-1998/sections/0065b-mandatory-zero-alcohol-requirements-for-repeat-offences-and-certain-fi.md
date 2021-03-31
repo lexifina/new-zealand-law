@@ -14,7 +14,7 @@
 
   - **(a)** in the case of a person who is subject to 1 or more orders of disqualification, no earlier than the day after the end of the last period of disqualification to which the person is subject; or
 
-  - **(b)** in the case of a person who is subject to an alcohol interlock sentence, when the Agency makes an order under section 100A(1).
+  - **(b)** in the case of a person who is subject to an alcohol interlock sentence, when the Director makes an order under section 100A(1).
 
 - **(4)** A person who has been authorised to apply for a zero alcohol licence and who does not apply for a zero alcohol licence is disqualified from holding or obtaining a driver licence.
 
@@ -25,5 +25,6 @@
 - Section 65B(1): replaced, on 1 July 2018, by section 27(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65B(2): replaced, on 1 July 2018, by section 27(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65B(3): amended, on 1 July 2018, by section 27(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 65B(3)﻿(b): amended, on 1 April 2021, by section 63 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 65B(3)﻿(b): amended, on 1 July 2018, by section 27(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65B(4): replaced, on 1 July 2018, by section 27(5) of the Land Transport Amendment Act 2017 (2017 No 34).

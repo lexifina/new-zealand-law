@@ -34,7 +34,7 @@
 
   **approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act
 
-  **approved provider**, in relation to alcohol interlock devices, means a person approved by the Agency to install, maintain, or remove alcohol interlock devices
+  **approved provider**, in relation to alcohol interlock devices, means a person approved by the Director to install, maintain, or remove alcohol interlock devices
 
   **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister or the Minister of Police, by notice in the *Gazette*
 
@@ -73,6 +73,8 @@
   **certificate of compliance** means a certificate given under section 75A by a person authorised by the Science Minister
 
   **certificate of loading** means a certificate of loading issued under the regulations or the rules
+
+  **class exemption** means an exemption granted under section 168D(1)﻿(b)
 
   **Commissioner** means the Commissioner of Police
 
@@ -118,6 +120,8 @@
 
   **design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
 
+  **Director** or **Director of Land Transport** means the Director of Land Transport appointed under section 104A of the Land Transport Management Act 2003
+
   **drink** means alcoholic drink
 
   **driver**, in relation to a vehicle, includes the rider of the motorcycle or moped or bicycle; and **drive** has a corresponding meaning
@@ -130,7 +134,7 @@
 
   - **(a)** the New Zealand Police, in any case:
 
-  - **(b)** the Agency, in the case of an infringement offence for which an infringement notice is issued by an employee of the Agency or on behalf of the Agency:
+  - **(b)** the Agency or the Director, in the case of an infringement offence for which an infringement notice is issued by an employee of the Agency or the Director or on behalf of the Agency:
 
   - **(ba)** an airport authority:
 
@@ -224,11 +228,11 @@
 
   - **(a)** is determined by—
 
-    - **(i)** the Agency; or
+    - **(i)** the Director; or
 
     - **(ii)** the manufacturer of the vehicle; or
 
-    - **(iii)** if the vehicle is modified after manufacture, a certifier approved by the Agency; and
+    - **(iii)** if the vehicle is modified after manufacture, a certifier approved by the Director; and
 
   - **(b)** may be recorded in kilograms on the register of motor vehicles
 
@@ -318,7 +322,7 @@
 
   **local authority** means any regional council or territorial authority within the meaning of the Local Government Act 2002
 
-  **logbook** means a logbook that is in a form approved by the Agency in accordance with the rules, and includes any alternative means approved under section 30ZG
+  **logbook** means a logbook that is in a form approved by the Director in accordance with the rules, and includes any alternative means approved under section 30ZG
 
   **mass**, in relation to a vehicle, means the quantity of material contained in or on that vehicle that, when subjected to acceleration due to gravity, will exert downwards on a level surface a force that can be measured as the weight of the vehicle
 
@@ -390,7 +394,7 @@
 
   - **(a)** means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and
 
-  - **(b)** includes a vehicle with motorcycle controls that is approved as a motorcycle by the Agency; but
+  - **(b)** includes a vehicle with motorcycle controls that is approved as a motorcycle by the Director; but
 
   - **(c)** does not include a moped
 
@@ -760,6 +764,8 @@
 
   used on a road for the purpose of traffic control
 
+  **transport instrument** means an instrument made under section 168G
+
   **transport service**—
 
   - **(a)** means any goods service, passenger service, rental service, or vehicle recovery service; but
@@ -870,7 +876,7 @@
 
     - **(vi)** routine towing services operated by New Zealand Defence Force personnel in areas where there is no suitable and available commercial towing service nearby; or
 
-    - **(vii)** any service where the Agency has provided the transport service operator with a written notice that—
+    - **(vii)** any service where the Director has provided the transport service operator with a written notice that—
 
       - **(A)** must be carried in the vehicle used in the service; and
 
@@ -951,6 +957,7 @@
 - Section 2(1) *alcohol interlock licence*: amended, on 1 July 2018, by section 5(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *alcohol interlock sentence*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *approved provider*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *approved provider*: amended, on 1 April 2021, by section 24(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *approved taxi organisation*: repealed, on 1 October 2017, by section 61(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *approved vehicle surveillance equipment*: amended, on 1 September 2020, by section 24(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *assessment centre*: amended, on 11 August 2017, by section 89(1) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -961,6 +968,7 @@
 - Section 2(1) *blood test fee*: amended, on 1 November 2009, by section 5(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *Board* and *Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *certificate of compliance*: inserted, on 29 December 2001, by section 4(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 2(1) *class exemption*: inserted, on 1 April 2021, by section 4 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) *commercial public transport service*: repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) *compulsory impairment test*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *conclusive evidential breath-testing device*: repealed, on 29 December 2001, by section 4(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
@@ -974,12 +982,14 @@
 - Section 2(1) *cruising*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *cumulative work day*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work period*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *Director* or *Director of Land Transport*: inserted, on 1 April 2021, by section 24(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *doctor’s surgery*: repealed, on 7 November 2018, by section 4(1) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *driver licence stop order*: inserted, on 1 November 2013, by section 4 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 2(1) *enforcement authority*: substituted, on 28 June 2006, by section 4(1) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *enforcement authority*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *enforcement authority* paragraph (b): replaced, on 1 September 2020, by section 24(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) *enforcement authority* paragraph (b): amended, on 1 April 2021, by section 175(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *enforcement authority* paragraph (ba): inserted, on 10 May 2011, by section 4(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *enforcement authority* paragraph (c): repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *enforcement authority* paragraph (d): substituted, on 10 May 2011, by section 4(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -999,6 +1009,8 @@
 - Section 2(1) *goods service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *gross laden weight*: repealed, on 11 August 2017, by section 46(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *gross vehicle mass*: inserted, on 11 August 2017, by section 46(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *gross vehicle mass* paragraph (a)﻿(i): amended, on 1 April 2021, by section 24(6) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) *gross vehicle mass* paragraph (a)﻿(iii): amended, on 1 April 2021, by section 24(6) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *health practitioner*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *heavy motor vehicle*: amended, on 11 August 2017, by section 46(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *heavy traffic*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -1023,7 +1035,7 @@
 - Section 2(1) *light rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *light rental service vehicle*: amended, on 11 August 2017, by section 46(6) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *logbook*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *logbook*: amended, on 1 April 2021, by section 24(9) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *logbook*: amended, on 1 October 2007, by section 4(8) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *medical centre*: inserted, on 7 November 2018, by section 4(2) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) *medical expenses*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -1044,6 +1056,7 @@
 - Section 2(1) *motor vehicle* paragraph (c)﻿(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *motor vehicle* paragraph (c)﻿(viii): added, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motorcycle*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *motorcycle* paragraph (b): amended, on 1 April 2021, by section 24(10) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *moving vehicle offence* paragraph (b): amended, on 11 August 2017, by section 89(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *moving vehicle offence* paragraph (c): amended, on 10 May 2011, by section 4(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *moving vehicle offence* paragraph (c): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
@@ -1119,6 +1132,7 @@
 - Section 2(1) *traction engine*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *traction engine* paragraph (b): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *Transit* and *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *transport instrument*: inserted, on 1 April 2021, by section 4 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) *transport service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service* paragraph (b)﻿(i): substituted, on 10 May 2011, by section 4(13) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *transport service driver*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1132,7 +1146,7 @@
 - Section 2(1) *vehicle* paragraph (c)﻿(viii): amended, on 22 June 2005, by section 4(12) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle* paragraph (c)﻿(x): added, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *vehicle recovery service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *vehicle recovery service* paragraph (b)﻿(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *vehicle recovery service* paragraph (b)﻿(vii): amended, on 1 April 2021, by section 24(14) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) *vehicle recovery service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle recovery service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *work time*: substituted, on 10 May 2011, by section 4(16) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -8,7 +8,7 @@
 
   - **(a)** the person has not, with respect to a conviction for a specified serious offence, been sentenced to imprisonment for a term exceeding 12 months; and
 
-  - **(b)** the Agency is, having regard to the criteria in section 29B(2)﻿(b), satisfied that allowing the person to hold a passenger endorsement would not—
+  - **(b)** the Director is, having regard to the criteria in section 29B(2)﻿(b), satisfied that allowing the person to hold a passenger endorsement would not—
 
     - **(i)** be contrary to the public interest; and
 
@@ -74,6 +74,6 @@
 - Section 29A heading: amended, on 21 March 2006, by section 4(1) of the Land Transport Amendment Act 2006 (2006 No 2).
 - Section 29A(1): amended, on 21 March 2006, by section 4(2) of the Land Transport Amendment Act 2006 (2006 No 2).
 - Section 29A(3): substituted, on 21 March 2006, by section 4(3) of the Land Transport Amendment Act 2006 (2006 No 2).
-- Section 29A(3)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 29A(3)﻿(b): amended, on 1 April 2021, by section 36 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 29A(3)﻿(b): amended, on 20 September 2007, by section 4 of the Land Transport Amendment Act 2007 (2007 No 66).
 - Section 29A(4): added, on 21 March 2006, by section 4(3) of the Land Transport Amendment Act 2006 (2006 No 2).

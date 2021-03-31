@@ -1,6 +1,6 @@
 # Section 30D: Additional criteria for small passenger service and vehicle recovery service
 
-Without in any way limiting the matters that the Agency may consider under section 30C(2), when the Agency is assessing whether or not a person is a fit and proper person in relation to any small passenger service, or to any vehicle recovery service, the Agency must consider, in particular,—
+Without in any way limiting the matters that the Director may consider under section 30C(2), when the Director is assessing whether or not a person is a fit and proper person in relation to any small passenger service, or to any vehicle recovery service, the Director must consider, in particular,—
 
 - **(a)** any history of serious behavioural problems:
 
@@ -16,5 +16,5 @@ Without in any way limiting the matters that the Agency may consider under secti
 
 - Section 30D: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30D heading: amended, on 1 October 2017, by section 64(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30D: amended, on 1 April 2021, by section 41 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30D: amended, on 1 October 2017, by section 64(2) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 30D: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

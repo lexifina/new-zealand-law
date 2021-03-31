@@ -2,9 +2,9 @@
 
 - **(1)** Without limiting the generality of section 167(1)﻿(j), regulations may be made under that provision prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
 
-  - **(a)** to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the Railways Act 2005, the Government Roading Powers Act 1989, the Land Transport Management Act 2003, this Act, or any other enactment relating to land transport:
+  - **(a)** to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under this Act or any other land transport Act:
 
-  - **(b)** to meet, or assist in meeting, the costs and expenses incurred by the Agency or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph (a) or any other enactment relating to land transport:
+  - **(b)** to meet, or assist in meeting, the costs and expenses incurred by the Agency, the Director, or the Crown in the exercise of functions or powers, the performance of duties, or the provision of services under any legislation specified in paragraph (a):
 
   - **(c)** to meet, or assist in meeting, the costs incurred by a regional council in processing notifications of the commencement, variation, or withdrawal of exempt services under the Land Transport Management Act 2003.
 
@@ -40,14 +40,12 @@
 
 ## History
 
+- Section 168(1)﻿(a): amended, on 1 April 2021, by section 119(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 168(1)﻿(a): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 168(1)﻿(a): amended, on 10 May 2011, by section 88 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 168(1)﻿(a): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 168(1)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 168(1)﻿(a): amended, on 1 October 2007, by section 79(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 168(1)﻿(a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 168(1)﻿(a): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
-- Section 168(1)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168(b): replaced, on 1 April 2021, by section 119(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 168(1)﻿(c): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 168(1)﻿(c): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 168(2): amended, on 1 October 2007, by section 79(2) of the Land Transport Amendment Act 2005 (2005 No 77).

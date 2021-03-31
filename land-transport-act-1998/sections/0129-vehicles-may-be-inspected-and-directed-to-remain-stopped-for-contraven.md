@@ -22,7 +22,7 @@
 
   - **(b)** evidence of that person's identity.
 
-- **(2C)** An enforcement officer or a dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Agency or the Commissioner, take a person or an animal to assist the officer with an inspection, and a person assisting the officer has the powers conferred on an officer by this section.
+- **(2C)** An enforcement officer or a dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Director or the Commissioner, take a person or an animal to assist the officer with an inspection, and a person assisting the officer has the powers conferred on an officer by this section.
 
 - **(3)** Nothing in this section limits or affects the privilege against self incrimination.
 
@@ -32,3 +32,4 @@
 - Section 129(2A): inserted, on 11 August 2017, by section 94 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(2B): inserted, on 11 August 2017, by section 94 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(2C): inserted, on 11 August 2017, by section 94 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 129(2C): amended, on 1 April 2021, by section 104 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

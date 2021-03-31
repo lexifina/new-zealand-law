@@ -20,7 +20,7 @@
 
   - **(b)** evidence of that person's identity.
 
-- **(4)** A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Agency or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
+- **(4)** A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Director or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
 
 - **(5)** Nothing in this section limits or affects the privilege against self incrimination.
 
@@ -29,4 +29,4 @@
 - Section 131(1)﻿(a)﻿(i): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 131(1)﻿(a)﻿(ii): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 131(2): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 131(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 131(4): amended, on 1 April 2021, by section 106 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

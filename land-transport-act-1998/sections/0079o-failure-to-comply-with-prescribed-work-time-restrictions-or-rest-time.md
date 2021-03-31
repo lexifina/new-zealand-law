@@ -12,7 +12,7 @@ Every person commits an offence who fails to comply with any work time restricti
 
     - **(C)** is used to carry goods for hire or reward; or
 
-  - **(ii)** the person must complete a work time and log-book course approved by the Agency:
+  - **(ii)** the person must complete a work time and log-book course approved by the Director:
 
 - **(b)** in the case of a person exceeding the work time restrictions or failing to comply with the rest time requirements by 60 minutes or more in a cumulative work day, a fine not exceeding $2,000, and the person must, for a period of 1 calendar month or any greater period that the court thinks fit, be disqualified from holding or obtaining a licence to drive any vehicle that—
 
@@ -37,7 +37,7 @@ Every person commits an offence who fails to comply with any work time restricti
 - Section 79O(a)﻿(i): amended, on 7 August 2011, by section 41(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79O(a)﻿(i)﻿(A): amended, on 7 August 2011, by section 41(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79O(a)﻿(i)﻿(B): amended, on 7 August 2011, by section 41(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79O(a)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 79O(a)﻿(ii): amended, on 1 April 2021, by section 67 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 79O(b): amended, on 7 August 2011, by section 41(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79O(b)﻿(i): amended, on 7 August 2011, by section 41(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79O(b)﻿(ii): amended, on 7 August 2011, by section 41(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

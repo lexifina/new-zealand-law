@@ -14,7 +14,7 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
   - **(i)** set out criteria, requirements, and procedures to be complied with by road controlling authorities when setting speed limits:
 
-  - **(ii)** authorise the Agency to change, or modify the application of, a speed limit that does not comply with the prescribed criteria, requirements, or procedures:
+  - **(ii)** authorise the Agency or the Director to change, or modify the application of, a speed limit that does not comply with the prescribed criteria, requirements, or procedures:
 
 - **(f)** provide that a road controlling authority may declare any of its roads or part of any such road to be a construction zone; prescribe the signs to be erected in a construction zone; and provide for the exemption from specified provisions of the rules of specified classes of motor vehicles while used within a construction zone:
 
@@ -25,4 +25,5 @@ Without limiting the general power to make rules under section 152, ordinary rul
 ## History
 
 - Section 157(e): amended, on 1 September 2020, by section 113 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 157(e)﻿(ii): amended, on 1 April 2021, by section 8 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 157(e)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
