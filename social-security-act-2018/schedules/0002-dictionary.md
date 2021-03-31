@@ -484,23 +484,23 @@ In this Act, unless the context otherwise requires,—
 
 **Income Test 1** means that the applicable rate of benefit must be reduced—
 
-- **(a)** by 30 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $115 a week but not more than $215 a week; and
+- **(a)** by 30 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $160 a week but not more than $250 a week; and
 
-- **(b)** by 70 cents for every $1 of that income that is more than $215 a week
+- **(b)** by 70 cents for every $1 of that income that is more than $250 a week
 
 **Income Test 2** means that the applicable rate of benefit must be reduced—
 
-- **(a)** by 15 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $115 a week but not more than $215 a week; and
+- **(a)** by 15 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $160 a week but not more than $250 a week; and
 
-- **(b)** by 35 cents for every $1 of that income that is more than $215 a week
+- **(b)** by 35 cents for every $1 of that income that is more than $250 a week
 
 **Income Test 3** means that the applicable rate of benefit must be reduced by 70 cents for every $1 of total income of the beneficiary and the beneficiary’s spouse or partner that is more than,—
 
-- **(a)** if the rate of benefit is a rate of New Zealand superannuation stated in clause 1 of Part 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, $115 a week; or
+- **(a)** if the rate of benefit is a rate of New Zealand superannuation stated in clause 1 of Part 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, $160 a week; or
 
-- **(b)** in any other case, $90 a week
+- **(b)** in any other case, $160 a week
 
-**Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $90 a week
+**Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $160 a week
 
 **institution for the treatment of alcoholism or drug addiction** is defined in section 208(3) for the purposes of section 208(1)
 
@@ -1072,25 +1072,25 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *incentive payment*: amended, on 6 June 2019, by section 11(2) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
-> Schedule 2 *Income Test 1* paragraph (a): amended, on 1 April 2020, by clause 3(1)﻿(a) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+> Schedule 2 *Income Test 1* paragraph (a): amended, on 1 April 2021, by clause 3(1)﻿(a) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 
-> Schedule 2 *Income Test 1* paragraph (a): amended, on 1 April 2020, by clause 3(1)﻿(b) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+> Schedule 2 *Income Test 1* paragraph (a): amended, on 1 April 2021, by clause 3(1)﻿(b) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 
-> Schedule 2 *Income Test 1* paragraph (b): amended, on 1 April 2020, by clause 3(2) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+> Schedule 2 *Income Test 1* paragraph (b): amended, on 1 April 2021, by clause 3(2) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 
-> Schedule 2 *Income Test 2* paragraph (a): amended, on 1 April 2020, by clause 3(3)﻿(a) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+> Schedule 2 *Income Test 2* paragraph (a): amended, on 1 April 2021, by clause 3(3)﻿(a) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 
-> Schedule 2 *Income Test 2* paragraph (a): amended, on 1 April 2020, by clause 3(3)﻿(b) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+> Schedule 2 *Income Test 2* paragraph (a): amended, on 1 April 2021, by clause 3(3)﻿(b) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 
-> Schedule 2 *Income Test 2* paragraph (b): amended, on 1 April 2020, by clause 3(4) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+> Schedule 2 *Income Test 2* paragraph (b): amended, on 1 April 2021, by clause 3(4) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
+
+> Schedule 2 *Income Test 3* paragraph (a): amended, on 1 April 2021, by clause 3(5) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 
 > Schedule 2 *Income Test 3* paragraph (a): amended, on 9 November 2020, by section 42(1) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
-> Schedule 2 *Income Test 3* paragraph (a): amended, on 1 April 2020, by clause 3(5) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+> Schedule 2 *Income Test 3* paragraph (b): amended, on 1 April 2021, by clause 3(6) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 
-> Schedule 2 *Income Test 3* paragraph (b): amended, on 1 April 2020, by clause 3(6) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
-
-> Schedule 2 *Income Test 4*: amended, on 1 April 2020, by clause 3(7) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+> Schedule 2 *Income Test 4*: amended, on 1 April 2021, by clause 3(7) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 
 > Schedule 2 *income-tested benefit*: repealed, on 30 March 2021, by section 142 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 

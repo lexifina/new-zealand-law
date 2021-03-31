@@ -21,6 +21,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): section 142
 
+Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021
+
+Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15): clauses 3, 4, 6(1)
+
 Public Service Act 2020 (2020 No 40): section 135
 
 Education and Training Act 2020 (2020 No 38): section 668
@@ -30,13 +34,9 @@ Part 3
 
 Privacy Act 2020 (2020 No 31): sections 190, 217
 
-Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020
-
 Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020
 
-Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020
-
-Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): clauses 3, 4, and 6(1), (3), (4) (as amended by Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49))
+Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): clause 6(4) (as amended by Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49))
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
