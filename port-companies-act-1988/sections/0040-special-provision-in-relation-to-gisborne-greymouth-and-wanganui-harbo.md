@@ -40,5 +40,5 @@
 
 ## History
 
-- Section 40(1)(b): amended, on 1 July 1988, by section 10(a) of the Wanganui Harbour Act 1988 (1988 No 1 (L)).
-- Section 40(1)(c): repealed, on 1 July 1988, by section 10(b) of the Wanganui Harbour Act 1988 (1988 No 1 (L)).
+- Section 40(1)﻿(b): amended, on 1 July 1988, by section 10(a) of the Wanganui Harbour Act 1988 (1988 No 1 (L)).
+- Section 40(1)﻿(c): repealed, on 1 July 1988, by section 10(b) of the Wanganui Harbour Act 1988 (1988 No 1 (L)).

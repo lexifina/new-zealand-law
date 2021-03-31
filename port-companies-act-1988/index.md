@@ -8,6 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Special provisions where more than 1 regional council or territorial authority succeeds Harbour Board](sections/0002a-special-provisions-where-more-than-1-regional-council-or-territorial-a.md)
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
+- [Section 3A: Act is maritime Act](sections/0003a-act-is-maritime-act.md)
 
 ### Part 1: Port companies
 

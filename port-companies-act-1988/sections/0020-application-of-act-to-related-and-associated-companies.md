@@ -15,4 +15,4 @@
 ## History
 
 - Section 20: substituted, on 31 August 1990, by section 8 of the Port Companies Amendment Act 1990 (1990 No 120).
-- Section 20(1)(a): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 20(1)﻿(a): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): section 58
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -39,7 +41,7 @@ Port Companies Amendment Act 1993 (1993 No 64)
 
 Port Companies Amendment Act 1990 (1990 No 120)
 
-Ministry of Transport Act Repeal Act 1990 (1990 No 101): section 5(2)(i)
+Ministry of Transport Act Repeal Act 1990 (1990 No 101): section 5(2)﻿(i)
 
 Income Tax Amendment Act (No 2) 1990 (1990 No 63): section 62(1), (2)
 
