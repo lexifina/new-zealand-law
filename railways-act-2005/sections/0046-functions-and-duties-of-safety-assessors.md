@@ -1,8 +1,8 @@
 # Section 46: Functions and duties of safety assessors
 
-Unless the Agency otherwise directs, the functions and duties of safety assessors are to—
+Unless the Director otherwise directs, the functions and duties of safety assessors are to—
 
-- **(a)** carry out safety assessments as required by the Agency:
+- **(a)** carry out safety assessments as required by the Director:
 
 - **(b)** prepare reports in accordance with sections 39 and 43:
 
@@ -12,5 +12,5 @@ Unless the Agency otherwise directs, the functions and duties of safety assessor
 
 ## History
 
-- Section 46: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 46(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 46: amended, on 1 April 2021, by section 160(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 46(a): amended, on 1 April 2021, by section 160(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

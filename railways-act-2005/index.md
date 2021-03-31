@@ -12,7 +12,9 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Meaning of reasonably practicable](sections/0005-meaning-of-reasonably-practicable.md)
+- [Section 5A: Transitional, savings, and related provisions](sections/0005a-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
+- [Section 6A: Act is land transport Act](sections/0006a-act-is-land-transport-act.md)
 
 ### Part 2: Safety
 
@@ -30,7 +32,7 @@
 
 #### Subpart 2: Licensing of rail participants
 
-> Heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: amended, on 1 April 2021, by section 145 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 - [Section 15: Certain rail participants must be licensed](sections/0015-certain-rail-participants-must-be-licensed.md)
 - [Section 16: Application for licence](sections/0016-application-for-licence.md)
@@ -46,18 +48,18 @@
 
 *Suspensions, revocations, and other conditions of licences*
 
-- [Section 23: Power of Agency to suspend licence or impose temporary conditions](sections/0023-power-of-agency-to-suspend-licence-or-impose-temporary-conditions.md)
-- [Section 24: Power of Agency to revoke licence or impose permanent conditions](sections/0024-power-of-agency-to-revoke-licence-or-impose-permanent-conditions.md)
+- [Section 23: Power of Director to suspend licence or impose temporary conditions](sections/0023-power-of-director-to-suspend-licence-or-impose-temporary-conditions.md)
+- [Section 24: Power of Director to revoke licence or impose permanent conditions](sections/0024-power-of-director-to-revoke-licence-or-impose-permanent-conditions.md)
 - [Section 25: Matters relating to action taken under section 23 or section 24](sections/0025-matters-relating-to-action-taken-under-section-23-or-section-24.md)
-- [Section 26: Power of Agency to amend or revoke licences in other cases](sections/0026-power-of-agency-to-amend-or-revoke-licences-in-other-cases.md)
+- [Section 26: Power of Director to amend or revoke licences in other cases](sections/0026-power-of-director-to-amend-or-revoke-licences-in-other-cases.md)
 
 *Adverse decisions*
 
 - [Section 27: Rights of persons affected in relation to adverse decisions](sections/0027-rights-of-persons-affected-in-relation-to-adverse-decisions.md)
 
-*Further powers of Agency*
+*Further powers of Director*
 
-- [Section 28: Power of Agency to prohibit operation, impose conditions, or detain or immobilise rail vehicles or railway infrastructure](sections/0028-power-of-agency-to-prohibit-operation-impose-conditions-or-detain-or-i.md)
+- [Section 28: Power of Director to prohibit operation, impose conditions, or detain or immobilise rail vehicles or railway infrastructure](sections/0028-power-of-director-to-prohibit-operation-impose-conditions-or-detain-or.md)
 
 #### Subpart 3: Safety cases, safety systems, and improvement plans
 
@@ -66,7 +68,7 @@
 - [Section 31: Matters to be taken into account in considering proposed safety case](sections/0031-matters-to-be-taken-into-account-in-considering-proposed-safety-case.md)
 - [Section 32: Approval of safety case](sections/0032-approval-of-safety-case.md)
 - [Section 33: Application to replace or vary approved safety case](sections/0033-application-to-replace-or-vary-approved-safety-case.md)
-- [Section 34: Requirement by Agency to replace or vary approved safety case](sections/0034-requirement-by-agency-to-replace-or-vary-approved-safety-case.md)
+- [Section 34: Requirement by Director to replace or vary approved safety case](sections/0034-requirement-by-director-to-replace-or-vary-approved-safety-case.md)
 - [Section 35: Procedure for replacement or variation of approved safety case](sections/0035-procedure-for-replacement-or-variation-of-approved-safety-case.md)
 - [Section 36: Safety improvement plans](sections/0036-safety-improvement-plans.md)
 
@@ -105,12 +107,14 @@
 - [Section 55: Procedure concerning ordinary rules](sections/0055-procedure-concerning-ordinary-rules.md)
 - [Section 56: Agency may make emergency rules](sections/0056-agency-may-make-emergency-rules.md)
 - [Section 57: General provisions concerning making of rules](sections/0057-general-provisions-concerning-making-of-rules.md)
+- [Section 57A: Exemptions from requirements in rules](sections/0057a-exemptions-from-requirements-in-rules.md)
 - [Section 58: Evidence of rules](sections/0058-evidence-of-rules.md)
 
 *Regulations*
 
 - [Section 59: Regulations](sections/0059-regulations.md)
 - [Section 60: Regulations relating to fees and charges for rail transport](sections/0060-regulations-relating-to-fees-and-charges-for-rail-transport.md)
+- [Section 60A: Exemptions from requirements in regulations](sections/0060a-exemptions-from-requirements-in-regulations.md)
 
 #### Subpart 6: Offences and remedies
 
@@ -126,7 +130,7 @@
 
 - [Section 68: Appeal to District Court](sections/0068-appeal-to-district-court.md)
 - [Section 69: Procedure](sections/0069-procedure.md)
-- [Section 70: Decision of Agency to continue in force pending appeal, etc](sections/0070-decision-of-agency-to-continue-in-force-pending-appeal-etc.md)
+- [Section 70: Decision of Agency or Director to continue in force pending appeal, etc](sections/0070-decision-of-agency-or-director-to-continue-in-force-pending-appeal-etc.md)
 - [Section 71: Appeal to High Court on question of law](sections/0071-appeal-to-high-court-on-question-of-law.md)
 - [Section 72: Further appeal to Court of Appeal](sections/0072-further-appeal-to-court-of-appeal.md)
 
@@ -195,5 +199,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Acts consequentially amended](schedules/0001-acts-consequentially-amended.md)
 - [Schedule 2: Regulations consequentially amended](schedules/0002-regulations-consequentially-amended.md)

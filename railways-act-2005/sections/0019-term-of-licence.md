@@ -8,8 +8,8 @@
 
   - **(c)** revoked under section 24 or section 26.
 
-- **(2)** A holder of a licence may surrender the licence at any time by written notice to the Agency.
+- **(2)** A holder of a licence may surrender the licence at any time by written notice to the Director.
 
 ## History
 
-- Section 19(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19(2): amended, on 1 April 2021, by section 137 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

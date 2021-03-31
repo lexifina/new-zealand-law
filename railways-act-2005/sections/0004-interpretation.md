@@ -22,7 +22,7 @@
 
   - **(b)** includes the prime mover, transmission machinery, supporting structure, and any equipment used or intended to be used in connection with the appliance
 
-  **approved safety case** means a safety case that the Agency has approved under section 32; and includes any variation approved or confirmed under section 35
+  **approved safety case** means a safety case that the Director has approved under section 32; and includes any variation approved or confirmed under section 35
 
   **Commission** means the Transport Accident Investigation Commission established under section 3 of the Transport Accident Investigation Commission Act 1990
 
@@ -35,6 +35,8 @@
     - **(ii)** subsection (1A) of that section were omitted:
 
   - **(b)** in relation to any other body corporate, means a person occupying a position in, or in relation to, the body corporate that is comparable with that of a person who is a director of a company within the meaning of paragraph (a)
+
+  **Director** or **Director of Land Transport** means the Director of Land Transport appointed under section 104A of the Land Transport Management Act 2003
 
   **enforcement officer**—
 
@@ -100,7 +102,7 @@
 
   **network controller** means a person who authorises entry onto, occupancy of, or movement of rail vehicles on a railway line, whether or not that person engages rail personnel to do so on that person's behalf; but does not include that rail personnel
 
-  **ordinary safety assessment** means a safety assessment undertaken of all parts or any part of a rail participant's rail activities to enable the Agency—
+  **ordinary safety assessment** means a safety assessment undertaken of all parts or any part of a rail participant's rail activities to enable the Director—
 
   - **(a)** to gain appropriate assurances that those rail activities will continue to be conducted safely; or
 
@@ -246,7 +248,7 @@
 
   **safety system**, in relation to a rail participant, means a written record of all the rail participant's management and operational policies and practices that relate to the safe conduct of its rail activities; and includes the rail participant's operational and training manuals
 
-  **special safety assessment** means a safety assessment undertaken of all parts or any parts of a rail participant's rail activities when the Agency believes, on reasonable grounds, that—
+  **special safety assessment** means a safety assessment undertaken of all parts or any parts of a rail participant's rail activities when the Director believes, on reasonable grounds, that—
 
   - **(a)** those rail activities could cause—
 
@@ -254,7 +256,7 @@
 
     - **(ii)** significant damage to property; and
 
-  - **(b)** there is a need for an early determination of the nature and extent of the action that the Agency would require the rail participant to take to mitigate that risk
+  - **(b)** there is a need for an early determination of the nature and extent of the action that the Director would require the rail participant to take to mitigate that risk
 
   **transmission machinery** means any shaft, wheel, drum, pulley, system of fast and loose pulleys, gearing, coupling, clutch, driving belt, chain, rope, band, or other device by which the motion of a prime mover is transmitted to or received by any machine or appliance.
 
@@ -282,19 +284,20 @@
 
 - Section 4(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) *amusement device*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
-- Section 4(1) *approved safety case*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *approved safety case*: amended, on 1 April 2021, by section 130(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 4(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *Director* or *Director of Land Transport*: inserted, on 1 April 2021, by section 130(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 4(1) *enforcement officer* paragraph (a)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 4(1) *enforcement officer* paragraph (a)﻿(ii): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
 - Section 4(1) *health and safety regulator*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
-- Section 4(1) *ordinary safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *ordinary safety assessment*: amended, on 1 April 2021, by section 130(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 4(1) *prime mover*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) *railway* paragraph (a): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) *railway line* paragraph (c)﻿(i): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) *road* paragraph (a)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) *road* paragraph (b)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *special safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *special safety assessment* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *special safety assessment*: amended, on 1 April 2021, by section 130(4) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 4(1) *special safety assessment* paragraph (b): amended, on 1 April 2021, by section 130(5) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 4(1) *transmission machinery*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) *WorkSafe*: repealed, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

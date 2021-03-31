@@ -1,6 +1,6 @@
-# Section 23: Power of Agency to suspend licence or impose temporary conditions
+# Section 23: Power of Director to suspend licence or impose temporary conditions
 
-- **(1)** The Agency may, by written notice given to the licence holder, suspend a licence issued under this Act or impose temporary conditions in respect of that licence if the Agency—
+- **(1)** The Director may, by written notice given to the licence holder, suspend a licence issued under this Act or impose temporary conditions in respect of that licence if the Director—
 
   - **(a)** considers it necessary to avoid a risk of—
 
@@ -32,7 +32,7 @@
 
   - **(c)** the licence holder's right to appeal under section 68.
 
-- **(3)** The duration of a temporary condition or a suspension may not exceed 10 working days unless, before the expiry of that 10-working-day period, the Agency extends the temporary conditions or the suspension for a further specified period.
+- **(3)** The duration of a temporary condition or a suspension may not exceed 10 working days unless, before the expiry of that 10-working-day period, the Director extends the temporary conditions or the suspension for a further specified period.
 
 - **(4)** If notice of a proposed revocation or the imposition of permanent conditions is given while a suspension is, or temporary conditions are, in force, the suspension remains, or the temporary conditions remain, in force until a final decision on revocation or permanent conditions has been made.
 
@@ -42,6 +42,6 @@
 
 ## History
 
-- Section 23 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 23(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 23(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 23 heading: amended, on 1 April 2021, by section 140(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 23(1): amended, on 1 April 2021, by section 140(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 23(3): amended, on 1 April 2021, by section 140(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

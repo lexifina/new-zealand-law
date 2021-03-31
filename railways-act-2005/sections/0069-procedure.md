@@ -8,9 +8,9 @@
 
   - **(b)** the court may—
 
-    - **(i)** confirm, reverse, or modify the decision appealed against, make the orders, and give the directions to the Agency that may be necessary to give effect to the court's decision; or
+    - **(i)** confirm, reverse, or modify the decision appealed against, make the orders, and give the directions to the Agency or the Director (as the case may be) that may be necessary to give effect to the court's decision; or
 
-    - **(ii)** refer the matter back to the Agency with directions to reconsider the whole or any part of the matter; and
+    - **(ii)** refer the matter back to the Agency or the Director (as the case may be) with directions to reconsider the whole or any part of the matter; and
 
   - **(c)** subject to this section, an appeal must be made and determined in accordance with the District Court Act 2016 and the rules of the District Court made under that Act.
 
@@ -19,6 +19,8 @@
 ## History
 
 - Section 69(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 69(2)﻿(b)﻿(i): amended, on 1 April 2021, by section 168(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 69(2)﻿(b)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 69(2)﻿(b)﻿(ii): amended, on 1 April 2021, by section 168(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 69(2)﻿(b)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 69(2)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

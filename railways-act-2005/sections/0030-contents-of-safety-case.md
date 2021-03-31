@@ -34,13 +34,13 @@
 
     - **(i)** the identification of the key safety performance factors and measures, including (but not limited to) accidents and incidents; and
 
-    - **(ii)** the monitoring and recording of, and reporting on (both internally and to the Agency), the key safety performance factors and measures, including (but not limited to) accidents and incidents; and
+    - **(ii)** the monitoring and recording of, and reporting on (both internally and to the Director), the key safety performance factors and measures, including (but not limited to) accidents and incidents; and
 
     - **(iii)** the regular supervision, inspection, monitoring, and audit of the rail participant's safety case, safety system, and licence conditions; and
 
-    - **(iv)** when required, the provision of evidence to the Agency substantiating the matters in subparagraphs (i) to (iii):
+    - **(iv)** when required, the provision of evidence to the Director substantiating the matters in subparagraphs (i) to (iii):
 
-  - **(i)** the process by which, in consultation with the Agency, the frequency of ordinary safety assessments under section 37 may be agreed:
+  - **(i)** the process by which, in consultation with the Director, the frequency of ordinary safety assessments under section 37 may be agreed:
 
   - **(j)** the arrangements for the rail participant to report to other relevant rail participants concerns about the state or performance of any rail vehicle, rail infrastructure, or railway premises that it considers has implications for the safe operation of the railway:
 
@@ -60,7 +60,7 @@
 
   - **(m)** the arrangements for ensuring that the rail participant consults any representatives of rail personnel (including, but not limited to, unions) with respect to the development and variation of safety systems that affect, or are likely to affect, rail personnel:
 
-  - **(n)** any other matters that may be prescribed by the rules or that the Agency considers appropriate in the interests of safety.
+  - **(n)** any other matters that may be prescribed by the rules or that the Director considers appropriate in the interests of safety.
 
 - **(2)** A safety case may adopt, by reference and with any necessary modifications, 1 or more parts of another approved safety case.
 
@@ -72,7 +72,7 @@
 
 ## History
 
-- Section 30(1)﻿(h)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30(1)﻿(h)﻿(iv): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30(1)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30(1)﻿(n): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30(1)﻿(h)﻿(ii): amended, on 1 April 2021, by section 147(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30(1)﻿(h)﻿(iv): amended, on 1 April 2021, by section 147(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30(1)﻿(i): amended, on 1 April 2021, by section 147(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30(1)﻿(n): amended, on 1 April 2021, by section 147(3) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

@@ -14,10 +14,10 @@
 
   - **(b)** extracts from those documents or that information.
 
-- **(3)** If, at any time, a safety assessor believes that a situation exists, or is about to exist, within the activities of a rail participant that constitutes a risk of the death of, or serious injury to, individuals, or of significant damage to property, the safety assessor must, as soon as is reasonably practicable, advise the Agency of that belief and the reasons for that belief.
+- **(3)** If, at any time, a safety assessor believes that a situation exists, or is about to exist, within the activities of a rail participant that constitutes a risk of the death of, or serious injury to, individuals, or of significant damage to property, the safety assessor must, as soon as is reasonably practicable, advise the Director of that belief and the reasons for that belief.
 
 - **(4)** Nothing in this section limits or affects the privilege against self-incrimination.
 
 ## History
 
-- Section 47(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 47(3): amended, on 1 April 2021, by section 161 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

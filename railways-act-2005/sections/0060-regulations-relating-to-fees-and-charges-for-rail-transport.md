@@ -1,8 +1,8 @@
 # Section 60: Regulations relating to fees and charges for rail transport
 
-- **(1)** Without limiting section 59, regulations may be made under that section prescribing, or providing for the fixing of, fees and charges payable for the purposes of meeting, or assisting in meeting, the costs and expenses incurred by the Agency or the Crown in the performance or exercise of functions or powers, or in the performance of duties, or in the provision of services, under this Act or any other enactment relating to rail transport, including, without limitation, costs and expenses relating to any of the following:
+- **(1)** Without limiting section 59, regulations may be made under that section prescribing, or providing for the fixing of, fees and charges payable for the purposes of meeting, or assisting in meeting, the costs and expenses incurred by the Agency, the Director, or the Crown in the performance or exercise of functions or powers, or in the performance of duties, or in the provision of services, under this Act or any other enactment relating to rail transport, including, without limitation, costs and expenses relating to any of the following:
 
-  - **(a)** safety assessments (whether or not undertaken by an employee, agent, or contractor of the Agency):
+  - **(a)** safety assessments (whether or not undertaken by an employee, agent, or contractor of the Agency or a person authorised by the Director):
 
   - **(b)** the maintenance of records and registers:
 
@@ -32,5 +32,7 @@
 
 ## History
 
+- Section 60(1): amended, on 1 April 2021, by section 165(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 60(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 60(1)﻿(a): amended, on 1 April 2021, by section 165(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 60(1)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

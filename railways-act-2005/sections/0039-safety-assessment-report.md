@@ -2,7 +2,7 @@
 
 A safety assessor must, after making a safety assessment under section 37, submit a written report that covers the matters set out in section 40 to—
 
-- **(a)** the Agency; and
+- **(a)** the Director; and
 
 - **(b)** the rail participant; and
 
@@ -10,4 +10,4 @@ A safety assessor must, after making a safety assessment under section 37, submi
 
 ## History
 
-- Section 39(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 39(a): amended, on 1 April 2021, by section 155 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

@@ -2,9 +2,9 @@
 
 - **(1)** Every application for a licence must—
 
-  - **(a)** be made to the Agency in the prescribed form or, if a form is not prescribed, in the form that the Agency may require; and
+  - **(a)** be made to the Director in the prescribed form or, if a form is not prescribed, in the form that the Director may require; and
 
-  - **(b)** contain the information, and comply with any other requirements, prescribed by regulations or rules or reasonably required by the Agency; and
+  - **(b)** contain the information, and comply with any other requirements, prescribed by regulations or rules or reasonably required by the Director; and
 
   - **(c)** be accompanied by the fee required by regulations.
 
@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 16(1)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 16(1)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 16(1)﻿(a): amended, on 1 April 2021, by section 134(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 16(1)﻿(b): amended, on 1 April 2021, by section 134(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).

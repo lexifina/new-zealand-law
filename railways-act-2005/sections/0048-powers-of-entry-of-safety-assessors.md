@@ -32,11 +32,11 @@
 
   - **(d)** must state the location of the dwellinghouse or marae or building associated with a marae.
 
-- **(5)** A safety assessor exercising the right of access under subsection (1) or the power of entry under subsection (2) must carry a warrant of authority issued by the Agency specifying—
+- **(5)** A safety assessor exercising the right of access under subsection (1) or the power of entry under subsection (2) must carry a warrant of authority issued by the Director specifying—
 
   - **(a)** the name of that safety assessor and the office or offices held by that safety assessor; and
 
-  - **(b)** that the safety assessor is authorised by the Agency to exercise the power under subsection (1) or subsection (2) to enter vehicles, buildings, and places belonging to, or used by, a rail participant to carry out a safety assessment.
+  - **(b)** that the safety assessor is authorised by the Director to exercise the power under subsection (1) or subsection (2) to enter vehicles, buildings, and places belonging to, or used by, a rail participant to carry out a safety assessment.
 
 - **(6)** A safety assessor exercising the right of access under subsection (1) or the power of entry under subsection (2) must—
 
@@ -54,5 +54,5 @@
 
 ## History
 
-- Section 48(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 48(5)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 48(5): amended, on 1 April 2021, by section 162(1) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 48(5)﻿(b): amended, on 1 April 2021, by section 162(2) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
