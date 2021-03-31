@@ -34,13 +34,13 @@
 
 *Electronic means*
 
-- [Section 10: When electronic means permitted despite constitution or rules](sections/0010-when-electronic-means-permitted-despite-constitution-or-rules.md)
+- [Section 10: When electronic means permitted despite constitution or rules](sections/0010-when-electronic-means-permitted-despite-constitution-or-rules.md) *(repealed)*
 - [Section 11: Electronic voting](sections/0011-electronic-voting.md)
 - [Section 12: Conditions](sections/0012-conditions.md)
 
 *Modifications to constitution or rules*
 
-- [Section 13: Process for modifying certain requirements or restrictions in constitution or rules](sections/0013-process-for-modifying-certain-requirements-or-restrictions-in-constitu.md)
+- [Section 13: Process for modifying certain requirements or restrictions in constitution or rules](sections/0013-process-for-modifying-certain-requirements-or-restrictions-in-constitu.md) *(repealed)*
 - [Section 14: Matters that may be modified under section 13](sections/0014-matters-that-may-be-modified-under-section-13.md)
 - [Section 15: Matters that may not be modified under section 13](sections/0015-matters-that-may-not-be-modified-under-section-13.md)
 - [Section 16: Retrospective modifications](sections/0016-retrospective-modifications.md)
@@ -65,11 +65,11 @@
 
 *Powers*
 
-- [Section 26: Responsible Registrar or Minister may grant class exemptions](sections/0026-responsible-registrar-or-minister-may-grant-class-exemptions.md)
+- [Section 26: Responsible Registrar or Minister may grant class exemptions](sections/0026-responsible-registrar-or-minister-may-grant-class-exemptions.md) *(repealed)*
 - [Section 27: Restrictions on exemption powers](sections/0027-restrictions-on-exemption-powers.md)
 - [Section 28: Engagement about proposed exemption](sections/0028-engagement-about-proposed-exemption.md)
 - [Section 29: Description of provisions from which exemptions may be granted](sections/0029-description-of-provisions-from-which-exemptions-may-be-granted.md)
-- [Section 30: Chief Judge of Māori Land Court may grant relief without application](sections/0030-chief-judge-of-maori-land-court-may-grant-relief-without-application.md)
+- [Section 30: Chief Judge of Māori Land Court may grant relief without application](sections/0030-chief-judge-of-maori-land-court-may-grant-relief-without-application.md) *(repealed)*
 
 *Time frames relevant to exemptions and relief*
 
@@ -95,6 +95,6 @@
 
 ### Part 4: Miscellaneous
 
-- [Section 41: Regulations may change Part 2 or Part 3 matters](sections/0041-regulations-may-change-part-2-or-part-3-matters.md)
-- [Section 42: Order in Council may prescribe further period](sections/0042-order-in-council-may-prescribe-further-period.md)
+- [Section 41: Regulations may change Part 2 or Part 3 matters](sections/0041-regulations-may-change-part-2-or-part-3-matters.md) *(repealed)*
+- [Section 42: Order in Council may prescribe further period](sections/0042-order-in-council-may-prescribe-further-period.md) *(repealed)*
 - [Section 43: Repeals](sections/0043-repeals.md)
