@@ -1,18 +1,10 @@
-# Section 135G: Discretionary relief from payment of incremental penalties
+# Section 135G: Discretionary relief if serious hardship
 
-- **(1)** The Commissioner may grant relief to a liable person from the payment of incremental penalties in the manner prescribed by section 135A if—
+- **(1)** The Commissioner may grant relief to a liable person from the payment of penalties in the manner prescribed by section 135A if the Commissioner is satisfied that recovery of the penalties would place the liable person in serious hardship.
 
-  - **(a)** the liable person has paid some or all of the financial support debt and initial late payment penalties to which the incremental penalties relate; and
+- **(2)** Before making a decision under subsection (1), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
 
-  - **(b)** the Commissioner is satisfied—
-
-    - **(i)** that recovery of the incremental penalties would place the liable person in serious hardship; or
-
-    - **(ii)** that it would be fair and reasonable to grant relief.
-
-- **(2)** Before making a decision under subsection (1)﻿(b)﻿(i), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
-
-- **(3)** In this section and sections 135GA and 180A(1)﻿(b)﻿(i),—
+- **(3)** In this section and section 180A(1)﻿(b)﻿(i),—
 
   **serious hardship**, in relation to a liable person,—
 
@@ -39,8 +31,9 @@
 ## History
 
 - Section 135G: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 135G heading: amended, on 25 February 2016, by section 44(1) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135G(1)﻿(a): amended, on 25 February 2016, by section 44(2) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 135G(1)﻿(b): replaced, on 1 April 2016, by section 45(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 135G heading: amended, on 1 April 2021, by section 50(1) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 135G(1): replaced, on 1 April 2021, by section 50(2) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 135G(2): amended, on 1 April 2021, by section 50(3) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 135G(2): amended, on 1 April 2016, by section 45(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 135G(3): amended, on 1 April 2021, by section 50(4) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 135G(3): amended, on 25 February 2016, by section 44(3) of the Child Support Amendment Act 2013 (2013 No 12).

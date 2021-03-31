@@ -50,6 +50,21 @@
 
 - [Clause 12: Exemption for victim of sex offence may take effect on or after 26 September 2006](0012-exemption-for-victim-of-sex-offence-may-take-effect-on-or-after-26-sep.md)
 
+### Part 4: Provisions relating to Child Support Amendment Act 2021
+
+> Schedule 1 Part 4: inserted, on 1 April 2021, by section 57(a) of the Child Support Amendment Act 2021 (2021 No 6).
+
+- [Clause 13: Interpretation in this Part](0013-interpretation-in-this-part.md)
+- [Clause 14: 2021 Amendment Act does not have retrospective effect](0014-2021-amendment-act-does-not-have-retrospective-effect.md)
+- [Clause 15: Amendments to section 5 (Children who qualify for child support)](0015-amendments-to-section-5-children-who-qualify-for-child-support.md)
+- [Clause 16: Amendment to section 19 (When liability to pay child support starts)](0016-amendment-to-section-19-when-liability-to-pay-child-support-starts.md)
+- [Clause 17: Insertion of section 81A (Amendments of assessments arising from living circumstances existing at time initial assessment made)](0017-insertion-of-section-81a-amendments-of-assessments-arising-from-living.md)
+- [Clause 18: Insertion of section 87A (Four-year time bar for amendment of certain assessments)](0018-insertion-of-section-87a-four-year-time-bar-for-amendment-of-certain-a.md)
+- [Clause 19: Savings provision about orders for offsetting of liabilities situations](0019-savings-provision-about-orders-for-offsetting-of-liabilities-situation.md)
+- [Clause 20: Amendments to section 134 (Penalties for late payment of financial support debts)](0020-amendments-to-section-134-penalties-for-late-payment-of-financial-supp.md)
+- [Clause 21: Savings provision about relief from penalty if full or substantial compliance with payment arrangement entered into or made within 3-month period](0021-savings-provision-about-relief-from-penalty-if-full-or-substantial-com.md)
+- [Clause 22: Amendment to section 152B (Offsetting child support payments)](0022-amendment-to-section-152b-offsetting-child-support-payments.md)
+
 ## History
 
 - Schedule 1: inserted, on 17 April 2013, by section 32 of the Child Support Amendment Act 2013 (2013 No 12).

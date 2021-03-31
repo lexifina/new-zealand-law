@@ -24,7 +24,7 @@
 
   - **(b)** the payee was a liable person.
 
-- **(6)** Sections 134, 134A, and 135 to 135N (which relate to penalties and to relief from them) apply to an amount assessed under subsection (3) and to the payee unless the Commissioner, in the Commissioner's discretion under this subsection, determines that all of those sections do not apply to the amount assessed.
+- **(6)** Sections 134, 134A, and 135 to 135G (which relate to penalties and to relief from them) apply to an amount assessed under subsection (3) and to the payee unless the Commissioner, in the Commissioner's discretion under this subsection, determines that all of those sections do not apply to the amount assessed.
 
 - **(7)** The Commissioner must notify the payee in writing of a determination under subsection (6), and the determination may be combined with an assessment under subsection (3).
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 151AA: inserted, on 1 April 2016, by section 53 of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 161 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4)).
+- Section 151AA(6): amended, on 1 April 2021, by section 54 of the Child Support Amendment Act 2021 (2021 No 6).

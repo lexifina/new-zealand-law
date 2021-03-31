@@ -26,7 +26,7 @@
 
   - **(b)** otherwise proper.
 
-- **(4)** The Commissioner may, for the purpose of determining whether a person is eligible for an exemption under this section, obtain information from the Ministry of Justice, the New Zealand Police, or both in accordance with section 85K of the Tax Administration Act 1994.
+- **(4)** The Commissioner may, for the purpose of determining whether a person is eligible for an exemption under this section, obtain information from the Ministry of Justice, the New Zealand Police, or both in accordance with section 18H of the Tax Administration Act 1994.
 
 ## History
 
@@ -35,3 +35,4 @@
 - Section 89Z(1)﻿(c): replaced, on 27 June 2019, by section 109(1) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 89Z(1A): inserted, on 27 June 2019, by section 109(2) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 89Z(3): replaced, on 27 June 2019, by section 109(3) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89Z(4): amended, on 1 April 2021, by section 33 of the Child Support Amendment Act 2021 (2021 No 6).
