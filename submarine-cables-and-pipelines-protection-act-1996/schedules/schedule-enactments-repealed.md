@@ -1,6 +1,6 @@
 # Schedule: Enactments repealed
 
-*Made under s 37(1)*
+*Made under s 37(1)*
 
 ### Electricity Act 1992 (1992 No 122)
 

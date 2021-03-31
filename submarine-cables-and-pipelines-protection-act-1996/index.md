@@ -15,6 +15,7 @@
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Application of Act](sections/0004-application-of-act.md)
 - [Section 5: Other Acts not affected](sections/0005-other-acts-not-affected.md)
+- [Section 5A: Act is maritime Act](sections/0005a-act-is-maritime-act.md)
 
 ### Part 2: Protection and enforcement
 
