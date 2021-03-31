@@ -18,4 +18,4 @@ Where the Registrar requires any person to furnish evidence of a transmission of
 
 ## History
 
-- Section 81: substituted, on 9 June 1999, by section 8 of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 81: substituted, on 9 June 1999, by section 8 of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).

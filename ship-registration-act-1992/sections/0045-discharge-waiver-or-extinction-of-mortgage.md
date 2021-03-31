@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 45: substituted, on 9 June 1999, by section 7 of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 45: substituted, on 9 June 1999, by section 7 of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).

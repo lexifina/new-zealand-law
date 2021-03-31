@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 14(1)﻿(b): amended, on 9 June 1999, by section 3 of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 14(1)﻿(b): amended, on 9 June 1999, by section 3 of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).
 - Section 14(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

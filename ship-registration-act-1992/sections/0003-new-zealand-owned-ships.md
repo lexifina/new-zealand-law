@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 3(1): amended, on 9 June 1999, by section 2(1) of the Ship Registration Amendment Act 1999 (1999 No 67).
-- Section 3(3): repealed, on 9 June 1999, by section 2(2) of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 3(1): amended, on 9 June 1999, by section 2(1) of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).
+- Section 3(3): repealed, on 9 June 1999, by section 2(2) of the Ship Registration Amendment Act (No 2) 1999 (1999 No 67).

@@ -9,6 +9,7 @@
 - [Section 3: New Zealand-owned ships](sections/0003-new-zealand-owned-ships.md)
 - [Section 4: Ships on demise charter to New Zealand-based operators](sections/0004-ships-on-demise-charter-to-new-zealand-based-operators.md)
 - [Section 5: Application of Act to Crown, etc](sections/0005-application-of-act-to-crown-etc.md)
+- [Section 5A: Act is maritime Act](sections/0005a-act-is-maritime-act.md)
 
 ### Part 1: Ships required or entitled to be registered
 
