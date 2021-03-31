@@ -14,9 +14,9 @@
 
   - **(f)** prescribing the penalty for each offence prescribed under paragraph (d) which,—
 
-    - **(i)** in the case of an individual, shall be a fine not exceeding $5,000; or
+    - **(i)** in the case of an individual, shall be a fine not exceeding $10,000; or
 
-    - **(ii)** in the case of any other person, shall be a fine not exceeding $30,000:
+    - **(ii)** in the case of any other person, shall be a fine not exceeding $50,000:
 
   - **(g)** prescribing the infringement fee for each offence prescribed under paragraph (e) which,—
 
@@ -26,12 +26,19 @@
 
   - **(h)** prescribing offences for breaches of any regulations made under this section and, except where some other penalty is prescribed by this Act, prescribing the penalty for each such offence which,—
 
-    - **(i)** in the case of an individual, shall be a fine not exceeding $5,000; or
+    - **(i)** in the case of an individual, shall be a fine not exceeding $10,000; or
 
-    - **(ii)** in the case of any other person, shall be a fine not exceeding $30,000:
+    - **(ii)** in the case of any other person, shall be a fine not exceeding $50,000:
 
   - **(i)** such other matters as are contemplated by or necessary for giving full effect to the provisions of Parts 18 to 27 and for their due administration.
 
 - **(2)** Regulations made under subsection (1) may, in addition to any other penalty imposed under this section, where the offence is a continuing one, impose further fines not exceeding $1,000 for each day or part of a day on which the offence is continued.
 
 - **(3)** Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of persons, ships, offshore installations, pipelines, marine protection products, or other property or with respect to the same class of person, ship, offshore installation, pipeline, marine protection product, or other property in different circumstances.
+
+## History
+
+- Section 394(1)﻿(f)﻿(i): amended, on 1 April 2021, by section 39(1) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(1)﻿(f)﻿(ii): amended, on 1 April 2021, by section 39(2) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(1)﻿(h)﻿(i): amended, on 1 April 2021, by section 39(3) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 394(1)﻿(h)﻿(ii): amended, on 1 April 2021, by section 39(4) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).

@@ -48,11 +48,13 @@ In this Part, unless the context otherwise requires,—
 
 **region** has the meaning given to it in section 5(1) of the Local Government Act 2002
 
-**regional council**—
+**regional council** means—
 
-- **(a)** means a regional council within the meaning of section 5(1) of the Local Government Act 2002; and
+- **(a)** a regional council within the meaning of section 5(1) of the Local Government Act 2002; and
 
-- **(b)** includes any unitary authority within the meaning of section 5(1) of that Act
+- **(b)** a unitary authority within the meaning of section 5(1) of that Act; and
+
+- **(c)** the Chatham Islands Council
 
 **territorial authority** has the meaning given to it in section 5(1) of the Local Government Act 2002
 
@@ -67,3 +69,4 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 33B: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33B *regional council*: replaced, on 1 April 2021, by section 32 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).

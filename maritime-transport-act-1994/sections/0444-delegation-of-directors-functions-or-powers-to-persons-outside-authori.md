@@ -12,7 +12,9 @@
 
   - **(d)** the power under section 55 or section 197 or section 397 to detain ships or maritime products or marine protection products; or
 
-  - **(e)** the power under section 423 to issue infringement notices.
+  - **(e)** the power under section 423 to issue infringement notices; or
+
+  - **(f)** the power under section 452B to make, amend, or revoke a transport instrument (as prohibited by subsection (2) of that section).
 
 - **(3)** Every delegation under this section shall be in writing.
 
@@ -38,6 +40,7 @@
 
 - Section 444 heading: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 444(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 444(2)﻿(f): inserted, on 1 April 2021, by section 43 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 444(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 444(6): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 444(9): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

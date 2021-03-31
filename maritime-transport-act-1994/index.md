@@ -160,6 +160,8 @@
 
 ### Part 4: Further regulation of maritime activity
 
+> Heading: inserted, on 1 April 2021, by section 33 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
 
 *Maritime rules*
 
@@ -174,6 +176,12 @@
 
 - [Section 39: Matters to be taken into account in making maritime rules](sections/0039-matters-to-be-taken-into-account-in-making-maritime-rules.md)
 - [Section 40: Further provisions relating to rules](sections/0040-further-provisions-relating-to-rules.md)
+
+*Granting of exemptions from maritime rules*
+
+- [Section 40AA: Director may grant exemptions from maritime rules](sections/0040aa-director-may-grant-exemptions-from-maritime-rules.md)
+- [Section 40AB: General provisions relating to exemptions](sections/0040ab-general-provisions-relating-to-exemptions.md)
+- [Section 40AC: Appeal against decision on exemption under section 40AA(1)﻿(a)](sections/0040ac-appeal-against-decision-on-exemption-under-section-40aa-1-a.md)
 
 ### Part 4A: Regulation of alcohol consumption by seafarers
 
@@ -233,7 +241,7 @@
 - [Section 44: Revocation of maritime documents](sections/0044-revocation-of-maritime-documents.md)
 - [Section 45: Amendment or revocation in other cases](sections/0045-amendment-or-revocation-in-other-cases.md)
 - [Section 46: Suspension or revocation of maritime document where prescribed fees or charges unpaid](sections/0046-suspension-or-revocation-of-maritime-document-where-prescribed-fees-or.md)
-- [Section 47: Exemption](sections/0047-exemption.md)
+- [Section 47: Exemption](sections/0047-exemption.md) *(repealed)*
 - [Section 48: Powers of Director in relation to examinations, etc](sections/0048-powers-of-director-in-relation-to-examinations-etc.md)
 - [Section 49: Criteria for action under section 43 or section 44](sections/0049-criteria-for-action-under-section-43-or-section-44.md)
 - [Section 50: Criteria for fit and proper person](sections/0050-criteria-for-fit-and-proper-person.md)
@@ -587,7 +595,7 @@
 - [Section 203: Amendments to other enactments](sections/0203-amendments-to-other-enactments.md)
 - [Section 204: Regulations, etc, deemed made under this Act](sections/0204-regulations-etc-deemed-made-under-this-act.md) *(repealed)*
 - [Section 205: Expiry of section 204](sections/0205-expiry-of-section-204.md)
-- [Section 206: Dispensing powers of Director](sections/0206-dispensing-powers-of-director.md)
+- [Section 206: Dispensing powers of Director](sections/0206-dispensing-powers-of-director.md) *(repealed)*
 - [Section 207: Abolition of Marine Council and Marine Advisory Committee, etc](sections/0207-abolition-of-marine-council-and-marine-advisory-committee-etc.md)
 
 ### Part 16: Carriage of goods by sea
@@ -972,7 +980,8 @@
 
 *General powers of Director in relation to protection of marine environment*
 
-- [Section 395: Exemptions](sections/0395-exemptions.md)
+- [Section 395: Director may grant exemptions from marine protection rules](sections/0395-director-may-grant-exemptions-from-marine-protection-rules.md)
+- [Section 395A: Appeal against decision on exemption under section 395(1)﻿(a)](sections/0395a-appeal-against-decision-on-exemption-under-section-395-1-a.md)
 - [Section 396: Inspections and audits](sections/0396-inspections-and-audits.md)
 - [Section 397: Detention, etc, of ships and seizure of marine protection products](sections/0397-detention-etc-of-ships-and-seizure-of-marine-protection-products.md)
 - [Section 398: Costs of detention under section 397](sections/0398-costs-of-detention-under-section-397.md)
@@ -1058,6 +1067,8 @@
 
 ### Part 30: Miscellaneous provisions applying to this Act generally
 
+> Heading: inserted, on 1 April 2021, by section 45 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
 
 *Regulations*
 
@@ -1074,6 +1085,13 @@
 - [Section 450: Other provisions in respect of emergency rules](sections/0450-other-provisions-in-respect-of-emergency-rules.md)
 - [Section 451: Further general provisions in respect of rules](sections/0451-further-general-provisions-in-respect-of-rules.md)
 - [Section 452: Incorporation by reference](sections/0452-incorporation-by-reference.md)
+
+*Transport instruments*
+
+- [Section 452A: Regulations or rules may provide for transport instruments](sections/0452a-regulations-or-rules-may-provide-for-transport-instruments.md)
+- [Section 452B: Specified person may make transport instruments](sections/0452b-specified-person-may-make-transport-instruments.md)
+- [Section 452C: Procedures relating to transport instruments](sections/0452c-procedures-relating-to-transport-instruments.md)
+- [Section 452D: Incorporation of material in transport instruments](sections/0452d-incorporation-of-material-in-transport-instruments.md)
 
 *Powers of entry*
 

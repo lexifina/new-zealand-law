@@ -1,6 +1,6 @@
 # Section 67B: Other offences
 
-- **(1)** Subject to an exemption given under section 47, every person commits an offence who—
+- **(1)** Subject to an exemption given under section 40AA, every person commits an offence who—
 
   - **(a)** operates a ship without the prescribed number of seafarers or qualified personnel:
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 67B: inserted, on 23 October 2013, by section 20 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 67B(1): amended, on 1 April 2021, by section 35 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).

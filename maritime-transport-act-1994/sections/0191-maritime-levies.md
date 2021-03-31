@@ -14,7 +14,9 @@
 
     - **(iv)** other services related to the safety of shipping:
 
-  - **(b)** any services provided, or any regulatory services or activities undertaken, by the Authority, the Director, or the Crown in the performance or exercise of functions, duties, or powers under this Act.
+  - **(b)** any services provided, or any regulatory services or activities undertaken, by the Authority, the Director, or the Crown in the performance or exercise of functions, duties, or powers under this Act:
+
+  - **(c)** the facilitation of, or support for, seafarer welfare services.
 
 - **(3)** Any such regulations may—
 
@@ -38,6 +40,7 @@
 - Section 191(1): replaced, on 23 October 2013, by section 35(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(2): replaced, on 23 October 2013, by section 35(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(2)﻿(b): amended, on 14 November 2018, by section 157 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 191(2)﻿(c): inserted, on 1 April 2021, by section 36 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 191(3)﻿(a): amended, on 23 October 2013, by section 35(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3)﻿(b): amended, on 23 October 2013, by section 35(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3)﻿(c): amended, on 23 October 2013, by section 35(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).

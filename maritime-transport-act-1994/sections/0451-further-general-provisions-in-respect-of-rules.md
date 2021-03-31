@@ -18,7 +18,7 @@
 
   - **(a)** require or provide for a matter to be determined, undertaken, or approved by the Authority, the Director, or any other person; and
 
-  - **(b)** empower the Agency, the Director, or any other person to impose requirements or conditions as to the performance of an activity or activities.
+  - **(b)** empower the Authority, the Director, or any other person to impose requirements or conditions as to the performance of an activity or activities.
 
 - **(5)** No breach of any rule made under this Act shall constitute an offence against this Act unless that offence is prescribed in regulations made under this Act or is expressly specified by this Act to be an offence against this Act.
 
@@ -40,6 +40,7 @@
 - Section 451(2): replaced, on 23 October 2013, by section 81(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(2A): inserted, on 23 October 2013, by section 81(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(4): replaced, on 23 October 2013, by section 81(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 451(4)﻿(b): amended, on 1 April 2021, by section 44 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 451(5): amended, on 9 June 1999, by section 36(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 451(5A): repealed, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 451(6): replaced, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).

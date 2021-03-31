@@ -100,6 +100,20 @@
 
   **marine protection rules** means marine protection rules made by the Minister under Part 27; and includes emergency marine protection rules made by the Director under section 391
 
+  **maritime Act** means—
+
+  - **(a)** the Maritime Security Act 2004; and
+
+  - **(b)** the Maritime Transport Act 1994 (this Act); and
+
+  - **(c)** the Port Companies Act 1988; and
+
+  - **(d)** the Shipping Act 1987; and
+
+  - **(e)** the Ship Registration Act 1992; and
+
+  - **(f)** the Submarine Cables and Pipelines Protection Act 1996
+
   **maritime document**—
 
   - **(a)** means any licence, permit, certificate or other document issued under Part 5 to or in respect of any person, ship, cargo, maritime procedure, or maritime product; and
@@ -302,6 +316,8 @@
 
   **tonnage measurement** means measurement of a ship in accordance with the requirements of maritime rules
 
+  **transport instrument** means an instrument made under section 452B
+
   **unit of account** means 1 special drawing right as defined by the International Monetary Fund, the calculation of which, in New Zealand currency, is in accordance with section 88
 
   **voyage** means a journey by water from one port—
@@ -338,6 +354,7 @@
 - Section 2(1) *harbour*: inserted, on 23 October 2013, by section 5(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *harbourmaster*: inserted, on 23 October 2013, by section 5(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *internal waters of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) *maritime Act*: inserted, on 1 April 2021, by section 31 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 2(1) *Minister*: substituted, on 1 December 2004, by section 3(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *Ministry*: substituted, on 1 December 2004, by section 3(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *navigation bylaws*: inserted, on 23 October 2013, by section 5(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -351,3 +368,4 @@
 - Section 2(1) *serious harm*: replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *significant hazard*: repealed, on 5 May 2003, by section 35(1)﻿(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *territorial sea of New Zealand* or *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) *transport instrument*: inserted, on 1 April 2021, by section 31 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).

@@ -1,6 +1,6 @@
 # Section 429A: Membership of Authority
 
-- **(1)** The Authority must have 5 members appointed under section 28(1)﻿(a) of the Crown Entities Act 2004.
+- **(1)** The Authority must have at least 5, but no more than 7, members appointed under section 28(1)﻿(a) of the Crown Entities Act 2004.
 
 - **(2)** Members of the Authority are the board for the purposes of the Crown Entities Act 2004.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 429A: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 429A(1): amended, on 1 April 2021, by section 41 of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
