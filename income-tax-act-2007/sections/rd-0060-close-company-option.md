@@ -26,7 +26,7 @@
 
 - **(3)** The employer must pay FBT on the taxable value of fringe benefits in the income year in which they make their election and in later income years either—
 
-  - **(a)** at the rate of 49.25% of the taxable value of a fringe benefit; or
+  - **(a)** at the rate of 63.93% of the taxable value of a fringe benefit; or
 
   - **(b)** by calculating for the relevant income year the total pay of each employee under sections RD 50 and RD 53.
 
@@ -53,9 +53,7 @@
 - Section RD 60(1)﻿(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 86(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RD 60(2): amended, on 2 June 2016, by section 59(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 60(2)﻿(b): amended, on 1 April 2009, by section 18(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 60(3)﻿(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 69(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 60(3)﻿(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 69(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 60(3)﻿(a): amended, on 1 April 2009, by section 8(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 60(3)﻿(a): amended, on 1 April 2021, by section 12 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 60(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 517(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60 list of defined terms *ask*: inserted, on 2 June 2016, by section 59(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 60 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 517(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

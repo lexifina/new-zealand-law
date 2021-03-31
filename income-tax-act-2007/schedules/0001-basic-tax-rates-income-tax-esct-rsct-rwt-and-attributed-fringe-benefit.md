@@ -20,14 +20,15 @@ To the extent to which a person does not have a basic rate under clauses 2 to 10
 | 1 | $0 – $14,000 | 0.105 |
 | 2 | $14,001 – $48,000 | 0.175 |
 | 3 | $48,001 – $70,000 | 0.300 |
-| 4 | $70,001 upwards | 0.330 |
+| 4 | $70,001 – $180,000 | 0.330 |
+| 5 | $180,001 upwards | 0.390 |
 
 | *How to use this table:*Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |
 | --- |
 
 > Schedule 1 part A clause 1: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 27 February 2014, by section 128(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-> Schedule 1 part A table 1: substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 71(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 1 part A table 1: replaced, on 1 April 2021, by section 16 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 ## 2: Taxable income: companies
 
@@ -122,12 +123,13 @@ The basic rate of income tax on each dollar of taxable income derived by the Cro
 | 1 | $0 – $12,530 | 0.1173 |
 | 2 | $12,531 – $40,580 | 0.2121 |
 | 3 | $40,581 – $55,980 | 0.4286 |
-| 4 | $55,981 upwards | 0.4925 |
+| 4 | $55,981 – $129,680 | 0.4925 |
+| 5 | $129,681 upwards | 0.6393 |
 
 | *How to use this table:*Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |
 | --- |
 
-> Schedule 1 part C table 1: substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 72(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 1 part C table 1: replaced, on 1 April 2021, by section 17 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 ### Part D: Basic rates for withholding
 
@@ -145,7 +147,8 @@ For the purposes of section RD 67(a), the amount of tax is determined by applyin
 | 1 | $0 – $16,800 | 0.105 |
 | 2 | $16,801 – $57,600 | 0.175 |
 | 3 | $57,601 – $84,000 | 0.300 |
-| 4 | $84,001 upwards | 0.330 |
+| 4 | $84,001 – $216,000 | 0.330 |
+| 5 | $216,001 upwards | 0.390 |
 
 | *How to use this table:*Find the range in the second column for the last dollar of the ESCT rate threshold amount, and apply the relevant rate in the third column. |
 | --- |
@@ -156,9 +159,7 @@ For the purposes of section RD 67(a), the amount of tax is determined by applyin
 
 > Schedule 1 part D clause 1: amended, on 1 April 2012, by section 14(b) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 
-> Schedule 1 part D table 1: substituted, on 1 October 2010, by section 31 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-
-> Schedule 1 part D table 1: amended, on 1 April 2012, by section 14(c) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+> Schedule 1 part D table 1: replaced, on 1 April 2021, by section 18 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 ## 2: Amount of tax for section RD 67(b)
 
@@ -300,25 +301,21 @@ The payment rate for a payment of resident passive income that consists of a tax
 
 | *Row* | *Conditions* | *Payment rate* |
 | --- | --- | --- |
-| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.33 payment rate in row 2. | 0.175 |
+| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.390 payment rate in row 2. | 0.175 |
 | 2 | The Maori authority: |  |
 |  | amakes a taxable Maori authority distribution that is more than $200; and |  |
-|  | bdoes not have a record of the tax file number of the member to whom the distribution is made. | 0.33 |
+|  | bdoes not have a record of the tax file number of the member to whom the distribution is made. | 0.390 |
 
 | *How to use this table:*Find the applicable condition, in the middle column, in order to find the relevant rate to apply, in the right column. |
 | --- |
 
 > Schedule 1 part D clause 6: amended (with effect on 1 April 2008), on 7 December 2009, by section 122(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-> Schedule 1 part D table 4 row 1: amended (with effect on 1 October 2010), on 29 August 2011, by section 136(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+> Schedule 1 part D table 4 row 1: amended, on 1 April 2021, by section 21(1) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 > Schedule 1 part D table 4 row 1: amended, on 1 April 2011, by section 136(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Schedule 1 part D table 4 row 1: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(5)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-
-> Schedule 1 part D table 4 row 2: amended, on 1 October 2010, by section 34 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-
-> Schedule 1 part D table 4 row 2: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(5)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+> Schedule 1 part D table 4 row 2: amended, on 1 April 2021, by section 21(2) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 ### *Basic rates for RSCT*
 
@@ -334,23 +331,24 @@ The payment rate for an amount of a retirement scheme contribution made by a ret
 | *Row* | *Conditions* | *Payment rate* |
 | --- | --- | --- |
 | 1 | The person responsible for withholding RSCT— |  |
-|  | ahas been notified under section 28C of the Tax Administration Act 1994 that 12.5 or 10.5 cents in the dollar is the person's retirement scheme prescribed rate; and |  |
+|  | ahas been notified under section 28C of the Tax Administration Act 1994 that 10.5 cents in the dollar is the person's retirement scheme prescribed rate; and |  |
 |  | bhas been supplied with the tax file number of the person. | 0.105 |
 | 2 | The person is a non-resident and a distribution of no more than $200 is made to them by a retirement scheme contributor that is a Maori authority. | 0.105 |
 | 3 | The person responsible for withholding RSCT— |  |
-|  | ahas been notified under section 28C of the Tax Administration Act 1994 that 21 or 17.5 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
+|  | ahas been notified under section 28C of the Tax Administration Act 1994 that 17.5 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
 |  | bhas been supplied with the tax file number of the person. | 0.175 |
 | 4 | The person responsible for withholding RSCT— |  |
-|  | ahas been notified under section 28C of the Tax Administration Act 1994 that 33 or 30 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
+|  | ahas been notified under section 28C of the Tax Administration Act 1994 that 30 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
 |  | bhas been supplied with the tax file number of the person. | 0.300 |
-| 5 | When none of rows 1 to 4 apply. | 0.330 |
+| 5 | The person responsible for withholding RSCT—ahas been notified under section 28C of the Tax Administration Act 1994 that 33 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; andbhas been supplied with the tax file number of the person. | 0.330 |
+| 6 | When none of rows 1 to 5 apply. | 0.390 |
 
 | *How to use this table:*Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |
 | --- |
 
 > Schedule 1 part D clause 7: added, on 1 July 2008, by section 554(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 1 part D table 5: substituted, on 1 October 2010, by section 35 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 1 part D table 5: replaced, on 1 April 2021, by section 22 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 ### Part E: Shoulder references
 

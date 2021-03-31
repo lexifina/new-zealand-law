@@ -16,7 +16,7 @@
 
 - **(3)** In the formula in subsection (2),—
 
-  - **(a)** *RLWT rate* means the rate provided in schedule 1, part A, clause 1, table 1, row 4 or, if the vendor is a company that is not acting as a trustee, the rate provided in schedule 1, part A, clause 2:
+  - **(a)** *RLWT rate* means the rate provided in schedule 1, part A, clause 1, table 1, row 5 or, if the vendor is a company that is not acting as a trustee, the rate provided in schedule 1, part A, clause 2:
 
   - **(b)** *current purchase price* is the purchase price agreed by the vendor and purchaser for the disposal of the residential land, including deposits and part payments, that the residential land purchase amount relates to:
 
@@ -66,5 +66,6 @@
 
 - Section RL 4: inserted, on 1 July 2016, by section 49 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RL 4(1): amended (with effect on 1 July 2016), on 21 February 2017, by section 97 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RL 4(3)﻿(a): amended, on 1 April 2021, by section 15 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RL 4(8)﻿(b): amended, on 29 March 2018, by section 232(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RL 4 list of defined terms *licensed non-bank deposit taker*: inserted, on 29 March 2018, by section 232(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

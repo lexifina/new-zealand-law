@@ -28,11 +28,11 @@
 
 - **(3B)** Expenditure or loss, other than amounts for employees or contractor labour in relation to core research and development activities, incurred by—
 
-  - **(a)** a petroleum miner:
+  - **((a))** a petroleum miner:
 
-  - **(b)** a mineral miner:
+  - **((b))** a mineral miner:
 
-  - **(c)** a person that would be a mineral miner if geothermal energy and all minerals were included on the list of listed industrial minerals in section CU 8.
+  - **((c))** a person that would be a mineral miner if geothermal energy and all minerals were included on the list of listed industrial minerals in section CU 8.
 
 Expenditure or loss is ignored for the purposes of this clause to the extent to which the expenditure or loss contributes to the cost of tangible depreciable property, if the property is used solely in performing a research and development activity, is intended to be used in the future solely in performing a research and development activity, and the expenditure or loss is for a core research and development activity.
 

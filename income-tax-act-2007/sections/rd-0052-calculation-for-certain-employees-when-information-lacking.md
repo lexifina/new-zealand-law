@@ -16,17 +16,14 @@
 
 - **(3)** The employer must either—
 
-  - **(a)** pay FBT at the rate of 42.86% of the taxable value of the fringe benefits attributed for the tax year, and apply sections RD 50 and RD 51 to the benefits in the next tax year; or
+  - **(a)** pay FBT at the rate of 49.25% of the taxable value of the fringe benefits attributed for the tax year, and apply sections RD 50 and RD 51 to the benefits in the next tax year; or
 
-  - **(b)** pay FBT at the rate of 49.25% of the taxable value of the fringe benefits attributed for the tax year.
+  - **(b)** pay FBT at the rate of 63.93% of the taxable value of the fringe benefits attributed for the tax year.
 
 *Defined in this Act: company, employee, employer, FBT, fringe benefit, income, income year, pay, salary or wages, shareholder-employee, tax year*
 
 ## History
 
 - Section RD 52(1)﻿(a): amended, on 29 March 2018 (with effect on 30 March 2017), by section 213 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 52(3)﻿(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 65(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)﻿(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 65(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)﻿(b): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 65(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)﻿(b): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 65(1)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)﻿(b): amended, on 1 April 2009, by section 30(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 52(3)﻿(a): amended, on 1 April 2021, by section 8(1) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section RD 52(3)﻿(b): amended, on 1 April 2021, by section 8(2) (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).

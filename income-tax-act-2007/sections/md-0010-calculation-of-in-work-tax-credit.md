@@ -26,9 +26,9 @@
 
   - **(d)** **weekly periods**—
 
-    - **(i)** for 2 or more entitlement periods forming 1 continuous period, is the number of whole periods of 1 week in the continuous period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which section MD 9(2) refers or is an earner described in section MD 9(1)﻿(b):
+    - **(i)** for 2 or more entitlement periods forming 1 continuous period, is the number of whole periods of 1 week in the continuous period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which section MD 9(2) refers or is an earner described in section MD 9(1)﻿(b), and includes whole periods of 1 week to which the alternative requirement in section MD 9(6) applies:
 
-    - **(ii)** for an entitlement period to which subparagraph (i) does not apply, is the number of whole periods of 1 week in the entitlement period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which section MD 9(2) refers or is an earner described in section MD 9(1)﻿(b).
+    - **(ii)** for an entitlement period to which subparagraph (i) does not apply, is the number of whole periods of 1 week in the entitlement period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which section MD 9(2) refers or is an earner described in section MD 9(1)﻿(b), and includes whole periods of 1 week to which the alternative requirement in section MD 9(6) applies.
 
 ### Order in Council increasing amount
 
@@ -42,8 +42,10 @@
 - Section MD 10(1): amended, on 1 April 2008, by section 475(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(3)﻿(a): amended, on 1 April 2016, by section 4 of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
 - Section MD 10(3)﻿(c)﻿(ii): amended, on 1 April 2008, by section 475(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10(3)﻿(d)﻿(i): amended, on 1 April 2021, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section MD 10(3)﻿(d)﻿(i): amended, on 1 July 2020, by section 20(1) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 10(3)﻿(d)﻿(i): amended (with effect on 1 April 2011), on 2 November 2012, by section 127(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MD 10(3)﻿(d)﻿(ii): amended, on 1 April 2021, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section MD 10(3)﻿(d)﻿(ii): amended, on 1 July 2020, by section 20(2) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section MD 10(3)﻿(d)﻿(ii): amended (with effect on 1 April 2008), on 2 November 2012, by section 127(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 10(3)﻿(d)﻿(ii): amended (with effect on 1 April 2011), on 2 November 2012, by section 127(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

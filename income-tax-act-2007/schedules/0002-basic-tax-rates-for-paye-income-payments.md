@@ -66,6 +66,12 @@ If an employee has notified their employer that the employee’s tax code is ST 
 
 > Schedule 2 part A clause 6: amended, on 1 October 2010, by section 36(c) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
+## 6B: “SA” tax code
+
+If an employee has notified their employer that the employee’s tax code is “SA” under section 24C of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.390 for each dollar of the payment.
+
+> Schedule 2 part A clause 6B: inserted, on 1 April 2021, by section 23 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+
 ## 7: CAE or EDW tax code
 
 If an employee has notified their employer that the employee’s tax code is CAE or EDW under section 24C of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural employee or an election day worker (as applicable) is set by applying the rate of 0.175 for each dollar of the payment.
@@ -102,21 +108,18 @@ If an employee has notified their employer that the employee's tax code is SB un
 
 | *Row* | *Condition* | *Tax rate* |
 | --- | --- | --- |
-| 1 | Section RD 17(2)﻿(a) applies and the sum is $14,000 or less. | 0.105 |
-| 1B | Section RD 10(2C) applies. | 0.105 |
-| 2 | Section RD 10(2)﻿(a) or RD 17(2)﻿(b) applies. | 0.175 |
-| 3 | Section RD 10(2)﻿(b) or RD 17(2)﻿(c) applies. | 0.300 |
-| 4 | Section RD 10(2)﻿(c) or RD 17(2)﻿(d) applies. | 0.330 |
-| 5 | Section RD 10(2D) applies. | 0.450 |
+| 1 | Section RD 10(2C) applies. | 0.105 |
+| 2 | Section RD 17(2)﻿(a) applies and the sum is $14,000 or less. | 0.105 |
+| 3 | Section RD 10(2)﻿(a) or RD 17(2)﻿(b) applies. | 0.175 |
+| 4 | Section RD 10(2)﻿(b) or RD 17(2)﻿(c) applies. | 0.300 |
+| 5 | Section RD 10(2)﻿(c) or RD 17(2)﻿(d) applies. | 0.330 |
+| 6 | Section RD 10(2)﻿(d) or RD 17(2)﻿(e) applies. | 0.390 |
+| 7 | Section RD 10(2D) applies. | 0.450 |
 
 | *How to use this table:*Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |
 | --- |
 
-> Schedule 2 part B table 1: substituted, on 1 October 2010, by section 37 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-
-> Schedule 2 part B table 1 row 1B: inserted, on 29 March 2018, by section 252(8) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-
-> Schedule 2 part B table 1 row 5: inserted, on 29 March 2018, by section 252(8) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+> Schedule 2 part B table 1: replaced, on 1 April 2021, by section 24 (and see section 3 for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 ## History
 
