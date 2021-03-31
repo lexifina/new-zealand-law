@@ -6,7 +6,7 @@
 
 - **(1B)** The Crown Entities Act 2004 applies to the Authority except to the extent that this Act expressly provides otherwise.
 
-- **(2)** The Authority shall consist of 5 members appointed in accordance with section 28(1)﻿(a) of the Crown Entities Act 2004.
+- **(2)** The Authority must have at least 5, but no more than 7, members appointed in accordance with section 28(1)﻿(a) of the Crown Entities Act 2004.
 
 - **(2A)** Members of the Authority are the board for the purposes of the Crown Entities Act 2004.
 
@@ -37,6 +37,7 @@
 - Section 72A: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 72A(1A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(1B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 72A(2): amended, on 1 April 2021, by section 55(2) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 72A(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(2): amended, on 1 June 2004, by section 30 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 72A(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
