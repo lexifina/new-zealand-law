@@ -12,13 +12,15 @@ Cysticercosis
 
 Decompression sickness
 
-Lead absorption equal to or in excess of 0.48 µmol/ℓ
+Lead absorption equal to or in excess of 0.24 µmol/ℓ
 
 Poisoning arising from chemical contamination of environment
 
 Taeniasis
 
 Trichinosis
+
+> Schedule 2 Section B: amended, on 9 April 2021, by clause 3 of the Infectious and Notifiable Diseases Order 2021 (LI 2021/35).
 
 > Schedule 2 Section B: amended, on 3 September 2007, by clause 3 of the Infectious and Notifiable Diseases Order 2007 (SR 2007/202).
 
