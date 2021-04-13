@@ -26,7 +26,7 @@
 
   - **(i)** sections 59 and 60 (recovery of unpaid rates):
 
-  - **(j)** sections 61 and 62 (recovery from persons other than owner):
+  - **(j)** sections 61 to 62A (recovery from persons other than owner):
 
   - **(k)** sections 63 to 66 (legal proceedings to recover rates):
 
@@ -49,3 +49,7 @@
 ### Section 75 of Local Government (Rating) Act 2002
 
 - **(5)** In applying section 75 of that Act, the reference to the district must be read as a reference to the project area.
+
+## History
+
+- Section 206(1)﻿(j): amended, on 13 April 2021, by section 94 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

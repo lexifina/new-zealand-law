@@ -6,6 +6,8 @@
 
 - **(2)** In applying Part 4 of that Act, a reference to a local authority's policy on the remission and postponement of rates on Māori freehold land must be read as a reference to the relevant policy on the remission and postponement of rates on Māori freehold land.
 
+- **(2A)** A relevant territorial authority may remit targeted rates under section 114A of the Local Government (Rating) Act 2002 only with the consent of Kāinga Ora.
+
 ### Order exempting Māori freehold land from rates
 
 - **(3)** An Order in Council under section 116 of the Local Government (Rating) Act 2002—
@@ -23,3 +25,7 @@
   - **(a)** the relevant policy on the remission and postponement of rates on Māori freehold land; and
 
   - **(b)** the objectives set out in Schedule 11 of the Local Government Act 2002.
+
+## History
+
+- Section 211(2A): inserted, on 13 April 2021, by section 99 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

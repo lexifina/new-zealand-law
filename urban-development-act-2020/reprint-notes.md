@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): sections 94 and 99
+
 Urban Development Act 2020 (2020 No 42): section 298
