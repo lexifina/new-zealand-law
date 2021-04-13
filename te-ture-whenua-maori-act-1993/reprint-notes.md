@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): sections 80–81
+
 Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51):
 Part 1
 

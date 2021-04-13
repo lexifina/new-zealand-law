@@ -311,6 +311,7 @@
 - [Section 126: No registration without prior confirmation](sections/0126-no-registration-without-prior-confirmation.md)
 - [Section 127: Registrar of court to record ownership](sections/0127-registrar-of-court-to-record-ownership.md)
 - [Section 128: Court may issue declaratory consolidated order](sections/0128-court-may-issue-declaratory-consolidated-order.md)
+- [Section 128A: Registrar may advise local authority whether rating units were previously part of same block of Maori freehold land](sections/0128a-registrar-may-advise-local-authority-whether-rating-units-were-previou.md)
 
 ### Part 6: Status of land
 
@@ -613,6 +614,7 @@
 - [Section 329: Matters to be considered](sections/0329-matters-to-be-considered.md)
 - [Section 330: Power to amend or cancel occupation order](sections/0330-power-to-amend-or-cancel-occupation-order.md)
 - [Section 330A: Review of occupation orders](sections/0330a-review-of-occupation-orders.md)
+- [Section 330B: Obligation to notify territorial authority of occupation order](sections/0330b-obligation-to-notify-territorial-authority-of-occupation-order.md)
 - [Section 331: Regulations](sections/0331-regulations.md)
 
 ### Part 16: Surveys of Maori land
