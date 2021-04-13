@@ -8,6 +8,8 @@
 
   - **(b)** section 62 (recovery of rates if owner in default):
 
+  - **(ba)** section 62A (person actually using certain abandoned general land liable for rates):
+
   - **(c)** section 63 (legal proceedings to recover rates):
 
   - **(d)** section 64 (service of summons):
@@ -37,3 +39,7 @@
   - **(p)** section 76 (application of balance of proceeds):
 
   - **(q)** section 84 (Crown land held on lease or licence).
+
+## History
+
+- Section 82(2)﻿(ba): inserted, on 13 April 2021, by section 70 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
