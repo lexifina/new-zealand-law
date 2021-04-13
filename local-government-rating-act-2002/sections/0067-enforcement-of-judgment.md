@@ -14,11 +14,17 @@
 
     - **(iv)** the address of the rating unit that is subject to the judgment and its legal description and location; and
 
-  - **(b)** the fee as fixed by regulations made under section 156 of the Senior Courts Act 2016.
+  - **(b)** the fee as fixed by regulations made under section 156 of the Senior Courts Act 2016; and
 
-- **(3)** Subsection (1) does not apply to land that is subject to enactments that prohibit the alienation or transfer of that land.
+  - **(c)** evidence that the land is not land described in section 62A(1)﻿(a) and (b).
 
-- **(4)** However, despite those enactments, the local authority may—
+- **(3)** Subsection (1) does not apply to—
+
+  - **(a)** land that is subject to enactments that prohibit the alienation or transfer of that land; or
+
+  - **(b)** land described in section 62A(1).
+
+- **(4)** However, the local authority may, in respect of land described in subsection (3)﻿(a),—
 
   - **(a)** offer that land, or part of it, for lease under this section on terms that produce a yearly rent equivalent to the amount of rates payable on the whole of the land, together with 5% added for the recovery of expenses; or
 
@@ -30,3 +36,6 @@
 
 - Section 67(2)﻿(a): amended, on 7 July 2004, by section 6 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 - Section 67(2)﻿(b): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+- Section 67(2)﻿(c): inserted, on 13 April 2021, by section 36(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 67(3): replaced, on 13 April 2021, by section 36(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 67(4): amended, on 13 April 2021, by section 36(3) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

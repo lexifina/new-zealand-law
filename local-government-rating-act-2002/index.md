@@ -96,7 +96,9 @@
 - [Section 41A: Amended assessment to give effect to objection to valuation under Rating Valuations Act 1998](sections/0041a-amended-assessment-to-give-effect-to-objection-to-valuation-under-rati.md)
 - [Section 42: Recovery of additional rates in certain cases](sections/0042-recovery-of-additional-rates-in-certain-cases.md)
 
-### Part 3: Assessment, payment, and recovery of rates and remission and postponement
+### Part 3: Assessment, payment, and recovery of rates and remission, postponement, and write-off of rates
+
+> Part 3 heading: amended, on 13 April 2021, by section 24 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 
 #### Subpart 1: Assessment, payment, and recovery
@@ -144,12 +146,14 @@
 
 - [Section 61: Default by person other than owner](sections/0061-default-by-person-other-than-owner.md)
 - [Section 62: Recovery of rates if owner in default](sections/0062-recovery-of-rates-if-owner-in-default.md)
+- [Section 62A: Person actually using certain abandoned general land liable for rates](sections/0062a-person-actually-using-certain-abandoned-general-land-liable-for-rates.md)
 
 *Legal proceedings to recover rates*
 
 - [Section 63: Legal proceedings to recover rates](sections/0063-legal-proceedings-to-recover-rates.md)
 - [Section 64: Service of summons](sections/0064-service-of-summons.md)
 - [Section 65: Limitation of time for recovery of rates](sections/0065-limitation-of-time-for-recovery-of-rates.md)
+- [Section 65A: Recovery of unpaid rates from person actually using certain land](sections/0065a-recovery-of-unpaid-rates-from-person-actually-using-certain-land.md)
 - [Section 66: Registration of charging order for judgment for rates](sections/0066-registration-of-charging-order-for-judgment-for-rates.md)
 
 *Rating sales and leases*
@@ -186,7 +190,11 @@
 
 - [Section 84: Crown land held on lease or licence](sections/0084-crown-land-held-on-lease-or-licence.md)
 
-#### Subpart 2: Remission and postponement
+#### Subpart 2: Remission, postponement, and write-off
+
+> Part 3 subpart 2 heading: amended, on 13 April 2021, by section 40 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+> Heading: inserted, on 13 April 2021, by section 41 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 
 *Remission of rates*
@@ -200,6 +208,13 @@
 - [Section 88: Postponement fee may be added to postponed rates](sections/0088-postponement-fee-may-be-added-to-postponed-rates.md)
 - [Section 89: Recording postponed rates](sections/0089-recording-postponed-rates.md)
 - [Section 90: Postponed rates may be registered as charge on rating unit](sections/0090-postponed-rates-may-be-registered-as-charge-on-rating-unit.md)
+
+*Power of chief executive to write off rates*
+
+- [Section 90A: Chief executive may write off rates that cannot be recovered](sections/0090a-chief-executive-may-write-off-rates-that-cannot-be-recovered.md)
+- [Section 90B: Chief executive may write off rates of deceased owners of Māori freehold land](sections/0090b-chief-executive-may-write-off-rates-of-deceased-owners-of-maori-freeho.md)
+- [Section 90C: Chief executive may delegate power to write off rates](sections/0090c-chief-executive-may-delegate-power-to-write-off-rates.md)
+- [Section 90D: Amount of rates written off to be included in notes to financial statements](sections/0090d-amount-of-rates-written-off-to-be-included-in-notes-to-financial-state.md)
 
 ### Part 4: Rating of Māori freehold land
 
@@ -253,7 +268,8 @@
 
 *Remission, postponement, and exemption of rates*
 
-- [Section 114: Remission of rates](sections/0114-remission-of-rates.md)
+- [Section 114: Remission of rates on Māori freehold land generally](sections/0114-remission-of-rates-on-maori-freehold-land-generally.md)
+- [Section 114A: Remission of rates for Māori freehold land under development](sections/0114a-remission-of-rates-for-maori-freehold-land-under-development.md)
 - [Section 115: Postponement of requirement to pay rates](sections/0115-postponement-of-requirement-to-pay-rates.md)
 - [Section 116: Exemption of Māori freehold land from rates](sections/0116-exemption-of-maori-freehold-land-from-rates.md)
 - [Section 117: Effect of exemption](sections/0117-effect-of-exemption.md)
@@ -371,6 +387,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Categories of non-rateable land](schedules/0001-categories-of-non-rateable-land.md)
 - [Schedule 2: Matters that may be used to define categories of rateable land](schedules/0002-matters-that-may-be-used-to-define-categories-of-rateable-land.md)
 - [Schedule 3: Factors that may be used in calculating liability for targeted rates](schedules/0003-factors-that-may-be-used-in-calculating-liability-for-targeted-rates.md)

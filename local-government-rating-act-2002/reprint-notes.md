@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12):
+Part 1
+
 Infrastructure Funding and Financing Act 2020 (2020 No 47): section 161
 
 Urban Development Act 2020 (2020 No 42): section 300

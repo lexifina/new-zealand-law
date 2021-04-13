@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if rates and a levy remain unpaid 4 months after the due date for payment.
 
-- **(2)** Sections 63 to 76 (other than section 75) apply to the recovery of both debts in the same legal proceedings—
+- **(2)** Sections 62A to 76 (other than section 75) apply to the recovery of both debts in the same legal proceedings—
 
   - **(a)** as if any reference in those sections to—
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 75A: inserted, on 7 August 2020, by section 161 of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 75A(2): amended, on 13 April 2021, by section 37 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

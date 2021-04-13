@@ -14,7 +14,7 @@
 
   - **(a)** provisions that relate to the assessment and payment of rates, and to the recovery of unpaid rates; and
 
-  - **(b)** provisions that set out requirements that relate to remission of rates and postponement of the requirement to pay rates.
+  - **(b)** provisions that set out requirements that relate to remission of rates, postponement of the requirement to pay rates, and the write-off of rates.
 
 - **(5)** Part 4 contains—
 
@@ -31,3 +31,7 @@
   - **(a)** provisions that relate to the replacement of invalid rates; and
 
   - **(b)** miscellaneous provisions, amendments to other enactments, and transitional and savings provisions.
+
+## History
+
+- Section 4(4)﻿(b): amended, on 13 April 2021, by section 5 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
