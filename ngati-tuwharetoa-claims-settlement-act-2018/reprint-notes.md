@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ngāti Tūwharetoa Claims Settlement Act Commencement Order 2021
+
 Education and Training Act 2020 (2020 No 38): section 668
