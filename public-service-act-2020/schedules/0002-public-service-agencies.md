@@ -89,6 +89,19 @@ The Treasury
 |  |  | Ministry for Primary Industries |  |  |
 |  |  | Ministry of Transport |  |  |
 |  |  | New Zealand Customs Service |  |  |
+| Strategic Planning Reform Board |  | Department of Conservation |  | Ministry for the Environment |
+|  |  | Department of Internal Affairs |  |  |
+|  |  | Ministry for Culture and Heritage |  |  |
+|  |  | Ministry for Primary Industries |  |  |
+|  |  | Ministry for the Environment |  |  |
+|  |  | Ministry of Business, Innovation, and Employment |  |  |
+|  |  | Ministry of Housing and Urban Development |  |  |
+|  |  | Ministry of Māori Development—Te Puni Kōkiri |  |  |
+|  |  | Ministry of Transport |  |  |
+|  |  | Office for Māori Crown Relations—Te Arawhiti |  |  |
+|  |  | The Treasury |  |  |
+
+> Schedule 2 Part 3: amended, on 29 April 2021, by clause 3 of the Public Service (Strategic Planning Reform Board) Order 2021 (LI 2021/54).
 
 > Schedule 2 Part 3: amended, on 11 January 2021, by clause 3 of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
 
