@@ -286,8 +286,11 @@ Treasury
 | *Interdepartmental executive board* |  | *Servicing department* |  |
 | --- | --- | --- | --- |
 | Border Executive Board |  | New Zealand Customs Service |  |
+| Strategic Planning Reform Board |  | Ministry for the Environment |  |
 
-> Schedule 1 Part 1B: amended, on 11 January 2021, by clause 3 of the Ombudsmen (Border Executive Board) Order 2020 (LI 2020/306).
+> Schedule 1 Part 1B Border Executive Board: inserted, on 11 January 2021, by clause 3 of the Ombudsmen (Border Executive Board) Order 2020 (LI 2020/306).
+
+> Schedule 1 Part 1B Strategic Planning Reform Board: inserted, on 29 April 2021, by clause 3 of the Ombudsmen (Strategic Planning Reform Board) Order 2021 (LI 2021/55).
 
 ### Part 1C: Interdepartmental ventures
 
