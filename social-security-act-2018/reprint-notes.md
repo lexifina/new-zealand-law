@@ -36,7 +36,7 @@ Privacy Act 2020 (2020 No 31): sections 190, 217
 
 Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020
 
-Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): clause 6(4) (as amended by Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49))
+COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): section 36
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
