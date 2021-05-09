@@ -12,7 +12,7 @@ The functions of the National Animal Welfare Advisory Committee are—
 
   - **(i)** under section 3(3) (which relates to manipulation); and
 
-  - **(ii)** under sections 6 and 16 (which relate to surgical procedures):
+  - **(ii)** relating to the making of regulations under section 183B (which relates to surgical and painful procedures):
 
 - **(c)** to discharge its functions under section 32 in relation to the making of Orders in Council declaring traps or devices to be prohibited or restricted traps or devices:
 
@@ -28,4 +28,5 @@ The functions of the National Animal Welfare Advisory Committee are—
 
 ## History
 
+- Section 57(b): replaced, on 9 May 2021, by section 29(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 57(f): amended, on 10 May 2015, by section 29(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

@@ -64,12 +64,6 @@
 
   **code of welfare** means a code of welfare issued under section 75
 
-  **controlled surgical procedure** means—
-
-  - **(a)** the develvetting of a deer; or
-
-  - **(b)** any other surgical procedure which is performed on an animal and which is, under section 16, declared to be a controlled surgical procedure
-
   **cosmetic**—
 
   - **(a)** means any finished product that is used or represented for use for the primary purpose of cleansing, improving the attractiveness of, changing the appearance of, perfuming, moisturising, or deodorising the skin, hair, nails, or other external parts of the human body, human teeth, or the mucous membranes of the human mouth, whether or not the product is or contains any substance, mixture of substances, or thing; and
@@ -208,23 +202,11 @@
 
   **research, testing, and teaching** has the meaning given to it by section 5
 
-  **restricted surgical procedure** means—
-
-  - **(a)** the debarking of a dog (the performance on the vocal chords of a dog of a surgical procedure intended to reduce the noise the dog is capable of emitting); or
-
-  - **(b)** the declawing of a cat (the removal from the foot of a cat by a surgical procedure of the whole or part of 1 or more of the claws of the cat); or
-
-  - **(c)** the docking of the tail of a horse; or
-
-  - **(d)** any surgical procedure which is performed on an animal and which is, under section 16, declared to be a restricted surgical procedure
-
   **road** includes any motorway, street, private road, access way, private way, or service lane, and every bridge, culvert, ford, gate, or other thing belonging to any road
 
   **safari park** has the meaning given to it by section 2(1) of the Wild Animal Control Act 1977
 
   **ship** has the meaning given to it by section 2(1) of the Maritime Transport Act 1994
-
-  **significant surgical procedure** has the meaning given to it by section 6
 
   **substance**, in relation to any cosmetic, has the same meaning as in section 2(1) of the Medicines Act 1981
 
@@ -276,11 +258,14 @@
 
 ## History
 
+- Section 2(1) *controlled surgical procedure*: repealed, on 9 May 2021, by section 5(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *cosmetic*: inserted, on 10 May 2015, by section 5(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *device*: amended, on 10 May 2015, by section 5(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *device*: amended, on 19 December 2002, by section 3(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 2(1) *infringement offence*: replaced, on 9 May 2020, by section 5(5) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *inspector*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *restricted surgical procedure*: repealed, on 9 May 2021, by section 5(6) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) *significant surgical procedure*: repealed, on 9 May 2021, by section 5(6) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *substance*: inserted, on 10 May 2015, by section 5(7) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *trap*: substituted, on 19 December 2002, by section 3(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).

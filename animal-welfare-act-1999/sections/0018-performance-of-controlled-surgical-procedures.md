@@ -1,15 +1,7 @@
 # Section 18: Performance of controlled surgical procedures
 
-- **(1)** A controlled surgical procedure may be performed on an animal only by—
+*[repealed]*
 
-  - **(a)** a veterinarian; or
+## History
 
-  - **(b)** a person who is acting under the direct supervision of a veterinarian and who is being taught veterinary science at undergraduate level; or
-
-  - **(c)** a person who is both the owner of the animal and a person who has veterinary approval to perform a surgical procedure of that type on that species of animal; or
-
-  - **(d)** a person who is both an employee of the owner of the animal and a person who has veterinary approval to perform a surgical procedure of that type on that species of animal.
-
-- **(2)** A veterinarian who, for the purpose of teaching veterinary science, supervises the performance of a controlled surgical procedure, must be present throughout the performance of that surgical procedure.
-
-- **(3)** A person, being an owner of an animal or an employee of an owner of an animal, has, for the purposes of subsection (1), veterinary approval to perform a controlled surgical procedure on the animal only if a veterinarian certifies in writing, before the procedure is performed on the animal, that the veterinarian is satisfied that the person has the relevant expertise, practical experience, drugs, equipment, and accommodation to perform that type of surgical procedure competently on that species of animal.
+- Section 18: repealed, on 9 May 2021, by section 15 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

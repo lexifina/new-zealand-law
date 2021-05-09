@@ -9,8 +9,8 @@
 - [Section 3: Definition of manipulation](sections/0003-definition-of-manipulation.md)
 - [Section 4: Definition of physical, health, and behavioural needs](sections/0004-definition-of-physical-health-and-behavioural-needs.md)
 - [Section 5: Definition of research, testing, and teaching](sections/0005-definition-of-research-testing-and-teaching.md)
-- [Section 6: Definition of significant surgical procedure](sections/0006-definition-of-significant-surgical-procedure.md)
-- [Section 7: Notice of making of Order in Council](sections/0007-notice-of-making-of-order-in-council.md)
+- [Section 6: Definition of significant surgical procedure](sections/0006-definition-of-significant-surgical-procedure.md) *(repealed)*
+- [Section 7: Notice of making of Order in Council](sections/0007-notice-of-making-of-order-in-council.md) *(repealed)*
 - [Section 8: Act to bind the Crown](sections/0008-act-to-bind-the-crown.md)
 - [Section 8A: Transitional and savings provisions relating to amendments to Act](sections/0008a-transitional-and-savings-provisions-relating-to-amendments-to-act.md)
 
@@ -34,11 +34,11 @@
 *Surgical procedures*
 
 - [Section 15: Restriction on performance of surgical procedures](sections/0015-restriction-on-performance-of-surgical-procedures.md)
-- [Section 16: Classification of surgical procedures](sections/0016-classification-of-surgical-procedures.md)
-- [Section 17: Performance of restricted surgical procedures](sections/0017-performance-of-restricted-surgical-procedures.md)
-- [Section 18: Performance of controlled surgical procedures](sections/0018-performance-of-controlled-surgical-procedures.md)
-- [Section 19: Veterinary approval](sections/0019-veterinary-approval.md)
-- [Section 20: Revocation and surrender of certificate of veterinary approval](sections/0020-revocation-and-surrender-of-certificate-of-veterinary-approval.md)
+- [Section 16: Criteria to determine whether procedure is significant surgical procedure](sections/0016-criteria-to-determine-whether-procedure-is-significant-surgical-proced.md)
+- [Section 17: Performance of restricted surgical procedures](sections/0017-performance-of-restricted-surgical-procedures.md) *(repealed)*
+- [Section 18: Performance of controlled surgical procedures](sections/0018-performance-of-controlled-surgical-procedures.md) *(repealed)*
+- [Section 19: Veterinary approval](sections/0019-veterinary-approval.md) *(repealed)*
+- [Section 20: Revocation and surrender of certificate of veterinary approval](sections/0020-revocation-and-surrender-of-certificate-of-veterinary-approval.md) *(repealed)*
 
 *Surgical procedure offences*
 

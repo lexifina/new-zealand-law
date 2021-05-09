@@ -6,9 +6,9 @@
 
     - **(i)** section 2(1) (in relation to the definitions of **animal**, **device**, or **trap**); or
 
-    - **(ii)** section 6; or
+    - **(ii)**
 
-    - **(iii)** section 16(1) or (2); or
+    - **(iii)**
 
     - **(iv)** section 32(1) or (6); or
 
@@ -41,4 +41,6 @@
 ## History
 
 - Section 184(1): replaced, on 10 May 2015, by section 68(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 184(1)﻿(a)﻿(ii): repealed, on 9 May 2021, by section 68(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 184(1)﻿(a)﻿(iii): repealed, on 9 May 2021, by section 68(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 184(2): replaced, on 10 May 2015, by section 68(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
