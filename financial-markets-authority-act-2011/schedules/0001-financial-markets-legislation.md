@@ -6,6 +6,8 @@
 
 Auditor Regulation Act 2011
 
+Financial Market Infrastructures Act 2021
+
 Financial Markets Authority Act 2011
 
 Financial Markets Conduct Act 2013
@@ -19,6 +21,8 @@ Part 4 and Schedule 1 of the KiwiSaver Act 2006
 Sections 45U and 45V of the Public Finance Act 1989
 
 > Schedule 1 Part 1: replaced, on 1 December 2014, by section 72(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 Part 1: amended, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 > Schedule 1 Part 1: amended, on 15 March 2021, by section 98 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 

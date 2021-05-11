@@ -36,6 +36,8 @@ In this Act, unless the context otherwise requires,—
 
   - **(iiia)** a listed issuer (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
 
+  - **(iiib)** an operator of an FMI within the meaning of section 5 of the Financial Market Infrastructures Act 2021 (other than a pure payment system within the meaning of section 10(2) of that Act):
+
   - **(iv)** an FMC reporting entity (within the meaning of section 451 of the Financial Markets Conduct Act 2013); and
 
 - **(c)** also includes any of the following:
@@ -105,6 +107,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *financial markets participant* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *financial markets participant* paragraph (b)﻿(iii): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *financial markets participant* paragraph (b)﻿(iiia): inserted, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *financial markets participant* paragraph (b)﻿(iiib): inserted, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 4 *financial markets participant* paragraph (b)﻿(iv): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *financial markets participant* paragraph (c)﻿(i): replaced, on 1 December 2014, by section 63(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *financial products*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
