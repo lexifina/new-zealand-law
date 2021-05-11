@@ -6,7 +6,7 @@
 
     - **(i)** granted a security interest in that personal property in favour of the operator; or
 
-    - **(ii)** transferred that personal property, or the operator's interest in that personal property, to the operator; and
+    - **(ii)** transferred that personal property, or the participant’s interest in that personal property, to the operator; and
 
   - **(b)** taken that action for the purpose of, or in connection with, either—
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 103A: added, on 24 November 2009, by section 22 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 103A(1)﻿(a)﻿(ii): amended, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
