@@ -38,7 +38,7 @@
 
     - **(ii)** engaged in any other occupation for reward; or
 
-    - **(iii)** had an ownership interest in a registered bank or a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013 or a licensed insurer; or
+    - **(iii)** had an ownership interest in a registered bank or a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013 or a licensed insurer or a relevant operator of an FMI as defined in section 46(4); or
 
     - **(iv)** had an ownership interest in a bank carrying on business outside New Zealand; or
 
@@ -60,7 +60,7 @@
 
     - **(ii)** engaged in any other occupation for reward; or
 
-    - **(iii)** had an ownership interest in a registered bank or a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013 or a licensed insurer; or
+    - **(iii)** had an ownership interest in a registered bank or a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013 or a licensed insurer or a relevant operator of an FMI as defined in section 46(4); or
 
     - **(iv)** had an ownership interest in a bank carrying on business outside New Zealand; or
 
@@ -84,10 +84,12 @@
 - Section 53(3)﻿(c): replaced, on 1 April 2019, by section 20(4) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(3)﻿(d): repealed, on 1 April 2019, by section 20(4) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(3)﻿(f): amended, on 1 April 2019, by section 20(5) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(3)﻿(f)﻿(iii): amended, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 53(3)﻿(f)﻿(iii): amended, on 1 April 2019, by section 20(6) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(3)﻿(f)﻿(iii): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 53(3)﻿(f)﻿(iii): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 53(3)﻿(f)﻿(iv): amended, on 1 April 2019, by section 20(6) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(4): inserted, on 1 April 2019, by section 20(7) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(4)﻿(d)﻿(iii): amended, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 53(5): inserted, on 1 April 2019, by section 20(7) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(6): inserted, on 1 April 2019, by section 20(7) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).

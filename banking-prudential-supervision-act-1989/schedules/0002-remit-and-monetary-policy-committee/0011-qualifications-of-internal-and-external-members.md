@@ -14,6 +14,8 @@
 
     - **(iii)** a licensed insurer; or
 
+    - **(iv)** a relevant operator of an FMI as defined in section 46(4); or
+
   - **(c)** a chief executive of a Government department or an employee of a Government department, appointed under the Public Service Act 2020; or
 
   - **(d)** a member of the Board; or
@@ -33,4 +35,5 @@
 ## History
 
 - Schedule 2 clause 11: inserted, on 1 April 2019, by section 37 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Schedule 2 clause 11(2)﻿(b)﻿(iv): inserted, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Schedule 2 clause 11(2)﻿(c): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

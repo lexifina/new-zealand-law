@@ -4,7 +4,7 @@
 
   - **(a)** is a member of Parliament; or
 
-  - **(b)** is a director or an employee of a registered bank or of a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013 or of a licensed insurer; or
+  - **(b)** is a director or an employee of a registered bank or of a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013 or of a licensed insurer or of a relevant operator of an FMI; or
 
   - **(c)**
 
@@ -32,9 +32,16 @@
 
 - **(3)** If the Governor or Deputy Governor becomes aware that he or she is likely to become disqualified, he or she must disclose that fact to the Board and the Minister as soon as practicable.
 
+- **(4)** In subsection (1)﻿(b), **relevant operator of an FMI**—
+
+  - **(a)** means an operator of an FMI within the meaning of those terms in section 5 of the Financial Market Infrastructures Act 2021; but
+
+  - **(b)** does not include an operator that is the Bank or a subsidiary of the Bank.
+
 ## History
 
 - Section 46(1): amended, on 1 April 2019, by section 14(1) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 46(1)﻿(b): amended, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 46(1)﻿(b): amended, on 1 April 2019, by section 14(2) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(1)﻿(b): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 46(1)﻿(b): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
@@ -52,3 +59,4 @@
 - Section 46(1A): inserted, on 1 April 2019, by section 14(5) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(2): amended, on 1 April 2019, by section 14(6) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(3): inserted, on 1 April 2019, by section 14(7) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 46(4): inserted, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).

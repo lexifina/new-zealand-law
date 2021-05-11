@@ -16,6 +16,8 @@
 
   - **(ea)** the Non-bank Deposit Takers Act 2013:
 
+  - **(eb)** the Financial Market Infrastructures Act 2021:
+
   - **(f)** if the Minister and the Governor agree, any other provision of this Act:
 
   - **(g)** any other Act.
@@ -34,3 +36,4 @@
 - Section 159(1)﻿(a): amended, on 1 April 2019, by section 30 of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 159(1)﻿(da): repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 159(1)﻿(ea): inserted, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 159(1)﻿(eb): inserted, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).

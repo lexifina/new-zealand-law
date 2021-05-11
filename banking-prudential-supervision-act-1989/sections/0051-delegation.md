@@ -14,7 +14,9 @@
 
   - **(b)** the Insurance (Prudential Supervision) Act 2010:
 
-  - **(c)** the Non-bank Deposit Takers Act 2013.
+  - **(c)** the Non-bank Deposit Takers Act 2013:
+
+  - **(d)** the Financial Market Infrastructures Act 2021.
 
 - **(6)** A delegation under this section may be revoked at any time.
 
@@ -28,7 +30,9 @@
 
   - **(b)** the Insurance (Prudential Supervision) Act 2010:
 
-  - **(c)** the Non-bank Deposit Takers Act 2013.
+  - **(c)** the Non-bank Deposit Takers Act 2013:
+
+  - **(d)** the Financial Market Infrastructures Act 2021.
 
 ## History
 
@@ -39,5 +43,7 @@
 - Section 51(5): replaced, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 51(5): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 51(5)﻿(c): inserted, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 51(5)﻿(d): inserted, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 51(9): replaced, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 51(9)﻿(c): inserted, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 51(9)﻿(d): inserted, on 11 May 2021, by section 162 of the Financial Market Infrastructures Act 2021 (2021 No 13).
