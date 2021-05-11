@@ -38,14 +38,17 @@
 
   - **(c)** any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects.
 
-- **(5)** A suspension may be for a period not exceeding 3 months specified in the regulations.
+- **(5)** A suspension may be for a period not exceeding 6 months specified in the regulations.
 
-- **(6)** If the requirements of subsection (4) continue to be met, regulations may from time to time be made under section 400 that extend the period of a suspension already in force for a further period not exceeding 3 months.
+- **(6)** If the requirements of subsection (4) continue to be met, regulations may from time to time be made under section 400 that extend the period of a suspension already in force for a further period not exceeding 6 months.
 
 - **(7)** An extension referred to in subsection (6) may only be made before the end of the period to be extended.
 
-- **(8)** This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+- **(8)** This section is repealed at the close of 15 May 2023.
 
 ## History
 
 - Section 401A: inserted, on 16 May 2020, by section 16 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 401A(5): amended, on 11 May 2021, by section 15(1) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 401A(6): amended, on 11 May 2021, by section 15(2) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 401A(8): amended, on 11 May 2021, by section 15(3) of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).

@@ -42,7 +42,7 @@
 
   - **(c)** any other measures (whether in New Zealand or elsewhere) to contain or mitigate the outbreak of COVID-19 or its effects.
 
-- **(4C)** This subsection and subsections (4A) and (4B) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+- **(4C)** This subsection and subsections (4A) and (4B) are repealed at the close of 15 May 2023.
 
 - **(5)** A special direction made under subsection (4)—
 
@@ -61,6 +61,7 @@
 - Section 86(4A): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(4B): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(4C): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 86(4C): amended, on 11 May 2021, by section 11 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 - Section 86(5)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 86(5)﻿(c): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 86(7): repealed, on 6 November 2015, by section 22 of the Immigration Amendment Act 2015 (2015 No 48).

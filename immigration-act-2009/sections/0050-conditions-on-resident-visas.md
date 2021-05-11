@@ -60,7 +60,7 @@
 
   - **(b)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(4E)** This subsection and subsections (4A) to (4D) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+- **(4E)** This subsection and subsections (4A) to (4D) are repealed at the close of 15 May 2023.
 
 - **(5)** To avoid doubt,—
 
@@ -75,3 +75,4 @@
 - Section 50(4C): inserted, on 16 May 2020, by section 5 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 50(4D): inserted, on 16 May 2020, by section 5 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 50(4E): inserted, on 16 May 2020, by section 5 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 50(4E): amended, on 11 May 2021, by section 4 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).

@@ -26,7 +26,7 @@
 
   - **(g)** the power to make a decision of a kind referred to in section 139 or 199 in relation to a protected person who has committed certain crimes or been guilty of certain acts.
 
-- **(1A)** This subsection and subsection (1)﻿(ca) to (cd) and (da) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+- **(1A)** This subsection and subsection (1)﻿(ca) to (cd) and (da) are repealed at the close of 15 May 2023.
 
 - **(2)** The immigration officer to whom a delegation may be made may be an officer referred to by name or the officer who for the time being holds a specified position.
 
@@ -48,3 +48,4 @@
 - Section 380(1)﻿(cd): inserted, on 16 May 2020, by section 15(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 380(1)﻿(da): inserted, on 16 May 2020, by section 15(2) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 380(1A): inserted, on 16 May 2020, by section 15(3) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 380(1A): amended, on 11 May 2021, by section 14 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).

@@ -26,7 +26,7 @@
 
   - **(d)** suspending, under section 86(4)﻿(b), a transit visa waiver made in accordance with section 86(2)﻿(a).
 
-- **(2A)** This subsection and subsection (2)﻿(aaa) to (aad) and (ba) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+- **(2A)** This subsection and subsection (2)﻿(aaa) to (aad) and (ba) are repealed at the close of 15 May 2023.
 
 - **(3)** A special direction comes into force on the day on which it is made, or any later date specified in the direction.
 
@@ -49,5 +49,6 @@
 - Section 378(2)﻿(aac): inserted, on 16 May 2020, by section 14(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 378(2)﻿(aad): inserted, on 16 May 2020, by section 14(1) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 378(2)﻿(ba): inserted, on 16 May 2020, by section 14(2) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
-- Section 378(2A) : inserted, on 16 May 2020, by section 14(3) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 378(2A): inserted, on 16 May 2020, by section 14(3) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 378(2A): amended, on 11 May 2021, by section 13 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
 - Section 378(9): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

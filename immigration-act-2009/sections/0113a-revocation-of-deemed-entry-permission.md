@@ -14,8 +14,9 @@
 
 - **(7)** Without limiting the generality of section 22, immigration instructions certified under section 22(1)﻿(b) may provide for the revocation of entry permission that is deemed to have been granted under regulations made under this Act.
 
-- **(8)** This section is repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+- **(8)** This section is repealed at the close of 15 May 2023.
 
 ## History
 
 - Section 113A: inserted, on 16 May 2020, by section 13 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 113A(8): amended, on 11 May 2021, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).

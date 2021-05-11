@@ -36,7 +36,7 @@
 
   - **(b)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(7)** This subsection and subsections (3) to (6) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+- **(7)** This subsection and subsections (3) to (6) are repealed at the close of 15 May 2023.
 
 ## History
 
@@ -48,3 +48,4 @@
 - Section 57(5): inserted, on 16 May 2020, by section 8 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 57(6): inserted, on 16 May 2020, by section 8 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 57(7): inserted, on 16 May 2020, by section 8 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 57(7): amended, on 11 May 2021, by section 7 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).

@@ -14,7 +14,7 @@
 
 - **(2A)** Subsection (2) is subject to any extension of the visa by special direction under section 78A.
 
-- **(2B)** This subsection and subsection (2A) are repealed immediately after the expiry of the 12-month period that starts on the date on which the Immigration (COVID-19 Response) Amendment Act 2020 comes into force.
+- **(2B)** This subsection and subsection (2A) are repealed at the close of 15 May 2023.
 
 - **(3)** Subsection (2) does not require—
 
@@ -28,3 +28,4 @@
 
 - Section 78(2A): inserted, on 16 May 2020, by section 10 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 78(2B): inserted, on 16 May 2020, by section 10 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 78(2B): amended, on 11 May 2021, by section 9 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
