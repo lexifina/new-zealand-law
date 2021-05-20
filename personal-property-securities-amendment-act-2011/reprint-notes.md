@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Personal Property Securities Amendment Act 2011 Commencement Order 2021
+
 Personal Property Securities Amendment Act 2011 Commencement Order 2013
 
 Personal Property Securities Amendment Act 2011 Commencement Order 2012
