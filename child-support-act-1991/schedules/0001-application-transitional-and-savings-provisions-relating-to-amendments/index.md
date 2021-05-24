@@ -61,7 +61,7 @@
 - [Clause 17: Insertion of section 81A (Amendments of assessments arising from living circumstances existing at time initial assessment made)](0017-insertion-of-section-81a-amendments-of-assessments-arising-from-living.md)
 - [Clause 18: Insertion of section 87A (Four-year time bar for amendment of certain assessments)](0018-insertion-of-section-87a-four-year-time-bar-for-amendment-of-certain-a.md)
 - [Clause 19: Savings provision about orders for offsetting of liabilities situations](0019-savings-provision-about-orders-for-offsetting-of-liabilities-situation.md)
-- [Clause 20: Amendments to section 134 (Penalties for late payment of financial support debts)](0020-amendments-to-section-134-penalties-for-late-payment-of-financial-supp.md)
+- [Clause 20: Amendments to section 134 (Penalties for late payment of financial support debts)](0020-amendments-to-section-134-penalties-for-late-payment-of-financial-supp.md) *(repealed)*
 - [Clause 21: Savings provision about relief from penalty if full or substantial compliance with payment arrangement entered into or made within 3-month period](0021-savings-provision-about-relief-from-penalty-if-full-or-substantial-com.md)
 - [Clause 22: Amendment to section 152B (Offsetting child support payments)](0022-amendment-to-section-152b-offsetting-child-support-payments.md)
 

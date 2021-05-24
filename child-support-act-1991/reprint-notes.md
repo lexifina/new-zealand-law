@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Child Support Amendment Act 2021 (2021 No 6): section 4(2), 7, 11, 23(1), 33, 38, 39, 42, 44–54, 56, 57
+Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): sections 8(1) and (3), 9(1)
+
+Child Support Amendment Act 2021 (2021 No 6): sections 4(2), 7, 11, 23(1), 33, 38, 39, 42, 44–54, 56, 57
 
 Education and Training Act 2020 (2020 No 38): section 668
 
