@@ -4706,8 +4706,10 @@
 - [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md) *(repealed)*
 - [Section MF 4D: Calculation of instalments: 1 April 2010 to 30 September 2010](sections/mf-0004d-calculation-of-instalments-1-april-2010-to-30-september-2010.md) *(repealed)*
 - [Section MF 4E: Calculation of instalments: 1 October 2010 to 31 March 2011](sections/mf-0004e-calculation-of-instalments-1-october-2010-to-31-march-2011.md) *(repealed)*
-- [Section MF 4F: Calculation of instalments: 1 April 2018 to 30 June 2018](sections/mf-0004f-calculation-of-instalments-1-april-2018-to-30-june-2018.md)
-- [Section MF 4G: Calculation of instalments: 1 July 2018 to 31 March 2019](sections/mf-0004g-calculation-of-instalments-1-july-2018-to-31-march-2019.md)
+- [Section MF 4F: Calculation of instalments: 1 April 2018 to 30 June 2018](sections/mf-0004f-calculation-of-instalments-1-april-2018-to-30-june-2018.md) *(repealed)*
+- [Section MF 4G: Calculation of instalments: 1 July 2018 to 31 March 2019](sections/mf-0004g-calculation-of-instalments-1-july-2018-to-31-march-2019.md) *(repealed)*
+- [Section MF 4H: Calculation of instalments: 1 April 2021 to 30 June 2021](sections/mf-0004h-calculation-of-instalments-1-april-2021-to-30-june-2021.md)
+- [Section MF 4I: Calculation of instalments: 1 July 2021 to 31 March 2022](sections/mf-0004i-calculation-of-instalments-1-july-2021-to-31-march-2022.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
 - [Section MF 6: Overpayment or underpayment of tax credit](sections/mf-0006-overpayment-or-underpayment-of-tax-credit.md)
 - [Section MF 7: Orders in Council](sections/mf-0007-orders-in-council.md)
