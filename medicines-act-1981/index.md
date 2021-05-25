@@ -13,6 +13,7 @@
 - [Section 5A: Relationship with Hazardous Substances and New Organisms Act 1996](sections/0005a-relationship-with-hazardous-substances-and-new-organisms-act-1996.md)
 - [Section 5A: Meaning of holding an interest in a pharmacy](sections/0005a-meaning-of-holding-an-interest-in-a-pharmacy.md)
 - [Section 5B: Meaning of operating a pharmacy](sections/0005b-meaning-of-operating-a-pharmacy.md)
+- [Section 5C: Transitional, savings, and related provisions](sections/0005c-transitional-savings-and-related-provisions.md)
 
 ### Part 1: Application and administration of Act
 
@@ -233,6 +234,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1](schedules/0001.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
 - [Schedule 3: Incorporation by reference](schedules/0003-incorporation-by-reference/index.md)

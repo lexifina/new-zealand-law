@@ -1,6 +1,6 @@
 # Section 23: Minister may give provisional consent
 
-- **(1)** Notwithstanding sections 20 to 22, the Minister may, by notice in the *Gazette*, in accordance with this section, give his provisional consent to the sale or supply or use of a new medicine where he is of the opinion that it is desirable that the medicine be sold, supplied, or used on a restricted basis for the treatment of a limited number of patients.
+- **(1)** Notwithstanding sections 20 to 22, the Minister may, by notice in the *Gazette*, in accordance with this section, give provisional consent to the sale or supply or use of a new medicine if the Minister is of the opinion that it is desirable that the medicine be sold, supplied, or used.
 
 - **(2)** An application for the Minister's provisional consent under this section shall—
 
@@ -32,6 +32,7 @@
 
 ## History
 
+- Section 23(1): replaced, on 25 May 2021, by section 4 of the Medicines Amendment Act 2021 (2021 No 16).
 - Section 23(2)﻿(a): amended, on 8 August 1990, by section 3 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
 - Section 23(4): amended, on 23 February 1987, by section 2(1) of the Medicines Amendment Act 1987 (1987 No 9).
 - Section 23(4A): inserted, on 23 February 1987, by section 2(2) of the Medicines Amendment Act 1987 (1987 No 9).
