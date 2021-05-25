@@ -54,7 +54,7 @@
 
   - **(e)** prescribing offences relating to the improper use of the cards and the fines (not exceeding $10,000) that may be imposed in respect of any such offences.
 
-- **(4)** The Health Entitlement Card Regulations 1993 are deemed to have been made under subsection (3) and may be amended or revoked accordingly.
+- **(4)** The Health Entitlement Cards Regulations 1993 are deemed to have been made under subsection (3) and may be amended or revoked accordingly.
 
 - **(5)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
