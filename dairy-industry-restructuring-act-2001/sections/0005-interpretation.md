@@ -2,13 +2,13 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **Access Panel** means the Access Panel established by regulations made under section 63
+
   **allocation period** means the quota year or years for which export licences are allocated in accordance with section 26
 
   **amalgamation date** means the date on which the new co-op amalgamation becomes effective
 
   **application period** means a period set by new co-op as an application period under section 75
-
-  **approved restructuring day**, in relation to LIC, means 1 June 2002 or any earlier date in the restructuring plan that is approved by the Minister
 
   **associated person** has the meaning given by subsection (2)
 
@@ -32,6 +32,12 @@
 
   **competent authority** means the department of State that is for the time being responsible for the administration of the Animal Products Act 1999
 
+  **constitution** means,—
+
+  - **(a)** in the case of a company within the meaning of section 2(1) of the Companies Act 1993, the constitution of the company; and
+
+  - **(b)** in the case of any other entity, the documents or instruments that form the constitution of the entity
+
   **control** has the meaning given by sections 5 to 7 of the Companies Act 1993
 
   **conversion date** means 27 September 2002
@@ -44,11 +50,17 @@
 
   **co-operative share standard** means the share standard referred to in new co-op’s constitution that determines the number of shares that a new entrant or shareholding farmer is required to hold
 
-  **core database** means the part of the database operated by LIC that comprises the following information:
+  **core database** means the database that comprises—
 
-  - **(a)** information provided to LIC under the Herd Testing Regulations 1958 or under the terms and conditions of any licence issued under those regulations:
+  - **(a)** information provided to the manager of the core database under—
 
-  - **(b)** information provided to LIC under any regulations made under this Act
+    - **(i)** the Herd Testing Regulations 1958 or under the terms and conditions of any licence issued under those regulations; or
+
+    - **(ii)** any regulations made under section 62; and
+
+  - **(b)** information provided to a previous manager under any of the things referred to in paragraph (a) while it was the manager of the core database; and
+
+  - **(c)** information provided to a previous manager or an intended manager under regulations made under section 65C
 
   **dairy farmer**, in subpart 5 of Part 2,—
 
@@ -80,6 +92,20 @@
 
   - **(b)** collects at least 0.1% of total milk solids collected from farmers in New Zealand based on the most representative data of total milk solids collected in New Zealand in the latest year that data is available prior to an allocation period
 
+  **entity** means any of the following:
+
+  - **(a)** a company or other body corporate:
+
+  - **(b)** a corporation sole:
+
+  - **(c)** in the case of a trust that has—
+
+    - **(i)** only 1 trustee, the trustee acting in their capacity as trustee:
+
+    - **(ii)** more than 1 trustee, the trustees acting jointly in their capacity as trustees:
+
+  - **(d)** an unincorporated body (including a partnership)
+
   **export** means any shipment in any craft for transportation to a point outside New Zealand
 
   **export licence**, in respect of a designated market, means any of the following:
@@ -87,6 +113,8 @@
   - **(a)** the initial licences of the Board:
 
   - **(b)** a licence allocated under section 25, 26, or 29
+
+  **farm gate milk price** means the total cost of milk divided by kilograms of milk solids that new co-op pays out to shareholder farmers in a season
 
   **general export licence** means an export licence allocated under section 26(5)
 
@@ -128,6 +156,8 @@
 
   - **(d)** the appointment of a statutory manager under Part 3 of the Corporations (Investigation and Management) Act 1989
 
+  **intended manager**, in relation to the core database, means an entity named as the intended manager of the core database by regulations made under section 65B
+
   **interconnected body corporate** has the meaning given by section 2(7) of the Commerce Act 1986
 
   **interim licence** means, in respect of exports to designated markets in—
@@ -148,11 +178,21 @@
 
   **June price** means the price of a co-operative share determined as at 1 June by new co-op’s board under its constitution
 
+  **kilograms of milk solids** means the number of kilograms of milk solids supplied to new co-op in a season by shareholding farmers
+
   **LIC** means Livestock Improvement Corporation Limited
 
   **LIC board** means the board of directors of LIC
 
   **licensed market** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
+  **manager of the core database** means—
+
+  - **(a)** DairyNZ Limited; or
+
+  - **(b)** an entity appointed by regulations made under section 65A, if regulations have been made under that section; or
+
+  - **(c)** the Crown, if the management of the core database has reverted to the Crown under section 68 (and no entity has been appointed by regulations made under section 65A)
 
   **marae** includes the area of land on which all buildings such as wharenui (meeting houses), wharekai (dining rooms), ablution blocks, and any other associated buildings are situated
 
@@ -176,11 +216,13 @@
 
   **new entrant** means a dairy farmer who is not a shareholding farmer who applies to become a shareholding farmer under section 73
 
-  **panel** means the panel established under regulations made under section 63
+  **organic milk** means raw milk certified as organic milk by a certifying entity or person prescribed by regulations made under section 115
 
   **panel** means the Milk Price Panel established under section 150D
 
   **person eligible to hold an export licence** means a natural person, unincorporated body, or body corporate who is registered to export under Part 5 of the Animal Products Act 1999
+
+  **previous manager**, in relation to the core database, means an entity (or the Crown) replaced as manager of the core database by regulations made under section 65A
 
   **price range**, in relation to an application under section 73 or a notice of withdrawal under section 97, means the range of prices from 7.5% more than the published price at the time that the application is made or the notice is given to 7.5% less than the published price at that time
 
@@ -194,10 +236,6 @@
 
   **published price** means the price of a co-operative share set under section 77(1) or amended under section 77(2) as published by new co-op
 
-  **qualifying company** has the meaning given by section 2A of the Dairy Board Act 1961
-
-  **qualifying products or services** means Premier Sires, all nominated semen options, Sire Proving Scheme, contract mating scheme, AB Technician Services, MINDA, MINDA Herd Testing, GeneMark, identification tags, and FarmWise products and services, provided by LIC
-
   **quota year** means, for designated markets in—
 
   - **(a)** the European Communities, the United States of America, and the Dominican Republic, a period of 12 months beginning on 1 January and ending on 31 December; and
@@ -205,6 +243,20 @@
   - **(b)** Japan, a period of 12 months beginning on 1 April and ending on 31 March in the following year
 
   **quoted** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
+  **raw milk**—
+
+  - **(a)** means untreated milk from a cow; and
+
+  - **(b)** includes untreated organic milk; and
+
+  - **(c)** includes any other milk of a kind that is not excluded by paragraph (d) and is prescribed by regulations made under section 115; but
+
+  - **(d)** does not include—
+
+    - **(i)** milk or a component of milk from a cow if the milk or component is produced under special conditions by, for example, the use of specialised herd selection, specialised farming practice, specialised feeding practice, or new technology; or
+
+    - **(ii)** colostrum
 
   **relative**, in relation to any person, means—
 
@@ -238,9 +290,31 @@
 
   **tariff quota** includes trade restrictions with similar effect to a tariff quota
 
+  **total cost of milk** means the total calculated by—
+
+  - **(a)** getting a sum by adding together all payments to which all the following apply:
+
+    - **(i)** the payment is made by new co-op or any body that is an interconnected body corporate of new co-op; and
+
+    - **(ii)** the payment is made to a shareholding farmer; and
+
+    - **(iii)** the payment is for the raw milk that the farmer supplies to new co-op or any body that is an interconnected body corporate of new co-op in a season; and
+
+  - **(b)** deducting from the sum—
+
+    - **(i)** the total organic milk premium for the season; and
+
+    - **(ii)** the total winter milk premium for the season
+
+  **total organic milk premium** means the total premium paid to shareholding farmers for the supply of organic milk to new co-op and any body that is an interconnected body corporate of new co-op in a season
+
+  **total winter milk premium** means the total premium paid to shareholding farmers for the supply of winter milk to new co-op and any body that is an interconnected body corporate of new co-op in a season
+
   **trade** has the same meaning as in section 241(3) of the Financial Markets Conduct Act 2013, and for the avoidance of doubt includes exchange
 
   **transacting shareholder** has the meaning given by section 4 of the Co-operative Companies Act 1996
+
+  **winter milk** means raw milk supplied in June or July, and in any other period prescribed by regulations made under section 115
 
   **year** means a calendar year ending on 31 December.
 
@@ -256,24 +330,33 @@
 
 ## History
 
+- Section 5(1) *Access Panel*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *allocation period*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *approved restructuring day*: repealed, on 1 June 2021, by section 5(4) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *base milk price*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *chief executive*: substituted, on 15 December 2007, by section 4(2) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *commodity*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *competent authority*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *constitution*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *conversion date*: replaced, on 27 July 2012, by section 4(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) *core database*: replaced, on 1 June 2021, by section 5(2) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *designated market*: substituted, on 15 December 2007, by section 4(3) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *eligible participant*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *entity*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *exiting company*: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *export licence* paragraph (b): substituted, on 15 December 2007, by section 4(4) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *farm gate milk price*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *general export licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *holder*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *independent*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *initial licence*: amended, on 15 December 2007, by section 4(5) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *intended manager*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *interim licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *interim period*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *kilograms of milk solids*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *licensed market*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *listed*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *manager of the core database*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *marae*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *market maker in co-operative shares*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *milk price manual*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -281,17 +364,27 @@
 - Section 5(1) *Ministry*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *new co-op fund*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *new co-op fund securities*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) *organic milk*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) *panel* first definition: repealed, on 1 June 2021, by section 5(3) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *panel* second definition: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *peak note price*: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *peak note standard*: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *peak notes*: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *person eligible to hold an export licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *previous manager*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *publicly available*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) *qualifying company*: repealed, on 1 June 2021, by section 5(4) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) *qualifying products or services*: repealed, on 1 June 2021, by section 5(4) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) *quota year*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *quoted*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *raw milk*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *registered market*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *relative*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *relevant interest*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *specified subpart 5 provisions*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) *total cost of milk*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) *total organic milk premium*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 5(1) *total winter milk premium*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(1) *trade*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1) *quota year*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *winter milk*: inserted, on 1 June 2021, by section 5(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 5(2)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

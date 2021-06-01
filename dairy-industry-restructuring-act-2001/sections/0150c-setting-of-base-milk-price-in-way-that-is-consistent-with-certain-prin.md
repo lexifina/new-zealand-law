@@ -30,6 +30,19 @@
 
     - **(iii)** the need to utilise all components of the milk processed.
 
+- **(3)** For the purposes of subsection (1)﻿(b), any estimate of the return on capital must be made applying the capital asset pricing model.
+
+- **(4)** For the purposes of subsection (3), the asset beta used in the application of the capital asset pricing model must be consistent with the estimated asset betas of other processors of dairy and other food products that are—
+
+  - **(a)** traded in significant quantities in globally contested markets; and
+
+  - **(b)** characterised by uniform technical specifications.
+
+- **(5)** In subsection (4), **asset beta** means a measurement of a firm’s exposure to systematic risk where systematic risk measures the extent to which the returns on a company fluctuate relative to the equity returns in the stock market as a whole.
+
 ## History
 
 - Section 150C: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150C(3): inserted, on 1 June 2021, by section 35 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 150C(4): inserted, on 1 June 2021, by section 35 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 150C(5): inserted, on 1 June 2021, by section 35 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).

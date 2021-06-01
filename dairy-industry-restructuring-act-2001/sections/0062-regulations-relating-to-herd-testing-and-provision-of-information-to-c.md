@@ -16,8 +16,13 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 - **(d)** requiring LIC to charge uniform prices for its herd testing service within regions specified in the regulations:
 
-- **(e)** specifying information that must be provided to LIC for entering into the core database, the persons who are required to provide it, the form in which it must be provided, and the time limits for its provision:
+- **(e)** specifying information that must be provided to the manager of the core database for entering into the core database, the persons who are required to provide it, the form in which it must be provided, and the time limits for its provision:
 
-- **(f)** requiring LIC to retain information specified in the regulations in the manner prescribed in the regulations:
+- **(f)** requiring the manager of the core database to retain information specified in the regulations in the manner prescribed in the regulations:
 
 - **(g)** restricting the liability of the Crown for acts or omissions of persons approved to issue certifications.
+
+## History
+
+- Section 62(e): amended, on 1 June 2021, by section 12(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 62(f): amended, on 1 June 2021, by section 12(2) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).

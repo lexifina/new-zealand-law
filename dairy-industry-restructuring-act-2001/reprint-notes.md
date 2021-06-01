@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Dairy Industry Restructuring Amendment Act 2020 (2020 No 46):
+Part 1
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Dairy Industry Restructuring Amendment Act 2018
@@ -47,13 +50,9 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Dairy Industry Restructuring Amendment Act 2007
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
-
 Dairy Industry Restructuring Amendment Act 2005
 
 Crown Entities Act 2004 (2004 No 115): section 200
-
-Income Tax Act 2004 (2004 No 35): section YA 2
 
 Supreme Court Act 2003 (2003 No 53): section 48(2)
 

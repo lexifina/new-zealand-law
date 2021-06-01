@@ -10,7 +10,7 @@ The purpose of this Act is to—
 
 - **(d)** remove restrictions on the export of dairy products except for exports to designated markets; and
 
-- **(e)** provide that Livestock Improvement Corporation Limited is established as a co-operative company that is owned by purchasers of its goods and services and provide for regulation of the core database; and
+- **(e)** provide for the regulation of matters relating to the core database, including its management; and
 
 - **(f)** promote the efficient operation of dairy markets in New Zealand by regulating the activities of new co-op to ensure New Zealand markets for dairy goods and services are contestable; and
 
@@ -24,3 +24,4 @@ The purpose of this Act is to—
 
 - Section 4(a): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 4(c): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 4(e): replaced, on 1 June 2021, by section 4 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).

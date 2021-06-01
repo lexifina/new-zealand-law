@@ -12,6 +12,8 @@
 - [Section 3: Expiry](sections/0003-expiry.md) *(repealed)*
 - [Section 4: Purpose](sections/0004-purpose.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 5A: Status of examples](sections/0005a-status-of-examples.md)
+- [Section 5B: Transitional, savings, and related provisions](sections/0005b-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 ### Part 2: Restructuring and regulation of dairy industry
@@ -151,20 +153,27 @@
 - [Section 41: Minister may require information](sections/0041-minister-may-require-information.md)
 - [Section 42: Disclosure of information](sections/0042-disclosure-of-information.md)
 
-#### Subpart 4: Livestock Improvement Corporation Limited and core database
+#### Subpart 4: Management of core database
+
+> Subpart 4 heading: replaced, on 1 June 2021, by section 7 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+
+> Heading: repealed, on 1 June 2021, by section 9 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 > Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 > Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: repealed, on 1 June 2021, by section 11 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 - [Section 43: Overview](sections/0043-overview.md)
+- [Section 43A: Manager of core database must retain database](sections/0043a-manager-of-core-database-must-retain-database.md)
 
 *Restructuring plan for LIC*
 
 - [Section 44: Restructuring plan](sections/0044-restructuring-plan.md) *(repealed)*
 - [Section 45: Contents of restructuring plan](sections/0045-contents-of-restructuring-plan.md) *(repealed)*
 - [Section 46: Share allocation plan](sections/0046-share-allocation-plan.md) *(repealed)*
-- [Section 47: Constitution must provide for retention of core database](sections/0047-constitution-must-provide-for-retention-of-core-database.md)
+- [Section 47: Constitution must provide for retention of core database](sections/0047-constitution-must-provide-for-retention-of-core-database.md) *(repealed)*
 - [Section 48: Constitution must restrict who may hold shares](sections/0048-constitution-must-restrict-who-may-hold-shares.md)
 - [Section 49: Constitution must impose maximum voting rights](sections/0049-constitution-must-impose-maximum-voting-rights.md)
 - [Section 50: Constitution must provide for postal voting](sections/0050-constitution-must-provide-for-postal-voting.md)
@@ -187,25 +196,30 @@
 *Implementation of restructuring plan*
 
 - [Section 60: Implementation of restructuring plan](sections/0060-implementation-of-restructuring-plan.md) *(repealed)*
-- [Section 61: Employees](sections/0061-employees.md)
+- [Section 61: Employees](sections/0061-employees.md) *(repealed)*
 
 *Miscellaneous*
 
 - [Section 62: Regulations relating to herd testing and provision of information to core database](sections/0062-regulations-relating-to-herd-testing-and-provision-of-information-to-c.md)
 - [Section 63: Regulations relating to access to core database](sections/0063-regulations-relating-to-access-to-core-database.md)
 - [Section 64: General regulations relating to herd testing and core database](sections/0064-general-regulations-relating-to-herd-testing-and-core-database.md)
-- [Section 65: Regulations requiring disclosure of information by LIC](sections/0065-regulations-requiring-disclosure-of-information-by-lic.md)
-- [Section 65A: Regulations relating to dairy industry entity other than LIC](sections/0065a-regulations-relating-to-dairy-industry-entity-other-than-lic.md)
+- [Section 65: Regulations requiring disclosure of information by manager of core database](sections/0065-regulations-requiring-disclosure-of-information-by-manager-of-core-dat.md)
+- [Section 65A: Regulations appointing manager of core database](sections/0065a-regulations-appointing-manager-of-core-database.md)
+- [Section 65B: Regulations naming intended manager of core database](sections/0065b-regulations-naming-intended-manager-of-core-database.md)
+- [Section 65C: Regulations for previous manager or intended manager of core database](sections/0065c-regulations-for-previous-manager-or-intended-manager-of-core-database.md)
+- [Section 65D: Duration of regulations for previous manager or intended manager of core database](sections/0065d-duration-of-regulations-for-previous-manager-or-intended-manager-of-co.md)
 - [Section 66: Information to be supplied to chief executive](sections/0066-information-to-be-supplied-to-chief-executive.md)
 - [Section 67: Offences](sections/0067-offences.md)
-- [Section 68: Database if LIC wound up](sections/0068-database-if-lic-wound-up.md)
-- [Section 69: Herd Testing Regulations 1958 deemed to have been made under this Act](sections/0069-herd-testing-regulations-1958-deemed-to-have-been-made-under-this-act.md)
+- [Section 68: When management of core database reverts to the Crown](sections/0068-when-management-of-core-database-reverts-to-the-crown.md)
+- [Section 69: Herd Testing Regulations 1958 deemed to have been made under this Act](sections/0069-herd-testing-regulations-1958-deemed-to-have-been-made-under-this-act.md) *(repealed)*
 
 #### Subpart 5: Regulation of dairy markets and obligations of new co-op
 
 > Heading: inserted, on 27 July 2012, by section 7 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 > Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: inserted, on 1 June 2021, by section 34 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 > Heading: repealed, on 20 February 2018, by section 4 of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
 
@@ -323,7 +337,7 @@
 
 *Levy*
 
-- [Section 134: Levy regulations](sections/0134-levy-regulations.md)
+- [Section 134: New co-op must pay levy](sections/0134-new-co-op-must-pay-levy.md)
 
 *General*
 
@@ -343,6 +357,13 @@
 - [Section 145: Application of Commerce Act 1986 provisions](sections/0145-application-of-commerce-act-1986-provisions.md)
 - [Section 146: Additional proceedings](sections/0146-additional-proceedings.md)
 
+*Regular reports on operation of subparts 5 and 5A*
+
+- [Section 147: Minister must require regular reports](sections/0147-minister-must-require-regular-reports.md)
+- [Section 148: Commission input](sections/0148-commission-input.md)
+- [Section 149: Terms of reference for report to be published](sections/0149-terms-of-reference-for-report-to-be-published.md)
+- [Section 150: Limits on effect of report and response](sections/0150-limits-on-effect-of-report-and-response.md)
+
 *Expiry of this subpart and subpart 5A*
 
 - [Section 147: Minister to certify that market share thresholds met](sections/0147-minister-to-certify-that-market-share-thresholds-met.md) *(repealed)*
@@ -357,6 +378,8 @@
 > Subpart 5A: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 > Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: inserted, on 1 June 2021, by section 36 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 
 > Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
@@ -378,6 +401,10 @@
 - [Section 150A: Purpose of this subpart](sections/0150a-purpose-of-this-subpart.md)
 - [Section 150B: Certain assumptions do not detract from purpose of subpart](sections/0150b-certain-assumptions-do-not-detract-from-purpose-of-subpart.md)
 - [Section 150C: Setting of base milk price in way that is consistent with certain principles](sections/0150c-setting-of-base-milk-price-in-way-that-is-consistent-with-certain-prin.md)
+
+*Farm gate milk price*
+
+- [Section 150CA: Provisions relating to farm gate milk price](sections/0150ca-provisions-relating-to-farm-gate-milk-price.md)
 
 *Milk Price Panel*
 
@@ -426,7 +453,7 @@
 - [Section 153: Class of shares in respect of which available subscribed capital is received](sections/0153-class-of-shares-in-respect-of-which-available-subscribed-capital-is-re.md)
 - [Section 154: Net losses and imputation credits of amalgamating co-ops](sections/0154-net-losses-and-imputation-credits-of-amalgamating-co-ops.md)
 - [Section 155: Taxation of company into which Board converts](sections/0155-taxation-of-company-into-which-board-converts.md)
-- [Section 156: Gift duty and taxation in respect of Livestock Improvement Corporation Limited](sections/0156-gift-duty-and-taxation-in-respect-of-livestock-improvement-corporation.md)
+- [Section 156: Gift duty and taxation in respect of Livestock Improvement Corporation Limited](sections/0156-gift-duty-and-taxation-in-respect-of-livestock-improvement-corporation.md) *(repealed)*
 - [Section 157: Taxation of The New Zealand Dairy Research Institute](sections/0157-taxation-of-the-new-zealand-dairy-research-institute.md)
 
 #### Subpart 7: The New Zealand Dairy Research Institute, sharemilkers, and miscellaneous provisions
@@ -472,6 +499,7 @@
 
 ### Schedules
 
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Specified provisions of new co-op constitution](schedules/0001-specified-provisions-of-new-co-op-constitution.md) *(repealed)*
 - [Schedule 2: Amendments to Dairy Board Act 1961 taking effect on amalgamation date](schedules/0002-amendments-to-dairy-board-act-1961-taking-effect-on-amalgamation-date.md) *(repealed)*
 - [Schedule 3: Provisions applying in relation to conversion of Board](schedules/0003-provisions-applying-in-relation-to-conversion-of-board.md) *(repealed)*

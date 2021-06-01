@@ -66,7 +66,13 @@
 
     - **(i)** periodic returns of milk solids collected from dairy farmers:
 
+    - **(ia)** periodic returns of milk solids bought from, or sold to, other persons:
+
     - **(ii)** periodic forecasts of milk solids expected to be collected from dairy farmers; and
+
+  - **(fa)** prescribe entities and persons who may certify raw milk as organic milk; and
+
+  - **(fb)** prescribe any matter that is authorised to be prescribed for the purposes of the definitions of raw milk and winter milk in section 5(1); and
 
   - **(g)** authorise new co-op to perform obligations imposed by the regulations through an associated person.
 
@@ -91,4 +97,7 @@
 - Section 115(1)﻿(c): amended, on 9 April 2010, by section 4(2) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)﻿(d): amended, on 9 April 2010, by section 4(3) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)﻿(f): replaced, on 27 July 2012, by section 8(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 115(1)﻿(f)﻿(ia): inserted, on 1 June 2021, by section 31(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 115(1)﻿(fa): inserted, on 1 June 2021, by section 31(2) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 115(1)﻿(fb): inserted, on 1 June 2021, by section 31(2) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 115(2A): inserted, on 27 July 2012, by section 8(3) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
