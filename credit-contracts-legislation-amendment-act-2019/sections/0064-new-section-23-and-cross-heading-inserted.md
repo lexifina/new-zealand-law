@@ -1,6 +1,6 @@
 # Section 64: New section 23 and cross-heading inserted
 
-After section 22, insert:
+After section 22D, insert:
 
 ### Information-sharing provisions
 
