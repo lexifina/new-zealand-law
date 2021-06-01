@@ -42,6 +42,8 @@
 
 > Heading: inserted, on 15 March 2021, by section 81 of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
+> Heading: inserted, on 1 June 2021, by section 64 of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
 > Heading: repealed, on 1 July 2014, by section 20 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 - [Section 13: Qualifications for registration as financial service provider](sections/0013-qualifications-for-registration-as-financial-service-provider.md)
@@ -82,6 +84,10 @@
 
 - [Section 22C: Registration of financial advisers](sections/0022c-registration-of-financial-advisers.md)
 - [Section 22D: Financial adviser may be deregistered if not engaged by provider for extended period](sections/0022d-financial-adviser-may-be-deregistered-if-not-engaged-by-provider-for-e.md)
+
+*Information-sharing provisions*
+
+- [Section 23: Information-sharing provisions between Registrar and Commission](sections/0023-information-sharing-provisions-between-registrar-and-commission.md)
 
 *Responsible financial service provider*
 
