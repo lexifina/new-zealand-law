@@ -20,3 +20,5 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 ### 4: Amendments incorporated in this reprint
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
+
+Consumers’ Right to Know (Country of Origin of Food) Act 2018 (2018 No 52): section 6
