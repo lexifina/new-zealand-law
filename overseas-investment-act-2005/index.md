@@ -248,9 +248,11 @@
 
 - [Section 81: Purpose of Part](sections/0081-purpose-of-part.md)
 
-#### Subpart 1: Call-in transactions during emergency notification regime
+#### Subpart 1: Call-in transactions
 
 > Subpart 1: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+> Subpart 1 heading: replaced, on 7 June 2021, by section 53(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 > Heading: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
@@ -261,7 +263,7 @@
 
 *Call-in transactions, etc*
 
-- [Section 82: What are call-in transactions and overseas investments covered by emergency notification regime](sections/0082-what-are-call-in-transactions-and-overseas-investments-covered-by-emer.md)
+- [Section 82: What is call-in transaction and overseas investment in SIB assets](sections/0082-what-is-call-in-transaction-and-overseas-investment-in-sib-assets.md)
 - [Section 83: Who are relevant acquirers](sections/0083-who-are-relevant-acquirers.md)
 
 *Review of call-in transactions*
@@ -270,8 +272,8 @@
 
 *Notification of call-in transactions*
 
-- [Section 85: Requirement to notify](sections/0085-requirement-to-notify.md)
-- [Section 86: Measures to ensure emergency notification regime no broader than reasonably necessary](sections/0086-measures-to-ensure-emergency-notification-regime-no-broader-than-reaso.md)
+- [Section 85: Military or dual-use technology and critical direct supplier call-in transactions](sections/0085-military-or-dual-use-technology-and-critical-direct-supplier-call-in-t.md)
+- [Section 86: Other call-in transactions](sections/0086-other-call-in-transactions.md)
 - [Section 87: Requirements for notification of call-in transaction](sections/0087-requirements-for-notification-of-call-in-transaction.md)
 
 #### Subpart 2: Risk management actions

@@ -458,7 +458,9 @@
 
     - **(i)** a business of a class set out in regulations that is involved in an irrigation scheme:
 
-    - **(ii)** any other business of a class set out in regulations that is involved in a strategically important industry or that owns or controls high-risk critical national infrastructure
+    - **(ii)** any other business of a class set out in regulations that is involved in a strategically important industry or that owns or controls high-risk critical national infrastructure:
+
+  - **(j)** in section 82(2) (definition of overseas investment in SIB assets), a business of a class set out in regulations that develops, produces, maintains, or otherwise has access to sensitive information
 
   **strategic goods list** means the list of all goods and classes of goods whose exportation is prohibited under section 96 of the Customs and Excise Act 2018 because they have or may have a strategic use (within the meaning of section 96(11) of that Act) that the Secretary is required to publish under section 96(7) of that Act
 
@@ -608,6 +610,7 @@
 - Section 6(1) *sensitive (but not residential) land*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *sensitive information*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *SIB*, or *strategically important business*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *SIB*, or *strategically important business* paragraph (j): inserted, on 7 June 2021, by section 53(14) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *strategic goods list*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *transaction of national interest*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *unpublished CDS*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

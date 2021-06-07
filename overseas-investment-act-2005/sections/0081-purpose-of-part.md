@@ -1,10 +1,6 @@
 # Section 81: Purpose of Part
 
-- **(1)** The purpose of this Part is to manage—
-
-  - **(a)** significant national security and public order risks associated with transactions by overseas persons; and
-
-  - **(b)** while the emergency notification regime is in place, risks associated with transactions by overseas persons that are contrary to New Zealand’s national interest.
+- **(1)** The purpose of this Part is to manage significant national security and public order risks associated with transactions by overseas persons.
 
 - **(2)** In order to give effect to that purpose, the Minister may—
 
@@ -25,3 +21,4 @@
 ## History
 
 - Section 81: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 81(1): replaced, on 7 June 2021, by section 53(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
