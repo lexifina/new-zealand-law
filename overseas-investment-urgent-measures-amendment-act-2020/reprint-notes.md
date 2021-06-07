@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Overseas Investment (Urgent Measures) Amendment Act Commencement Order (No 2) 2021
+
 Overseas Investment (Urgent Measures) Amendment Act Commencement Order 2021

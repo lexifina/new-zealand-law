@@ -15,3 +15,4 @@
 ## History
 
 - Section 2(2)﻿(a): sections 6(4), 12(7) and (8), 14(2), 15, 16, and 63(2) to (4) brought into force, on 22 March 2021, by clause 2 of the Overseas Investment (Urgent Measures) Amendment Act Commencement Order 2021 (LI 2021/8).
+- Section 2(2)﻿(b): section 53 brought into force, on 7 June 2021, by clause 2 of the Overseas Investment (Urgent Measures) Amendment Act Commencement Order (No 2) 2021 (LI 2021/130).
