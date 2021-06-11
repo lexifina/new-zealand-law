@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Dog Control (Schedule 5—K9 Search Medical Detection) Order 2021
+
 Privacy Act 2020 (2020 No 31): section 217
 
 Dog Control (Category 1 Offences) Amendment Act 2019
