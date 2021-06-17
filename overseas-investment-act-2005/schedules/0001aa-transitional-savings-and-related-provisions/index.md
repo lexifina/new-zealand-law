@@ -42,7 +42,7 @@
 - [Clause 23: Existing exemptions saved](0023-existing-exemptions-saved.md)
 - [Clause 24: Call-in transactions](0024-call-in-transactions.md)
 - [Clause 25: Overseas investment fishing provisions](0025-overseas-investment-fishing-provisions.md)
-- [Clause 26: Transitionals, savings, and orderly implementation of 2020 Urgent Act](0026-transitionals-savings-and-orderly-implementation-of-2020-urgent-act.md)
+- [Clause 26: Transitionals, savings, and orderly implementation of 2020 Urgent Act](0026-transitionals-savings-and-orderly-implementation-of-2020-urgent-act.md) *(repealed)*
 - [Clause 27: Review of emergency notification regime](0027-review-of-emergency-notification-regime.md)
 
 ### Part 4: Provisions relating to period between Overseas Investment (Urgent Measures) Amendment Act 2020 and Overseas Investment Amendment Act (No 3) 2020

@@ -43,3 +43,6 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Overseas Investment Act Commencement Order 2005
+
+Overseas Investment Act 2005 (2005 No 82):
+Schedule 1AA clause 26(3)
