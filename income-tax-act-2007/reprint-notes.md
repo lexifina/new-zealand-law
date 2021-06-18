@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021
+
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): sections 5, 6
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8):
@@ -39,8 +41,6 @@ Public Service Act 2020 (2020 No 40): section 135
 Education and Training Act 2020 (2020 No 38): section 668
 
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): sections 45, 46
-
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020
 
 Privacy Act 2020 (2020 No 31): section 217
 
