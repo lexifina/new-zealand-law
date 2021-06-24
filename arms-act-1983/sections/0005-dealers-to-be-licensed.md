@@ -1,26 +1,39 @@
 # Section 5: Dealers to be licensed
 
-- **(1)** No person may, unless they hold a dealer’s licence under this Act issued by a commissioned officer of the Police,—
+- **(1)** A person other than a body corporate must not carry on any of the following activities in relation to a class of arms items without a dealer’s licence that authorises the person to carry on the activity in relation to that class of arms items:
 
-  - **(a)** in the way of business sell any firearm, prohibited magazine, prohibited part, airgun, pistol, or restricted weapon; or
+  - **(a)** the business of selling, hiring, lending, or otherwise supplying a class of arms items:
 
-  - **(b)** manufacture for sale any firearm, prohibited magazine, prohibited part, airgun, pistol, or restricted weapon.
+  - **(b)** possessing, for the purposes of an auction, a class of arms items:
 
-- **(2)** Every application for a dealer's licence shall be made on a form provided by a member of the Police.
+  - **(c)** the business of repairing or modifying a class of arms items:
 
-- **(3)** A dealer's licence shall be issued if the commissioned officer of Police to whom the application is made is satisfied that the applicant is a fit and proper person to carry on the business of a dealer in, or manufacturer for sale of, firearms, prohibited magazines, airguns, pistols, and restricted weapons.
+  - **(d)** displaying, as the director or curator of a bona fide museum, a class of arms items:
 
-- **(3A)** Despite subsections (1) to (3), no dealer's licence is to be issued for the carrying on of business as a dealer in, or manufacturer for sale of, anti-personnel mines or cluster munitions.
+  - **(e)** the business of manufacturing for sale, hire, lending, or other supply a class of arms items:
 
-- **(3B)** Despite subsections (1) to (3), no dealer’s licence may be issued for the manufacture for sale of prohibited items.
+  - **(f)** manufacturing (for the purposes of permitted supply (as defined in section 4A(3))) prohibited parts and using prohibited items to test and demonstrate those prohibited parts.
 
-- **(4)** Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $1,000 who contravenes subsection (1).
+- **(2)** A body corporate must not carry on any of the activities specified in subsection (1) in relation to a class of arms items unless a senior manager of the body corporate has a dealer’s licence authorising the senior manager to carry on the activities in relation to the class of arms items on behalf of the body corporate.
+
+- **(3)** Despite subsections (1) and (2), a dealer’s licence is not required for the following activities:
+
+  - **(a)** commercial hunting guide services by a firearms licence holder who during the provision of those services supplies no more than 6 firearms to 1 or more clients:
+
+  - **(b)** the selling, hiring, lending, or supplying of firearms by a member of a shooting club, if the member—
+
+    - **(i)** sells, hires, lends, or supplies firearms to a club member, or on club premises, with the approval of the management committee of the club or a majority vote of club members; and
+
+    - **(ii)** the revenue from the sale, hire, lending, or supply of the firearms is used for the benefit of the club.
+
+- **(4)** A dealer’s licence may not be issued for the carrying on of any of the activities specified in subsection (1) in relation to—
+
+  - **(a)** anti-personnel mines; or
+
+  - **(b)** cluster munitions.
+
+- **(5)** A person commits an offence and is liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $10,000, if the person, without reasonable excuse, contravenes this section.
 
 ## History
 
-- Section 5(1): replaced, on 12 April 2019, by section 9(1) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 5(3): amended, on 12 April 2019, by section 9(2) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 5(3A): inserted, on 9 December 1998, by section 30(1) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
-- Section 5(3A): amended, on 1 August 2010, by section 20(4) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
-- Section 5(3B): inserted, on 12 April 2019, by section 9(3) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 5(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5: replaced, on 24 June 2021, by section 12 of the Arms Legislation Act 2020 (2020 No 23).

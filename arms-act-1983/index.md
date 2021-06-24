@@ -31,9 +31,13 @@
 *Licensed dealers*
 
 - [Section 5: Dealers to be licensed](sections/0005-dealers-to-be-licensed.md)
+- [Section 5A: Application for dealer’s licence](sections/0005a-application-for-dealers-licence.md)
+- [Section 5B: Issue of dealer’s licence](sections/0005b-issue-of-dealers-licence.md)
 - [Section 5C: On-site theatrical armourers to supervise firearms use in certain cases](sections/0005c-on-site-theatrical-armourers-to-supervise-firearms-use-in-certain-case.md)
-- [Section 6: Dealer's licence to be personal to holder](sections/0006-dealer-s-licence-to-be-personal-to-holder.md)
+- [Section 6: Fit and proper person to hold dealer’s licence](sections/0006-fit-and-proper-person-to-hold-dealers-licence.md)
 - [Section 6A: Conditions of dealer’s licence](sections/0006a-conditions-of-dealers-licence.md)
+- [Section 6B: Special condition of dealer’s licence relating to manufacture of firearms, etc](sections/0006b-special-condition-of-dealers-licence-relating-to-manufacture-of-firear.md)
+- [Section 6C: Breach of conditions to which dealer’s licence is subject](sections/0006c-breach-of-conditions-to-which-dealers-licence-is-subject.md)
 - [Section 7: Place of business](sections/0007-place-of-business.md)
 - [Section 7A: Gun shows](sections/0007a-gun-shows.md)
 - [Section 8: Duration of dealer’s licence](sections/0008-duration-of-dealers-licence.md)
