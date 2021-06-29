@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Health (National Cervical Screening Programme) Amendment Act 2021
+
 Infectious and Notifiable Diseases Order 2021
 
 Public Service Act 2020 (2020 No 40): section 135

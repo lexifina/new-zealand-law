@@ -534,7 +534,8 @@
 - [Section 112G: Procedure to prevent or cancel enrolment in NCSP](sections/0112g-procedure-to-prevent-or-cancel-enrolment-in-ncsp.md)
 - [Section 112H: Duties of NCSP manager when women cancel enrolment in NCSP](sections/0112h-duties-of-ncsp-manager-when-women-cancel-enrolment-in-ncsp.md)
 - [Section 112I: Procedure to re-enrol in NCSP](sections/0112i-procedure-to-re-enrol-in-ncsp.md)
-- [Section 112J: Certain information held by NCSP must not be disclosed](sections/0112j-certain-information-held-by-ncsp-must-not-be-disclosed.md)
+- [Section 112J: Restriction on access to, and use, retention, and disclosure of, NCSP information](sections/0112j-restriction-on-access-to-and-use-retention-and-disclosure-of-ncsp-info.md)
+- [Section 112JA: Further provisions relating to NCSP information](sections/0112ja-further-provisions-relating-to-ncsp-information.md)
 - [Section 112K: Delegation of functions and powers](sections/0112k-delegation-of-functions-and-powers.md)
 
 *Duties to provide information to women and to NCSP*

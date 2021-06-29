@@ -4,7 +4,7 @@
 
   - **(a)** regulating access to information held by the NCSP by persons researching cancer:
 
-  - **(b)** prohibiting the disclosure, under section 112J(1)﻿(h), of information that relates to any class or classes of person specified in the regulations, including prohibiting the disclosure of that information without the approval of any person or group of persons or body or organisation specified in the regulations:
+  - **(b)** prohibiting the disclosure, under section 112J(4)﻿(d), of information that relates to any class or classes of person specified in the regulations, including prohibiting the disclosure of that information without the approval of any person or group of persons or body or organisation specified in the regulations:
 
   - **(c)** imposing restrictions, in addition to those imposed by this Part, on the use, disclosure, and publication of information held by the NCSP:
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section 112ZF: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZF(1)﻿(b): amended, on 29 June 2021, by section 8 of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
