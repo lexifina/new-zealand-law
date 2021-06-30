@@ -21,8 +21,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Public Service Act 2020 (2020 No 40): section 135
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Land Transfer Act 2017 (2017 No 30): section 250
 
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
@@ -38,5 +36,7 @@ Unit Titles Act 2010 (2010 No 22): section 233(1)
 Local Government Act 2002 (2002 No 84): section 262
 
 Local Government (Rating) Act 2002 (2002 No 6): section 137(1)
+
+Rating Valuations Act 1998 (1998 No 69): section 9(7)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
