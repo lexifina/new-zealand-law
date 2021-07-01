@@ -10,7 +10,7 @@
 
     - **(iii)** a relevant change in circumstances; and
 
-  - **(b)** correcting the levy will not increase the amount of levy assessed for any rating unit.
+  - **(b)** correcting the levy will not increase the amount of levy assessed for any rating unit or separate rating area.
 
 - **(2)** The responsible SPV may correct the annual levy only if—
 
@@ -20,10 +20,16 @@
 
 - **(3)** The notice must include the reason why the SPV has determined that it is desirable to correct the annual levy.
 
-- **(4)** If correcting the annual levy results in a change to the amount of levy to be assessed for any rating unit,—
+- **(4)** If correcting the annual levy results in a change to the amount of levy to be assessed for any rating unit or separate rating area,—
 
-  - **(a)** the responsible levy authority must correct the levy-related information in the rates record for the rating unit as soon as practicable; and
+  - **(a)** the responsible levy authority must correct the levy-related information in the rates record for the rating unit or separate rating area as soon as practicable; and
 
   - **(b)** section 41 of the Local Government (Rating) Act 2002 applies.
 
 - **(5)** In this section, **public notice** has the same meaning as in section 5 of the Local Government (Rating) Act 2002.
+
+## History
+
+- Section 51(1)﻿(b): amended, on 1 July 2021, by section 56(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(4): amended, on 1 July 2021, by section 56(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 51(4)﻿(a): amended, on 1 July 2021, by section 56(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

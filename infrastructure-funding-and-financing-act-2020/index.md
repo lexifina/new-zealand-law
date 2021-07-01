@@ -120,6 +120,8 @@
 
 #### Subpart 2: Responsible levy authority administers levy
 
+> Heading: inserted, on 1 July 2021, by section 69 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
 
 *Levy proceeds paid to responsible SPV*
 
@@ -138,7 +140,7 @@
 *Levy assessment and invoicing*
 
 - [Section 68: Assessment of levy liability](sections/0068-assessment-of-levy-liability.md)
-- [Section 69: Rating units in common ownership](sections/0069-rating-units-in-common-ownership.md)
+- [Section 69: When responsible levy authority must treat 2 or more rating units as 1 unit for assessing levy](sections/0069-when-responsible-levy-authority-must-treat-2-or-more-rating-units-as-1.md)
 - [Section 70: Levy assessment notified to levypayer](sections/0070-levy-assessment-notified-to-levypayer.md)
 - [Section 71: Information in levy assessment](sections/0071-information-in-levy-assessment.md)
 - [Section 72: Levy invoice](sections/0072-levy-invoice.md)
@@ -158,6 +160,10 @@
 - [Section 77: Levy remission and levy postponement policies relating to Maori freehold land](sections/0077-levy-remission-and-levy-postponement-policies-relating-to-maori-freeho.md)
 - [Section 78: Remission of levy](sections/0078-remission-of-levy.md)
 - [Section 79: Postponement of requirement to pay levy](sections/0079-postponement-of-requirement-to-pay-levy.md)
+
+*Write-off of levy*
+
+- [Section 79A: Write-off of levy](sections/0079a-write-off-of-levy.md)
 
 *Recovery of unpaid levy*
 

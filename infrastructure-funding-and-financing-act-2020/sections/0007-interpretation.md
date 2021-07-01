@@ -66,7 +66,7 @@
 
   **levy year**, in a levy period, means a period of 12 months within the levy period, beginning on 1 July
 
-  **levypayer** means the person who is liable under section 37 to pay any levy that is due on a rating unit
+  **levypayer** means the person who is liable under section 37 to pay any levy that is due on a rating unit or separate rating area
 
   **maximum levy revenue** means the amount of levy revenue that a levy order specifies as the maximum amount of levy that may be collected over the levy period (or that amount as later reduced under section 52)
 
@@ -122,6 +122,8 @@
 
   - **(b)** if 2 or more SPVs are named in a levy order, the SPV identified in the order as being responsible for the function to which the reference relates
 
+  **separate rating area** means land that has become a separate rating area under section 98A of the Local Government (Rating) Act 2002
+
   **significant problem**, in relation to a responsible SPV, means a failure by the SPV to comply with this Act or a levy order that could have adverse consequences for 1 or more levypayers
 
   **SPV** (or **special purpose vehicle**) means a company, limited partnership, Crown entity, or other person that—
@@ -139,3 +141,8 @@
   **vesting agreement** means an agreement under section 90.
 
 - **(2)** For the purposes of paragraph (b) of the definition of responsible levy authority in subsection (1), each responsible levy authority’s responsibility under this Act relates only to that part of the levy area that is in the authority’s district.
+
+## History
+
+- Section 7(1) *levypayer*: amended, on 1 July 2021, by section 54(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 7(1) *separate rating area*: inserted, on 1 July 2021, by section 54(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

@@ -8,4 +8,8 @@
 
   - **(b)** identify amounts or proportions of each contribution that relate to eligible infrastructure and other infrastructure; and
 
-  - **(c)** identify amounts or proportions of each contribution that relate to specific rating units.
+  - **(c)** identify amounts or proportions of each contribution that relate to specific rating units or separate rating areas.
+
+## History
+
+- Section 95(2)﻿(c): amended, on 1 July 2021, by section 73 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

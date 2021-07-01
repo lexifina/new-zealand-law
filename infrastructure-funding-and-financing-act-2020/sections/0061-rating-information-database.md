@@ -1,8 +1,8 @@
 # Section 61: Rating information database
 
-- **(1)** The responsible levy authority must include in its rating information database levy-related information about rating units in the levy area, including all information that relates to the unit that is required to—
+- **(1)** The responsible levy authority must include in its rating information database levy-related information about rating units and separate rating areas in the levy area, including all information that relates to any rating unit or separate rating area that is required to—
 
-  - **(a)** determine the category (if any) to which the unit belongs for setting a levy; and
+  - **(a)** determine the category (if any) to which any rating unit or separate rating area belongs for setting a levy; and
 
   - **(b)** calculate the liability for a levy.
 
@@ -25,3 +25,9 @@
   - **(e)** section 28C (owner entered on database may require local authority to withhold information from database):
 
   - **(f)** section 29 (objections to rating information database).
+
+## History
+
+- Section 61(1): amended, on 1 July 2021, by section 60(a) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 61(1): amended, on 1 July 2021, by section 60(b) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 61(1)﻿(a): amended, on 1 July 2021, by section 60(b) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

@@ -1,6 +1,6 @@
 # Section 65: Rates records and objections, etc, to rates records
 
-- **(1)** The responsible levy authority must include information relating to levy liability in the rates record for each rating unit in the levy area.
+- **(1)** The responsible levy authority must include information relating to levy liability in the rates record for each rating unit and separate rating area in the levy area.
 
 - **(2)** The sections of the Local Government (Rating) Act 2002 that are set out in subsection (7) apply to that levy-related information (except that, in section 37(3) of that Act, the reference to section 27(4) must be read as a reference to that provision as applied by section 61(2)﻿(a) of this Act).
 
@@ -29,3 +29,7 @@
   - **(b)** section 38 (inspection of rates records):
 
   - **(c)** section 39 (objection to rates records).
+
+## History
+
+- Section 65(1): amended, on 1 July 2021, by section 61 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

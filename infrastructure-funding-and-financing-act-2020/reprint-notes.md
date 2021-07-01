@@ -19,4 +19,4 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): sections 67(2), 70, 71
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): sections 54–75
