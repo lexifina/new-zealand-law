@@ -8,6 +8,11 @@ A person (**P**) is an eligible caregiver of a child if—
 
 - **(c)** the child is a dependent child of P; and
 
-- **(d)** P is a principal caregiver of the child; and
+- **(d)** P is a principal caregiver or principal temporary caregiver of the child.
 
-- **(e)** P is likely to be the principal caregiver of the child for at least 1 year from the date of application for the unsupported child’s benefit.
+- **(e)**
+
+## History
+
+- Section 47(d): amended, on 1 July 2021, by section 5(1) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Section 47(e): repealed, on 1 July 2021, by section 5(2) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).

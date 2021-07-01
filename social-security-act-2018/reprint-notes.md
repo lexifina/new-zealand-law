@@ -19,11 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25): sections 4–8, 14
+
+Social Security (Rates of Main Benefits) Order 2021
+
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): section 142
 
 Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021
 
-Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15): clauses 3, 4, 6(1)
+Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15): clauses 4, 6(1)
 
 Public Service Act 2020 (2020 No 40): section 135
 

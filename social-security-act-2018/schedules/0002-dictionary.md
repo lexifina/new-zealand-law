@@ -722,6 +722,24 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** any other institution in which the child is being cared for
 
+**principal temporary caregiver**, for the purposes of eligibility for the orphan’s benefit or unsupported child’s benefit in relation to a dependent child, means a person who, in MSD’s opinion,—
+
+- **(a)** has the primary responsibility for the day-to-day care of the child—
+
+  - **(i)** on a temporary basis; or
+
+  - **(ii)** for such an unknown or uncertain period that the person is not a principal caregiver; and
+
+- **(b)** retains the primary responsibility for the day-to-day care of the child under paragraph (a), even if the person makes additional care arrangements for the child; and
+
+- **(c)** is not a body of persons (whether incorporated or unincorporated); and
+
+- **(d)** is not a proprietor of, or employed in,—
+
+  - **(i)** a residence established under the Oranga Tamariki Act 1989; or
+
+  - **(ii)** any other institution in which the child is being cared for
+
 **property** is defined in clause 16(3) of Schedule 3 for the purposes of clauses 16 and 17 of Schedule 3
 
 **psychologist** is defined in clause 1(7) of Schedule 9 for the purposes of clause 1(3)﻿(e) of Schedule 9
@@ -903,6 +921,12 @@ In this Act, unless the context otherwise requires,—
 **temporary additional support** is defined in clause 20(4) of Schedule 3 for the purposes of clause 20 of Schedule 3
 
 **temporary employment** means full employment for a period of less than 26 weeks
+
+**temporary OB or UCB caregiver**, in relation to a dependent child, means a person who—
+
+- **(a)** is the principal temporary caregiver of the child; and
+
+- **(b)** is entitled to and receiving an orphan’s benefit or an unsupported child’s benefit for the child (including under section 329(b))
 
 **tenant** is defined in section 66(3) for the purposes of sections 66 and 68
 
@@ -1102,6 +1126,8 @@ In this Act, unless the context otherwise requires,—
 
 > Schedule 2 *NCEA level 2*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 
+> Schedule 2 *principal temporary caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
 > Schedule 2 *responsible department* paragraph (b): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 
 > Schedule 2 *specified benefit* paragraph (aa): inserted, on 9 November 2020, by section 42(2) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
@@ -1109,3 +1135,5 @@ In this Act, unless the context otherwise requires,—
 > Schedule 2 *standard tax*: inserted, on 6 June 2019, by section 11(1) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 > Schedule 2 *student allowance*: amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+
+> Schedule 2 *temporary OB or UCB caregiver*: inserted, on 1 July 2021, by section 6 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).

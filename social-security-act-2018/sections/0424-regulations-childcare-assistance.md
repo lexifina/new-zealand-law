@@ -12,11 +12,11 @@
 
   - **(b)** prescribe the kinds of childcare assistance to be provided, which may differ depending on the purposes of the childcare and the age of the child, or in any other prescribed circumstances:
 
-  - **(c)** prescribe the amounts of childcare assistance to be paid, which may differ depending on the kind of assistance to be provided, the income of the principal caregiver and that caregiver’s spouse or partner, the number of dependent children in the family, and the kind of childcare, or in any other prescribed circumstances:
+  - **(c)** prescribe the amounts of childcare assistance to be paid, which may differ depending on the kind of assistance to be provided, the income of the principal caregiver or temporary OB or UCB caregiver, the income of that caregiver’s spouse or partner, the number of dependent children in the family, and the kind of childcare, or in any other prescribed circumstances:
 
   - **(d)** define the kinds of income, benefits, credits, and receipts to be treated as income for the purposes of subpart 12 of Part 2, including any limits on the extent to which any income, benefit, credit, or receipt of that kind is to be treated as income for those purposes:
 
-  - **(e)** prescribe the number of hours a week for the weeks during the year for which childcare assistance is available, which may differ depending on the purposes of the childcare or the principal caregiver’s activity, employment, or study, or whether the assistance is granted for the school term or during school holidays, or in any other prescribed circumstances:
+  - **(e)** prescribe the number of hours a week for the weeks during the year for which childcare assistance is available, which may differ depending on the purposes of the childcare or the principal caregiver’s or temporary OB or UCB caregiver’s activity, employment, or study, or whether the assistance is granted for the school term or during school holidays, or in any other prescribed circumstances:
 
   - **(f)** provide for childcare assistance to be available to keep a child’s place open in a childcare facility or programme during temporary absence:
 
@@ -28,15 +28,25 @@
 
 - **(3)** Eligibility criteria prescribed, or provided for, under subsection (2)﻿(a) may (without limitation) include criteria based on—
 
-  - **(a)** the income of the principal caregiver and the principal caregiver’s spouse or partner:
+  - **(a)** the income of—
+
+    - **(i)** the principal caregiver or temporary OB or UCB caregiver; and
+
+    - **(ii)** that caregiver’s spouse or partner:
 
   - **(b)** the age of the dependent child and whether the child attends school:
 
-  - **(c)** whether the principal caregiver or the dependent child or any of the principal caregiver’s other dependent children has a disability or serious illness:
+  - **(c)** whether any of the following people has a disability or serious illness:
+
+    - **(i)** the dependent child:
+
+    - **(ii)** the principal caregiver or temporary OB or UCB caregiver of the dependent child:
+
+    - **(iii)** any of the other dependent children of that caregiver (whether that person is the principal caregiver or temporary OB or UCB caregiver of any of those other dependent children):
 
   - **(d)** whether there is another person available to care for the child:
 
-  - **(e)** whether the principal caregiver is undertaking employment or is engaged in—
+  - **(e)** whether the principal caregiver or temporary OB or UCB caregiver is undertaking employment or is engaged in—
 
     - **(i)** an employment-related activity arranged or approved by MSD; or
 
@@ -49,3 +59,11 @@
   - **(a)** a date that is specified in the regulations; and
 
   - **(b)** a date before, on, or after the date on which the regulations are made.
+
+## History
+
+- Section 424(2)﻿(c): amended, on 1 July 2021, by section 8 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Section 424(2)﻿(e): amended, on 1 July 2021, by section 8 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Section 424(3)﻿(a): replaced, on 1 July 2021, by section 8 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Section 424(3)﻿(c): replaced, on 1 July 2021, by section 8 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Section 424(3)﻿(e): amended, on 1 July 2021, by section 8 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).

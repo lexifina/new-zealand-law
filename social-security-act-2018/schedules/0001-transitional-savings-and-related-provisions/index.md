@@ -147,3 +147,14 @@
 > Schedule 1 Part 5: inserted, on 9 November 2020, by section 41 of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 - [Clause 82: Effect of partner’s or spouse’s overseas pension on New Zealand superannuation and veteran’s pension](0082-effect-of-partners-or-spouses-overseas-pension-on-new-zealand-superann.md)
+
+### Part 6: Provisions relating to Social Security (Financial Assistance for Caregivers) Amendment Act 2021
+
+> Schedule 1 Part 6: inserted, on 1 July 2021, by section 14 of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+
+- [Clause 83: Transitional provision relating to eligibility criteria for orphan’s benefit](0083-transitional-provision-relating-to-eligibility-criteria-for-orphans-be.md)
+- [Clause 84: Transitional provision relating to eligibility criteria for unsupported child’s benefit](0084-transitional-provision-relating-to-eligibility-criteria-for-unsupporte.md)
+- [Clause 85: Transitional provision relating to eligibility criteria for childcare assistance](0085-transitional-provision-relating-to-eligibility-criteria-for-childcare.md)
+- [Clause 86: Transitional provision relating to eligibility criteria for child disability allowance](0086-transitional-provision-relating-to-eligibility-criteria-for-child-disa.md)
+- [Clause 87: Transitional provision relating to holiday allowance](0087-transitional-provision-relating-to-holiday-allowance.md)
+- [Clause 88: Transitional provision relating to birthday allowance](0088-transitional-provision-relating-to-birthday-allowance.md)
