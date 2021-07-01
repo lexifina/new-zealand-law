@@ -7,3 +7,7 @@
 - **(3)** To the extent that they have not earlier been brought into force under subsection (2), sections 42 to 50 come into force on 1 January 2022.
 
 - **(4)** The rest of this Act comes into force on 1 August 2020.
+
+## History
+
+- Section 2(2): sections 42–50 brought into force, on 1 July 2021, by clause 2 of the Racing Industry Act Commencement Order 2021 (LI 2021/117).
