@@ -75,9 +75,12 @@ The Treasury
 | *Departmental agency* |  | *Host department* |  | *Chief executive may operate outside strategic and policy framework of host department**(*see* section 24(2)﻿(a))* | *Chief executive may manage assets and liabilities**(*see* section 24(2)﻿(b))* |
 | --- | --- | --- | --- | --- | --- |
 | Cancer Control Agency |  | Ministry of Health |  |  |  |
+| Ministry for Ethnic Communities |  | Department of Internal Affairs |  |  |  |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |  |  |  |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |  |  |  |
 | Social Wellbeing Agency |  | Public Service Commission |  |  |  |
+
+> Schedule 2 Part 2 Ministry for Ethnic Communities: inserted, on 1 July 2021, by clause 3 of the Public Service (Ministry for Ethnic Communities) Order 2021 (LI 2021/75).
 
 ### Part 3: Interdepartmental executive boards and servicing departments
 

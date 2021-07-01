@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service (Ministry for Ethnic Communities) Order 2021
+
 Public Service (Strategic Planning Reform Board) Order 2021
 
 Public Service (Border Executive Board) Order 2020
