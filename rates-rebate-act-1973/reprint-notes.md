@@ -19,9 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Rates Rebate (Statutory Declarations) Amendment Act 2020
+Rates Rebate (Specified Amounts) Order 2021
 
-Rates Rebate (Specified Amounts) Order 2020
+Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): section 83
+
+Rates Rebate (Statutory Declarations) Amendment Act 2020
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6):
 Part 7

@@ -64,7 +64,11 @@
 
   **preceding tax year** means the period of 12 months ending with 31 March preceding the commencement of the rating year in respect of which the application is made
 
-  **property** has the meaning given to the term *rating unit* by sections 5B and 5C of the Rating Valuations Act 1998
+  **property** means—
+
+  - **(a)** a rating unit within the meaning of sections 5B and 5C of the Rating Valuations Act 1998; or
+
+  - **(b)** a separate rating area within the meaning of section 5 of the Local Government (Rating) Act 2002
 
   **ratepayer** has the meaning given to that term in section 10 of the Local Government (Rating) Act 2002
 
@@ -86,7 +90,7 @@
 
   **residential property** means—
 
-  - **(a)** a rating unit under the Local Government (Rating) Act 2002 that is used as the usual place of residence of the ratepayer at the commencement of the rating year in respect of which an application for a rebate under this Act is made, but does not include any unit that is also used principally for commercial or industrial or business or farming purposes; or
+  - **(a)** a rating unit or separate rating area under the Local Government (Rating) Act 2002 that is used as the usual place of residence of the ratepayer at the commencement of the rating year in respect of which an application for a rebate under this Act is made, but does not include any unit or separate rating area that is also used principally for commercial or industrial or business or farming purposes; or
 
   - **(b)** a rating unit under the Local Government (Rating) Act 2002 that is used as a retirement village at the commencement of the rating year in respect of which an application for a refund under section 7A is made
 
@@ -140,7 +144,7 @@
 - Section 2(1) *partner*: inserted, on 1 July 2006, by section 5(4) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *preceding income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) *preceding tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *property*: inserted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2(1) *property*: replaced, on 1 July 2021, by section 83(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 2(1) *ratepayer*: replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2(1) *rates*: replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2(1) *rates*: amended, on 1 July 2006, by section 4(1)﻿(a) of the Rates Rebate Amendment Act 2006 (2006 No 29).
@@ -148,6 +152,7 @@
 - Section 2(1) *rating year*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *resident*: inserted (with effect from 1 July 2018), on 3 February 2018, by section 4(2) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) *residential property*: replaced (with effect from 1 July 2018), on 3 February 2018, by section 4(1) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 2(1) *residential property* paragraph (a): amended, on 1 July 2021, by section 83(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 2(1) *residential unit*: inserted (with effect from 1 July 2018), on 3 February 2018, by section 4(2) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) *retirement village*: inserted (with effect from 1 July 2018), on 3 February 2018, by section 4(2) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) *spouse*: replaced, on 1 July 2006, by section 5(5) of the Relationships (Statutory References) Act 2005 (2005 No 3).
