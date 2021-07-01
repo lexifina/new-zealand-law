@@ -19,8 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): section 3
-
 Interest on Money Claims Act 2016 (2016 No 51): section 29
 
 District Court Act 2016 (2016 No 49): section 261
@@ -30,5 +28,7 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section
 Search and Surveillance Act 2012 (2012 No 24): sections 306, 307
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
+
+Waste Minimisation Act 2008 (2008 No 89): section 58A(3)
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
