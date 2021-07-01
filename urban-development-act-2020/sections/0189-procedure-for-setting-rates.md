@@ -24,7 +24,7 @@
 
 - **(5)** The following provisions apply for the purposes of setting a rate under subsection (1):
 
-  - **(a)** sections 20 and 22 of the Local Government (Rating) Act 2002 (rating units in common ownership and defence land):
+  - **(a)** sections 20 (rating units in common ownership), 20A (rating units of Māori freehold land used as a single unit), and 22 (defence land) of the Local Government (Rating) Act 2002:
 
   - **(b)** section 73 of the Local Government (Auckland Council) Act 2009 (rating of land and assets owned by Auckland water organisation).
 
@@ -35,3 +35,7 @@
   - **(b)** the project area were a district.
 
 - **(7)** For the purposes of subsection (5)﻿(b), section 73 of the Local Government (Auckland Council) Act 2009 applies as if a targeted rate set under this section were set under section 16 of the Local Government (Rating) Act 2002.
+
+## History
+
+- Section 189(5)﻿(a): replaced, on 1 July 2021, by section 86 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

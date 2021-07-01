@@ -381,6 +381,8 @@
 
 #### Subpart 2: Targeted rates
 
+> Heading: inserted, on 1 July 2021, by section 98 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
 - [Section 183: General modifications to Local Government (Rating) Act 2002 when applied](sections/0183-general-modifications-to-local-government-rating-act-2002-when-applied.md)
 - [Section 184: What is rateable?](sections/0184-what-is-rateable.md)
 - [Section 185: Who must pay rates?](sections/0185-who-must-pay-rates.md)
@@ -427,6 +429,10 @@
 - [Section 208: Recording remitted rates](sections/0208-recording-remitted-rates.md)
 - [Section 209: Postponement of requirement to pay rates](sections/0209-postponement-of-requirement-to-pay-rates.md)
 - [Section 210: Application of Local Government (Rating) Act 2002: postponed rates](sections/0210-application-of-local-government-rating-act-2002-postponed-rates.md)
+
+*Write-off of rates*
+
+- [Section 210A: When Kāinga Ora may write off targeted rates](sections/0210a-when-kainga-ora-may-write-off-targeted-rates.md)
 
 *Rating of Māori freehold land*
 

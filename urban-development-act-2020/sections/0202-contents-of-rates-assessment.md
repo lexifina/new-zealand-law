@@ -6,9 +6,9 @@
 
   - **(b)** the activity or group of activities that will be funded from each rate:
 
-  - **(c)** if applicable, the relevant matters that are required to determine the category to which the rating unit belongs for the purposes of setting a targeted rate differentially:
+  - **(c)** if applicable, the relevant matters that are required to determine the category to which the rating unit or separate rating area belongs for the purposes of setting a targeted rate differentially:
 
-  - **(d)** information on the factors used to calculate the amount of the liability of a rating unit for each targeted rate:
+  - **(d)** information on the factors used to calculate the amount of the liability of a rating unit or separate rating area for each targeted rate:
 
   - **(e)** a brief description of the criteria for rates relief under—
 
@@ -23,3 +23,8 @@
   - **(b)** section 45(2) to (4) of that Act applies to the assessment.
 
 - **(3)** If the rates assessment is included in a rates assessment for local government rates, the assessment may present a combined total of the ratepayer's liability for targeted rates under this Act and local government rates, but must also clearly set out the ratepayer's liability for each of those rates.
+
+## History
+
+- Section 202(1)﻿(c): amended, on 1 July 2021, by section 91 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 202(1)﻿(d): amended, on 1 July 2021, by section 91 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

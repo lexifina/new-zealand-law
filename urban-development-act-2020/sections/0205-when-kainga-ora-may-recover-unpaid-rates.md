@@ -2,9 +2,9 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** there is an amount of targeted rates under this Act that is unpaid for a rating unit; and
+  - **(a)** there is an amount of targeted rates under this Act that is unpaid for a rating unit or separate rating area; and
 
-  - **(b)** the local government rates for the unit have been paid.
+  - **(b)** the local government rates for the rating unit or separate rating area have been paid.
 
 - **(2)** The relevant territorial authority—
 
@@ -16,4 +16,10 @@
 
   - **(a)** section 206(1)﻿(i) to (n); or
 
-  - **(b)** if the rating unit is Māori freehold land, section 211.
+  - **(b)** if the rating unit or separate rating area is Māori freehold land, section 211.
+
+## History
+
+- Section 205(1)﻿(a): amended, on 1 July 2021, by section 93(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 205(1)﻿(b): amended, on 1 July 2021, by section 93(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 205(3)﻿(b): amended, on 1 July 2021, by section 93(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
