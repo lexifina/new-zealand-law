@@ -18,19 +18,13 @@
 
   - **(b)** provide an audit report to the Crown entity within 4 months after the end of each financial year.
 
-### Extension of time limits for 2019/20 financial year reports and audits: COVID-19
+- **(3)**
 
-- **(3)** Despite the time limits in subsections (1)﻿(a) and (2)﻿(b), in relation to the financial year ending with 30 June 2020,—
-
-  - **(a)** the information specified in subsection (1)﻿(a) must be forwarded to the Auditor-General no later than the close of 20 November 2020; and
-
-  - **(b)** the audit report referred to in subsection (2)﻿(b) must be provided by the Auditor-General no later than the close of 18 December 2020.
-
-- **(4)** Subsection (3), the heading above it, and this subsection are repealed at the close of 30 June 2021.
+- **(4)**
 
 ## History
 
 - Section 156: replaced, on 1 July 2014, by section 66 of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 156(3) heading: inserted, on 7 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
-- Section 156(3): inserted, on 7 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
-- Section 156(4): inserted, on 7 August 2020, by section 3 of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 156(3) heading: repealed, at the close of 30 June 2021, by section 156(4).
+- Section 156(3): repealed, at the close of 30 June 2021, by section 156(4).
+- Section 156(4): repealed, at the close of 30 June 2021, by section 156(4).

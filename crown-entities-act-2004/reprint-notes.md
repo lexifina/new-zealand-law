@@ -21,8 +21,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): clause 4(2)
 
-COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): section 3
-
 Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52): section 21
 
 Public Service Act 2020 (2020 No 40): section 135
@@ -134,4 +132,4 @@ Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Maritime Transport Amendment Act 2004 (2004 No 98): section 11(1)﻿(a)
 
-Crown Entities Act 2004 (2004 No 15): sections 139C(4), 149CA(4)
+Crown Entities Act 2004 (2004 No 15): sections 139C(4), 149CA(4), 156(4)
