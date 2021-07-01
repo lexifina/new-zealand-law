@@ -275,9 +275,12 @@ Treasury
 | *Departmental agency* |  | *Host department* |
 | --- | --- | --- |
 | Cancer Control Agency |  | Ministry of Health |
+| Ministry for Ethnic Communities |  | Department of Internal Affairs |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |
 | Social Wellbeing Agency |  | Public Service Commission |
+
+> Schedule 1 Part 1A Ministry for Ethnic Communities: inserted, on 1 July 2021, by clause 3 of the Ombudsmen (Ministry for Ethnic Communities) Order 2021 (LI 2021/79).
 
 ### Part 1B: Interdepartmental executive boards and servicing departments
 
