@@ -1,9 +1,7 @@
 # Section 90: Offence to fail to comply with direction
 
-- **(1)** A person commits an offence if the person, without reasonable excuse, intentionally fails to comply with a direction given under section 89.
+*[repealed]*
 
-- **(2)** A person who commits an offence under this section is liable on conviction,—
+## History
 
-  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or both:
-
-  - **(b)** in the case of a body corporate, to a fine not exceeding $50,000.
+- Section 90: repealed, on the close of 30 June 2021, by section 151(1).

@@ -6,9 +6,9 @@
 
   - **(b)** facilitating the ongoing planning and regeneration of greater Christchurch:
 
-  - **(c)** enabling community input into the development of Regeneration Plans:
+  - **(c)**
 
-  - **(d)** recognising the local leadership of Canterbury Regional Council, Christchurch City Council, Selwyn District Council, Te Rūnanga o Ngāi Tahu, and Waimakariri District Council and providing them with a role in decision making under this Act:
+  - **(d)**
 
   - **(e)** enabling the Crown to efficiently and effectively manage, hold, and dispose of land acquired by the Crown under the Canterbury Earthquake Recovery Act 2011 or this Act.
 
@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 3(1)﻿(c): amended, on 30 June 2020, by section 4 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
-- Section 3(1)﻿(d): amended, on the close of 30 June 2020, by section 18(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 3(1)﻿(c): repealed, on the close of 30 June 2021, by section 19 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 3(1)﻿(d): repealed, on the close of 30 June 2021, by section 19 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

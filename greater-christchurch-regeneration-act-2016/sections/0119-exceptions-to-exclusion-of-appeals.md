@@ -2,27 +2,27 @@
 
 - **(1)** Any person referred to in subsection (2) may appeal to the High Court—
 
-  - **(a)** against a decision of a Minister under section 60(3); or
+  - **(a)**
 
-  - **(b)** against a decision of a Minister under section 60(4); or
+  - **(b)**
 
-  - **(c)** in respect of any dispute referred to in section 76; or
+  - **(c)** in respect of any dispute referred to in section 76.
 
-  - **(d)** against a direction, or conditions given in relation to a direction, given under section 89(2); or
+  - **(d)**
 
-  - **(e)** against a determination of compensation under section 114.
+  - **(e)**
 
 - **(2)** The persons who may appeal under subsection (1) are,—
 
-  - **(a)** in the case of an appeal under subsection (1)﻿(a), the council, requiring authority, or heritage protection authority concerned:
+  - **(a)**
 
-  - **(b)** in the case of an appeal under subsection (1)﻿(b), Lyttelton Port Company Limited:
+  - **(b)**
 
-  - **(c)** in the case of an appeal under subsection (1)﻿(c), any adjoining owner who disputes the survey concerned or the lodgement of the caveat:
+  - **(c)** in the case of an appeal under subsection (1)﻿(c), any adjoining owner who disputes the survey concerned or the lodgement of the caveat.
 
-  - **(d)** in the case of an appeal under subsection (1)﻿(d), the property owner directed to act or the owner of an adjoining or adjacent property:
+  - **(d)**
 
-  - **(e)** in the case of an appeal under subsection (1)﻿(e), the claimant.
+  - **(e)**
 
 - **(3)** For the purposes of hearing an appeal under subsection (1), the court may appoint 1 or more suitably qualified persons (including an Environment Commissioner or other expert) to assist it by giving advice if the court considers that it is desirable to have expert assistance.
 
@@ -31,3 +31,14 @@
 - **(5)** The advice is information provided to the court, and may be given the weight that the court thinks fit.
 
 - **(6)** Any decision to which an appeal relates has full effect unless and until set aside by a court.
+
+## History
+
+- Section 119(1)﻿(a): repealed, on the close of 30 June 2021, by section 26(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(1)﻿(b): repealed, on the close of 30 June 2021, by section 26(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(1)﻿(d): repealed, on the close of 30 June 2021, by section 26(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(1)﻿(e): repealed, on the close of 30 June 2021, by section 26(1) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(2)﻿(a): repealed, on the close of 30 June 2021, by section 26(2) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(2)﻿(b): repealed, on the close of 30 June 2021, by section 26(2) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(2)﻿(d): repealed, on the close of 30 June 2021, by section 26(2) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 119(2)﻿(e): repealed, on the close of 30 June 2021, by section 26(2) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

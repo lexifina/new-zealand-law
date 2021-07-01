@@ -1,3 +1,7 @@
 # Section 112: Entitlement to compensation
 
-A person who suffers loss resulting from a matter referred to in section 110 is entitled to compensation from the Crown.
+*[repealed]*
+
+## History
+
+- Section 112: repealed, on the close of 30 June 2021, by section 151(1).

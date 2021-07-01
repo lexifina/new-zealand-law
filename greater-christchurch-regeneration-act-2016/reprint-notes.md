@@ -21,6 +21,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Greater Christchurch Regeneration Amendment Act 2020
 
-Land Transfer Act 2017 (2017 No 30): section 250
+Greater Christchurch Regeneration Act 2016 (2016 No 14): section 151(1)
 
-Senior Courts Act 2016 (2016 No 48): section 183(b)
+Land Transfer Act 2017 (2017 No 30): section 250

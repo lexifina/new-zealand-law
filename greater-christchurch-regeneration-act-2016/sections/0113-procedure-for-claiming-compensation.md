@@ -1,5 +1,7 @@
 # Section 113: Procedure for claiming compensation
 
-- **(1)** A claim for compensation under this subpart must be lodged by sending or delivering to the chief executive a properly completed claim in a form provided by the chief executive.
+*[repealed]*
 
-- **(2)** The claim must be lodged within 2 years after the exercise of the power in question.
+## History
+
+- Section 113: repealed, on the close of 30 June 2021, by section 151(1).

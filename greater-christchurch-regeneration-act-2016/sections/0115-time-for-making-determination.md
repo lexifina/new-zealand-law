@@ -1,3 +1,7 @@
 # Section 115: Time for making determination
 
-The Minister must ensure that any claim for compensation is determined within a reasonable time after the date on which the claim is lodged under section 113.
+*[repealed]*
+
+## History
+
+- Section 115: repealed, on the close of 30 June 2021, by section 151(1).
