@@ -19,9 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58):
-Schedule 4 Part 3
-
 Public Service Act 2020 (2020 No 40): section 135
 
 Statutes Amendment Act 2019 (2019 No 56):
@@ -152,4 +149,4 @@ State-Owned Enterprises Amendment Act 1987 (1987 No 117)
 
 Post Office Bank Act 1987 (1987 No 114): section 7(2)
 
-State-Owned Enterprises Act 1986 (1986 No 124): section 14A(4)
+State-Owned Enterprises Act 1986 (1986 No 124): sections 14A(4), 15A(2)
