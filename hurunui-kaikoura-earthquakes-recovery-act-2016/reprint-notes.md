@@ -19,4 +19,4 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Hurunui/Kaikōura Earthquakes Recovery Act 2016 (2016 No 102): section 23(1)
+Hurunui/Kaikōura Earthquakes Recovery Act 2016 (2016 No 102): section 23
