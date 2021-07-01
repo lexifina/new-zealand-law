@@ -12,6 +12,8 @@
 
   - **(b)** for Māori freehold land vested in trustees, the names and designations of the trustees.
 
+- **(4A)** If a separate rating area is divided from a rating unit under section 98A, the person actually using the separate rating area must be entered as the ratepayer in the rating information database for the separate rating area.
+
 - **(5)** For the purposes of this Part,—
 
   **lease** includes a tenancy at will, and any other tenancy that confers a leasehold interest upon the tenant, whether at law or in equity
@@ -20,4 +22,9 @@
 
 - **(6)** Subsection (1) is subject to section 11.
 
-- **(7)** Subsections (2), (3), and (4) override section 11.
+- **(7)** Subsections (2), (3), (4), and (4A) override section 11.
+
+## History
+
+- Section 92(4A): inserted, on 1 July 2021, by section 42(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 92(7): amended, on 1 July 2021, by section 42(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

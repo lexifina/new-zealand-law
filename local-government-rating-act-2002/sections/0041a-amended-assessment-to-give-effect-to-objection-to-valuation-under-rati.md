@@ -1,14 +1,14 @@
 # Section 41A: Amended assessment to give effect to objection to valuation under Rating Valuations Act 1998
 
-- **(1)** A local authority must issue an amended rates assessment for a rating unit if—
+- **(1)** A local authority must issue an amended rates assessment for a rating unit or separate rating area if—
 
-  - **(a)** it has issued a rates assessment in respect of the rating unit for a financial year; and
+  - **(a)** it has issued a rates assessment in respect of the rating unit or separate rating area for a financial year; and
 
   - **(b)** after issuing the assessment, it has—
 
-    - **(i)** altered the information in relation to the rating unit in its district valuation roll under section 39 of the Rating Valuations Act 1998 for that year; and
+    - **(i)** altered information in its district valuation roll under section 39 of the Rating Valuations Act 1998 for that year; and
 
-    - **(ii)** consequentially altered the information in relation to the rating unit in its rating information database for that year; and
+    - **(ii)** consequentially altered the information in relation to the rating unit or separate rating area in its rating information database for that year; and
 
   - **(c)** the alteration in the database gives rise to a difference between the amount of rates that was originally assessed and the amount that would have been payable for that year if the information entered in the database had been the information referred to in paragraph (b)﻿(ii).
 
@@ -29,3 +29,7 @@
 ## History
 
 - Section 41A: inserted, on 28 June 2006, by section 8 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 41A(1): amended, on 1 July 2021, by section 23(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 41A(1)﻿(a): amended, on 1 July 2021, by section 23(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 41A(1)﻿(b)﻿(i): amended, on 1 July 2021, by section 23(3) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 41A(1)﻿(b)﻿(ii): amended, on 1 July 2021, by section 23(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

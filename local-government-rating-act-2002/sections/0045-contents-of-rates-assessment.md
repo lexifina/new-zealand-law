@@ -64,10 +64,17 @@
 
   - **(b)** each part must state that it is part of the rates assessment for the rating unit and identify the number of other parts that are included in the assessment.
 
+- **((4A))** If subsection (3) applies because 1 or more separate rating areas have been divided from a rating unit,—
+
+  - **(a)** the information required by subsection (1) must be provided for the residual rating area (if any) of the rating unit; and
+
+  - **(b)** a separate rates assessment must be provided for each separate rating area in the rating unit in accordance with section 98C.
+
 - **(5)** *See* section 202 of the Urban Development Act 2020 if a rating unit is also subject to targeted rates under that Act.
 
 ## History
 
 - Section 45(1)﻿(g): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 45(1A): inserted, on 28 June 2006, by section 9 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 45(4A): inserted, on 1 July 2021, by section 26 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 45(5): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).

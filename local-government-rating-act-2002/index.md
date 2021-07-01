@@ -15,6 +15,7 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Outline](sections/0004-outline.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 5A: Transitional, savings, and related provisions](sections/0005a-transitional-savings-and-related-provisions.md)
 - [Section 5A: Temporary definition of public notice as result of outbreak of COVID-19](sections/0005a-temporary-definition-of-public-notice-as-result-of-outbreak-of-covid-1.md) *(repealed)*
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
@@ -47,6 +48,7 @@
 - [Section 19: Targeted rate for water supply](sections/0019-targeted-rate-for-water-supply.md)
 - [Section 19A: Rates not to overlap with targeted rates under Urban Development Act 2020](sections/0019a-rates-not-to-overlap-with-targeted-rates-under-urban-development-act-2.md)
 - [Section 20: Rating units in common ownership](sections/0020-rating-units-in-common-ownership.md)
+- [Section 20A: Rating units of Māori freehold land used as a single unit](sections/0020a-rating-units-of-maori-freehold-land-used-as-a-single-unit.md)
 
 *Maximum revenue from certain rates*
 
@@ -71,9 +73,9 @@
 - [Section 27: Rating information database](sections/0027-rating-information-database.md)
 - [Section 28: Inspection of rating information database](sections/0028-inspection-of-rating-information-database.md)
 - [Section 28A: Inspection of complete rating information database](sections/0028a-inspection-of-complete-rating-information-database.md)
-- [Section 28B: Local authority must inform owners of right to withhold certain information from database](sections/0028b-local-authority-must-inform-owners-of-right-to-withhold-certain-inform.md)
-- [Section 28C: Owner entered on database may require local authority to withhold information from database](sections/0028c-owner-entered-on-database-may-require-local-authority-to-withhold-info.md)
-- [Section 28D: Transitional provision for local authority to establish database](sections/0028d-transitional-provision-for-local-authority-to-establish-database.md)
+- [Section 28B: Local authority must inform owners of rating units and ratepayers for separate rating areas of right to withhold certain information from database](sections/0028b-local-authority-must-inform-owners-of-rating-units-and-ratepayers-for.md)
+- [Section 28C: Owner of rating unit and ratepayer for separate rating area entered on database may require local authority to withhold information from database](sections/0028c-owner-of-rating-unit-and-ratepayer-for-separate-rating-area-entered-on.md)
+- [Section 28D: Transitional provision for local authority to establish database](sections/0028d-transitional-provision-for-local-authority-to-establish-database.md) *(repealed)*
 - [Section 29: Objections to rating information database](sections/0029-objections-to-rating-information-database.md)
 
 *Notification of change in circumstances*
@@ -218,6 +220,10 @@
 
 ### Part 4: Rating of Māori freehold land
 
+> Heading: replaced, on 1 July 2021, by section 44 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+> Heading: inserted, on 1 July 2021, by section 48 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
 - [Section 91: Liability of Māori freehold land for rates](sections/0091-liability-of-maori-freehold-land-for-rates.md)
 
 *District valuation rolls*
@@ -233,11 +239,20 @@
 - [Section 94: Appointment of person to receive notices](sections/0094-appointment-of-person-to-receive-notices.md)
 - [Section 95: Effect of appointment of owner or agent](sections/0095-effect-of-appointment-of-owner-or-agent.md)
 
-*Person actually using Māori freehold land in multiple ownership*
+*Person actually using Māori freehold land in multiple ownership or separate rating areas*
 
 - [Section 96: Person actually using land liable for rates](sections/0096-person-actually-using-land-liable-for-rates.md)
 - [Section 97: Rates assessment delivered to person actually using land](sections/0097-rates-assessment-delivered-to-person-actually-using-land.md)
-- [Section 98: Recovery of unpaid rates from person actually using land](sections/0098-recovery-of-unpaid-rates-from-person-actually-using-land.md)
+- [Section 98: Ratepayer of underlying rating unit not liable for rates on separate rating area](sections/0098-ratepayer-of-underlying-rating-unit-not-liable-for-rates-on-separate-r.md)
+
+*Separate rating areas on Māori freehold land*
+
+- [Section 98A: How rating unit on Māori freehold land divided into separate rating areas](sections/0098a-how-rating-unit-on-maori-freehold-land-divided-into-separate-rating-ar.md)
+- [Section 98B: Apportionment of rates for separate rating areas](sections/0098b-apportionment-of-rates-for-separate-rating-areas.md)
+- [Section 98C: Contents of rates assessment for separate rating area](sections/0098c-contents-of-rates-assessment-for-separate-rating-area.md)
+- [Section 98D: When separate rating area divided from rating area](sections/0098d-when-separate-rating-area-divided-from-rating-area.md)
+- [Section 98E: How separate rating area ceases to be a separate rating area](sections/0098e-how-separate-rating-area-ceases-to-be-a-separate-rating-area.md)
+- [Section 98F: Election to make lump sum contributions must be made on behalf of underlying rating unit](sections/0098f-election-to-make-lump-sum-contributions-must-be-made-on-behalf-of-unde.md)
 
 *Charging orders*
 

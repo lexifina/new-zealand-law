@@ -16,6 +16,12 @@ Land forming part of—
 
 - **(d)** a wildlife management reserve, wildlife refuge, or wildlife sanctuary under the Wildlife Act 1953.
 
+## *1A*
+
+Land that is subject to a Ngā Whenua Rāhui kawenata under section 77A of the Reserves Act 1977 or section 27A of the Conservation Act 1987.
+
+> Schedule 1 Part 1 clause 1A: inserted, on 1 July 2021, by section 52(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
 ## *2*
 
 Land vested in the Crown and forming part of—
@@ -114,11 +120,13 @@ Land used solely or principally—
 
 ## *10*
 
-Land that does not exceed 2 hectares and that is used as—
+Land that is used as—
 
 - **(a)** a cemetery, crematorium, or burial ground, within the meaning of section 2(1) of the Burial and Cremation Act 1964 (except a burial ground or crematorium that is owned and conducted for private pecuniary profit):
 
 - **(b)** a Māori burial ground.
+
+> Schedule 1 Part 1 clause 10: amended, on 1 July 2021, by section 52(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 ## *11*
 
@@ -126,19 +134,49 @@ Māori customary land.
 
 ## *12*
 
-Land that is set apart under section 338 of Te Ture Whenua Maori Act 1993 or any corresponding former provision of that Act and—
+Land that is used for the purposes of a marae, excluding any land used—
 
-- **(a)** that is used for the purposes of a marae or meeting place and that does not exceed 2 hectares; or
+- **(a)** primarily for commercial or agricultural activity; or
 
-- **(b)** that is a Māori reservation under section 340 of that Act.
+- **(b)** as residential accommodation.
+
+> Schedule 1 Part 1 clause 12: replaced, on 1 July 2021, by section 52(3) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 ## *13*
 
-Māori freehold land that does not exceed 2 hectares and on which a Māori meeting house is erected.
+Land that is set apart under section 338 of Te Ture Whenua Maori Act 1993 or any corresponding former provision of that Act and used for the purposes of a meeting place, excluding any land used—
+
+- **(a)** primarily for commercial or agricultural activity; or
+
+- **(b)** as residential accommodation.
+
+> Schedule 1 Part 1 clause 13: replaced, on 1 July 2021, by section 52(3) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+## *13A*
+
+Māori freehold land on which a meeting house is erected, excluding any land used—
+
+- **(a)** primarily for commercial or agricultural activity; or
+
+- **(b)** as residential accommodation.
+
+> Schedule 1 Part 1 clause 13A: inserted, on 1 July 2021, by section 52(3) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
+## *13B*
+
+Land that is a Māori reservation held for the common use and benefit of the people of New Zealand under section 340 of Te Ture Whenua Maori Act 1993.
+
+> Schedule 1 Part 1 clause 13B: inserted, on 1 July 2021, by section 52(3) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 ## *14*
 
 Māori freehold land that is, for the time being, non-rateable by virtue of an Order in Council made under section 116 of this Act, to the extent specified in the order.
+
+## *14A*
+
+An unused rating unit of Māori freehold land.
+
+> Schedule 1 Part 1 clause 14A: inserted, on 1 July 2021, by section 52(4) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 ## *15*
 
@@ -220,6 +258,8 @@ Structures that are—
 
   *airport authority* has the same meaning as in section 2 of the Airport Authorities Act 1966
 
+  **meeting place** means any church, meeting house, hall, dining hall, kitchen, or other building (other than a dwelling) used as a meeting place and includes any land attached or appurtenant to and commonly used in connection with any such building
+
   *persons in need* means persons in New Zealand who need care, support, or assistance because they are orphaned, aged, infirm, disabled, sick, or needy
 
   *railway line* has the same meaning as in section 4(1) of the Railways Act 2005
@@ -246,6 +286,22 @@ Structures that are—
 
   - **(b)** it is let at a discounted or subsidised rent.
 
+- **(4A)** For the purposes of clause 14A,—
+
+  - **(a)** a rating unit is **unused** if—
+
+    - **(i)** there is no person actually using any part of the rating unit; or
+
+    - **(ii)** the entire rating unit is used in a similar manner to a reserve or conservation area and no part of the rating unit is—
+
+      - **(A)** leased by any person; or
+
+      - **(B)** used as residential accommodation; or
+
+      - **(C)** used for any activity (whether commercial or agricultural) other than for personal visits to the land or personal collections of kai or cultural or medicinal material from the land; and
+
+  - **(b)** a rating unit must not be treated as being used solely because a person is a participant under the Climate Change Response Act 2002 in respect of an activity relating to the rating unit.
+
 - **(5)** For the purposes of clauses 18 to 20, *land* does not include land that is used—
 
   - **(a)** for administrative purposes; or
@@ -258,7 +314,11 @@ Structures that are—
 
   - **(b)** no charge is made to those persons or any other persons if payment of the charge would cause those persons to suffer hardship.
 
+> Schedule 1 Part 1 note 1 *meeting place*: inserted, on 1 July 2021, by section 52(5) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+
 > Schedule 1 Part 1 note 1 *railway line*: substituted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+
+> Schedule 1 Part 1 note 4A: inserted, on 1 July 2021, by section 52(6) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
 ### Part 2: Land 50% non-rateable
 

@@ -1,20 +1,12 @@
 # Section 96: Person actually using land liable for rates
 
-- **(1)** A person actually using Māori freehold land in multiple ownership that is not vested in a trustee is liable for the rates on that land.
+- **(1)** A person actually using land is liable for the rates on that land if the land is Māori freehold land—
 
-- **(2)** For the purposes of this Part, **person actually using land** means a person who, alone or with others,—
+  - **(a)** in a rating unit in multiple ownership that is not vested in a trustee; or
 
-  - **(a)** leases the land; or
+  - **(b)** in a separate rating area.
 
-  - **(b)** does 1 or more of the following things on the land for profit or other benefit:
-
-    - **(i)** resides on the land:
-
-    - **(ii)** depastures or maintains livestock on the land:
-
-    - **(iii)** stores anything on the land:
-
-    - **(iv)** uses the land in any other way.
+- **(2)**
 
 - **(3)** If there is a person actually using the land, subsection (1) applies whether or not—
 
@@ -23,3 +15,8 @@
   - **(b)** a person has also been appointed under section 94(2) to receive the rates assessment and the rates invoice for the land.
 
 - **(4)** This section overrides section 12.
+
+## History
+
+- Section 96(1): replaced, on 1 July 2021, by section 45(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 96(2): repealed, on 1 July 2021, by section 45(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).

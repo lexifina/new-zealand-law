@@ -34,13 +34,15 @@
 
   - **(b)** the application of Part 1 or Part 2 of Schedule 1 to one or more parts of the rating unit:
 
-  - **(c)** the application of a remission policy, a postponement policy, or a rates relief policy for Māori freehold land to 1 or more parts of the rating unit.
+  - **(c)** the application of a remission policy, a postponement policy, or a rates relief policy for Māori freehold land to 1 or more parts of the rating unit:
+
+  - **(d)** 1 or more separate rating areas being divided from a rating unit under section 98A.
 
 - **(6)** The rating information database must be maintained so that it may be searched according to—
 
-  - **(a)** the reference number of the unit; or
+  - **(a)** the reference number of the unit or a separate rating area; or
 
-  - **(b)** the address of the unit.
+  - **(b)** the address of the unit or a separate rating area.
 
   - **(c)**
 
@@ -55,4 +57,7 @@
 - Section 27(4)﻿(b)﻿(iii): amended, on 28 June 2006, by section 5 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 27(4)﻿(c): added, on 28 June 2006, by section 5 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 27(4)﻿(d): inserted, on 7 August 2020, by section 300 of the Urban Development Act 2020 (2020 No 42).
+- Section 27(5)﻿(d): inserted, on 1 July 2021, by section 12(1) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 27(6)﻿(a): amended, on 1 July 2021, by section 12(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 27(6)﻿(b): amended, on 1 July 2021, by section 12(2) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 27(6)﻿(c): repealed, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
