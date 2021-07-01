@@ -21,7 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021
 
-Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): sections 5, 6
+Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19):
+Part 1
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8):
 Part 2

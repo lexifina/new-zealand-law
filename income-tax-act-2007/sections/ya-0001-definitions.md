@@ -1645,6 +1645,8 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** does not include when their partner’s interests may be treated as disposed of by operation of law because another partner disposes of that partner’s interests, unless section HG 4 (Disposal upon final dissolution) applies
 
+- **(i)** in sections GC 20 and GC 21 (which relate to purchase price allocation) includes all events in paragraphs (a) to (h) of this definition and the grant, amendment, or transfer of a property right or interest
+
 **disposition of property** in the trust rules, and in the definition of **superannuation contribution**, but not for a unit trust,—
 
 - **(a)** means an assignment, conveyance, delivery, payment, settlement, transfer, or other alienation of property, whether at law or in equity; and
@@ -7104,7 +7106,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
   - **(ii)** livestock:
 
-- **(b)** in sections CG 6 (Receipts from insurance, indemnity, or compensation for trading stock), EB 24 (Apportionment on disposal of business assets that include trading stock), FB 13 (Trading stock), and GC 1 to GC 3 (which relate to the disposal of trading stock for inadequate consideration),—
+- **(b)** in sections CG 6 (Receipts from insurance, indemnity, or compensation for trading stock), EB 24 (Apportionment on disposal of business assets that include trading stock), FB 13 (Trading stock), GC 1 to GC 3 (which relate to the disposal of trading stock for inadequate consideration), and GC 20 and GC 21 (which relate to purchase price allocation),—
 
   - **(i)** includes anything produced or manufactured:
 
@@ -7737,6 +7739,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *dispose* paragraph (f)﻿(ib): inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(11) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *dispose* paragraph (g): amended, on 1 April 2008, by section 23(4) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *dispose* paragraph (h): added, on 1 April 2008, by section 23(4) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *dispose* paragraph (i): inserted, on 1 July 2021, by section 135(19) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *distant workplace*: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 144(9) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *distant workplace*: amended (with effect on 1 April 2015), on 30 March 2017, by section 288(21) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *distant workplace*: inserted (with effect on 4 September 2010), on 30 March 2017, by section 288(19) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -8770,7 +8773,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *trading stock* paragraph (a): amended (with effect on 1 April 2008), on 30 March 2017, by section 288(113) (and see section 288(123)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *trading stock* paragraph (ab): inserted (with effect on 1 April 2008), on 30 March 2017, by section 288(114) (and see section 288(123)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *trading stock* paragraph (ab): amended (with effect on 1 July 2009 and applying for income years beginning on or after 1 July 2009), on 30 March 2017, by section 288(115) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 *trading stock* paragraph (b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 *trading stock* paragraph (b): amended, on 1 July 2021, by section 135(42) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *trading stock* paragraph (b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(28)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *trading stock* paragraph (b)﻿(v): amended (with effect on 27 March 2021), on 30 March 2021, by section 135(44) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 *trading stock* paragraph (b)﻿(v): amended (with effect on 1 October 2015), on 16 November 2015, by section 19(14) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).

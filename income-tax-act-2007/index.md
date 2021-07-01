@@ -3434,6 +3434,8 @@
 
 > Heading: inserted, on 1 July 2018, by section 42(1) (and see section 42(2) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
+> Heading: inserted, on 1 July 2021, by section 83(1) (and see section 83(2) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
 
 *Disposals of trading stock or similar property*
 
@@ -3467,6 +3469,11 @@
 - [Section GC 17: Credit rating of borrower: insuring or lending person](sections/gc-0017-credit-rating-of-borrower-insuring-or-lending-person.md)
 - [Section GC 18: Loan features disregarded by rules for transfer pricing arrangements](sections/gc-0018-loan-features-disregarded-by-rules-for-transfer-pricing-arrangements.md)
 - [Section GC 19: Sections GC 15 to GC 18 and financial arrangements entered before application period](sections/gc-0019-sections-gc-15-to-gc-18-and-financial-arrangements-entered-before-appl.md)
+
+*Purchase price allocation*
+
+- [Section GC 20: Effect of purchase price allocation agreement](sections/gc-0020-effect-of-purchase-price-allocation-agreement.md)
+- [Section GC 21: Purchase price allocation required: no agreement](sections/gc-0021-purchase-price-allocation-required-no-agreement.md)
 
 #### Subpart GZ: Terminating provisions
 
