@@ -26,7 +26,7 @@
 - [Section 11: Freedom camping bylaws](sections/0011-freedom-camping-bylaws.md)
 - [Section 12: Bylaws must not absolutely prohibit freedom camping](sections/0012-bylaws-must-not-absolutely-prohibit-freedom-camping.md)
 - [Section 13: Review of bylaws](sections/0013-review-of-bylaws.md)
-- [Section 13A: Bylaw revocation postponed as result of outbreak of COVID-19](sections/0013a-bylaw-revocation-postponed-as-result-of-outbreak-of-covid-19.md)
+- [Section 13A: Bylaw revocation postponed as result of outbreak of COVID-19](sections/0013a-bylaw-revocation-postponed-as-result-of-outbreak-of-covid-19.md) *(repealed)*
 - [Section 14: Application of Local Government Act 2002 to bylaws](sections/0014-application-of-local-government-act-2002-to-bylaws.md)
 
 #### Subpart 2: Freedom camping on conservation land
