@@ -1,6 +1,6 @@
 # Section 37A: Regulator must publish list of sensitive adjoining land relating to collective group of Māori
 
-- **(1)** This section applies for the purposes of the standing consent in Part 4 of Schedule 1AA and of Schedule 1 (after Schedule 1 is amended by the Overseas Investment Amendment Act (No 3) 2020).
+- **(1)**
 
 - **(2)** The regulator must—
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 37A: inserted, on 16 June 2020, by section 25 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 37A(1): repealed, on 5 July 2021, by section 21 of the Overseas Investment Amendment Act 2021 (2021 No 17).

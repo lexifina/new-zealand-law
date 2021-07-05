@@ -4,7 +4,7 @@
 
 - **(2)** The **on-sale outcome** is that, within a specified period, the relevant overseas person disposes of all relevant interests in the residential land.
 
-- **(3)** The **non-occupation outcome** is that, for so long as the relevant overseas person has a relevant interest in the residential land, none of the following occupy the land:
+- **(3)** The **non-occupation outcome** is that, for so long as the relevant overseas person has a relevant interest in the residential land, none of the following occupy the land for residential purposes:
 
   - **(a)** the relevant overseas person (**A**):
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Schedule 2 clause 17(3): amended, on 5 July 2021, by section 34(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Schedule 2 clause 17(3)﻿(b): amended, on 16 June 2020, by section 55(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

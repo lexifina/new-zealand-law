@@ -14,10 +14,11 @@
 
   - **(c)** the level of monitoring required in relation to conditions of consent:
 
-  - **(d)** the criteria for including reserves, public parks, or other sensitive areas on the list kept by the regulator under section 37:
+  - **(d)**
 
   - **(e)** any general or specific matter relating to the regulator's functions, powers, or duties.
 
 ## History
 
 - Section 34(3)﻿(ba): replaced, on 16 June 2020, by section 23 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 34(3)﻿(d): repealed, on 5 July 2021, by section 20(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).

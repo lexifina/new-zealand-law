@@ -1,7 +1,7 @@
 # Clause 36: Other standing consents unaffected
 
-This Part does not affect standing consents granted under Schedule 4 and that schedule does not affect standing consents granted by this Part.
+*[repealed]*
 
 ## History
 
-- Schedule 1AA clause 36: inserted, on 16 June 2020, by section 54(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 1AA clause 36: repealed, on 5 July 2021, by section 31(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).

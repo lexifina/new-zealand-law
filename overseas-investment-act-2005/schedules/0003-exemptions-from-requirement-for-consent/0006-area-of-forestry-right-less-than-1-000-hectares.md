@@ -22,7 +22,7 @@
 
     - **(i)** that related forestry investors acquire (or are treated as acquiring) in the same calendar year as that in which the relevant forestry investment is given effect to; and
 
-    - **(ii)** that are for a term of 3 years or more (including rights of renewal, whether of the grantor or grantee).
+    - **(ii)** that are for a total term (as calculated in accordance with Schedule 1A) of 10 years or more.
 
 - **(5)** For the purposes of subclause (4)﻿(b)﻿(i),—
 
@@ -46,5 +46,6 @@
 
 ## History
 
+- Schedule 3 clause 6(4)﻿(b)﻿(ii): replaced, on 5 July 2021, by section 35(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Schedule 3 clause 6(5)﻿(b)﻿(i): amended, on 16 June 2020, by section 56(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Schedule 3 clause 6(5)﻿(b)﻿(ii): amended, on 16 June 2020, by section 56(4) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

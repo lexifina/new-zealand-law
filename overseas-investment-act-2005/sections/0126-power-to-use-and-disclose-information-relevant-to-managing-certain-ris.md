@@ -34,7 +34,11 @@
 
   - **(o)** any other agency set out in regulations.
 
-- **(3)** A receiving agency may use information that is disclosed in reliance on this section only for the purpose of managing national security and public order risks, and only in accordance with this section and the regulations (if any), despite anything to the contrary in the Privacy Act 1993.
+- **(3)** A receiving agency may use information that is disclosed in reliance on this section—
+
+  - **(a)** only for the purpose of, or in connection with, the management of national security and public order risks and, if the receiving agency is the New Zealand Security Intelligence Service or the Government Communications Security Bureau, for the performance of their functions; and
+
+  - **(b)** only in accordance with this section and the regulations (if any), despite anything to the contrary in any other enactment.
 
 - **(4)** Before disclosing information in reliance on this section, a disclosing agency must impose conditions that the disclosing agency considers are needed to ensure that subsection (3) is complied with, including conditions relating to—
 
@@ -58,6 +62,10 @@
 
 - **(8)** This section applies despite anything to the contrary in any contract, deed, or document.
 
+- **(9)** Subsection (1) does not limit a disclosing agency from using any other lawful means to disclose information (whether personal information or other information).
+
 ## History
 
 - Section 126: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 126(3): replaced, on 5 July 2021, by section 30(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 126(9): inserted, on 5 July 2021, by section 30(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).

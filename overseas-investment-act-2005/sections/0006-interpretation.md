@@ -52,6 +52,8 @@
 
   **direction order** means an order made under section 88
 
+  **director**, in the case of a limited partnership, includes any general partner
+
   **disposal order** means an order made under section 93
 
   **district valuation roll** means the roll that each territorial authority must prepare and maintain under section 7 of the Rating Valuations Act 1998 for its own district in accordance with rules made under that Act
@@ -72,7 +74,7 @@
 
   - **(a)** a hospital; or
 
-  - **(b)** any premises used, or intended to be used, in the course of business principally for providing temporary lodging to the public; or
+  - **(b)** any TLtP premises as defined in clause 5 of Schedule 3 (which relates to premises used, or intended to be used, in the course of business principally for providing temporary lodging to the public); or
 
   - **(c)** a camping ground; or
 
@@ -86,7 +88,7 @@
 
   **exemption certificate** means a certificate granted under clause 4 of Schedule 3 (dwellings in large apartment developments that are purchased off-the-plans)
 
-  **farm land** means land (other than residential (but not otherwise sensitive) land) used exclusively or principally for agricultural, horticultural, or pastoral purposes, or for the keeping of bees, poultry, or livestock
+  **farm land** means land (other than residential (but not otherwise sensitive) land) used exclusively or principally for agricultural, horticultural, or pastoral purposes, or for the keeping of bees, poultry, or livestock (which, to avoid doubt, do not include forestry activities within the meaning of section 16A(9))
 
   **fishing quota decision** means a decision under sections 56 to 58B of the Fisheries Act 1996 on whether or not to consent to an overseas investment in fishing quota
 
@@ -101,6 +103,10 @@
     - **(i)** relates to taking timber from a forest; and
 
     - **(ii)** to the extent (if any) that the *profit à prendre* relates to other things, would, were the *profit à prendre* to be treated as a separate *profit à prendre* in relation to those things, fall within paragraph (b) of the definition of regulated *profit à prendre* in this subsection
+
+  **fresh or seawater area** has the meaning set out in clause 2 of Schedule 5
+
+  **fresh or seawater interest** has the meaning set out in clause 2 of Schedule 5
 
   **give effect to a call-in transaction**—
 
@@ -122,7 +128,9 @@
 
   - **(c)** in relation to a unit trust, the manager and trustee:
 
-  - **(d)** in relation to a partnership, unincorporated joint venture, or other unincorporated body of persons, either—
+  - **(ca)** in relation to a limited partnership, the general partner or partners:
+
+  - **(d)** in relation to any other partnership, an unincorporated joint venture, or other unincorporated body of persons, either—
 
     - **(i)** the board of directors (or other persons or body exercising powers of management, however described) of the partnership, unincorporated joint venture, or other unincorporated body of persons; or
 
@@ -130,31 +138,7 @@
 
   **guidelines** means guidelines issued by the regulator under section 36
 
-  **historic heritage**—
-
-  - **(a)** means those natural and physical resources that contribute to an understanding and appreciation of New Zealand's history and cultures, deriving from any of the following qualities:
-
-    - **(i)** archaeological:
-
-    - **(ii)** architectural:
-
-    - **(iii)** cultural:
-
-    - **(iv)** historic:
-
-    - **(v)** scientific:
-
-    - **(vi)** technological; and
-
-  - **(b)** includes—
-
-    - **(i)** historic sites, structures, places, and areas; and
-
-    - **(ii)** archaeological sites; and
-
-    - **(iii)** sites of significance to Maori, including wahi tapu; and
-
-    - **(iv)** surroundings associated with the natural and physical resources
+  **historic heritage** has the meaning set out in section 2(1) of the Resource Management Act 1991
 
   **incidental residential use test** means the test set out in clause 14 of Schedule 2
 
@@ -179,6 +163,8 @@
   **investor test factors** means the factors set out in section 18A(4)
 
   **involved**, in relation to a contravention, an offence, or a failure to comply, has the meaning set out in subsection (7)
+
+  **kaitiakitanga** has the meaning set out in section 2(1) of the Resource Management Act 1991
 
   **lake** means a lake (as defined in section 2(1) of the Resource Management Act 1991) that has a bed that exceeds 8 hectares in area
 
@@ -228,7 +214,9 @@
 
   **natural and physical resources** has the meaning set out in section 2(1) of the Resource Management Act 1991
 
-  **New Zealand listed issuer** means a listed issuer that is incorporated in New Zealand
+  **natural environment** includes land, water, air, soil, all forms of plants and animals (whether native to New Zealand or introduced), and ecosystems and their constituent parts
+
+  **New Zealand listed issuer** means a listed issuer that is incorporated in New Zealand or, in the case of a managed investment scheme, established under New Zealand law
 
   **non-occupation outcome** has the meaning set out in clause 17 of Schedule 2
 
@@ -304,7 +292,17 @@
 
   - **(a)** a body corporate (**W**), if a relevant government investor or investors have, directly or indirectly, a more than 25% ownership or control interest in W; or
 
-  - **(b)** a partnership, an unincorporated joint venture, or any other unincorporated body of persons (**Z**) (other than a trust or unit trust or managed investment scheme) if—
+  - **(aa)** a limited partnership (**LP**), if—
+
+    - **(i)** a general partner of LP is a relevant government investor; or
+
+    - **(ii)** more than 25% of the persons having the right to control the composition of the governing body of LP are relevant government investors; or
+
+    - **(iii)** more than 25% of the partnership interests (as defined in the Limited Partnerships Act 2008) of the partners of LP are held by relevant government investors; or
+
+    - **(iv)** a relevant government investor or investors have the right to exercise or control the exercise of more than 25% of the voting power at a meeting of the partners of LP; or
+
+  - **(b)** any other partnership, an unincorporated joint venture, or any other unincorporated body of persons (**Z**) (other than a trust or unit trust or managed investment scheme) if—
 
     - **(i)** more than 25% of Z’s partners or members are relevant government investors; or
 
@@ -385,6 +383,8 @@
   **river** means a river (as defined in section 2(1) of the Resource Management Act 1991) that has a bed of an average width, for its length on or adjoining the relevant land, of 3 metres or more
 
   **section 12 interest** has the meaning set out in section 12
+
+  **securities of the same class** means securities that have attached to them identical rights, privileges, limitations, and conditions, and securities of a **different class** has a corresponding meaning
 
   **security**—
 
@@ -524,7 +524,9 @@
 
   - **(b)** the power to control the composition of more than 25% of the governing body of B; or
 
-  - **(c)** the right to exercise or control the exercise of more than 25% of the voting power at a meeting of B.
+  - **(c)** the right to exercise or control the exercise of more than 25% of the voting power at a meeting of B,—
+
+  and references to other ownership or control interests (for example, of 10% or more) have a corresponding meaning.
 
 - **(5)** In this Act, a body corporate (**B**) is a **more than 25% subsidiary** of another body corporate (**A**) if—
 
@@ -550,6 +552,24 @@
 
 - **(9)** In sections 13(1)﻿(c) and 82, references to an acquisition of property do not include the making of a loan or subscription for an interest or right that is solely an interest in or right to be paid money that is, or is to be, deposited with, lent to, or otherwise owing by, any person (provided that the loan, interest, or right is not convertible into a security within paragraphs (a) to (d) of the definition of security in section 6(1)).
 
+- **(10)** A person has **disproportionate access to or control of** a strategically important business (**A**) if the person has 1 or more of the following:
+
+  - **(a)** access to—
+
+    - **(i)** information that would not otherwise be available to the person, but that is information that is material to an assessment of the value of shares or other financial products issued by A or a related company; or
+
+    - **(ii)** sensitive information held by A or its subsidiaries:
+
+  - **(b)** membership or observer rights on the governing body of A:
+
+  - **(c)** any involvement, other than through the voting of securities, in the substantive decision-making of A regarding—
+
+    - **(i)** research, development, production, or maintenance of military or dual-use technology or sensitive information; or
+
+    - **(ii)** the use of, or access to, the assets of A; or
+
+    - **(iii)** the supply of goods or services to an intelligence or security agency.
+
 ## History
 
 - Section 6(1) *25% or more ownership or control interest*: repealed, on 16 June 2020, by section 6(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -561,18 +581,26 @@
 - Section 6(1) *conveyancing services*: inserted, on 22 October 2018, by section 8(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *critical direct supplier*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *direction order*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *director*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *disposal order*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *district valuation roll*: inserted, on 22 October 2018, by section 4 of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *emergency notification regime*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *estate or interest*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *excluded accommodation facility*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) *excluded accommodation facility* paragraph (b): replaced, on 5 July 2021, by section 4(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *exempted interest*: replaced, on 22 October 2018, by section 6(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *exemption certificate*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) *farm land*: amended, on 5 July 2021, by section 4(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *farm land*: amended, on 22 October 2018, by section 8(3) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *foreshore, seabed*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *foreshore or seabed*: repealed, on 16 June 2020, by section 6(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *forestry right*: inserted, on 22 October 2018, by section 6(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) *fresh or seawater area*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 6(1) *fresh or seawater interest*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *give effect to a call-in transaction*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *governing body* paragraph (ca): inserted, on 5 July 2021, by section 4(4) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 6(1) *governing body* paragraph (d): amended, on 5 July 2021, by section 4(5) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 6(1) *historic heritage*: replaced, on 5 July 2021, by section 4(6) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *incidental residential use test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *increased housing test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *intelligence or security agency*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -581,6 +609,7 @@
 - Section 6(1) *investor test factors*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *involved*: replaced, on 16 June 2020, by section 6(5) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *listed issuer*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *kaitiakitanga*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *long-term accommodation facility*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *long-term accommodation facility* paragraph (a)﻿(ii): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
 - Section 6(1) *managed investment scheme*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -589,7 +618,9 @@
 - Section 6(1) *military or dual-use technology*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *more than 25% ownership or control interest*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *more than 25% subsidiary*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *natural environment*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *New Zealand listed issuer*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *New Zealand listed issuer*: amended, on 5 July 2021, by section 4(7) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *non-NZ government investor*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *non-occupation outcome*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *non-residential use test*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
@@ -598,12 +629,15 @@
 - Section 6(1) *prohibition order*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *regulated *profit à prendre**: inserted, on 22 October 2018, by section 6(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *relevant government enterprise*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *relevant government enterprise* paragraph (aa): inserted, on 5 July 2021, by section 4(8) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 6(1) *relevant government enterprise* paragraph (b): amended, on 5 July 2021, by section 4(9) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *relevant government investor*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *relevant land*: amended, on 16 June 2020, by section 6(6) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *residential (but not otherwise sensitive) land*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *residential dwelling*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *residential land*: inserted, on 22 October 2018, by section 4 of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *risk management action*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) *securities of the same class*: inserted, on 5 July 2021, by section 4(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) *section 12 interest*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) *security arrangement*: inserted, on 22 October 2018, by section 8(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) *sensitive assets*: inserted, on 16 June 2020, by section 6(3) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -622,6 +656,7 @@
 - Section 6(4): amended, on 16 June 2020, by section 6(8) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(4)﻿(a): amended, on 16 June 2020, by section 6(9) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(4)﻿(b): amended, on 16 June 2020, by section 6(9) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(4)﻿(c): amended, on 5 July 2021, by section 4(10) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(4)﻿(c): amended, on 16 June 2020, by section 6(9) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(5): amended, on 16 June 2020, by section 6(10) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(5)﻿(b): amended, on 16 June 2020, by section 6(11) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -629,3 +664,4 @@
 - Section 6(7): inserted, on 22 October 2018, by section 8(7) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(8): inserted, on 22 October 2018, by section 8(7) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(9): inserted, on 16 June 2020, by section 6(12) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(10): inserted, on 5 July 2021, by section 4(11) of the Overseas Investment Amendment Act 2021 (2021 No 17).

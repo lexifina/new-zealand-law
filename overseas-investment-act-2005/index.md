@@ -63,6 +63,7 @@
 *Transactions of national interest*
 
 - [Section 20A: Transactions that are transactions of national interest](sections/0020a-transactions-that-are-transactions-of-national-interest.md)
+- [Section 20AA: Exemptions from definition](sections/0020aa-exemptions-from-definition.md)
 - [Section 20B: Other transactions may be transactions of national interest if notice given](sections/0020b-other-transactions-may-be-transactions-of-national-interest-if-notice.md)
 - [Section 20C: Consent may be declined if transaction contrary to national interest](sections/0020c-consent-may-be-declined-if-transaction-contrary-to-national-interest.md)
 - [Section 20D: Who are critical direct suppliers](sections/0020d-who-are-critical-direct-suppliers.md)
@@ -86,6 +87,7 @@
 - [Section 27A: Consent holder may apply for new consent](sections/0027a-consent-holder-may-apply-for-new-consent.md)
 - [Section 28: Conditions of consent](sections/0028-conditions-of-consent.md) *(repealed)*
 - [Section 29: Transaction may be cancelled](sections/0029-transaction-may-be-cancelled.md)
+- [Section 29A: Investor test applications where no change since investor test last met](sections/0029a-investor-test-applications-where-no-change-since-investor-test-last-me.md)
 
 #### Subpart 3: Administration
 
@@ -96,7 +98,7 @@
 - [Section 34: Ministerial directive letter](sections/0034-ministerial-directive-letter.md)
 - [Section 35: Ministerial directive letter must be published, etc](sections/0035-ministerial-directive-letter-must-be-published-etc.md)
 - [Section 36: Regulator may issue guidelines](sections/0036-regulator-may-issue-guidelines.md)
-- [Section 37: Regulator must keep list of reserves, parks, and other sensitive areas](sections/0037-regulator-must-keep-list-of-reserves-parks-and-other-sensitive-areas.md)
+- [Section 37: Regulator must keep list of reserves, parks, and other sensitive areas](sections/0037-regulator-must-keep-list-of-reserves-parks-and-other-sensitive-areas.md) *(repealed)*
 - [Section 37A: Regulator must publish list of sensitive adjoining land relating to collective group of Māori](sections/0037a-regulator-must-publish-list-of-sensitive-adjoining-land-relating-to-co.md)
 - [Section 37B: Time frames](sections/0037b-time-frames.md)
 
@@ -105,6 +107,7 @@
 > Heading: replaced, on 22 October 2018, by section 30 of the Overseas Investment Amendment Act 2018 (2018 No 25).
 
 - [Section 38: Regulator may require person to provide information for monitoring purposes](sections/0038-regulator-may-require-person-to-provide-information-for-monitoring-pur.md)
+- [Section 38A: Information for tax purposes](sections/0038a-information-for-tax-purposes.md)
 - [Section 39: Regulator may require any person to provide information for statistical or monitoring purposes](sections/0039-regulator-may-require-any-person-to-provide-information-for-statistica.md)
 - [Section 40: Regulator may require person to provide statutory declaration as to compliance](sections/0040-regulator-may-require-person-to-provide-statutory-declaration-as-to-co.md)
 - [Section 41: Regulator may require information and documents to be provided](sections/0041-regulator-may-require-information-and-documents-to-be-provided.md)
@@ -190,6 +193,7 @@
 
 #### Subpart 6: Miscellaneous provisions
 
+- [Section 60A: Reinstatement of emergency notification regime](sections/0060a-reinstatement-of-emergency-notification-regime.md)
 - [Section 61: Regulations](sections/0061-regulations.md)
 - [Section 61A: Regulations regarding alternative monetary thresholds for overseas investments in significant business assets](sections/0061a-regulations-regarding-alternative-monetary-thresholds-for-overseas-inv.md)
 - [Section 61B: Purpose of exemptions](sections/0061b-purpose-of-exemptions.md)
@@ -362,6 +366,7 @@
 
 - [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Sensitive land](schedules/0001-sensitive-land.md)
+- [Schedule 1A: Total term of interest in land](schedules/0001a-total-term-of-interest-in-land/index.md)
 - [Schedule 2: Sensitive land that is residential land](schedules/0002-sensitive-land-that-is-residential-land/index.md)
 - [Schedule 3: Exemptions from requirement for consent](schedules/0003-exemptions-from-requirement-for-consent/index.md)
 - [Schedule 4: Standing consents](schedules/0004-standing-consents/index.md)

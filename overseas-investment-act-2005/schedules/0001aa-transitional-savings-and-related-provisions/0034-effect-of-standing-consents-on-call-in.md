@@ -1,7 +1,7 @@
 # Clause 34: Effect of standing consents on call-in
 
-*See* clause 24, which provides, in effect, that a standing consent also exempts the transaction from subpart 1 of Part 3 (which relates to call-in transactions).
+*[repealed]*
 
 ## History
 
-- Schedule 1AA clause 34: inserted, on 16 June 2020, by section 54(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 1AA clause 34: repealed, on 5 July 2021, by section 31(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).

@@ -47,17 +47,42 @@
 
 ### Part 4: Provisions relating to period between Overseas Investment (Urgent Measures) Amendment Act 2020 and Overseas Investment Amendment Act (No 3) 2020
 
-> Schedule 1AA Part 4: inserted, on 16 June 2020, by section 54(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+> Schedule 1AA Part 4: repealed, on 5 July 2021, by section 31(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
-- [Clause 28: Purpose and overview of this Part](0028-purpose-and-overview-of-this-part.md)
-- [Clause 29: Interpretation in this Part](0029-interpretation-in-this-part.md)
-- [Clause 30: Application](0030-application.md)
-- [Clause 31: Standing consent relating to New Zealand listed issuers and managed investment schemes](0031-standing-consent-relating-to-new-zealand-listed-issuers-and-managed-in.md)
-- [Clause 32: Standing consent relating to sensitive adjoining land](0032-standing-consent-relating-to-sensitive-adjoining-land.md)
-- [Clause 33: Standing consent relating to transfer of certain debt securities](0033-standing-consent-relating-to-transfer-of-certain-debt-securities.md)
-- [Clause 34: Effect of standing consents on call-in](0034-effect-of-standing-consents-on-call-in.md)
-- [Clause 35: Provisions do not apply to standing consents in this Part](0035-provisions-do-not-apply-to-standing-consents-in-this-part.md)
-- [Clause 36: Other standing consents unaffected](0036-other-standing-consents-unaffected.md)
+- [Clause 28: Purpose and overview of this Part](0028-purpose-and-overview-of-this-part.md) *(repealed)*
+- [Clause 29: Interpretation in this Part](0029-interpretation-in-this-part.md) *(repealed)*
+- [Clause 30: Application](0030-application.md) *(repealed)*
+- [Clause 31: Standing consent relating to New Zealand listed issuers and managed investment schemes](0031-standing-consent-relating-to-new-zealand-listed-issuers-and-managed-in.md) *(repealed)*
+- [Clause 32: Standing consent relating to sensitive adjoining land](0032-standing-consent-relating-to-sensitive-adjoining-land.md) *(repealed)*
+- [Clause 33: Standing consent relating to transfer of certain debt securities](0033-standing-consent-relating-to-transfer-of-certain-debt-securities.md) *(repealed)*
+- [Clause 34: Effect of standing consents on call-in](0034-effect-of-standing-consents-on-call-in.md) *(repealed)*
+- [Clause 35: Provisions do not apply to standing consents in this Part](0035-provisions-do-not-apply-to-standing-consents-in-this-part.md) *(repealed)*
+- [Clause 36: Other standing consents unaffected](0036-other-standing-consents-unaffected.md) *(repealed)*
+
+### Part 5: Provisions relating to Overseas Investment Amendment Act 2021
+
+> Schedule 1AA Part 5: inserted, on 5 July 2021, by section 31(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+- [Clause 37: Interpretation in this Part](0037-interpretation-in-this-part.md)
+- [Clause 38: Existing transactions and applications, etc](0038-existing-transactions-and-applications-etc.md)
+- [Clause 39: Persons who are no longer overseas persons](0039-persons-who-are-no-longer-overseas-persons.md)
+- [Clause 40: Calculating total term of interest in land under Schedule 1A](0040-calculating-total-term-of-interest-in-land-under-schedule-1a.md)
+- [Clause 41: Benefit test](0041-benefit-test.md)
+- [Clause 42: Investor test](0042-investor-test.md)
+- [Clause 43: Existing regulations saved](0043-existing-regulations-saved.md)
+- [Clause 44: Fees and charges](0044-fees-and-charges.md)
+- [Clause 45: Existing exemptions saved](0045-existing-exemptions-saved.md)
+- [Clause 46: Exactly 25% ownership or control interests and consents](0046-exactly-25-ownership-or-control-interests-and-consents.md)
+- [Clause 47: Overseas investment fishing provisions](0047-overseas-investment-fishing-provisions.md)
+
+### Part 6: Provisions relating to Legislation Act 2019
+
+> Schedule 1AA Part 6: inserted, on 5 July 2021, by section 31(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+- [Clause 48: Application of this Part](0048-application-of-this-part.md)
+- [Clause 49: Exemption under section 20](0049-exemption-under-section-20.md)
+- [Clause 50: Orders in Council relating to statutory management](0050-orders-in-council-relating-to-statutory-management.md)
+- [Clause 51: Amendment of sections 95, 101, and 106](0051-amendment-of-sections-95-101-and-106.md)
 
 ## History
 

@@ -10,35 +10,19 @@
 
   - **(a)** determining how to measure value or apply the value thresholds under section 13:
 
-  - **(b)** prescribing, for the purposes of the criteria in section 16(1)﻿(f), procedures for offering the farm land or the securities to which the overseas investment relates for acquisition on the open market to persons who are not overseas persons:
+  - **(b)** prescribing, for the purposes of the criteria in section 16(1)﻿(f), when and how farm land or section 12 interests must be advertised for acquisition to persons who are not overseas persons (including what is required for open market advertising):
 
-  - **(ba)** making provision referred to in section 16A(4) (*see* also paragraphs (c) and (ca) of this subsection):
+  - **(ba)** making provision referred to in section 16A(4):
 
-  - **(c)** setting out what must be done to make an offer to the Crown count for the purposes of section 16A(4)﻿(f) or 17(2)﻿(f), including prescribing—
+  - **(c)**
 
-    - **(i)** a maximum or minimum period for which an offer must be open:
+  - **(ca)**
 
-    - **(ii)** the maximum price at which the land may be offered, and a valuation procedure for fixing that maximum price:
+  - **(d)**
 
-    - **(iii)** requirements about the non-price terms and conditions on which the land must be offered, with the purpose of ensuring that it is offered to the Crown on terms and conditions that are equivalent to those offered to the overseas person—
+  - **(e)** prescribing fees and charges to be paid, or the amounts to be charged, a means by which they may be calculated and ascertained, or a rate at which they may be calculated or ascertained, for the purpose of meeting or assisting in meeting costs of Ministers and the regulator in exercising functions and powers, and performing duties, and providing services, under this Act (and those fees and charges may be set so as to meet any shortfall in cost recovery for any of the preceding 4 financial years, and allowance may be made for any over-recovery of costs in those years, including any estimated shortfall or over-recovery for the immediately preceding financial year):
 
-      - **(A)** to the extent that the offer to the Crown is equivalent to the offer made to the overseas person; and
-
-      - **(B)** subject to the person making the offer choosing to make the terms and conditions more favourable to the Crown:
-
-    - **(iv)** power for the relevant Ministers—
-
-      - **(A)** to determine that an offer does not count for the purposes of section 16A(4)﻿(f) or 17(2)﻿(f) on the basis that any requirements set out in regulations under this paragraph have not been met in relation to the offer:
-
-      - **(B)** to waive the requirement that an offer be made for the purposes of section 16A(4)﻿(f) or 17(2)﻿(f):
-
-    - **(v)** other processes that the person making an offer must follow, or other requirements that that person must meet, in relation to the preparation, making, assessment, acceptance, or implementation of the offer, including requirements to meet costs that are, or that would otherwise be, incurred by the Crown:
-
-  - **(ca)** setting out processes that the Crown must follow, or other requirements that the Crown must meet, in relation to the preparation, making, assessment, acceptance, or implementation of an offer made, or to be made, for the purposes of section 16A(4)﻿(f) or 17(2)﻿(f):
-
-  - **(d)** prescribing other factors that the relevant Ministers may apply under section 17(2)﻿(g) of this Act or under section 57H of the Fisheries Act 1996:
-
-  - **(e)** prescribing fees and charges to be paid, or the amounts to be charged, a means by which they may be calculated and ascertained, or a rate at which they may be calculated or ascertained, for the purpose of meeting or assisting in meeting costs of Ministers and the regulator in exercising functions and powers, and performing duties, and providing services, under this Act (but also the previous costs of Ministers and the Commission in relation to those matters under the Overseas Investment Act 1973):
+  - **(ea)** prescribing the criteria relating to control and influence by government that relevant government enterprises must meet for the purpose of an exemption under section 20AA:
 
   - **(f)** prescribing maximum bonds to be charged under section 25, a means by which bonds may be calculated or ascertained, or a rate at which bonds may be calculated or ascertained, for the purpose of meeting estimated reasonable costs of Ministers and the regulator in monitoring compliance with a condition or conditions of consent or exemption, and providing for the payment, and repayment if conditions are met, of those bonds:
 
@@ -64,11 +48,11 @@
 
   - **(l)** providing for and regulating the giving or service of notices for the purposes of this Act, and the effect of those notices:
 
-  - **(la)** providing for definitions for the purposes of section 82(2):
+  - **(la)**
 
-  - **(lb)** prescribing enactments for the purposes of the standing consent in Part 4 of Schedule 1AA and of rows 10 and 11 of table 2 in Part 1 of Schedule 1 (after Schedule 1 is amended by the Overseas Investment Amendment Act (No 3) 2020):
+  - **(lb)** prescribing enactments for the purposes of rows 10 and 11 of table 2 in Part 1 of Schedule 1:
 
-  - **(lc)** exempting, if necessary or desirable to respond to an epidemic in New Zealand, any transaction, person, interest, right, or assets, or any class of transactions, persons, interests, rights, or assets, from the requirement for consent or from the definition of overseas person or associate or associated land:
+  - **(lc)**
 
   - **(m)** providing for transitional provisions:
 
@@ -78,22 +62,30 @@
 
 - **(3)** Any exemptions made in respect of the matters in subsection (1)﻿(lc) are revoked on the 42nd day after the date on which the Overseas Investment Amendment Act (No 3) 2020 receives the Royal assent.
 
+- **(4)** The Minister must, at least once in every period of 4 financial years, commence a review of fees and charges set under subsection (1)﻿(e).
+
 ## History
 
 - Section 61(1)﻿(aaa): inserted, on 22 October 2018, by section 46(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(aab): inserted, on 22 October 2018, by section 46(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(aac): inserted, on 22 October 2018, by section 46(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 61(1)﻿(b): replaced, on 5 July 2021, by section 25(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(1)﻿(ba): inserted, on 22 October 2018, by section 46(2) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 61(1)﻿(c): replaced, on 22 October 2018, by section 46(3) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 61(1)﻿(ca): inserted, on 22 October 2018, by section 46(3) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 61(1)﻿(ba): amended, on 5 July 2021, by section 25(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(1)﻿(c): repealed, on 5 July 2021, by section 25(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(1)﻿(ca): repealed, on 5 July 2021, by section 25(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(1)﻿(d): repealed, on 5 July 2021, by section 25(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(1)﻿(e): amended, on 5 July 2021, by section 25(4) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(1)﻿(ea): inserted, on 5 July 2021, by section 25(5) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(1)﻿(i): replaced, on 22 October 2018, by section 46(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(i): amended, on 30 December 2018, by section 68A of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 61(1)﻿(j): replaced, on 22 October 2018, by section 46(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(ja): inserted, on 22 October 2018, by section 46(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(jb): inserted, on 22 October 2018, by section 46(4) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)﻿(ka): inserted, on 22 October 2018, by section 46(5) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 61(1)﻿(la): inserted, on 16 June 2020, by section 48(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 61(1)﻿(lb): inserted, on 16 June 2020, by section 48(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 61(1)﻿(lc): inserted, on 16 June 2020, by section 48(1) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 61(1)﻿(la): repealed, on 5 July 2021, by section 25(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(1)﻿(lb): replaced, on 5 July 2021, by section 25(6) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(1)﻿(lc): repealed, on 5 July 2021, by section 25(3) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 61(2): replaced, on 22 October 2018, by section 46(6) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(3): inserted, on 16 June 2020, by section 48(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 61(4): inserted, on 5 July 2021, by section 25(7) of the Overseas Investment Amendment Act 2021 (2021 No 17).

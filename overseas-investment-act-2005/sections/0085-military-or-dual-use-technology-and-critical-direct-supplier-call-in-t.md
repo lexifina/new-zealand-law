@@ -12,7 +12,7 @@
 
 - **(4)** However, in the case of an overseas person or associate investing in an unpublished CDS,—
 
-  - **(a)** a notice under subsection (2) must be given before the date of giving effect to the call-in transaction or on a later date that may be set out in regulations; and
+  - **(a)** a notice under subsection (2) must be given before the date of giving effect to the call-in transaction or as soon as is reasonably practicable after the overseas person or associate receives a notice under section 20E; and
 
   - **(b)** that person does not breach subsection (2) if the reason the person fails to give the notice is that the person had not received a notice under section 20E.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 85: replaced, on 7 June 2021, by section 53(7) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 85(4)﻿(a): amended, on 5 July 2021, by section 29(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).

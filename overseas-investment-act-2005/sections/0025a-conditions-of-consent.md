@@ -1,6 +1,6 @@
 # Section 25A: Conditions of consent
 
-- **(1)** A consent granted under this Act may, in addition to the automatic conditions in sections 25B and 25C and any conditions that this Act requires be imposed on the consent, be made subject to such other conditions (if any) that the relevant Minister or Ministers think appropriate.
+- **(1)** A consent granted under this Act may, in addition to the automatic conditions in sections 25B, 25C, and 25D and any conditions that this Act requires be imposed on the consent, be made subject to such other conditions (if any) that the relevant Minister or Ministers think appropriate.
 
 - **(2)** Nothing in this Act limits the discretion of the relevant Minister or Ministers under subsection (1).
   For example, conditions of a consent may—
@@ -16,4 +16,4 @@
 ## History
 
 - Section 25A: inserted, on 22 October 2018, by section 18 of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 25A(1): amended, on 16 June 2020, by section 19 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 25A(1): amended, on 5 July 2021, by section 16 of the Overseas Investment Amendment Act 2021 (2021 No 17).

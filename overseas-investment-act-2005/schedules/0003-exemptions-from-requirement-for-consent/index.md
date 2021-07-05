@@ -17,7 +17,7 @@
 
 - [Clause 3: Residential tenancy for less than 5 years](0003-residential-tenancy-for-less-than-5-years.md)
 - [Clause 4: Dwellings in large apartment developments that are purchased off plans](0004-dwellings-in-large-apartment-developments-that-are-purchased-off-plans.md)
-- [Clause 5: Hotel units acquired and leased back for hotel use](0005-hotel-units-acquired-and-leased-back-for-hotel-use.md)
+- [Clause 5: Certain units acquired and leased back](0005-certain-units-acquired-and-leased-back.md)
 
 *Exemptions in respect of overseas investments in sensitive land involving forestry rights*
 

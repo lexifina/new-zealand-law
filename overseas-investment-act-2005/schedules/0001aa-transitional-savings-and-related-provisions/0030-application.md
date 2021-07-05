@@ -1,7 +1,7 @@
 # Clause 30: Application
 
-Part 1 of this schedule applies when determining whether a transaction is entered into during the epidemic period (*see* clause 1(4) and (5)).
+*[repealed]*
 
 ## History
 
-- Schedule 1AA clause 30: inserted, on 16 June 2020, by section 54(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Schedule 1AA clause 30: repealed, on 5 July 2021, by section 31(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
