@@ -608,7 +608,7 @@
 
     - **(iii)** a person who is not a New Zealand citizen and who does not hold a residence class visa granted under the Immigration Act 2009:
 
-  - **(b)** for a body corporate or an unincorporated body of persons, including a trust or a unit trust, a person who would be an overseas person under section 7(2)﻿(b) to (f) of the Overseas Investment Act 2005, treating references to an overseas person or persons in that section as including a person or persons described in paragraph (a) of this definition
+  - **(b)** for a body corporate or an unincorporated body of persons, including a trust or a unit trust, a person who would be an overseas person under section 7(2)﻿(b) to (k) of the Overseas Investment Act 2005, treating references to an overseas person or persons in that section as including a person or persons described in paragraph (a) of this definition
 
   **on time**, for the purposes of performing a tax obligation, means—
 
@@ -1439,6 +1439,7 @@
 - Section 3(1) *officer*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(37) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *offshore payment*: amended, on 18 March 2019, by section 5(37) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *offshore person*: inserted, on 1 October 2015, by section 4(3) of the Tax Administration Amendment Act 2015 (2015 No 83).
+- Section 3(1) *offshore person*: amended, on 5 July 2021, by section 40 of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 3(1) *on time*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(38) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *original return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *other income*: inserted, on 1 April 2019, by section 5(38) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).

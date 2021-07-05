@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Overseas Investment Amendment Act 2021 (2021 No 17): section 40
+
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 142, 144–180
 
 Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1):
