@@ -11,6 +11,7 @@
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Application](sections/0003-application.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Act to bind the Crown](sections/0004-act-to-bind-the-crown.md)
 
 ### Part 2: General
@@ -116,7 +117,7 @@
 
 *Gas industry regulation-making powers*
 
-- [Section 43F: Gas governance regulations for wholesale market, processing facilities, transmission, and distribution of gas](sections/0043f-gas-governance-regulations-for-wholesale-market-processing-facilities.md)
+- [Section 43F: Gas governance regulations for wholesale market, processing facilities, transmission, distribution of gas, security of supply, and disclosure](sections/0043f-gas-governance-regulations-for-wholesale-market-processing-facilities.md)
 - [Section 43G: Other gas governance regulations](sections/0043g-other-gas-governance-regulations.md)
 - [Section 43H: Low fixed charge tariff option for domestic consumers](sections/0043h-low-fixed-charge-tariff-option-for-domestic-consumers.md)
 
@@ -138,7 +139,8 @@
 
 *Supplementary provisions*
 
-- [Section 43S: Supplementary empowering provision for regulations and rules](sections/0043s-supplementary-empowering-provision-for-regulations-and-rules.md)
+- [Section 43S: Supplementary provision relating to regulations and rules](sections/0043s-supplementary-provision-relating-to-regulations-and-rules.md)
+- [Section 43TA: Regulations may provide for pecuniary penalties for consumers (other than domestic consumers)](sections/0043ta-regulations-may-provide-for-pecuniary-penalties-for-consumers-other-th.md)
 - [Section 43T: Supplementary empowering provision for regulations](sections/0043t-supplementary-empowering-provision-for-regulations.md)
 
 *Provisions that apply if gas governance regulations or rules are in force*
@@ -197,7 +199,7 @@
 *GPS objectives and outcomes*
 
 - [Section 43ZO: Setting of GPS objectives and outcomes](sections/0043zo-setting-of-gps-objectives-and-outcomes.md)
-- [Section 43ZP: What Minister can do with industry body recommendations about wholesale market, processing facilities, transmission, and distribution of gas](sections/0043zp-what-minister-can-do-with-industry-body-recommendations-about-wholesal.md)
+- [Section 43ZP: What Minister can do with industry body recommendations about wholesale market, processing facilities, transmission, distribution of gas, security of supply, and disclosure](sections/0043zp-what-minister-can-do-with-industry-body-recommendations-about-wholesal.md)
 
 *Industry body statement of intent*
 
@@ -288,6 +290,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Regulations revoked](schedules/0003-regulations-revoked.md)

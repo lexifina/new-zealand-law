@@ -10,7 +10,7 @@ In this Part, unless the context otherwise requires,—
 
 **domestic consumer** means any person who purchases gas in respect of any dwellinghouse
 
-**gas governance regulations** means regulations made under sections 43F to 43T
+**gas governance regulations** means regulations made under sections 43F to 43TA
 
 **GPS objectives and outcomes** means objectives and outcomes set under section 43ZO
 
@@ -61,4 +61,5 @@ but does not include the industry body or the Commission (even to the extent tha
 ## History
 
 - Section 43D: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43D *gas governance regulations*: amended, on 13 July 2021, by section 8 of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 - Section 43D *gas producer*: repealed, on 12 December 2012, by section 5 of the Gas Amendment Act 2012 (2012 No 103).

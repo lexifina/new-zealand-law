@@ -1,4 +1,4 @@
-# Section 43F: Gas governance regulations for wholesale market, processing facilities, transmission, and distribution of gas
+# Section 43F: Gas governance regulations for wholesale market, processing facilities, transmission, distribution of gas, security of supply, and disclosure
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with sections 43I to 43P, make regulations for all or any of the purposes in subsection (2).
 
@@ -18,7 +18,7 @@
 
     - **(v)** minimum standards of market conduct:
 
-    - **(vi)** arrangements relating to outages and other security of supply contingencies:
+    - **(vi)**
 
 ### Processing facilities
 
@@ -32,9 +32,41 @@
 
   - **(c)** prescribing reasonable terms and conditions for access to and use of transmission or distribution pipelines:
 
-  - **(d)** requiring expansions, upgrades, or service quality improvements to gas transmission pipelines including specifying how these will be paid for.
+  - **(d)** requiring expansions, upgrades, or service quality improvements to gas transmission pipelines including specifying how these will be paid for:
+
+### Arrangements relating to outages and other security of supply risks
+
+  - **(e)** providing, in relation to wholesale or any other markets for gas, for arrangements relating to outages and other security of supply risks, including imposing requirements in connection with those matters on any industry participant or consumer (other than a domestic consumer):
+
+### Information disclosure for whole gas industry
+
+  - **(f)** providing for the provision and disclosure of data and information by any industry participant or consumer (other than a domestic consumer).
+
+- **(3)** The data and information referred to in subsection (2)﻿(f) may include, for example, any of the following to the extent that it relates to the gas industry:
+
+  - **(a)** volume, price, or other market information:
+
+  - **(b)** forecasts of supply or demand:
+
+  - **(c)** information about actual or potential outages:
+
+  - **(d)** information about risks to security of supply:
+
+  - **(e)** information about an industry participant or a consumer (other than a domestic consumer) that has, or may have, a significant impact on other industry participants or consumers:
+
+  - **(f)** information to help other industry participants or consumers (other than domestic consumers) to make informed decisions in connection with the gas industry.
+
+- **(4)** Nothing in subsection (2)﻿(a) to (e) or section 43G limits subsection (2)﻿(f).
 
 ## History
 
 - Section 43F: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43F heading: amended, on 13 July 2021, by section 9(1) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
+- Section 43F(2)﻿(a)﻿(vi): repealed, on 13 July 2021, by section 9(2) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 - Section 43F(2)﻿(c): amended, on 12 December 2012, by section 8 of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43F(2)﻿(e) heading: inserted, on 13 July 2021, by section 9(3) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
+- Section 43F(2)﻿(e): inserted, on 13 July 2021, by section 9(3) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
+- Section 43F(2)﻿(f) heading: inserted, on 13 July 2021, by section 9(3) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
+- Section 43F(2)﻿(f): inserted, on 13 July 2021, by section 9(3) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
+- Section 43F(3): inserted, on 13 July 2021, by section 9(4) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
+- Section 43F(4): inserted, on 13 July 2021, by section 9(4) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).

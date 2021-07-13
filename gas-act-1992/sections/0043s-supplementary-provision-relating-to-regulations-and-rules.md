@@ -1,4 +1,4 @@
-# Section 43S: Supplementary empowering provision for regulations and rules
+# Section 43S: Supplementary provision relating to regulations and rules
 
 - **(1)** Any regulations or rules made under this subpart may—
 
@@ -29,4 +29,5 @@
 ## History
 
 - Section 43S: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43S heading: amended, on 13 July 2021, by section 12 of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 - Section 43S(1)﻿(fa): repealed, on 30 May 2017, by section 144 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

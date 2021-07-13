@@ -16,8 +16,6 @@
 
   **container** does not include a pipe
 
-  **Corporation** means the Natural Gas Corporation of New Zealand Limited
-
   **distribution system**—
 
   - **(a)** means all fittings, whether above or below ground, used to distribute gas from—
@@ -76,11 +74,7 @@
 
   **gas wholesaler**—
 
-  - **(a)** means—
-
-    - **(i)** the Corporation; and
-
-    - **(ii)** any person who supplies gas to any other person or persons for the purpose of resupply by the other person or persons (whether or not the person who so supplies the gas is also a gas retailer); and
+  - **(a)** means any person who supplies gas to any other person or persons for the purpose of resupply by the other person or persons (whether or not the person who so supplies the gas is also a gas retailer); and
 
   - **(b)** includes any person any subsidiary of which is a gas wholesaler
 
@@ -205,6 +199,7 @@
 - Section 2(1) *Board*: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)﻿(a) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)﻿(b) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 2(1) *Corporation*: repealed, on 13 July 2021, by section 4(1) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 - Section 2(1) *distribution system*: substituted, on 4 May 2010, by section 6(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *distribution system* paragraph (a): amended, on 12 December 2012, by section 4(1) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 2(1) *fire brigade*: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -212,6 +207,7 @@
 - Section 2(1) *gas inspector*: repealed, on 4 May 2010, by section 6(3) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *gas operator* paragraph (b): amended, on 22 October 2003, by section 3 of the Gas Amendment Act 2003 (2003 No 74).
 - Section 2(1) *gas producer*: inserted, on 12 December 2012, by section 4(3) of the Gas Amendment Act 2012 (2012 No 103).
+- Section 2(1) *gas wholesaler* paragraph (a): replaced, on 13 July 2021, by section 4(2) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 - Section 2(1) *gasfitting*: substituted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *infringement fee*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *infringement notice*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).

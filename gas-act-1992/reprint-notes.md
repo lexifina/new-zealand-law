@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30): sections 4, 5, 7–12, 14, 18, 20
+
 Urban Development Act 2020 (2020 No 42): section 300
 
 Public Service Act 2020 (2020 No 40): section 135
