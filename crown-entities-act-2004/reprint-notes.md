@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29):
+Part 1
+
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): clause 4(2)
 
 Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52): section 21
