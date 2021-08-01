@@ -50,12 +50,12 @@
 
 *Penalties payable for contravening betting information use agreement*
 
-- [Clause 23: Calculation of penalty payable for contravening betting information use agreement during first 12 months](0023-calculation-of-penalty-payable-for-contravening-betting-information-us.md)
+- [Clause 23: Calculation of penalty payable for contravening betting information use agreement during first 12 months](0023-calculation-of-penalty-payable-for-contravening-betting-information-us.md) *(repealed)*
 
 *Temporary provisions relating to TAB NZ*
 
 - [Clause 24: Agency members deemed to be interim members of governing body of TAB NZ](0024-agency-members-deemed-to-be-interim-members-of-governing-body-of-tab-n.md)
-- [Clause 25: Minister may exercise temporary powers in relation to TAB NZ](0025-minister-may-exercise-temporary-powers-in-relation-to-tab-nz.md)
+- [Clause 25: Minister may exercise temporary powers in relation to TAB NZ](0025-minister-may-exercise-temporary-powers-in-relation-to-tab-nz.md) *(repealed)*
 
 *Distribution to racing codes*
 

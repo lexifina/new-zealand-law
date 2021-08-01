@@ -20,3 +20,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 ### 4: Amendments incorporated in this reprint
 
 Racing Industry Act Commencement Order 2021
+
+Racing Industry Act 2020 (2020 No 28):
+Schedule 1 clauses 23(3), 25(3)
