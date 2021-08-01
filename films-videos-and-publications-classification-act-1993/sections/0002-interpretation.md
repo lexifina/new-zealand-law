@@ -80,9 +80,17 @@ In this Act, unless the context otherwise requires,—
 
 and **public exhibition** has a corresponding meaning
 
-**film** means a cinematograph film, a video recording, and any other material record of visual moving images that is capable of being used for the subsequent display of those images; and includes any part of any film, and any copy or part of a copy of the whole or any part of a film
+**film**—
 
-**film poster** means any poster, placard, video slick, photograph, or other printed pictorial matter that is intended for use in the advertising or exhibition of any film to the public; and includes a miniature representation of the whole or part of any such poster; and also includes any enlarged representation of the whole or any part of any such poster
+- **(a)** means a cinematograph film, a video recording, and any other material record of visual moving images that is capable of being used for the subsequent display of those images, and includes any part of any film, and any copy or part of a copy of the whole or any part of a film; and
+
+- **(b)** includes video on-demand content
+
+**film poster**—
+
+- **(a)** means any poster, placard, video slick, photograph, or other printed pictorial matter that is intended for use in the advertising or exhibition of any film to the public, and includes a miniature representation of the whole or part of any such poster, and also includes any enlarged representation of the whole or any part of any such poster; but
+
+- **(b)** does not include a poster, placard, video slick, photograph, or other printed pictorial matter that is intended for use to advertise commercial video on-demand content
 
 **Information Unit** means the Information Unit established under section 88
 
@@ -204,6 +212,8 @@ and **public supply** has a corresponding meaning
 
 - Section 2 *approved self-rating system*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 *commercial video on-demand content*: inserted, on 10 August 2020, by section 4(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 *film*: replaced, on 1 August 2021, by section 4(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 *film poster*: replaced, on 1 August 2021, by section 4(3) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 *Inspector*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 2 *label*: amended, on 21 May 2005, by section 3(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *newspaper*: substituted, on 27 April 1995, by section 3 of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).

@@ -1,6 +1,6 @@
 # Section 8: Films exempt from labelling requirements
 
-- **(1)** Subject to subsections (2) and (3), section 6 does not apply in respect of any of the following films:
+- **(1)** Subject to subsections (2) and (3), sections 6 and 46C do not apply in respect of any of the following films:
 
   - **(a)** any film owned, produced, or sponsored by, and relating to the policy, functions, or operations of,—
 
@@ -40,12 +40,28 @@
 
   - **(p)** any film intended for supply or exhibition solely to ethnic organisations:
 
-  - **(q)** any video game.
+  - **(q)** any video game:
 
-- **(2)** The Chief Censor may, at any time, require any person who proposes to exhibit to the public or supply to the public any film of a class mentioned in subsection (1), or who has exhibited to the public or supplied to the public any such film, to make an application under section 9 for the issue of a label in respect of that film.
+  - **(r)** any video on-demand content made available by a person who is not a specified CVoD provider:
 
-- **(3)** Nothing in subsection (1) exempts any film from the requirements of section 6 if—
+  - **(s)** any video on-demand content made available by a specified CVoD provider that was uploaded by a user to the provider’s platform, and that was not commissioned by the provider.
+
+- **(2)** The Chief Censor may, at any time, require any person to make an application under section 9 for the issue of a label in respect of a film of a class mentioned in subsection (1) if,—
+
+  - **(a)** in the case of video on-demand content, the person has made the content available to persons in New Zealand, or proposes to do so; or
+
+  - **(b)** in any other case, the person has exhibited or supplied the film to the public, or proposes to do so.
+
+- **(3)** Nothing in subsection (1) exempts any film from the requirements of section 6 or 46C if—
 
   - **(a)** the film is a restricted publication; or
 
   - **(b)** the Chief Censor has required the film to be submitted to the labelling body under subsection (2).
+
+## History
+
+- Section 8(1): amended, on 1 August 2021, by section 6(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 8(1)﻿(r): inserted, on 1 August 2021, by section 6(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 8(1)﻿(s): inserted, on 1 August 2021, by section 6(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 8(2): replaced, on 1 August 2021, by section 6(3) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 8(3): amended, on 1 August 2021, by section 6(4) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).

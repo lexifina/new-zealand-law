@@ -4,7 +4,7 @@
 
   - **(a)** to deliver, give, or offer the publication; or
 
-  - **(b)** to provide access to the publication (for example, to provide access by means of a public data network to digital content that is or includes the publication).
+  - **(b)** to provide access to the publication (for example, to make available digital content that is or includes the publication by means of a public data network).
 
 - **(2)** However, a person does not distribute a publication unless the person—
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 122: substituted, on 22 February 2005, by section 25 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 122(1)﻿(b): amended, on 1 August 2021, by section 20 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).

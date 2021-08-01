@@ -32,6 +32,7 @@
 - [Section 9: Applications for issue of label](sections/0009-applications-for-issue-of-label.md)
 - [Section 10: Issue of labels](sections/0010-issue-of-labels.md)
 - [Section 11: Rating and description applicable to copies](sections/0011-rating-and-description-applicable-to-copies.md)
+- [Section 11A: Classification Office must provide film database](sections/0011a-classification-office-must-provide-film-database.md)
 
 ### Part 3: Classification of publications
 
@@ -113,6 +114,21 @@
 - [Section 44: Applications for exemption](sections/0044-applications-for-exemption.md)
 - [Section 45: Notification of decision](sections/0045-notification-of-decision.md)
 - [Section 46: Burden of proof](sections/0046-burden-of-proof.md)
+
+### Part 3A: Labelling requirements for specified CVoD providers’ commercial video on-demand content
+
+> Part 3A: inserted, on 1 August 2021, by section 7 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+
+- [Section 46A: Purpose of Part](sections/0046a-purpose-of-part.md)
+- [Section 46B: Extraterritorial application to specified CVoD providers](sections/0046b-extraterritorial-application-to-specified-cvod-providers.md)
+- [Section 46C: Duty to label commercial video on-demand content](sections/0046c-duty-to-label-commercial-video-on-demand-content.md)
+- [Section 46D: Content previously labelled or classified](sections/0046d-content-previously-labelled-or-classified.md)
+- [Section 46E: Content not previously labelled or classified](sections/0046e-content-not-previously-labelled-or-classified.md)
+- [Section 46F: How ratings and descriptions must be determined](sections/0046f-how-ratings-and-descriptions-must-be-determined.md)
+- [Section 46G: Approval of providers’ self-rating systems](sections/0046g-approval-of-providers-self-rating-systems.md)
+- [Section 46H: Chief Censor must annually review approved self-rating systems](sections/0046h-chief-censor-must-annually-review-approved-self-rating-systems.md)
+- [Section 46I: Suspension and cancellation of approvals](sections/0046i-suspension-and-cancellation-of-approvals.md)
+- [Section 46J: Complaints process](sections/0046j-complaints-process.md)
 
 ### Part 4: Review of classification decisions
 

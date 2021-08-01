@@ -10,7 +10,7 @@
 
   - **(c)** where, pursuant to section 27, the Classification Office has imposed conditions on the public display of the publication, or any advertising poster or film poster relating to the publication, or both, those conditions; and
 
-  - **(d)** in the case of a film, the terms of any direction given to the labelling body under section 36 to issue a label in respect of that film:
+  - **(d)** in the case of a film, the terms of any direction given to the labelling body or a specified CVoD provider under section 36 to issue a label in respect of that film:
 
   - **(e)** in the case of a publication (other than a film) that is the subject of a condition imposed pursuant to section 27(4)﻿(a), the terms of any direction given to the labelling body under section 36A(2) to issue a label in respect of that publication.
 
@@ -19,4 +19,5 @@
 ## History
 
 - Section 38(2)﻿(d): substituted, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 38(2)﻿(d): amended, on 1 August 2021, by section 16 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 38(2)﻿(e): added, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

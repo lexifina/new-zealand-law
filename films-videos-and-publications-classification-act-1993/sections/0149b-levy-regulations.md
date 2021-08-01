@@ -16,7 +16,7 @@
 
 - **(3)** A levy imposed by regulations made under this section must be reasonable, having regard to—
 
-  - **(a)** the costs projected to be incurred by the Classification Office carrying out its activities in support of the purpose of Part 3A; and
+  - **(a)** the costs projected to be incurred by the Classification Office carrying out its activities in support of the purpose of Part 3A; and
 
   - **(b)** the amount of any income that could be applied to meet those costs and that is projected to be received by the Classification Office from any other source.
 

@@ -42,7 +42,7 @@
 
     or both, must not be publicly displayed in any place in which the publication is available for supply, and must be shown in that place only to persons who make a direct request for the publication or, as the case requires, the poster.
 
-- **(5)** The conditions that may be imposed pursuant to this section in respect of the public display of a film are as follows:
+- **(5)** The conditions that may be imposed pursuant to this section in respect of the public display of a film (other than a film that is video on-demand content) are as follows:
 
   - **(a)** that—
 
@@ -62,7 +62,23 @@
 
     or both, must not be publicly displayed in any place in which the film is available for supply, and must be shown in that place only to persons who make a direct request for the film or, as the case requires, the poster.
 
+- **(6)** The conditions that may be imposed pursuant to this section in respect of the display of advertising material for video on-demand content that has a restricted classification are as follows:
+
+  - **(a)** that the advertisement must indicate the classification and any description assigned to the content by way of a label displayed in a manner specified by the Classification Office:
+
+  - **(b)** that the advertisement may only be displayed, broadcast, or otherwise published, or must not be displayed, broadcast, or published—
+
+    - **(i)** in places or media specified by the Classification Office:
+
+    - **(ii)** at or between times specified by the Classification Office:
+
+    - **(iii)** in association with other advertising or media content of a type specified by the Classification Office:
+
+    - **(iv)** in circumstances specified by the Classification Office.
+
 ## History
 
 - Section 27(4)﻿(a): substituted, on 21 May 2005, by section 12(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 27(4)﻿(a)﻿(ii): amended, on 1 October 2012, by section 6 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 27(5): amended, on 1 August 2021, by section 14(1) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 27(6): inserted, on 1 August 2021, by section 14(2) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).

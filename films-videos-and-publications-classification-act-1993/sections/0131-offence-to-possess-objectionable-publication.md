@@ -56,7 +56,15 @@
 
   - **(e)** in accordance with, or for the purpose of, complying with any decision or order made in relation to the publication by the Chief Censor, the Classification Office, the Board, or any court, Judge, Justice, or Community Magistrate; or
 
-  - **(f)** in connection with the delivery of the publication to the National Librarian in accordance with Part 4 of the National Library of New Zealand (Te Puna Matāuranga o Aotearoa) Act 2003.
+  - **(f)** in connection with the delivery of the publication to the National Librarian in accordance with Part 4 of the National Library of New Zealand (Te Puna Matāuranga o Aotearoa) Act 2003; or
+
+  - **(g)** for the purposes of rating and labelling the publication, if—
+
+    - **(i)** the publication is video on-demand content; and
+
+    - **(ii)** the defendant is a specified CVoD provider; and
+
+    - **(iii)** the defendant assesses the content as soon as is reasonably practicable after it comes into the defendant’s possession, using the defendant's approved self-rating system, and refers the content to the Classification Office for classification in accordance with section 46E(3) as soon as is reasonably practicable after the approved self-rating system identifies the content as potentially being objectionable.
 
 - **(6)** Nothing in subsection (5) shall prejudice any defence that it is open to a person charged with an offence against this section to raise apart from that subsection.
 
@@ -76,3 +84,4 @@
 - Section 131(4)﻿(k): amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
 - Section 131(5)﻿(e): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 131(5)﻿(f): amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
+- Section 131(5)﻿(g): inserted, on 1 August 2021, by section 21 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).

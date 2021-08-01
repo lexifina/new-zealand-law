@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 74(2): substituted, on 3 June 1998, by section 2 of the Films, Videos, and Publications Classifications Amendment Act 1998 (1998 No 45).
+- Section 74(2): substituted, on 3 June 1998, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1998 (1998 No 45).
