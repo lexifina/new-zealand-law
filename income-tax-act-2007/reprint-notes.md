@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Income Tax (Crown Regional Holdings Limited) Order 2021
+
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19):
@@ -63,8 +65,6 @@ Part 3
 New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77): section 17
 
 Partnership Law Act 2019 (2019 No 53): section 86
-
-Income Tax (Provincial Growth Fund Limited) Order 2019
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): section 33
 
