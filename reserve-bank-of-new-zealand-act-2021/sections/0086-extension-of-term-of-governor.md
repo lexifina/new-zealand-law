@@ -1,0 +1,15 @@
+# Section 86: Extension of term of Governor
+
+- **(1)** The Minister may extend the Governor’s term of appointment by up to 6 months by written notice to the Governor (with a copy to the board).
+
+- **(2)** If the Governor’s term is extended and that person is reappointed for a further term in the same office, the length of the further term must be reduced by the length of the extension.
+
+- **(3)** Subsection (2) does not prevent the further term from being extended under subsection (1).
+
+- **(4)** The Minister must ensure that the following are notified in the *Gazette* as soon as practicable after an extension is made:
+
+  - **(a)** the fact that the Governor’s term of appointment has been extended; and
+
+  - **(b)** the period of the extension.
+
+- **(5)** This section applies only to a Governor appointed under section 82.
