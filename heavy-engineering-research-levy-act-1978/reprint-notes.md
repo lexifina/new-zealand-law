@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Heavy Engineering Research Levy Act Amendment Order 2021
+
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
 
 Heavy Engineering Research Levy Amendment Act 2015
@@ -28,8 +30,6 @@ Heavy Engineering Research Levy Amendment Act 2012
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Research, Science, and Technology Act 2010 (2010 No 131): section 18
-
-Heavy Engineering Research Levy Act Amendment Order 2006
 
 Financial Reporting Amendment Act 1997 (1997 No 17): section 6(1)
 
