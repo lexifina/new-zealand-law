@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Service (Health New Zealand and Māori Health Authority) Order 2021
+
 Public Service (Ministry for Ethnic Communities) Order 2021
 
 Public Service (Strategic Planning Reform Board) Order 2021

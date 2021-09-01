@@ -75,10 +75,16 @@ The Treasury
 | *Departmental agency* |  | *Host department* |  | *Chief executive may operate outside strategic and policy framework of host department**(*see* section 24(2)﻿(a))* | *Chief executive may manage assets and liabilities**(*see* section 24(2)﻿(b))* |
 | --- | --- | --- | --- | --- | --- |
 | Cancer Control Agency |  | Ministry of Health |  |  |  |
+| Health New Zealand |  | Ministry of Health |  |  | ✓ |
+| Māori Health Authority |  | Ministry of Health |  |  | ✓ |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |  |  |  |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |  |  |  |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |  |  |  |
 | Social Wellbeing Agency |  | Public Service Commission |  |  |  |
+
+> Schedule 2 Part 2 Health New Zealand: inserted, on 1 September 2021, by clause 4 of the Public Service (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/186).
+
+> Schedule 2 Part 2 Māori Health Authority: inserted, on 1 September 2021, by clause 4 of the Public Service (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/186).
 
 > Schedule 2 Part 2 Ministry for Ethnic Communities: inserted, on 1 July 2021, by clause 3 of the Public Service (Ministry for Ethnic Communities) Order 2021 (LI 2021/75).
 
