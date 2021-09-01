@@ -275,10 +275,16 @@ Treasury
 | *Departmental agency* |  | *Host department* |
 | --- | --- | --- |
 | Cancer Control Agency |  | Ministry of Health |
+| Health New Zealand |  | Ministry of Health |
+| Māori Health Authority |  | Ministry of Health |
 | Ministry for Ethnic Communities |  | Department of Internal Affairs |
 | National Emergency Management Agency |  | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti |  | Ministry of Justice |
 | Social Wellbeing Agency |  | Public Service Commission |
+
+> Schedule 1 Part 1A Health New Zealand: inserted, on 1 September 2021, by clause 4 of the Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/187).
+
+> Schedule 1 Part 1A Māori Health Authority: inserted, on 1 September 2021, by clause 4 of the Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/187).
 
 > Schedule 1 Part 1A Ministry for Ethnic Communities: inserted, on 1 July 2021, by clause 3 of the Ombudsmen (Ministry for Ethnic Communities) Order 2021 (LI 2021/79).
 

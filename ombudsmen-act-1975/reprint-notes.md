@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021
+
 Ombudsmen (Ministry for Ethnic Communities) Order 2021
 
 Ombudsmen (Strategic Planning Reform Board) Order 2021
