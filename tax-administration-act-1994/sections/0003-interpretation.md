@@ -500,7 +500,7 @@
 
     - **(iv)**
 
-    - **(v)** interest on unpaid totalisator duty under section 8 of the Gaming Duties Act 1971 for all betting profits that must be calculated under section 4 of that Act:
+    - **(v)**
 
     - **(vi)** interest on unpaid racing duty under section 12 of the Gaming Duties Act 1971 for lotteries drawn:
 
@@ -1412,6 +1412,7 @@
 - Section 3(1) *late payment penalty* paragraph (b)﻿(ii): repealed, on 24 February 2016, by section 245(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) *late payment penalty* paragraph (b)﻿(iii): repealed, on 24 February 2016, by section 245(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) *late payment penalty* paragraph (b)﻿(iv): repealed, on 21 December 2010, by section 143(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 3(1) *late payment penalty* paragraph (b)﻿(v): repealed, on 21 September 2021, by section 32 of the Racing Reform Act 2019 (2019 No 32).
 - Section 3(1) *late payment penalty* paragraph (b)﻿(viii): amended, on 21 December 2004, by section 88(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *legal personal representative*: replaced, on 18 March 2019, by section 5(33) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) *life insurer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
