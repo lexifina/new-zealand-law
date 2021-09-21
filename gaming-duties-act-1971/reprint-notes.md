@@ -31,15 +31,13 @@ Gambling Amendment Act 2015 (2015 No 3): section 129
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): section 185
 
-Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): sections 301, 302
-
 Gambling Act 2003 (2003 No 51): section 374
 
 Racing Act 2003 (2003 No 3): section 69(1)
 
 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): sections 265–267
 
-Taxation (Simplification and Other Remedial Matters Act 1998 (1998 No 101): section 79
+Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): section 79
 
 Taxation (Remedial Provisions) Act 1997 (1997 No 74): section 120
 
