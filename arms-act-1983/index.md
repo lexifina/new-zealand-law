@@ -309,7 +309,7 @@
 
 *Other miscellaneous provisions*
 
-- [Section 65I: Duration of licences extended because of COVID-19 outbreak](sections/0065i-duration-of-licences-extended-because-of-covid-19-outbreak.md)
+- [Section 65I: Duration of licences extended because of COVID-19 outbreak](sections/0065i-duration-of-licences-extended-because-of-covid-19-outbreak.md) *(repealed)*
 - [Section 66: Occupier of premises or driver of vehicle deemed to be in possession of firearm, airgun, pistol, imitation firearm, restricted weapon, prohibited magazine, or explosive found therein](sections/0066-occupier-of-premises-or-driver-of-vehicle-deemed-to-be-in-possession-o.md)
 - [Section 66A: Loss, theft, or destruction of firearm, etc](sections/0066a-loss-theft-or-destruction-of-firearm-etc.md)
 - [Section 66B: Person in possession of firearm, etc, must give identifying information to Police](sections/0066b-person-in-possession-of-firearm-etc-must-give-identifying-information.md)
