@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tax Administration (COVID-19 Response Variations) Order 2021 (LI 2021/234): clause 3
+
 Overseas Investment Amendment Act 2021 (2021 No 17): section 40
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): sections 142, 144–180
