@@ -45,6 +45,8 @@
 - **(2)** The Registrar must deregister a financial service provider if the provider so requests in writing, with effect from any future date requested.
   The Registrar must notify any relevant licensing authority of this deregistration.
 
+- **(2A)** The Registrar must deregister a financial service provider in respect of a particular service after a notice period in accordance with sections 19 and 20 if the Registrar is satisfied that the provider is disqualified from being registered in respect of that service.
+
 - **(3)** For the purposes of this section and sections 19 and 20, **notice period** means 20 working days from the date of the Registrar’s notification under section 19.
 
 ## History
@@ -60,3 +62,4 @@
 - Section 18(1A): inserted, on 1 July 2014, by section 18(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 18(1B): replaced, on 15 March 2021, by section 77(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 18(1C): inserted, on 15 March 2021, by section 77(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 18(2A): inserted, on 1 October 2021, by section 63 of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).

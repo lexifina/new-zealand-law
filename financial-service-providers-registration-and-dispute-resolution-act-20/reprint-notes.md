@@ -23,7 +23,8 @@ Public Service Act 2020 (2020 No 40): section 135
 
 Privacy Act 2020 (2020 No 31): section 217
 
-Credit Contracts Legislation Amendment Act 2019 (2019 No 81): section 64
+Credit Contracts Legislation Amendment Act 2019 (2019 No 81):
+Part 2 subpart 2 (as amended by COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10))
 
 Financial Services Legislation Amendment Act 2019 (2019 No 8):
 Part 2

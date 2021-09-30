@@ -191,6 +191,7 @@
 - [Section 65: Duty to notify change to rules](sections/0065-duty-to-notify-change-to-rules.md)
 - [Section 66: Minister's consideration of change of rules](sections/0066-minister-s-consideration-of-change-of-rules.md)
 - [Section 67: Duty to co-operate and communicate information in certain circumstances](sections/0067-duty-to-co-operate-and-communicate-information-in-certain-circumstance.md)
+- [Section 67A: Duty to communicate information about mobile traders](sections/0067a-duty-to-communicate-information-about-mobile-traders.md)
 
 *Annual reports and information requests by Minister*
 

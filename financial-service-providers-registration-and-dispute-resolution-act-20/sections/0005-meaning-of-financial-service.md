@@ -14,6 +14,8 @@
 
   - **(e)** being a creditor under a credit contract:
 
+  - **(ea)** being a mobile trader:
+
   - **(f)** operating a money or value transfer service:
 
   - **(g)** issuing or managing the means of payment (for example, credit or debit cards, cheques, travellers’ cheques, money orders, bankers’ drafts, or electronic money):
@@ -78,6 +80,7 @@
 - Section 5(1)﻿(ab): replaced, on 15 March 2021, by section 63(1) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)﻿(b): replaced, on 1 May 2015, by section 91(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 5(1)﻿(e): amended, on 6 June 2015, by section 7 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 5(1)﻿(ea): inserted, on 1 October 2021, by section 61 of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 5(1)﻿(g): replaced, on 15 March 2021, by section 63(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)﻿(i): replaced, on 15 March 2021, by section 63(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)﻿(ia): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

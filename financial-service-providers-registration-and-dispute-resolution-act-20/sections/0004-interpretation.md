@@ -26,17 +26,21 @@ In this Act, unless the context otherwise requires,—
 
 **credit contract**—
 
-- **(a)** has the meaning given by section 7 of the Credit Contracts and Consumer Finance Act 2003; but
+- **(a)** has the meaning given by section 7 of the Credit Contracts and Consumer Finance Act 2003:
 
-- **(b)** does not include—
+- **(b)** includes a credit sale that is treated as a credit contract under section 16A (mobile trader credit sales) of that Act:
 
-  - **(i)** contracts specified in section 15(1)﻿(a) or (b) of that Act:
+- **(c)** includes a contract that is declared to be a consumer credit contract under Part 6 of that Act:
 
-  - **(ii)**
+- **(d)** does not include something that would otherwise be covered by paragraph (a), but that is not covered by paragraph (b) or (c), that—
 
-  - **(iii)** contracts under which no interest charges, and no credit fees, as defined in section 5 of that Act are payable
+  - **(i)** is specified in section 15(1)﻿(a) or (b) of that Act; or
 
-**creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003
+  - **(ii)** is a contract under which no interest charges, and no credit fees, as defined in section 5 of that Act, are payable; or
+
+  - **(iii)** is declared not to be a credit contract under Part 6 of that Act
+
+**creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003 except that it also includes a person who is treated as a creditor under that Act in respect of a credit contract
 
 **director** has the meaning given by section 6(1) of the Financial Markets Conduct Act 2013
 
@@ -122,6 +126,8 @@ In this Act, unless the context otherwise requires,—
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**mobile trader** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003
+
 **person** includes a corporation sole, a body corporate, and an unincorporated body
 
 **prescribed** means prescribed by this Act or by any regulations made under this Act
@@ -156,9 +162,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *chartered accountant*: repealed, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 4 *contract of insurance*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *conveyancing practitioner*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 4 *credit contract* paragraph (b)﻿(ii): repealed, on 1 July 2014, by section 6(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 4 *credit contract* paragraph (b)﻿(iii): amended, on 1 July 2014, by section 6(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 4 *creditor*: inserted, on 1 July 2014, by section 6(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 4 *credit contract*: replaced, on 1 October 2021, by section 60(1) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 4 *creditor*: replaced, on 1 October 2021, by section 60(1) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 4 *director*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *disciplinary committee*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 *engaged*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -175,6 +180,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *licensed service*: replaced, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *licensing authority*: replaced, on 15 March 2021, by section 62(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 4 *licensing enactment*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *mobile trader*: inserted, on 1 October 2021, by section 60(2) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 4 *person*: amended, on 1 July 2010, by section 7(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *qualified statutory accountant*: inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 4 *regulated client money or property service*: inserted, on 15 March 2021, by section 62(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
