@@ -10,7 +10,7 @@
 
   - **(c)** section GC 8 (Insufficient amount receivable by person); or
 
-  - **(d)** sections GC 20 and GC 21 (which relate to purchase price allocation).
+  - **(d)** sections GC 20 and GC 21 (which relate to purchase price allocation).
 
 ### Consideration
 

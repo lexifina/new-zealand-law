@@ -35,7 +35,7 @@ Part 2
 Income Tax (Ngāpuhi Investment Fund Limited) Order 2020
 
 Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65):
-Part 1, sections 37, 38
+Part 1 (as amended by Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8)), sections 37, 38
 
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): section 3
 
