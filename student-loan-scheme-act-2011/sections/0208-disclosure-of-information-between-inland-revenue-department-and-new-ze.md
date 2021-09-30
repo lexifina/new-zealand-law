@@ -14,7 +14,9 @@
 
   - **(b)** a borrower's date of birth:
 
-  - **(c)** a borrower's tax file number.
+  - **(c)** a borrower's tax file number:
+
+  - **(d)** a borrower’s passport number.
 
 - **(3)** The Commissioner and the chief executive of the New Zealand Customs Service may, for the purpose of this section, determine by written agreement between them—
 
@@ -36,4 +38,5 @@
 
 - Section 208(1): replaced, on 30 March 2013, by section 37 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 208(1)﻿(c): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 208(2)﻿(d): inserted, on 1 October 2021, by section 190 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 208(5): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
