@@ -19,7 +19,8 @@
 | OYS7 | 3 |
 | PAU1 | 1 |
 | PAU2 | 1 |
-| PAU3 | 1 |
+| PAU3A | 1 |
+| PAU3B | 1 |
 | PAU4 | 1 |
 | PAU5A | 1 |
 | PAU5B | 1 |
@@ -30,6 +31,8 @@
 | PAU10 | 1 |
 | SCA1 | 3 |
 | SCA7 | 3 |
+
+> Schedule 8 Part 1: amended, on 1 October 2021, by clause 6 (and see clause 3 for application) of the Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153).
 
 > Schedule 8 Part 1: amended, on 30 September 2018, by clause 4(2)﻿(a) (and see clause 3 for application) of the Fisheries (Schedule 8) Order 2018 (LI 2018/145).
 

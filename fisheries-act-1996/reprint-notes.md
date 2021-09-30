@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153):
+Part 1
+
 Public Service Act 2020 (2020 No 40): section 135
 
 Privacy Act 2020 (2020 No 31): section 217
@@ -220,6 +223,8 @@ Fisheries Act Commencement Order (No 2) 1996
 Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(a)
 
 Fisheries Act Commencement Order 1996
+
+Fisheries Act 1996 (1996 No 88): section 79(7), 79A(10)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
