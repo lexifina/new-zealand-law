@@ -1,0 +1,63 @@
+# Section 204: Information sharing with regulatory agencies
+
+- **(1)** Subject to any enactment,—
+
+  - **(a)** Taumata Arowai may provide a regulatory agency with any information, or a copy of any document, that it—
+
+    - **(i)** holds in relation to the performance or exercise of its functions, duties, or powers; and
+
+    - **(ii)** considers may assist the regulatory agency in the performance or exercise of the regulatory agency’s functions, duties, or powers; and
+
+  - **(b)** a regulatory agency may provide Taumata Arowai with any information, or a copy of any document, that it—
+
+    - **(i)** holds in relation to the performance or exercise of its functions, duties, or powers under or in relation to any enactment; and
+
+    - **(ii)** considers may assist Taumata Arowai in the performance or exercise of its functions, duties, or powers.
+
+- **(2)** If subsection (1)﻿(a) or (b) applies, Taumata Arowai or the regulatory agency (as the case may be) may impose conditions that it thinks fit relating to the provision of the information or document, including conditions relating to—
+
+  - **(a)** the storage and use of, or access to, anything provided:
+
+  - **(b)** the copying, returning, or disposing of copies of any documents provided.
+
+- **(3)** Nothing in subsection (2) limits the Privacy Act 2020.
+
+- **(4)** This section applies despite anything to the contrary in any contract, deed, or document.
+
+- **(5)** In this section,—
+
+  **agency** means—
+
+  - **(a)** a department or departmental agency (within the meaning of section 5 of the Public Service Act 2020):
+
+  - **(b)** a Crown entity (within the meaning of section 7 of the Crown Entities Act 2004)
+
+  **regulatory agency** means any of the following persons or agencies:
+
+  - **(a)** the New Zealand Police:
+
+  - **(b)** the New Zealand Transport Agency:
+
+  - **(c)** the Commerce Commission:
+
+  - **(d)** the Department of Internal Affairs, including any statutory officer who carries out work for that business or undertaking:
+
+  - **(e)** the Environmental Protection Authority:
+
+  - **(f)** Fire and Emergency New Zealand:
+
+  - **(g)** a medical officer of health:
+
+  - **(h)** the Ministry for the Environment, including any statutory officer who carries out work for that business or undertaking:
+
+  - **(i)** the Ministry of Health:
+
+  - **(j)** the Ministry of Business, Innovation, and Employment, including any statutory officer who carries out work for that business or undertaking:
+
+  - **(k)** the Ministry for Primary Industries:
+
+  - **(l)** a local authority:
+
+  - **(m)** an agency prescribed by Taumata Arowai by notice.
+
+- **(6)** A notice made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).

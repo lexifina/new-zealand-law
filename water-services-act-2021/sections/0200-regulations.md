@@ -1,0 +1,55 @@
+# Section 200: Regulations
+
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+
+  - **(a)** prescribing the information that drinking water suppliers, or classes of drinking water supplier, must provide to consumers, including—
+
+    - **(i)** the legislative requirements that apply to a supplier’s drinking water supply; and
+
+    - **(ii)** whether drinking water that is supplied by a supplier meets those legislative requirements; and
+
+    - **(iii)** how a consumer may make a complaint to a drinking water supplier; and
+
+    - **(iv)** the form in which information must be provided to consumers, and its frequency:
+
+  - **(b)** prescribing requirements relating to consumer complaints that drinking water suppliers, or classes of drinking water supplier, must meet, including requirements for—
+
+    - **(i)** the investigation of consumer complaints; and
+
+    - **(ii)** the time frame for decisions on consumer complaints; and
+
+    - **(iii)** notification of decisions on complaints, including any action that was taken to resolve the matters that gave rise to the complaint; and
+
+    - **(iv)** records that must be kept by drinking water suppliers about consumer complaints:
+
+  - **(c)** prescribing requirements for annual reporting about consumer complaints to Taumata Arowai by drinking water suppliers, or classes of drinking water supplier, including—
+
+    - **(i)** the number of complaints that have been received; and
+
+    - **(ii)** the outcome of complaints, including any action taken:
+
+  - **(d)** prescribing matters relating to identity cards:
+
+  - **(e)** prescribing the time frame, and form and manner, in which information required to be provided to Taumata Arowai under this Act must be provided:
+
+  - **(f)** prescribing fees or charges for doing any act or providing any service for the purposes of this Act or regulations:
+
+  - **(g)** identifying the offences in or under this Act that are infringement offences, including offences for the breach of or failure to comply with a specified provision, direction, condition, notice, or requirement:
+
+  - **(h)** prescribing infringement notices, infringement reminder notices, and infringement forms of any other kind:
+
+  - **(i)** prescribing the amounts, up to a maximum of $1,000 for an individual and $3,000 for a body corporate or an unincorporated body, of infringement fees that are payable for infringement offences, including different fees for a first offence, a second offence, and subsequent offences:
+
+  - **(j)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+- **(2)** Regulations made under subsection (1)﻿(f) may—
+
+  - **(a)** specify the amount of the fees or charges, or a method of calculating or ascertaining the amount of the fees or charges; and
+
+  - **(b)** prescribe different fees and charges for different classes of person; and
+
+  - **(c)** prescribe the manner in which fees or changes must be calculated; and
+
+  - **(d)** prescribe the circumstances and way in which fees or charges can be refunded, waived, or reduced.
+
+- **(3)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).

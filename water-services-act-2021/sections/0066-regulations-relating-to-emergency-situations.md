@@ -1,0 +1,21 @@
+# Section 66: Regulations relating to emergency situations
+
+- **(1)** If any action has been exempted from Part 3 of the Resource Management Act 1991 under section 65 and Taumata Arowai considers that it is necessary, on the grounds prescribed in section 59(1), to continue the action beyond the period specified under section 59(4)﻿(d),—
+
+  - **(a)** Taumata Arowai may request the Minister to recommend the making of regulations that extend the exemption; and
+
+  - **(b)** the Minister may recommend that the regulations be made; and
+
+  - **(c)** the Governor-General may, by Order in Council, make regulations for that purpose.
+
+- **(2)** If Taumata Arowai considers that it is necessary, on the grounds prescribed in section 59(1), to extend a drinking water emergency declaration beyond the period specified under section 59(4)﻿(d),—
+
+  - **(a)** Taumata Arowai may request the Minister to recommend the making of regulations that extend the period, up to a maximum of 2 years, during which a drinking water emergency declaration under section 59 remains in force; and
+
+  - **(b)** the Minister may recommend that the regulations be made; and
+
+  - **(c)** the Governor-General may, by Order in Council, make regulations for that purpose.
+
+- **(3)** The regulations are revoked at the close of the day that is 2 years after the date on which they first come into force, unless they are earlier revoked.
+
+- **(4)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
