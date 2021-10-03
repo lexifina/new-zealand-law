@@ -1,0 +1,73 @@
+# Section 10: Section 8 amended (Financing of terrorism)
+
+- **(1)** In the heading to section 8, after *Financing of*, insert *, or provision of material support for,*.
+
+- **(2)** Replace section 8(1) to (4) with:
+
+### Wilful provision or collection of funds for use to carry out terrorist acts
+
+  - **(1)** A person commits an offence if the person provides or collects funds—
+
+    - **(a)** directly or indirectly; and
+
+    - **(b)** wilfully; and
+
+    - **(c)** without lawful justification or reasonable excuse; and
+
+    - **(d)** intending that the funds be used, or knowing that, or being reckless about whether, they will be used, in full or in part, in order to carry out 1 or more acts of a kind that, if they were carried out, would be 1 or more terrorist acts.
+
+### Wilful provision of material support for use to carry out terrorist acts
+
+  - **(1A)** A person commits an offence if the person provides material support—
+
+    - **(a)** directly or indirectly; and
+
+    - **(b)** wilfully; and
+
+    - **(c)** without lawful justification or reasonable excuse; and
+
+    - **(d)** intending that the support be used, or knowing that, or being reckless about whether, it is to be used, in full or in part, in order to carry out 1 or more acts of a kind that, if they were carried out, would be 1 or more terrorist acts.
+
+### Wilful provision or collection of funds for use by entity known to carry out or participate in carrying out of terrorist acts
+
+  - **(2A)** A person commits an offence if the person provides or collects funds—
+
+    - **(a)** directly or indirectly; and
+
+    - **(b)** wilfully; and
+
+    - **(c)** without lawful justification or reasonable excuse; and
+
+    - **(d)** intending that the funds be used, or knowing that, or being reckless about whether, they will be used, by an entity that the person knows is an entity that carries out, or participates in the carrying out of, 1 or more terrorist acts.
+
+### Wilful provision of material support for use by entity known to carry out or participate in carrying out of terrorist acts
+
+  - **(2B)** A person commits an offence if the person provides material support—
+
+    - **(a)** directly or indirectly; and
+
+    - **(b)** wilfully; and
+
+    - **(c)** without lawful justification or reasonable excuse; and
+
+    - **(d)** intending that the material support be used, or knowing that, or being reckless about whether, it will be used, by an entity that the person knows is an entity that carries out, or participates in the carrying out of, 1 or more terrorist acts.
+
+### Funds or material support need not be used to carry out terrorist act
+
+  - **(3)** In a prosecution for financing of, or provision of material support for, terrorism, it is not necessary for the prosecutor to prove that the funds or material support collected or provided were or was actually used, in full or in part, to carry out a terrorist act.
+
+### Penalty
+
+  - **(4)** A person who commits financing of, or provision of material support for, terrorism is liable on conviction to imprisonment for a term not exceeding—
+
+    - **(a)** 14 years, if the mental element under subsection (1)﻿(d), (1A)﻿(d), (2A)﻿(d), or (2B)﻿(d) is intention:
+
+    - **(b)** 10 years, if the mental element under subsection (1)﻿(d), (1A)﻿(d), (2A)﻿(d), or (2B)﻿(d) is knowledge or recklessness.
+
+### Material support excludes humanitarian support to satisfy basic needs
+
+  - **(5)** For the purposes of this section and of any other legislation that mentions this section, **material support** excludes, despite paragraphs (a) and (b) of the definition of that term in section 4(1), support that does, or may do, no more than provide support necessary to satisfy basic needs of those to whom, or for whose benefit, it is provided—
+
+    - **(a)** in good faith for genuine humanitarian reasons; and
+
+    - **(b)** impartially or neutrally as between people who have those needs.
