@@ -437,7 +437,7 @@
 - [Section 246: Offences in relation to custody of detained goods](sections/0246-offences-in-relation-to-custody-of-detained-goods.md)
 - [Section 247: Return of goods detained under section 244](sections/0247-return-of-goods-detained-under-section-244.md)
 - [Section 248: Extension of investigation period](sections/0248-extension-of-investigation-period.md)
-- [Section 249: Return of cash necessary to satisfy essential human needs](sections/0249-return-of-cash-necessary-to-satisfy-essential-human-needs.md)
+- [Section 249: Return of cash necessary to satisfy basic needs](sections/0249-return-of-cash-necessary-to-satisfy-basic-needs.md)
 - [Section 250: Seizure and detention of dangerous civil aviation goods](sections/0250-seizure-and-detention-of-dangerous-civil-aviation-goods.md)
 
 *Powers in relation to documents*
