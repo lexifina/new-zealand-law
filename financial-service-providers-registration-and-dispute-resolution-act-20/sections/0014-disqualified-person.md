@@ -30,7 +30,7 @@
 
   - **(ea)** a person who has been convicted within the past 5 years, in a country, State, or territory outside New Zealand, of an offence that is substantially similar to an offence specified in paragraph (e):
 
-  - **(f)** a person who has been convicted of a money laundering offence or an offence relating to the financing of terrorism, whether in New Zealand or elsewhere:
+  - **(f)** a person who has been convicted of a money laundering offence or an offence relating to the financing of, or provision of material support for, terrorism, whether in New Zealand or elsewhere:
 
   - **(g)** a person who is subject to a forfeiture order under the Criminal Proceeds (Recovery) Act 2009 or to a substantially similar order in a country, State, or territory outside New Zealand.
 
@@ -45,5 +45,5 @@
 - Section 14(2)﻿(da): inserted, on 15 March 2021, by section 73(2) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 14(2)﻿(e): amended, on 7 November 2015, by section 4 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2015 (2015 No 102).
 - Section 14(2)﻿(ea): replaced, on 15 March 2021, by section 73(3) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 14(2)﻿(f): amended, on 1 July 2014, by section 13(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 14(2)﻿(f): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 14(2)﻿(g): replaced, on 15 March 2021, by section 73(4) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
