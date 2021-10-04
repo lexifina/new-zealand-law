@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Counter-Terrorism Legislation Act 2021 (2021 No 37): section 57
+
 Immigration (COVID-19 Response) Amendment Act 2021
 
 Public Service Act 2020 (2020 No 40): section 135

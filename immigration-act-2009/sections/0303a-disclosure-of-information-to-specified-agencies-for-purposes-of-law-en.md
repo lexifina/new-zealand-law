@@ -28,13 +28,13 @@
 
   **person of interest** means a person of interest to the chief executive of a specified agency because the chief executive believes on reasonable grounds that the person may attempt to leave New Zealand and that the person—
 
-  - **(a)** poses a threat or risk to the security of New Zealand or another country because the person intends to engage in, or facilitate,—
+  - **(a)** poses a threat or risk to the security of New Zealand or another country because the person intends to—
 
-    - **(i)** a terrorist act within the meaning of section 5 of the Terrorism Suppression Act 2002; or
+    - **(i)** carry out, or facilitate, a terrorist act (within the meanings of those terms or expressions in sections 5 and 5A of the Terrorism Suppression Act 2002); or
 
-    - **(ii)** the proliferation of weapons of mass destruction; or
+    - **(ii)** engage in, or facilitate, the proliferation of weapons of mass destruction; or
 
-    - **(iii)** any other unlawful activity designed or likely to cause serious economic damage to New Zealand, carried out for the purpose of commercial or economic gain; or
+    - **(iii)** engage in, or facilitate, any other unlawful activity designed or likely to cause serious economic damage to New Zealand, carried out for the purpose of commercial or economic gain; or
 
   - **(b)** is—
 
@@ -87,3 +87,4 @@
 ## History
 
 - Section 303A: inserted, on 28 September 2017, by section 276 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 303A(5) *person of interest* paragraph (a): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
