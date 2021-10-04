@@ -74,7 +74,7 @@
 
   - **(a)** property used (wholly or in part) to commit or facilitate the commission of a qualifying instrument forfeiture offence; and
 
-  - **(b)** in relation to a qualifying instrument forfeiture offence that is an offence against section 8(1) or (2A) of the Terrorism Suppression Act 2002, includes funds (as defined in section 4(1) of that Act) allocated for the purposes of committing that offence; and
+  - **(b)** in relation to a qualifying instrument forfeiture offence that is an offence against section 8(1), (1A), (2A), or (2B) of the Terrorism Suppression Act 2002, includes funds (as defined in section 4(1) of that Act) allocated for the purposes of committing that offence; and
 
   - **(c)** in relation to any property referred to in paragraphs (a) and (b), the proceeds of any disposition of that property or any other property into which that property is converted, after the commission of the qualifying instrument forfeiture offence, except to the extent provided otherwise by any order of a court under this Act or the Sentencing Act 2002, excluding any severable interest or granting relief
 
@@ -170,6 +170,7 @@
 
 - Section 5(1) *department*: amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) *financial institution*: substituted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 5(1) *instrument of crime* paragraph (b): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 5(1) *lawyer*: replaced, on 25 February 2012, by section 4 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
 - Section 5(1) *prosecutor* paragraph (b)﻿(ii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(1) *prosecutor* paragraph (b)﻿(iii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
