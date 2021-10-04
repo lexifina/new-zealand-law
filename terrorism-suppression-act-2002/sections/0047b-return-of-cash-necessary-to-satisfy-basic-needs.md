@@ -1,6 +1,6 @@
-# Section 47B: Return of cash necessary to satisfy essential human needs
+# Section 47B: Return of cash necessary to satisfy basic needs
 
-- **(1)** The power to detain goods under section 47A does not extend to, and the Customs must if practicable return immediately, cash seized under section 47A if the Customs is satisfied that the cash is (or that things for which it might be exchanged are) necessary to satisfy the essential human needs—
+- **(1)** The power to detain goods under section 47A does not extend to, and the Customs must if practicable return immediately, cash seized under section 47A if the Customs is satisfied that the cash is (or that things for which it might be exchanged are) necessary to satisfy the basic needs—
 
   - **(a)** of (or of a dependant of) an individual from whom the cash has been seized; and
 
@@ -13,3 +13,5 @@
 ## History
 
 - Section 47B: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47B heading: amended, on 5 October 2021, by section 28(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 47B(1): amended, on 5 October 2021, by section 28(2) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

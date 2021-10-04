@@ -6,11 +6,11 @@
 
   - **(b)** property derived or generated from any property of the kind specified in paragraph (a).
 
-- **(2)** For the purposes of subsection (1), examples of a reasonable excuse for dealing with property referred to in those provisions are—
+- **(2)** For the purposes of subsection (1), examples of a reasonable excuse for dealing with property referred to in subsection (1) are—
 
-  - **(a)** where the dealing with the property comprises an act that does no more than satisfy essential human needs of (or of a dependant of) an individual designated under this Act:
+  - **(a)** where the dealing with the property comprises an act that does no more than satisfy basic needs of (or of a dependant of) an individual designated under this Act:
 
-  - **(b)** where a financial institution acts to freeze assets of a designated terrorist entity.
+  - **(b)** where a reporting entity acts to freeze assets of a designated terrorist entity.
 
 - **(3)** Subsection (1) does not apply—
 
@@ -29,6 +29,9 @@
 - Section 9 heading: amended, on 20 November 2007, by section 8(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(1)﻿(a): amended, on 20 November 2007, by section 8(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 9(2): substituted, on 20 November 2007, by section 8(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(2): amended, on 5 October 2021, by section 11(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 9(2)﻿(a): amended, on 5 October 2021, by section 11(2) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 9(2)﻿(b): amended, on 5 October 2021, by section 11(3) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 9(3)﻿(b): amended, on 1 December 2009, by section 219 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 9(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9(5): repealed, on 20 November 2007, by section 8(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

@@ -16,10 +16,11 @@ Proceedings may be brought in a New Zealand court for any offence against this A
 
   - **(i)** registered under the Ship Registration Act 1992; or
 
-  - **(ii)** not registered under that Act but required to be registered under that Act; or
+  - **(ii)** not registered under that Act but required or entitled to be registered under that Act; or
 
   - **(iii)** for the time being used as a ship of the New Zealand Defence Force.
 
 ## History
 
 - Section 15: amended, on 12 December 2003, by section 9(2) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 15(d)﻿(ii): amended, on 5 October 2021, by section 18 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

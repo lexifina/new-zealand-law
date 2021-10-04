@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Counter-Terrorism Legislation Act 2021 (2021 No 37):
+Part 1
+
 Statutes Amendment Act 2019 (2019 No 56): section 171
 
 Customs and Excise Act 2018 (2018 No 4): section 443(3)
@@ -52,8 +55,6 @@ Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 130(1)
 Terrorism Suppression Amendment Act 2007
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
-
-Terrorism Suppression Amendment Act 2005
 
 Terrorism Suppression Amendment Act 2003
 

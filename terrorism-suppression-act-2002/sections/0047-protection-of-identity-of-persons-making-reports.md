@@ -6,7 +6,7 @@
 
   - **(b)** any information the disclosure of which will identify, or is reasonably likely to identify, any person—
 
-    - **(i)** as a person who, in his or her capacity as an officer, employee, or agent of a financial institution or reporting entity, has handled or identified property that was the subject of a report under section 43; or
+    - **(i)** as a person who, in his or her capacity as an officer, employee, or agent of a reporting entity, has handled or identified property that was the subject of a report under section 43; or
 
     - **(ii)** as a person who has prepared a report under section 43; or
 
@@ -24,6 +24,7 @@
 
 ## History
 
+- Section 47(1)﻿(b)﻿(i): amended, on 5 October 2021, by section 26 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 47(1)﻿(b)﻿(i): amended, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 47(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 47(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

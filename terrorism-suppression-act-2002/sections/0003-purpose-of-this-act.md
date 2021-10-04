@@ -18,8 +18,16 @@ The purpose of this Act is—
 
   - **(vi)** the Nuclear Terrorism Convention; and
 
-- **(c)** to make further provision to implement, in part, the Al-Qaida and the Taliban Sanctions Resolutions.
+  - **(vii)** Resolution 2178 (2014); and
+
+- **(c)** to make further provision to implement, in part,—
+
+  - **(i)** the ISIL (Da’esh) and Al-Qaida Sanctions Resolutions; and
+
+  - **(ii)** the Taliban Sanctions Resolutions.
 
 ## History
 
 - Section 3: substituted, on 20 November 2007, by section 4 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 3(b)﻿(vii): inserted, on 5 October 2021, by section 4(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 3(c): replaced, on 5 October 2021, by section 4(2) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

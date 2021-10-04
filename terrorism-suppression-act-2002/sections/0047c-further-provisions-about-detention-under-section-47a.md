@@ -18,7 +18,7 @@
 
   - **(ab)** Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
 
-  - **(b)** Financial Transactions Reporting Act 1996:
+  - **(b)**
 
   - **(c)** Mutual Assistance in Criminal Matters Act 1992:
 
@@ -30,4 +30,5 @@
 - Section 47C(4): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 47C(5)﻿(a): replaced, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 47C(5)﻿(ab): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 47C(5)﻿(b): repealed, on 5 October 2021, by section 29 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 47C(5)﻿(d): substituted, on 1 December 2009, by section 220 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

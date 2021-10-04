@@ -6,9 +6,9 @@
 
     - **(i)** the Customs and Excise Act 2018; or
 
-    - **(ia)** subpart 6 of Part 2 and sections 114 and 115 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
+    - **(ia)** subpart 6 of Part 2 and sections 114 and 115 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; and
 
-    - **(ii)** Part 5 of the Financial Transactions Reporting Act 1996 (which relates to reporting of imports and exports of cash); and
+    - **(ii)**
 
   - **(b)** the goods are in New Zealand and he or she is satisfied that they either—
 
@@ -39,6 +39,8 @@
 - Section 47A: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 47A(1)﻿(a)﻿(i): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 47A(1)﻿(a)﻿(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 47(1)﻿(a)﻿(ia): amended, on 5 October 2021, by section 27(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 47A(1)﻿(a)﻿(ii): repealed, on 5 October 2021, by section 27(2) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 47A(1)﻿(c)﻿(ii): amended, on 20 November 2007, by section 25(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 47A(1)﻿(d)﻿(ii): substituted, on 20 November 2007, by section 25(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 47A(2): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).

@@ -10,7 +10,7 @@
 
   - **(a)** possessing or controlling, or having an interest in, property to which section 9 applies as a result of the designation; or
 
-  - **(b)** making available property or services to which section 10 applies as a result of the designation; or
+  - **(b)** making available property or support to which section 10 applies as a result of the designation; or
 
   - **(c)** having an especially close association with the designated entity or its interests or objectives.
 
@@ -23,3 +23,7 @@
 - **(4)** However, the Prime Minister may not refuse an application to revoke a designation under section 20 or section 22 without having first consulted with the Attorney-General about the proposed refusal.
 
 - **(5)** Except as provided in subsection (4), subsection (1) overrides every other provision of this Act.
+
+## History
+
+- Section 34(2)﻿(b): amended, on 5 October 2021, by section 23 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

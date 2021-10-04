@@ -12,11 +12,19 @@
 - [Section 3: Purpose of this Act](sections/0003-purpose-of-this-act.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Terrorist act defined](sections/0005-terrorist-act-defined.md)
+- [Section 5A: Carrying out and facilitating terrorist acts](sections/0005a-carrying-out-and-facilitating-terrorist-acts.md)
+- [Section 5B: Transitional, savings, and related provisions](sections/0005b-transitional-savings-and-related-provisions.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 ### Part 2: Suppression of terrorism
 
 > Heading: inserted, on 20 November 2007, by section 6 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+> Heading: amended, on 5 October 2021, by section 12 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+> Heading: amended, on 5 October 2021, by section 14 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+> Heading: inserted, on 5 October 2021, by section 15 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 > Heading: inserted, on 18 January 2004, by section 5 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
@@ -26,12 +34,15 @@
 
 > Heading: inserted, on 20 November 2007, by section 13 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
+> Heading: inserted, on 5 October 2021, by section 16 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
 > Heading: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 
 *Terrorist act*
 
-- [Section 6A: Terrorist act](sections/0006a-terrorist-act.md)
+- [Section 6A: Terrorist act: credible threat, attempt, and carrying out](sections/0006a-terrorist-act-credible-threat-attempt-and-carrying-out.md)
+- [Section 6B: Terrorist act: planning or other preparations to carry out](sections/0006b-terrorist-act-planning-or-other-preparations-to-carry-out.md)
 
 *Terrorist bombing*
 
@@ -39,17 +50,17 @@
 
 *Financing of terrorism*
 
-- [Section 8: Financing of terrorism](sections/0008-financing-of-terrorism.md)
+- [Section 8: Financing of, or provision of material support for, terrorism](sections/0008-financing-of-or-provision-of-material-support-for-terrorism.md)
 
 *Dealing with property*
 
 - [Section 9: Prohibition on dealing with property of, or derived or generated from property of, designated terrorist entity](sections/0009-prohibition-on-dealing-with-property-of-or-derived-or-generated-from-p.md)
 
-*Making property, or financial or related services, available*
+*Making property, or material support, available*
 
-- [Section 10: Prohibition on making property, or financial or related services, available to designated terrorist entity](sections/0010-prohibition-on-making-property-or-financial-or-related-services-availa.md)
+- [Section 10: Prohibition on making property, or material support, available to designated terrorist entity](sections/0010-prohibition-on-making-property-or-material-support-available-to-design.md)
 
-*Authorisations to deal with property, or to make property, or financial or related services, available*
+*Authorisations to deal with property, or to make property, or material support, available*
 
 - [Section 11: Authorisations by Prime Minister](sections/0011-authorisations-by-prime-minister.md)
 
@@ -60,6 +71,10 @@
 *Participation in terrorist groups*
 
 - [Section 13: Participating in terrorist groups](sections/0013-participating-in-terrorist-groups.md)
+
+*Weapons training or combat training for terrorist purposes*
+
+- [Section 13AA: Providing or receiving weapons training or combat training for terrorist purposes](sections/0013aa-providing-or-receiving-weapons-training-or-combat-training-for-terrori.md)
 
 *Harbouring or concealing terrorists*
 
@@ -78,12 +93,16 @@
 
 - [Section 13E: Offences involving radioactive material and radioactive devices](sections/0013e-offences-involving-radioactive-material-and-radioactive-devices.md)
 
+*Travelling intending to commit specified offence*
+
+- [Section 13F: Travelling intending to commit specified offence](sections/0013f-travelling-intending-to-commit-specified-offence.md)
+
 *Extraterritorial jurisdiction*
 
 - [Section 14: Offences also apply in certain cases outside New Zealand](sections/0014-offences-also-apply-in-certain-cases-outside-new-zealand.md)
 - [Section 15: Offences apply to acts outside New Zealand by New Zealand citizens or on New Zealand aircraft and ships](sections/0015-offences-apply-to-acts-outside-new-zealand-by-new-zealand-citizens-or.md)
 - [Section 16: Further acts outside New Zealand to which terrorist bombing applies](sections/0016-further-acts-outside-new-zealand-to-which-terrorist-bombing-applies.md)
-- [Section 17: Further acts outside New Zealand to which financing of terrorism applies](sections/0017-further-acts-outside-new-zealand-to-which-financing-of-terrorism-appli.md)
+- [Section 17: Further acts outside New Zealand to which financing of, or provision of material support for, terrorism applies](sections/0017-further-acts-outside-new-zealand-to-which-financing-of-or-provision-of.md)
 - [Section 18: Offences also apply to acts outside New Zealand if alleged offender is in New Zealand and is not extradited](sections/0018-offences-also-apply-to-acts-outside-new-zealand-if-alleged-offender-is.md)
 - [Section 19: Application of Crimes Act 1961](sections/0019-application-of-crimes-act-1961.md)
 
@@ -100,7 +119,7 @@
 *Further provisions relating to interim and final designations*
 
 - [Section 24: Entity or property need not be in New Zealand](sections/0024-entity-or-property-need-not-be-in-new-zealand.md)
-- [Section 25: Carrying out and facilitating terrorist acts](sections/0025-carrying-out-and-facilitating-terrorist-acts.md)
+- [Section 25: Carrying out and facilitating terrorist acts](sections/0025-carrying-out-and-facilitating-terrorist-acts.md) *(repealed)*
 - [Section 26: Content of notice to designated entity](sections/0026-content-of-notice-to-designated-entity.md)
 - [Section 27: Content of notice to public and others](sections/0027-content-of-notice-to-public-and-others.md)
 - [Section 28: Further notification of making of designation](sections/0028-further-notification-of-making-of-designation.md)
@@ -137,7 +156,7 @@
 *Customs' powers in relation to certain property*
 
 - [Section 47A: Detention of goods suspected to be terrorist property](sections/0047a-detention-of-goods-suspected-to-be-terrorist-property.md)
-- [Section 47B: Return of cash necessary to satisfy essential human needs](sections/0047b-return-of-cash-necessary-to-satisfy-essential-human-needs.md)
+- [Section 47B: Return of cash necessary to satisfy basic needs](sections/0047b-return-of-cash-necessary-to-satisfy-basic-needs.md)
 - [Section 47C: Further provisions about detention under section 47A](sections/0047c-further-provisions-about-detention-under-section-47a.md)
 - [Section 47D: Return of goods detained under section 47A](sections/0047d-return-of-goods-detained-under-section-47a.md)
 - [Section 47E: Extension of 7-day period in section 47D(1)﻿(a)](sections/0047e-extension-of-7-day-period-in-section-47d-1-a.md)
@@ -170,6 +189,16 @@
 ### Part 3: Miscellaneous provisions
 
 > Heading: repealed, on 20 November 2007, by section 38 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+> Heading: amended, on 5 October 2021, by section 33 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+> Heading: repealed, on 5 October 2021, by section 34 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+> Heading: repealed, on 5 October 2021, by section 34 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+> Heading: repealed, on 5 October 2021, by section 34 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+
+> Heading: repealed, on 5 October 2021, by section 34 of the Counter-Terrorism Legislation Act 2021 (2021 No 37)
 
 > Heading: repealed, on 1 December 2009, pursuant to section 225 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
@@ -204,27 +233,27 @@
 
 - [Section 73: Regulations](sections/0073-regulations.md)
 
-*Revocations and saving and transitional provision*
+*Revocations*
 
 - [Section 74: Revocations](sections/0074-revocations.md)
 - [Section 75: Saving and transitional provision relating to specified entities](sections/0075-saving-and-transitional-provision-relating-to-specified-entities.md) *(repealed)*
 
 *Amendment to Extradition Act 1999*
 
-- [Section 76: Amendment to Extradition Act 1999](sections/0076-amendment-to-extradition-act-1999.md)
+- [Section 76: Amendment to Extradition Act 1999](sections/0076-amendment-to-extradition-act-1999.md) *(repealed)*
 
 *Amendment to Financial Transactions Reporting Act 1996*
 
-- [Section 77: Amendment to Financial Transactions Reporting Act 1996](sections/0077-amendment-to-financial-transactions-reporting-act-1996.md)
+- [Section 77: Amendment to Financial Transactions Reporting Act 1996](sections/0077-amendment-to-financial-transactions-reporting-act-1996.md) *(repealed)*
 
 *Amendment to Immigration Act 1987*
 
-- [Section 78: Amendment to Immigration Act 1987](sections/0078-amendment-to-immigration-act-1987.md)
+- [Section 78: Amendment to Immigration Act 1987](sections/0078-amendment-to-immigration-act-1987.md) *(repealed)*
 
 *Amendments to Mutual Assistance in Criminal Matters Act 1992*
 
-- [Section 79: Schedule amended to refer to Bombings Convention](sections/0079-schedule-amended-to-refer-to-bombings-convention.md)
-- [Section 80: Schedule amended to refer to Financing Convention](sections/0080-schedule-amended-to-refer-to-financing-convention.md)
+- [Section 79: Schedule amended to refer to Bombings Convention](sections/0079-schedule-amended-to-refer-to-bombings-convention.md) *(repealed)*
+- [Section 80: Schedule amended to refer to Financing Convention](sections/0080-schedule-amended-to-refer-to-financing-convention.md) *(repealed)*
 
 *Amendment to Proceeds of Crime Act 1991*
 
@@ -232,6 +261,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: International Convention for the Suppression of Terrorist Bombings](schedules/0001-international-convention-for-the-suppression-of-terrorist-bombings.md)
 - [Schedule 2: International Convention for the Suppression of the Financing of Terrorism](schedules/0002-international-convention-for-the-suppression-of-the-financing-of-terro.md)
 - [Schedule 2A: Convention on the Physical Protection of Nuclear Material and Nuclear Facilities](schedules/0002a-convention-on-the-physical-protection-of-nuclear-material-and-nuclear.md)
@@ -242,4 +272,6 @@
 - [Schedule 4A: United Nations Security Council Resolution 1267 (1999)](schedules/0004a-united-nations-security-council-resolution-1267-1999.md)
 - [Schedule 4B: United Nations Security Council Resolution 1333 (2000)](schedules/0004b-united-nations-security-council-resolution-1333-2000.md)
 - [Schedule 4C: United Nations Security Council Resolution 1390 (2002)](schedules/0004c-united-nations-security-council-resolution-1390-2002.md)
+- [Schedule 4D: United Nations Security Council Resolution 2178 (2014)](schedules/0004d-united-nations-security-council-resolution-2178-2014/index.md)
+- [Schedule 4E: Applicable maximum penalties for offence against section 13F(1)](schedules/0004e-applicable-maximum-penalties-for-offence-against-section-13f-1.md)
 - [Schedule 5: Details to be included in suspicious property reports](schedules/0005-details-to-be-included-in-suspicious-property-reports/index.md)

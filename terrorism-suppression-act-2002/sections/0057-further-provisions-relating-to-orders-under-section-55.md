@@ -6,9 +6,9 @@ The following sections of the Criminal Proceeds (Recovery) Act 2009 and the Sent
 
   - **(i)** the reference in section 73(2) to the Official Assignee must be read as a reference to the Attorney-General, and the property may be disposed of or otherwise dealt with in accordance with any direction of the Attorney-General; and
 
-  - **(ii)** references in section 73 to an instrument forfeiture order must be read as reference to an order under section 35(2) or section 55 of this Act:
+  - **(ii)** references in section 73 to an instrument forfeiture order must be read as reference to an order under section 55 of this Act:
 
-- **(b)** section 85 of the Criminal Proceeds (Recovery) Act 2009 (which relates to the Official Assignee discharging the order), except that the relevant appeal period in relation to the making of an order under section 35(2) or section 55 of this Act means the period ending—
+- **(b)** section 85 of the Criminal Proceeds (Recovery) Act 2009 (which relates to the Official Assignee discharging the order), except that the relevant appeal period in relation to the making of an order under section 55 of this Act means the period ending—
 
   - **(i)** when the time for bringing an appeal against the decision of the court expires, if no such appeal has been brought; or
 
@@ -19,3 +19,5 @@ The following sections of the Criminal Proceeds (Recovery) Act 2009 and the Sent
 ## History
 
 - Section 57: substituted, on 1 December 2009, by section 223 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 57(a)﻿(ii): amended, on 5 October 2021, by section 30 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 57(b): amended, on 5 October 2021, by section 30 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

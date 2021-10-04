@@ -6,4 +6,8 @@
 
   - **(a)** who may possess property which may be property to which section 9(1) relates; or
 
-  - **(b)** who may make available property or services to which section 10(1) may relate).
+  - **(b)** who may make available property or support to which section 10(1) may relate).
+
+## History
+
+- Section 28(2)﻿(b): amended, on 5 October 2021, by section 22 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

@@ -10,23 +10,49 @@
 
   **Al-Qaida** means the Al-Qaida organisation
 
-  **Al-Qaida and the Taliban Sanctions Resolutions** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999 and its successor resolutions, including Resolution 1333 (2000) of 19 December 2000 and Resolution 1390 (2002) of 16 January 2002
+  **Al-Qaida entity**, for a measure that is set out, or referred to, in 1 or more ISIL (Da’esh) and Al-Qaida Sanctions Resolutions, and that is provided for in this Act, means Al-Qaida, or an entity that is not Al-Qaida but is designated, by or under those resolutions, as an entity that is—
 
-  **Al-Qaida entity**, for a measure that is set out, or referred to, in 1 or more Al-Qaida and the Taliban Sanctions Resolutions, and that is provided for in this Act, means Al-Qaida, or an entity that is not Al-Qaida but is designated, by or under those resolutions, as an entity that is—
-
-  - **(a)** associated with Usama bin Laden; and
+  - **(a)** associated with Al-Qaida; and
 
   - **(b)** an entity to which that measure is to be applied
 
   **Anti-terrorism Resolution** means Resolution 1373 (2001) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 28 September 2001, a copy of which is set out in Schedule 4
 
+  **basic needs** include, without limitation, needs satisfied by cash, funds, property, or support for all or any of the following:
+
+  - **(a)** foodstuffs:
+
+  - **(b)** rent or mortgage:
+
+  - **(c)** medicines or medical treatment:
+
+  - **(d)** taxes, insurance premiums, or public utility charges:
+
+  - **(e)** reasonable professional fees, and reimbursement of incurred expenses, associated with the provision of legal services:
+
+  - **(f)** fees or service charges for routine holding or maintenance of frozen funds or other financial assets or economic resources
+
   **Bombings Convention** means the International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997, a copy of the English text of which is set out in Schedule 1
 
-  **carried out**, in relation to a terrorist act, has the meaning given to it in section 25(1)
+  **carried out**, in relation to a terrorist act,—
+
+  - **(a)** has the meaning given to it in section 5A(1); but
+
+  - **(b)** in section 6A(1), has, despite section 5A(1), only the narrower meaning given to it in section 6A(2)
 
   **classified security information** has the meaning given to it in section 32(1)
 
   **country** includes any State, territory, province, or other part of a country
+
+  **critical infrastructure** means all or any of the following that provide the essential services of a population:
+
+  - **(a)** assets:
+
+  - **(b)** facilities:
+
+  - **(c)** networks:
+
+  - **(d)** systems
 
   **deal with**, in relation to any property,—
 
@@ -54,13 +80,13 @@
 
     - **(ii)** radiation or radioactive material
 
-  **facility** and **financial institution** have the meanings referred to in section 44(5)
+  **facility** has the meaning referred to in section 44(5)
 
   **Financing Convention** means the International Convention for the Suppression of the Financing of Terrorism, adopted by the General Assembly of the United Nations at New York on 9 December 1999, a copy of the English text of which is set out in Schedule 2
 
-  **financing of terrorism**—
+  **financing of, or provision of material support for, terrorism**—
 
-  - **(a)** means an offence against section 8(1) or (2A); but
+  - **(a)** means an offence against section 8(1), (1A), (2A), or (2B); but
 
   - **(b)** despite paragraph (a), in sections 18, 68, and 69, means an offence of that kind involving a terrorist act of a kind referred to in section 5(1)﻿(b) or (c)
 
@@ -82,9 +108,49 @@
 
   **international organisation** means any organisation of States or Governments of States, or any organ or agency of any organisation of that kind
 
+  **ISIL (Da’esh)** means the splinter group of Al-Qaida known as the Islamic State in Iraq and the Levant (ISIL), also known as the Islamic State in Iraq and al Sham (ISIS), and also known as Da’esh
+
+  **ISIL (Da’esh) and Al-Qaida Sanctions Resolutions** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999 and its successor resolutions, including, without limitation,—
+
+  - **(a)** Resolution 1333 (2000) adopted on 19 December 2000; and
+
+  - **(b)** Resolution 1390 (2002) adopted on 16 January 2002; and
+
+  - **(c)** Resolution 1989 (2011) adopted on 17 June 2011; and
+
+  - **(d)** Resolution 2170 (2014) adopted on 15 August 2014; and
+
+  - **(e)** Resolution 2253 (2015) adopted on 17 December 2015
+
+  **ISIL (Da’esh) entity**, for a measure that is set out, or referred to, in 1 or more ISIL (Da’esh) and Al-Qaida Sanctions Resolutions, and that is provided for in this Act, means ISIL (Da’esh), or an entity that is not ISIL (Da’esh) but is designated, by or under those resolutions, as an entity that is—
+
+  - **(a)** associated with ISIL (Da’esh); and
+
+  - **(b)** an entity to which that measure is to be applied
+
   **make available** has the meaning given to it in section 10(6)
 
   **manufacture** means any process, including reprocessing, that produces plastic explosives
+
+  **material support**—
+
+  - **(a)** means support that does, or may, assist in, contribute to, or make easier, the carrying out of 1 or more terrorist acts; and
+
+  - **(b)** includes, without limiting the generality of paragraph (a), support that complies with that paragraph and that is all or any of the following:
+
+    - **(i)** advice given in making available financial or related services, or financial or related services:
+
+    - **(ii)** other advice, or other services, derived from acquired skills or knowledge (for example, agency, brokerage, translation, driving or pilotage, or training to impart skills):
+
+    - **(iii)** equipment, information, technology, or other property or resources (for example, false documentation or identification, communications equipment, facilities, weapons, lethal substances, explosives, or personnel (the assistance or efforts of 1 or more individuals who may be or include oneself)):
+
+    - **(iv)** accommodation, lodging, stockpiling, or storage:
+
+    - **(v)** transportation; but
+
+  - **(c)** for the purposes of section 8 and of any other legislation that mentions section 8, excludes (despite paragraphs (a) and (b) of this definition) support specified in section 8(5)
+
+  **New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
   **nuclear facility** means—
 
@@ -148,11 +214,17 @@
 
   **relevant States Parties** has the meaning given to it in section 63(2)
 
+  **reporting entity** has the meaning referred to in section 44(5)
+
   **Resolution 1267** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999, a copy of the English text of which is set out in Schedule 4A
 
   **Resolution 1333** means Resolution 1333 (2000) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 19 December 2000, a copy of the English text of which is set out in Schedule 4B
 
   **Resolution 1390** means Resolution 1390 (2002) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 16 January 2002, a copy of the English text of which is set out in Schedule 4C
+
+  **Resolution 2178 (2014)** means Resolution 2178 (2014) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 24 September 2014, a copy of which is set out in Schedule 4D
+
+  **service** has the meaning referred to in section 44(5)
 
   **specified agency** means—
 
@@ -172,17 +244,25 @@
 
   - **(d)** employees or officials of an intergovernmental organisation
 
-  **suspicious property report** means a report under section 43 and that (except as provided in section 44(2)) contains the details specified in Schedule 5
+  **suspicious activity report** has the meaning referred to in section 44(5)
 
-  **suspicious transaction report** has the meaning referred to in section 44(5)
+  **suspicious property report** means a report under section 43 and that (except as provided in section 44(2)) contains the details specified in Schedule 5
 
   **Taliban** means the Afghan faction known as the Taliban, which also calls itself the Islamic Emirate of Afghanistan
 
-  **Taliban entity**, for a measure that is set out, or referred to, in 1 or more Al-Qaida and the Taliban Sanctions Resolutions, and that is provided for in this Act, means an entity that—
+  **Taliban entity**, for a measure that is set out, or referred to, in 1 or more Taliban Sanctions Resolutions, and that is provided for in this Act, means an entity that—
 
-  - **(a)** is not Usama bin Laden, an Al-Qaida entity, or the Taliban; but
+  - **(a)** is not Al-Qaida, an Al-Qaida entity, or the Taliban; but
 
   - **(b)** is designated, by or under those resolutions, as an entity to which that measure is to be applied
+
+  **Taliban Sanctions Resolutions** means Resolution 1267 (1999) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 15 October 1999, and its successor resolutions, including, without limitation,—
+
+  - **(a)** Resolution 1333 (2000) adopted on 19 December 2000; and
+
+  - **(b)** Resolution 1390 (2002) adopted on 16 January 2002; and
+
+  - **(c)** Resolution 1988 (2011) adopted on 17 June 2011
 
   **terrorist act** is defined in section 5(1)
 
@@ -202,13 +282,17 @@
 
   **United Nations listed terrorist entity** means an entity that is—
 
-  - **(a)** Usama bin Laden; or
+  - **(a)** Al-Qaida; or
 
   - **(b)** an Al-Qaida entity; or
 
   - **(c)** the Taliban; or
 
-  - **(d)** a Taliban entity
+  - **(d)** a Taliban entity; or
+
+  - **(e)** ISIL (Da’esh); or
+
+  - **(f)** an ISIL (Da’esh) entity
 
   **unmarked**, in relation to a plastic explosive, means that has not had introduced into it at manufacture, in accordance with the technical annex to the Plastic Explosives Convention, a detection agent listed in Part 2 of that annex.
 
@@ -225,15 +309,26 @@
 ## History
 
 - Section 4(1) *Al-Qaida*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Al-Qaida and the Taliban Sanctions Resolutions*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Al-Qaida entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *Al-Qaida and the Taliban Sanctions Resolutions*: repealed, on 5 October 2021, by section 5(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *Al-Qaida entity*: replaced, on 5 October 2021, by section 5(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *basic needs*: inserted, on 5 October 2021, by section 5(2) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *carried out*: replaced, on 5 October 2021, by section 5(3) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *critical infrastructure*: inserted, on 5 October 2021, by section 5(4) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *deal with*: substituted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *designated terrorist entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *duly authorised military device*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) *duly authorised military device*: amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Section 4(1) *financing of terrorism* paragraph (a): amended, on 22 June 2005, by section 3 of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
+- Section 4(1) *facility*: inserted, on 5 October 2021, by section 5(5) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *facility* and *financial institution*: repealed, on 5 October 2021, by section 5(5) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *financing of, or provision of material support for, terrorism* (previously *financing of terrorism*): amended, on 5 October 2021, by section 5(6) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *financing of, or provision of material support for, terrorism* (previously *financing of terrorism*) paragraph (a): amended, on 5 October 2021, by section 5(7) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *intelligence and security agency* paragraph (c): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4(1) *ISIL (Da’esh)*: inserted, on 5 October 2021, by section 5(8) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *ISIL (Da’esh) and Al-Qaida Sanctions Resolutions*: inserted, on 5 October 2021, by section 5(8) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *ISIL (Da’esh) entity*: inserted, on 5 October 2021, by section 5(8) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *manufacture*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *material support*: inserted, on 5 October 2021, by section 5(9) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *New Zealand*: inserted, on 5 October 2021, by section 5(9) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *nuclear facility*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *nuclear material*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) *Nuclear Material Convention*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
@@ -245,12 +340,18 @@
 - Section 4(1) *public transportation system*: amended, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 4(1) *radioactive device*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *radioactive material*: replaced, on 8 March 2016, by section 98(2) of the Radiation Safety Act 2016 (2016 No 6).
+- Section 4(1) *reporting entity*: inserted, on 5 October 2021, by section 5(5) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *Resolution 1267*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *Resolution 1333*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *Resolution 1390*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *Resolution 2178 (2014)*: inserted, on 5 October 2021, by section 5(9) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *service*: inserted, on 5 October 2021, by section 5(5) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *State or government facility*: amended, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 4(1) *suspicious activity report*: inserted, on 5 October 2021, by section 5(5) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *suspicious transaction report*: repealed, on 5 October 2021, by section 5(5) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *Taliban*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *Taliban entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *United Nations listed terrorist entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *Taliban entity*: replaced, on 5 October 2021, by section 5(10) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *Taliban Sanctions Resolutions*: inserted, on 5 October 2021, by section 5(10) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) *United Nations listed terrorist entity*: replaced, on 5 October 2021, by section 5(10) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) *unmarked*: added, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(3): added, on 18 January 2004, by section 4(2) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
