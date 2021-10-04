@@ -116,9 +116,11 @@
 | Abduction of child under 16 |  | section 210 |
 |  |  | *Terrorism Suppression Act 2002* |
 | Terrorist bombing |  | section 7 |
-| Financing of terrorism |  | section 8 |
+| Financing of, or provision of material support for, terrorism |  | section 8 |
 | Recruiting members of terrorist groups |  | section 12 |
 | Participating in terrorist groups |  | section 13 |
+
+> Schedule 1 Part 2: amended, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 > Schedule 1 Part 2: amended, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
 

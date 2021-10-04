@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Counter-Terrorism Legislation Act 2021 (2021 No 37): section 57
+
 Privacy Act 2020 (2020 No 31): section 217
 
 Arms Legislation Act 2020 (2020 No 23): section 109
