@@ -2,13 +2,13 @@
 
 - **(1)** The Minister may decide to take any action specified in subsection (3) in relation to a person if the Minister has reasonable cause to believe—
 
-  - **(a)** the person is a danger to the security of New Zealand because the person intends to engage in, or facilitate,—
+  - **(a)** the person is a danger to the security of New Zealand because the person intends to—
 
-    - **(i)** a terrorist act within the meaning of section 5 of the Terrorism Suppression Act 2002; or
+    - **(i)** carry out, or facilitate, a terrorist act (within the meanings of those terms or expressions in sections 5 and 5A of the Terrorism Suppression Act 2002); or
 
-    - **(ii)** the proliferation of weapons of mass destruction; or
+    - **(ii)** engage in, or facilitate, the proliferation of weapons of mass destruction; or
 
-    - **(iii)** any other unlawful activity designed or likely to cause serious economic damage to New Zealand, carried out for the purpose of commercial or economic gain; and
+    - **(iii)** engage in, or facilitate, any other unlawful activity designed or likely to cause serious economic damage to New Zealand, carried out for the purpose of commercial or economic gain; and
 
   - **(b)** the taking of that action will prevent or effectively impede the ability of the person to do any of the activities specified in paragraph (a); and
 
@@ -16,11 +16,11 @@
 
 - **(2)** The Minister may also decide to take any action specified in subsection (3) in relation to a person if the Minister has reasonable cause to believe—
 
-  - **(a)** the person is a danger to the security of a country other than New Zealand because the person intends to engage in, or facilitate,—
+  - **(a)** the person is a danger to the security of a country other than New Zealand because the person intends to—
 
-    - **(i)** a terrorist act within the meaning of section 5 of the Terrorism Suppression Act 2002; or
+    - **(i)** carry out, or facilitate, a terrorist act (within the meanings of those terms or expressions in sections 5 and 5A of the Terrorism Suppression Act 2002); or
 
-    - **(ii)** the proliferation of weapons of mass destruction; and
+    - **(ii)** engage in, or facilitate, the proliferation of weapons of mass destruction; and
 
   - **(b)** the taking of that action will prevent or effectively impede the ability of the person to do either of the activities specified in paragraph (a); and
 
@@ -63,3 +63,5 @@
 ## History
 
 - Section 27GA: inserted, on 1 April 2017, by section 303 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 27GA(1)﻿(a): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 27GA(2)﻿(a): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

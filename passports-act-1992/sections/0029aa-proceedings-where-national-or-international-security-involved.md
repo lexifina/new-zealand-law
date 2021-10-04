@@ -8,7 +8,7 @@
 
   - **(c)** an appeal under section 28 or 29 relating to a decision of the Minister to refuse to issue a certificate of identity under section 16 or an emergency travel document under section 23, where the Minister certifies that he or she had reasonable cause to believe—
 
-    - **(i)** the person concerned was a danger to the security of New Zealand or another country because the person intended to engage in, or facilitate, an activity of a kind described in section 27GA(1)﻿(a) or (2)﻿(a); and
+    - **(i)** the person concerned was a danger to the security of New Zealand or another country because the person intended to carry out, engage in, or facilitate, an activity of a kind described in section 27GA(1)﻿(a) or (2)﻿(a); and
 
     - **(ii)** the refusal to issue the certificate of identity or emergency travel document concerned would prevent or effectively impede the ability of the person to carry out that intended activity; and
 
@@ -22,7 +22,7 @@
 
   - **(b)** the information reasonably supports a finding that—
 
-    - **(i)** the person concerned is a danger to the security of New Zealand or another country because the person intends to engage in, or facilitate, an activity of a kind described in section 27GA(1)﻿(a) or (2)﻿(a); and
+    - **(i)** the person concerned is a danger to the security of New Zealand or another country because the person intends to carry out, engage in, or facilitate, an activity of a kind described in section 27GA(1)﻿(a) or (2)﻿(a); and
 
     - **(ii)** the refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out that intended activity; and
 
@@ -36,7 +36,7 @@
 
   - **(a)** relevant to whether there are or may be grounds for believing that—
 
-    - **(i)** the person concerned is a danger to the security of New Zealand or another country because the person intends to engage in, or facilitate, an activity of a kind described in section 27GA(1)﻿(a) or (2)﻿(a); or
+    - **(i)** the person concerned is a danger to the security of New Zealand or another country because the person intends to carry out, engage in, or facilitate, an activity of a kind described in section 27GA(1)﻿(a) or (2)﻿(a); and
 
     - **(ii)** the refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out the intended activity; or
 
@@ -73,5 +73,8 @@
 - Section 29AA: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).
 - Section 29AA heading: replaced, on 1 April 2017, by section 308(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 29AA(1): replaced, on 1 April 2017, by section 308(2) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 29AA(1)﻿(c)﻿(i): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 29AA(2): replaced, on 1 April 2017, by section 308(2) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 29AA(2)﻿(b)﻿(i): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 29AA(5)﻿(a): replaced, on 1 April 2017, by section 308(3) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 29AA(5)﻿(a)﻿(i): replaced, on 5 October 2021, by section 57 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
