@@ -15,6 +15,7 @@
 - [Section 6: Meaning of relevant person](sections/0006-meaning-of-relevant-person.md)
 - [Section 7: Duty to have regard to specified aspects of evidence relied on](sections/0007-duty-to-have-regard-to-specified-aspects-of-evidence-relied-on.md)
 - [Section 8: Meaning of engagement in terrorism-related activities](sections/0008-meaning-of-engagement-in-terrorism-related-activities.md)
+- [Section 8A: Meaning of terrorism-related New Zealand offence](sections/0008a-meaning-of-terrorism-related-new-zealand-offence.md)
 - [Section 9: Status of examples](sections/0009-status-of-examples.md)
 - [Section 10: Transitional, savings, and related provisions](sections/0010-transitional-savings-and-related-provisions.md)
 - [Section 11: Act binds the Crown](sections/0011-act-binds-the-crown.md)
@@ -30,8 +31,10 @@
 *Application*
 
 - [Section 14: Application required](sections/0014-application-required.md)
-- [Section 15: Application for interim control order](sections/0015-application-for-interim-control-order.md)
-- [Section 16: Application for final control order](sections/0016-application-for-final-control-order.md)
+- [Section 15: Application for interim control order in respect of relevant returner](sections/0015-application-for-interim-control-order-in-respect-of-relevant-returner.md)
+- [Section 16: Application for final control order in respect of relevant returner](sections/0016-application-for-final-control-order-in-respect-of-relevant-returner.md)
+- [Section 16A: Application for interim control order in respect of relevant offender](sections/0016a-application-for-interim-control-order-in-respect-of-relevant-offender.md)
+- [Section 16B: Application for final control order in respect of relevant offender](sections/0016b-application-for-final-control-order-in-respect-of-relevant-offender.md)
 
 *Requirements that may be imposed*
 

@@ -4,14 +4,21 @@
 
 - **(2)** The control order must be served,—
 
-  - **(a)** if practicable, on P’s arrival in New Zealand; or
+  - **(a)** if P is a relevant returner, and if practicable, on P’s arrival in New Zealand; or
 
-  - **(b)** if service on P’s arrival in New Zealand is not practicable, as soon as is reasonably practicable after P’s arrival in New Zealand; but
+  - **(b)** if P is a relevant returner, and if service on P’s arrival in New Zealand is not practicable, as soon as is reasonably practicable after P’s arrival in New Zealand; but
 
   - **(c)** in any event, not later than 12 months after the control order is made.
 
 - **(3)** The control order and its requirements expire if the control order is not served within that 12-month period, but its expiry does not prevent another control order being applied for and made in respect of the same relevant person based on engagement in 1 or both of the following:
 
-  - **(a)** the same terrorism-related activities in a foreign country:
+  - **(a)** the same terrorism-related activities in a foreign country or, as the case requires, the same terrorism-related New Zealand offence:
 
-  - **(b)** later and different terrorism-related activities in a foreign country.
+  - **(b)** later and different terrorism-related activities in a foreign country or, as the case requires, a later and different terrorism-related New Zealand offence.
+
+## History
+
+- Section 21(2)﻿(a): replaced, on 5 October 2021, by section 52(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 21(2)﻿(b): replaced, on 5 October 2021, by section 52(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 21(3)﻿(a): amended, on 5 October 2021, by section 52(2) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 21(3)﻿(b): amended, on 5 October 2021, by section 52(3) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

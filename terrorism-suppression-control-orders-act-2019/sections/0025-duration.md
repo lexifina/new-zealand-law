@@ -4,7 +4,7 @@
 
   - **(a)** a final control order that replaces the order is made by the court and served on the relevant person; or
 
-  - **(b)** no application for a final control order that replaces the order is made within the applicable period (*see* section 16(1)﻿(b)); or
+  - **(b)** no application for a final control order that replaces the order is made within the applicable period (*see* section 16(1)﻿(b) or 16B(1)﻿(b)); or
 
   - **(c)** an application of that kind made within that period is withdrawn, or is finally determined by the court refusing a final control order.
 
@@ -14,6 +14,14 @@
 
 - **(4)** Those 2 years include, for a final control order that replaces an interim control order, the period the interim control order has effect.
 
+- **(4A)** Those 2 years exclude, for a final control order in respect of a relevant offender, any period on or before their statutory release date, or their last day as an offender who is subject to release conditions, for the 1 or more sentences of imprisonment mentioned in section 6(5)﻿(c).
+
 - **(5)** Those 2 years exclude, for a final control order, any period during which both the order and its requirements are wholly suspended under section 28.
 
-- **(6)** A final control order expires (subject to earlier variation, discharge, or expiry of the order or its requirements and to section 26(2)) at the end of its duration, but its expiry does not prevent another control order being applied for and made in respect of the same relevant person but based on engagement in later and different terrorism-related activities in a foreign country.
+- **(6)** A final control order expires (subject to earlier variation, discharge, or expiry of the order or its requirements and to section 26(2)) at the end of its duration, but its expiry does not prevent another control order being applied for and made in respect of the same relevant person but based on engagement in later and different terrorism-related activities in a foreign country or terrorism-related New Zealand offence.
+
+## History
+
+- Section 25(1)﻿(b): amended, on 5 October 2021, by section 53(1) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 25(4A): inserted, on 5 October 20212, by section 53(2) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 25(6): amended, on 5 October 2021, by section 53(3) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).

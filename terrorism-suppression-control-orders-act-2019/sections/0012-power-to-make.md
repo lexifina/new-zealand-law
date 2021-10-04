@@ -2,7 +2,7 @@
 
 - **(1)** The court may make an order—
 
-  - **(a)** in respect of a person who the court is satisfied is a relevant person (*see* sections 6, 7, and 8); and
+  - **(a)** in respect of a person who the court is satisfied is a relevant person (*see* sections 6(1AA), 7, 8, and 8A); and
 
   - **(b)** imposing requirements on the relevant person for the purposes stated in section 3(a) to (c).
 
@@ -25,3 +25,7 @@
   - **(b)** consider whether requirements are justified limits on rights and freedoms in the New Zealand Bill of Rights Act 1990, and consider any other matters the court thinks relevant; and
 
   - **(c)** comply with section 17 and with the limits in sections 18, 19, and 20.
+
+## History
+
+- Section 12(1)﻿(a): amended, on 5 October 2021, by section 48 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
