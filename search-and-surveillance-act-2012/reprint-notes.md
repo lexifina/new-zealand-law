@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Counter-Terrorism Legislation Act 2021 (2021 No 37):
+Part 2 subpart 1
+
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): section 30
 
 Privacy Act 2020 (2020 No 31): section 217

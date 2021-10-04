@@ -10,7 +10,7 @@
 
   - **(a)** the enforcement officer has reasonable grounds—
 
-    - **(i)** to suspect that an offence punishable by a term of imprisonment of 14 years or more has been, is being, or is about to be committed; and
+    - **(i)** to suspect that an offence punishable by a term of imprisonment of 14 years or more or an offence against section 6B(1) (terrorist act: planning or other preparations to carry out) of the Terrorism Suppression Act 2002 has been, is being, or is about to be committed; and
 
     - **(ii)** to believe that use of the surveillance device would obtain evidential material in relation to the offence:
 
@@ -53,3 +53,7 @@
   - **(c)** temporarily remove any vehicle or other thing from any place where it is found and return it to that place.
 
 - **(4)** This section is subject to section 45.
+
+## History
+
+- Section 48(2)﻿(a)﻿(i): amended, on 5 October 2021, by section 42 of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
