@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): section 16
+
 Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25): sections 4–8, 14
 
 Social Security (Rates of Main Benefits) Order 2021

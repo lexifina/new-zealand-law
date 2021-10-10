@@ -158,3 +158,12 @@
 - [Clause 86: Transitional provision relating to eligibility criteria for child disability allowance](0086-transitional-provision-relating-to-eligibility-criteria-for-child-disa.md)
 - [Clause 87: Transitional provision relating to holiday allowance](0087-transitional-provision-relating-to-holiday-allowance.md)
 - [Clause 88: Transitional provision relating to birthday allowance](0088-transitional-provision-relating-to-birthday-allowance.md)
+
+### Part 7: Provisions relating to Social Security (Subsequent Child Policy Removal) Amendment Act 2021
+
+> Schedule 1 Part 7: inserted, on 11 October 2021, by section 16 of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+- [Clause 89: Definitions for this Part](0089-definitions-for-this-part.md)
+- [Clause 90: How MSD must decide transition period benefit application](0090-how-msd-must-decide-transition-period-benefit-application.md)
+- [Clause 91: How MSD must, after the changeover, treat existing affected caregiver](0091-how-msd-must-after-the-changeover-treat-existing-affected-caregiver.md)
+- [Clause 92: How MSD must respond to transition period change of circumstances](0092-how-msd-must-respond-to-transition-period-change-of-circumstances.md)
