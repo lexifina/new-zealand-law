@@ -1,14 +1,159 @@
-# Schedule
+# Schedule : Rome Statute of the International Criminal Court*
 
-*Made under s 2*
-
-### Rome Statute of the International Criminal Court*
+*Made under s 4*
 
 ### Contents
 
-*[*This table is not part of the Statute and is included for convenience*]*
+[*This table is not part of the Statute and is included for convenience*]
 
-Preamble*The States Parties to this Statute,**Conscious* that all peoples are united by common bonds, their cultures pieced together in a shared heritage, and concerned that this delicate mosaic may be shattered at any time,*Mindful* that during this century millions of children, women and men have been victims of unimaginable atrocities that deeply shock the conscience of humanity,*Recognizing* that such grave crimes threaten the peace, security and well-being of the world,*Affirming* that the most serious crimes of concern to the international community as a whole must not go unpunished and that their effective prosecution must be ensured by taking measures at the national level and by enhancing international cooperation,*Determined* to put an end to impunity for the perpetrators of these crimes and thus to contribute to the prevention of such crimes,*Recalling* that it is the duty of every State to exercise its criminal jurisdiction over those responsible for international crimes,*Reaffirming* the Purposes and Principles of the Charter of the United Nations, and in particular that all States shall refrain from the threat or use of force against the territorial integrity or political independence of any State, or in any other manner inconsistent with the Purposes of the United Nations,*Emphasizing* in this connection that nothing in this Statute shall be taken as authorizing any State Party to intervene in an armed conflict or in the internal affairs of any State,*Determined* to these ends and for the sake of present and future generations, to establish an independent permanent International Criminal Court in relationship with the United Nations system, with jurisdiction over the most serious crimes of concern to the international community as a whole,*Emphasizing* that the International Criminal Court established under this Statute shall be complementary to national criminal jurisdictions,*Resolved* to guarantee lasting respect for and the enforcement of international justice,*Have agreed as follows:*
+|  | Preamble |  |
+| --- | --- | --- |
+|  | *Part 1* *Establishment of the Court* |  |
+|  | Article 1—The Court |  |
+|  | Article 2—Relationship of the Court with the United Nations |  |
+|  | Article 3—Seat of the Court |  |
+|  | Article 4—Legal status and powers of the Court |  |
+|  | *Part 2* *Jurisdiction, admissibility and applicable law* |  |
+|  | Article 5—Crimes within the jurisdiction of the Court |  |
+|  | Article 6—Genocide |  |
+|  | Article 7—Crimes against humanity |  |
+|  | Article 8—War crimes |  |
+|  | Article 8 *bis*—Crime of aggression |  |
+|  | Article 9—Elements of Crimes |  |
+|  | Article 10 |  |
+|  | Article 11—Jurisdiction *ratione temporis* |  |
+|  | Article 12—Preconditions to the exercise of jurisdiction |  |
+|  | Article 13—Exercise of jurisdiction |  |
+|  | Article 14—Referral of a situation by a State Party |  |
+|  | Article 15—Prosecutor |  |
+|  | Article 15 *bis*—Exercise of jurisdiction over the crime of aggression (State referral, *proprio motu*) |  |
+|  | Article 15 *ter*—Exercise of jurisdiction over the crime of aggression (Security Council referral) |  |
+|  | Article 16—Deferral of investigation or prosecution |  |
+|  | Article 17—Issues of admissibility |  |
+|  | Article 18—Preliminary rulings regarding admissibility |  |
+|  | Article 19—Challenges to the jurisdiction of the Court or the admissibility of a case |  |
+|  | Article 20—*Ne bis in idem* |  |
+|  | Article 21—Applicable law |  |
+|  | *Part 3* *General principles of criminal law* |  |
+|  | Article 22—*Nullum crimen sine lege* |  |
+|  | Article 23—*Nulla poena sine lege* |  |
+|  | Article 24—Non-retroactivity *ratione personae* |  |
+|  | Article 25—Individual criminal responsibility |  |
+|  | Article 26—Exclusion of jurisdiction over persons under eighteen |  |
+|  | Article 27—Irrelevance of official capacity |  |
+|  | Article 28—Responsibility of commanders and other superiors |  |
+|  | Article 29—Non-applicability of statute of limitations |  |
+|  | Article 30—Mental element |  |
+|  | Article 31—Grounds for excluding criminal responsibility |  |
+|  | Article 32—Mistake of fact or mistake of law |  |
+|  | Article 33—Superior orders and prescription of law |  |
+|  | *Part 4* *Composition and administration of the Court* |  |
+|  | Article 34—Organs of the Court |  |
+|  | Article 35—Services of judges |  |
+|  | Article 36—Qualifications, nomination and election of judges |  |
+|  | Article 37—Judicial vacancies |  |
+|  | Article 38—The Presidency |  |
+|  | Article 39—Chambers |  |
+|  | Article 40—Independence of the judges |  |
+|  | Article 41—Excusing and disqualification of judges |  |
+|  | Article 42—The Office of the Prosecutor |  |
+|  | Article 43—The Registry |  |
+|  | Article 44—Staff |  |
+|  | Article 45—Solemn undertaking |  |
+|  | Article 46—Removal from office |  |
+|  | Article 47—Disciplinary measures |  |
+|  | Article 48—Privileges and immunities |  |
+|  | Article 49—Salaries, allowances and expenses |  |
+|  | Article 50—Official and working languages |  |
+|  | Article 51—Rules of Procedure and Evidence |  |
+|  | Article 52—Regulations of the Court |  |
+|  | *Part 5* *Investigation and prosecution* |  |
+|  | Article 53—Initiation of an investigation |  |
+|  | Article 54—Duties and powers of the Prosecutor with respect to investigations |  |
+|  | Article 55—Rights of persons during an investigation |  |
+|  | Article 56—Role of the Pre-Trial Chamber in relation to a unique investigative opportunity |  |
+|  | Article 57—Functions and powers of the Pre-Trial Chamber |  |
+|  | Article 58—Issuance by the Pre-Trial Chamber of a warrant of arrest or a summons to appear |  |
+|  | Article 59—Arrest proceedings in the custodial State |  |
+|  | Article 60—Initial proceedings before the Court |  |
+|  | Article 61—Confirmation of the charges before trial |  |
+|  | *Part 6* *The Trial* |  |
+|  | Article 62—Place of trial |  |
+|  | Article 63—Trial in the presence of the accused |  |
+|  | Article 64—Functions and powers of the Trial Chamber |  |
+|  | Article 65—Proceedings on an admission of guilt |  |
+|  | Article 66—Presumption of innocence |  |
+|  | Article 67—Rights of the accused |  |
+|  | Article 68—Protection of the victims and witnesses and their participation in the proceedings |  |
+|  | Article 69—Evidence |  |
+|  | Article 70—Offences against the administration of justice |  |
+|  | Article 71—Sanctions for misconduct before the Court |  |
+|  | Article 72—Protection of national security information |  |
+|  | Article 73—Third-party information or documents |  |
+|  | Article 74—Requirements for the decision |  |
+|  | Article 75—Reparations to victims |  |
+|  | Article 76—Sentencing |  |
+|  | *Part 7* *Penalties* |  |
+|  | Article 77—Applicable penalties |  |
+|  | Article 78—Determination of the sentence |  |
+|  | Article 79—Trust Fund |  |
+|  | Article 80—Non-prejudice to national application of penalties and national laws |  |
+|  | *Part 8* *Appeal and revision* |  |
+|  | Article 81—Appeal against decision of acquittal or conviction or against sentence |  |
+|  | Article 82—Appeal against other decisions |  |
+|  | Article 83—Proceedings on appeal |  |
+|  | Article 84—Revision of conviction or sentence |  |
+|  | Article 85—Compensation to an arrested or convicted person |  |
+|  | *Part 9* *International cooperation and judicial assistance* |  |
+|  | Article 86—General obligation to cooperate |  |
+|  | Article 87—Requests for cooperation: general provisions |  |
+|  | Article 88—Availability of procedures under national law |  |
+|  | Article 89—Surrender of persons to the Court |  |
+|  | Article 90—Competing requests |  |
+|  | Article 91—Contents of request for arrest and surrender |  |
+|  | Article 92—Provisional arrest |  |
+|  | Article 93—Other forms of cooperation |  |
+|  | Article 94—Postponement of execution of a request in respect of ongoing investigation or prosecution |  |
+|  | Article 95—Postponement of execution of a request in respect of an admissibility challenge |  |
+|  | Article 96—Contents of request for other forms of assistance under article 93 |  |
+|  | Article 97—Consultations |  |
+|  | Article 98—Cooperation with respect to waiver of immunity and consent to surrender |  |
+|  | Article 99—Execution of requests under articles 93 and 96 |  |
+|  | Article 100—Costs |  |
+|  | Article 101—Rule of speciality |  |
+|  | Article 102—Use of terms |  |
+|  | *Part 10* *Enforcement* |  |
+|  | Article 103—Role of States in enforcement of sentences of imprisonment |  |
+|  | Article 104—Change in designation of State of enforcement |  |
+|  | Article 105—Enforcement of the sentence |  |
+|  | Article 106—Supervision of enforcement of sentences and conditions of imprisonment |  |
+|  | Article 107—Transfer of the person upon completion of sentence |  |
+|  | Article 108—Limitation on the prosecution or punishment of other offences |  |
+|  | Article 109—Enforcement of fines and forfeiture measures |  |
+|  | Article 110—Review by the Court concerning reduction of sentence |  |
+|  | Article 111—Escape |  |
+|  | *Part 11* *Assembly of States Parties* |  |
+|  | Article 112—Assembly of States Parties |  |
+|  | *Part 12* *Financing* |  |
+|  | Article 113—Financial Regulations |  |
+|  | Article 114—Payment of expenses |  |
+|  | Article 115—Funds of the Court and of the Assembly of States Parties |  |
+|  | Article 116—Voluntary contributions |  |
+|  | Article 117—Assessment of contributions |  |
+|  | Article 118—Annual audit |  |
+|  | *Part 13* *Final clauses* |  |
+|  | Article 119—Settlement of disputes |  |
+|  | Article 120—Reservations |  |
+|  | Article 121—Amendments |  |
+|  | Article 122—Amendments to provisions of an institutional nature |  |
+|  | Article 123—Review of the Statute |  |
+|  | Article 124—Transitional Provision |  |
+|  | Article 125—Signature, ratification, acceptance, approval or accession |  |
+|  | Article 126—Entry into force |  |
+|  | Article 127—Withdrawal |  |
+|  | Article 128—Authentic texts |  |
+
+PreambleThe States Parties to this Statute,**Conscious** that all peoples are united by common bonds, their cultures pieced together in a shared heritage, and concerned that this delicate mosaic may be shattered at any time,**Mindful** that during this century millions of children, women and men have been victims of unimaginable atrocities that deeply shock the conscience of humanity,**Recognizing** that such grave crimes threaten the peace, security and well-being of the world,**Affirming** that the most serious crimes of concern to the international community as a whole must not go unpunished and that their effective prosecution must be ensured by taking measures at the national level and by enhancing international cooperation,**Determined** to put an end to impunity for the perpetrators of these crimes and thus to contribute to the prevention of such crimes,**Recalling** that it is the duty of every State to exercise its criminal jurisdiction over those responsible for international crimes,**Reaffirming** the Purposes and Principles of the Charter of the United Nations, and in particular that all States shall refrain from the threat or use of force against the territorial integrity or political independence of any State, or in any other manner inconsistent with the Purposes of the United Nations,**Emphasizing** in this connection that nothing in this Statute shall be taken as authorizing any State Party to intervene in an armed conflict or in the internal affairs of any State,**Determined** to these ends and for the sake of present and future generations, to establish an independent permanent International Criminal Court in relationship with the United Nations system, with jurisdiction over the most serious crimes of concern to the international community as a whole,**Emphasizing** that the International Criminal Court established under this Statute shall be complementary to national criminal jurisdictions, **Resolved** to guarantee lasting respect for and the enforcement of international justice,Have agreed as follows:
 
 ### Part 1: Establishment of the Court
 
@@ -24,7 +169,7 @@ The Court shall be brought into relationship with the United Nations through an 
 
 ### Article 3: Seat of the Court
 
-- **(1.)** The seat of the Court shall be established at The Hague in the Netherlands ( the host State).
+- **(1.)** The seat of the Court shall be established at The Hague in the Netherlands (the host State).
 
 - **(2.)** The Court shall enter into a headquarters agreement with the host State, to be approved by the Assembly of States Parties and thereafter concluded by the President of the Court on its behalf.
 
@@ -41,19 +186,16 @@ The Court shall be brought into relationship with the United Nations through an 
 
 ### Article 5: Crimes within the jurisdiction of the Court
 
-- **(1.)** The jurisdiction of the Court shall be limited to the most serious crimes of concern to the international community as a whole.
-  The Court has jurisdiction in accordance with this Statute with respect to the following crimes:
+The jurisdiction of the Court shall be limited to the most serious crimes of concern to the international community as a whole.
+The Court has jurisdiction in accordance with this Statute with respect to the following crimes:
 
-  - **(a)** The crime of genocide;
+- **(a)** The crime of genocide;
 
-  - **(b)** Crimes against humanity;
+- **(b)** Crimes against humanity;
 
-  - **(c)** War crimes;
+- **(c)** War crimes;
 
-  - **(d)** The crime of aggression.
-
-- **(2.)** The Court shall exercise jurisdiction over the crime of aggression once a provision is adopted in accordance with articles 121 and 123 defining the crime and setting out the conditions under which the Court shall exercise jurisdiction with respect to this crime.
-  Such a provision shall be consistent with the relevant provisions of the Charter of the United Nations.
+- **(d)** The crime of aggression.
 
 ### Article 6: Genocide
 
@@ -195,9 +337,15 @@ For the purpose of this Statute, genocide means any of the following acts commit
 
     - **(xxv)** Intentionally using starvation of civilians as a method of warfare by depriving them of objects indispensable to their survival, including wilfully impeding relief supplies as provided for under the Geneva Conventions;
 
-    - **(xxvi)** Conscripting or enlisting children under the age of fifteen years into the national armed forces or using them to participate actively in hostilities.
+    - **(xxvi)** Conscripting or enlisting children under the age of fifteen years into the national armed forces or using them to participate actively in hostilities;
 
-  - **(c)** In the case of an armed conflict not of an international character, serious violations of article 3 common to the four Geneva Conventions of 12 August 1949, namely, any of the following acts committed against persons taking no active part in the hostilities, including members of armed forces who have laid down their arms and those placed *hors de combat* by sickness, wounds, detention or any other cause:
+    - **(xxvii)** Employing weapons, which use microbial or other biological agents, or toxins, whatever their origin or method of production;
+
+    - **(xxviii)** Employing weapons the primary effect of which is to injure by fragments which in the human body escape detection by X-rays;
+
+    - **(xxix)** Employing laser weapons specifically designed, as their sole combat function or as one of their combat functions, to cause permanent blindness to unenhanced vision, that is to the naked eye or to the eye with corrective eyesight devices.
+
+  - **(c)** In the case of an armed conflict not of an international character, serious violations of article 3 common to the four Geneva Conventions of 12 August 1949, namely, any of the following acts committed against persons taking no active part in the hostilities, including members of armed forces who have laid down their arms and those placed hors de combat by sickness, wounds, detention or any other cause:
 
     - **(i)** Violence to life and person, in particular murder of all kinds, mutilation, cruel treatment and torture;
 
@@ -235,14 +383,49 @@ For the purpose of this Statute, genocide means any of the following acts commit
 
     - **(xii)** Destroying or seizing the property of an adversary unless such destruction or seizure be imperatively demanded by the necessities of the conflict;
 
+    - **(xiii)** Employing poison or poisoned weapons;
+
+    - **(xiv)** Employing asphyxiating, poisonous or other gases, and all analogous liquids, materials or devices;
+
+    - **(xv)** Employing bullets which expand or flatten easily in the human body, such as bullets with a hard envelope which does not entirely cover the core or is pierced with incisions;
+
+    - **(xvi)** Employing weapons, which use microbial or other biological agents, or toxins, whatever their origin or method of production;
+
+    - **(xvii)** Employing weapons the primary effect of which is to injure by fragments which in the human body escape detection by X-rays;
+
+    - **(xviii)** Employing laser weapons specifically designed, as their sole combat function or as one of their combat functions, to cause permanent blindness to unenhanced vision, that is to the naked eye or to the eye with corrective eyesight devices;
+
+    - **(xix)** Intentionally using starvation of civilians as a method of warfare by depriving them of objects indispensable to their survival, including wilfully impeding relief supplies.
+
   - **(f)** Paragraph 2 (e) applies to armed conflicts not of an international character and thus does not apply to situations of internal disturbances and tensions, such as riots, isolated and sporadic acts of violence or other acts of a similar nature.
     It applies to armed conflicts that take place in the territory of a State when there is protracted armed conflict between governmental authorities and organized armed groups or between such groups.
 
 - **(3.)** Nothing in paragraph 2 (c) and (e) shall affect the responsibility of a Government to maintain or re-establish law and order in the State or to defend the unity and territorial integrity of the State, by all legitimate means.
 
+### Article 8 *bis*: Crime of aggression
+
+- **(1.)** For the purpose of this Statute, “crime of aggression” means the planning, preparation, initiation or execution, by a person in a position effectively to exercise control over or to direct the political or military action of a State, of an act of aggression which, by its character, gravity and scale, constitutes a manifest violation of the Charter of the United Nations.
+
+- **(2.)** For the purpose of paragraph 1, “act of aggression” means the use of armed force by a State against the sovereignty, territorial integrity or political independence of another State, or in any other manner inconsistent with the Charter of the United Nations.
+  Any of the following acts, regardless of a declaration of war, shall, in accordance with United Nations General Assembly resolution 3314 (XXIX) of 14 December 1974, qualify as an act of aggression:
+
+  - **(a)** The invasion or attack by the armed forces of a State of the territory of another State, or any military occupation, however temporary, resulting from such invasion or attack, or any annexation by the use of force of the territory of another State or part thereof;
+
+  - **(b)** Bombardment by the armed forces of a State against the territory of another State or the use of any weapons by a State against the territory of another State;
+
+  - **(c)** The blockade of the ports or coasts of a State by the armed forces of another State;
+
+  - **(d)** An attack by the armed forces of a State on the land, sea or air forces, or marine and air fleets of another State;
+
+  - **(e)** The use of armed forces of one State which are within the territory of another State with the agreement of the receiving State, in contravention of the conditions provided for in the agreement or any extension of their presence in such territory beyond the termination of the agreement;
+
+  - **(f)** The action of a State in allowing its territory, which it has placed at the disposal of another State, to be used by that other State for perpetrating an act of aggression against a third State;
+
+  - **(g)** The sending by or on behalf of a State of armed bands, groups, irregulars or mercenaries, which carry out acts of armed force against another State of such gravity as to amount to the acts listed above, or its substantial involvement therein.
+
 ### Article 9: Elements of Crimes
 
-- **(1.)** Elements of Crimes shall assist the Court in the interpretation and application of articles 6, 7 and 8.
+- **(1.)** Elements of Crimes shall assist the Court in the interpretation and application of articles 6, 7, 8 and 8 *bis*.
   They shall be adopted by a two-thirds majority of the members of the Assembly of States Parties.
 
 - **(2.)** Amendments to the Elements of Crimes may be proposed by:
@@ -257,7 +440,7 @@ For the purpose of this Statute, genocide means any of the following acts commit
 
 - **(3.)** The Elements of Crimes and amendments thereto shall be consistent with this Statute.
 
-### Article 10: ______
+### Article 10
 
 Nothing in this Part shall be interpreted as limiting or prejudicing in any way existing or developing rules of international law for purposes other than this Statute.
 
@@ -278,7 +461,7 @@ Nothing in this Part shall be interpreted as limiting or prejudicing in any way 
   - **(b)** The State of which the person accused of the crime is a national.
 
 - **(3.)** If the acceptance of a State which is not a Party to this Statute is required under paragraph 2, that State may, by declaration lodged with the Registrar, accept the exercise of jurisdiction by the Court with respect to the crime in question.
-  The accepting State shall cooperate with the Court without any delay or exception in accordance with Part 9.
+  The accepting State shall cooperate with the Court without any delay or exception in accordance with Part 9.
 
 ### Article 13: Exercise of jurisdiction
 
@@ -312,6 +495,42 @@ The Court may exercise its jurisdiction with respect to a crime referred to in a
 
 - **(6.)** If, after the preliminary examination referred to in paragraphs 1 and 2, the Prosecutor concludes that the information provided does not constitute a reasonable basis for an investigation, he or she shall inform those who provided the information.
   This shall not preclude the Prosecutor from considering further information submitted to him or her regarding the same situation in the light of new facts or evidence.
+
+### Article 15 *bis*: Exercise of jurisdiction over the crime of aggression (State referral, *proprio motu*)
+
+- **(1.)** The Court may exercise jurisdiction over the crime of aggression in accordance with article 13, paragraphs (a) and (c), subject to the provisions of this article.
+
+- **(2.)** The Court may exercise jurisdiction only with respect to crimes of aggression committed one year after the ratification or acceptance of the amendments by thirty States Parties.
+
+- **(3.)** The Court shall exercise jurisdiction over the crime of aggression in accordance with this article, subject to a decision to be taken after 1 January 2017 by the same majority of States Parties as is required for the adoption of an amendment to the Statute.
+
+- **(4.)** The Court may, in accordance with article 12, exercise jurisdiction over a crime of aggression, arising from an act of aggression committed by a State Party, unless that State Party has previously declared that it does not accept such jurisdiction by lodging a declaration with the Registrar.
+  The withdrawal of such a declaration may be effected at any time and shall be considered by the State Party within three years.
+
+- **(5.)** In respect of a State that is not a party to this Statute, the Court shall not exercise its jurisdiction over the crime of aggression when committed by that State’s nationals or on its territory.
+
+- **(6.)** Where the Prosecutor concludes that there is a reasonable basis to proceed with an investigation in respect of a crime of aggression, he or she shall first ascertain whether the Security Council has made a determination of an act of aggression committed by the State concerned.
+  The Prosecutor shall notify the Secretary-General of the United Nations of the situation before the Court, including any relevant information and documents.
+
+- **(7.)** Where the Security Council has made such a determination, the Prosecutor may proceed with the investigation in respect of a crime of aggression.
+
+- **(8.)** Where no such determination is made within six months after the date of notification, the Prosecutor may proceed with the investigation in respect of a crime of aggression, provided that the Pre-Trial Division has authorized the commencement of the investigation in respect of a crime of aggression in accordance with the procedure contained in article 15, and the Security Council has not decided otherwise in accordance with article 16.
+
+- **(9.)** A determination of an act of aggression by an organ outside the Court shall be without prejudice to the Court’s own findings under this Statute.
+
+- **(10.)** This article is without prejudice to the provisions relating to the exercise of jurisdiction with respect to other crimes referred to in article 5.
+
+### Article 15 *ter*: Exercise of jurisdiction over the crime of aggression (Security Council referral)
+
+- **(1.)** The Court may exercise jurisdiction over the crime of aggression in accordance with article 13, paragraph (b), subject to the provisions of this article.
+
+- **(2.)** The Court may exercise jurisdiction only with respect to crimes of aggression committed one year after the ratification or acceptance of the amendments by thirty States Parties.
+
+- **(3.)** The Court shall exercise jurisdiction over the crime of aggression in accordance with this article, subject to a decision to be taken after 1 January 2017 by the same majority of States Parties as is required for the adoption of an amendment to the Statute.
+
+- **(4.)** A determination of an act of aggression by an organ outside the Court shall be without prejudice to the Court’s own findings under this Statute
+
+- **(5.)** This article is without prejudice to the provisions relating to the exercise of jurisdiction with respect to other crimes referred to in article 5.
 
 ### Article 16: Deferral of investigation or prosecution
 
@@ -404,13 +623,13 @@ No investigation or prosecution may be commenced or proceeded with under this St
   That information shall, at the request of the State concerned, be confidential.
   If the Prosecutor thereafter decides to proceed with an investigation, he or she shall notify the State to which deferral of the proceedings has taken place.
 
-### Article 20: Ne bis in idem
+### Article 20: *Ne bis in idem*
 
 - **(1.)** Except as provided in this Statute, no person shall be tried before the Court with respect to conduct which formed the basis of crimes for which the person has been convicted or acquitted by the Court.
 
 - **(2.)** No person shall be tried by another court for a crime referred to in article 5 for which that person has already been convicted or acquitted by the Court.
 
-- **(3.)** No person who has been tried by another court for conduct also proscribed under article 6, 7 or 8 shall be tried by the Court with respect to the same conduct unless the proceedings in the other court:
+- **(3.)** No person who has been tried by another court for conduct also proscribed under article 6, 7, 8 or 8 *bis* shall be tried by the Court with respect to the same conduct unless the proceedings in the other court:
 
   - **(a)** Were for the purpose of shielding the person concerned from criminal responsibility for crimes within the jurisdiction of the Court; or
 
@@ -432,7 +651,7 @@ No investigation or prosecution may be commenced or proceeded with under this St
 
 ### Part 3: General principles of criminal law
 
-### Article 22: Nullum crimen sine lege
+### Article 22: *Nullum crimen sine lege*
 
 - **(1.)** A person shall not be criminally responsible under this Statute unless the conduct in question constitutes, at the time it takes place, a crime within the jurisdiction of the Court.
 
@@ -441,11 +660,11 @@ No investigation or prosecution may be commenced or proceeded with under this St
 
 - **(3.)** This article shall not affect the characterization of any conduct as criminal under international law independently of this Statute.
 
-### Article 23: Nulla poena sine lege
+### Article 23: *Nulla poena sine lege*
 
 A person convicted by the Court may be punished only in accordance with this Statute.
 
-### Article 24: Non-retroactivity ratione personae
+### Article 24: Non-retroactivity *ratione personae*
 
 - **(1.)** No person shall be criminally responsible under this Statute for conduct prior to the entry into force of the Statute.
 
@@ -476,6 +695,8 @@ A person convicted by the Court may be punished only in accordance with this Sta
 
   - **(f)** Attempts to commit such a crime by taking action that commences its execution by means of a substantial step, but the crime does not occur because of circumstances independent of the person’s intentions.
     However, a person who abandons the effort to commit the crime or otherwise prevents the completion of the crime shall not be liable for punishment under this Statute for the attempt to commit that crime if that person completely and voluntarily gave up the criminal purpose.
+
+- **(3 *bis*.)** In respect of the crime of aggression, the provisions of this article shall apply only to persons in a position effectively to exercise control over or to direct the political or military action of a State.
 
 - **(4.)** No provision in this Statute relating to individual criminal responsibility shall affect the responsibility of States under international law.
 
@@ -636,7 +857,7 @@ The Court shall be composed of the following organs:
 
 - **(2.)** A judge elected to fill a vacancy shall serve for the remainder of the predecessor’s term and, if that period is three years or less, shall be eligible for re-election for a full term under article 36.
 
-### Article 38: *The Presidency*
+### Article 38: The Presidency
 
 - **(1.)** The President and the First and Second Vice-Presidents shall be elected by an absolute majority of the judges.
   They shall each serve for a term of three years or until the end of their respective terms of office as judges, whichever expires earlier.
@@ -930,7 +1151,7 @@ These salaries and allowances shall not be reduced during their terms of office.
 
   - **(d)** Shall not be subjected to arbitrary arrest or detention, and shall not be deprived of his or her liberty except on such grounds and in accordance with such procedures as are established in this Statute.
 
-- **(2.)** Where there are grounds to believe that a person has committed a crime within the jurisdiction of the Court and that person is about to be questioned either by the Prosecutor, or by national authorities pursuant to a request made under Part 9, that person shall also have the following rights of which he or she shall be informed prior to being questioned:
+- **(2.)** Where there are grounds to believe that a person has committed a crime within the jurisdiction of the Court and that person is about to be questioned either by the Prosecutor, or by national authorities pursuant to a request made under Part 9, that person shall also have the following rights of which he or she shall be informed prior to being questioned:
 
   - **(a)** To be informed, prior to being questioned, that there are grounds to believe that he or she has committed a crime within the jurisdiction of the Court;
 
@@ -979,11 +1200,11 @@ These salaries and allowances shall not be reduced during their terms of office.
 
   - **(a)** At the request of the Prosecutor, issue such orders and warrants as may be required for the purposes of an investigation;
 
-  - **(b)** Upon the request of a person who has been arrested or has appeared pursuant to a summons under article 58, issue such orders, including measures such as those described in article 56, or seek such cooperation pursuant to Part 9 as may be necessary to assist the person in the preparation of his or her defence;
+  - **(b)** Upon the request of a person who has been arrested or has appeared pursuant to a summons under article 58, issue such orders, including measures such as those described in article 56, or seek such cooperation pursuant to Part 9 as may be necessary to assist the person in the preparation of his or her defence;
 
   - **(c)** Where necessary, provide for the protection and privacy of victims and witnesses, the preservation of evidence, the protection of persons who have been arrested or appeared in response to a summons, and the protection of national security information;
 
-  - **(d)** Authorize the Prosecutor to take specific investigative steps within the territory of a State Party without having secured the cooperation of that State under Part 9 if, whenever possible having regard to the views of the State concerned, the Pre-Trial Chamber has determined in that case that the State is clearly unable to execute a request for cooperation due to the unavailability of any authority or any component of its judicial system competent to execute the request for cooperation under Part 9.
+  - **(d)** Authorize the Prosecutor to take specific investigative steps within the territory of a State Party without having secured the cooperation of that State under Part 9 if, whenever possible having regard to the views of the State concerned, the Pre-Trial Chamber has determined in that case that the State is clearly unable to execute a request for cooperation due to the unavailability of any authority or any component of its judicial system competent to execute the request for cooperation under Part 9;
 
   - **(e)** Where a warrant of arrest or a summons has been issued under article 58, and having due regard to the strength of the evidence and the rights of the parties concerned, as provided for in this Statute and the Rules of Procedure and Evidence, seek the cooperation of States pursuant to article 93, paragraph 1 (k), to take protective measures for the purpose of forfeiture, in particular for the ultimate benefit of victims.
 
@@ -995,9 +1216,9 @@ These salaries and allowances shall not be reduced during their terms of office.
 
   - **(b)** The arrest of the person appears necessary:
 
-    - **(i)** To ensure the person’s appearance at trial,
+    - **(i)** To ensure the person’s appearance at trial;
 
-    - **(ii)** To ensure that the person does not obstruct or endanger the investigation or the court proceedings, or
+    - **(ii)** To ensure that the person does not obstruct or endanger the investigation or the court proceedings; or
 
     - **(iii)** Where applicable, to prevent the person from continuing with the commission of that crime or a related crime which is within the jurisdiction of the Court and which arises out of the same circumstances.
 
@@ -1023,7 +1244,7 @@ These salaries and allowances shall not be reduced during their terms of office.
 
 - **(4.)** The warrant of arrest shall remain in effect until otherwise ordered by the Court.
 
-- **(5.)** On the basis of the warrant of arrest, the Court may request the provisional arrest or the arrest and surrender of the person under Part 9.
+- **(5.)** On the basis of the warrant of arrest, the Court may request the provisional arrest or the arrest and surrender of the person under Part 9.
 
 - **(6.)** The Prosecutor may request the Pre-Trial Chamber to amend the warrant of arrest by modifying or adding to the crimes specified therein.
   The Pre-Trial Chamber shall so amend the warrant if it is satisfied that there are reasonable grounds to believe that the person committed the modified or additional crimes.
@@ -1044,7 +1265,7 @@ These salaries and allowances shall not be reduced during their terms of office.
 
 ### Article 59: Arrest proceedings in the custodial State
 
-- **(1.)** A State Party which has received a request for provisional arrest or for arrest and surrender shall immediately take steps to arrest the person in question in accordance with its laws and the provisions of Part 9.
+- **(1.)** A State Party which has received a request for provisional arrest or for arrest and surrender shall immediately take steps to arrest the person in question in accordance with its laws and the provisions of Part 9.
 
 - **(2.)** A person arrested shall be brought promptly before the competent judicial authority in the custodial State which shall determine, in accordance with the law of that State, that:
 
@@ -1141,7 +1362,7 @@ These salaries and allowances shall not be reduced during their terms of office.
 
 - **(11.)** Once the charges have been confirmed in accordance with this article, the Presidency shall constitute a Trial Chamber which, subject to paragraph 9 and to article 64, paragraph 4, shall be responsible for the conduct of subsequent proceedings and may exercise any function of the Pre-Trial Chamber that is relevant and capable of application in those proceedings.
 
-### Part 6: The trial
+### Part 6: The Trial
 
 ### Article 62: Place of trial
 
@@ -1270,7 +1491,7 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
   The Prosecutor shall take such measures particularly during the investigation and prosecution of such crimes.
   These measures shall not be prejudicial to or inconsistent with the rights of the accused and a fair and impartial trial.
 
-- **(2.)** As an exception to the principle of public hearings provided for in article 67, the Chambers of the Court may, to protect victims and witnesses or an accused, conduct any part of the proceedings *in camera* or allow the presentation of evidence by electronic or other special means.
+- **(2.)** As an exception to the principle of public hearings provided for in article 67, the Chambers of the Court may, to protect victims and witnesses or an accused, conduct any part of the proceedings in camera or allow the presentation of evidence by electronic or other special means.
   In particular, such measures shall be implemented in the case of a victim of sexual violence or a child who is a victim or a witness, unless otherwise ordered by the Court, having regard to all the circumstances, particularly the views of the victim or witness.
 
 - **(3.)** Where the personal interests of the victims are affected, the Court shall permit their views and concerns to be presented and considered at stages of the proceedings determined to be appropriate by the Court and in a manner which is not prejudicial to or inconsistent with the rights of the accused and a fair and impartial trial.
@@ -1288,7 +1509,7 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 - **(1.)** Before testifying, each witness shall, in accordance with the Rules of Procedure and Evidence, give an undertaking as to the truthfulness of the evidence to be given by that witness.
 
 - **(2.)** The testimony of a witness at trial shall be given in person, except to the extent provided by the measures set forth in article 68 or in the Rules of Procedure and Evidence.
-  The Court may also permit the giving of *viva voce* (oral) or recorded testimony of a witness by means of video or audio technology, as well as the introduction of documents or written transcripts, subject to this Statute and in accordance with the Rules of Procedure and Evidence.
+  The Court may also permit the giving of viva voce (oral) or recorded testimony of a witness by means of video or audio technology, as well as the introduction of documents or written transcripts, subject to this Statute and in accordance with the Rules of Procedure and Evidence.
   These measures shall not be prejudicial to or inconsistent with the rights of the accused.
 
 - **(3.)** The parties may submit evidence relevant to the case, in accordance with article 64.
@@ -1359,7 +1580,7 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 
   - **(c)** Obtaining the information or evidence from a different source or in a different form; or
 
-  - **(d)** Agreement on conditions under which the assistance could be provided including, among other things, providing summaries or redactions, limitations on disclosure, use of *in camera* or *ex parte* proceedings, or other protective measures permissible under the Statute and the Rules of Procedure and Evidence.
+  - **(d)** Agreement on conditions under which the assistance could be provided including, among other things, providing summaries or redactions, limitations on disclosure, use of in camera or *ex parte* proceedings, or other protective measures permissible under the Statute and the Rules of Procedure and Evidence.
 
 - **(6.)** Once all reasonable steps have been taken to resolve the matter through cooperative means, and if the State considers that there are no means or conditions under which the information or documents could be provided or disclosed without prejudice to its national security interests, it shall so notify the Prosecutor or the Court of the specific reasons for its decision, unless a specific description of the reasons would itself necessarily result in such prejudice to the State’s national security interests.
 
@@ -1367,7 +1588,7 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 
   - **(a)** Where disclosure of the information or document is sought pursuant to a request for cooperation under Part 9 or the circumstances described in paragraph 2, and the State has invoked the ground for refusal referred to in article 93, paragraph 4:
 
-    - **(i)** The Court may, before making any conclusion referred to in subparagraph 7 (a) (ii), request further consultations for the purpose of considering the State’s representations, which may include, as appropriate, hearings *in camera* and *ex parte*;
+    - **(i)** The Court may, before making any conclusion referred to in subparagraph 7 (a) (ii), request further consultations for the purpose of considering the State’s representations, which may include, as appropriate, hearings in camera and *ex parte*;
 
     - **(ii)** If the Court concludes that, by invoking the ground for refusal under article 93, paragraph 4, in the circumstances of the case, the requested State is not acting in accordance with its obligations under this Statute, the Court may refer the matter in accordance with article 87, paragraph 7, specifying the reasons for its conclusion; and
 
@@ -1536,7 +1757,7 @@ Nothing in this Part affects the application by States of penalties prescribed b
   For these purposes, the Appeals Chamber may remand a factual issue to the original Trial Chamber for it to determine the issue and to report back accordingly, or may itself call evidence to determine the issue.
   When the decision or sentence has been appealed only by the person convicted, or the Prosecutor on that person’s behalf, it cannot be amended to his or her detriment.
 
-- **(3.)** If in an appeal against sentence the Appeals Chamber finds that the sentence is disproportionate to the crime, it may vary the sentence in accordance with Part 7.
+- **(3.)** If in an appeal against sentence the Appeals Chamber finds that the sentence is disproportionate to the crime, it may vary the sentence in accordance with Part 7.
 
 - **(4.)** The judgement of the Appeals Chamber shall be taken by a majority of the judges and shall be delivered in open court.
   The judgement shall state the reasons on which it is based.
@@ -1585,9 +1806,8 @@ States Parties shall, in accordance with the provisions of this Statute, coopera
 
 ### Article 87: Requests for cooperation: general provisions
 
-| 1. | (a) | The Court shall have the authority to make requests to States Parties for cooperation. The requests shall be transmitted through the diplomatic channel or any other appropriate channel as may be designated by each State Party upon ratification, acceptance, approval or accession. |
+| 1. | (a) | The Court shall have the authority to make requests to States Parties for cooperation. The requests shall be transmitted through the diplomatic channel or any other appropriate channel as may be designated by each State Party upon ratification, acceptance, approval or accession. Subsequent changes to the designation shall be made by each State Party in accordance with the Rules of Procedure and Evidence. |
 | --- | --- | --- |
-|  |  | Subsequent changes to the designation shall be made by each State Party in accordance with the Rules of Procedure and Evidence. |
 |  | (b) | When appropriate, without prejudice to the provisions of subparagraph (a), requests may also be transmitted through the International Criminal Police Organization or any appropriate regional organization. |
 
 - **(2.)** Requests for cooperation and any documents supporting the request shall either be in or be accompanied by a translation into an official language of the requested State or one of the working languages of the Court, in accordance with the choice made by that State upon ratification, acceptance, approval or accession.
@@ -1885,7 +2105,7 @@ For the purposes of this Statute:
 | 2. | (a) | The State of enforcement shall notify the Court of any circumstances, including the exercise of any conditions agreed under paragraph 1, which could materially affect the terms or extent of the imprisonment. The Court shall be given at least 45 days’ notice of any such known or foreseeable circumstances. During this period, the State of enforcement shall take no action that might prejudice its obligations under article 110. |
 |  | (b) | Where the Court cannot agree to the circumstances referred to in subparagraph (a), it shall notify the State of enforcement and proceed in accordance with article 104, paragraph 1. |
 
-- **(3.)** In exercising its discretion to make a designation under paragraph (1), the Court shall take into account the following:
+- **(3.)** In exercising its discretion to make a designation under paragraph 1, the Court shall take into account the following:
 
   - **(a)** The principle that States Parties should share the responsibility for enforcing sentences of imprisonment, in accordance with principles of equitable distribution, as provided in the Rules of Procedure and Evidence;
 
@@ -1927,7 +2147,7 @@ For the purposes of this Statute:
 
 - **(2.)** If no State bears the costs arising out of transferring the person to another State pursuant to paragraph 1, such costs shall be borne by the Court.
 
-- **(3.)** Subject to the provisions of article 108 the State of enforcement may also, in accordance with its national law, extradite or otherwise surrender the person to a State which has requested the extradition or surrender of the person for purposes of trial or enforcement of a sentence.
+- **(3.)** Subject to the provisions of article 108, the State of enforcement may also, in accordance with its national law, extradite or otherwise surrender the person to a State which has requested the extradition or surrender of the person for purposes of trial or enforcement of a sentence.
 
 ### Article 108: Limitation on the prosecution or punishment of other offences
 
@@ -1939,7 +2159,7 @@ For the purposes of this Statute:
 
 ### Article 109: Enforcement of fines and forfeiture measures
 
-- **(1.)** States Parties shall give effect to fines or forfeitures ordered by the Court under Part 7, without prejudice to the rights of bona fide third parties, and in accordance with the procedure of their national law.
+- **(1.)** States Parties shall give effect to fines or forfeitures ordered by the Court under Part 7, without prejudice to the rights of bona fide third parties, and in accordance with the procedure of their national law.
 
 - **(2.)** If a State Party is unable to give effect to an order for forfeiture, it shall take measures to recover the value of the proceeds, property or assets ordered by the Court to be forfeited, without prejudice to the rights of bona fide third parties.
 
@@ -1966,7 +2186,7 @@ For the purposes of this Statute:
 
 ### Article 111: Escape
 
-If a convicted person escapes from custody and flees the State of enforcement, that State may, after consultation with the Court, request the person’s surrender from the State in which the person is located pursuant to existing bilateral or multilateral arrangements, or may request that the Court seek the person’s surrender, in accordance with Part 9.
+If a convicted person escapes from custody and flees the State of enforcement, that State may, after consultation with the Court, request the person’s surrender from the State in which the person is located pursuant to existing bilateral or multilateral arrangements, or may request that the Court seek the person’s surrender, in accordance with Part 9.
 It may direct that the person be delivered to the State in which he or she was serving the sentence or to another State designated by the Court.
 
 ### Part 11: Assembly of States Parties
@@ -2139,3 +2359,7 @@ The original of this Statute, of which the Arabic, Chinese, English, French, Rus
 IN WITNESS WHEREOF, the undersigned, being duly authorized thereto by their respective Governments, have signed this Statute.
 
 DONE at Rome, this 17th day of July 1998.
+
+## History
+
+- Schedule: replaced, on 14 October 2021, by section 7 of the International Crimes and International Criminal Court Amendment Act 2020 (2020 No 39).

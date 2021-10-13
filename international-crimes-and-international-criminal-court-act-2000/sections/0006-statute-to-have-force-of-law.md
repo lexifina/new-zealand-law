@@ -31,3 +31,9 @@
   - **(h)** Part 9 (which relates to international co-operation and judicial assistance):
 
   - **(i)** Part 10 (which relates to the enforcement of sentences and other measures imposed by the ICC).
+
+- **(3)** Despite subsections (1) and (2), Articles 8 *bis*, 15 *bis*, 15 *ter*, and 25 (3 *bis*) of the Statute, which relate to the crime of aggression, do not apply to, and do not have the force of law in, New Zealand.
+
+## History
+
+- Section 6(3): inserted, on 14 October 2021, by section 5 of the International Crimes and International Criminal Court Amendment Act 2020 (2020 No 39).
