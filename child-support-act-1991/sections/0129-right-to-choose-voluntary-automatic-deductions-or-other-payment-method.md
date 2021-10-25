@@ -1,6 +1,6 @@
 # Section 129: Right to choose voluntary automatic deductions or other payment method
 
-- **(1)** Subject to sections 130 and 131, any person who is liable to pay financial support under this Act must pay the money so payable to the Commissioner—
+- **(1)** Subject to sections 129A to 131, any person who is liable to pay financial support under this Act must pay the money so payable to the Commissioner—
 
   - **(a)** by way of automatic deduction under Part 10 from source deduction payments paid by an employer of the person, if the conditions in subsection (2) are met; or
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 129: replaced, on 25 February 2016, by section 43 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 129(1): amended, on 26 October 2021, by section 40 of the Child Support Amendment Act 2021 (2021 No 6).

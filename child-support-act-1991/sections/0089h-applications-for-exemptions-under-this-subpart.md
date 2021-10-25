@@ -8,17 +8,23 @@
 
     - **(i)** the expiry of 3 months after the day on which the relevant period of hospitalisation ends (in the case of an application for an exemption under section 89C); or
 
+    - **(ia)** the expiry of 3 months after the day on which the relevant period of illness ends (in the case of an application for an exemption under section 89CA); or
+
     - **(ii)** the relevant period of imprisonment ends (in the case of an application for an exemption under section 89D); or
 
     - **(iii)** the expiry of 3 months after the day on which the person turns 16 (in the case of an application for an exemption under section 89E); and
 
   - **(c)** specify the person's estimate of his or her weekly and total income for the periods specified on the form; and
 
+  - **(ca)** in the case of an application for an exemption under section 89CA, include evidence, as reasonably required by the Commissioner, to satisfy the Commissioner that the applicant has a long-term period of illness during the period to which the application relates; and
+
   - **(d)** include the information that the approved form requires to be included.
 
 - **(2)** An application for an exemption under—
 
   - **(a)** section 89C may be made in relation to the whole of the long-term period of hospitalisation or 1 or more parts of that whole period:
+
+  - **(aa)** section 89CA may be made in relation to the whole of the long-term period of illness or 1 or more parts of that whole period:
 
   - **(b)** section 89D may be made in relation to the whole of the long-term period of imprisonment or 1 or more parts of that whole period:
 
@@ -27,3 +33,6 @@
 ## History
 
 - Section 89H: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89H(1)﻿(b)﻿(ia): inserted, on 26 October 2021, by section 31(1) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89H(1)﻿(ca): inserted, on 26 October 2021, by section 31(2) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89H(2)﻿(aa): inserted, on 26 October 2021, by section 31(3) of the Child Support Amendment Act 2021 (2021 No 6).

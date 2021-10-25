@@ -18,6 +18,8 @@
 
 - **(3)** Without limiting subsection (2), the notice of assessment must contain sufficient information to enable the recipient to exercise his or her rights to object under section 90 or 91.
 
+- **(3A)** Any notice of assessment to which section 81A(2) could apply must specifically draw the attention of the recipient to the 28-day time limit for advising the Commissioner of any living circumstances that existed at the time when the assessment was made but that appear not to have been taken into account by the Commissioner.
+
 - **(4)** The notice must also include, or be accompanied by, statements that specifically draw to the attention of the recipient the recipient's right to—
 
   - **(a)** object under section 90 or 91 if he or she is aggrieved by any of the particulars of the assessment; and
@@ -37,4 +39,5 @@
 - Section 88: replaced, on 1 April 2015, by section 17 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 88(2): replaced, on 25 February 2016, by section 25 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88(2A): inserted, on 25 February 2016, by section 25 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88(3A): inserted, on 26 October 2021, by section 21 of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 88(4)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

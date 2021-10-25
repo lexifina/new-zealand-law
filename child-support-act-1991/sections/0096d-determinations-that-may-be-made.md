@@ -8,7 +8,7 @@
 
   - **(ba)** section 106A (further provision on orders for re-establishment costs situations if income increases):
 
-  - **(bb)** section 106B (further provision on orders for offsetting of liabilities situations):
+  - **(bb)**
 
   - **(c)** section 107 (which relates to implementation of orders):
 
@@ -24,7 +24,7 @@
 
 - Section 96D: inserted (with effect on 1 July 1994), on 15 July 1994, by section 5(1) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 96D(1)﻿(ba): inserted, on 25 February 2016, by section 31(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 96D(1)﻿(bb): inserted, on 1 April 2016, by section 31(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96D(1)﻿(bb): repealed, on 26 October 2021, by section 35 of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 96D(1)﻿(d): added, on 26 September 2006, by section 20 of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 96D(1A): inserted, on 25 February 2016, by section 31(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96D(2): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

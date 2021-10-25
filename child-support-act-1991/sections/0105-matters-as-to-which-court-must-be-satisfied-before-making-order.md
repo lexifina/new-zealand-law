@@ -50,11 +50,9 @@
 
     - **(i)** the adjusted taxable income of a parent of the child for the child support year includes income from relevant additional work (*see* subsections (3A) to (3C)); and
 
-    - **(ii)** some or all of the income from relevant additional work has been used, or will be used, by the parent to meet, wholly or partly, actual and reasonable costs incurred to re-establish himself or herself, and any child or other person that he or she has a duty to maintain, after the child's parents ceased to live together in a marriage, civil union, or de facto relationship; or
+    - **(ii)** some or all of the income from relevant additional work has been used, or will be used, by the parent to meet, wholly or partly, actual and reasonable costs incurred to re-establish himself or herself, and any child or other person that he or she has a duty to maintain, after the child's parents ceased to live together in a marriage, civil union, or de facto relationship.
 
-### Offsetting of liabilities situation
-
-  - **(e)** that it would be just and equitable to offset one liability against another, if 2 persons are each liable to pay in respect of the other an amount of child support under a formula assessment (whether or not those amounts have become due and payable).
+  - **(e)**
 
 - **(3)** For the purposes of subsection (2)﻿(b)﻿(i), costs incurred in enabling a parent or receiving carer to have contact with the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the adjusted taxable income for the year of the person incurring the costs.
 
@@ -114,8 +112,8 @@
 - Section 105(2)﻿(d) heading: inserted, on 25 February 2016, by section 40(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(2)﻿(d): inserted, on 25 February 2016, by section 40(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(2)﻿(d)﻿(ii): amended, on 1 April 2016, by section 40(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 105(2)﻿(e) heading: inserted, on 1 April 2016, by section 40(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 105(2)﻿(e): inserted, on 1 April 2016, by section 40(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(2)﻿(e) heading: repealed, on 26 October 2021, by section 36 of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 105(2)﻿(e): repealed, on 26 October 2021, by section 36 of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 105(3): replaced, on 1 April 2015, by section 25(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(3A): inserted, on 25 February 2016, by section 40(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(3B): inserted, on 25 February 2016, by section 40(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

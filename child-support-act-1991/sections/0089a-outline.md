@@ -4,6 +4,8 @@
 
   - **(a)** for hospital patients, in respect of periods of long-term hospitalisation, if certain income criteria are met:
 
+  - **(aa)** for persons suffering from long-term periods of illness, if certain income criteria are met:
+
   - **(b)** for prisoners, in respect of periods of long-term imprisonment, if certain income criteria are met:
 
   - **(c)** for liable parents under the age of 16 years, if certain income criteria are met:
@@ -17,3 +19,4 @@
 ## History
 
 - Section 89A: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89A(1)﻿(aa): inserted, on 26 October 2021, by section 22 of the Child Support Amendment Act 2021 (2021 No 6).

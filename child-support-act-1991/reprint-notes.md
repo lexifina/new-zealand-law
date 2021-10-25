@@ -21,7 +21,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): sections 8(1) and (3), 9(1)
 
-Child Support Amendment Act 2021 (2021 No 6): sections 4(2), 7, 11, 23(1), 33, 38, 39, 42, 44–54, 56, 57
+Child Support Amendment Act 2021
 
 Education and Training Act 2020 (2020 No 38): section 668
 
@@ -40,7 +40,7 @@ Social Security Act 2018 (2018 No 32): section 459
 Statutes Amendment Act 2018 (2018 No 27):
 Part 5
 
-Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): sections 404–406
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): sections 404, 406
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 

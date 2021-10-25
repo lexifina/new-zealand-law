@@ -231,12 +231,14 @@
 - [Section 79: Assessment to relate to whole or part of single child support year](sections/0079-assessment-to-relate-to-whole-or-part-of-single-child-support-year.md)
 - [Section 80: Assessments for part of child support year](sections/0080-assessments-for-part-of-child-support-year.md)
 - [Section 81: Notification requirements of parent](sections/0081-notification-requirements-of-parent.md)
+- [Section 81A: Amendments of assessments arising from living circumstances existing at time initial assessment made](sections/0081a-amendments-of-assessments-arising-from-living-circumstances-existing-a.md)
 - [Section 82: Parents and receiving carers to advise Commissioner of changes](sections/0082-parents-and-receiving-carers-to-advise-commissioner-of-changes.md)
 - [Section 83: Evidence relating to assessments](sections/0083-evidence-relating-to-assessments.md)
 - [Section 84: Validity of assessments](sections/0084-validity-of-assessments.md)
 - [Section 85: Assumptions as to future events](sections/0085-assumptions-as-to-future-events.md)
 - [Section 86: Commissioner to give effect to changed circumstances](sections/0086-commissioner-to-give-effect-to-changed-circumstances.md)
 - [Section 87: Amendment of assessments](sections/0087-amendment-of-assessments.md)
+- [Section 87A: Four-year time bar for amendment of certain assessments](sections/0087a-four-year-time-bar-for-amendment-of-certain-assessments.md)
 - [Section 88: Notice of assessment of formula assessment of child support](sections/0088-notice-of-assessment-of-formula-assessment-of-child-support.md)
 - [Section 88A: Details in notices of assessments](sections/0088a-details-in-notices-of-assessments.md)
 - [Section 89: Notification by Commissioner to other payers and payees](sections/0089-notification-by-commissioner-to-other-payers-and-payees.md)
@@ -253,10 +255,16 @@
 - [Section 89A: Outline](sections/0089a-outline.md)
 - [Section 89B: Definitions for this Part](sections/0089b-definitions-for-this-part.md)
 
-#### Subpart 2: Exemptions for hospital patients, prisoners, and persons under 16 years
+#### Subpart 2: Exemptions for hospital patients, persons suffering from long-term periods of illness, prisoners, and persons under 16 years
 
 > Subpart 2: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
+> Subpart 2 heading: amended, on 26 October 2021, by section 24 of the Child Support Amendment Act 2021 (2021 No 6).
+
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+
+> Heading: amended, on 26 October 2021, by section 25 of the Child Support Amendment Act 2021 (2021 No 6).
+
 > Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 > Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
@@ -265,12 +273,11 @@
 
 > Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-
-*Exemption for hospital patients*
+*Exemption for hospital patients and persons suffering from long-term periods of illness*
 
 - [Section 89C: Exemption for long-term hospital patients](sections/0089c-exemption-for-long-term-hospital-patients.md)
+- [Section 89CA: Exemption for persons suffering from long-term periods of illness](sections/0089ca-exemption-for-persons-suffering-from-long-term-periods-of-illness.md)
 
 *Exemption for prisoners*
 
@@ -291,9 +298,11 @@
 - [Section 89I: Grant of exemption under this subpart](sections/0089i-grant-of-exemption-under-this-subpart.md)
 - [Section 89J: Exempted person not entitled to refund](sections/0089j-exempted-person-not-entitled-to-refund.md)
 
-#### Subpart 3: Determinations in relation to exemptions for hospital patients, prisoners, and persons under 16 years
+#### Subpart 3: Determinations in relation to exemptions for hospital patients, persons suffering from long-term periods of illness, prisoners, and persons under 16 years
 
 > Subpart 3: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+
+> Subpart 3 heading: amended, on 26 October 2021, by section 32 of the Child Support Amendment Act 2021 (2021 No 6).
 
 - [Section 89K: Commissioner may make determinations in relation to exemptions](sections/0089k-commissioner-may-make-determinations-in-relation-to-exemptions.md)
 - [Section 89L: Application for determination](sections/0089l-application-for-determination.md)
@@ -347,6 +356,7 @@
 
 - [Section 96A: Commissioner may make determination](sections/0096a-commissioner-may-make-determination.md)
 - [Section 96B: Application for determination](sections/0096b-application-for-determination.md)
+- [Section 96BA: Four-month time limit for certain applications that are time-barred under section 87A](sections/0096ba-four-month-time-limit-for-certain-applications-that-are-time-barred-un.md)
 - [Section 96C: Matters as to which Commissioner must be satisfied before making determination](sections/0096c-matters-as-to-which-commissioner-must-be-satisfied-before-making-deter.md)
 - [Section 96D: Determinations that may be made](sections/0096d-determinations-that-may-be-made.md)
 - [Section 96E: Requirements for application](sections/0096e-requirements-for-application.md)
@@ -420,7 +430,7 @@
 - [Section 105: Matters as to which court must be satisfied before making order](sections/0105-matters-as-to-which-court-must-be-satisfied-before-making-order.md)
 - [Section 106: Orders that may be made](sections/0106-orders-that-may-be-made.md)
 - [Section 106A: Further provision on orders for re-establishment costs situations if income increases](sections/0106a-further-provision-on-orders-for-re-establishment-costs-situations-if-i.md)
-- [Section 106B: Further provision on orders for offsetting of liabilities situations](sections/0106b-further-provision-on-orders-for-offsetting-of-liabilities-situations.md)
+- [Section 106B: Further provision on orders for offsetting of liabilities situations](sections/0106b-further-provision-on-orders-for-offsetting-of-liabilities-situations.md) *(repealed)*
 - [Section 107: Implementation of orders](sections/0107-implementation-of-orders.md)
 
 *Orders for provision of child support in form of lump sum*
@@ -486,6 +496,7 @@
 *Method in which financial support to be collected*
 
 - [Section 129: Right to choose voluntary automatic deductions or other payment method](sections/0129-right-to-choose-voluntary-automatic-deductions-or-other-payment-method.md)
+- [Section 129A: Newly liable persons to pay financial support by automatic deduction](sections/0129a-newly-liable-persons-to-pay-financial-support-by-automatic-deduction.md)
 - [Section 130: Defaulters to pay child support by automatic deduction](sections/0130-defaulters-to-pay-child-support-by-automatic-deduction.md)
 - [Section 131: Social security beneficiaries to pay financial support by automatic deduction](sections/0131-social-security-beneficiaries-to-pay-financial-support-by-automatic-de.md)
 

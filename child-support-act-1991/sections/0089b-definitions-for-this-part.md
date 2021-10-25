@@ -10,6 +10,8 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** a resident in a treatment centre within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017; or
 
+- **(c)** a person in an overseas jurisdiction who is equivalent to a patient referred to in paragraph (a) or to a resident referred to in paragraph (b)
+
 **income**—
 
 - **(a)** has the same meaning as in section YA 1 of the Income Tax Act 2007; and
@@ -24,6 +26,8 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** includes any lawful absence of the person from the hospital for not more than 7 days, or any other period that is, in the opinion of the Commissioner, reasonable in the circumstances of the case
 
+**period of illness** means the continuous period during which a person is suffering from an illness or injury
+
 **period of imprisonment**—
 
 - **(a)** means the continuous period during which a person is a prisoner; and
@@ -34,7 +38,9 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** in the legal custody of the Superintendent of any penal institution as defined in the Penal Institutions Act 1954; or
 
-- **(b)** in legal custody under the Corrections Act 2004
+- **(b)** in legal custody under the Corrections Act 2004; or
+
+- **(c)** in legal custody in an overseas jurisdiction that is equivalent to legal custody referred to in paragraph (a) or (b)
 
 **relevant minimum annual rate of financial support** means, in relation to a child support year,—
 
@@ -48,6 +54,9 @@ In this Part, unless the context otherwise requires,—
 
 - Section 89B: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 89B *hospital patient* paragraph (b): replaced, on 1 April 2021, by section 23(1) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89B *hospital patient* paragraph (c): inserted, on 26 October 2021, by section 23(2) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89B *income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 89B *income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 89B *period of illness*: inserted, on 26 October 2021, by section 23(3) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89B *prisoner* paragraph (c): inserted, on 26 October 2021, by section 23(4) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 89B *social security benefit*: amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).

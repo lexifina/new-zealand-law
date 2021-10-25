@@ -46,6 +46,8 @@
 
   and the Commissioner shall fix that date as the new due date for payment.
 
+- **(7)** This section is subject to section 87A.
+
 ## History
 
 - Section 87(2)﻿(a): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
@@ -55,3 +57,4 @@
 - Section 87(3)﻿(ea): amended, on 26 September 2006, by section 16(2) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 87(6)﻿(a): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 87(6)﻿(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 87(7): inserted, on 26 October 2021, by section 19 of the Child Support Amendment Act 2021 (2021 No 6).
