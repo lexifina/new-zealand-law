@@ -11,3 +11,7 @@
 - **(5)** In this section, **provision** includes any item, or any part of an item, in any of the schedules of this Act.
 
 - **(6)** An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(3): sections 5, 6, 18 to 22, 23(2) to (4), 24 to 32, 34 to 37, 40, 41, and 55 brought into force, on 26 October 2021, by clause 2(1) of the Child Support Amendment Act 2021 Commencement Order 2021 (LI 2021/301).
