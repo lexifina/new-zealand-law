@@ -4,7 +4,7 @@
 
 - **(2)** The rules must be approved by the Gambling Commission.
 
-- **(3)** Any rules made under this section take effect on and after the date of their notification in the *Gazette*, or any later date that is specified in the rules.
+- **(3)**
 
 - **(4)** Before making any rules under this section, TAB NZ must consult—
 
@@ -27,3 +27,7 @@
   - **(f)** the desirability of minimising the risk of underage gambling.
 
 - **(6)** A rule approved under this section must be treated as if it were a racing betting rule made under section 76 or a sports betting rule made under section 78 (as the case may be) and the provisions of this Act that apply to those rules apply to it accordingly.
+
+## History
+
+- Section 83(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

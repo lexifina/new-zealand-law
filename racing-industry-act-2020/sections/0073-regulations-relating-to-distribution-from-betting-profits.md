@@ -37,3 +37,9 @@
   - **(c)** is the amount of all winning dividends paid out in respect of amounts described above.
 
 - **(4)** Before making a recommendation under subsection (1), the Minister must consult the Minister for Sport and Recreation.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 73(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

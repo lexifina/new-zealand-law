@@ -1,6 +1,6 @@
 # Section 78: Sports betting rules
 
-- **(1)** TAB NZ may, by notice in the *Gazette*, make, amend, and revoke rules providing for the establishment of a system (or systems) of sports betting, and providing for any matter relating to the conduct and operation of sports betting by TAB NZ.
+- **(1)** TAB NZ may make, amend, and revoke rules providing for the establishment of a system (or systems) of sports betting, and providing for any matter relating to the conduct and operation of sports betting by TAB NZ.
 
 - **(2)** Without limiting subsection (1), the rules—
 
@@ -19,3 +19,10 @@
 - **(3)** TAB NZ must consult Sport and Recreation New Zealand before making, amending, or revoking any rules under subsection (1).
 
 - **(4)** However, subsection (3) does not apply if TAB NZ and Sport and Recreation New Zealand agree otherwise in any particular case.
+
+- **(5)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 78(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

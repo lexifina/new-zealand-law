@@ -45,3 +45,13 @@
 - **(7)** The Governor-General may, by Order in Council made on the recommendation of the Minister, approve an amendment to a transfer proposal approved under subsection (2) and, if approved, the amendment takes effect on a date specified in the order (which may be the transfer date or any later date).
 
 - **(8)** An Order in Council made under this section must identify the transfer proposal or amendment approved, but need not incorporate it in the order.
+
+- **(9)** An order under this section—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** in the case of an order under subsection (7), may take effect in accordance with that subsection even if not yet published.
+
+## History
+
+- Section 27(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

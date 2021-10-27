@@ -1,6 +1,6 @@
 # Section 76: Racing betting rules
 
-- **(1)** TAB NZ may, by notice in the *Gazette*, make, amend, and revoke rules providing for the establishment of a system (or systems) of racing betting, and providing for any matter relating to the conduct and operation of racing betting by TAB NZ.
+- **(1)** TAB NZ may make, amend, and revoke rules providing for the establishment of a system (or systems) of racing betting, and providing for any matter relating to the conduct and operation of racing betting by TAB NZ.
 
 - **(2)** Without limiting subsection (1), the rules—
 
@@ -21,3 +21,10 @@
 - **(4)** TAB NZ must consult each racing code and the Racing Integrity Board before making, amending, or revoking rules under this section.
 
 - **(5)** However, subsection (4) does not apply if TAB NZ and a racing code or the Racing Integrity Board (as the case may be) agree otherwise in any particular case.
+
+- **(6)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 76(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -251,3 +251,9 @@
   - **(b)** omitting the name of an organisation from it; or
 
   - **(c)** replacing the name of an organisation with any different name.
+
+- **(4)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 5(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

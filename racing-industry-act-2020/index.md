@@ -160,7 +160,7 @@
 *General provisions*
 
 - [Section 84: Deductions for totalisator betting](sections/0084-deductions-for-totalisator-betting.md)
-- [Section 85: Availability and status of betting rules](sections/0085-availability-and-status-of-betting-rules.md)
+- [Section 85: Availability of betting rules](sections/0085-availability-of-betting-rules.md)
 - [Section 86: Amounts of dividends](sections/0086-amounts-of-dividends.md)
 - [Section 87: Use of betting systems for gaming purposes](sections/0087-use-of-betting-systems-for-gaming-purposes.md)
 - [Section 88: Amalgamation with overseas betting systems](sections/0088-amalgamation-with-overseas-betting-systems.md)

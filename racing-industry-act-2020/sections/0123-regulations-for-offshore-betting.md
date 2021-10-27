@@ -39,3 +39,9 @@
 - **(3)** Regulations made under this section are not invalid merely because they confer any discretion on, or allow any matter to be determined or approved by, any person.
 
 - **(4)** Before making a recommendation, the Minister must consult (as appropriate) TAB NZ, each racing code, and the Minister for Sport and Recreation.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 123(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
