@@ -26,7 +26,7 @@
 
     - **(i)** any guidance provided under paragraph (c); and
 
-    - **(ii)** any rules made under section 23O; and
+    - **(ii)**
 
     - **(iii)** any determination made by an expert determiner under this Part in relation to base carrying capacity.
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section 23L: inserted, on 6 July 2012, by section 6 of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 23L(1)﻿(i)﻿(ii): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

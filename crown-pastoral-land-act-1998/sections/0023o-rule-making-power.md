@@ -74,11 +74,14 @@
 
   - **(d)** consult persons who the Valuer-General considers represent the lessees of pastoral leases and the Valuer-General considers appropriate, having regard in each case to the content and effect of the proposed rules.
 
-- **(4)** A rule made under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012.
+- **(4)**
 
 - **(5)** In the event of any conflict between any regulation made under section 23N and any rule made under subsection (1), the regulation prevails.
+
+- **(6)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 23O: inserted, on 6 July 2012, by section 6 of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
-- Section 23O(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 23O(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23O(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
