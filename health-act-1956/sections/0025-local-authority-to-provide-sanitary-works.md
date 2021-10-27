@@ -22,7 +22,7 @@
 
   - **(j)** disinfecting and cleansing stations established under this Act; and
 
-  - **(k)** any other works declared by the Governor-General by Order in Council to be sanitary works,
+  - **(k)** any other works declared by the Governor-General by Order in Council to be sanitary works (*see* subsection (14)),
 
   and includes all lands, buildings, machinery, reservoirs, dams, tanks, pipes, and appliances used in connection with any such sanitary works.
 
@@ -60,9 +60,12 @@
 
 - **(13)** The obligation of a local authority to comply with the provisions of this section and with any requisition issued under this section shall not be limited by the fact that the local authority may not be empowered by any Act other than this Act to undertake works of the kind referred to in the requisition.
 
+- **(14)** An order under subsection (1)﻿(k) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 25(1)﻿(g): repealed, on 23 November 1973, by section 3(1) of the Health Amendment Act 1973 (1973 No 111).
+- Section 25(1)﻿(k): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 25(2): amended, on 23 March 1987, by section 7(1) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(2): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(3): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
@@ -75,3 +78,4 @@
 - Section 25(9): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(10): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(11): replaced, on 1 July 1993, by section 12 of the Health Amendment Act 1993 (1993 No 24).
+- Section 25(14): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

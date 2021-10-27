@@ -26,6 +26,8 @@
 
   - **(b)** is not a water carrier.
 
+- **(9)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 69C: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
@@ -42,3 +44,4 @@
 - Section 69C(6): 1 July 2016 appointed as date for the purposes of section 69C(6), on 26 June 2009, by clause 3(6) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
 - Section 69C(7): amended, on 1 August 2019, by section 4 of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69C(7): 1 July 2016 appointed as date for the purposes of section 69C(7), on 26 June 2009, by clause 3(7) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

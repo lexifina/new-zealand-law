@@ -220,7 +220,7 @@
 
 - [Section 69O: Minister may issue, adopt, amend, or revoke drinking-water standards](sections/0069o-minister-may-issue-adopt-amend-or-revoke-drinking-water-standards.md)
 - [Section 69P: Minister must consult before issuing, adopting, or amending drinking-water standards](sections/0069p-minister-must-consult-before-issuing-adopting-or-amending-drinking-wat.md)
-- [Section 69Q: Drinking-water standards must be notified and made available](sections/0069q-drinking-water-standards-must-be-notified-and-made-available.md)
+- [Section 69Q: Drinking-water standards must be notified and made available](sections/0069q-drinking-water-standards-must-be-notified-and-made-available.md) *(repealed)*
 - [Section 69R: Commencement of drinking-water standards](sections/0069r-commencement-of-drinking-water-standards.md)
 
 *Duties of drinking-water suppliers and temporary drinking-water suppliers*
@@ -579,7 +579,7 @@
 - [Section 112ZJ: Effect of expiry or revocation of standards incorporated by reference](sections/0112zj-effect-of-expiry-or-revocation-of-standards-incorporated-by-reference.md)
 - [Section 112ZK: Requirement to consult](sections/0112zk-requirement-to-consult.md)
 - [Section 112ZL: Access to standards incorporated by reference](sections/0112zl-access-to-standards-incorporated-by-reference.md)
-- [Section 112ZM: Application of Legislation Act 2012 to standards incorporated by reference](sections/0112zm-application-of-legislation-act-2012-to-standards-incorporated-by-refer.md)
+- [Section 112ZM: Application of Legislation Act 2019 to standards incorporated by reference](sections/0112zm-application-of-legislation-act-2019-to-standards-incorporated-by-refer.md)
 - [Section 112ZN: Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference](sections/0112zn-application-of-regulations-disallowance-act-1989-to-standards-incorpor.md) *(repealed)*
 - [Section 112ZO: Application of Standards and Accreditation Act 2015 not affected](sections/0112zo-application-of-standards-and-accreditation-act-2015-not-affected.md)
 - [Section 112ZP: Offences](sections/0112zp-offences.md)
@@ -651,7 +651,7 @@
 - [Section 137D: Effect of expiry of material incorporated by reference](sections/0137d-effect-of-expiry-of-material-incorporated-by-reference.md)
 - [Section 137E: Requirement to consult](sections/0137e-requirement-to-consult.md)
 - [Section 137F: Access to material incorporated by reference](sections/0137f-access-to-material-incorporated-by-reference.md)
-- [Section 137G: Application of Legislation Act 2012 to material incorporated by reference](sections/0137g-application-of-legislation-act-2012-to-material-incorporated-by-refere.md)
+- [Section 137G: Application of Legislation Act 2019 to material incorporated by reference](sections/0137g-application-of-legislation-act-2019-to-material-incorporated-by-refere.md)
 - [Section 137H: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](sections/0137h-application-of-regulations-disallowance-act-1989-to-material-incorpora.md) *(repealed)*
 - [Section 138: Other Acts not affected](sections/0138-other-acts-not-affected.md)
 - [Section 139: Consequential amendments](sections/0139-consequential-amendments.md)

@@ -30,6 +30,9 @@
 
 - **(2)** Regulations may not be made for the purpose described in subsection (1)﻿(a) except on the advice of the Minister provided after consultation with those bodies or organisations that appear to the Minister to be representative of persons likely to be substantially affected by the regulations.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 69ZZY: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZY(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

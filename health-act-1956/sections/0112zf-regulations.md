@@ -40,7 +40,10 @@
 
   - **(b)** state that an amendment to, or replacement of, standards incorporated by reference has legal effect as part of the regulations.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 112ZF: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 - Section 112ZF(1)﻿(b): amended, on 29 June 2021, by section 8 of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112ZF(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

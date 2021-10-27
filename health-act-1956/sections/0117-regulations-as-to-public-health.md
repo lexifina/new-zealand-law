@@ -82,6 +82,14 @@
 
 - **(4)** Nothing in any provision of this Part shall be construed to limit the generality of any other provision of this Part.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If regulations referred to in subsection (1A)﻿(c) empower the Director-General to fix fees or costs,—
+
+  - **(a)** the instrument fixing the fees or costs is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 117(1)﻿(a): replaced, on 22 January 1996, by section 3(3) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
@@ -100,3 +108,7 @@
 - Section 117(2): amended, on 22 January 1996, by section 3(3) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Section 117(3): amended, on 1 July 1993, by section 31 of the Health Amendment Act 1993 (1993 No 24).
 - Section 117(3): amended, on 23 March 1987, by section 7(2) of the Health Amendment Act 1987 (1987 No 10).
+- Section 117(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 117(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 117(6): amended, on 28 October 2021, by regulation 75(1) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 117(6)﻿(a): amended, on 28 October 2021, by regulation 75(2) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

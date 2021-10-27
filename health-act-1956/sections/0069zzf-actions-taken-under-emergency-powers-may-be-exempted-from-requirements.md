@@ -24,10 +24,14 @@
 
 - **(6)** Regulations made under this section—
 
-  - **(a)** come into force on the date of their notification in the *Gazette* or at the time specified in the regulations, whichever is the later; and
+  - **(aaa)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(a)** come into force on the date of their publication in accordance with paragraph (aaa) or at the time specified in the regulations, whichever is the later; and
 
   - **(b)** continue in force until revoked or until a date not later than the day 2 years after the regulations came into force, on which date the regulations expire and are deemed to have been revoked.
 
 ## History
 
 - Section 69ZZF: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZF(6)﻿(aaa): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69ZZF(6)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

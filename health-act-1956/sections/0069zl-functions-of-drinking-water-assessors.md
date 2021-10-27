@@ -34,7 +34,7 @@
 
 - **(2)** The functions referred to in subsection (1)﻿(e) and (f) do not apply in relation to any recognised laboratory.
 
-- **(3)** A notice under subsection (1)﻿(j)﻿(ii) is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
 
 ## History
 
@@ -43,4 +43,4 @@
 - Section 69ZL(1)﻿(e): amended, on 5 December 2013, by section 11 of the Health Amendment Act 2013 (2013 No 119).
 - Section 69ZL(1)﻿(f): amended, on 5 December 2013, by section 11 of the Health Amendment Act 2013 (2013 No 119).
 - Section 69ZL(1)﻿(g): amended, on 5 December 2013, by section 11 of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZL(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 69ZL(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

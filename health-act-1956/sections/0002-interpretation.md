@@ -12,7 +12,7 @@
 
   **cleansing**, in relation to any building, includes lime-washing, papering, painting, and the destruction of vermin
 
-  **communicable disease** includes any infectious disease, and any other disease declared by the Governor-General, by Order in Council, to be a communicable disease for the purposes of this Act
+  **communicable disease** includes any infectious disease, and any other disease declared by the Governor-General, by Order in Council, to be a communicable disease for the purposes of this Act (*see* subsection (5))
 
   **contact**, in relation to any infectious disease, means any person who has been exposed to risk of infection from an infectious disease
 
@@ -106,9 +106,15 @@
 
 - **(2)** If, in any proceedings for an offence against this Act or against any regulations thereunder, a question arises as to whether or not any person is a contact, as defined in subsection (1), the question shall be determined in accordance with the opinion of the medical officer of health.
 
-- **(3)** The Governor-General may, by Order in Council, amend Part 3 of Schedule 1 by adding or omitting the name of a disease, or substituting a new name for a disease.
+- **(3)** The Governor-General may, by Order in Council, amend Part 3 of Schedule 1 by adding or omitting the name of a disease, or substituting a new name for a disease (*see* subsection (5)).
 
 - **(4)** In this Act, a reference to an individual who has an infectious disease includes an individual who is infected or colonised by, or is a carrier of, an organism capable of causing the disease, even if the individual does not exhibit any of the symptoms of the disease.
+
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an order under the definition of communicable disease in subsection (1):
+
+  - **(b)** an order under subsection (3).
 
 ## History
 
@@ -116,6 +122,7 @@
 - Section 2(1) *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) *Board*: repealed, on 1 October 1988, by section 4(3) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) *chemical works*: repealed, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
+- Section 2(1) *communicable disease*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *communicable disease*: amended, on 4 January 2017, by section 4(1) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *contact*: amended, on 4 January 2017, by section 4(2) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) *craft*: inserted, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
@@ -156,4 +163,6 @@
 - Section 2(1) *quarantinable disease*: replaced, on 19 December 2006, by section 4(1) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) *venereal disease*: repealed, on 4 January 2017, by section 4(5) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(3): inserted, on 19 December 2006, by section 4(2) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(4): inserted, on 4 January 2017, by section 4(6) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 2(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

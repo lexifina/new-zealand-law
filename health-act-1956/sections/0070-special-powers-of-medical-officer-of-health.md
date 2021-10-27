@@ -1,6 +1,6 @@
 # Section 70: Special powers of medical officer of health
 
-- **(1)** For the purpose of preventing the outbreak or spread of any infectious disease, the medical officer of health may from time to time, if authorised to do so by the Minister or if a state of emergency has been declared under the Civil Defence Emergency Management Act 2002 or while an epidemic notice is in force,—
+- **(1)** For the purpose of preventing the outbreak or spread of any infectious disease, the medical officer of health may from time to time, if authorised to do so by the Minister or if a state of emergency has been declared under the Civil Defence Emergency Management Act 2002 or while an epidemic notice is in force, by notice,—
 
   - **(a)** declare any land, building, or thing to be insanitary, and prohibit its use for any specified purpose:
 
@@ -30,27 +30,25 @@
 
   - **(l)** use or authorise any local authority to use as a temporary site for a special hospital or place of isolation any reserve or endowment suitable for the purpose, notwithstanding that such use may conflict with any trust, enactment, or condition affecting the reserve or endowment:
 
-  - **(la)** by written order to the person appearing to be in charge of the premises concerned, do either or both of the following:
+  - **(la)** in writing to the person appearing to be in charge of the premises concerned, do either or both of the following:
 
-    - **(i)** require to be closed immediately, until further order or for a fixed period, any premises within the health district (or a stated area of the district):
+    - **(i)** require to be closed immediately, until further notice or for a fixed period, any premises within the health district (or a stated area of the district):
 
-    - **(ii)** require to be closed immediately, until further order or for a fixed period, any premises within the health district (or a stated area of the district) in which infection control measures described in the order are not operating:
+    - **(ii)** require to be closed immediately, until further notice or for a fixed period, any premises within the health district (or a stated area of the district) in which infection control measures described in the notice are not operating:
 
-  - **(m)** by order published in a newspaper circulating in the health district or by announcement broadcast by a television channel or radio station that can be received by most households in the health district, do any of the following:
+  - **(m)** require to be closed, until further notice or for a fixed period, all premises within a health district (or stated area of a health district) of any stated kind or description:
 
-    - **(i)** require to be closed, until further order or for a fixed period, all premises within the district (or a stated area of the district) of any stated kind or description:
+  - **(n)** require to be closed, until further notice or for a fixed period, all premises within a health district (or a stated area of a health district) of any stated kind or description in which infection control measures described in the notice are not operating:
 
-    - **(ii)** require to be closed, until further order or for a fixed period, all premises within the district (or a stated area of the district) of any stated kind or description in which infection control measures described in the order are not operating:
+  - **(o)** forbid people to congregate in outdoor places of amusement or recreation of any stated kind or description (whether public or private) within a health district (or a stated area of a health district):
 
-    - **(iii)** forbid people to congregate in outdoor places of amusement or recreation of any stated kind or description (whether public or private) within the district (or a stated area of the district):
-
-    - **(iv)** forbid people to congregate in outdoor places of amusement or recreation of any stated kind or description (whether public or private) within the district (or a stated area of the district) in which infection control measures described in the order are not operating.
+  - **(p)** forbid people to congregate in outdoor places of amusement or recreation of any stated kind or description (whether public or private) within a health district (or a stated area of a health district) in which infection control measures described in the notice are not operating.
 
   - **(n)**
 
   - **(o)**
 
-- **(1A)** An order under paragraph (la) or (m) of subsection (1) does not apply to—
+- **(1A)** A notice under paragraph (la), (m), (n), (o), or (p) of subsection (1) does not apply to—
 
   - **(a)** any premises that are, or any part of any premises that is, used solely as a private dwellinghouse; or
 
@@ -60,11 +58,15 @@
 
   - **(d)** any premises that are, or are part of, a prison (within the meaning of section 3(1) of the Corrections Act 2004).
 
-- **(1B)** An order under paragraph (la) or (m) of subsection (1) may exempt people engaged in necessary work in the premises to which it relates.
+- **(1B)** A notice under paragraph (la), (m), (n), (o), or (p) of subsection (1) may exempt people engaged in necessary work in the premises to which it relates.
 
-- **(1C)** If the medical officer of health publishes an order under subsection (1)﻿(m) in a newspaper circulating in the health district, he or she must also make reasonable efforts to have the contents or gist of the order published by announcement broadcast by a television channel or radio station that can be received by most households in the health district.
+- **(1C)** A notice under subsection (1)—
 
-- **(1D)** The medical officer of health may publish in any other manner he or she thinks appropriate an order under paragraph (la) or (m) of subsection (1) or its gist.
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** may come into force when it is made, even if it is not yet published.
+
+- **(1D)**
 
 - **(2)** The medical officer of health, and any environmental health officer or other person authorised in that behalf by the medical officer of health, may at any time, with or without assistants, enter on any lands, buildings, or ships, and inspect the same and all things thereon or therein; and may do, with respect to any persons, places, lands, buildings, ships, animals, or things, whatever in the opinion of the medical officer of health is necessary or expedient for the purpose of carrying out the foregoing provisions of this section.
 
@@ -74,6 +76,7 @@
 
 ## History
 
+- Section 70(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1): amended, on 19 December 2006, by section 5(1) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1): amended, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 70(1): amended, on 3 November 1964, by section 3 of the Health Amendment Act 1964 (1964 No 34).
@@ -83,14 +86,22 @@
 - Section 70(1)﻿(g): amended, on 19 December 2006, by section 5(5) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1)﻿(h): amended, on 19 December 2006, by section 5(6) of the Health Amendment Act 2006 (2006 No 86).
 - Section 70(1)﻿(i): amended, on 19 December 2006, by section 5(5) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)﻿(la): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1)﻿(la): inserted, on 19 December 2006, by section 5(7) of the Health Amendment Act 2006 (2006 No 86).
-- Section 70(1)﻿(m): replaced, on 19 December 2006, by section 5(7) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)﻿(la)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1)﻿(la)﻿(ii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1)﻿(m): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1)﻿(n): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1)﻿(n): repealed, on 19 December 2006, by section 5(7) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)﻿(o): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1)﻿(o): repealed, on 19 December 2006, by section 5(7) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)﻿(p): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1A): inserted, on 19 December 2006, by section 5(8) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1A): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(1B): inserted, on 19 December 2006, by section 5(8) of the Health Amendment Act 2006 (2006 No 86).
-- Section 70(1C): inserted, on 19 December 2006, by section 5(8) of the Health Amendment Act 2006 (2006 No 86).
-- Section 70(1D): inserted, on 19 December 2006, by section 5(8) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1B): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1C): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(1D): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(2): amended, on 26 July 1988, pursuant to section 2(4) of the Health Amendment Act 1988 (1988 No 99).
 - Section 70(3): amended, on 26 July 1988, pursuant to section 2(4) of the Health Amendment Act 1988 (1988 No 99).
 - Section 70(4): inserted, on 19 December 2006, by section 5(9) of the Health Amendment Act 2006 (2006 No 86).

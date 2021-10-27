@@ -4,7 +4,7 @@
 
 - **(2)** While an epidemic notice is in force,—
 
-  - **(a)** the Director-General may, if satisfied that there is or is likely to be a shortage of medicines because of the outbreak of the disease stated in the epidemic notice, in accordance with a policy devised under subsection (1) for the medicines, by notice in the *Gazette* require persons administering, dispensing, prescribing, or supplying stated medicines that are under the control of the Crown or a Crown entity to administer, dispense, prescribe, or supply them in accordance with priorities, and subject to any conditions, stated in the notice; and
+  - **(a)** the Director-General may, if satisfied that there is or is likely to be a shortage of medicines because of the outbreak of the disease stated in the epidemic notice, in accordance with a policy devised under subsection (1) for the medicines, by notice require persons administering, dispensing, prescribing, or supplying stated medicines that are under the control of the Crown or a Crown entity to administer, dispense, prescribe, or supply them in accordance with priorities, and subject to any conditions, stated in the notice; and
 
   - **(b)** every person administering, dispensing, prescribing, or supplying medicines stated in the notice that are under the control of the Crown or a Crown entity must—
 
@@ -26,6 +26,10 @@
 
 - **(6)** In this section, **medicine** means any substance used or capable of being used to prevent, treat, or palliate a disease, or the symptoms or effects of a disease.
 
+- **(7)** A notice under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 74C: inserted, on 19 December 2006, by section 9 of the Health Amendment Act 2006 (2006 No 86).
+- Section 74C(2)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74C(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -40,11 +40,11 @@
 
 - **(4)** Despite clause 5 of Schedule 6 of the Public Service Act 2020, the Minister may not delegate any of the powers conferred by subsection (1).
 
-- **(5)** Standards issued or adopted under subsection (1) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** Standards issued or adopted under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 69O: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 69O(3)﻿(b): amended, on 1 August 2019, by section 21 of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69O(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
-- Section 69O(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 69O(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
