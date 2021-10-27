@@ -12,4 +12,4 @@
 
 - In subsection (1) the words any County Council or any District Council whose district immediately before its constitution comprised or formed part of a county were substituted, as from 1 April 1980, for the words the Council of any County by section 8(3) Local Government Amendment Act 1979 (1979 No 59).
 - In subsection (1) the words or district council district, as the case may be were inserted, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59).
-- In subsection (1)(b) the words or district council were inserted, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59).
+- In subsection (1)﻿(b) the words or district council were inserted, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59).

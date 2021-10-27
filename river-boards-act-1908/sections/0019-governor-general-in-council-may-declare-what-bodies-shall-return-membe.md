@@ -5,3 +5,9 @@
 - **(2)** If any such authority or association becomes divided into 2 or more like bodies, the Governor-General in Council may order that the original bodies or associations and the new bodies or associations shall unite in electing or appointing a member or members of the Board, as the case may be.
 
 - **(3)** If the name of any such local authority or association is changed, but such body or association in other respects remains unaltered, such change of name shall not affect the right of such body or association to elect a member.
+
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 19(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

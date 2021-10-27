@@ -6,5 +6,5 @@
 
 ## History
 
-- In subsection (1) the reference to the Minister of Works and Development was substituted, as from 21 November 1973, by section 2(4)(a) Public Works Amendment Act 1973 (1973 No 44), for a reference to the Minister of Works, which by section 2(5) of the Ministry of Works Act 1943 had been substituted for a reference to the Minister of Public Works.
+- In subsection (1) the reference to the Minister of Works and Development was substituted, as from 21 November 1973, by section 2(4)﻿(a) Public Works Amendment Act 1973 (1973 No 44), for a reference to the Minister of Works, which by section 2(5) of the Ministry of Works Act 1943 had been substituted for a reference to the Minister of Public Works.
 - Subsection (1) was further amended, as from 1 April 1988, by section 2 River Boards Amendment Act 1988 (1988 No 80 by substituting the words any Minister of the Crown for the words the Minister of Works and Development.
