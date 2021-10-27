@@ -23,3 +23,9 @@
 - **(3)** Before making a recommendation under subsection (1)﻿(b), the Minister of Health and the Minister for ACC must be satisfied that the adjusted figure is a fair approximation of the actual distance HCS employees would travel between clients.
 
 - **(4)** Before making a recommendation under subsection (1)﻿(c), the Minister of Health and the Minister for ACC must be satisfied that the adjusted figure is a fair approximation of the actual amount of time HCS employees would spend travelling between clients.
+
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 28(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

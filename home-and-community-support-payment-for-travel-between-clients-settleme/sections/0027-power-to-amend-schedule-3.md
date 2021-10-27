@@ -17,3 +17,9 @@
     - **(ii)** any HCS employees of the employer who are not represented by a union.
 
 - **(3)** An order made under subsection (1)﻿(b) may apply retrospectively from the date that the HCS employer started providing home and community-based support services but only if the parties listed in subsection (2)﻿(b) agree.
+
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 27(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
