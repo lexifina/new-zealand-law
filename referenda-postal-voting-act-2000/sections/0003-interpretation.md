@@ -20,7 +20,7 @@
 
   **elector** means a person whose name lawfully appears on the referendum roll or the supplementary referendum roll
 
-  **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
+  **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
 
   **electoral roll**, in relation to any district, and subject to sections 101 and 103 of the Electoral Act 1993,—
 

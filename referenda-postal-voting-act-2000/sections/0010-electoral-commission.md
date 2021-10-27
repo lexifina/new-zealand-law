@@ -1,6 +1,6 @@
 # Section 10: Electoral Commission
 
-- **(1)** The Electoral Commission is charged with the duty of implementing Part 4 (which relates to rolls of electors).
+- **(1)** The Electoral Commission is charged with the duty of implementing Part 4 (which relates to rolls of electors).
 
 - **(2)** For the purposes of implementing Part 4, the Electoral Commission may provide such computer and other services, and such facilities, as the Electoral Commission thinks necessary.
 

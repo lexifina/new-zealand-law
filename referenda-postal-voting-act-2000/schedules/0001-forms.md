@@ -2,7 +2,7 @@
 
 ## 1: Declaration by Returning Officer or by person employed or engaged for purposes of referendum
 
-*Made under ss 8(3), 9(3)﻿(b)*
+*Made under ss 8(3), 9(3)﻿(b)*
 
 I, AB, [*insert residence and occupation*], solemnly and sincerely declare—
 
@@ -55,7 +55,7 @@ ABReturning Officer
 
 ## 3: Application for inquiry into result of referendum
 
-*Made under s 55*
+*Made under s 55*
 
 | In the High Court of New ZealandWellington Registry | No______ |
 | --- | --- |

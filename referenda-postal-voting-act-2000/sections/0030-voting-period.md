@@ -17,3 +17,9 @@
   - **(b)** the Governor-General has exercised the power in section 22AB(8) of that Act.
 
 - **(5)** This section is affected by section 22AB of the Citizens Initiated Referenda Act 1993.
+
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 30(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

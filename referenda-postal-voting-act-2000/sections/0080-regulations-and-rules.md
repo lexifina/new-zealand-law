@@ -16,6 +16,9 @@
 
 - **(2)** Rules of court may be made in the manner prescribed by the Senior Courts Act 2016 for the purposes of this Part.
 
+- **(3)** Regulations under subsection (1) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 80(2): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+- Section 80(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
