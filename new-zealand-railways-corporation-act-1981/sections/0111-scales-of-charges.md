@@ -1,6 +1,6 @@
 # Section 111: Scales of charges
 
-- **(1)** The Corporation may from time to time, by notice in the *Gazette*, fix scales of charges to be paid in respect of railways, or of any specified railway or any part thereof, or in respect of any road passenger service to which section 63 applies, or in respect of any other services which are lawfully carried on by the Corporation, for—
+- **(1)** The Corporation may from time to time, by notice, fix scales of charges to be paid in respect of railways, or of any specified railway or any part thereof, or in respect of any road passenger service to which section 63 applies, or in respect of any other services which are lawfully carried on by the Corporation, for—
 
   - **(a)** the conveyance of passengers; or
 
@@ -24,17 +24,17 @@
 
   - **(k)** insurance (in addition to any other charges payable) in respect of goods carried or to be carried pursuant to a contract for carriage at declared value risk (within the meaning of subpart 1 of Part 5 of the Contract and Commercial Law Act 2017).
 
-- **(2)** Notwithstanding anything in subsection (1), the Corporation, or any employee duly authorised by it, may from time to time fix special charges to be paid in lieu of the ordinary ones upon special occasions, or for such times as it thinks fit; and it shall not be necessary to publish these special charges in the *Gazette*.
+- **(2)** Notwithstanding anything in subsection (1), the Corporation, or any employee duly authorised by it, may from time to time fix special charges to be paid in lieu of the ordinary ones upon special occasions, or for such times as it thinks fit.
 
 - **(3)** For the purpose of any scales of charges fixed under this section in the case of the demurrage of rolling stock at destination stations, consignees shall be deemed to have requested the demurrage.
 
-- **(4)** The Corporation may, by notice in the *Gazette*, impose terms and conditions with respect to any of the matters mentioned in paragraphs (a) to (k) of subsection (1), including terms and conditions with respect to the conveyance of passengers and the terms and conditions on and subject to which goods will be received, held, carried, delivered, or otherwise dealt with:
+- **(4)** The Corporation may, by notice, impose terms and conditions with respect to any of the matters mentioned in paragraphs (a) to (k) of subsection (1), including terms and conditions with respect to the conveyance of passengers and the terms and conditions on and subject to which goods will be received, held, carried, delivered, or otherwise dealt with:
 
   provided that while any such notice imposing terms and conditions relating to the checking of luggage is in force no liability shall be incurred by the Corporation in respect of luggage which has not been duly checked.
 
 - **(5)** Any terms and conditions imposed under the last preceding subsection shall apply with respect to any of the matters mentioned in paragraphs (a) to (k) of subsection (1), notwithstanding that special scales of charges may be payable:
 
-  provided that, with respect to any of those matters for which special scales of charges are fixed, the Corporation or any employee duly authorised by it may impose special terms and conditions in addition to or in lieu of the ordinary ones; and it shall not be necessary to publish them in the *Gazette*.
+  provided that, with respect to any of those matters for which special scales of charges are fixed, the Corporation or any employee duly authorised by it may impose special terms and conditions in addition to or in lieu of the ordinary ones.
 
 - **(6)** Without restricting the generality of subsection (5), it is hereby declared that any terms and conditions imposed under subsection (4) may include—
 
@@ -62,6 +62,13 @@
 
 - **(9)** The power to fix scales of charges conferred on the Corporation by this section shall include, and shall be deemed always to have included, the power to fix scales of charges for sorting goods brought on to the railway and sorted by the Corporation in any shed on the railway or on any other part of the railway, whether the goods are, or are intended to be, carried on the railway or not, and notwithstanding that the goods may be brought on to the railway in pursuance of any agreement or arrangement entered into or made by the Corporation with respect to the working by the Corporation of any wharf or jetty.
 
+- **(10)** A notice under subsection (1) or (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
+- Section 111(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 111(1)﻿(k): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 111(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 111(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 111(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 111(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

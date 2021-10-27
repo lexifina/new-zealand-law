@@ -28,9 +28,12 @@
 
 - **(6)** In this section the terms **master**, **officer**, and **seaman** have the same meanings as in the Shipping and Seamen Act 1952.
 
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 17(1)﻿(b): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
 - Section 17(1)﻿(c): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
 - Section 17(2): substituted, on 1 August 1987, by section 3(2) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
 - Section 17(3): repealed, on 1 August 1987, by section 3(2) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
+- Section 17(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 37(2)﻿(b): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Finance Act 1989 (1989 No 44).
+- Section 37(2)﻿(b): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
 - Section 37(4): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
