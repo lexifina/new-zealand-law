@@ -16,6 +16,9 @@
 
     - **(ii)** the status or classification (if any) of the land.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 41A: inserted, on 5 July 2018, by section 71 of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18).
+- Section 41A(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
