@@ -14,6 +14,13 @@
 
 - **(2)** Notwithstanding subsection (1), or anything in sections 32 and 33, the Governor-General may from time to time, by Order in Council, amend any Order in Council made under section 24 for the purpose of correcting any error or making any minor or technical amendment.
 
+- **(3)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an amendment under this section:
+
+  - **(b)** a revocation under this section.
+
 ## History
 
 - Section 31(1): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 31(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

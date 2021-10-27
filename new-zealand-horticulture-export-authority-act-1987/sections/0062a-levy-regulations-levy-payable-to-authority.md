@@ -46,6 +46,9 @@
 
   - **(b)** the amount of any income received by the Authority from any other source.
 
+- **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 62A: inserted, on 13 December 2016, by section 31 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 62A(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
