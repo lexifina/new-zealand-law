@@ -6,7 +6,7 @@
 
 ### Charities Amendment Act 2012 (2012 No 4)
 
-In section 16(2) and (3)(a), (b), (c), and (e), after Commission, insert or the chief executive in each place where it appears.
+In section 16(2) and (3)﻿(a), (b), (c), and (e), after Commission, insert or the chief executive in each place where it appears.
 
 In section 17(2), after Commission, insert or the chief executive, as the case may be,.
 
@@ -30,15 +30,13 @@ Item relating to the Charities Commission in Part 2 of Schedule 1: omit.
 
 Definition of **Charities Commission** in section 3(1): repeal.
 
-Section 81(4)(fb): repeal and substitute:
+Section 81(4)﻿(fb): repeal and substitute:
 
 - **(fb)** communicating to any person, being a member, an employee, or an agent of the Board established by section 8 of the Charities Act 2005 or the chief executive defined in section 4(1) of that Act, any information, being information—
 
   - **(i)** that the person is authorised by that Board or chief executive to receive; and
 
   - **(ii)** that the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that person to carry out any duty lawfully conferred on that person relating to the exercise of the powers of that Board or chief executive or the performance of their functions and duties under that Act:
-
-.
 
 ### Part 2: Amendments to Charities (Fees and Other Matters) Regulations 2006
 

@@ -18,9 +18,9 @@ Omit Commission and substitute Board.
 
 Repeal and substitute:
 
-- **(4)** The Board may waive the application of any of the disqualifying factors set out in subsection (2)(a) to (g) in relation to an officer of that entity.
+- **(4)** The Board may waive the application of any of the disqualifying factors set out in subsection (2)﻿(a) to (g) in relation to an officer of that entity.
 
-- **(5)** If the Board waives the application of a disqualifying factor set out in subsection (2)(a) to (g), the officer to whom the waiver relates must not be treated as being disqualified from being an officer of a charitable entity in relation to the entity by reason of the application of that disqualifying factor.
+- **(5)** If the Board waives the application of a disqualifying factor set out in subsection (2)﻿(a) to (g), the officer to whom the waiver relates must not be treated as being disqualified from being an officer of a charitable entity in relation to the entity by reason of the application of that disqualifying factor.
 
 - **(6)** The waiver may be granted on any terms or conditions that the Board thinks fit.
 
@@ -72,7 +72,7 @@ Omit *Commission* and substitute *Board*.
 
 Omit The Commission may, if it thinks fit, and substitute The Board may, if it thinks fit, direct the chief executive to.
 
-### Section 20(2)(b)
+### Section 20(2)﻿(b)
 
 Omit Commission and substitute chief executive.
 
@@ -96,7 +96,7 @@ Omit *Commission* and substitute *Chief executive*.
 
 Omit Commission in each place where it appears and substitute in each case chief executive.
 
-### Section 24(1)(g)
+### Section 24(1)﻿(g)
 
 Omit Commission and substitute chief executive.
 
@@ -136,7 +136,7 @@ Omit Commission and substitute Board.
 
 Omit Commission may remove an entity and substitute Board may direct that an entity be removed.
 
-### Section 32(1)(f)
+### Section 32(1)﻿(f)
 
 Omit Commission and substitute chief executive.
 
@@ -144,7 +144,7 @@ Omit Commission and substitute chief executive.
 
 Omit Commission and substitute chief executive.
 
-### Section 33(2)(d)
+### Section 33(2)﻿(d)
 
 Omit Commission and substitute chief executive.
 
@@ -166,7 +166,7 @@ Omit Commission in the other places where it appears and substitute in each case
 
 Repeal and substitute:
 
-- **(2)** If an objection to the removal of an entity from the register under section 34 is received by the chief executive on or before the date referred to in section 33(2)(d) and the Board decides to proceed with the removal of the entity from the register,—
+- **(2)** If an objection to the removal of an entity from the register under section 34 is received by the chief executive on or before the date referred to in section 33(2)﻿(d) and the Board decides to proceed with the removal of the entity from the register,—
 
   - **(a)** the chief executive must give to the charitable entity notice of—
 
@@ -198,19 +198,19 @@ Omit *Commission* and substitute *chief executive*.
 
 Omit Commission and substitute chief executive.
 
-### Section 40(2)(a)
+### Section 40(2)﻿(a)
 
 Omit Commission and substitute chief executive.
 
-### Section 40(2)(b)
+### Section 40(2)﻿(b)
 
 Omit Commission and substitute chief executive.
 
-### Section 40(2)(d)
+### Section 40(2)﻿(d)
 
 Omit Commission and substitute chief executive.
 
-### Section 41(1)(c)
+### Section 41(1)﻿(c)
 
 Omit Commission and substitute chief executive.
 
@@ -330,7 +330,7 @@ Omit *Commission* and substitute *Chief executive*.
 
 Omit Commission in each place where it appears and substitute in each case chief executive.
 
-### Section 54(3)(e)
+### Section 54(3)﻿(e)
 
 Omit Commission's and substitute chief executive's.
 
@@ -342,7 +342,7 @@ Omit *Commission* and substitute *Board*.
 
 Repeal and substitute:
 
-- **(1)** This section applies if the Board considers that the entity or person to whom a notice is given under section 54 has failed to remedy, by the date referred to in section 54(3)(d), 1 or more of the matters that caused the chief executive to give the notice under section 54.
+- **(1)** This section applies if the Board considers that the entity or person to whom a notice is given under section 54 has failed to remedy, by the date referred to in section 54(3)﻿(d), 1 or more of the matters that caused the chief executive to give the notice under section 54.
 
 ### Section 55(2) and (3)
 
@@ -364,7 +364,7 @@ Repeal and substitute:
 
   - **(c)** it is served or given in accordance with section 57 on or to the person or persons primarily concerned or on or to any person considered by the chief executive or authorised person to represent the person or persons primarily concerned.
 
-- **(2)** In all courts and in all proceedings under this Act, notices given under this Act that purport to be signed by, or on behalf of, the chief executive must be treated as having been signed with due authority in accordance with subsection (1)(b) unless the contrary is proved.
+- **(2)** In all courts and in all proceedings under this Act, notices given under this Act that purport to be signed by, or on behalf of, the chief executive must be treated as having been signed with due authority in accordance with subsection (1)﻿(b) unless the contrary is proved.
 
 ### Section 57(1)
 
@@ -372,7 +372,7 @@ Omit Any notice that is authorised to be served on, or given to, any person for 
 
 Omit Commission and substitute chief executive.
 
-### Section 57(3)(b)
+### Section 57(3)﻿(b)
 
 Omit Commission and substitute chief executive.
 

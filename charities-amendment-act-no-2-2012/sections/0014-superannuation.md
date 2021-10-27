@@ -4,4 +4,4 @@
 
 - **(2)** Subsection (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
 
-- **(3)** For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the department is the controlling authority.
+- **(3)** For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the department is the controlling authority.

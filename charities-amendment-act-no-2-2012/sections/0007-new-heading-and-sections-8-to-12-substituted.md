@@ -42,7 +42,7 @@ Sections 8 to 12 and the headings above those sections are repealed and the foll
 
   - **(b)** the chief executive may delegate those functions or powers to employees or holders of specified offices in the department under section 41 of the State Sector Act 1988.
 
-- **(3)** No delegation under subsection (1) or (2)(b) affects the responsibility of the Board for the actions of any person acting under the delegation.
+- **(3)** No delegation under subsection (1) or (2)﻿(b) affects the responsibility of the Board for the actions of any person acting under the delegation.
 
 - **(4)** The Board must not make a delegation under this section unless satisfied that the delegation is consistent with section 8(5).
 
