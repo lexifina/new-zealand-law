@@ -16,9 +16,12 @@
 
 - **(3)** Regulations under this section may prescribe fines for offences against the regulations, not exceeding $500 in any case.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 30(2)﻿(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 16 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 30(2)﻿(d): added, on 23 September 1997, by section 122(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 30(2)﻿(d): amended, on 19 December 2007, by section 291 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 30(2)﻿(e): added, on 19 December 2007, by section 291 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 30(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
