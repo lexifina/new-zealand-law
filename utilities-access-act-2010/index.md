@@ -25,11 +25,11 @@
 
 - [Section 11: Preparation of Code](sections/0011-preparation-of-code.md)
 - [Section 12: Approval of Code](sections/0012-approval-of-code.md)
-- [Section 13: When Code takes effect](sections/0013-when-code-takes-effect.md)
-- [Section 14: Publication of Code](sections/0014-publication-of-code.md)
-- [Section 15: Status of Code](sections/0015-status-of-code.md)
+- [Section 13: Effect of commencement or revocation of Code](sections/0013-effect-of-commencement-or-revocation-of-code.md)
+- [Section 14: Publication of Code](sections/0014-publication-of-code.md) *(repealed)*
+- [Section 15: Status of Code](sections/0015-status-of-code.md) *(repealed)*
 - [Section 16: Amendment of Code](sections/0016-amendment-of-code.md)
-- [Section 17: Cancellation of Code](sections/0017-cancellation-of-code.md)
+- [Section 17: Revocation of Code](sections/0017-revocation-of-code.md)
 
 *Regulations in place of Code*
 

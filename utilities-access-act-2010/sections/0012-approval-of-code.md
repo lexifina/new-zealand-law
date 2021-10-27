@@ -20,8 +20,15 @@
 
 - **(3)** The Minister's decision under this section must be given in writing to whoever submitted the draft Code to the Minister for approval.
 
-- **(4)** If the Minister approves a Code, he or she must give notice in the *Gazette* of that fact, and the notice must state—
+- **(4)** A Code is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** the date on which the Code takes effect in accordance with section 13(1); and
+- **(5)** That Act applies as if—
 
-  - **(b)** the Internet site on which the Code is available and where it is or will be available for purchase, at no more than a reasonable cost, in hard copy.
+  - **(a)** the Minister were the maker of the Code; and
+
+  - **(b)** the Code were made by the Minister approving it.
+
+## History
+
+- Section 12(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

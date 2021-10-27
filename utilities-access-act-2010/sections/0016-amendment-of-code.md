@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may at any time approve an amendment to the Code.
 
-- **(2)** Sections 11 to 15, with all necessary modifications, apply to an amendment as if it were a draft Code.
+- **(2)** Sections 11 to 13, with all necessary modifications, apply to an amendment as if it were a draft Code.
 
 - **(3)** Proposals for amendments to the Code must include the following:
 
@@ -23,3 +23,7 @@
     - **(i)** include the matters referred to in subsection (3)﻿(c) and (d); or
 
     - **(ii)** comply with section 11(2)﻿(b) to (d).
+
+## History
+
+- Section 16(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -9,5 +9,5 @@
 - [Clause 3: Proof of material incorporated by reference](0003-proof-of-material-incorporated-by-reference.md)
 - [Clause 4: Requirement to consult](0004-requirement-to-consult.md)
 - [Clause 5: Access to material incorporated by reference](0005-access-to-material-incorporated-by-reference.md)
-- [Clause 6: Application of Legislation Act 2012 to material incorporated by reference](0006-application-of-legislation-act-2012-to-material-incorporated-by-refere.md)
+- [Clause 6: Application of Legislation Act 2019 to material incorporated by reference](0006-application-of-legislation-act-2019-to-material-incorporated-by-refere.md)
 - [Clause 7: Application of Regulations (Disallowance) Act 1989](0007-application-of-regulations-disallowance-act-1989.md) *(repealed)*
