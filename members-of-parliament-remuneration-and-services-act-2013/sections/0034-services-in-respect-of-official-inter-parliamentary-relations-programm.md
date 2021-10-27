@@ -15,3 +15,13 @@
   - **(c)** provision for those services for the spouse or partner of a member of Parliament participating in the programme who accompanies the member; and
 
   - **(d)** any other means of meeting the travel and accommodation needs of a member of Parliament in order for the member to be able to travel as a participant in the programme.
+
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** a determination under this section:
+
+  - **(b)** an amendment to a determination under this section.
+
+## History
+
+- Section 34(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

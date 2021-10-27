@@ -21,3 +21,9 @@
   - **(a)** to deal with matters arising from changes that occur from year to year in the amounts appropriated in Appropriation Acts for services and party and member support funding; or
 
   - **(b)** to ensure the adequacy of the travel, administrative, and support services for members of Parliament, parties, and qualifying electoral candidates, or, as the case may be, travel services for Ministers.
+
+- **(7)** An amendment under this section to a determination or to directions is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 32(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -1,3 +1,7 @@
 # Section 36: Publication of determinations
 
-The Clerk of the House of Representatives must ensure that a copy of every determination made under section 34 is publicly available as soon as practicable after it is made.
+*[repealed]*
+
+## History
+
+- Section 36: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

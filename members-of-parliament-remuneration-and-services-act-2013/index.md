@@ -43,14 +43,14 @@
 
 - [Section 23: Services and funding subject to Speaker's directions](sections/0023-services-and-funding-subject-to-speaker-s-directions.md)
 - [Section 24: Procedure for Speaker's directions](sections/0024-procedure-for-speaker-s-directions.md)
-- [Section 25: Publication of Speaker's directions](sections/0025-publication-of-speaker-s-directions.md)
+- [Section 25: Publication of Speaker's directions](sections/0025-publication-of-speaker-s-directions.md) *(repealed)*
 - [Section 26: Resolution of issues about Speaker's directions](sections/0026-resolution-of-issues-about-speaker-s-directions.md)
 
 *Services determined by Minister Responsible for Ministerial Services*
 
 - [Section 27: Services to be determined by Minister Responsible for Ministerial Services](sections/0027-services-to-be-determined-by-minister-responsible-for-ministerial-serv.md)
 - [Section 28: Procedure for Minister's determination](sections/0028-procedure-for-minister-s-determination.md)
-- [Section 29: Publication of Minister's determination](sections/0029-publication-of-minister-s-determination.md)
+- [Section 29: Publication of Minister's determination](sections/0029-publication-of-minister-s-determination.md) *(repealed)*
 - [Section 30: Resolution of issues about Minister's determinations](sections/0030-resolution-of-issues-about-minister-s-determinations.md)
 
 *General provisions relating to services*
@@ -63,7 +63,7 @@
 
 - [Section 34: Services in respect of official inter-parliamentary relations programme to be determined by Speaker](sections/0034-services-in-respect-of-official-inter-parliamentary-relations-programm.md)
 - [Section 35: Conversion of entitlements](sections/0035-conversion-of-entitlements.md)
-- [Section 36: Publication of determinations](sections/0036-publication-of-determinations.md)
+- [Section 36: Publication of determinations](sections/0036-publication-of-determinations.md) *(repealed)*
 - [Section 37: Quarterly reports on travel and accommodation expenses](sections/0037-quarterly-reports-on-travel-and-accommodation-expenses.md)
 
 *Consultation requirement in relation to certain services not under this Part*

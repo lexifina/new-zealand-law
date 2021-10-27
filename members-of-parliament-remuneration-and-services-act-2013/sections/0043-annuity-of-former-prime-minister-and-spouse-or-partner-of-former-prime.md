@@ -20,6 +20,10 @@
 
 - **(4)** The yearly rate under subsection (1)﻿(a) must be determined by the Remuneration Authority.
 
-- **(5)** A determination made under this section is a legislative instrument for the purposes of the Legislation Act 2012, but is not required to be presented to the House of Representatives under section 41 of that Act and is not a disallowable instrument for the purposes of that Act.
+- **(5)** A determination under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(6)** Expenses may be incurred, without further appropriation than this section, to provide the annuities under this section.
+
+## History
+
+- Section 43(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -1,3 +1,7 @@
 # Section 29: Publication of Minister's determination
 
-The chief executive of the department responsible for Ministerial Services must ensure that a copy of every determination made under section 27 is publicly available as soon as practicable after it is made.
+*[repealed]*
+
+## History
+
+- Section 29: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

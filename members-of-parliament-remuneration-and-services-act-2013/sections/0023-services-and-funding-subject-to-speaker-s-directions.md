@@ -24,6 +24,9 @@
 
 - **(4)** The specified costs for the purposes of subsection (3) are the costs of international travel and international accommodation services for a spouse or partner of a party leader who accompanies the party leader when he or she is travelling for parliamentary purposes.
 
+- **(5)** Directions under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 23(1)﻿(a): replaced, on 17 December 2016, by section 66 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 23(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

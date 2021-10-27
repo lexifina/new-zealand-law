@@ -14,9 +14,9 @@
 
   - **(f)** the Chief Executive.
 
-- **(2)** The Chief Executive must ensure that a copy of every determination made under section 17 is publicly available as soon as practicable after the Chief Executive receives it.
+- **(2)**
 
 ## History
 
 - Section 20(1)﻿(f): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
-- Section 20(2): amended, on 24 October 2019, by section 106 of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 20(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
