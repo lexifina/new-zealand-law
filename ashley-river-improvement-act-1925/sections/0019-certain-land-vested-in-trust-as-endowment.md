@@ -6,4 +6,4 @@
 
 ## History
 
-- The reference to the Public Bodies Leases Act 1969 was substituted, as from 1 January 1970, for a reference to the Public Bodies Leases Act 1908, by section 28(a) Public Bodies Leases Act 1969 (1969 No 141).
+- The reference to the Public Bodies Leases Act 1969 was substituted, as from 1 January 1970, for a reference to the Public Bodies Leases Act 1908, by section 28(1)﻿(a) Public Bodies Leases Act 1969 (1969 No 141).
