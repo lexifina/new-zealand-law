@@ -52,6 +52,16 @@
 
   - **(b)** by the 20th day of the month after the month in which the FMA or other person receives a levy payment, the levy payment is paid into a Crown Bank Account.
 
+- **(11)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(12)** If regulations authorise a person to grant waivers or refunds referred to in subsection (6)﻿(j),—
+
+  - **(a)** an instrument granting a waiver or refund is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 68(10): replaced, on 1 April 2014, by section 71 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 68(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 68(12): inserted, on 28 October 2021, by regulation 52 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
