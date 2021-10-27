@@ -32,8 +32,9 @@
 
   - **(b)** if the levy is set on a differential basis, the levy required from different providers is fair having regard to the risk of harm to viewers from commercial video on-demand content made available by different providers (for example, having regard to the market presence of different providers and the nature of the content made available by different providers).
 
-- **(6)** An order made under subsection (1) is a legislative instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 149B: inserted, on 10 August 2020, by section 23 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 149B(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

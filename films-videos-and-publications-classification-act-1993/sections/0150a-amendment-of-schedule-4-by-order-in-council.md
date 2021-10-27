@@ -32,8 +32,9 @@
 
 - **(5)** An order under subsection (1)﻿(a) must not come into force earlier than 3 months after the date on which it is published.
 
-- **(6)** An order made under subsection (1) is a legislative instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 150A: inserted, on 10 August 2020, by section 8 of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 150A(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

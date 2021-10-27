@@ -21,3 +21,9 @@
   - **(b)** a reasonable opportunity to make written submissions to the Classification Office in relation to that information.
 
 - **(6)** An exemption under this section may be granted absolutely, or subject to such conditions as may be specified in any regulations made under this Act or as may be imposed by the Classification Office.
+
+- **(7)** An exemption under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+## History
+
+- Section 44(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

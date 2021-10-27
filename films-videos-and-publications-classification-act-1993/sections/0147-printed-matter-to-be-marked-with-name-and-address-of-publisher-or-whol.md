@@ -10,13 +10,17 @@
 
   - **(b)** any magazine, newspaper, or periodical the title of which has been notified by the wholesale distributor to the chief executive of the responsible department as the title of a magazine, newspaper, or periodical imported by the distributor.
 
-- **(4)** The Minister of Justice may from time to time, by notice in the *Gazette*, grant exemptions from compliance with the provisions of subsection (1) or subsection (2) in respect of any printed matter or class of printed matter specified or described in the notice, and may from time to time in like manner amend or revoke any such notice.
+- **(4)** The Minister of Justice may from time to time grant exemptions from compliance with the provisions of subsection (1) or subsection (2) in respect of any printed matter or class of printed matter specified or described in the exemption, and may from time to time in like manner amend or revoke any such exemption.
 
 - **(5)** Every person commits an offence and is liable on conviction to a fine not exceeding $500 who acts in contravention of, or fails to comply with, any provision of this section.
+
+- **(6)** An exemption under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 147(3)﻿(a): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 147(3)﻿(b): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 147(3)﻿(b): amended, on 27 April 1995, by section 4(4) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
+- Section 147(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 147(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 147(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
