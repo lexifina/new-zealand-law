@@ -17,3 +17,9 @@
 - **(4)** Notwithstanding section 59, the Authority shall not proceed to determine any application made under Part 5 until an Order in Council has been made under subsection (1).
 
 - **(5)** No decision of the Authority under Part 5 shall be challenged on the adequacy or otherwise of the methodology developed and applied under subsection (1).
+
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 9(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

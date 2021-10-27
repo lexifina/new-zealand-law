@@ -8,7 +8,7 @@
 
   - **(b)** revoked the group standard under section 67B.
 
-- **(3)** The Authority may review and, by notice in the *Gazette*, amend and reissue a group standard for the purpose of updating the group standard to—
+- **(3)** The Authority may review and amend and reissue a group standard for the purpose of updating the group standard to—
 
   - **(a)** take into account the new classification system, the revocation of existing prescribed controls, or the replacement of existing prescribed controls with new controls; or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Schedule 7 clause 5: inserted, on 1 December 2017, by section 53 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Schedule 7 clause 5(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

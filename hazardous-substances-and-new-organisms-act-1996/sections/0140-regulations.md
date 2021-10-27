@@ -82,6 +82,9 @@
 
 - **(7)** Any regulation made under this section is not invalid merely because it confers a discretion on, or allows a matter to be determined or approved by, any person.
 
+- **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 140: replaced, on 1 December 2017, by section 48 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 140(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

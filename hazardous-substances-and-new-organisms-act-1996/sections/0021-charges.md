@@ -1,6 +1,6 @@
 # Section 21: Charges
 
-- **(1)** The Authority may from time to time—
+- **(1)** The Authority may from time to time, by notice,—
 
   - **(a)** fix the charges—
 
@@ -20,8 +20,16 @@
 
   - **(c)** consider any comments received in accordance with paragraph (b).
 
-- **(3)** The Authority shall, after fixing any charges in accordance with this section, publicly notify the charges.
+- **(3)**
 
 - **(4)** Where the Authority fixes a scale of charges or a charge based on time, the Authority shall provide an estimate of the full charge payable by any person upon request by that person.
 
 - **(5)** Any charge payable under this section by any person in respect of the completed exercise or performance of any function, power, or duty by the Authority shall, until paid in full and remitted to the Authority, constitute a debt due to the Authority, and may be recovered in any court of competent jurisdiction.
+
+- **(6)** A notice under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 21(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -19,3 +19,9 @@
 - **(4)** Any method specified in accordance with subsection (2)﻿(a) may provide for the amount of a substance to be reduced or increased over a specified period of time.
 
 - **(5)** Where any regulations made under this section specify a method for reducing the amount of substance available for importation or manufacture, no compensation shall be payable in respect of any such reduction.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 87(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -46,6 +46,8 @@
 
   - **(b)** information with a commercial value that would, or would be likely to, be diminished by disclosure of the information.
 
+- **(8)** Regulations under subsection (6) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 55(3): replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
@@ -55,3 +57,4 @@
 - Section 55(5): replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 55(6): replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 55(7): replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

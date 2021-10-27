@@ -168,7 +168,7 @@
 
   - **(b)** includes, but is not limited to, classification controls, content controls, disposal controls, and ecotoxic controls
 
-  **EPA notice** means a notice issued in the *Gazette* by the Authority under Part 6 or under any other provision of this Act that applies section 76C
+  **EPA notice** means a notice issued by the Authority under Part 6 or under any other provision of this Act that applies section 76C
 
   **explosive** means capable of sudden expansion owing to a release of internal energy; and includes the capability to generate—
 
@@ -451,6 +451,7 @@
 - Section 2(1) *environmentally sound disposal*: inserted, on 23 December 2004, by section 4 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 2(1) *EPA control*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *EPA notice*: inserted, on 5 September 2015, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) *EPA notice*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *exportation*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) *exposure limit*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *exposure limit*: amended, on 1 December 2017, by section 4(4) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

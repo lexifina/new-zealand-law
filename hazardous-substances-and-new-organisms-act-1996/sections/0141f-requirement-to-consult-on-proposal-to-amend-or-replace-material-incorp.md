@@ -1,10 +1,10 @@
 # Section 141F: Requirement to consult on proposal to amend or replace material incorporated by reference
 
-- **(1)** The Minister must comply with subsection (2) before publishing a notice in the *Gazette* under section 141B stating that an amendment to, or replacement of, material has legal effect as part of the regulations in which the material is incorporated by reference.
+- **(1)** The Minister must comply with subsection (2) before making a notice under section 141B stating that an amendment to, or replacement of, material has legal effect as part of the regulations in which the material is incorporated by reference.
 
 - **(2)** The Minister must notify and consult on the proposed amendment to, or replacement of, material in accordance with section 141 (with all necessary modifications) as if the proposed amendment or replacement were a proposed Order in Council.
 
-- **(3)** The chief executive of the Authority must comply with subsection (4) before publishing a notice in the *Gazette* under section 141B stating that an amendment to, or replacement of, material has legal effect as part of the EPA notice or group standard or code of practice in which the material is incorporated by reference.
+- **(3)** The chief executive of the Authority must comply with subsection (4) before making a notice under section 141B stating that an amendment to, or replacement of, material has legal effect as part of the EPA notice or group standard or code of practice in which the material is incorporated by reference.
 
 - **(4)** The chief executive must notify and consult on the proposed amendment to, or replacement of, material,—
 
@@ -21,6 +21,8 @@
 ## History
 
 - Section 141F: inserted, on 20 April 2010, by section 31 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 141F(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 141F(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 141F(3): amended, on 5 September 2015, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 141F(4)﻿(b): amended, on 5 September 2015, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 141F(4)﻿(c): inserted, on 5 September 2015, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

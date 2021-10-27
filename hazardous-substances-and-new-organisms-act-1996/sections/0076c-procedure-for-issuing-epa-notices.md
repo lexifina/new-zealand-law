@@ -24,9 +24,9 @@
 
   - **(c)** include a statement of the objective of the notice; and
 
-  - **(d)** be published in the *Gazette*.
+  - **(d)**
 
-- **(4)** An EPA notice must be publicly notified, along with a statement stating the extent of consultation that took place before the notice was made.
+- **(4)**
 
 - **(5)** The Authority may amend or revoke any EPA notice and the amendment or revocation is subject to subsections (1) to (3), except as provided by subsection (6).
 
@@ -37,3 +37,5 @@
 ## History
 
 - Section 76C: inserted, on 5 September 2015, by section 24 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 76C(3)﻿(d): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76C(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

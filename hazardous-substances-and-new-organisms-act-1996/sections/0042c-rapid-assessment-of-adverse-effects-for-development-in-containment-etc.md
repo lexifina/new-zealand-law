@@ -10,6 +10,9 @@
 
   - **(b)** developing or field testing a new organism (other than a genetically modified organism) in containment.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 42C: inserted, on 20 April 2010, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 42C(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

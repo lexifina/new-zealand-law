@@ -2,11 +2,7 @@
 
 - **(1)** A responsible Minister may declare an adverse event to be a special emergency if the adverse event is a matter that comes within the Minister's portfolio.
 
-- **(2)** A declaration of a special emergency—
-
-  - **(a)** must be notified or published in the *Gazette* as soon as practicable after the special emergency is declared; and
-
-  - **(b)** is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(2)** A declaration of a special emergency must be notified or published in the *Gazette* as soon as practicable after the special emergency is declared.
 
 - **(3)** A special emergency expires—
 
@@ -17,4 +13,4 @@
 ## History
 
 - Section 49B: inserted, on 30 October 2003, by section 29 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 49B(2)﻿(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 49B(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

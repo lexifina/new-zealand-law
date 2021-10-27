@@ -26,7 +26,7 @@
 
   - **(b)** in the case of an approval described in subclause (1)﻿(b), under section 29.
 
-- **(6)** If the Authority reviews an approval under subclause (3) and considers it appropriate to identify a group of substances with approvals or deemed approvals that should be replaced with a group standard, the Authority may revoke the approvals or deemed approvals under section 67B and, by notice in the *Gazette*, issue a new group standard.
+- **(6)** If the Authority reviews an approval under subclause (3) and considers it appropriate to identify a group of substances with approvals or deemed approvals that should be replaced with a group standard, the Authority may revoke the approvals or deemed approvals under section 67B and issue a new group standard.
 
 - **(7)** If the Authority issues a group standard in accordance with this clause—
 
@@ -37,3 +37,4 @@
 ## History
 
 - Schedule 7 clause 4: inserted, on 1 December 2017, by section 53 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Schedule 7 clause 4(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -237,13 +237,13 @@
 - [Section 76A: Authority may prescribe other matters relating to hazardous substances](sections/0076a-authority-may-prescribe-other-matters-relating-to-hazardous-substances.md)
 - [Section 76B: Further provisions relating to EPA notices](sections/0076b-further-provisions-relating-to-epa-notices.md)
 - [Section 76C: Procedure for issuing EPA notices](sections/0076c-procedure-for-issuing-epa-notices.md)
-- [Section 76D: Application of Legislation Act 2012 to EPA notices](sections/0076d-application-of-legislation-act-2012-to-epa-notices.md)
+- [Section 76D: Application of Legislation Act 2019 to EPA notices](sections/0076d-application-of-legislation-act-2019-to-epa-notices.md)
 - [Section 77: EPA controls on hazardous substances](sections/0077-epa-controls-on-hazardous-substances.md)
 - [Section 77A: Authority's power to impose EPA controls and vary specified controls](sections/0077a-authority-s-power-to-impose-epa-controls-and-vary-specified-controls.md)
 - [Section 77B: Exposure limits for substances with toxic or ecotoxic properties](sections/0077b-exposure-limits-for-substances-with-toxic-or-ecotoxic-properties.md)
 - [Section 78: Codes of practice](sections/0078-codes-of-practice.md)
 - [Section 79: Codes may be approved by Authority](sections/0079-codes-may-be-approved-by-authority.md)
-- [Section 80: Availability of codes](sections/0080-availability-of-codes.md)
+- [Section 80: Availability of codes](sections/0080-availability-of-codes.md) *(repealed)*
 - [Section 81: Proof of code](sections/0081-proof-of-code.md)
 
 *Test certifiers*
@@ -398,12 +398,12 @@
 - [Section 141B: Amendment to, or replacement of, material incorporated by reference](sections/0141b-amendment-to-or-replacement-of-material-incorporated-by-reference.md)
 - [Section 141C: Proof of material incorporated by reference](sections/0141c-proof-of-material-incorporated-by-reference.md)
 - [Section 141D: Material incorporated by reference that ceases to have effect](sections/0141d-material-incorporated-by-reference-that-ceases-to-have-effect.md)
-- [Section 141E: Notice must be provided to committee responsible for examining regulations](sections/0141e-notice-must-be-provided-to-committee-responsible-for-examining-regulat.md)
+- [Section 141E: Notice must be provided to committee responsible for examining regulations](sections/0141e-notice-must-be-provided-to-committee-responsible-for-examining-regulat.md) *(repealed)*
 - [Section 141F: Requirement to consult on proposal to amend or replace material incorporated by reference](sections/0141f-requirement-to-consult-on-proposal-to-amend-or-replace-material-incorp.md)
 - [Section 141G: Access to material incorporated by reference in regulations](sections/0141g-access-to-material-incorporated-by-reference-in-regulations.md)
 - [Section 141GA: Access to material incorporated by reference in EPA notices](sections/0141ga-access-to-material-incorporated-by-reference-in-epa-notices.md)
 - [Section 141H: Access to material incorporated by reference in group standard, notice of transfer, or code of practice](sections/0141h-access-to-material-incorporated-by-reference-in-group-standard-notice.md)
-- [Section 141I: Application of Legislation Act 2012](sections/0141i-application-of-legislation-act-2012.md)
+- [Section 141I: Application of Legislation Act 2019](sections/0141i-application-of-legislation-act-2019.md)
 - [Section 142: Relationship to other Acts](sections/0142-relationship-to-other-acts.md)
 - [Section 142A: Exemptions from approval requirements](sections/0142a-exemptions-from-approval-requirements.md) *(repealed)*
 - [Section 143: Notification of hazardous substances injuries](sections/0143-notification-of-hazardous-substances-injuries.md)

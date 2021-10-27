@@ -1,6 +1,6 @@
 # Section 96B: Group standards
 
-- **(1)** The Authority may, by notice in the *Gazette*, issue group standards that—
+- **(1)** The Authority may issue group standards that—
 
   - **(a)** identify the group of hazardous substances or products (described in subsection (2)) concerned; and
 
@@ -16,7 +16,7 @@
 
   - **(d)** a product (including, but not limited to, a manufactured article, a waste product, or a manufacturing by-product) that is, contains, incorporates, or includes a hazardous substance.
 
-- **(3)** The Authority may, by notice in the *Gazette*, amend or revoke group standards that are issued under subsection (1).
+- **(3)** The Authority may amend or revoke group standards that are issued under subsection (1).
 
 - **(4)** The Authority may issue, amend, or revoke group standards under this section—
 
@@ -24,18 +24,19 @@
 
   - **(b)** on application by any person.
 
-- **(5)** A notice issued under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** The following instruments made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
 
-- **(6)** As soon as practicable after issuing, amending, or revoking a group standard, the Authority must do the following:
+  - **(a)** a group standard:
 
-  - **(a)** publish the group standard, amendment, or revocation in a publication relevant to affected persons; and
+  - **(b)** an amendment to or a revocation of a group standard.
 
-  - **(b)** make the group standard, amendment, or revocation available to be inspected free of charge and purchased at a reasonable price; and
-
-  - **(c)** give public notice of where the group standard, amendment, or revocation can be inspected or purchased.
+- **(6)**
 
 ## History
 
 - Section 96B: inserted, on 22 December 2005, by section 25 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 96B(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 96B(1)﻿(b): replaced, on 1 December 2017, by section 34 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 96B(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 96B(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96B(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96B(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
