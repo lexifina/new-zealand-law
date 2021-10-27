@@ -37,3 +37,9 @@
 - **(6)** If a company is in 2 or more classes of companies in respect of which different levies have been prescribed, the company must pay each of those levies (unless the regulations provide otherwise).
 
 - **(7)** The amount of any unpaid levy is recoverable in any court of competent jurisdiction as a debt due to the Registrar, or to any other person prescribed for the purposes of this subsection, on behalf of the Crown.
+
+- **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 81(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

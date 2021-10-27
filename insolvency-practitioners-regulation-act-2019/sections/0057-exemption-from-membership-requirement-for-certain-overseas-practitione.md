@@ -18,4 +18,11 @@
 
     - **(ii)** is otherwise a fit and proper person to be an insolvency practitioner.
 
-- **(2)** In this section, a **recognised body** is a person (for example, an incorporated professional body or industry group) that is recognised, by notice in the *Gazette*, by the Registrar for the purposes of this section.
+- **(2)** In this section, a **recognised body** is a person (for example, an incorporated professional body or industry group) that is recognised, by notice, by the Registrar for the purposes of this section.
+
+- **(3)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 57(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 57(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -1,5 +1,7 @@
 # Section 26: Other provisions relating to notices under section 22
 
-- **(1)** The Registrar must ensure that an up-to-date version of each notice under section 22 is available at all reasonable times on an Internet site maintained by or on behalf of the Registrar.
+*[repealed]*
 
-- **(2)** A notice under section 22 is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+## History
+
+- Section 26: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

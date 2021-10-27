@@ -20,10 +20,11 @@
 
 - **(3)** The accredited body must, not later than 5 working days after amending or replacing its rules, provide a copy of the new or amended rules to the Registrar for registration.
 
-- **(4)** The rules of an accredited body that relate to the matters referred to in subsection (1) are a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** The rules of an accredited body that relate to the matters referred to in subsection (1) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-- **(5)** If the New Zealand Institute of Chartered Accountants is accredited as an accredited body,—
+- **(5)** If the New Zealand Institute of Chartered Accountants is accredited as an accredited body, subsections (1) to (4) do not apply to rules described under section 6(1)﻿(c), (e), or (jb) of the New Zealand Institute of Chartered Accountants Act 1996.
 
-  - **(a)** subsections (1) to (4) do not apply in relation to the rules or the code of ethics described in section 8 of the New Zealand Institute of Chartered Accountants Act 1996; and
+## History
 
-  - **(b)** in relation to the Institute, a reference in this Act to the rules or to a code of ethics must be read as a reference to the rules or to the code of ethics described in section 8 of the New Zealand Institute of Chartered Accountants Act 1996.
+- Section 36(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -58,7 +58,7 @@
 
   **qualified statutory accountant** has the meaning given to it by section 5(1) of the Financial Reporting Act 2013
 
-  **recognised jurisdiction** means a jurisdiction that is recognised, by notice in the *Gazette*, by the Registrar in accordance with subsection (3) for the purposes of this Act
+  **recognised jurisdiction** means a jurisdiction that is recognised, by notice, by the Registrar in accordance with subsection (3) for the purposes of this Act
 
   **register** means the register kept under subpart 3 of Part 2
 
@@ -99,3 +99,10 @@
   - **(b)** compliance with the statutory duties of insolvency practitioners.
 
 - **(3)** The Registrar may recognise a jurisdiction for the purposes of this Act only if the Registrar is satisfied that the law or other regulatory requirements of the jurisdiction for the regulation of persons carrying out insolvency work are substantially the same as the requirements set out in this Act or sufficiently equivalent to the requirements set out in this Act.
+
+- **(4)** A notice recognising a jurisdiction made in accordance with subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 5(1) *recognised jurisdiction*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

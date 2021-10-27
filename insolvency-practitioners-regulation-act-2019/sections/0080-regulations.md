@@ -45,3 +45,16 @@
   - **(b)** authorise the Registrar to refund or waive, in whole or in part and on any prescribed conditions, payment of a fee, charge, or cost in relation to any person or class of persons.
 
 - **(3)** Any fee, charge, cost, or other amount payable to the Registrar by or under this Act is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Registrar.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** If the regulations authorise the Registrar to refund or waive a payment under subsection (2)﻿(b),—
+
+  - **(a)** the instrument refunding or waiving the payment is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+## History
+
+- Section 80(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 80(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

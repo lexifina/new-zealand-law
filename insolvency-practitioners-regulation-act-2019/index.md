@@ -64,8 +64,8 @@
 - [Section 22: Registrar may prescribe licensing and other matters](sections/0022-registrar-may-prescribe-licensing-and-other-matters.md)
 - [Section 23: Minimum standards for licence](sections/0023-minimum-standards-for-licence.md)
 - [Section 24: Principles guiding prescribing of licensing and other matters](sections/0024-principles-guiding-prescribing-of-licensing-and-other-matters.md)
-- [Section 25: Registrar must consult before publishing notices](sections/0025-registrar-must-consult-before-publishing-notices.md)
-- [Section 26: Other provisions relating to notices under section 22](sections/0026-other-provisions-relating-to-notices-under-section-22.md)
+- [Section 25: Registrar must consult before making notices](sections/0025-registrar-must-consult-before-making-notices.md)
+- [Section 26: Other provisions relating to notices under section 22](sections/0026-other-provisions-relating-to-notices-under-section-22.md) *(repealed)*
 
 #### Subpart 3: Register of licensed insolvency practitioners
 
