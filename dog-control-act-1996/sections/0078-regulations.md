@@ -32,9 +32,12 @@
 
   - **(d)** to hold a dog in the custody of any society established to prevent cruelty to animals.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 78(1)﻿(ba): inserted, on 1 December 2003, by section 45(1) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 78(1)﻿(bb): inserted, on 1 December 2003, by section 45(1) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 78(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 78(3): amended, on 1 December 2003, by section 45(2) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 78(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

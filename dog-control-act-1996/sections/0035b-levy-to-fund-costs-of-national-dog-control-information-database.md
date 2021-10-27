@@ -16,13 +16,14 @@
 
   - **(c)** may prescribe how and when the levy must be paid or collected.
 
-- **(4)** A territorial authority must pay a levy required by regulations made under subsection (1).
+- **(4)** A territorial authority must pay a levy required by an order made under subsection (1).
 
 - **(5)** The amount of unpaid levy is recoverable in a court of competent jurisdiction as a debt due to the Crown.
 
-- **(6)** An order made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 35B: inserted, on 30 September 2006, by section 23 of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 35B(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 35B(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35B(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

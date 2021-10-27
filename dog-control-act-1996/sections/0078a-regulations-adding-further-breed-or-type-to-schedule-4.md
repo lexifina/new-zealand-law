@@ -8,9 +8,9 @@
 
 - **(2)** An Order in Council made under subsection (1) may not come into force except in accordance with a commencement order made under section 78B.
 
-- **(3)** An order made under subsection (1) is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** An order under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 78A: inserted, on 1 December 2003, by section 46 of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 78A(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 78A(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -6,7 +6,7 @@
 
   - **(a)** if it is found at large on any land or premises other than a public place or a private way without the consent (express or implied) of the occupier or person in charge of that land or those premises; or
 
-  - **(b)** if it is found at large in any public place or in any private way in contravention of any regulation or bylaw.
+  - **(b)** if it is found at large in any public place or in any private way in contravention of any secondary legislation.
 
 - **(3)** Where a dog is not under control in terms of subsection (2), the dog control officer or dog ranger may seize the dog and cause it to be returned to its owner or impounded.
 
@@ -35,5 +35,6 @@
 ## History
 
 - Section 52 heading: amended, on 1 December 2003, by section 31(1) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 52(2)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 52(3A): inserted, on 1 December 2003, by section 31(2) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 52(7): amended, on 1 December 2003, by section 31(3) of the Dog Control Amendment Act 2003 (2003 No 119).

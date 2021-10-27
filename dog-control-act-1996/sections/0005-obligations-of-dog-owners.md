@@ -20,4 +20,8 @@
 
   - **(i)** to comply with the requirements of this Act and of all regulations and bylaws made under this Act.
 
-- **(2)** Nothing in this Act limits the obligations of any owner of a dog to comply with the requirements of any other Act or of any regulations or bylaws regulating the control, keeping, and treatment of dogs.
+- **(2)** Nothing in this Act limits the obligations of any owner of a dog to comply with the requirements of any other Act or of any secondary legislation regulating the control, keeping, and treatment of dogs.
+
+## History
+
+- Section 5(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
