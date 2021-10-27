@@ -9,3 +9,15 @@
   - **(b)** any other period specified by a resolution of the House of Representatives.
 
 - **(3)** If not repealed sooner under subsection (1), this Act is repealed on the date that is 2 years after the date of its commencement.
+
+- **(4)** A resolution under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** The Clerk of the House of Representatives must lodge a copy of the resolution with the Parliamentary Counsel Office for the purpose of publication under the Legislation Act 2019.
+
+- **(6)** However, subsections (1) and (2) apply even if the copy is not yet published.
+
+## History
+
+- Section 3(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 3(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 3(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

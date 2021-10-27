@@ -33,6 +33,8 @@
 
 > Subpart 2 heading: amended, on 6 August 2020, by section 10 of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 
+> Heading: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
 
 *Form of orders, etc*
 
@@ -45,7 +47,7 @@
 
 *Application of Legislation Act 2012*
 
-- [Section 17: COVID-19 orders to be disallowable instruments](sections/0017-covid-19-orders-to-be-disallowable-instruments.md)
+- [Section 17: COVID-19 orders to be disallowable instruments](sections/0017-covid-19-orders-to-be-disallowable-instruments.md) *(repealed)*
 
 #### Subpart 3: Enforcement, offences, and penalties
 
