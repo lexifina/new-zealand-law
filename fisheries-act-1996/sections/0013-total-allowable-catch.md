@@ -43,6 +43,8 @@
 
 - **(10)** Subsection (1) does not require the Minister to set an initial total allowable catch for any quota management area and stock unless the Minister also proposes to set or vary a total allowable commercial catch for that area and stock under section 20.
 
+- **(11)** An order under subsection (9) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 13(1): amended, on 23 June 1998, by section 4(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
@@ -55,3 +57,4 @@
 - Section 13(7): amended, on 23 June 1998, by section 4(4) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 13(8): amended, on 23 June 1998, by section 4(5) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 13(10): added, on 23 June 1998, by section 4(6) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -2,13 +2,13 @@
 
 - **(1)** The Minister may publish a notice in the *Gazette*—
 
-  - **(a)** that revokes 1 or more notices that were given under this Act by the Minister and were required to be published in the *Gazette*; and
+  - **(a)** that revokes 1 or more notices that were given under this Act by the Minister and were required to be published in the *Gazette* and that are not secondary legislation; and
 
   - **(b)** that otherwise has the same effect as the revoked notices had immediately before they were revoked.
 
 - **(2)** The chief executive may publish a notice in the *Gazette*—
 
-  - **(a)** that revokes 1 or more notices that were given under this Act by the chief executive and were required to be published in the *Gazette*; and
+  - **(a)** that revokes 1 or more notices that were given under this Act by the chief executive and were required to be published in the *Gazette* and that are not secondary legislation; and
 
   - **(b)** that otherwise has the same effect as the revoked notices had immediately before they were revoked.
 
@@ -18,7 +18,7 @@
 
 - **(5)** A revoked notice continues to have effect, as if it had not been revoked, on any matter in a period to which the revoked notice applied.
 
-- **(5A)** A new notice is a disallowable instrument for the purposes of the Legislation Act 2012 (and must be presented to the House of Representatives under section 41 of that Act) only if the revoked notice is a disallowable instrument for the purposes of the Legislation Act 2012 under section 303 of this Act.
+- **(5A)**
 
 - **(6)** In this section, in any particular case,—
 
@@ -37,4 +37,6 @@
 ## History
 
 - Section 302A: inserted, on 31 August 2012, by section 5 of the Fisheries Amendment Act 2012 (2012 No 63).
-- Section 302A(5A): inserted, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 302A(1)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 302A(2)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 302A(5A): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

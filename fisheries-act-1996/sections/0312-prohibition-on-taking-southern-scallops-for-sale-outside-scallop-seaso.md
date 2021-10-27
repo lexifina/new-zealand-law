@@ -4,7 +4,7 @@
 
 - **(2)** No person shall take any scallops, for the purpose of sale, from any part of fishery management area 7 that is outside the southern scallop fishery.
 
-- **(3)** For the purposes of this Part, the Minister may from time to time, by notice in the *Gazette*,—
+- **(3)** For the purposes of this Part, the Minister may from time to time, by notice,—
 
   - **(a)** specify any southern scallop season before the season commences:
 
@@ -12,6 +12,10 @@
 
 - **(4)** Every person commits an offence and is liable to the penalty set out in section 252(5) who contravenes subsection (1) or subsection (2).
 
+- **(5)** A notice under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
+- Section 312(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 312(4): added, on 1 October 1998, by section 25 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 312(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

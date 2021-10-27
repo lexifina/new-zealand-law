@@ -160,6 +160,30 @@
 
   - **(b)** New Zealand nationals and New Zealand ships when they are outside New Zealand fisheries waters.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** Subsection (6) applies if regulations made under this section authorise any of the following:
+
+  - **(a)** the chief executive to require information referred to in subsection (1)﻿(d):
+
+  - **(b)** the Minister or chief executive to remit or waive fees or charges referred to in subsection (1)﻿(m)﻿(iv):
+
+  - **(c)** the Minister or chief executive to issue or impose an authority, approval, requirement, prohibition, restriction, condition, direction, instruction, order, permit, notice, or circular referred to in subsection (2)﻿(a):
+
+  - **(d)** the Minister or chief executive to grant exemptions referred to in subsection (2)﻿(b).
+
+- **(6)** If this subsection applies,—
+
+  - **(a)** an instrument exercising that authority is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to—
+
+    - **(i)** 1 or more named persons; or
+
+    - **(ii)** in the case of an exemption referred to in subsection (2)﻿(b), 1 or more identified vessels; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+- **(7)**
+
 ## History
 
 - Section 297(1)﻿(b): repealed, on 1 October 2004, by section 55(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
@@ -186,3 +210,7 @@
 - Section 297(1)﻿(sa): inserted, on 9 September 1999, by section 66(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)﻿(t): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(3): substituted, on 1 May 2001, by section 26(4) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 297(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 297(5): replaced, on 28 October 2021 (immediately after being inserted by section 3 of the Secondary Legislation Act 2021), by regulation 25 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 297(6): replaced, on 28 October 2021 (immediately after being inserted by section 3 of the Secondary Legislation Act 2021), by regulation 25 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 297(7): repealed, on 28 October 2021 (immediately after being inserted by section 3 of the Secondary Legislation Act 2021), by regulation 25 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

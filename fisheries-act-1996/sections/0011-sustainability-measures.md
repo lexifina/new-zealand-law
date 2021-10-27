@@ -48,11 +48,13 @@
 
   - **(b)** implement any sustainability measure or the variation of any sustainability measure, as set or varied under subsection (1),—
 
-    - **(i)** by notice in the *Gazette*; or
+    - **(i)** by notice; or
 
     - **(ii)** by recommending the making of regulations under section 298.
 
 - **(5)** Without limiting subsection (4)﻿(a), when setting or varying a catch limit (including a commercial catch limit) for any stock not within the quota management system, the Minister shall have regard to the matters referred to in section 13(2) or section 21(1) or both those sections, as the case may require.
+
+- **(6)** A notice under subsection (4)﻿(b)﻿(i) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -62,4 +64,6 @@
 - Section 11(2)﻿(d): added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 11(2A): inserted, on 9 September 1999, by section 5(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 11(4)﻿(b): substituted, on 9 September 1999, by section 5(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 11(4)﻿(b)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 11(5): amended, on 23 June 1998, by section 3 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 11(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

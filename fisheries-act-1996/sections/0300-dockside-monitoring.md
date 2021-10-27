@@ -15,3 +15,9 @@
   - **(f)** prescribing the form of documents to be completed, the time and manner in which such documents are to be completed, and the persons to whom completed documents are to be sent.
 
 - **(2)** The Crown, the chief executive, and appointed persons shall not be liable for any loss or damage caused as a result of any person lawfully carrying out functions or duties conferred or imposed by regulations made for any purpose referred to in subsection (1).
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 300(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

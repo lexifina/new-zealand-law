@@ -18,10 +18,29 @@
 
   - **(a)** every restriction and every prohibition imposed on individuals by such bylaws shall apply generally to all individuals:
 
-  - **(b)** bylaws shall not come into force until they have been approved by the Minister and have been published in the *Gazette*:
+  - **(b)** the bylaws must be submitted to the Minister for approval:
 
-  - **(c)** the publication in the *Gazette* of bylaws purporting to have been approved under this subsection shall be conclusive evidence that the bylaws have been duly made and approved under this section.
+  - **(c)** publication of the bylaws in accordance with subsection (5)﻿(a) shall be conclusive evidence that the bylaws have been duly made and approved under this section.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** If the regulations empower the making of bylaws (whether under subsection (2)﻿(d) or other legislation),—
+
+  - **(a)** the bylaws are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+- **(6)** The Legislation Act 2019 applies to bylaws of the kind described in subsection (2)﻿(d) as if—
+
+  - **(a)** the Minister were the maker of the bylaws; and
+
+  - **(b)** the bylaws were made by the Minister approving them.
 
 ## History
 
 - Section 186(2)﻿(a): substituted, on 23 June 1998, by section 16 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 186(3)﻿(b): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186(3)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -18,7 +18,7 @@
 
   - **(b)** if the Minister determines not to make the stock or species concerned subject to the quota management system,—
 
-    - **(i)** the Minister must notify that fact in the *Gazette*; and
+    - **(i)** the Minister must notify that fact in accordance with subsection (8); and
 
     - **(ii)** the moratorium on the issue of fishing permits for that stock or species under section 93 ceases to apply with effect on and from the first day of the fishing year for that stock or species that follows the date of that notification; and
 
@@ -36,8 +36,12 @@
 
   - **(b)** listed in any of the appendices to the Convention on International Trade in Endangered Species of Wild Flora and Fauna.
 
+- **(8)** A notice under subsection (5)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 17B: inserted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 17B(5)﻿(b)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 17B(5)﻿(b)﻿(ii): substituted, on 27 March 2008, by section 4 of the Fisheries Amendment Act 2008 (2008 No 11).
 - Section 17B(5)﻿(b)﻿(iii): substituted, on 27 March 2008, by section 4 of the Fisheries Amendment Act 2008 (2008 No 11).
+- Section 17B(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

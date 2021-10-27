@@ -28,7 +28,7 @@
 
 - **(5)** Subsection (4) does not prevent—
 
-  - **(a)** the Minister varying, by notice in the *Gazette*, any date set under section 18, if the variation is published before that date; or
+  - **(a)** the Minister varying, by notice, any date set under section 18, if the variation is published before that date; or
 
   - **(b)** any alteration under section 25; or
 
@@ -40,6 +40,14 @@
 
 - **(7)** Before making a declaration under section 18 or amending a declaration under subsection (5A), the Minister must consult the persons or organisations considered by the Minister to be representative of those classes of persons having an interest in the matters referred to in subsection (1).
 
+- **(8)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** a notice under subsection (5)﻿(a):
+
+  - **(b)** an amendment under subsection (5)﻿(c):
+
+  - **(c)** an amendment under subsection (5A).
+
 - **(8)**
 
 ## History
@@ -47,8 +55,10 @@
 - Section 19(2A): inserted, on 1 October 2004, by section 6(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 19(3): amended, on 1 May 2001, by section 9(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 19(4): amended, on 1 May 2001, by section 9(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 19(5)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 19(5)﻿(b): amended, on 1 May 2001, by section 9(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 19(5A): inserted, on 1 May 2001, by section 9(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 19(5A): amended, on 27 March 2008, by section 5 of the Fisheries Amendment Act 2008 (2008 No 11).
 - Section 19(7): substituted, on 1 May 2001, by section 9(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 19(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 19(8): repealed, on 1 October 2004, by section 6(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

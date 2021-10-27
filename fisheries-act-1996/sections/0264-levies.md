@@ -22,7 +22,10 @@
 
   - **(f)** authorise the chief executive to prescribe or provide for such matters as may be necessary or expedient to administer the collection of a levy imposed under subsection (1).
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 264: substituted, on 1 February 2001, by section 63 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 264(2): amended, on 19 March 2004, by section 8 of the Fisheries Amendment Act 2004 (2004 No 6).
+- Section 264(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

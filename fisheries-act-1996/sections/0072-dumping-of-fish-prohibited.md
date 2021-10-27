@@ -27,3 +27,9 @@
 - **(6)** Any fish, aquatic life, or seaweed returned or abandoned in accordance with subsection (5)﻿(c) shall be included in the commercial fisher's reported catch for the purposes of section 76.
 
 - **(7)** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, add or omit from Schedule 6 the name of any stock, or amend any provision in that schedule or add new provisions to that schedule.
+
+- **(8)** An order under subsection (7) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 72(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

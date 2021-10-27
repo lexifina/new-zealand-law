@@ -10,8 +10,15 @@
 
 - **(5)** No person shall take any Nelson-Marlborough dredge oysters for the purpose of sale except during the Nelson-Marlborough dredge oyster season.
 
-- **(6)** The Minister may, by notice in the *Gazette*,—
+- **(6)** The Minister may, by notice,—
 
   - **(a)** specify any Nelson-Marlborough dredge oyster season before the season commences; and
 
   - **(b)** extend or shorten any Nelson-Marlborough dredge oyster season while it is current.
+
+- **(7)** A notice under subsection (6) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 368(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 368(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

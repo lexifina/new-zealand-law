@@ -28,7 +28,7 @@
 
   - **(b)** the total allowable commercial catch for Foveaux Strait dredge oysters and the quota weight equivalent of quota shares held by any person for Foveaux Strait dredge oysters are to be calculated in kilogrammes accordingly before being aggregated with the relevant weight-related figures in respect of the other dredge oyster stock.
 
-- **(7)** The Governor-General may, by Order in Council made on the recommendation of the Minister, following consultation with such persons or organisations who are representative of those classes of persons the Minister considers have an interest in this section, add the name of any new species to, or delete the name of any existing species from, Schedule 5.
+- **(7)** The Governor-General may, by Order in Council made on the recommendation of the Minister, following consultation with such persons or organisations who are representative of those classes of persons the Minister considers have an interest in this section, add the name of any new species to, or delete the name of any existing species from, Schedule 5 (*see* subsection (12)).
 
 - **(8)** Subsection (1) does not apply to the Chatham Islands Enterprise Trust, Te Ohu Kai Moana Trustee Limited, or to the Crown.
 
@@ -86,9 +86,12 @@
 
   - **(d)** no person is to be regarded as included with any other person solely because they are both beneficiaries of the same trust.
 
+- **(12)** An order under subsection (7) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 59(6): repealed (without coming into force), on 1 October 2001, by section 9(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 59(6A): inserted, on 1 April 1998, by section 4 of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 59(8): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(8A): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
@@ -101,3 +104,4 @@
 - Section 59(11): added, on 1 October 2001, by section 9(2) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(11)﻿(a): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(11)﻿(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

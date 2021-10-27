@@ -1,6 +1,6 @@
 # Section 186B: Temporary closure of fisheries
 
-- **(1)** The chief executive may from time to time, by notice in the *Gazette*,—
+- **(1)** The chief executive may from time to time, by notice,—
 
   - **(a)** temporarily close any area of South Island fisheries waters in respect of any species of fish, aquatic life, or seaweed; or
 
@@ -12,7 +12,7 @@
 
   - **(b)** it is likely to assist in recognising and making provision for the use and management practices of tāngata whenua in the exercise of non-commercial fishing rights.
 
-- **(3)** A notice given under subsection (1) must be publicly notified.
+- **(3)**
 
 - **(4)** A notice given under subsection (1)—
 
@@ -42,7 +42,12 @@
 
 - **(9)** In this section, the term **South Island fisheries waters** has the same meaning as in the Ngāi Tahu Claims Settlement Act 1998.
 
+- **(10)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 186B: inserted, on 1 October 1998, by section 311 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186B(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186B(3): repealed, on 28 October 2021, by regulation 24 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 186B(4)﻿(a): replaced, on 17 December 2016, by section 48 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 186B(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

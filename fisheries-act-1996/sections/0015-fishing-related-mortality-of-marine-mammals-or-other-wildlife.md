@@ -12,10 +12,17 @@
 
 - **(4)** The Minister may recommend the making of such regulations under section 298 as the Minister considers necessary or expedient for the purpose of implementing any measures referred to in subsection (1) or subsection (2) or subsection (3).
 
-- **(5)** The Minister may, by notice in the *Gazette*, prohibit all or any fishing or fishing methods in an area either—
+- **(5)** The Minister may, by notice, prohibit all or any fishing or fishing methods in an area either—
 
   - **(a)** under subsection (1)﻿(a), for the purpose of ensuring the maximum allowable fishing-related mortality level set by the relevant population management plan is not exceeded; or
 
   - **(b)** under subsection (2), for the purpose of ensuring that any limit on fishing-related mortality is not exceeded.
 
 - **(6)** Every person commits an offence and is liable to the penalty set out in section 252(5) who fails to comply with any notice given under subsection (5).
+
+- **(7)** A notice under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 15(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -12,7 +12,7 @@
 
     - **(ii)** the spat was of a species specified in the fish farmer's registration for the fish farm.
 
-- **(2)** The chief executive may, by notice in the *Gazette*, grant exemptions from subsection (1)—
+- **(2)** The chief executive may, by notice, grant exemptions from subsection (1)—
 
   - **(a)** in respect of a specified fish farmer, class of fish farmers, or fish farmers generally:
 
@@ -42,7 +42,11 @@
 
   - **(b)** the burden of proving that any of the exceptions set out in paragraphs (a) to (c) applies lies on the defendant.
 
+- **(7)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 192A: inserted, on 1 January 2005, by section 10 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 192A(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 192A(6): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 192A(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

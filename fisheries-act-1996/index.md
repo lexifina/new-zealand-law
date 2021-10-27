@@ -191,7 +191,7 @@
 - [Section 72: Dumping of fish prohibited](sections/0072-dumping-of-fish-prohibited.md)
 - [Section 73: Offence to transfer used annual catch entitlement](sections/0073-offence-to-transfer-used-annual-catch-entitlement.md) *(repealed)*
 - [Section 74: Minimum holdings of annual catch entitlement](sections/0074-minimum-holdings-of-annual-catch-entitlement.md)
-- [Section 74A: Orders under section 74(7) are confirmable instruments](sections/0074a-orders-under-section-74-7-are-confirmable-instruments.md)
+- [Section 74A: Orders under section 74(7) are confirmable instruments](sections/0074a-orders-under-section-74-7-are-confirmable-instruments.md) *(repealed)*
 
 *Deemed values*
 
@@ -868,7 +868,7 @@
 - [Section 301: Regulations relating to freshwater fish farming](sections/0301-regulations-relating-to-freshwater-fish-farming.md)
 - [Section 302: General provisions as to regulations](sections/0302-general-provisions-as-to-regulations.md)
 - [Section 302A: *Gazette* notices may be consolidated](sections/0302a-gazette-notices-may-be-consolidated.md)
-- [Section 303: Application of Legislation Act 2012 to instruments given by notice in *Gazette*](sections/0303-application-of-legislation-act-2012-to-instruments-given-by-notice-in.md)
+- [Section 303: Certain secondary legislation may be consolidated](sections/0303-certain-secondary-legislation-may-be-consolidated.md)
 - [Section 304: Circulars](sections/0304-circulars.md)
 - [Section 305: Application of Commodity Levies Act 1990](sections/0305-application-of-commodity-levies-act-1990.md)
 - [Section 305A: Powers of chief executive when false or misleading information given](sections/0305a-powers-of-chief-executive-when-false-or-misleading-information-given.md)

@@ -28,7 +28,7 @@
 
 - **(6)**
 
-- **(7)** Subject to subsections (8) and (9), the Governor-General may from time to time, by Order in Council, amend Schedule 8 by—
+- **(7)** Subject to subsections (8) and (9), the Governor-General may from time to time, by Order in Council (*see* subsection (13)), amend Schedule 8 by—
 
   - **(a)** adding 1 or more stocks to that schedule:
 
@@ -60,6 +60,12 @@
 
 - **(12)** If a person contravenes subsection (1) or subsection (2), the person commits an offence and is liable to the penalty set out in section 252(5).
 
+- **(13)** An order under subsection (7)—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 74(1): substituted, on 1 October 2001, by section 25(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -71,6 +77,7 @@
 - Section 74(5): amended, on 1 October 2001, by section 9 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 74(6): repealed (without coming into force), on 1 October 2001, by section 25(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(7): substituted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 74(8): substituted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(9): substituted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(9A): inserted, on 1 October 2001, by section 25(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -78,3 +85,4 @@
 - Section 74(10): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 74(11): repealed (without coming into force), on 1 October 2001, by section 25(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(12): substituted, on 1 October 2001, by section 25(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(13): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

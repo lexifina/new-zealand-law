@@ -8,7 +8,7 @@
 
   - **(c)** a significant adverse change in the aquatic environment,—
 
-  the Minister may, by notice in the *Gazette*, impose such emergency measures in respect of any stocks or areas affected, or both, as the Minister considers necessary or expedient in the circumstances.
+  the Minister may, by notice, impose such emergency measures in respect of any stocks or areas affected, or both, as the Minister considers necessary or expedient in the circumstances.
 
 - **(2)** Before giving notice under subsection (1), the Minister shall, to the extent reasonably practicable in the circumstances, consult such persons or organisations as the Minister considers are representative of the classes of persons having an interest in the stock or area affected, including Maori, environmental, commercial, and recreational interests.
 
@@ -16,7 +16,7 @@
 
 - **(4)** This section does not empower the Minister to reduce or cause to be reduced during the fishing year to which it relates any total allowable catch set under section 13 or section 14.
 
-- **(5)** The Minister shall ensure that all emergency measures imposed under this section are publicly notified.
+- **(5)**
 
 - **(6)** Every person commits an offence and is liable to the penalty set out in section 252(5) who contravenes any emergency measure imposed under this section.
 
@@ -33,3 +33,11 @@
   - **(e)** imposing reporting requirements for any stock, area, or fishing method that are additional to reporting requirements for the time being in force under any other provision of this Act:
 
   - **(f)** requiring the disposal of any fish, aquatic life, or seaweed in a specified manner.
+
+- **(8)** A notice under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 16(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(5): repealed, on 28 October 2021, by regulation 22 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 16(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

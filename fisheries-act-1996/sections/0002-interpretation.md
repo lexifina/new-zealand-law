@@ -614,6 +614,8 @@
 
   - **(b)** omit from that schedule the name of any species or stock if the criteria set out in paragraph (a) cease to apply to that species or stock.
 
+- **(5)** An order under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1) *annual catch entitlement*: amended, on 9 September 1999, by section 2(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -709,3 +711,4 @@
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1A): inserted, on 19 March 2004, by section 5 of the Fisheries Amendment Act 2004 (2004 No 6).
 - Section 2(4): added, on 1 October 2004, by section 3(9) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

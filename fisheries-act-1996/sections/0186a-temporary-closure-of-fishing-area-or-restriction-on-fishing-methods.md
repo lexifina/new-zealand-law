@@ -1,6 +1,6 @@
 # Section 186A: Temporary closure of fishing area or restriction on fishing methods
 
-- **(1)** The Minister may from time to time, by notice in the *Gazette*,—
+- **(1)** The Minister may from time to time, by notice,—
 
   - **(a)** temporarily close any area of New Zealand fisheries waters (other than South Island fisheries waters as defined in section 186B(9)) in respect of any species of fish, aquatic life, or seaweed; or
 
@@ -14,7 +14,7 @@
 
 - **(3)** Before imposing a fishing method restriction or prohibition under subsection (1)﻿(b), the Minister must be satisfied that the method is having an adverse effect on the use and management practices of tangata whenua in the exercise of non-commercial fishing rights.
 
-- **(4)** A notice given under subsection (1) must be publicly notified.
+- **(4)**
 
 - **(5)** A notice given under subsection (1)—
 
@@ -46,9 +46,14 @@
 
   - **(b)** is liable to the penalty specified in section 252(5) in every other case.
 
+- **(10)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 186A: inserted, on 23 June 1998, by section 17 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 186A(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 186A(1)﻿(a): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 186A(1)﻿(b): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186A(4): repealed, on 28 October 2021, by regulation 23 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 186A(5)﻿(a): replaced, on 17 December 2016, by section 47 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 186A(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

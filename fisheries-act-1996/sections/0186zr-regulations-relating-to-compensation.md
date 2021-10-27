@@ -20,6 +20,9 @@
 
   - **(b)** provide for the calculation of compensation to be based on the size of the affected quota holding and the corresponding loss of quota value, including by reference to any recent transfers of the quota or associated annual catch entitlement.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 186ZR: inserted, on 1 October 2011, by section 24 of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZR(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -28,8 +28,11 @@
 
     - **(iv)** the stock comprises 1 or more highly migratory species.
 
+- **(9)** An order under subsection (8) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 14(8)﻿(b)﻿(ii): amended, on 1 October 2004, by section 4(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 14(8)﻿(b)﻿(iii): amended, on 1 October 2004, by section 4(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 14(8)﻿(b)﻿(iv): added, on 1 October 2004, by section 4(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 14(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

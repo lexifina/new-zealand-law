@@ -8,6 +8,8 @@
 
 - **(3)** Sections 332 and 333 shall come into force on 1 March 1997.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 1(2): section 314(1)﻿(e) brought into force for all purposes, on 11 July 2002, by clause 2 of the Fisheries Act Commencement Order 2002 (SR 2002/167).
@@ -25,3 +27,4 @@
 - Section 1(2): Parts 1, 2, 3, and 9, sections 187–190, Part 14, sections 276–282, 294–311, 314(1)﻿(h), (i), (o), (p), (s), (ze), (zk), (zm), 316–318, 322, 324, 327, 329, 330, 334, 335, 353, 360, 361, 365–368, 370, Schedules 1, 2, and 3, Parts 1–3 of Schedule 9, Schedule 10, and Parts 1–3 and 7 of Schedule 12 brought into force, on 1 October 1996, by clause 2 of the Fisheries Act Commencement Order (No 2) 1996 (SR 1996/255).
 - Section 1(2): sections 354 and 355 brought into force, on 23 August 1996, by clause 2 of the Fisheries Act Commencement Order 1996 (SR 1996/235).
 - Section 1(2A): inserted, on 9 September 1999, by section 1(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 1(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
