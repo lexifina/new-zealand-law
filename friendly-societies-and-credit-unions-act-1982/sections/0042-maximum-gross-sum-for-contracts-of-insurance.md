@@ -8,8 +8,11 @@
 
 - **(4)** This section does not apply to a licensed insurer.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 42(1): amended, on 30 October 2008, by clause 3 of the Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008 (SR 2008/353).
 - Section 42(1): amended, on 5 August 2004, by clause 3 of the Friendly Societies and Credit Unions (Maximum Annuity) Order 2004 (SR 2004/210).
 - Section 42(4): added, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 42(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

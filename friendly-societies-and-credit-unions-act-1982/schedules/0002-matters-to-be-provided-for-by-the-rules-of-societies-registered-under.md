@@ -30,6 +30,9 @@
 
 - **(13)** In the case of friendly societies, the keeping of a separate account of the expenses of management and of all contributions and other money which may be applied to those expenses.
 
-- **(14)** Such other matters as may be specified by the Registrar.
+- **(14)** Such other matters as may be specified by the Registrar by notice.
+  Any such notice is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 > Schedule 2 item 6: amended, on 1 April 2014, by section 84 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+> Schedule 2 item 14: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -18,6 +18,8 @@
 
   provided that the prohibition effected by this subsection shall not apply to any person using the words “savings society” or “loan society” or any cognate term or derivative of those words in reference to itself as at the commencement of this Act.
 
+- **(4)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 99 heading: amended, on 1 April 2019, by section 15(1) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
@@ -27,3 +29,4 @@
 - Section 99(2): amended, on 1 April 2019, by section 15(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 99(3): amended, on 1 April 2019, by section 15(3) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 99(3) proviso: amended, on 1 April 2019, by section 15(3) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 99(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

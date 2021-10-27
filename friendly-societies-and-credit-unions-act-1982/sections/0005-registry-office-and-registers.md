@@ -34,8 +34,11 @@
 
 - **(5)** The Governor-General may from time to time, by Order in Council, extend or restrict the range of accounting records and documents that are open to inspection by the public.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 5(2A): inserted, on 1 April 2019, by section 6(1) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 5(2B): inserted, on 1 April 2019, by section 6(1) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 5(3)﻿(b): replaced, on 1 April 2019, by section 6(2) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 5(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

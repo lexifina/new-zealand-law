@@ -8,7 +8,7 @@
 
   - **(c)** societies (in this Act called working men's clubs) established for the purposes of social intercourse, mutual helpfulness, and recreation:
 
-  - **(d)** societies (in this Act called specially authorised societies) established for any purpose which the Minister may, by notice in the *Gazette*, authorise as a purpose to which the provisions of this Act, or such of them as are specified in the notice, ought to be extended.
+  - **(d)** societies (in this Act called specially authorised societies) established for any purpose which the Minister may, by notice, authorise as a purpose to which the provisions of this Act, or such of them as are specified in the notice, ought to be extended.
 
 - **(2)** No society or branch shall first be registered under this Part unless it consists of at least 7 adults.
 
@@ -22,6 +22,10 @@
 
   - **(b)** all money payable by a member to the society or to a registered branch shall be deemed to be a debt due from such member to the society or registered branch, and shall be recoverable as such.
 
+- **(5)** A notice under subsection (1)﻿(d) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
+- Section 11(1)﻿(d): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 11(3A): inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 11(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

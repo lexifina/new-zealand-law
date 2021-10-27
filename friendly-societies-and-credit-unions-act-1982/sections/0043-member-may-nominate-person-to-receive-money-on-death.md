@@ -18,7 +18,10 @@
 
 - **(9)** The Governor-General may, from time to time by Order in Council, amend the amount specified in subsection (2) as being the maximum amount that may be nominated under this section.
 
+- **(10)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 43(3): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 43(5): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 43(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
