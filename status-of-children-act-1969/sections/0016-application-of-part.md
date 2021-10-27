@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 16: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 16: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).

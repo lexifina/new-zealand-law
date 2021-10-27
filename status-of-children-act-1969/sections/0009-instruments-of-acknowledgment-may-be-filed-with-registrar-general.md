@@ -29,9 +29,9 @@
 ## History
 
 - Section 9(2): replaced, on 13 December 1979, by section 3 of the Status of Children Amendment Act 1979 (1979 No 112).
-- Section 9(2): amended, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 9(2A): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 9(3): replaced, on 1 July 2005, by section 11 of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 9(2): amended, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2A): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(3): replaced, on 1 July 2005, by section 11 of the Status of Children Amendment Act 2004 (2004 No 91).
 - Section 9(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 9(4): replaced, on 1 September 1995, by section 95 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
+- Section 9(4): replaced, on 1 September 1995, by section 95 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 9(4): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

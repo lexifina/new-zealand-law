@@ -9,17 +9,17 @@
 
 ### Part 1: Status of children generally
 
-> Part 1 heading: inserted, on 1 July 2005, by section 4 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Part 1 heading: inserted, on 1 July 2005, by section 4 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> Heading: inserted, on 1 July 2005, by section 4 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 4 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> Heading: inserted, on 1 July 2005, by section 5 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 5 of the Status of Children Amendment Act 2004 (2004 No 91).
 
 > Heading: inserted, on 1 July 2005, by section 6 of the Status of Children Amendment Act 2004 (2004 No 91).
 
 > Heading: inserted, on 1 July 2005, by section 7 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> Heading: inserted, on 1 July 2005, by section 9 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 9 of the Status of Children Amendment Act 2004 (2004 No 91).
 
 > Heading: inserted, on 1 July 2005, by section 13 of the Status of Children Amendment Act 2004 (2004 No 91).
 
@@ -60,19 +60,19 @@
 
 ### Part 2: Status of children conceived as result of AHR procedures
 
-> Part 2: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Part 2: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
 
 
 *Preliminary provisions*

@@ -1,6 +1,6 @@
 # Schedule: Enactments amended
 
-*Made under s 12(2)*
+*Made under s 12(2)*
 
 ### Administration Act 1952 (1952 No 56) (1957 Reprint, Vol 1, p 40)
 

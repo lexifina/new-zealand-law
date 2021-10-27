@@ -38,6 +38,6 @@
 - Section 7(1)﻿(c): inserted, on 1 October 1978, by section 3(1) of the Status of Children Amendment Act 1978 (1978 No 8).
 - Section 7(2): replaced, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
 - Section 7(3): inserted, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
-- Section 7(3)﻿(b)﻿(ii): replaced, on 1 July 2005, by section 10 of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 7(3)﻿(b)﻿(ii): replaced, on 1 July 2005, by section 10 of the Status of Children Amendment Act 2004 (2004 No 91).
 - Section 7(3)﻿(b)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 7(4): inserted, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).

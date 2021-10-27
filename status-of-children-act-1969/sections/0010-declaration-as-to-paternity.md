@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 10: replaced, on 1 July 2005, by section 12 of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 10: replaced, on 1 July 2005, by section 12 of the Status of Children Amendment Act 2004 (2004 No 91).
 - Section 10(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(5)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

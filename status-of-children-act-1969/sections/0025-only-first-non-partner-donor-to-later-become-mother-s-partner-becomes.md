@@ -4,4 +4,4 @@ Despite sections 20(2) and 22(2), a person cannot become a parent of a child und
 
 ## History
 
-- Section 25: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 25: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).

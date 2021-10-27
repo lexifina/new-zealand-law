@@ -13,5 +13,5 @@
 ## History
 
 - Section 6D: inserted, on 1 October 1978, by section 2 of the Status of Children Amendment Act 1978 (1978 No 8).
-- Section 6D(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 6D(2)(b): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 6D(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 6D(2)(b): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

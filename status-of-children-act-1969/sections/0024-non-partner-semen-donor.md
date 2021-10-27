@@ -8,4 +8,4 @@ If, in the situation to which section 22 applies, man A becomes, after the time 
 
 ## History
 
-- Section 24: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 24: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
