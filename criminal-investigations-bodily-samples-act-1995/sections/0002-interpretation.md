@@ -118,7 +118,7 @@
 
   - **(a)** 30 June 2000; or
 
-  - **(b)** such later date (being not later than 30 June 2005) as may be specified for the purposes of sections 60 and 62 by the Governor-General by Order in Council,—
+  - **(b)** such later date (being not later than 30 June 2005) as may be specified for the purposes of sections 60 and 62 by the Governor-General by Order in Council (*see* subsection (3)),—
 
   whichever is the later
 
@@ -159,6 +159,8 @@
   **young person** means a person of or over 14 years of age but under 18 years of age.
 
 - **(2)** For the purposes of this Act, 2 offences are related to one another if the elements of the 2 offences comprise substantially the same act or omission.
+
+- **(3)** An order under paragraph (b) of the definition of specified date in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -204,9 +206,11 @@
 - Section 2(1) *relevant offence* paragraph (c): amended, on 6 September 2010, by section 4(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *relevant offence* paragraph (d): amended, on 1 July 2019, by section 43(3) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) *relevant offence* paragraph (d): amended, on 6 September 2010, by section 4(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) *specified date* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *suitably qualified person*: inserted, on 15 April 2004, by section 5(11) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *suitably qualified person* paragraph (a)﻿(ii): amended, on 15 December 2005, by section 3 of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
 - Section 2(1) *triggering offence*: inserted, on 6 September 2010, by section 4(6) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *video record*: added, on 27 March 2008, by section 4 of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
 - Section 2(1) *young person*: added, on 6 September 2010, by section 4(6) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *young person*: amended, on 1 July 2019, by section 39 of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 2(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
