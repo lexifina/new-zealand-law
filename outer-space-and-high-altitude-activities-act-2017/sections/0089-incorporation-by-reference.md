@@ -40,8 +40,14 @@
 
 - **(6)** All material incorporated by reference under subsection (1) or (2) must be made available at the Ministry of Business, Innovation, and Employment for inspection by the public free of charge.
 
-- **(7)** Part 2 of the Legislation Act 2012 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+- **(7)** Subpart 1 of Part 3 and section 114 of the Legislation Act 2019 do not apply to material that is incorporated by reference in a rule merely because it is incorporated.
 
-- **(8)** Nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+- **(8)**
 
-- **(9)** Subsections (1) to (8) do not affect the application of sections 29 to 32 of the Standards and Accreditation Act 2015.
+- **(9)** Subsections (1) to (7) do not affect the application of sections 29 to 32 of the Standards and Accreditation Act 2015.
+
+## History
+
+- Section 89(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 89(8): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 89(9): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -113,3 +113,9 @@
 - **(5)** No regulations made under subsection (1)﻿(29) may be made, or continue in force, later than 3 years after the commencement of this section.
 
 - **(6)** Regulations made under this Act are not invalid merely because they confer any discretion on, or allow any matter to be determined or approved by, any person.
+
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 88(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
