@@ -42,7 +42,15 @@
 
   - **(i)** require notice of the Minister's confirmation of the matters referred to in subsection (2)﻿(c) to be published in the manner set out in the order.
 
-- **(4)** An Order in Council made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(4A)** If a public road controlling authority or toll operator is authorised to exercise a power under subsection (3)﻿(a) or (c) (other than a power that relates only to 1 or more named persons),—
+
+  - **(a)** the instrument by which that power is exercised is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the order must contain a statement to that effect.
+
+- **(4B)** However, section 161A(4) of the Local Government Act 2002 applies if the instrument is made by a road controlling authority or toll operator that is a local authority or a council-controlled organisation (as defined in that Act.)
 
 - **(5)** Before recommending that an order made under subsection (1) be amended or revoked, the Minister must consult the relevant public road controlling authority about his or her proposal.
 
@@ -52,4 +60,6 @@
 
 - Section 46(3)﻿(f): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 46(3)﻿(g): replaced, on 13 June 2013, by section 40 of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 46(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 46(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 46(4A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 46(4B): inserted, on 28 October 2021, by regulation 95 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

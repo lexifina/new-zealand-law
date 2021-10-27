@@ -16,6 +16,9 @@
 
 - **(3)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the purposes of subsection (1)﻿(a)﻿(iii) and (b).
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 5A: inserted, on 1 July 2020, by section 5 of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 5A(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

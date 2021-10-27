@@ -44,6 +44,9 @@
 
 - **(3)** If the responsible Minister recommends the making of regulations under subsection (1)﻿(b), the Minister’s reasons for making the recommendation (including why the regulations are appropriate) must be set out in the explanatory note of the regulations.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 65ZK: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZK(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -4,20 +4,16 @@
 
 - **(2)** An order made under subsection (1) that reduces the maximum rate of regional fuel tax does not have the effect of reducing any rate of regional fuel tax that has already been provided for in an order made under section 65K before the amendment comes into force.
 
-- **(3)** An order made under subsection (1) is a legislative instrument and a confirmable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** An order under this section—
 
-- **(4)** The explanatory note of an order made under subsection (1) must—
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
 
-  - **(a)** indicate that—
+  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
 
-    - **(i)** it is a confirmable instrument under section 47B of the Legislation Act 2012; and
-
-    - **(ii)** it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-
-    - **(iii)** the stated time is the applicable deadline under section 47C(1)﻿(a) or (b) of that Act; and
-
-  - **(b)** set out the responsible Minister’s reasons for recommending the making of the order.
+- **(4)**
 
 ## History
 
 - Section 65ZJ: inserted, on 27 June 2018, by section 5 of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZJ(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 65ZJ(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

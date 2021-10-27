@@ -10,10 +10,9 @@ In this Part,—
 
 - **(b)** by operation of the amendment Act
 
-**secondary legislation** means regulations within the meaning of section 29 of the Interpretation Act 1999
-
 **transfer date** means the date determined under section 2(2) of the amendment Act.
 
 ## History
 
 - Schedule 1AA clause 5: inserted, on 1 April 2021, by section 22 of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1AA clause 5 *secondary legislation*: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
