@@ -16,8 +16,11 @@
 
 - **(8)** In the case of section 96, a date may not be appointed under subsection (4) until an Order in Council has been made under section 47(1) and has come into force in respect of each Board.
 
+- **(9)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 1(4): section 95 brought into force, on 1 October 1993, by clause 3 of the Energy Companies Act Commencement Order 1993 (SR 1993/322).
 - Section 1(4): section 79 brought into force, on 26 October 1993, by clause 2 of the Energy Companies Act Commencement Order 1993 (SR 1993/322).
 - Section 1(4): sections 89 and 96 brought into force, on 7 October 1994, by clause 2 of the Energy Companies Act Commencement Order 1994 (SR 1994/196).
+- Section 1(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
