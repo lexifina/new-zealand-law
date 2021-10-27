@@ -36,6 +36,9 @@
 
   - **(b)** a friendly society (within the meaning of section 2 of the Friendly Societies and Credit Unions Act 1982).
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 238(1)﻿(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 238(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -1,14 +1,11 @@
 # Section 233: Status of standards
 
-- **(1)** The following are disallowable instruments, but not legislative instruments, for the purposes of the Legislation Act 2012:
+The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
 
-  - **(a)** fit and proper standards:
+- **(a)** fit and proper standards:
 
-  - **(b)** solvency standards.
-
-- **(2)** Fit and proper standards and solvency standards must be presented to the House of Representatives in accordance with section 41 of the Legislation Act 2012.
+- **(b)** solvency standards.
 
 ## History
 
-- Section 233(1): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 233(2): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 233: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

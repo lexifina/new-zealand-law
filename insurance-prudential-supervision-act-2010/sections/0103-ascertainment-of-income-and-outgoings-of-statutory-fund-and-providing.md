@@ -15,3 +15,9 @@
   - **(b)** what constitutes outgoings of a statutory fund must be determined in accordance with the regulations; and
 
   - **(c)** what part of an amount of income or outgoings or portion of a liability that is related or referrable to the business of a statutory fund or to a category of business of a statutory fund must be determined in accordance with the regulations.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 103(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

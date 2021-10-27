@@ -15,3 +15,9 @@
   - **(a)** every subsidiary of the insurer, except any subsidiary specified in the order, ceases to be subject to statutory management on the same date as that specified as the date on which, and at the same time as that specified as the time at which, the insurer ceases to be subject to statutory management:
 
   - **(b)** the appointment of any person appointed as a statutory manager of every such subsidiary terminates on the date and at the time referred to in paragraph (a).
+
+- **(4)** An order under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 197(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

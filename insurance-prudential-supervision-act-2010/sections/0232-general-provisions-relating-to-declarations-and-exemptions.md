@@ -18,7 +18,7 @@
 
 - **(3)** The Bank may give a declaration or grant an exemption unconditionally or subject to any conditions that the Bank thinks fit (after taking into account the purposes of this Act and the principles set out in section 4 that are relevant).
 
-- **(4)** The Bank must make a declaration or an exemption available—
+- **(4)** The Bank must make every exemption available—
 
   - **(a)** for inspection at all reasonable times, free of charge,—
 
@@ -28,22 +28,20 @@
 
   - **(b)** for purchase at all reasonable times and at a reasonable price.
 
-- **(5)** The Bank's reasons for giving a declaration or granting an exemption (including why it is appropriate) must be notified with the declaration or exemption.
+- **(5)** The Bank's reasons for giving a declaration or granting an exemption (including why it is appropriate) must be published or notified with the declaration or exemption.
 
 - **(6)** The Bank may amend or revoke a declaration or exemption in the same way as it may be given or granted.
 
 - **(7)** Lloyd's may apply for an exemption on behalf of Lloyd's underwriters.
 
-- **(8)** A declaration—
+- **(8)** A declaration is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012; and
-
-  - **(b)** must be presented to the House of Representatives under section 41 of that Act.
-
-- **(9)** An exemption is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(9)**
 
 ## History
 
 - Section 232(2)﻿(ba): inserted, on 4 September 2013, by section 13 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Section 232(8): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 232(9): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 232(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 232(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 232(8): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 232(9): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -453,9 +453,9 @@
 *General provisions relating to fit and proper standards and solvency standards*
 
 - [Section 233: Status of standards](sections/0233-status-of-standards.md)
-- [Section 234: Public notice of standards](sections/0234-public-notice-of-standards.md)
+- [Section 234: Public notice of standards](sections/0234-public-notice-of-standards.md) *(repealed)*
 - [Section 235: Consultation](sections/0235-consultation.md)
-- [Section 236: Bank may amend, revoke, or replace standard](sections/0236-bank-may-amend-revoke-or-replace-standard.md)
+- [Section 236: Bank may amend, revoke, or replace standard](sections/0236-bank-may-amend-revoke-or-replace-standard.md) *(repealed)*
 
 *Regulations*
 

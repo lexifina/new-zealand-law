@@ -20,4 +20,8 @@
 
   - **(b)** differ according to differences in time or circumstance.
 
-- **(4)** This section is subject to sections 233 to 236 (which provide for general provisions relating to standards).
+- **(4)** This section is subject to sections 233 to 235 (which provide for general provisions relating to standards).
+
+## History
+
+- Section 36(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

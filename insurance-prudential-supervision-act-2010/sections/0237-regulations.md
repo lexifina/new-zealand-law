@@ -96,7 +96,10 @@
 
 - **(7)** Any fee or amount payable to the Bank is recoverable by the Bank in any court of competent jurisdiction as a debt due to the Bank.
 
+- **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 237(1)﻿(j): amended, on 4 September 2013, by section 14(1) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 237(1)﻿(v): amended, on 4 September 2013, by section 14(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 237(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

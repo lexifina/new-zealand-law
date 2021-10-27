@@ -18,6 +18,9 @@
 
 - **(4)** Subsections (1)﻿(b) and (2) are subject to section 139J(4) of the Reserve Bank of New Zealand Act 1989.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 170(4): inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 170(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -24,4 +24,8 @@
 
   - **(b)** apply to insurers in the home jurisdictions of the overseas insurers to which the proposed solvency standard will apply.
 
-- **(6)** This section is subject to sections 233 to 236 (which provide for general provisions relating to standards).
+- **(6)** This section is subject to sections 233 to 235 (which provide for general provisions relating to standards).
+
+## History
+
+- Section 55(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

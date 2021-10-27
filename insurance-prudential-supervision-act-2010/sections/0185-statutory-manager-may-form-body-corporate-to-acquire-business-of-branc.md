@@ -15,3 +15,9 @@
 - **(4)** Every body corporate referred to in subsection (1)﻿(a) is, for the purposes of this subpart, deemed to be a licensed insurer subject to statutory management as if the body corporate had been declared to be subject to statutory management under this subpart.
 
 - **(5)** The statutory manager in respect of the overseas person is the statutory manager of the body corporate referred to in subsection (1)﻿(a) as if the statutory manager had been appointed under section 170, and the provisions of this subpart apply accordingly.
+
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 185(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
