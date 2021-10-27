@@ -18,6 +18,6 @@ The proceeds of a sale or lease under section 71 or section 72 must be applied i
 
 ## History
 
-- Section 75(a): amended, on 1 March 2017, by section 5 of the Local Government (Rating) Amendment Act 2016 (2016 No 65).
+- Section 75(a): amended, on 1 March 2017, by section 5 of the Local Government (Rating) Amendment Act 2016 (2016 No 65).
 - Section 75(d): amended, on 7 July 2004, by section 7(1) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 - Section 75(g): amended, on 7 July 2004, by section 7(2) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

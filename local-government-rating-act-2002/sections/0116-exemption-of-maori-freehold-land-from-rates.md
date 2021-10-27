@@ -10,8 +10,11 @@
 
   - **(b)** the objectives set out in Schedule 11 of the Local Government Act 2002.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 116(3)﻿(a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 116(3)﻿(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 116(3)﻿(b): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 116(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

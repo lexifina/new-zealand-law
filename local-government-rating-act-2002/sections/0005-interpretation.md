@@ -141,7 +141,7 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 5 *annual plan*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5 *capital project*: inserted, on 28 June 2006, by section 4(1) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 5 *capital project*: inserted, on 28 June 2006, by section 4(1) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 *customary marine title area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

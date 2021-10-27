@@ -13,5 +13,5 @@
 ## History
 
 - Section 114 heading: amended, on 13 April 2021, by section 49 of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
-- Section 114(1)﻿(a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 114(1)﻿(a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 114(1)﻿(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

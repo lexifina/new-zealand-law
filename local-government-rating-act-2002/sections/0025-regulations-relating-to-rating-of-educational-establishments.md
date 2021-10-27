@@ -18,6 +18,9 @@
 
 - **(4)** In this section and section 26 (except paragraph (c)﻿(i)), **Minister** means the Minister responsible for the administration of this Act.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 25(2): substituted, on 22 October 2003, by section 3 of the Local Government (Rating) Amendment Act 2003 (2003 No 83).
+- Section 25(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
