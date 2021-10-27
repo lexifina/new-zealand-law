@@ -30,9 +30,12 @@
 
   - **(b)** the officers and crew of any foreign military aircraft.
 
+- **(6)** An exemption under subsection (2)﻿(c) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
 ## History
 
 - Section 4(1): amended, on 1 June 2004, by section 5 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 4(1): amended, on 13 August 1996, by section 3 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 4(2): substituted, on 10 August 1992, by section 3 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 4(2A): inserted, on 10 August 1992, by section 3 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 4(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

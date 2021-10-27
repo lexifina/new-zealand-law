@@ -64,6 +64,8 @@
 
 - **(5)** So far as the bylaws of any local authority are inconsistent with or repugnant to any regulation made under subsection (1)﻿(ee) in force in the same locality, the bylaws must be construed subject to the regulations made under subsection (1)﻿(ee).
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 100(1)﻿(ba): inserted, on 26 September 2007, by section 17(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
@@ -82,3 +84,4 @@
 - Section 100(3): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(4): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(5): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

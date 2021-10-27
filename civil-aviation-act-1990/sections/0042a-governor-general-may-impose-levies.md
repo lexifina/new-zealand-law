@@ -16,6 +16,13 @@
 
   - **(c)** he or she is satisfied that the Authority has consulted with such persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies as he or she considers appropriate.
 
+- **(4)** An order under this section—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 42A: inserted, on 10 August 1992, by section 22 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 42A(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

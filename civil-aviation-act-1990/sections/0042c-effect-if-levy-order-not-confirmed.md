@@ -1,16 +1,10 @@
-# Section 42C: Levy orders are confirmable instruments
+# Section 42C: Effect if levy order not confirmed
 
-- **(1)** Every Order in Council made under section 42A shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which it is made.
+- **(1)**
 
-- **(2)** The explanatory note of every such Order in Council must indicate that—
+- **(2)**
 
-  - **(a)** it is a confirmable instrument under section 47B of the Legislation Act 2012; and
-
-  - **(b)** it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-
-  - **(c)** the stated time is the applicable deadline under section 47C(1)﻿(a) or (b) of that Act.
-
-- **(3)** Where an Order in Council made under section 42A is revoked by section 47C(1)﻿(a) or (b) of the Legislation Act 2012, the following provisions shall apply:
+- **(3)** If an Order in Council made under section 42A is revoked under subpart 3 of Part 5 of the Legislation Act 2019, the following provisions shall apply:
 
   - **(a)** every levy imposed or increased or decreased by the order shall thereupon cease to be payable:
 
@@ -25,8 +19,9 @@
 ## History
 
 - Section 42C: inserted, on 10 August 1992, by section 22 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 42C heading: amended, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 42C(2): replaced, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 42C(3): amended, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 42C heading: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 42C(1): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 42C(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 42C(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 42C(3)﻿(b): amended, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 42C(5): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

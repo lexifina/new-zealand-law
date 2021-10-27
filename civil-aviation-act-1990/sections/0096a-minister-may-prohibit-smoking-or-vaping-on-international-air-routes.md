@@ -8,7 +8,7 @@
 
   **to vape** means to inhale using a vaping device or a heated tobacco product, and **vaping** has a corresponding meaning.
 
-- **(2)** The Minister may from time to time, by notice in the *Gazette*,—
+- **(2)** The Minister may from time to time, by notice,—
 
   - **(a)** designate any 1 or more international air routes, or class or classes of international air routes, or all international air routes generally, as non-smoking routes; and
 
@@ -26,13 +26,17 @@
 
 - **(6)** No person shall smoke or vape while on any aircraft operated by a New Zealand international airline carrying passengers on any route designated as a non-smoking route pursuant to this section.
 
+- **(7)** A notice under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 96A: inserted, on 13 August 1996, by section 31 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 96A heading: amended, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 96A(1) *to smoke*: amended, on 1 June 2004, by section 38 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 96A(1) *to vape*: inserted, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 96A(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 96A(4)﻿(a): amended, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 96A(4)﻿(b): amended, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 96A(5): amended, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 96A(6): amended, on 11 November 2020, by section 30 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 96A(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

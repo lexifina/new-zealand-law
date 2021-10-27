@@ -44,15 +44,15 @@
 
 - **(6)** All material incorporated by reference under subsection (1) or (2) must be made available at the Civil Aviation Registry for inspection by the public free of charge.
 
-- **(7)** Part 2 of the Legislation Act 2012 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+- **(7)** Part 3 of the Legislation Act 2019 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
 
-- **(8)** Nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+- **(8)** Nothing in section 114 of the Legislation Act 2019 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
 - **(9)** Subsections (1) to (8) do not affect the application of sections 29 to 32 of the Standards and Accreditation Act 2015.
 
 ## History
 
 - Section 36: substituted, on 1 August 2010, by section 9 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 36(7): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 36(8): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 36(7): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(8): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 36(9): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).

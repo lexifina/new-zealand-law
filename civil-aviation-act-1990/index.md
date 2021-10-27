@@ -130,7 +130,7 @@
 
 - [Section 42A: Governor-General may impose levies](sections/0042a-governor-general-may-impose-levies.md)
 - [Section 42B: Basis on which levies may be imposed](sections/0042b-basis-on-which-levies-may-be-imposed.md)
-- [Section 42C: Levy orders are confirmable instruments](sections/0042c-levy-orders-are-confirmable-instruments.md)
+- [Section 42C: Effect if levy order not confirmed](sections/0042c-effect-if-levy-order-not-confirmed.md)
 - [Section 42D: Other provisions relating to levies](sections/0042d-other-provisions-relating-to-levies.md)
 
 ### Part 5: Offences and penalties
@@ -274,7 +274,7 @@
 - [Section 77: Responsibility of Minister](sections/0077-responsibility-of-minister.md)
 - [Section 77A: Powers and duties of Minister to require screening, searching, and seizing](sections/0077a-powers-and-duties-of-minister-to-require-screening-searching-and-seizi.md)
 - [Section 77B: Powers and duties of Director to require screening, searching, and seizing](sections/0077b-powers-and-duties-of-director-to-require-screening-searching-and-seizi.md)
-- [Section 77BA: Certain *Gazette* notices may not include security sensitive information](sections/0077ba-certain-gazette-notices-may-not-include-security-sensitive-information.md)
+- [Section 77BA: Certain *Gazette* notices may not include security sensitive information](sections/0077ba-certain-gazette-notices-may-not-include-security-sensitive-information.md) *(repealed)*
 - [Section 77C: Transitional provisions for screening](sections/0077c-transitional-provisions-for-screening.md)
 - [Section 77F: Powers and duties of Director relating to security checks](sections/0077f-powers-and-duties-of-director-relating-to-security-checks.md)
 - [Section 77G: Review procedures for security check determinations](sections/0077g-review-procedures-for-security-check-determinations.md)

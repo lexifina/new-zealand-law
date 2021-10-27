@@ -4,14 +4,28 @@
 
 - **(2)** The Director shall not make emergency rules unless it is impracticable in the circumstances of the particular case for the Minister to make ordinary rules to effectively alleviate or minimise the risk concerned.
 
-- **(3)** The Minister may revoke any emergency rule made under subsection (1), and the revocation shall be notified as if it were an emergency rule.
+- **(3)** The Minister may revoke any emergency rule made under subsection (1).
 
-- **(4)** An emergency rule—
+- **(4)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
 
-  - **(a)** is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; but
+  - **(a)** emergency rules under subsection (1):
 
-  - **(b)** is not a legislative instrument for the purposes of the Legislation Act 2012 (*see* section 35(2) to (4) and (5A) of this Act).
+  - **(b)** a revocation under subsection (3).
+
+- **(5)** If, under the Legislation Act 2019, an emergency rule or revocation is not required to be published, the Director must serve a copy of it on the persons (if any) whom the Director considers appropriate.
+
+- **(6)** If subsection (5) applies to an emergency rule or revocation,—
+
+  - **(a)** the Director may serve a copy of it on the persons (if any) who the Director considers appropriate; and
+
+  - **(b)** it comes into force in relation to that person immediately after it is served on the person (even though it is not published).
+
+- **(7)** Service under subsection (5) may be effected in any way the Director considers appropriate.
 
 ## History
 
-- Section 31(4): replaced, on 29 October 2019, by section 4 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 31(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
