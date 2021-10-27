@@ -40,6 +40,10 @@
 
 - **(3)** In the absence of any rules under this section or in any situation not covered by any such rules, the District Court Rules 2014 apply, with all necessary modifications, to proceedings under this Act.
 
+- **(4)** Rules under subsection (1)﻿(b) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** *See* section 228 of the District Court Act 2016, which provides that court rules are secondary legislation.
+
 ## History
 
 - Section 42(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
@@ -48,3 +52,5 @@
 - Section 42(2)﻿(g): amended, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
 - Section 42(2)﻿(h): amended, on 17 December 2016, by section 55(1) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 42(3): amended, on 17 December 2016, by section 55(2) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 42(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 42(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
