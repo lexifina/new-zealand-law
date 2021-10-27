@@ -28,6 +28,9 @@
 
 - **(4)** Regulations under subsection (2)﻿(d) may be made only on the recommendation of the Minister made in accordance with section 68.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 67(1)﻿(ca): inserted, on 1 March 2017, by section 34(2) of the Electronic Courts and Tribunals Act 2016 (2016 No 52).
+- Section 67(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

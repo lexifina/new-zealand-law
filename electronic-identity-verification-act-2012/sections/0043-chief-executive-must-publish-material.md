@@ -12,11 +12,11 @@
 
   - **(b)** requirements for information specified by the chief executive under section 46:
 
-  - **(c)** standards or specifications set by the chief executive under section 47:
+  - **(c)**
 
   - **(d)** reports required by the chief executive under section 48.
 
-- **(3)** The chief executive may publish the material described in subsection (2)﻿(c) or (d)—
+- **(3)** The chief executive may publish the material described in subsection (2)(d)—
 
   - **(a)** in its entirety; or
 
@@ -25,3 +25,8 @@
     - **(i)** for reasons in the Official Information Act 1982; or
 
     - **(ii)** to protect the security or integrity of the Service.
+
+## History
+
+- Section 43(2)﻿(c): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 43(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

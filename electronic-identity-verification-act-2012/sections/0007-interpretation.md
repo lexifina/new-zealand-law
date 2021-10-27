@@ -72,7 +72,7 @@ In this Act, unless the context otherwise requires,—
 
 **organisation** includes—
 
-- **(a)** a person as defined in section 29 of the Interpretation Act 1999; and
+- **(a)** a person as defined in section 13 of the Legislation Act 2019; and
 
 - **(b)** a partnership; and
 
@@ -142,6 +142,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 7 *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 7 *electronic identity photograph*: inserted, on 16 December 2017, by section 28(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 *organisation* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7 *personal information*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 7 *Privacy Commissioner*: amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section 7 *record of usage history*: amended, on 16 December 2017, by section 28(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).

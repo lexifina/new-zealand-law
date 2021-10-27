@@ -6,7 +6,10 @@
 
 - **(3)** The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+- **(4)** An order under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1): Parts 2 and 3 (except sections 67 to 72) and Schedules 1 and 2 brought into force, on 2 April 2013, by the Electronic Identity Verification Act Commencement Order 2013 (SR 2013/8).
 - Section 2(2): Sections 67 to 72 brought into force, on 18 December 2013, by section 2(2).
+- Section 2(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -42,6 +42,9 @@
 
 - **(5)** Nothing in subsection (4) prevents regulations being made under subsection (1) prescribing the fees or charges that are payable for applications to which any of sections 28(1)﻿(d), 30(2)﻿(e), and 31(1)﻿(b) apply even though the agreement referred to in subsection (4)﻿(b)﻿(i) provides for a third party to perform functions or duties, or exercise powers, in relation to those applications.
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 71(4)﻿(a)﻿(i): amended, on 16 December 2017, by section 42 of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 71(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
