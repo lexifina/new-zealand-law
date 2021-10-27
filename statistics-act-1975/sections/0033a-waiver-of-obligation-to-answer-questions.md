@@ -12,6 +12,9 @@
 
 - **(3)** To avoid doubt, if the statistician has granted a waiver under subsection (2) in relation to any question, any person who would otherwise be required to answer the question does not commit an offence against section 43 if the person declines to answer the question.
 
+- **(4)** A waiver under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 33A: inserted, on 5 December 2013, by section 4 of the Statistics Amendment Act 2013 (2013 No 134).
+- Section 33A(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
