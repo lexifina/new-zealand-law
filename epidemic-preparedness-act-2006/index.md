@@ -38,7 +38,7 @@
 - [Section 19: Disallowance has effect of revocation](sections/0019-disallowance-has-effect-of-revocation.md)
 - [Section 20: Lapse of notice of motion to disallow immediate modification order](sections/0020-lapse-of-notice-of-motion-to-disallow-immediate-modification-order.md) *(repealed)*
 - [Section 21: Notice of resolution to disallow immediate modification order](sections/0021-notice-of-resolution-to-disallow-immediate-modification-order.md)
-- [Section 22: Application of Part 3 of Legislation Act 2012](sections/0022-application-of-part-3-of-legislation-act-2012.md)
+- [Section 22: Application of Part 5 of Legislation Act 2019](sections/0022-application-of-part-5-of-legislation-act-2019.md)
 
 *Other matters*
 

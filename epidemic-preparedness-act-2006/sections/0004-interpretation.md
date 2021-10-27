@@ -20,6 +20,10 @@
 
 - **(2)** For the purposes of this Act,—
 
-  - **(a)** the Minister of the Crown and department of State responsible for the administration of an enactment that is or forms part of subordinate legislation are the Minister of the Crown and department of State responsible for the administration of the enactment under whose authority the legislation was made; and
+  - **(a)** the Minister of the Crown and department of State responsible for the administration of an enactment that is or forms part of secondary legislation are the Minister of the Crown and department of State responsible for the administration of the enactment under whose authority the legislation was made; and
 
   - **(b)** the New Zealand Police is a department of State and the Commissioner of Police is its chief executive.
+
+## History
+
+- Section 4(2)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

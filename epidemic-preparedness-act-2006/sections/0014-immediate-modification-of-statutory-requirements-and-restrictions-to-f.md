@@ -15,3 +15,9 @@
     - **(ii)** by substituting a discretionary power for the requirement or restriction.
 
 - **(4)** Subsection (3) does not limit subsection (1).
+
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 14(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

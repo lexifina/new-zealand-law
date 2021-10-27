@@ -42,7 +42,10 @@
 
 - **(6)** Subsection (5) does not limit subsection (1).
 
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 12(3)﻿(c): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 12(3)﻿(c): amended, on 8 August 2014, by section 35(2) of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 12(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
