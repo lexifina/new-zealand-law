@@ -26,6 +26,8 @@
 
 - **(10)** Every memorandum of transfer from the Māori Trustee to a Maori incorporation constituted pursuant to this section shall be and be deemed to be a transfer from a trustee to the beneficiaries personally entitled in possession under the trusts administered by him, and no such transfer shall be subject to confirmation by the Maori Land Court.
 
+- **(11)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 15A: inserted, on 10 October 1975, by section 11 of the Maori Purposes Act 1975 (1975 No 135).
@@ -35,3 +37,4 @@
 - Section 15A(5): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 15A(6): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 15A(10): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 15A(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
