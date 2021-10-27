@@ -22,8 +22,11 @@
 
 - **(4)** A failure to comply with subsection (2)﻿(c) does not affect the validity of an Order in Council made under subsection (1).
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 8(1): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 8(2): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 8(3): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 8(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

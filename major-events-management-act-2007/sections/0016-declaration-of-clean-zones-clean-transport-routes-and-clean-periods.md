@@ -40,6 +40,8 @@
 
   - **(d)** is likely to be used by a substantial number of people to travel to or from a clean zone (the **relevant clean zone**) during that clean period, although the clean period may include times before and after the clean period for the relevant clean zone that are reasonable in the circumstances.
 
+- **(4A)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(5)** In this section, **excluded land or buildings** means private land and private buildings, whether or not surrounded by other land that is declared to be part of a clean zone or a clean transport route; but does not include—
 
   - **(a)** billboards; or
@@ -91,5 +93,6 @@
 - Section 16(1): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 16(2): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 16(4)﻿(b)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 16(4A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 16 example 1: amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 16 example 2: amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).

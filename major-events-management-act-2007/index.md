@@ -147,7 +147,7 @@
 
 - [Section 79: Emblems and words protected under other Acts](sections/0079-emblems-and-words-protected-under-other-acts.md)
 - [Section 80: Power to amend Schedule](sections/0080-power-to-amend-schedule.md)
-- [Section 81: Application of Legislation Act 2012](sections/0081-application-of-legislation-act-2012.md)
+- [Section 81: Application of Legislation Act 2012](sections/0081-application-of-legislation-act-2012.md) *(repealed)*
 - [Section 82: Regulations](sections/0082-regulations.md)
 - [Section 83: Repeal](sections/0083-repeal.md)
 
