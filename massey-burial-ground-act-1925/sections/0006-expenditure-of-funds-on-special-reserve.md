@@ -5,4 +5,4 @@ The Minister . . . may expend money provided by public subscription, or appropri
 ## History
 
 - Section 6 was substituted, as from 22 October 1981, by section 3 Massey Burial-ground Amendment Act 1981 (1981 No 74).
-- Section 6 was amended, as from 1 October 2000, by section 12 Archives, Culture, and Heritage Reform Act 2000x (1981 No 74) by omitting the words of Internal Affairs.
+- Section 6 was amended, as from 1 October 2000, by section 12 Archives, Culture, and Heritage Reform Act 2000 (2000 No 32) by omitting the words of Internal Affairs.

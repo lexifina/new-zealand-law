@@ -16,4 +16,4 @@
 
 - Section 5 was substituted, as from 22 October 1981, by section 2 Massey Burial-ground Amendment Act 1981 (1981 No 74).
 - Subsections (1) and (2) were amended, as from 1 October 2000, by section 12 Archives, Culture, and Heritage Reform Act 2000 (2000 No 32) by omitting the words of Internal Affairs.
-- Subsection (3) was inserted, as from 1 October 2000, by section 12 Archives, Culture, and Heritage Reform Act 2000x (2000 No 32).
+- Subsection (3) was inserted, as from 1 October 2000, by section 12 Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
