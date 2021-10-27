@@ -12,10 +12,11 @@
 
   - **(d)** provide that a contravention or failure to comply therewith, or with any provision made thereunder, shall be an offence and prescribe penalties for offences not exceeding a fine of $10,000.
 
-- **(3)** All regulations made under section 4(1) shall be laid before Parliament as soon as is practicable after they are made.
+- **(3)**
 
 - **(4)** Nothing in sections 4(2), 6, and 7 shall limit the power in section 4(1) to make regulations as to any matter mentioned in the said sections 4(2), 6, and 7 applicable to all, or any class of, persons to whom, or in respect of whom, directions could be given under, or by virtue of, those provisions.
 
 ## History
 
-- Section 5(2)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 5(2)﻿(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 5(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

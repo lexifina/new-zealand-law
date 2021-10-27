@@ -10,7 +10,7 @@
 
     - **(ii)** ensure that they do not fall below that level, except as may be permitted by the terms of the direction or by authority of the Minister:
 
-  - **(b)** in the case of any person referred to in the said subsection (1) who is a supplier to the New Zealand market, direct him to create New Zealand stocks of petroleum or engine fuel up to a specified level and, with respect to them, make arrangements of the kind referred to in subsection (2)(a)(ii).
+  - **(b)** in the case of any person referred to in the said subsection (1) who is a supplier to the New Zealand market, direct him to create New Zealand stocks of petroleum or engine fuel up to a specified level and, with respect to them, make arrangements of the kind referred to in subsection (2)﻿(a)﻿(ii).
 
 - **(3)** In giving such directions, the Minister shall have regard in particular to—
 
@@ -34,8 +34,8 @@
 ## History
 
 - Section 6(1): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 6(2)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 6(2)(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 6(3)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 6(3)(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 6(2)﻿(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 6(2)﻿(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 6(3)﻿(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 6(3)﻿(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 6(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
