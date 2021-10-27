@@ -10,7 +10,7 @@
 
     - **(ii)** that there is no harbour quota for the stock; and
 
-  - **(c)** publish in the *Gazette*—
+  - **(c)** publish by notice—
 
     - **(i)** the classification of the stock; and
 
@@ -18,4 +18,12 @@
 
     - **(iii)** the quantity, if any, of each harbour quota for the stock.
 
-- **(2)** A *Gazette* notice under this section applies as if Part 2 of Schedule 1 and Part 2 of Schedule 2 were amended in accordance with determinations made under this section and sections 8 and 9.
+- **(2)** A notice under this section applies as if Part 2 of Schedule 1 and Part 2 of Schedule 2 were amended in accordance with determinations made under this section and sections 8 and 9.
+
+- **(3)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 7(1)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7(2): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
