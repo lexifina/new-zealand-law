@@ -48,6 +48,9 @@
 
   - **(d)** extend the privileges and immunities conferred on the persons referred to in subsection (2)﻿(b) and (c) to members of their families forming part of their households (as contemplated by Article 48(2) of the Rome Statute and to the extent provided in Articles 15 and 16 of the Agreement).
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 10D: substituted, on 2 March 2004, by section 5 of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 10D(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

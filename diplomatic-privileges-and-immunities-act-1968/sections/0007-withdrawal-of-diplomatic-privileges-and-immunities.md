@@ -4,6 +4,9 @@
 
 - **(2)** Any Order in Council under subsection (1) shall be disregarded for the purposes of paragraph (a) of subsection (2) of section 6 of the Citizenship Act 1977 (which relates to the citizenship of the children of certain persons possessing diplomatic immunities).
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 7(2): amended, on 1 January 1978, by section 30(2) of the Citizenship Act 1977 (1977 No 61).
+- Section 7(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

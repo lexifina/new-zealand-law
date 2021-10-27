@@ -18,9 +18,11 @@
 
   and Schedule 5 shall have effect for the purpose of extending to the staffs of such representatives and members as are mentioned in paragraph (b)﻿(i) and to the members of the families forming part of the household of officers of the Commonwealth Secretariat mentioned in paragraph (b)﻿(ii) any privileges and immunities conferred on the representatives, members, or officers under those subparagraphs, except in so far as some or all of the operation of the said Schedule 5 is excluded by the order conferring the privileges and immunities:
 
-  provided that no Order in Council under this subsection shall confer any privilege or immunity upon any person as the representative of Her Majesty in right of New Zealand or of the Government of New Zealand or as a member of the staff of such a representative.
+  provided that no Order in Council under this subsection shall confer any privilege or immunity upon any person as the representative of the Sovereign in right of New Zealand or of the Government of New Zealand or as a member of the staff of such a representative.
 
 - **(2)** Schedules 2, 4, and 5 shall apply with respect to the Commonwealth Secretariat and to associated persons as if every reference in those schedules to an organisation included a reference to the Secretariat.
+
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -30,4 +32,6 @@
 - Section 9A(1): amended, on 2 March 2004, by section 4(4)﻿(c) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
 - Section 9A(1): amended, on 2 March 2004, by section 4(4)﻿(d) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
 - Section 9A(1): amended, on 2 March 2004, by section 4(4)﻿(e) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 9A(1) proviso: editorial change made by the PCO, on 30 October 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 9A(2): amended, on 2 March 2004, by section 4(4)﻿(f) of the Diplomatic Privileges and Immunities Amendment Act 2004 (2004 No 1).
+- Section 9A(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -40,7 +40,10 @@
 
   - **(b)** the term **State** includes any country, province of a country, or component of a federal state.
 
+- **(8)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 5(6)﻿(i): repealed, on 1 March 1970, by section 2(5) of the Foreign Affairs Amendment Act 1969 (1969 No 78).
 - Section 5(7): added, on 14 September 1994, by section 2 of the Diplomatic Privileges and Immunities Amendment Act 1994 (1994 No 83).
+- Section 5(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

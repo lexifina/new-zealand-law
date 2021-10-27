@@ -10,6 +10,9 @@
 
 - **(2)** The Governor-General may from time to time by Order in Council confer on the Judges, Prosecutor, and staff of a tribunal such privileges and immunities as may be required by the Statute of the Tribunal as defined in section 2 of the International War Crimes Tribunals Act 1995.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 10B: inserted, on 9 June 1995, by section 62 of the International War Crimes Tribunals Act 1995 (1995 No 27).
+- Section 10B(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

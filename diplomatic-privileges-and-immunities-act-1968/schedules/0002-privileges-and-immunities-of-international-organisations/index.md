@@ -1,6 +1,6 @@
 # Schedule 2: Privileges and immunities of international organisations
 
-*Made under s 9(2)﻿(a)*
+*Made under s 9(2)﻿(a)*
 
 ## Contents
 
