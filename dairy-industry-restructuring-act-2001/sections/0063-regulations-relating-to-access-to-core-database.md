@@ -46,6 +46,8 @@
 
 - **(7)** The amount of unpaid levy is recoverable in a court of competent jurisdiction as a debt due to the Crown.
 
+- **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 63(1)﻿(a): amended, on 1 June 2021, by section 13(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
@@ -65,3 +67,4 @@
 - Section 63(3): amended, on 1 June 2021, by section 40 of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 63(4): amended, on 1 June 2021, by section 13(3) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 63(5): amended, on 1 June 2021, by section 13(1) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
+- Section 63(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

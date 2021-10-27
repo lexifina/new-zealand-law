@@ -50,7 +50,7 @@
 
     - **(ix)** allow the chief executive to require new co-op to reimburse the chief executive for the annual operating costs of the auctions:
 
-    - **(x)** allow some or all of the details about matters referred to in subparagraphs (i) to (ix) to be prescribed by the Minister in 1 or more notices in the *Gazette*; and
+    - **(x)** allow some or all of the details about matters referred to in subparagraphs (i) to (ix) to be prescribed by the Minister in 1 or more notices; and
 
   - **(c)** limit, subject to subsection (2), the amount of goods or services described in paragraph (a) or (ba) that new co-op is required to supply, including different limitations for—
 
@@ -86,6 +86,14 @@
 
 - **(3)** A regulation under this section is not invalid because it leaves a matter or thing to be decided by a person.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** If the regulations allow the prescribing of matters by notice under subsection (1)﻿(bc)﻿(x) or empower the fixing of a discount rate under subsection (1)﻿(e),—
+
+  - **(a)** the notice prescribing the matters or the instrument fixing the rate is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 115 heading: amended, on 27 July 2012, by section 8(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -94,6 +102,7 @@
 - Section 115(1)﻿(ba): inserted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)﻿(bb): inserted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)﻿(bc): inserted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)﻿(bc)﻿(x): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 115(1)﻿(c): amended, on 9 April 2010, by section 4(2) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)﻿(d): amended, on 9 April 2010, by section 4(3) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
 - Section 115(1)﻿(f): replaced, on 27 July 2012, by section 8(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -101,3 +110,5 @@
 - Section 115(1)﻿(fa): inserted, on 1 June 2021, by section 31(2) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 115(1)﻿(fb): inserted, on 1 June 2021, by section 31(2) of the Dairy Industry Restructuring Amendment Act 2020 (2020 No 46).
 - Section 115(2A): inserted, on 27 July 2012, by section 8(3) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 115(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 115(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

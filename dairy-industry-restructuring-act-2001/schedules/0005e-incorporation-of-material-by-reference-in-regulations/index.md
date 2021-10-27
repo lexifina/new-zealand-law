@@ -11,7 +11,7 @@
 - [Clause 5: Proof of material incorporated](0005-proof-of-material-incorporated.md)
 - [Clause 6: Effect of expiry of material incorporated](0006-effect-of-expiry-of-material-incorporated.md)
 - [Clause 7: Access to material incorporated](0007-access-to-material-incorporated.md)
-- [Clause 8: Application of Legislation Act 2012](0008-application-of-legislation-act-2012.md)
+- [Clause 8: Application of Legislation Act 2019 to material incorporated by reference](0008-application-of-legislation-act-2019-to-material-incorporated-by-refere.md)
 - [Clause 9: Regulations (Disallowance) Act 1989](0009-regulations-disallowance-act-1989.md) *(repealed)*
 - [Clause 10: Standards and Accreditation Act 2015](0010-standards-and-accreditation-act-2015.md)
 
