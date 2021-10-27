@@ -20,6 +20,9 @@
 
 - **(2)** Every Order in Council made under this section may be made on such terms and conditions as the Governor-General thinks fit, and shall have effect according to its tenor.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 28(1)﻿(e): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 28(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

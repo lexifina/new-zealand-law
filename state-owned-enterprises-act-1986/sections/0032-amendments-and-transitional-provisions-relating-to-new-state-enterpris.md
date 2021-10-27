@@ -10,7 +10,7 @@
 
   provided that where any negotiations or action had been commenced before the close of 31 December 1987 in respect of the taking or acquisition of any land that is to be transferred by the Crown to a State enterprise pursuant to section 23, the taking or acquisition may be continued and concluded as if the land were required for a public work.
 
-- **(3)** Where, by virtue of subsection (2), a State enterprise has any power, right, or authority that it would not otherwise have, the responsible Minister may at any time or times, by notice in the *Gazette*,—
+- **(3)** Where, by virtue of subsection (2), a State enterprise has any power, right, or authority that it would not otherwise have, the responsible Minister may at any time or times, by notice,—
 
   - **(a)** direct the State enterprise not to exercise that power, right, or authority; or
 
@@ -18,7 +18,7 @@
 
   either generally or in any particular case or cases.
 
-- **(4)** A State enterprise must comply with a notice given under subsection (3), and the notice is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** A State enterprise must comply with a notice given under subsection (3), and the notice is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(5)**
 
@@ -29,7 +29,9 @@
 ## History
 
 - Section 32(2) proviso: added (with effect on 1 April 1987), on 1 July 1987, by section 9(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 32(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 32(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 32(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 32(5): repealed, on 1 February 1990, by section 8(b) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 32(6): added (with effect on 1 April 1987), on 1 July 1987, by section 9(2) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 32(7): added, on 10 December 1988, by section 2 of the State-Owned Enterprises Amendment Act (No 5) 1988 (1988 No 169).

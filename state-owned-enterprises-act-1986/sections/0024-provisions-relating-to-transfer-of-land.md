@@ -26,6 +26,8 @@
 
 - **(5)** Nothing in this Act or in any transfer of land to a State enterprise pursuant to this Act shall derogate from the provisions of section 10 or section 11 of the Crown Minerals Act 1991.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 24(1): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
@@ -34,3 +36,4 @@
 - Section 24(2): amended (with effect on 1 April 1987), on 1 July 1987, by section 7(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 24(2)﻿(b): amended, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 24(5): substituted, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
+- Section 24(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

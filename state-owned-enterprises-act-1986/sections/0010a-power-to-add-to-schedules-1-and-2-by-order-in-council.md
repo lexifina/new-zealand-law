@@ -14,8 +14,11 @@
 
 - **(4)** Nothing in section 32 of the Ombudsmen Act 1975 or section 49 of the Official Information Act 1982 limits or affects this section.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 10A: inserted, on 10 April 1992, by section 2 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Section 10A(2)﻿(c): substituted, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 10A(2)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

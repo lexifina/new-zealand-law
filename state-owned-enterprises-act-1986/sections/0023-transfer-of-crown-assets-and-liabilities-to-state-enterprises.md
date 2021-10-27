@@ -88,6 +88,8 @@
 
 - **(10)** Notwithstanding any other provision of this Act, where prior to the date on which this Act comes into force any Maori land was leased to the Crown under a lease administered by the Minister of Forests, the shareholding Ministers shall not, except with the consent of the lessor or where the lease so permits, transfer that leasehold interest to a State enterprise, but the shareholding Ministers may enter into an agreement with a State enterprise pursuant to subsection (1)﻿(b) to manage, on behalf of the Crown, its rights under that lease.
 
+- **(11)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 23(1)﻿(ba): inserted (with effect on 1 April 1987), on 1 July 1987, by section 6(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
@@ -99,3 +101,4 @@
 - Section 23(9): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 23(9A): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 23(9B): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 23(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
