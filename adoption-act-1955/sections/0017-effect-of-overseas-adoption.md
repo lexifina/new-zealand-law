@@ -32,6 +32,8 @@
 
 - **(6)** In subsection (5), **Contracting State** and **Convention** have the same meaning as in the Adoption (Intercountry) Act 1997.
 
+- **(7)** An Order in Council under subsection (2)﻿(c)﻿(i) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 17(2)﻿(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
@@ -39,3 +41,4 @@
 - Section 17(2A): inserted, on 24 September 1965, by section 6(2) of the Adoption Amendment Act 1965 (1965 No 32).
 - Section 17(5): inserted, on 1 January 1999, by section 25 of the Adoption (Intercountry) Act 1997 (1997 No 109).
 - Section 17(6): inserted, on 1 January 1999, by section 25 of the Adoption (Intercountry) Act 1997 (1997 No 109).
+- Section 17(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
