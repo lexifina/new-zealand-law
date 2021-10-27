@@ -17,6 +17,8 @@
 
 - **(2)** The Governor-General may from time to time, by Order in Council, amend the provisions of subsection (1) by substituting any amount for any amount specified in that subsection.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 3(1): replaced, on 1 April 1979, by section 3(1) of the Rates Rebate Amendment Act 1978 (1978 No 35).
@@ -28,3 +30,4 @@
 - Section 3(1)﻿(a)﻿(ii): amended, on 1 July 1994, by section 3 of the Rates Rebate Amendment Act 1994 (1994 No 58).
 - Section 3(1)﻿(b): amended, on 1 July 2021, by clause 3(2) (and see clause 5 for saving provision) of the Rates Rebate (Specified Amounts) Order 2021 (LI 2021/141).
 - Section 3(1A): replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 3(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
