@@ -4,7 +4,7 @@
 
 - **(2)** The following enactments are hereby consequentially repealed:
 
-  - **(a)** Section 5(1A) and (1B), the proviso to the definition of *date of qualification* in section 7(1), the third proviso to section 7(2), and section 7(5) and (6) of the Government Superannuation Fund Amendment Act 1969:
+  - **(a)** Section 5(1A) and (1B), the proviso to the definition of **date of qualification** in section 7(1), the third proviso to section 7(2), and section 7(5) and (6) of the Government Superannuation Fund Amendment Act 1969:
 
   - **(b)** Section 5 of the Government Superannuation Fund Amendment Act 1972:
 

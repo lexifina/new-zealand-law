@@ -12,6 +12,9 @@
 
 - **(4)** The Governor-General may, from time to time by Order in Council, increase the amount specified in subsection (3) of this section with effect from any date specified in the Order.
 
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Subsection (3) was amended, as from 1 July 2004, by clause 2(1) Government Superannuation Fund (Increased Amount in Respect of Adjustments) Order 2004 (SR 2004/115) by substituting the words one thousand dollars for the words five hundred dollars. *See* clause 2(2) of that Order as to no person being entitled, by reason of that Order, to any increased payment in respect of any retiring allowance that was paid or is payable in respect of any period before 28 April 1988.
+- Section 3(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
