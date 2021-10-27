@@ -40,7 +40,7 @@
 
 - **(8)** The decision whether to grant a special direction is in the absolute discretion of the Minister.
 
-- **(9)** A special direction is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act, unless this Act otherwise provides.
+- **(9)**
 
 ## History
 
@@ -51,4 +51,4 @@
 - Section 378(2)﻿(ba): inserted, on 16 May 2020, by section 14(2) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 378(2A): inserted, on 16 May 2020, by section 14(3) of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 378(2A): amended, on 11 May 2021, by section 13 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
-- Section 378(9): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 378(9): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

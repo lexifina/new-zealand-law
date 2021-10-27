@@ -4,13 +4,13 @@
 
 - **(2)** Any regulations made under the following provisions may, if they relate to appeals or other matters in the Tribunal, be made only on the recommendation of the Minister for Courts, after consultation with the Minister:
 
-  - **(a)** section 400(d):
+  - **(a)** section 400(1)﻿(d):
 
-  - **(b)** section 400(e):
+  - **(b)** section 400(1)﻿(e):
 
-  - **(c)** section 400(f):
+  - **(c)** section 400(1)﻿(f):
 
-  - **(d)** section 400(i).
+  - **(d)** section 400(1)﻿(i).
 
 ## History
 

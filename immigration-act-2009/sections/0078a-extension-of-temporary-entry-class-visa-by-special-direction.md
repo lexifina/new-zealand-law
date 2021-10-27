@@ -36,13 +36,16 @@
 
 - **(6)** A special direction under subsection (1)—
 
-  - **(a)** must, along with an explanation of the effect of the special direction, be notified in the *Gazette* and published on an Internet site maintained by or on behalf of the Department; and
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
 
-  - **(b)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+  - **(b)** commences in accordance with section 378(3), even if it is not yet published; and
+
+  - **(c)** must be published together with an explanation of the effect of the special direction.
 
 - **(7)** This section is repealed at the close of 15 May 2023.
 
 ## History
 
 - Section 78A: inserted, on 16 May 2020, by section 11 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
+- Section 78A(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 78A(7): amended, on 11 May 2021, by section 10 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).

@@ -24,11 +24,11 @@
 
 - **(4)** Any special direction made under subsection (2)﻿(a) or (b)—
 
-  - **(a)** must be published in the *Gazette*, and notified in writing through diplomatic channels to any country concerned:
+  - **(a)** must be notified in writing through diplomatic channels to any country concerned:
 
   - **(b)** expires at the end of the period of 3 months (or such shorter period as is specified in the direction) following the day on which the direction was made, unless sooner cancelled by the Minister by a further special direction, or by regulations:
 
-  - **(c)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+  - **(c)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), but commences in accordance with section 378(3), even if it is not yet published.
 
 - **(5)** A special direction under subsection (2)﻿(a) or (b) may not be effectively continued in force by the making of a further special direction to the same or similar effect.
 
@@ -36,4 +36,5 @@
 
 ## History
 
-- Section 69(4)﻿(c): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 69(4)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69(4)﻿(c): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

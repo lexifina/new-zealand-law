@@ -72,13 +72,9 @@
 
 - **(7)** Any conditions referred to in subsection (5)﻿(h) that relate to resident visas (other than conditions relating to travel) must specify the maximum period, not exceeding 5 years, for which they may be imposed.
 
-- **(8)** Immigration instructions certified by the Minister under subsection (1)—
-
-  - **(a)** are statements of government policy:
-
-  - **(b)** are neither legislative instruments nor disallowable instruments for the purposes of the Legislation Act 2012 and do not have to be presented to the House of Representatives under section 41 of that Act.
+- **(8)** Immigration instructions certified by the Minister under subsection (1) are statements of Government policy.
 
 ## History
 
 - Section 22(5)﻿(b): amended, on 7 May 2015, by section 12 of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 22(8)﻿(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 22(8): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

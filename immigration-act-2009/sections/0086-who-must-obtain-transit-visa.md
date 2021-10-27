@@ -46,11 +46,11 @@
 
 - **(5)** A special direction made under subsection (4)—
 
-  - **(a)** must be published in the *Gazette* and notified in writing through diplomatic channels to any country concerned; and
+  - **(a)** must be notified in writing through diplomatic channels to any country concerned; and
 
   - **(b)** expires at the end of the period of 3 months following the day on which it was made, unless sooner cancelled by the Minister by a further special direction, or by regulations; and
 
-  - **(c)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+  - **(c)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), but commences in accordance with section 378(3), even if it is not yet published.
 
 - **(6)** A special direction made under subsection (4) may not be effectively continued in force by the making of a further special direction to the same or similar effect.
 
@@ -62,6 +62,7 @@
 - Section 86(4B): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(4C): inserted, on 16 May 2020, by section 12 of the Immigration (COVID-19 Response) Amendment Act 2020 (2020 No 15).
 - Section 86(4C): amended, on 11 May 2021, by section 11 of the Immigration (COVID-19 Response) Amendment Act 2021 (2021 No 14).
+- Section 86(5)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(5)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 86(5)﻿(c): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 86(5)﻿(c): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(7): repealed, on 6 November 2015, by section 22 of the Immigration Amendment Act 2015 (2015 No 48).

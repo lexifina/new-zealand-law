@@ -72,6 +72,8 @@
 
   - **(c)** the warrant has not been withdrawn or executed.
 
+- **(5)** An order under paragraph (a)﻿(i) of the definition of serious default in subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 295(3A): inserted, on 1 December 2020, by section 190 of the Privacy Act 2020 (2020 No 31).
@@ -79,3 +81,4 @@
 - Section 295(4) *fine*: replaced, on 13 February 2012, by section 4(1) of the Immigration Amendment Act 2011 (2011 No 39).
 - Section 295(4) *fine* paragraph (d): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 295(4) *reparation*: repealed, on 13 February 2012, by section 4(2) of the Immigration Amendment Act 2011 (2011 No 39).
+- Section 295(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
