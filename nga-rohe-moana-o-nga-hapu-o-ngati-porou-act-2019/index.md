@@ -216,7 +216,7 @@
 - [Section 105: Public notice for variation or cancellation of wāhi tapu or wāhi tapu area](sections/0105-public-notice-for-variation-or-cancellation-of-wahi-tapu-or-wahi-tapu.md)
 - [Section 106: Effective date of prohibitions, restrictions, and exemptions](sections/0106-effective-date-of-prohibitions-restrictions-and-exemptions.md)
 - [Section 107: Notice to relevant hapū and Council](sections/0107-notice-to-relevant-hapu-and-council.md)
-- [Section 108: *Gazette* notice is disallowable instrument](sections/0108-gazette-notice-is-disallowable-instrument.md)
+- [Section 108: *Gazette* notice is disallowable instrument](sections/0108-gazette-notice-is-disallowable-instrument.md) *(repealed)*
 - [Section 109: Recognition of wāhi tapu or wāhi tapu area by court order](sections/0109-recognition-of-wahi-tapu-or-wahi-tapu-area-by-court-order.md)
 - [Section 110: Registration of wāhi tapu or wāhi tapu area](sections/0110-registration-of-wahi-tapu-or-wahi-tapu-area.md)
 

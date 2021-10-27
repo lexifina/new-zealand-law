@@ -4,7 +4,7 @@
 
 - **(2)** The public notice must be given by publishing a notice—
 
-  - **(a)** in the *Gazette*; and
+  - **(a)** under the Legislation Act 2019 (*see* subsection (5)); and
 
   - **(b)** in a newspaper circulating in the vicinity of the area covered by the agreement; and
 
@@ -20,7 +20,7 @@
 
   - **(d)** describe any limitations on the scale, extent, or frequency of each activity; and
 
-  - **(e)** state that, on and from the date of publication of the notice in the *Gazette*, each activity described in the notice is a protected customary activity.
+  - **(e)** state that, on and from the date of publication of the notice under the Legislation Act 2019, each activity described in the notice is a protected customary activity.
 
 - **(4)** The responsible Minister must give a copy of the notice to—
 
@@ -38,8 +38,10 @@
 
   - **(g)** the Director-General.
 
-- **(5)** The notice published in the *Gazette*—
+- **(5)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** is a disallowable instrument for the purposes of the Legislation Act 2012; and
+## History
 
-  - **(b)** must be presented to the House of Representatives under section 41 of that Act.
+- Section 96(2)﻿(a): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96(3)﻿(e): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 96(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

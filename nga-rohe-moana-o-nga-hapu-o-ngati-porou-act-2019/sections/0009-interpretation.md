@@ -152,7 +152,7 @@ In this Act, unless the context otherwise requires,—
 
 **plan** has the meaning given by section 2 of the Resource Management Act 1991
 
-**prohibition or restriction**, in relation to a wāhi tapu or wāhi tapu area, means a prohibition or restriction imposed by the *Gazette* notice, court order, or agreement by which the wāhi tapu or wāhi tapu area is recognised
+**prohibition or restriction**, in relation to a wāhi tapu or wāhi tapu area, means a prohibition or restriction imposed by the notice, court order, or agreement by which the wāhi tapu or wāhi tapu area is recognised
 
 **proposed plan** has the meaning given by section 2 of the Resource Management Act 1991
 
@@ -204,7 +204,7 @@ In this Act, unless the context otherwise requires,—
 
 **wāhi tapu** or **wāhi tapu area** means a wāhi tapu or wāhi tapu area recognised in relation to 1 or more hapū of ngā hapū o Ngāti Porou—
 
-- **(a)** by a *Gazette* notice published under section 103; or
+- **(a)** by a notice published under section 103; or
 
 - **(b)** by a court order made under section 109; or
 
@@ -219,3 +219,8 @@ In this Act, unless the context otherwise requires,—
 **wildlife matter** means the body or a part of the body of dead wildlife
 
 **working day** has the meaning given by section 2 of the Resource Management Act 1991.
+
+## History
+
+- Section 9 *prohibition or restriction*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9 *wāhi tapu* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

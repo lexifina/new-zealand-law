@@ -34,7 +34,7 @@
 
     - **(ii)** an area of the New Zealand fisheries waters in the relevant area of interest of Ngāti Porou:
 
-  - **(i)** provide for the Minister of Fisheries to consider and, by notice in the *Gazette*, make bylaws that are proposed by a fisheries management committee, after the Minister satisfies the relevant requirements in the deed of agreement:
+  - **(i)** provide for the Minister of Fisheries to consider and make bylaws that are proposed by a fisheries management committee, after the Minister satisfies the relevant requirements in the deed of agreement:
 
   - **(j)** provide for record keeping, document management, and reporting requirements for fisheries management plans, written and oral authorisations, and bylaws to which this subsection applies:
 
@@ -58,6 +58,15 @@
 
     - **(i)** it referred to persons (including individuals and bodies corporate), not merely individuals; but
 
-    - **(ii)** it provided that the bylaws allow a person to take fisheries resources for the purpose of sustaining the functions of a marae in accordance with an authorisation granted for that purpose by a fisheries management committee; and
+    - **(ii)** it provided that the bylaws allow a person to take fisheries resources for the purpose of sustaining the functions of a marae in accordance with an authorisation granted for that purpose by a fisheries management committee.
 
-  - **(b)** the notice in the *Gazette* for bylaws made under the regulations is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+  - **(b)**
+
+- **(7)** For the status under the Legislation Act 2019 of regulations and bylaws under this section, *see* section 186(4) and (5) of the Fisheries Act 1996 and Schedule 3 of the Legislation Act 2019.
+
+## History
+
+- Section 49(3)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(6)﻿(b): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(7): amended, on 28 October 2021, by regulation 109 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

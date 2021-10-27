@@ -4,7 +4,7 @@
 
 - **(2)** The public notice must be given by publishing a notice—
 
-  - **(a)** in the *Gazette*; and
+  - **(a)** under the Legislation Act 2019 (*see* subsection (4)); and
 
   - **(b)** in a newspaper circulating in the vicinity of the wāhi tapu or wāhi tapu area; and
 
@@ -26,8 +26,16 @@
 
     - **(iii)** any conditions that apply to the performance of the protected customary activities; and
 
-  - **(e)** state that, on and from the date of publication of the notice in the *Gazette*,—
+  - **(e)** state that, on and from the date of publication of the notice under the Legislation Act 2019,—
 
     - **(i)** the wāhi tapu or wāhi tapu area is recognised; and
 
     - **(ii)** the specified prohibitions or restrictions are imposed, subject to any specified exemptions.
+
+- **(4)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 103(2)﻿(a): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 103(3)﻿(e): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 103(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -29,3 +29,9 @@
   - **(a)** a reference in this section to **ngā hapū o Ngāti Porou** or **relevant hapū** includes any hapū that is to become ngā hapū o Ngāti Porou by that Order in Council; and
 
   - **(b)** a reference in this section to **ngā rohe moana** includes any area that is to become ngā rohe moana by that Order in Council.
+
+- **(4)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 123(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
