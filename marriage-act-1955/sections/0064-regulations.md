@@ -12,6 +12,9 @@
 
 - **(3)** Notwithstanding the provisions of any regulations under this Act, the Registrar-General may dispense with the payment of any fee payable under this Act.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 64: replaced, on 1 January 1977, by section 10 of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 64(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
