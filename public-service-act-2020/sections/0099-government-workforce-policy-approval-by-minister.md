@@ -2,4 +2,8 @@
 
 - **(1)** The Minister may approve government workforce policy as a Government Workforce Policy Statement.
 
-- **(2)** A Government Workforce Policy Statement is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(2)**
+
+## History
+
+- Section 99(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

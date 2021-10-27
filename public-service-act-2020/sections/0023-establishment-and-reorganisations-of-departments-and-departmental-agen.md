@@ -15,3 +15,9 @@
   - **(b)** if either or both of the working arrangements referred to in section 24(2) apply to the departmental agency, state which apply.
 
 - **(3)** The making of an order under this section does not remove the need for a department or departmental agency established by an Act to be disestablished or have its name changed by an Act.
+
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 23(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

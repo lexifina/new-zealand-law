@@ -27,3 +27,9 @@
 - **(5)** If a functional chief executive role is established, the Commissioner must appoint a person to that role.
 
 - **(6)** *See* the provisions of Schedule 7, which apply to the appointment and performance review of chief executives, but *see also* clause 11 of that schedule, which makes special provision for the Commissioner as chief executive of the Commission and the Solicitor-General as chief executive of the Crown Law Office.
+
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 51(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

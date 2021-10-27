@@ -21,3 +21,9 @@
   - **(b)** other parties that the Commissioner thinks fit.
 
 - **(4)** In this section, **annual holiday** means an annual holiday provided under subpart 1 of Part 2 of the Holidays Act 2003.
+
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 94(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

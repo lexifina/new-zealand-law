@@ -48,7 +48,7 @@
 - [Section 18: Agencies must comply with minimum standards unless exception granted](sections/0018-agencies-must-comply-with-minimum-standards-unless-exception-granted.md)
 - [Section 19: Guidance on integrity and conduct](sections/0019-guidance-on-integrity-and-conduct.md)
 - [Section 20: Required content of guidance on political neutrality](sections/0020-required-content-of-guidance-on-political-neutrality.md)
-- [Section 21: Status of minimum standards and guidance](sections/0021-status-of-minimum-standards-and-guidance.md)
+- [Section 21: Status of minimum standards and guidance](sections/0021-status-of-minimum-standards-and-guidance.md) *(repealed)*
 
 *New Zealand Bill of Rights Act 1990*
 
