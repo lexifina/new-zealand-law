@@ -20,8 +20,11 @@
 
 - **(6)** No rules may be made under this section that relate to matters for which rules must or may be made under section 45A.
 
+- **(7)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 33(1): amended, on 4 June 2013, by section 9(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 33(2): amended, on 4 June 2013, by section 9(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 33(6): inserted, on 4 June 2013, by section 9(2) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 33(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -44,6 +44,9 @@
 
   - **(c)** generally in respect of all persons (whether persons under control or supervision, staff members at any prison, employees of the department supervising offenders undergoing community work, probation officers, security officers, contractors, security contractors, independent contractors, visitors, or any other person) or in respect of persons or office holders of any specified class or classes.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 200(1)﻿(b)﻿(v): inserted, on 15 December 2005, by section 6 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 200(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

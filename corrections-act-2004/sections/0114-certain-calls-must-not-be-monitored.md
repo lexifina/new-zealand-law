@@ -40,6 +40,9 @@
 
   - **(f)** a call between a prisoner and a person (other than a prisoner) for the time being exempted from monitoring under this Act by the chief executive.
 
+- **(3)** An order under subsection (2)﻿(e)﻿(i) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 114(2)﻿(c)﻿(vi): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 114(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -4,30 +4,29 @@
 
   - **(a)** must, in respect of all corrections prisons, make rules declaring the items of property that prisoners may be issued with or allowed to keep; and
 
-  - **(b)** may make rules imposing conditions that attach to an item of property so declared; and
+  - **(b)** may make rules imposing conditions that attach to an item of property so declared.
 
-  - **(c)** must publish the rules on an Internet site; and
+  - **(c)**
 
-  - **(d)** must make the rules available for public inspection free of charge and for purchase at a reasonable price; and
+  - **(d)**
 
-  - **(e)** must give notice in the *Gazette* whenever rules are made or amended under this section, stating—
-
-    - **(i)** the Internet site on which the rules are published; and
-
-    - **(ii)** the place where the rules can be inspected; and
-
-    - **(iii)** the place where the rules can be purchased.
+  - **(e)**
 
 - **(2)** The Commissioner of Police—
 
   - **(a)** must, in respect of all Police jails, make rules declaring the items of property that prisoners may be issued with or allowed to keep; and
 
-  - **(b)** may make rules specifying conditions that attach to an item of property so declared; and
+  - **(b)** may make rules specifying conditions that attach to an item of property so declared.
 
-  - **(c)** must arrange for the rules to be made available and published in accordance with subsection (1)﻿(c) to (e).
+  - **(c)**
 
-- **(3)** Rules made under subsection (1) or (2) are deemed to be regulations for the purposes of the Regulations (Disallowance) Act 1989 but not for the purposes of the Acts and Regulations Publication Act 1989.
+- **(3)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 45A: inserted, on 4 June 2013, by section 13 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 45A(1)﻿(c): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45A(1)﻿(d): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45A(1)﻿(e): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45A(2)﻿(c): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 45A(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
