@@ -24,7 +24,17 @@
 
 - **(5)** However, if there is no prescribed recipient to whom administration fees are to be paid, administration fees must be paid into a Crown bank account.
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(7)** If the regulations authorise the RUC collector to refund or waive administration fees,—
+
+  - **(a)** the instrument by which administration fees are refunded or waived is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to a particular case; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 88(4)﻿(aaa): inserted, on 11 August 2017, by section 104(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 88(4)﻿(aab): inserted, on 11 August 2017, by section 104(2) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 88(6): inserted, on 28 October 2021 , by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 88(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

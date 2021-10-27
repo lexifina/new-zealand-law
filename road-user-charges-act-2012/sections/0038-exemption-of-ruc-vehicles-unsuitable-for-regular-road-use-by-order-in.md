@@ -7,3 +7,9 @@
   - **(a)** the exemption is necessary because the purpose or design of the class of RUC vehicle means that the class of vehicle is unsuitable for regular road use; and
 
   - **(b)** requiring road user charges to be paid in respect of the class of RUC vehicle would impose compliance costs that are disproportionate to the likely amount of road use by the class of vehicle.
+
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 38(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

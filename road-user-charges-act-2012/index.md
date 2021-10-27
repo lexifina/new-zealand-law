@@ -200,7 +200,7 @@
 *Regulations*
 
 - [Section 85: Regulations specifying rates of road user charges](sections/0085-regulations-specifying-rates-of-road-user-charges.md)
-- [Section 85A: Regulations are confirmable instruments](sections/0085a-regulations-are-confirmable-instruments.md)
+- [Section 85A: Regulations are confirmable instruments](sections/0085a-regulations-are-confirmable-instruments.md) *(repealed)*
 - [Section 86: Licence for heavy RUC vehicle invalid 1 month after road user charges rate increased](sections/0086-licence-for-heavy-ruc-vehicle-invalid-1-month-after-road-user-charges.md)
 - [Section 87: Appointment of RUC collector](sections/0087-appointment-of-ruc-collector.md)
 - [Section 88: Regulations relating to administration fees](sections/0088-regulations-relating-to-administration-fees.md)
