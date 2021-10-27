@@ -1,6 +1,6 @@
 # Section 29: New sections 9 and 9A substituted
 
-Section 9 (as substituted on 1 October 2010 by section 7 of the Electoral (Administration) Amendment Act 2010, and as amended by section 6 of this Act) is repealed and the following sections are substituted:
+Section 9 (as substituted on 1 October 2010 by section 7 of the Electoral (Administration) Amendment Act 2010, and as amended by section 6 of this Act) is repealed and the following sections are substituted:
 
 ## 9: Electoral Commission may delegate functions or powers to electoral officials engaged by Commission
 

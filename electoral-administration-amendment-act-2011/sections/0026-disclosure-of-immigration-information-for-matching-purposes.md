@@ -1,6 +1,6 @@
 # Section 26: Disclosure of immigration information for matching purposes
 
-- **(1)** Section 263A(2)﻿(a) (as substituted at 2 am on 29 November 2010 by section 406(1) and Schedule 3 of the Immigration Act 2009) is amended by omitting person registered as an elector of an electoral district and substituting person who is, or has applied to be, registered as an elector of an electoral district.
+- **(1)** Section 263A(2)﻿(a) (as substituted at 2 am on 29 November 2010 by section 406(1) and Schedule 3 of the Immigration Act 2009) is amended by omitting person registered as an elector of an electoral district and substituting person who is, or has applied to be, registered as an elector of an electoral district.
 
 - **(2)** Section 263A(2)﻿(b) (as so substituted) is amended by omitting person registered as an elector and substituting person who is, or has applied to be, registered as an elector.
 

@@ -50,17 +50,17 @@
 
   - **(b)** section 77(6):
 
-  - **(c)** section 82(4A) (as inserted by section 8 of this Act):
+  - **(c)** section 82(4A) (as inserted by section 8 of this Act):
 
   - **(d)** section 83(2)﻿(b):
 
-  - **(e)** section 83A(3) (as substituted by section 9 of this Act):
+  - **(e)** section 83A(3) (as substituted by section 9 of this Act):
 
   - **(f)** section 83C(2)﻿(a):
 
-  - **(g)** section 87A(1) (as inserted by section 10 of this Act):
+  - **(g)** section 87A(1) (as inserted by section 10 of this Act):
 
-  - **(h)** section 90(2A) (as substituted by section 11 of this Act):
+  - **(h)** section 90(2A) (as substituted by section 11 of this Act):
 
   - **(i)** section 93(2) and (4):
 
@@ -100,7 +100,7 @@
 
   - **(f)** section 115(1) and (2):
 
-  - **(g)** section 263A(2), (3), (4), (5), and (6) (as substituted at 2 am on 29 November 2010 by section 406(1) and Schedule 3 of the Immigration Act 2009 and, in the case only of section 263A(6), as substituted by section 26(4) of this Act on the day after the date on which this Act received the Royal assent):
+  - **(g)** section 263A(2), (3), (4), (5), and (6) (as substituted at 2 am on 29 November 2010 by section 406(1) and Schedule 3 of the Immigration Act 2009 and, in the case only of section 263A(6), as substituted by section 26(4) of this Act on the day after the date on which this Act received the Royal assent):
 
   - **(h)** section 263B(1), (4), and (5):
 
