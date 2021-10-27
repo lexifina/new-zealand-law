@@ -1,6 +1,6 @@
 # Section 86: Codes of practice
 
-- **(1)** The Director may, by notice in the *Gazette*, issue codes of practice for the purpose of specifying technical requirements that—
+- **(1)** The Director may issue codes of practice for the purpose of specifying technical requirements that—
 
   - **(a)** a person who deals with a radiation source must comply with in order to comply with the fundamental requirements; and
 
@@ -22,4 +22,9 @@
 
 - **(5)** A person who is granted an exemption must comply with any of the conditions of the exemption.
 
-- **(6)** A code of practice is a disallowable instrument but not a legislative instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(6)** A code of practice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 86(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 86(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

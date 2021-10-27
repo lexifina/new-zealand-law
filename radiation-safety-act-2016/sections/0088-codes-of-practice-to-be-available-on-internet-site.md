@@ -1,15 +1,7 @@
 # Section 88: Codes of practice to be available on Internet site
 
-- **(1)** The Director must ensure that,—
+*[repealed]*
 
-  - **(a)** promptly after a new code of practice is issued, a copy is publicly available on an Internet site maintained by, or on behalf of, the Director:
+## History
 
-  - **(b)** after a code of practice has been amended or revoked, a copy of it in its original form continues to be publicly available on the Internet site:
-
-  - **(c)** promptly after a code of practice is amended, the following are publicly available on the Internet site:
-
-    - **(i)** a copy of the amendment; and
-
-    - **(ii)** a copy of the code in its up-to-date form.
-
-- **(2)** The electronic copies must be made available free of charge.
+- Section 88: repealed, on 28 October 2021, by regulation 81 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

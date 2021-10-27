@@ -35,3 +35,9 @@
 - **(5)** Subsection (4) does not require consultation in relation to specific fees or the specific levels of fees, as long as the fees are set reasonably within the scope of any general consultation.
 
 - **(6)** A failure to comply with subsection (4) does not affect the validity of any regulations made under this section.
+
+- **(7)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 92(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

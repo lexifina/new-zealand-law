@@ -63,3 +63,9 @@
 - **(4)** No regulations may be made under subsection (1)﻿(a) that relate to a radiation source that is nuclear material.
 
 - **(5)** A regulation authorising a person under subsection (1)﻿(h) must be made on the recommendation of the Minister after being satisfied that the person has the appropriate level of knowledge and experience of radiation safety for the activity or class of activity.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 91(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

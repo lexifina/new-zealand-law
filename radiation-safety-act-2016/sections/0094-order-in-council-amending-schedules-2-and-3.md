@@ -15,3 +15,9 @@
   - **(b)** be satisfied that the proposed order is necessary in order to comply with any applicable requirements, guidelines, or standards of the IAEA, or is consistent with those requirements, guidelines, or standards; and
 
   - **(c)** be satisfied that the proposed order is necessary for the purpose of protecting the health or safety of people, or protecting the environment, from the harmful effects of ionising radiation.
+
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 94(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

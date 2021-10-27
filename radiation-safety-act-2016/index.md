@@ -163,7 +163,7 @@
 
 - [Section 86: Codes of practice](sections/0086-codes-of-practice.md)
 - [Section 87: Content of codes of practice](sections/0087-content-of-codes-of-practice.md)
-- [Section 88: Codes of practice to be available on Internet site](sections/0088-codes-of-practice-to-be-available-on-internet-site.md)
+- [Section 88: Codes of practice to be available on Internet site](sections/0088-codes-of-practice-to-be-available-on-internet-site.md) *(repealed)*
 - [Section 89: Director may amend or revoke codes of practice](sections/0089-director-may-amend-or-revoke-codes-of-practice.md)
 - [Section 90: Codes of practice must be reviewed](sections/0090-codes-of-practice-must-be-reviewed.md)
 
