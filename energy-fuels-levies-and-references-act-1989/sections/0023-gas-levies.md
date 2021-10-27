@@ -14,10 +14,14 @@
 
   - **(b)** piped gas that is to be used for a prescribed purpose.
 
-- **(4)** All gas measurements made for the purpose of supplying a return and calculating the levy payable under this section must be made by the use of methods approved by the Secretary.
+- **(4)** All gas measurements made for the purpose of supplying a return and calculating the levy payable under this section must be made by the use of methods approved by the Secretary by notice.
 
 - **(5)** In this section, unless the context otherwise requires, expressions defined in the Gas Act 1992 have the meanings so defined.
+
+- **(6)** A notice under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 23: replaced, on 1 July 2017, by section 13 of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 23(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

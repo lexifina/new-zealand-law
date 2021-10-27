@@ -56,7 +56,7 @@
 - [Section 31: Power to inspect property, obtain information, and enter land](sections/0031-power-to-inspect-property-obtain-information-and-enter-land.md)
 - [Section 32: Offence to make incorrect statement, etc](sections/0032-offence-to-make-incorrect-statement-etc.md)
 - [Section 33: Regulations prescribing levy rates](sections/0033-regulations-prescribing-levy-rates.md)
-- [Section 33A: Levy regulations are confirmable instruments](sections/0033a-levy-regulations-are-confirmable-instruments.md)
+- [Section 33A: Levy regulations are confirmable instruments](sections/0033a-levy-regulations-are-confirmable-instruments.md) *(repealed)*
 - [Section 34: Amount of goods and services tax excluded](sections/0034-amount-of-goods-and-services-tax-excluded.md)
 
 ### Part 3A: Biofuel obligation

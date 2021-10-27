@@ -8,8 +8,12 @@
 
 - **(3)** The levy payable on all such electricity that has been sold during the said periods of 3 months shall be 2 cents for each complete 100 kilowatt hours of such electricity or such lesser amount for each complete 100 kilowatt hours as may be prescribed.
 
-- **(4)** All electricity measurements made for the purpose of supplying a return and calculating the levy payable under this section shall be made in such manner and by the use of such methods as may be approved by the Secretary.
+- **(4)** All electricity measurements made for the purpose of supplying a return and calculating the levy payable under this section shall be made in such manner and by the use of such methods as may be approved by the Secretary by notice.
+
+- **(5)** A notice under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 22(1): amended, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+- Section 22(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -60,6 +60,10 @@
 
 - **(5)** Any material incorporated by reference has no effect until it is made available for inspection in accordance with subsection (4).
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(7)** Subpart 1 of Part 3 and section 114 of the Legislation Act 2019 do not apply to material that is incorporated by reference in the regulations merely because it is incorporated.
+
 ## History
 
 - Section 35 heading: replaced, on 24 February 2015, by section 10(1) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
@@ -86,3 +90,5 @@
 - Section 35(3): added, on 7 May 1999, by section 2 of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
 - Section 35(4): added, on 7 May 1999, by section 2 of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
 - Section 35(5): added, on 7 May 1999, by section 2 of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
+- Section 35(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
