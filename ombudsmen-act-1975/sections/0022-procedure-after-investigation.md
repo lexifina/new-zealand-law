@@ -4,7 +4,7 @@
 
   - **(a)** appears to have been contrary to law; or
 
-  - **(b)** was unreasonable, unjust, oppressive, or improperly discriminatory, or was in accordance with a rule of law or a provision of any Act, regulation, or bylaw or a practice that is or may be unreasonable, unjust, oppressive, or improperly discriminatory; or
+  - **(b)** was unreasonable, unjust, oppressive, or improperly discriminatory, or was in accordance with a rule of law or any legislation or a practice that is or may be unreasonable, unjust, oppressive, or improperly discriminatory; or
 
   - **(c)** was based wholly or partly on a mistake of law or fact; or
 
@@ -42,6 +42,7 @@
 
 ## History
 
+- Section 22(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22(3): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 22(3): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 22(4): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).

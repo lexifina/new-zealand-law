@@ -4,7 +4,13 @@
 
 - **(2)** Any such rules may authorise an Ombudsman from time to time, in the public interest or in the interests of any person or public service agency or organisation, to publish reports relating generally to the exercise of his functions under this Act or under the Official Information Act 1982 or under the Local Government Official Information and Meetings Act 1987 or under the Protected Disclosures Act 2000 or to any particular case or cases investigated by him, whether or not the matters to be dealt with in any such report have been the subject of a report to the House of Representatives under this Act.
 
-- **(3)** All rules made under this section must be published under the Legislation Act 2012 as if they were legislative instruments, but they are not disallowable instruments for the purposes of that Act and do not have to be presented to the House of Representatives under section 41 of that Act.
+- **(3)** Rules under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** come into force in accordance with the rules, even if they are not yet published.
+
+- **(4)** The Clerk of the House of Representatives must lodge the rules with the Parliamentary Counsel Office for the purpose of publication under the Legislation Act 2019 (unless the rules are drafted by the Parliamentary Counsel Office).
 
 ## History
 
@@ -16,4 +22,5 @@
 - Section 15(2): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 15(2): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
 - Section 15(2): amended, on 1 July 1983, by section 2(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
-- Section 15(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 15(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

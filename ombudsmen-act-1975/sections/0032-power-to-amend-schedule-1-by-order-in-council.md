@@ -16,7 +16,10 @@
 
   - **(b)** omitting from the said Part 2 or Part 3 the name of any local organisation or other organisation or the description of any class of local organisations or other organisations, whether that name or description appeared in that Part as initially enacted or was included therein by any other Act or any Order in Council.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 32(1): replaced, on 7 August 2020, by section 115 of the Public Service Act 2020 (2020 No 40).
 - Section 32(1A): inserted, on 7 August 2020, by section 115 of the Public Service Act 2020 (2020 No 40).
+- Section 32(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

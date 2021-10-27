@@ -18,7 +18,7 @@
 
 - **(7)** Nothing in this Act shall authorise an Ombudsman to investigate—
 
-  - **(a)** any decision, recommendation, act, or omission in respect of which there is, under the provisions of any Act or regulation, a right of appeal or objection, or a right to apply for a review, available to the complainant, on the merits of the case, to any court, or to any tribunal constituted by or under any enactment, whether or not that right of appeal or objection or application has been exercised in the particular case, and whether or not any time prescribed for the exercise of that right has expired:
+  - **(a)** any decision, recommendation, act, or omission in respect of which there is, under any legislation, a right of appeal or objection, or a right to apply for a review, available to the complainant, on the merits of the case, to any court, or to any tribunal constituted by or under any enactment, whether or not that right of appeal or objection or application has been exercised in the particular case, and whether or not any time prescribed for the exercise of that right has expired:
 
     provided that the Ombudsman may conduct an investigation (not being an investigation relating to any decision, recommendation, act, or omission to which any other paragraph of this subsection applies) notwithstanding that the complainant has or had such right if by reason of special circumstances it would be unreasonable to expect him to resort or have resorted to it:
 
@@ -41,6 +41,7 @@
 - Section 13(1): amended, on 7 August 2020, by section 114(1) of the Public Service Act 2020 (2020 No 40).
 - Section 13(1): amended, on 7 August 2020, by section 114(2) of the Public Service Act 2020 (2020 No 40).
 - Section 13(2): amended, on 7 August 2020, by section 114(2) of the Public Service Act 2020 (2020 No 40).
+- Section 13(7)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 13(7)﻿(b): amended, on 30 January 2021, by section 161 of the Trusts Act 2019 (2019 No 38).
 - Section 13(7)﻿(d): replaced, on 1 April 1989, by section 39(1) of the Independent Police Conduct Authority Act 1988 (1988 No 2).
 - Section 13(7)﻿(d): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

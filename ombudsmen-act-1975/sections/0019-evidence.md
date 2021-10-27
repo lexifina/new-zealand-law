@@ -14,7 +14,7 @@
   and for that purpose may administer an oath.
   Every such examination by the Ombudsman shall be deemed to be a judicial proceeding within the meaning of section 108 of the Crimes Act 1961 (which relates to perjury).
 
-- **(3)** Subject to this section and to section 20(1), a person who is bound by the provisions of an enactment (being an Act or a legislative instrument within the meaning of the Legislation Act 2012 made by Order in Council) to maintain secrecy in relation to, or not to disclose, any matter may be required to supply any information to or answer any question put by an Ombudsman in relation to that matter, or to produce to an Ombudsman any document or paper or thing relating to it, even if compliance with that requirement would otherwise be in breach of the obligation of secrecy or non-disclosure.
+- **(3)** Subject to this section and to section 20(1), a person who is bound by the provisions of an enactment (being an Act or secondary legislation within the meaning of the Legislation Act 2019 made by Order in Council) to maintain secrecy in relation to, or not to disclose, any matter may be required to supply any information to or answer any question put by an Ombudsman in relation to that matter, or to produce to an Ombudsman any document or paper or thing relating to it, even if compliance with that requirement would otherwise be in breach of the obligation of secrecy or non-disclosure.
 
 - **(4)** Compliance with a requirement of an Ombudsman (being a requirement made pursuant to subsection (3)) is not a breach of the relevant obligation of secrecy or non-disclosure or of the enactment by which that obligation is imposed.
 
@@ -54,6 +54,7 @@
 - Section 19(1): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 19(2)﻿(a): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
 - Section 19(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 19(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 19(4): replaced, on 1 April 1987, by section 24(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 19(5A): inserted, on 17 September 1997, by section 2 of the Ombudsmen Amendment Act 1997 (1997 No 72).
 - Section 19(5A): amended, on 15 December 2005, by section 3 of the Ombudsmen Amendment Act 2005 (2005 No 109).
