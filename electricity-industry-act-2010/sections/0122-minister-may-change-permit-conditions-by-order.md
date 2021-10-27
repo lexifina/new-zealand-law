@@ -16,16 +16,18 @@
 
 - **(3)** An order under this section—
 
-  - **(a)** must be notified in the *Gazette*, and publicised by the Minister and the consent authority, as soon as practicable after it is made; and
+  - **(a)**
 
   - **(b)** takes effect on a date specified in the order (which may be on or before the date that the permits are transferred to Genesis under the Resource Management Act 1991 but may not be before the date of the notice in the *Gazette*); and
 
-  - **(c)** takes effect as if it were a change to a condition that had been made by the consent authority; and
+  - **(c)** takes effect as if it were a change to a condition that had been made by the consent authority.
 
-  - **(d)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+  - **(d)**
 
-- **(4)** The Minister must present a copy of the order to the House of Representatives in accordance with section 4 of the Regulations (Disallowance) Act 1989.
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
-- Section 122(3)﻿(d): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 122(3)﻿(a): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 122(3)﻿(d): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 122(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

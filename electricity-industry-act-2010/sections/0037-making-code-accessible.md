@@ -1,7 +1,7 @@
 # Section 37: Making Code accessible
 
-- **(1)** The Authority must make the Code, and all amendments to it, publicly available.
+*[repealed]*
 
-- **(2)** The Minister must present a copy of the Code, and of all amendments to it, to the House of Representatives in accordance with section 4 of the Regulations (Disallowance) Act 1989.
+## History
 
-- **(3)** The Authority may periodically issue and make publicly available consolidated versions of the Code with all amendments incorporated, in which case the consolidation must clearly show the date on which it is issued and when each amendment was made.
+- Section 37: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -18,6 +18,9 @@
 
 - **(4)** However, a failure to consult with the persons referred to in subclause (3)﻿(c) does not affect the validity of the regulations.
 
+- **(5)** Regulations under this clause are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Schedule 4 clause 18 heading: amended, on 12 December 2012, by section 5 of the Electricity Industry Amendment Act 2012 (2012 No 102).
+- Schedule 4 clause 18(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

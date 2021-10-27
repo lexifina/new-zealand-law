@@ -42,6 +42,9 @@
 
 - **(7)** The Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004 are deemed to have been made under this section.
 
+- **(8)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 113(2)﻿(g): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 113(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

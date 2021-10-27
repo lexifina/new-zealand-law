@@ -4,14 +4,11 @@
 
 - **(2)** An amendment may be an addition, an omission, a substitution, or a complete replacement.
 
-- **(3)** An amendment is made by—
+- **(3)**
 
-  - **(a)** publicising the amendment; and
+- **(4)** An amendment may not come into force until a date that is at least 28 days after the date on which it is published under the Legislation Act 2019 (*see* section 33).
 
-  - **(b)** giving notice in the *Gazette* of—
+## History
 
-    - **(i)** the date on which the amendment comes into force; and
-
-    - **(ii)** a short summary of what the amendment contains or relates to.
-
-- **(4)** An amendment may not come into force until a date that is at least 28 days after the date of the *Gazette* notice.
+- Section 38(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 38(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

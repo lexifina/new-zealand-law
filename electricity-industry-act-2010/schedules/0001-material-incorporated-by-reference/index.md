@@ -10,5 +10,5 @@
 - [Clause 4: Access to material incorporated by reference](0004-access-to-material-incorporated-by-reference.md)
 - [Clause 5: Power to give effect to amendments to, or replacements of, material](0005-power-to-give-effect-to-amendments-to-or-replacements-of-material.md)
 - [Clause 6: Effect of expiry of material incorporated by reference](0006-effect-of-expiry-of-material-incorporated-by-reference.md)
-- [Clause 7: Application of Legislation Act 2012](0007-application-of-legislation-act-2012.md)
+- [Clause 7: Application of Legislation Act 2019](0007-application-of-legislation-act-2019.md)
 - [Clause 8: Application of Regulations (Disallowance) Act 1989](0008-application-of-regulations-disallowance-act-1989.md) *(repealed)*

@@ -56,7 +56,17 @@
 
 - **(8)** The Authority must pay into a Crown Bank Account, and separately account for, each levy payment.
 
+- **(9)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(10)** If regulations authorise a person to grant exemptions or waivers referred to in subsection (5)﻿(h),—
+
+  - **(a)** an instrument granting an exemption or a waiver is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 128(3)﻿(c): amended, on 1 July 2017, by section 4(1) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 128(5)﻿(aa): inserted, on 1 July 2017, by section 4(2) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 128(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 128(10): inserted, on 28 October 2021, by regulation 49 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

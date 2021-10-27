@@ -1,13 +1,17 @@
 # Section 40: Urgent amendments to Code
 
-- **(1)** The Authority may amend the Code without complying with section 39(1) if—
-
-  - **(a)** the Authority considers that it is necessary or desirable in the public interest that the proposed amendment be made urgently; and
-
-  - **(b)** along with the notice of the amendment that is published in the *Gazette* under section 38(3)﻿(b), the Authority publishes a statement of the reasons why the urgent amendment is needed.
+- **(1)** The Authority may amend the Code without complying with section 39(1) if the Authority considers that it is necessary or desirable in the public interest that the proposed amendment be made urgently.
 
 - **(2)** Every amendment made under this section—
 
-  - **(a)** comes into force on the date specified in the *Gazette* notice (despite section 38(4)), which may be any day after the date of that notice; and
+  - **(aa)** must be published (as required under section 33) with a statement of the Authority’s reasons why the urgent amendment is needed; and
+
+  - **(a)** is not subject to section 38(4); and
 
   - **(b)** expires on the date that is 9 months after the date on which it comes into force.
+
+## History
+
+- Section 40(1): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40(2)﻿(aa): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40(2)﻿(a): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

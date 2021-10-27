@@ -76,7 +76,7 @@
 - [Section 34: Content of initial Code](sections/0034-content-of-initial-code.md)
 - [Section 35: Certification of draft Code](sections/0035-certification-of-draft-code.md)
 - [Section 36: Code comes into force](sections/0036-code-comes-into-force.md)
-- [Section 37: Making Code accessible](sections/0037-making-code-accessible.md)
+- [Section 37: Making Code accessible](sections/0037-making-code-accessible.md) *(repealed)*
 - [Section 38: Authority amends Code](sections/0038-authority-amends-code.md)
 - [Section 39: Consultation on proposed amendments](sections/0039-consultation-on-proposed-amendments.md)
 - [Section 40: Urgent amendments to Code](sections/0040-urgent-amendments-to-code.md)
