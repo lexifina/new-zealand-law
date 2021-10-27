@@ -28,6 +28,6 @@
 
 ### Schedules
 
-- [Schedule 1: Town lands.](schedules/0001-town-lands.md)
-- [Schedule 2: Suburban lands.](schedules/0002-suburban-lands.md)
-- [Schedule 3](schedules/0003.md)
+- [Schedule 1: Town lands](schedules/0001-town-lands.md)
+- [Schedule 2: Suburban lands](schedules/0002-suburban-lands.md)
+- [Schedule 3: Certain lands declared to be public streets](schedules/0003-certain-lands-declared-to-be-public-streets.md)

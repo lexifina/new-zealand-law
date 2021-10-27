@@ -1,6 +1,6 @@
 # Section 3: Lessees of Crown lands in Rotorua may acquire fee-simple
 
-- **(1)** The lessee of any Crown lands described in Schedule 1 or Schedule 2 hereto may at any time during the currency of the lease purchase the fee-simple of the land comprised therein at a price ascertained and determined in the manner hereinafter provided.
+- **(1)** The lessee of any Crown lands described in Schedule 1 or Schedule 2 may at any time during the currency of the lease purchase the fee-simple of the land comprised therein at a price ascertained and determined in the manner hereinafter provided.
 
 - **(2)** The right of purchase hereby conferred shall be exercised by the lessee giving to the Commissioner notice of his intention to purchase.
 
