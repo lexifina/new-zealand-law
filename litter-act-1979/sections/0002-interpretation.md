@@ -26,7 +26,7 @@
 
   - **(b)** in relation to any cemetery, any persons for the time being holding office as trustees of that cemetery under the Burial and Cremation Act 1964:
 
-  - **(c)** all other bodies or classes of bodies which by any Act, or by the Governor-General in Council, are from time to time declared to be public authorities for the purposes of this Act
+  - **(c)** all other bodies or classes of bodies which by any Act, or by the Governor-General by Order in Council (*see* subsection (2)), are from time to time declared to be public authorities for the purposes of this Act
 
   **public place** includes—
 
@@ -60,7 +60,7 @@
 
   **traffic officer** means an enforcement officer under the Land Transport Act 1998.
 
-- **(2)** Any appointment made by the Governor-General in Council pursuant to paragraph (c) of the definition of the term public authority in subsection (1) may, in like manner, be varied or revoked at any time.
+- **(2)** An order under paragraph (c) of the definition of public authority in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -69,9 +69,11 @@
 - Section 2(1) *public authority* paragraph (a): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 2(1) *public authority* paragraph (a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *public authority* paragraph (a): amended, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
+- Section 2(1) *public authority* paragraph (c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *public place* paragraph (g): substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *public place* paragraph (j): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *public place* paragraph (k): amended, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
 - Section 2(1) *public place* paragraph (l): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *traffic officer*: substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 2(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

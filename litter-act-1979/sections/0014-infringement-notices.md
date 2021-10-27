@@ -38,6 +38,8 @@
 
 - **(9)** For the purposes of this section, a territorial authority may delegate its powers and functions under this section to a committee of the territorial authority or to its chief executive but to no other person.
 
+- **(10)** An order under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 14(2)﻿(b): amended, on 1 November 1987, by section 17 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -48,3 +50,4 @@
 - Section 14(6): repealed, on 1 November 1987, by section 17 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 14(7): repealed, on 1 November 1987, by section 17 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 14(9): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 14(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

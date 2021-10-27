@@ -24,6 +24,8 @@
 
 - **(3)** The Governor-General may, from time to time by Order in Council, appoint other persons, whether in groups or classes, to be Litter Control Officers; and may in like manner revoke or vary any appointment so made.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 6(1)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
@@ -33,3 +35,4 @@
 - Section 6(1)﻿(g): amended, on 1 October 2001, pursuant to section 314(1)﻿(v) of the Fisheries Act 1996 (1996 No 88).
 - Section 6(1)﻿(h): substituted, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
 - Section 6(1)﻿(i): inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
+- Section 6(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
