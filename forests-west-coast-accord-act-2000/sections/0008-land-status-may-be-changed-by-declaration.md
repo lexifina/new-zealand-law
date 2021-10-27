@@ -12,12 +12,12 @@
 
 - **(2)** Before making a declaration under subsection (1), the responsible Ministers must consult with the Minister of Conservation, the Minister of Forestry, and the Minister for Land Information.
 
-- **(3)** The following provisions apply in relation to a proposal to add land to a national park under subsection (1)(c):
+- **(3)** The following provisions apply in relation to a proposal to add land to a national park under subsection (1)﻿(c):
 
   - **(a)** the responsible Ministers must not make a declaration under that provision unless the Minister of Conservation recommends that they do so:
 
   - **(b)** the Minister of Conservation must not make a recommendation under paragraph (a) except on the recommendation of the New Zealand Conservation Authority made after consultation with the appropriate Conservation Board:
 
-  - **(c)** an investigation of the proposal may occur under section 8 of the National Parks Act 1980 as if it were a proposal to add land to a national park under section 7(1)(b) of that Act:
+  - **(c)** an investigation of the proposal may occur under section 8 of the National Parks Act 1980 as if it were a proposal to add land to a national park under section 7(1)﻿(b) of that Act:
 
-  - **(d)** during an investigation (if any) under section 8 of the National Parks Act 1980, a declaration may be made under subsection (1)(a) or (b) of this section, and the proposal may continue to be dealt with under sections 7(1)(b), 7(2), and 8 of the National Parks Act 1980.
+  - **(d)** during an investigation (if any) under section 8 of the National Parks Act 1980, a declaration may be made under subsection (1)﻿(a) or (b) of this section, and the proposal may continue to be dealt with under sections 7(1)﻿(b), 7(2), and 8 of the National Parks Act 1980.

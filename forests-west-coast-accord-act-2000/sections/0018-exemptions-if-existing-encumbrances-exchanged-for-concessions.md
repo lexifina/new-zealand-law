@@ -6,7 +6,7 @@
 
   - **(a)** section 17T(4) and (5) of the Conservation Act 1987 (public notice) does not apply:
 
-  - **(b)** section 17U(1)(f) of the Conservation Act 1987 (Minister to have regard to submissions) and section 17U(3) of that Act (Minister not to grant application contrary to Act or purposes for which land held) do not apply:
+  - **(b)** section 17U(1)﻿(f) of the Conservation Act 1987 (Minister to have regard to submissions) and section 17U(3) of that Act (Minister not to grant application contrary to Act or purposes for which land held) do not apply:
 
   - **(c)** section 17W of the Conservation Act 1987 (relationship between concessions and conservation management strategies and plans) does not apply:
 
