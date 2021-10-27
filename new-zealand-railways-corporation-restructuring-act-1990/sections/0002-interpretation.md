@@ -14,7 +14,7 @@
 
   **Ministers** means the Minister of Finance and the Minister for State Owned Enterprises acting on behalf of the Crown
 
-  **railway operator** means a transferee company or other body corporate that is declared by the Governor-General, by Order in Council, to be a railway operator for the purposes of this Act
+  **railway operator** means a transferee company or other body corporate that is declared by the Governor-General, by Order in Council (*see* subsection (3)), to be a railway operator for the purposes of this Act
 
   **railways assets** means—
 
@@ -50,10 +50,14 @@
 
 - **(2)** Terms or expressions that are not defined in this Act, but that are defined in the New Zealand Railways Corporation Act 1981, have the meanings given to them by that Act.
 
+- **(3)** A declaration under the definition of railway operator in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(3)**
 
 ## History
 
+- Section 2(1) *railway operator*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *share*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) *transferee company*: amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(3): repealed, on 15 May 1991, by section 165 of the Employment Contracts Act 1991 (1991 No 22).

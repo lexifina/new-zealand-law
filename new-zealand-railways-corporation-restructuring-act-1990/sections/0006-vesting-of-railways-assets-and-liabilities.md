@@ -48,6 +48,8 @@
 
 - **(10)** Nothing in this section authorises the making of an Order in Council in relation to the vesting of railways liabilities that arise under an agreement that is governed by the law of a country other than New Zealand.
 
+- **(11)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 6(4)﻿(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
@@ -56,3 +58,4 @@
 - Section 6(5B): inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 6(5C): inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 6(6): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 6(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

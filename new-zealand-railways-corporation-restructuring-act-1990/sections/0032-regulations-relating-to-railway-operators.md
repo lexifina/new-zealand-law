@@ -7,3 +7,9 @@
 - **(3)** The Minister shall not make a recommendation under subsection (1) or subsection (2) unless the Minister has consulted with all railway operators who, in the Minister's opinion, are likely to be affected by the proposed regulations or by regulations made under section 110 of the New Zealand Railways Corporation Act 1981 applying to them, as the case may be, and those persons have a reasonable opportunity to make submissions to the Minister.
 
 - **(4)** The failure to comply with the requirements of subsection (3) shall not invalidate any regulations or Order in Council made under this section.
+
+- **(5)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 32(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
