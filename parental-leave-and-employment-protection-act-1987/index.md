@@ -361,7 +361,7 @@
 - [Section 72C: Date of succession to spouse's or partner's entitlements](sections/0072c-date-of-succession-to-spouse-s-or-partner-s-entitlements.md)
 - [Section 72D: Application of Employment Relations Act 2000 in case of self-employed persons](sections/0072d-application-of-employment-relations-act-2000-in-case-of-self-employed.md)
 - [Section 73: Regulations](sections/0073-regulations.md)
-- [Section 73A: Regulations are confirmable instruments](sections/0073a-regulations-are-confirmable-instruments.md)
+- [Section 73A: Regulations are confirmable instruments](sections/0073a-regulations-are-confirmable-instruments.md) *(repealed)*
 - [Section 74: Repeal](sections/0074-repeal.md)
 - [Section 75: Consequential amendments](sections/0075-consequential-amendments.md) *(repealed)*
 - [Section 76: Transitional provisions](sections/0076-transitional-provisions.md)

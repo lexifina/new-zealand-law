@@ -1,19 +1,7 @@
 # Section 73A: Regulations are confirmable instruments
 
-- **(1)** This section applies to regulations if they are—
-
-  - **(a)** regulations made under sections 71O and 73(1)﻿(ad); or
-
-  - **(b)** regulations made under section 73(1)﻿(ae).
-
-- **(2)** The explanatory note of the regulations must indicate that—
-
-  - **(a)** they are a confirmable instrument under section 47B of the Legislation Act 2012; and
-
-  - **(b)** they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-
-  - **(c)** the stated time is the applicable deadline under section 47C(1)﻿(a) or (b) of that Act.
+*[repealed]*
 
 ## History
 
-- Section 73A: inserted, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 73A: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
