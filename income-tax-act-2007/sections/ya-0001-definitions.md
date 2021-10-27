@@ -7304,7 +7304,7 @@ and **trustee** has a corresponding meaning and includes—
 
   - **(ix)** a fund that meets the requirements of section CW 45 (Funeral trusts):
 
-  - **(x)** any other trust of any specified kind that is declared by the Governor-General, by Order in Council, not to be a unit trust for the purposes of section HD 13 (Unit trusts)
+  - **(x)** any other trust of any specified kind that is declared not to be a unit trust for the purposes of section HD 13 (Unit trusts) by the Governor-General by Order in Council (and such an order is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 **unit trust manager** is defined in section CD 16(4) (Certain dividends not increased by tax credits) for the purposes of that section
 
@@ -8804,6 +8804,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *turnover*: amended, on 1 April 2008, by section 23(14) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *UFTC*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(215) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *UFTC accounting period*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(216) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *unit trust* paragraph (b)﻿(x): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section YA 1 *unpriced aircraft engine*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 288(117) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 *unrepaid PAYE income overpayment*: inserted, on 1 April 2019, by section 278(40) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 *unsupported child’s benefit*: inserted (with effect on 20 April 2020), on 30 April 2020, by section 15(13) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).

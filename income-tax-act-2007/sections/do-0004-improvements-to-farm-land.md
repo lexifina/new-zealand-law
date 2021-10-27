@@ -75,4 +75,13 @@
 
 - **(8)** The Governor-General may by Order in Council make regulations amending schedule 20 to vary the categories of improvements and percentages of diminished value of those improvements allowed as a deduction.
 
+### Secondary legislation
+
+- **(9)** An Order in Council under subsection (8) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: amount, business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, New Zealand, non-listed horticultural plant, own*
+
+## History
+
+- Section DO 4(9) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section DO 4(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

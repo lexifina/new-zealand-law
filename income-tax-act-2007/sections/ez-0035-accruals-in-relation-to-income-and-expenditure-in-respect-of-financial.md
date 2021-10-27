@@ -36,6 +36,8 @@
 
   and any amount calculated in respect of a financial arrangement in accordance with this subsection is income deemed to be derived by or expenditure deemed to be incurred by the person in respect of the financial arrangement for the relevant income year.
 
+- **(3B)** An Order in Council under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(4)** For the purposes of subsection (3), a person must take into account financial arrangements to which subpart EW applies.
 
 - **(5)** For the purposes of subsection (3),—
@@ -141,4 +143,5 @@
 ## History
 
 - Section EZ 35(3)﻿(c): amended, on 2 June 2016, by section 43 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EZ 35(3B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EZ 35(9)﻿(c)﻿(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

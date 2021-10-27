@@ -38,6 +38,10 @@
 
 - **(4)** An addition or removal by Order in Council under this section must apply for the income year corresponding to the tax year after the tax year in which it is made, and subsequent income years.
 
+### Secondary legislation
+
+- **(4B)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ### Sunset
 
 - **(5)** An Order in Council under this section expires on the date that is 3 years after the last day of the tax year that the Order first applies for.
@@ -47,3 +51,5 @@
 ## History
 
 - Section LY 9: inserted, on 1 April 2019, by section 10 (and see section 3 for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 9(4B) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section LY 9(4B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

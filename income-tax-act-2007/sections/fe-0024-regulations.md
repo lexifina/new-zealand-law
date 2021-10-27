@@ -32,4 +32,17 @@
 
     - **(ii)** commence on or after 1 July 2005.
 
+### Secondary legislation
+
+- **(4)** An Order in Council under subsection (2)—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** commences in accordance with subsection (3), even if it is not yet published.
+
 *Defined in this Act: amount, group of persons, income year, interest, measurement period, quarter*
+
+## History
+
+- Section FE 24(4) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section FE 24(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

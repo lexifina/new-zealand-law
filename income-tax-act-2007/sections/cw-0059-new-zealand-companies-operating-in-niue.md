@@ -51,4 +51,13 @@
 
   - **(b)** is or will be important in the development of Niue.
 
+### Secondary legislation
+
+- **(8)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: amount, attributed CFC income, business, company, controlled foreign company, dividend, exempt income, FIF, FIF rules, foreign company, income, income year, resident in New Zealand, settlor, source in New Zealand, trustee*
+
+## History
+
+- Section CW 59(8) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CW 59(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

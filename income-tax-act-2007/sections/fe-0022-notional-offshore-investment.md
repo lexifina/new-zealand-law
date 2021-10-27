@@ -38,9 +38,15 @@
 
   - **(e)** **months** is the number of months beginning on or after 1 July 2005 in the corresponding income year.
 
+### Secondary legislation
+
+- **(4)** An Order in Council under subsection (3)﻿(b)﻿(i) or (d)﻿(i) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: amount, attributed CFC income, corresponding income year, FIF income, income, income tax liability, income year, interest, New Zealand banking group, notional offshore investment amount, tax year*
 
 ## History
 
 - Section FE 22(3)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 30 March 2021, by section 66 of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 22(3)﻿(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section FE 22(4) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section FE 22(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

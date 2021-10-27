@@ -22,6 +22,10 @@
 
   - **(c)** the date from which the expenditure or the activity is excluded from being research or development.
 
+### Secondary legislation
+
+- **(3)** An Order in Council under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: development, income year, new reporting standard, old reporting standard, research*
 
 ## History
@@ -33,6 +37,8 @@
 - Section DB 35(1) *old reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 12 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) *reporting standard*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 12 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) *research*: amended (with effect on 1 April 2015), on 24 February 2016, by section 97(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 35(3) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section DB 35(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section DB 35 list of defined terms *new reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35 list of defined terms *old reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35 list of defined terms *reporting standard*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

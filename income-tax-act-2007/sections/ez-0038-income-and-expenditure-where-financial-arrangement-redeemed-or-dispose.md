@@ -128,8 +128,11 @@
 
   - **(e)** where a person ceases to be a New Zealand resident any financial arrangement in relation to which that person is an issuer or a holder is deemed, in relation to the person, to have been transferred for its market value at that date.
 
+- **(9)** An Order in Council under subsection (8)﻿(c)﻿(iii) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section EZ 38(6)﻿(a)﻿(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 197(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EZ 38(8)﻿(d)﻿(ii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section EZ 38(8)﻿(d)﻿(iv): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EZ 38(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

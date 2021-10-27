@@ -18,4 +18,13 @@
 
   - **(c)** the average estimated residual market value of the livestock.
 
+### Secondary legislation
+
+- **(4)** A determination under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: class, Commissioner, depreciation percentage, estimated residual market value, estimated useful life, high-priced livestock, income year, type*
+
+## History
+
+- Section EC 33(4) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EC 33(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

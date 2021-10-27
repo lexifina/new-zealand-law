@@ -38,6 +38,10 @@
 
 - **(3)** An agreement to which subsection (1)﻿(a) and (b) apply comes into force as declared by the Governor-General by Order in Council and on the date determined under the agreement.
 
+### Secondary legislation
+
+- **(3B)** An Order in Council under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ### Overriding effect
 
 - **(4)** Despite anything in this Act, except subsection (5), or section RF 11C (Interest paid by non-resident companies to non-residents) or (5B) or section BG 1 or GB 54 (which relate to tax avoidance) or, or in any other Inland Revenue Act or the Official Information Act 1982 or the Privacy Act 2020, a double tax agreement has effect in relation to—
@@ -70,6 +74,8 @@
 
 - Section BH 1(1)﻿(b)﻿(i): amended (with effect on 21 October 2013), on 21 February 2017, by section 4 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section BH 1(3): replaced, on 30 March 2017, by section 6(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section BH 1(3B) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section BH 1(3B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section BH 1(4): amended, on 1 December 2020, by section 217 of the Privacy Act 2020 (2020 No 31).
 - Section BH 1(4): amended, on 1 July 2018, by section 4(2) (and see section 4(4) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section BH 1(4): amended (with effect on 1 April 2008), on 27 June 2018, by section 4(1) (and see section 4(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).

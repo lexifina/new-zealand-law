@@ -62,7 +62,11 @@
 
 ### Timing of Order in Council
 
-- **(3)** An Order in Council made under this section must be made no later than 1 December in each year and must apply from 1 April following that date.
+- **(3)** An Order in Council made under this section must be published under the Legislation Act 2019 no later than 1 December in each year and must apply from 1 April following that date.
+
+### Secondary legislation
+
+- **(3B)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ### Review of in-work tax credit
 
@@ -102,6 +106,9 @@
 - Section MF 7(2B): amended, on 1 July 2018, by section 21(3) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2C) heading: repealed (with effect on 1 July 2018), on 18 March 2019, pursuant to section 241(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(2C): repealed (with effect on 1 July 2018), on 18 March 2019, by section 241(3) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MF 7(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section MF 7(3B) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section MF 7(3B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section MF 7(4) heading: amended, on 30 March 2021, by section 123(2) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(4) heading: amended, on 1 April 2008, by section 489(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(4): amended, on 30 March 2021, by section 123(3) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).

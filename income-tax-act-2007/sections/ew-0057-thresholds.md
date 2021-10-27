@@ -63,6 +63,10 @@
 
 - **(10)** The Governor-General may make an Order in Council increasing a sum specified in any of subsections (1) to (3).
 
+### Secondary legislation
+
+- **(11)** An Order in Council under subsection (10) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: absolute value, amount, cash basis person, Commissioner, financial arrangement, fixed principal financial arrangement, income, income year, old financial arrangements rules, spreading method, variable principal debt instrument*
 
 ## History
@@ -72,3 +76,5 @@
 - Section EW 57(3): amended, on 1 April 2009, by section 11(3) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 57(10) heading: added, on 1 April 2009, by section 11(4) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 57(10): added, on 1 April 2009, by section 11(4) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(11) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EW 57(11): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

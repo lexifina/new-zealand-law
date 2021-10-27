@@ -30,6 +30,10 @@
 
 - **(3)** The Governor-General may make an Order in Council declaring a class of loan that meets the criteria in subsection (2) to be a social assistance suspensory loan.
 
+### Secondary legislation
+
+- **(3B)** An Order in Council under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ### Consideration
 
 - **(4)** The person is treated as having paid the amount owing on the date on which they are released from the obligation to pay it.
@@ -40,4 +44,6 @@
 
 - Section EW 45(1)﻿(b)﻿(iii): amended, on 30 April 2020, by section 6(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section EW 45(1)﻿(b)﻿(iv): inserted, on 30 April 2020, by section 6(1) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section EW 45(3B) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EW 45(3B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EW 45 list of defined terms *small business cashflow scheme*: inserted, on 30 April 2020, by section 6(2) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).

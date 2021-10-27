@@ -16,4 +16,13 @@
 
 - **(3)** The Commissioner must set and may vary from time to time the level of Chatham Islands adjustment to the herd value ratio that applies in an income year.
 
+### Secondary legislation
+
+- **(4)** The instrument that sets or varies an adjustment under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: Commissioner, herd livestock, herd scheme, herd value, herd value ratio, income year, livestock on the Chatham Islands, notice, type*
+
+## History
+
+- Section EC 19(4) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EC 19(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

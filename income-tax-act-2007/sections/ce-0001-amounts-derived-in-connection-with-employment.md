@@ -94,6 +94,14 @@
 
   - **(b)** apply for income years that do not precede the 2015–16 income year.
 
+### Secondary legislation
+
+- **(6)** An Order in Council under subsection (4)—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** commences in accordance with subsection (5), even if it is not yet published.
+
 *Defined in this Act: accommodation, amount, employee share scheme, employer, employment income information, expenditure on account of an employee, extra pay, income, income year, New Zealand, non-resident, payday, PAYE income payment, PAYE-related overpayment, salary or wages, unrepaid PAYE income overpayment*
 
 ## History
@@ -118,6 +126,8 @@
 - Section CE 1(4): inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5) heading: inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5): inserted, on 1 April 2015, by section 14(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 1(6) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CE 1(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section CE 1 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 24(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CE 1 list of defined terms *employee share scheme*: inserted, on 29 September 2018, by section 17(3)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1 list of defined terms *employer*: inserted, on 1 April 2019, by section 17(3)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

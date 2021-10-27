@@ -25,8 +25,14 @@
 - **(4)** The order may specify a period or periods to which it applies.
   If no period is specified, the order applies to the whole commonality period.
 
+### Secondary legislation
+
+- **(5)** An Order in Council under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: business, commonality period, company, group of companies, income*
 
 ## History
 
 - Section IC 13: added (with effect on 1 April 2008), on 6 October 2009, by section 299 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 13(5) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section IC 13(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

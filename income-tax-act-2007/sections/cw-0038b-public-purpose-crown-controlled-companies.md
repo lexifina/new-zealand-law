@@ -38,6 +38,10 @@
 
   - **(b)** the company no longer meets the criteria set out in subsection (4)﻿(a).
 
+### Secondary legislation
+
+- **(6)** An Order in Council under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: amount, company, exempt income, group of persons, income, income tax, local authority, public purpose Crown-controlled company, trustee, voting interest*
 
 ## History
@@ -45,3 +49,5 @@
 - Section CW 38B: inserted, on 18 March 2019, by section 139 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 38B(1) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by section 98(1) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 38B(2) heading: replaced (with effect on 18 March 2019), on 23 March 2020, by section 98(2) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CW 38B(6) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CW 38B(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

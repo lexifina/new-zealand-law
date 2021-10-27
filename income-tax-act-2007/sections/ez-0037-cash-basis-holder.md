@@ -4,9 +4,9 @@
 
   - **(a)** either—
 
-    - **(i)** the income derived by that person in that income year in respect of those financial arrangements, calculated in accordance with subpart EW or section EZ 35 or EZ 38, as the case may be, does not exceed $70,000 (or such greater amount as the Governor-General may by Order in Council declare); or
+    - **(i)** the income derived by that person in that income year in respect of those financial arrangements, calculated in accordance with subpart EW or section EZ 35 or EZ 38, as the case may be, does not exceed $70,000 (or such greater amount as the Governor-General may by Order in Council declare (*see* subsection (10))); or
 
-    - **(ii)** the total value of financial arrangements held by the person in the income year does not exceed at any time in the income year $600,000 (or such greater amount as the Governor-General may by Order in Council declare), the value in respect of each financial arrangement being,—
+    - **(ii)** the total value of financial arrangements held by the person in the income year does not exceed at any time in the income year $600,000 (or such greater amount as the Governor-General may by Order in Council declare (*see* subsection (10))), the value in respect of each financial arrangement being,—
 
       - **(A)** in the case of a fixed principal financial arrangement, the greater of the acquisition price of the arrangement or the nominal or face value of the arrangement; and
 
@@ -14,7 +14,7 @@
 
       - **(C)** in the case of a financial arrangement to which subpart EW applies, the value determined under that subpart; and
 
-  - **(b)** the difference between the following amounts does not exceed $20,000 (or such greater amount as the Governor-General may by Order in Council declare):
+  - **(b)** the difference between the following amounts does not exceed $20,000 (or such greater amount as the Governor-General may by Order in Council declare (*see* subsection (10))):
 
     - **(i)** the amount of income that would be calculated by the person for the income year—
 
@@ -90,8 +90,14 @@
 
   and for the purposes of subsections (4) and (5), any trustee of an estate who is a cash basis holder under this subsection is deemed to be the same person as the deceased cash basis holder.
 
+- **(10)** An Order in Council under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(10)**
 
 ## History
 
+- Section EZ 37(1)﻿(a)﻿(i): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EZ 37(1)﻿(a)﻿(ii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EZ 37(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EZ 37(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EZ 37(10): repealed, on 1 April 2008, by section 15(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

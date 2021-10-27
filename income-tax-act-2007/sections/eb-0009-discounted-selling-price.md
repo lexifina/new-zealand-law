@@ -27,6 +27,10 @@
 
 - **(5)** The Governor-General may make an Order in Council increasing the sum specified in subsection (4).
 
+### Secondary legislation
+
+- **(5B)** An Order in Council under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ### Not retailers
 
 - **(6)** If the person is not a retailer, the discounted selling price for each category of goods is the total market selling value of the goods minus the normal gross profit margin for the category of goods.
@@ -44,4 +48,6 @@
 ## History
 
 - Section EB 9(3)﻿(a): amended, on 1 April 2008, by section 350(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 9(5B) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EB 9(5B): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EB 9 list of defined terms *NZIAS 2*: inserted, on 1 April 2008, by section 350(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

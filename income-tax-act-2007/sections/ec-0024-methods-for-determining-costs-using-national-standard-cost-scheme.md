@@ -19,8 +19,14 @@
 
 - **(3)** The matters that may be included in the determination are set out in section 91AAD of the Tax Administration Act 1994.
 
+### Secondary legislation
+
+- **(4)** A determination under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: Commissioner, income year, national standard cost scheme, specified livestock*
 
 ## History
 
 - Section EC 24(2)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 24(4) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EC 24(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

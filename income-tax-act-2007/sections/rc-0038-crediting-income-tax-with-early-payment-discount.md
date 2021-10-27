@@ -36,8 +36,14 @@
 
   - **(b)** the rate set by the Governor-General by Order in Council.
 
+### Secondary legislation
+
+- **(5)** An Order in Council under subsection (4)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: amount, apply, balance date, Commissioner, corresponding income year, early-payment discount, income, income tax, income year, pay, residual income tax, return of income, small-business person, tax account with the Commissioner, tax year, terminal tax*
 
 ## History
 
+- Section RC 38(5) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section RC 38(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RC 38 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

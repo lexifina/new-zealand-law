@@ -57,8 +57,11 @@
 - **(7)** The Governor-General may, on the recommendation of the Minister of Revenue, make an Order in Council amending the threshold amount referred to in subsection (2).
   Before making the recommendation, the Minister must undertake consultation on the proposed amendment that is appropriate and reasonable for the purposes of this section.
 
+- **(8)** An Order in Council under subsection (7) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: amount, amount of tax, business, Commissioner, company, employee, employer, gross, group of companies, partner, partnership, pay, PAYE income payment, PAYE intermediary, tax year, trustee*
 
 ## History
 
 - Section RD 4: replaced, on 1 April 2019, by section 189 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 4(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

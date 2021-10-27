@@ -28,4 +28,17 @@
 
   **wine** has the meaning given in section 31-1 of A New Tax System (Wine Equalisation Tax) Act 1999 (Aust) and regulations made under that Act.
 
+### Secondary legislation
+
+- **(4)** An Order in Council under subsection (1)—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** commences in accordance with subsection (2), even if it is not yet published.
+
 *Defined in this Act: Australian financial year, Australian wine producer rebate, Inland Revenue Acts, New Zealand resident, pay, wine*
+
+## History
+
+- Section CV 8(4) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section CV 8(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

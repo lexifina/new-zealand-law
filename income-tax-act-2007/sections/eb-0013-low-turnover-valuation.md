@@ -22,8 +22,14 @@
 
 - **(3)** The Governor-General may make an Order in Council increasing the sum specified in subsection (2)﻿(a).
 
+### Secondary legislation
+
+- **(4)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: associated person, business, closing stock, income year, low-turnover trader, turnover*
 
 ## History
 
 - Section EB 13(2): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 113(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EB 13(4) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EB 13(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

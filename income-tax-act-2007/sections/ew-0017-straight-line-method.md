@@ -28,6 +28,10 @@
 
 - **(3)** The Governor-General may make an Order in Council increasing the sum specified in subsection (1).
 
+### Secondary legislation
+
+- **(4)** An Order in Council under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: amount, financial arrangement, financial arrangements rules, fixed principal financial arrangement, IFRS, income year, old financial arrangements rules, variable principal debt instrument*
 
 ## History
@@ -35,4 +39,6 @@
 - Section EW 17(1)﻿(a): amended, on 1 April 2009, by section 7(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 17(1)﻿(b): amended, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 17(1)﻿(c): added, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 17(4) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EW 17(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EW 17 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 368(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

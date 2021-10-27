@@ -20,4 +20,13 @@
 
 - **(4)** The Governor-General by Order in Council may determine the amount of the thresholds referred to in section RD 47, setting out the first tax year in which the threshold is to apply.
 
+### Secondary legislation
+
+- **(5)** An Order in Council under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: amount, employee, employer, fringe benefit, subsidised transport, tax year*
+
+## History
+
+- Section RD 49(5) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section RD 49(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

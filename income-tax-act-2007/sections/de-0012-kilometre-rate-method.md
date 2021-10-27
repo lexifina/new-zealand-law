@@ -22,10 +22,17 @@
 
 ### Setting kilometre rates
 
-- **(4)** For the purposes of this section, the Commissioner must from time to time set and publish kilometre rates.
+- **(4)** For the purposes of this section, the Commissioner must from time to time set kilometre rates.
+
+### Secondary legislation
+
+- **(5)** An instrument that sets kilometre rates under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 *Defined in this Act: amount, business, business use, Commissioner, deduction, income year, motor vehicle*
 
 ## History
 
 - Section DE 12: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 77(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 12(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section DE 12(5) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section DE 12(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

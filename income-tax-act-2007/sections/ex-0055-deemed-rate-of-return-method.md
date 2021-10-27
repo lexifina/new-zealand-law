@@ -28,7 +28,7 @@
 
   - **(a)** **opening book value** is the book value of the interest at the end of the previous income year, calculated under subsection (7):
 
-  - **(b)** **deemed rate** is the rate set by the Governor-General by Order in Council for this section for the relevant income year.
+  - **(b)** **deemed rate** is the rate set by the Governor-General by Order in Council for this section for the relevant income year (*see* subsection (15)).
 
 ### Part-year formula
 
@@ -48,7 +48,7 @@
 
     - **(ii)** income tax on the income of the FIF for which the person is liable under the laws of a country or territory outside New Zealand and which is paid by the person in the part of the income year:
 
-  - **(c)** **deemed rate** is the rate set by the Governor-General by Order in Council for this section for the relevant income year:
+  - **(c)** **deemed rate** is the rate set by the Governor-General by Order in Council for this section for the relevant income year (*see* subsection (15)):
 
   - **(d)** **days** is the number of days in the part of the income year; and for this purpose, an acquisition or increase is treated as occurring at the start of a day, and a disposition or reduction is treated as occurring at the end of a day.
 
@@ -122,10 +122,18 @@
 
   - **(c)** the gain that the person derived from disposing of the interest or part-interest is not income, or is income only to the extent to which it gives rise to FIF income.
 
+### Secondary legislation
+
+- **(15)** An Order in Council under subsection (4)﻿(b) or (6)﻿(c) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 *Defined in this Act: amount, attributing interest, calculation method, deemed rate of return method, FIF, FIF income, foreign withholding tax, income, income year, loss, market value, pay, tax*
 
 ## History
 
+- Section EX 55(4)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EX 55(4)﻿(b): 4.43% is the deemed rate applying for the 2020–21 income year, on 18 June 2021, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2021/154).
+- Section EX 55(6)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EX 55(6)﻿(c): 4.43% is the deemed rate applying for the 2020–21 income year, on 18 June 2021, by clause 3 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2021/154).
 - Section EX 55(8)﻿(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 55(15) heading: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section EX 55(15): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
