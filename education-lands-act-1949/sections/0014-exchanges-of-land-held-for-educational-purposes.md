@@ -2,7 +2,7 @@
 
 - **(1)** In this section the term **trustees** means all incorporated bodies in which is vested, or which have the control of, any land set apart by way of endowment for any university, agricultural college, school of agriculture, high school, or other school, or for the purposes of primary or secondary or university education; and in the case of land vested in the Crown means the Governor-General.
 
-- **(2)** The Governor-General may from time to time, in the name and on behalf of Her Majesty, grant to any trustees any Crown land or land vested in or acquired by the Crown in exchange for the whole or any portion of any endowment or reserve or other land vested in the trustees as such, and may give (out of moneys appropriated by Parliament for the purpose) or receive any money by way of equality of exchange.
+- **(2)** The Governor-General may from time to time, in the name and on behalf of the Sovereign, grant to any trustees any Crown land or land vested in or acquired by the Crown in exchange for the whole or any portion of any endowment or reserve or other land vested in the trustees as such, and may give (out of moneys appropriated by Parliament for the purpose) or receive any money by way of equality of exchange.
 
 - **(3)** Any trustees, with the sanction of the Governor-General, may exchange any endowment or reserve or other land vested in them as such for any other land held in fee simple in New Zealand; and may give (out of any money in their hands applicable for that purpose) or receive any money by way of equality of exchange.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 14(1): amended, on 16 October 1957, pursuant to section 3(2)﻿(b) of the New Zealand University Amendment Act 1957 (1957 No 23).
+- Section 14(2): editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
