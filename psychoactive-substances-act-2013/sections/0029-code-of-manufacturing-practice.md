@@ -10,10 +10,11 @@
 
   - **(b)** consult persons or organisations that the Authority considers to be representative of the interests of persons likely to be affected by the code or the proposed amendments to it.
 
-- **(4)** The Authority must ensure that the code, and any amendment to the code,—
+- **(4)** The Authority must ensure that the code, and any amendment to the code, specifies the date on which it takes effect.
 
-  - **(a)** specifies the date on which it takes effect:
+- **(5)** The code is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(b)** is published on an Internet site maintained by, or on behalf of, the Authority:
+## History
 
-  - **(c)** is available for purchase in hard copy, at a reasonable cost, from the Authority.
+- Section 29(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 29(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -115,3 +115,9 @@
   - **(a)** apply to psychoactive substances or approved products generally or to any particular psychoactive substance or approved product or any class or description of psychoactive substances or approved products specified or described in the regulations:
 
   - **(b)** apply differently to different classes or descriptions of psychoactive substances or approved products or on any other differential basis.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 101(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

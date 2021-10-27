@@ -13,3 +13,9 @@
   - **(b)** seek, and have regard to, the advice of the advisory committee in respect of the proposed regulations; and
 
   - **(c)** consult any person or organisation that the Minister considers to be representative of the interests of persons likely to be substantially affected by the proposed regulations.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 99(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
