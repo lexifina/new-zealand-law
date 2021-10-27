@@ -173,3 +173,9 @@ For the purpose of exercising the powers conferred by this Act, where appropriat
 In this schedule the expression **the specified sum** means $120,000 or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this clause.
 
 > Schedule 1 clause 3: amended, on 28 July 1997, by section 4 of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
+
+## 4
+
+An Order in Council under clause 3 is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Schedule 1 clause 4: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

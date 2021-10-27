@@ -36,8 +36,11 @@
 
 - **(7)** If, after filing a copy of an application under subsection (6), the gross value of the person's property is found to exceed $120,000 or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this subsection at the time of such filing, the trustee corporation shall file in the court a memorandum stating that fact, and seeking the leave of the court to withdraw the application.
 
+- **(8)** An Order in Council under subsection (1) or (7) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 33(1): amended, on 28 July 1997, by section 3(1) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
 - Section 33(3)﻿(c): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 33(7): amended, on 28 July 1997, by section 3(2) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
+- Section 33(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

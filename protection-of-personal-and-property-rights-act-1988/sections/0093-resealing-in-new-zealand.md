@@ -9,3 +9,9 @@
 - **(4)** No such master, curator, administrator, guardian, committee, manager, or receiver appointed under any such order shall have or exercise any power or authority under it in New Zealand after it has been so sealed until his or her appointment has been confirmed by a court in New Zealand, which confirmation may be granted on such terms as the court thinks fit or may be refused.
 
 - **(5)** This section shall apply to such orders and declarations, whether made before or after the commencement of this Act.
+
+- **(6)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 93(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

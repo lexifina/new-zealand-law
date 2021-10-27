@@ -18,6 +18,12 @@ In this schedule the expression **the specified sum** means $120,000 or such oth
 
 > Schedule 2 clause 2: amended, on 28 July 1997, by section 5 of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
 
+## 3
+
+An Order in Council under clause 2 is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Schedule 2 clause 3: inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
 ## History
 
 - Schedule 2 heading: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

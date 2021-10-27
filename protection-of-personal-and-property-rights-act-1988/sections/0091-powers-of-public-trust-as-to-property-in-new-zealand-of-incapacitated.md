@@ -18,6 +18,8 @@
 
 - **(4)** Public Trust may pay over or deliver to an authorised officer in that country the balance of money or property received by Public Trust, after payment of all costs, charges, and expenses incurred in and about the exercise of those powers and after satisfying or providing for the debts and claims of all persons resident in New Zealand of whose debts or claims Public Trust has had notice, without seeing to its application and without incurring any liability in regard to any such payment or delivery; and shall duly account for it to such officer.
 
+- **(5)** An Order in Council under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 91 heading: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
@@ -26,3 +28,4 @@
 - Section 91(2)﻿(b): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 91(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 91(4): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 91(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -22,7 +22,10 @@
 
 - **(5)** The provisions of subsections (3) to (7) of section 31, sections 37, 43, 44, 49, and 50 (so far as it relates to expenses), and paragraphs (a), (b), and (e) of section 52, so far as they are applicable and with any necessary modifications, shall apply to every person appointed to administer any property under this Act.
 
+- **(6)** An Order in Council under subsection (2)﻿(a) or (b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 11(2): substituted, on 28 July 1997, by section 2 of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
 - Section 11(2)﻿(a): amended, on 1 August 2007, by clause 3 of the Protection of Personal and Property Rights Order 2007 (SR 2007/196).
+- Section 11(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
