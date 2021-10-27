@@ -31,3 +31,13 @@
 - **(4)** The Board must, from time to time, for the purpose of setting standards under subsection (1)﻿(d), consult the Surveyor-General about the competencies required by licensed cadastral surveyors to meet standards for cadastral surveying set by or under this Act.
 
 - **(5)** For the purposes of subsection (1)﻿(d), the Board may, before issuing standards under that provision, adopt and apply the competencies that applied, immediately before the commencement of this Act, to the registration of surveyors.
+
+- **(6)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an instrument that sets fees under subsection (1)﻿(c):
+
+  - **(b)** standards issued or updated under subsection (1)﻿(d).
+
+## History
+
+- Section 11(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

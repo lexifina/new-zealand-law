@@ -1,6 +1,6 @@
 # Section 49: Surveyor-General may make rules about conduct of cadastral surveying
 
-- **(1)** The Surveyor-General may, by notice in the *Gazette*, make rules specifying—
+- **(1)** The Surveyor-General may make rules specifying—
 
   - **(a)** standards for the conduct of cadastral surveys (including the use of survey marks):
 
@@ -28,17 +28,22 @@
 
 - **(4)** Rules made under this section—
 
-  - **(a)** apply subject to regulations made under this Part; and
+  - **(a)** apply subject to regulations made under this Part.
 
-  - **(b)** are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+  - **(b)**
 
 - **(5)** The Surveyor-General must—
 
-  - **(a)** notify rules made under this section in a publication of a body referred to in subsection (2)﻿(b); and
+  - **(a)** notify rules made under this section in a publication of a body referred to in subsection (2)﻿(b).
 
-  - **(b)** supply, on request for a reasonable fee, a copy of rules made under this section.
+  - **(b)**
+
+- **(6)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
+- Section 49(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 49(1)﻿(a): amended, on 15 December 2005, by section 4 of the Cadastral Survey Amendment Act 2005 (2005 No 92).
-- Section 49(4)﻿(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 49(4)﻿(b): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(5)﻿(b): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

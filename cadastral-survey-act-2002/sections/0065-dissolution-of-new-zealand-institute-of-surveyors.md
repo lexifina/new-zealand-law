@@ -30,6 +30,9 @@
 
     - **(ii)** money.
 
+- **(6)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 65(3): 26 August 2002 date appointed for the purposes of section 65(3) of the Cadastral Survey Act 2002, on 26 July 2002, by clause 2 of the Cadastral Survey (Dissolution of New Zealand Institute of Surveyors) Order 2002 (SR 2002/214).
+- Section 65(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

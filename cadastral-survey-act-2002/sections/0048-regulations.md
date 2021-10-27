@@ -30,6 +30,13 @@
 
   - **(b)** may be amended or revoked as if they had been made under subsection (3).
 
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** regulations under this section:
+
+  - **(b)** an amendment or a revocation under subsection (4)﻿(b).
+
 ## History
 
 - Section 48(2A): inserted, on 27 March 2008, by section 6 of the Cadastral Survey Amendment Act 2008 (2008 No 7).
+- Section 48(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
