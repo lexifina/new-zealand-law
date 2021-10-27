@@ -31,3 +31,9 @@
   - **(k)** providing for any other matters contemplated by this Act or necessary for giving it full effect.
 
 - **(2)** Regulations made under subsection (1) must be made on the advice of the Minister of Justice, after consultation with the responsible Minister who must consult with the customary marine title groups that appear to the Minister to be likely to be affected by the regulations.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 118(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

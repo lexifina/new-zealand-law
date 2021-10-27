@@ -20,6 +20,9 @@
 
   - **(b)** the objectives of the proposed regulations cannot be, or are not being, achieved under an existing enactment.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 120(1)﻿(e): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 120(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

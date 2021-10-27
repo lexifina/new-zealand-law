@@ -11,3 +11,9 @@
   - **(b)** in the case of an agreement to recognise customary marine title, by an Act of Parliament on the date specified in the enactment.
 
 - **(2)** The responsible Minister must introduce legislation into Parliament that contains the full text of the agreement for the purpose of subsection (1)﻿(b).
+
+- **(3)** An order under subsection (1)﻿(a) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 96(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
