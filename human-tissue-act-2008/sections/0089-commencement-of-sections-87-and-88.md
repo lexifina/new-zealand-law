@@ -9,3 +9,9 @@
 - **(4)** A date appointed under subsection (1) or (2) must be the same as, or after, the date appointed under section 2(3).
 
 - **(5)** Dates appointed under section 2(3) or subsection (1) or (2) of this section may be appointed by the same order or different orders.
+
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 89(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

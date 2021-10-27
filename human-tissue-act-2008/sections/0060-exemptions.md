@@ -12,8 +12,17 @@
 
 - **(2)** The Minister may in the same manner vary or revoke an exemption under subsection (1).
 
-- **(3)** After giving a notice under this section, the Minister must—
+- **(3)** A notice made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+- **(4)** After giving a notice under this section that is not secondary legislation, the Minister must—
 
   - **(a)** publish a copy in the *Gazette* as soon as practicable; and
 
-  - **(b)** present a copy to the House of Representatives no later than its 16th sitting day after the day on which the notice was given.
+  - **(b)** present a copy to the House of Representatives no later than the 16th sitting day after the day on which the notice is given.
+
+## History
+
+- Section 60(3): replaced, on 28 October 2021, by regulation 77 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 60(3)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 60(4): replaced, on 28 October 2021, by regulation 77 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 60(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -1,7 +1,7 @@
 # Clause 7: Acts and Regulations Publication Act 1989 not applicable to standards incorporated by reference
 
-The Acts and Regulations Publication Act 1989 does not apply to—
+*[repealed]*
 
-- **(a)** standards incorporated by reference in regulations under section 74 or 75; or
+## History
 
-- **(b)** an amendment to, or replacement of, those standards.
+- Schedule 5 clause 7: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

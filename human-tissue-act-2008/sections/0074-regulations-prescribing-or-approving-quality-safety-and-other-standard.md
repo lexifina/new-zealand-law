@@ -9,3 +9,9 @@
 - **(4)** The requirements for ethical approval must not be inconsistent with requirements under the Human Assisted Reproductive Technology Act 2004 for ethical approval for human reproductive research.
 
 - **(5)** However, the standards or the regulations may identify research, or classes or kinds of research, using human tissue to which some or all of the requirements for ethical approval do not apply, or apply subject to conditions or modifications.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 74(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

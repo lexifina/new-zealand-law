@@ -10,6 +10,6 @@
 - [Clause 4: Effect of expiry or revocation of standards incorporated by reference](0004-effect-of-expiry-or-revocation-of-standards-incorporated-by-reference.md)
 - [Clause 5: Requirement to consult](0005-requirement-to-consult.md)
 - [Clause 6: Access to standards incorporated by reference](0006-access-to-standards-incorporated-by-reference.md)
-- [Clause 7: Acts and Regulations Publication Act 1989 not applicable to standards incorporated by reference](0007-acts-and-regulations-publication-act-1989-not-applicable-to-standards.md)
-- [Clause 8: Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference](0008-application-of-regulations-disallowance-act-1989-to-standards-incorpor.md)
+- [Clause 7: Acts and Regulations Publication Act 1989 not applicable to standards incorporated by reference](0007-acts-and-regulations-publication-act-1989-not-applicable-to-standards.md) *(repealed)*
+- [Clause 8: Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference](0008-application-of-regulations-disallowance-act-1989-to-standards-incorpor.md) *(repealed)*
 - [Clause 9: Application of Standards and Accreditation Act 2015 not affected](0009-application-of-standards-and-accreditation-act-2015-not-affected.md)
