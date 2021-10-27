@@ -1,8 +1,8 @@
 # Section 56: Revocation of protection or revocation of appointment of person responsible
 
-- **(1)** The Minister may at any time,—
+- **(1)** The Minister may at any time—
 
-  - **(a)** by written notice, revoke a notice issued under section 54; or
+  - **(a)** revoke a notice issued under section 54; or
 
   - **(b)** by written notice, revoke the appointment of a person responsible for a protected quality assurance activity if, in the Minister's opinion, the person has neglected his or her duties or is not able to perform those duties or has ceased to be suitable for appointment under section 55(3).
 
@@ -19,3 +19,11 @@
   - **(a)** inform the person why the Minister believes that the notice or the appointment should be revoked; and
 
   - **(b)** give the person a reasonable opportunity to make written submissions in respect of the matter.
+
+- **(4)** A notice under subsection (1)﻿(a) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 56(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 56(1)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 56(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

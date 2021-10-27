@@ -97,7 +97,7 @@
 - [Section 60: Exceptions to prohibition on disclosure](sections/0060-exceptions-to-prohibition-on-disclosure.md)
 - [Section 61: Minister may authorise disclosure of information](sections/0061-minister-may-authorise-disclosure-of-information.md)
 - [Section 62: Exclusion of liability](sections/0062-exclusion-of-liability.md)
-- [Section 63: Application of Legislation Act 2012 to notices under section 54](sections/0063-application-of-legislation-act-2012-to-notices-under-section-54.md)
+- [Section 63: Application of Legislation Act 2012 to notices under section 54](sections/0063-application-of-legislation-act-2012-to-notices-under-section-54.md) *(repealed)*
 
 ### Part 4: Complaints and discipline
 
@@ -291,7 +291,7 @@
 - [Section 157E: When naming policies come into force](sections/0157e-when-naming-policies-come-into-force.md)
 - [Section 157F: Review of naming policies](sections/0157f-review-of-naming-policies.md)
 - [Section 157G: Naming policies to be consistent with law](sections/0157g-naming-policies-to-be-consistent-with-law.md)
-- [Section 157H: Status of naming policies](sections/0157h-status-of-naming-policies.md)
+- [Section 157H: Status of naming policies](sections/0157h-status-of-naming-policies.md) *(repealed)*
 - [Section 157I: Authority naming health practitioner in accordance with naming policy protected by qualified privilege](sections/0157i-authority-naming-health-practitioner-in-accordance-with-naming-policy.md)
 - [Section 158: Application of Trans-Tasman Mutual Recognition Act 1997](sections/0158-application-of-trans-tasman-mutual-recognition-act-1997.md)
 - [Section 159: Reference to medical practitioners in other enactments](sections/0159-reference-to-medical-practitioners-in-other-enactments.md)

@@ -1,6 +1,6 @@
 # Section 130: Authorities may prescribe fees
 
-- **(1)** Each authority may from time to time, by notice in the *Gazette*, prescribe the fees payable in respect of the following matters:
+- **(1)** Each authority may from time to time, by notice, prescribe the fees payable in respect of the following matters:
 
   - **(a)** an application for registration with the authority:
 
@@ -23,3 +23,10 @@
 - **(2)** Different fees may be prescribed under this section for different classes of health practitioner.
 
 - **(3)** Any notice prescribing any fee under this section may exempt any class or classes of person from liability to pay any such fee, and may provide for the waiver or refund of any such fee.
+
+- **(4)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 130(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 130(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

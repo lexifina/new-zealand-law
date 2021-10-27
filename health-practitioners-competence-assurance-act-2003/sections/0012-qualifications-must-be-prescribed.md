@@ -1,6 +1,6 @@
 # Section 12: Qualifications must be prescribed
 
-- **(1)** Each authority must, by notice published in the *Gazette*, prescribe the qualification or qualifications for every scope of practice that the authority describes under section 11.
+- **(1)** Each authority must, by notice, prescribe the qualification or qualifications for every scope of practice that the authority describes under section 11.
 
 - **(2)** In prescribing qualifications under subsection (1), an authority may designate 1 or more of the following as qualifications for any scope of practice that the authority describes under section 11:
 
@@ -22,7 +22,11 @@
 
 - **(6)** The revocation of an educational institution’s accreditation does not affect the registration of a health practitioner who qualified to practise within a scope of practice on the basis of having a degree or diploma from that institution.
 
+- **(7)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
+- Section 12(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 12(5): inserted, on 12 April 2019, by section 6 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 - Section 12(6): inserted, on 12 April 2019, by section 6 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 12(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
