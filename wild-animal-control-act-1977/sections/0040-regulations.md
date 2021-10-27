@@ -34,6 +34,8 @@
 
 - **(2)** Regulations made under this Act may be so made as to apply generally throughout New Zealand or within any specified part or parts thereof.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 40(1)﻿(a): repealed, on 1 October 1999, by section 14 of the Wild Animal Control Amendment Act 1997 (1997 No 80).
@@ -43,3 +45,4 @@
 - Section 40(1)﻿(ia): inserted, on 21 December 2018, by section 63 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 40(1)﻿(ib): inserted, on 21 December 2018, by section 63 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 40(1)﻿(ic): inserted, on 21 December 2018, by section 63 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 40(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

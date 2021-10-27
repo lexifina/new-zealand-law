@@ -18,7 +18,7 @@
 
   **conservation management strategy** means a conservation management strategy approved under the Conservation Act 1987
 
-  **Crown-owned land**, except where otherwise stated, means unoccupied land vested in Her Majesty and administered by a Minister for the time being charged with the administration of the department of State that has control of the land; and includes all land for the time being forming part of any national park or maritime park
+  **Crown-owned land**, except where otherwise stated, means unoccupied land vested in the Sovereign and administered by a Minister for the time being charged with the administration of the department of State that has control of the land; and includes all land for the time being forming part of any national park or maritime park
 
   **defence area** means any land that is set apart, used, or occupied for the purposes of the Armed Forces within the meaning of the Defence Act 1990, and on which any species of wild animal is normally present
 
@@ -128,7 +128,7 @@
 
     - **(iv)** any pig that is living in a wild state and is not being herded or handled as a domestic animal or kept within an effective fence or enclosure for farming purposes:
 
-    - **(v)** any member of any species or class of land mammals that the Governor-General may from time to time, by Order in Council, declare to be wild animals for the purposes of this Act; and
+    - **(v)** any member of any species or class of land mammals that the Governor-General may from time to time, by Order in Council, declare to be wild animals for the purposes of this Act (*see* subsection (3)); and
 
   - **(b)** includes the whole or any part of the carcass of any such animal:
 
@@ -146,6 +146,8 @@
 
 - **(2)** Every reference in any regulations made under this Act to the Director-General of Forests, a Forest Officer, the Forest Service, the Minister of Forests, or State forest land, shall be read, respectively, as a reference to the Director-General, a warranted officer, the Department, the Minister of Conservation, or a conservation area within the meaning of the Conservation Act 1987.
 
+- **(3)** An order under paragraph (a)﻿(v) of the definition of wild animal in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1) *activity*: inserted, on 1 October 1999, by section 2(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
@@ -156,6 +158,7 @@
 - Section 2(1) *Conservancy*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *conservation management strategy*: inserted, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Conservator*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) *Crown-owned land*: editorial change made by the PCO, on 15 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *Department*: inserted, 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *Director-General*: substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *firearm*: amended, on 12 October 1982, by section 2(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
@@ -177,9 +180,11 @@
 - Section 2(1) *wild animal* paragraph (a)﻿(iii): substituted, on 25 November 1994, by section 2(2) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 2(1) *wild animal* paragraph (a)﻿(iii)﻿(B): amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 2(1) *wild animal* paragraph (a)﻿(iii)﻿(B): amended, on 7 May 1999, by section 2 of the Wild Animal Control Amendment Act 1999 (1999 No 52).
+- Section 2(1) *wild animal* paragraph (a)﻿(v): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *wild animal* paragraph (c): amended, on 12 October 1982, by section 3(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 2(1) *wild animal* paragraph (d): inserted, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 - Section 2(1) *wild animal recovery operation*: added, on 1 October 1999, by section 2(7) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) *wild animal recovery service*: repealed, on 1 October 1999, by section 2(7) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) *wild animal recovery service licence*: repealed, on 1 October 1999, by section 2(7) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(2): added, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
