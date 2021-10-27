@@ -25,3 +25,9 @@
   - **(c)** another responsible official.
 
 - **(5)** The parties to the deed of settlement acknowledge and confirm that a declaration that all or part of the site is no longer subject to the overlay classification does not affect the significance of the site to the settling group.
+
+- **(6)** The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+## History
+
+- Section 49(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
