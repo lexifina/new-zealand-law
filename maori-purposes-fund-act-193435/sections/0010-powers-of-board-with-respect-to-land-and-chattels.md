@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 10(1)(d): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
-- Section 10(1)(d): amended, on 27 November 1947, pursuant to section 4(1) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 10(1)﻿(d): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
+- Section 10(1)﻿(d): amended, on 27 November 1947, pursuant to section 4(1) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 10(2): amended, on 27 November 1947, pursuant to section 5(3) of the Maori Purposes Act 1947 (1947 No 59).

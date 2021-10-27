@@ -16,8 +16,11 @@
 
   - **(g)** prescribing all such other matters as may be deemed necessary or expedient for the purpose of giving full effect to this Act or for which regulations may be contemplated by this Act.
 
+- **(2)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(2)**
 
 ## History
 
+- Section 15(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 15(2): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

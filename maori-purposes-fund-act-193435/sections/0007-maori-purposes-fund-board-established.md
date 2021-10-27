@@ -26,9 +26,9 @@
 ## History
 
 - Section 7(2): replaced, on 14 December 1979, by section 15(1) of the Maori Purposes Act 1979 (1979 No 136).
-- Section 7(2)(b): replaced, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 7(2)(c): replaced, on 11 April 2001, by section 3 of the Maori Purposes Fund Amendment Act 2001 (2001 No 13).
+- Section 7(2)﻿(b): replaced, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 7(2)﻿(c): replaced, on 11 April 2001, by section 3 of the Maori Purposes Fund Amendment Act 2001 (2001 No 13).
 - Section 7(3): amended, on 27 November 1947, pursuant to section 3(2) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 7(3): amended, on 27 November 1947, pursuant to section 9(1)(b) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 7(3): amended, on 27 November 1947, pursuant to section 9(1)﻿(b) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 7(5): amended, on 27 November 1947, pursuant to section 3(2) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 7(6): replaced, on 1 April 1952, by section 10(1) of the Fees and Travelling Allowances Act 1951 (1951 No 79).

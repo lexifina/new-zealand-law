@@ -17,8 +17,8 @@ There is hereby established a fund to be called the Maori Purposes Fund which sh
 ## History
 
 - Section 3(a): amended, on 27 November 1947, pursuant to section 5(3) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 3(a): amended, on 27 November 1947, pursuant to section 9(1)(d) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 3(a): amended, on 27 November 1947, pursuant to section 9(1)﻿(d) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 3(b): amended, on 27 November 1947, pursuant to section 5(3) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 3(b): amended, on 27 November 1947, pursuant to section 9(1)(d) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 3(c): amended, on 27 November 1947, pursuant to section 9(1)(b) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 3(b): amended, on 27 November 1947, pursuant to section 9(1)﻿(d) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 3(c): amended, on 27 November 1947, pursuant to section 9(1)﻿(b) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 3(f): amended, on 27 November 1947, pursuant to section 5(3) of the Maori Purposes Act 1947 (1947 No 59).

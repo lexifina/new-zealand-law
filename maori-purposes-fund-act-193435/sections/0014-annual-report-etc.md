@@ -1,6 +1,6 @@
 # Section 14: Annual report, etc
 
-- **(1)** The Board shall in each financial year cause to be prepared a report of its operations and commitments during the preceding financial year, together with an estimate of the moneys that will be required by it for expenditure during such first-mentioned year, and such report and estimate and the audited financial statements mentioned in section 6 shall be laid before and considered by the Board at its annual meeting.
+- **(1)** The Board shall in each financial year cause to be prepared a report of its operations and commitments during the preceding financial year, together with an estimate of the moneys that will be required by it for expenditure during such first-mentioned year, and such report and estimate and the audited financial statements mentioned in section 6 shall be laid before and considered by the Board at its annual meeting.
 
 - **(2)** Within 14 days after the annual meeting all such documents as aforesaid shall be laid before the House of Representatives, if Parliament is then in session, and if not, then within 14 days after the commencement of the next ensuing session.
 

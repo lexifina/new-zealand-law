@@ -13,6 +13,6 @@
 ## History
 
 - Section 5(1): amended, on 27 November 1947, pursuant to section 5(3) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 5(1): amended, on 27 November 1947, pursuant to section 9(1)(d) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 5(1): amended, on 27 November 1947, pursuant to section 9(1)﻿(d) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 5(2): amended, on 27 November 1947, pursuant to section 5(3) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 5(3): amended, on 27 November 1947, pursuant to section 5(3) of the Maori Purposes Act 1947 (1947 No 59).

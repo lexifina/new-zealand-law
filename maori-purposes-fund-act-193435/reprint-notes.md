@@ -1,23 +1,27 @@
 # Maori Purposes Fund Act 1934–35: reprint notes
 
-### Reprints notes
+### Notes
 
 ### 1: General
 
-This is a reprint of the Maori Purposes Fund Act 1934–35 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Maori Purposes Fund Act 1934–35 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2: Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
-A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments.
+This presumption applies unless the contrary is shown.
+
+Section 78 of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version.
+A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3: Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
-See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under subpart 2 of Part 3 of the Legislation Act 2019.
+See also PCO editorial conventions for consolidations.
 
-### 4: Amendments incorporated in this reprint
+### 4: Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): section 3
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
@@ -35,4 +39,4 @@ Fees and Travelling Allowances Act 1951 (1951 No 79): section 10(1)
 
 Legislative Council Abolition Act 1950 (1950 No 3): section 2(4)
 
-Maori Purposes Act 1947 (1947 No 59): sections 2, 3(2), 4(1), 5(3), 9(1)(b), (d)
+Maori Purposes Act 1947 (1947 No 59): sections 2, 3(2), 4(1), 5(3), 9(1)﻿(b), (d)
