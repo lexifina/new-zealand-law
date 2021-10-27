@@ -10,6 +10,7 @@
 - [Section 4: Other Imperial enactments and Imperial subordinate legislation not part of laws of New Zealand](sections/0004-other-imperial-enactments-and-imperial-subordinate-legislation-not-par.md)
 - [Section 5: Application of common law of England](sections/0005-application-of-common-law-of-england.md)
 - [Section 6: Power to make subordinate legislation under Imperial enactments part of laws of New Zealand](sections/0006-power-to-make-subordinate-legislation-under-imperial-enactments-part-o.md)
+- [Section 6A: Application of Legislation Act 2019 to Imperial legislation](sections/0006a-application-of-legislation-act-2019-to-imperial-legislation.md)
 - [Section 7: Repeal](sections/0007-repeal.md)
 
 ### Schedules

@@ -6,12 +6,9 @@
 
 - **(3)** Nothing in subsection (1) affects the question whether any provision of any Imperial enactment or Imperial subordinate legislation was part of the laws of New Zealand at any time before the commencement of this Act.
 
-- **(4)** Where any Imperial enactment or any Imperial subordinate legislation ceases, on the commencement of this Act, to be part of the laws of New Zealand, the Acts Interpretation Act 1924 shall apply,—
-
-  - **(a)** in the case of an Imperial enactment, as it would apply on the repeal of an Act of the Parliament of New Zealand:
-
-  - **(b)** in the case of any Imperial subordinate legislation, as it would apply on the revocation of a regulation made under the authority of any such Act.
+- **(4)**
 
 ## History
 
 - Section 4(2): amended, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).
+- Section 4(4): repealed, on 28 October 2021, by section 8 of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
