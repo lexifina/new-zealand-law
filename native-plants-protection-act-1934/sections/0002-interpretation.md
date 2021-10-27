@@ -2,7 +2,7 @@
 
 In this Act, unless inconsistent with the context,—
 
-**Crown land** includes all land vested in His Majesty which is not for the time being held under lease or licence, or which has not been set apart in any manner for a public purpose, and also includes customary land as defined by the Maori Land Act 1931
+**Crown land** includes all land vested in the Sovereign which is not for the time being held under lease or licence, or which has not been set apart in any manner for a public purpose, and also includes customary land as defined by the Maori Land Act 1931
 
 **Minister** means the Minister for the time being charged with the administration of this Act
 
@@ -20,6 +20,7 @@ In this Act, unless inconsistent with the context,—
 
 ## History
 
+- Section 2 *Crown land*: editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2 *Crown land*: amended, on 27 November 1947, pursuant to section 4(1) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 2 *private land*: amended, on 1 January 1950, pursuant to section 18(5) of the Forests Act 1949 (1949 No 19).
 - Section 2 *State forest land*: amended, on 1 January 1950, pursuant to section 18(5) of the Forests Act 1949 (1949 No 19).
