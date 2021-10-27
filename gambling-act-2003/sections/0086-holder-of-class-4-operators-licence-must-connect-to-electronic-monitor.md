@@ -4,7 +4,7 @@
 
   - **(a)** all gaming machines under the holder’s control; and
 
-  - **(b)** any other gambling equipment, or classes of gambling equipment, specified by the Secretary by notice in the *Gazette*.
+  - **(b)** any other gambling equipment, or classes of gambling equipment, specified by the Secretary by notice.
 
 - **(2)** The holder of a class 4 operator’s licence—
 
@@ -22,11 +22,12 @@
 
 - **(5)** The holder of a class 4 operator’s licence must not operate gaming machines after the date or dates notified to the holder by the Secretary unless the machines are connected to an electronic monitoring system specified by the Secretary.
 
-- **(6)** A notice under subsection (1)﻿(b) is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(6)** A notice under subsection (1)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 86(1): replaced, on 3 March 2015, by section 50(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 86(1)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(3)﻿(a): replaced, on 3 March 2015, by section 50(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 86(4): repealed, on 3 March 2015, by section 50(3) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 86(6): inserted, on 3 March 2015, by section 50(4) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 86(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -18,6 +18,9 @@
 
 - **(4)** In this section, **property or services** includes an entitlement to property or services.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 17: replaced, on 3 March 2015, by section 10 of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 17(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

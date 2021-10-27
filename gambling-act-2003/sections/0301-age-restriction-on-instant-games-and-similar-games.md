@@ -6,7 +6,7 @@
 
   - **(b)** a New Zealand lottery that is highly repetitive or frequently drawn:
 
-  - **(c)** any other similar game run by the Lotteries Commission and that is declared by the Minister, by notice in the *Gazette*, to be subject to this section.
+  - **(c)** any other similar game run by the Lotteries Commission and that is declared by the Minister, by notice, to be subject to this section.
 
 - **(2)** Every person commits an offence who purchases, or attempts to purchase, a ticket in a game listed in subsection (1) on behalf of a person under 18 years.
 
@@ -26,11 +26,12 @@
 
   - **(b)** against subsection (2) or subsection (3) is liable on conviction to a fine not exceeding $1,000.
 
-- **(7)** A notice given under subsection (1)﻿(c) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** A notice under subsection (1)﻿(c) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
+- Section 301(1)﻿(c): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 301(5): amended, on 3 March 2015, by section 95 of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 301(6)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 301(6)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 301(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 301(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

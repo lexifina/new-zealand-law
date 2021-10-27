@@ -10,10 +10,15 @@
 
 - **(3)** Minimum standards may incorporate, by reference, all or part of a principle, statement, standard, specification, or requirement that is published by, or on behalf of, any body or person in any country.
 
-- **(4)** If a principle, statement, standard, specification, or requirement that is incorporated by reference into a minimum standard is amended, the amendment does not become part of the minimum standard until it is notified, by the Secretary, in the *Gazette*.
+- **(4)** If a principle, statement, standard, specification, or requirement that is incorporated by reference into a minimum standard is amended, the amendment does not become part of the minimum standard until it is notified by the Secretary.
 
-- **(5)** Minimum standards prescribed by the Secretary under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** minimum standards prescribed under this section:
+
+  - **(b)** a notice under subsection (4).
 
 ## History
 
-- Section 327(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 327(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 327(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

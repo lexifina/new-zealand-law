@@ -555,7 +555,7 @@
 - [Section 317: Integrated problem gambling strategy focused on public health](sections/0317-integrated-problem-gambling-strategy-focused-on-public-health.md)
 - [Section 318: Process for developing integrated problem gambling strategy](sections/0318-process-for-developing-integrated-problem-gambling-strategy.md)
 - [Section 319: Regulations relating to problem gambling levy](sections/0319-regulations-relating-to-problem-gambling-levy.md)
-- [Section 319A: Problem gambling levy regulations are confirmable instrument](sections/0319a-problem-gambling-levy-regulations-are-confirmable-instrument.md)
+- [Section 319A: Problem gambling levy regulations are confirmable instrument](sections/0319a-problem-gambling-levy-regulations-are-confirmable-instrument.md) *(repealed)*
 - [Section 320: Calculating levy](sections/0320-calculating-levy.md)
 - [Section 320A: Levy may be calculated for period of less than 3 years](sections/0320a-levy-may-be-calculated-for-period-of-less-than-3-years.md)
 - [Section 321: Initial levy](sections/0321-initial-levy.md) *(repealed)*

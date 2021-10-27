@@ -35,3 +35,9 @@
   - **(e)** the circumstances in which penalty for default in payment is payable or the payment of the whole or a part of those fees or charges may be remitted or waived:
 
   - **(f)** the manner in which the fees or charges are to be paid.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 370(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

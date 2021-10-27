@@ -52,6 +52,8 @@
 
   - **(d)** to any particular games, or classes of games, or categories, classes, or forms of gambling.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 313(1)﻿(ba): inserted, on 3 March 2015, by section 104(1) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -63,3 +65,4 @@
 - Section 313(1)﻿(ha): inserted, on 3 March 2015, by section 104(7) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 313(1)﻿(i)﻿(iia): inserted, on 3 March 2015, by section 104(8) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 313(2)﻿(d): replaced, on 3 March 2015, by section 104(9) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

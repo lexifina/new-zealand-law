@@ -1,6 +1,6 @@
 # Section 280: Distribution committees
 
-- **(1)** For the purposes of this subpart, the Minister may, by notice in the *Gazette*, establish such number of distribution committees as he or she thinks fit.
+- **(1)** For the purposes of this subpart, the Minister may, by notice, establish such number of distribution committees as he or she thinks fit.
 
 - **(2)** A distribution committee consists of the number of persons that the Minister thinks fit, being not less than 3 nor more than 5 persons.
 
@@ -12,8 +12,9 @@
 
 - **(6)** Part 2 of Schedule 5 applies in relation to the members and proceedings of distribution committees.
 
-- **(7)** A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** A notice under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
-- Section 280(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 280(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 280(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

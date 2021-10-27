@@ -4,7 +4,7 @@
 
 - **(2)** The rules must be approved by the Minister before being made.
 
-- **(3)** Any rules made under this section take effect on and from the date of their notification in the *Gazette*, or any later date that is specified in the rules.
+- **(3)**
 
 - **(4)** Rules made under this section may authorise designs or specifications or other matters of detail to be determined by the Lotteries Commission, and may not be challenged on the ground that they leave such matters to the discretion of the Commission.
 
@@ -16,8 +16,13 @@
 
   - **(b)** minimising the risk of under-age gambling.
 
-- **(7)** Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** Rules under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** take effect on the day after the date of their publication under that Act, or on any later date that is specified in the rules.
 
 ## History
 
-- Section 243(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 243(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 243(7): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

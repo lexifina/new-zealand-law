@@ -46,6 +46,8 @@
 
   - **(d)** in respect of specified games or classes of games.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(3)**
 
 ## History
@@ -63,4 +65,5 @@
 - Section 114(1)﻿(m): inserted, on 21 October 2015, by section 23(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 114(1)﻿(n): inserted, on 21 October 2015, by section 23(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 114(1)﻿(o): inserted, on 21 October 2015, by section 23(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 114(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 114(3): repealed, on 21 October 2015, by section 23(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
