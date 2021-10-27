@@ -1,6 +1,6 @@
 # Section 5: Rules of court
 
-- **(1)** The power to make rules of court under section 51C of the Judicature Act 1908 shall, subject to the provisions of this section, include power to make rules for the following purposes:
+- **(1)** The power to make rules of court under section 148 of the Senior Courts Act 2016 shall, subject to the provisions of this section, include power to make rules for the following purposes:
 
   - **(a)** for making provision with respect to the giving of security for costs by persons applying for the registration of judgments:
 
@@ -16,7 +16,10 @@
 
 - **(2)** Rules made for the purposes of this Part shall be expressed to have, and shall have, effect subject to any such provisions contained in Orders in Council made under section 3 as are declared by the said orders to be necessary for giving effect to any agreement made by or on behalf of the Government of New Zealand in relation to matters with respect to which there is power to make rules of court for the purposes of this Part.
 
+- **(3)** *See* section 148 of the Senior Courts Act 2016, which provides that court rules are secondary legislation.
+
 ## History
 
-- Section 5(1): amended, on 1 January 1986, pursuant to section 12(1) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 5(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5(1)﻿(e): replaced, on 13 March 1992, by section 6 of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 5(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

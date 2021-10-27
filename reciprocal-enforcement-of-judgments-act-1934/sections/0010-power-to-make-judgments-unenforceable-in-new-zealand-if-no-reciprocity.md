@@ -6,7 +6,10 @@
 
 - **(3)** The Governor-General may by a subsequent Order in Council vary or revoke any order previously made under this section.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 10(1): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 10(1): amended, on 13 March 1992, by section 11 of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 10(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

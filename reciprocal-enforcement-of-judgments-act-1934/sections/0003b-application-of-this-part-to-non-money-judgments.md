@@ -16,9 +16,12 @@
 
 - **(6)** The Governor-General may by a subsequent Order in Council vary or revoke any Order in Council previously made under this section.
 
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 3B: inserted, on 13 March 1992, by section 4 of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 3B(1): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 3B(4): amended, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 - Section 3B(5): repealed, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 3B(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

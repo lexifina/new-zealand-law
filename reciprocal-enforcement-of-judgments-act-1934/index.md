@@ -37,6 +37,6 @@
 - [Section 9: General effect of certain judgments](sections/0009-general-effect-of-certain-judgments.md)
 - [Section 10: Power to make judgments unenforceable in New Zealand if no reciprocity](sections/0010-power-to-make-judgments-unenforceable-in-new-zealand-if-no-reciprocity.md)
 - [Section 11: Issue of certificates of judgments obtained in New Zealand](sections/0011-issue-of-certificates-of-judgments-obtained-in-new-zealand.md)
-- [Section 11A: Application of Legislation Act 2012 to orders](sections/0011a-application-of-legislation-act-2012-to-orders.md)
+- [Section 11A: Application of Legislation Act 2012 to orders](sections/0011a-application-of-legislation-act-2012-to-orders.md) *(repealed)*
 - [Section 12: Repeal and savings](sections/0012-repeal-and-savings.md)
 - [Section 13: Section 172 of Senior Courts Act 2016 modified](sections/0013-section-172-of-senior-courts-act-2016-modified.md)

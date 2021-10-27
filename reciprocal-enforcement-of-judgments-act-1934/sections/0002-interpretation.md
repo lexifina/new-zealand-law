@@ -42,4 +42,4 @@
 - Section 2(1) *judgments given in the superior courts of New Zealand*: repealed, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 2(1) *money judgment*: inserted, on 13 March 1992, by section 2(5) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 2(1) *non-money judgment*: inserted, on 13 March 1992, by section 2(5) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
-- Section 2(1) *Supreme Court*: repealed, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 2(1) *Supreme Court*: repealed, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

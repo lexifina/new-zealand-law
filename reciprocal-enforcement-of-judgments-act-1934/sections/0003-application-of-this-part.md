@@ -4,9 +4,9 @@
 
 - **(1A)** Nothing in this Part applies or extends to a judgment that is given in or by a senior court or an inferior court of Australia.
 
-- **(1B)** Subsection (1A) does not, however, prevent a judgment given in or by a senior court or an inferior court of Australia from being a registrable Australian judgment under subpart 5 of Part 2 of the Trans-Tasman Proceedings Act 2010.
+- **(1B)** Subsection (1A) does not, however, prevent a judgment given in or by a senior court or an inferior court of Australia from being a registrable Australian judgment under subpart 5 of Part 2 of the Trans-Tasman Proceedings Act 2010.
 
-- **(1C)** Subsection (1A), and the amendments to, and revocations of orders under, this Part effected by Schedule 2 of the Trans-Tasman Proceedings Act 2010, do not, however, affect the application of this Part to a judgment given in or by a senior court or an inferior court of Australia before the commencement of subpart 5 of Part 2 of that Act.
+- **(1C)** Subsection (1A), and the amendments to, and revocations of orders under, this Part effected by Schedule 2 of the Trans-Tasman Proceedings Act 2010, do not, however, affect the application of this Part to a judgment given in or by a senior court or an inferior court of Australia before the commencement of subpart 5 of Part 2 of that Act.
 
 - **(2)** If the Governor-General is satisfied that, in the event of the benefits conferred by this Part being extended to money judgments given in the senior courts of any part of the Sovereign's dominions outside the United Kingdom, or given in the senior courts of any foreign country, substantial reciprocity of treatment will be assured as respects the enforcement within that part of the Sovereign's dominions or in that foreign country, as the case may be, of money judgments given in the senior courts of New Zealand, he may by Order in Council direct—
 
@@ -32,6 +32,8 @@
 
 - **(5)** The Governor-General may by a subsequent Order in Council vary or revoke any Order in Council previously made under this section.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(6)**
 
 ## History
@@ -51,4 +53,5 @@
 - Section 3(3): amended, on 13 March 1992, by section 3(3)﻿(a) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 3(3): amended, on 13 March 1992, by section 3(3)﻿(b) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 3(3A): repealed, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 3(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(6): repealed, on 13 March 1992, by section 3(5) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
