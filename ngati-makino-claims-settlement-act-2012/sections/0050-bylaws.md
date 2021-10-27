@@ -14,4 +14,8 @@
 
     - **(ii)** for a continuing offence, an additional amount not exceeding $50 for every day during which the offence continues.
 
-- **(2)** Bylaws made under this section are regulations for the purposes of the Acts and Regulations Publication Act 1989 and the Regulations (Disallowance) Act 1989.
+- **(2)** Bylaws under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 50(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
