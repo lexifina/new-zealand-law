@@ -25,3 +25,9 @@
   - **(b)** give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposed regulations; and
 
   - **(c)** consult with such persons as the Minister in each case considers appropriate.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 36(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
