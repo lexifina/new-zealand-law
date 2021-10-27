@@ -2,7 +2,7 @@
 
 - **(1)** Te Rūnanga o Ngāi Tahu must grant to the Crown a walkway over the south-eastern corner of the Tūtaepatu Lagoon.
 
-- **(2)** The New Zealand Walkways Act 1990 (except sections 5, 6, 7, 8(1), 8(2), 8(8)(b), 11, 18, 20, 30, 31, and 32) applies to the walkway, including its establishment.
+- **(2)** The New Zealand Walkways Act 1990 (except sections 5, 6, 7, 8(1), 8(2), 8(8)﻿(b), 11, 18, 20, 30, 31, and 32) applies to the walkway, including its establishment.
 
 - **(3)** For the purposes of the New Zealand Walkways Act 1990, Te Rūnanga o Ngāi Tahu is the controlling authority of the walkway.
 
