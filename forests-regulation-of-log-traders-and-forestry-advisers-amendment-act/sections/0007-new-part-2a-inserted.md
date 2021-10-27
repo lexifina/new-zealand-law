@@ -972,53 +972,69 @@ The obligation of a person to pay any fee, levy, charge, or penalty under this P
 
   - **(b)** for the purpose of paragraph (a), section 63ZZC must be read as if the references in that section to regulations were references to the rules; and
 
-  - **(c)** if the rules relate to cost recovery, sections 63ZT to 63ZW apply with all necessary modifications; and
+  - **(c)** if the rules relate to cost recovery, sections 63ZT to 63ZW apply with all necessary modifications.
 
-  - **(d)** the rules are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
+  - **(d)**
 
-  - **(e)** the regulations must contain a statement about the status of the rules that is consistent with paragraph (d).
+  - **(e)**
+
+- **(3)** If the regulations authorise a person to make rules,—
+
+  - **(a)** the rules are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+> Section 63ZZD(2)﻿(d): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 63ZZD(2)﻿(e): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 63ZZD(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ## 63ZZE: Regulations: registration
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that do any of the following:
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that do any of the following:
 
 ### Who must be registered
 
-- **(a)** specify a volume of logs for the purpose of the definition of threshold volume in section 63I(3) (to determine who has to register as a log trader under section 63H):
+  - **(a)** specify a volume of logs for the purpose of the definition of threshold volume in section 63I(3) (to determine who has to register as a log trader under section 63H):
 
-- **(b)** identify a service as a forestry adviser service (*see* section 63M(1)﻿(d)):
+  - **(b)** identify a service as a forestry adviser service (*see* section 63M(1)﻿(d)):
 
 ### Entitlement to be registered
 
-- **(c)** set criteria for entitlement to be registered as a log trader or a forestry adviser (*see* sections 63J(1)﻿(b) and 63N(1)﻿(c)):
+  - **(c)** set criteria for entitlement to be registered as a log trader or a forestry adviser (*see* sections 63J(1)﻿(b) and 63N(1)﻿(c)):
 
-- **(d)** in relation to the entitlement criteria for a registered forestry adviser, provide for qualifications gained, or professional memberships held, in a country outside New Zealand to be treated as meeting criteria set under paragraph (c):
+  - **(d)** in relation to the entitlement criteria for a registered forestry adviser, provide for qualifications gained, or professional memberships held, in a country outside New Zealand to be treated as meeting criteria set under paragraph (c):
 
-- **(e)** set matters the Forestry Authority must take into account in determining whether a person is a fit and proper person to be registered as a log trader or forestry adviser (*see* sections 63J(2)﻿(a) and 63N(2)﻿(a)):
+  - **(e)** set matters the Forestry Authority must take into account in determining whether a person is a fit and proper person to be registered as a log trader or forestry adviser (*see* sections 63J(2)﻿(a) and 63N(2)﻿(a)):
 
-- **(f)** specify offences or matters that are serious for the purposes of section 63ZI(4)﻿(c) (relating to misconduct):
+  - **(f)** specify offences or matters that are serious for the purposes of section 63ZI(4)﻿(c) (relating to misconduct):
 
 ### Obligations of registered persons
 
-- **(g)** identify an agreement entered into by participants in the forestry and wood-processing sector as an applicable forestry industry agreement for the purpose of sections 63K(b)﻿(ii) and 63O(c)﻿(ii):
+  - **(g)** identify an agreement entered into by participants in the forestry and wood-processing sector as an applicable forestry industry agreement for the purpose of sections 63K(b)﻿(ii) and 63O(c)﻿(ii):
 
-- **(h)** set requirements in relation to the records that registered persons must keep, how they are to be kept, and for how long (*see* sections 63K(d) and 63O(f)):
+  - **(h)** set requirements in relation to the records that registered persons must keep, how they are to be kept, and for how long (*see* sections 63K(d) and 63O(f)):
 
-- **(i)** require registered persons to report to the Forestry Authority on a regular basis (*see* sections 63K(e) and 63O(g)), to enable the Forestry Authority to monitor the compliance of registered persons with their obligations under this Part:
+  - **(i)** require registered persons to report to the Forestry Authority on a regular basis (*see* sections 63K(e) and 63O(g)), to enable the Forestry Authority to monitor the compliance of registered persons with their obligations under this Part:
 
-- **(j)** specify when reports referred to in paragraph (i) must be made and what information they must contain:
+  - **(j)** specify when reports referred to in paragraph (i) must be made and what information they must contain:
 
-- **(k)** set conditions of registration for forestry advisers that will apply generally (*see* section 63O(e)) or restrict the conditions of registration that may be imposed by the Forestry Authority under section 63U:
+  - **(k)** set conditions of registration for forestry advisers that will apply generally (*see* section 63O(e)) or restrict the conditions of registration that may be imposed by the Forestry Authority under section 63U:
 
-- **(l)** set additional obligations that will apply to registered persons (*see* sections 63K(f) and 63O(h)), which may include, for registered forestry advisers, a requirement to undertake ongoing professional and technical training:
+  - **(l)** set additional obligations that will apply to registered persons (*see* sections 63K(f) and 63O(h)), which may include, for registered forestry advisers, a requirement to undertake ongoing professional and technical training:
 
 ### Miscellaneous
 
-- **(m)** specify the information that must be included in an application for registration as a log trader or forestry adviser, or an application for renewal of the registration (*see* sections 63P(1)﻿(b) and 63S(1)﻿(c)):
+  - **(m)** specify the information that must be included in an application for registration as a log trader or forestry adviser, or an application for renewal of the registration (*see* sections 63P(1)﻿(b) and 63S(1)﻿(c)):
 
-- **(n)** set the registration period that will apply to log traders, forestry advisers, or both (*see* section 63R):
+  - **(n)** set the registration period that will apply to log traders, forestry advisers, or both (*see* section 63R):
 
-- **(o)** specify information that must be kept on a forestry register (*see* sections 63ZN(3)﻿(d) and 63ZO(3)﻿(e)).
+  - **(o)** specify information that must be kept on a forestry register (*see* sections 63ZN(3)﻿(d) and 63ZO(3)﻿(e)).
+
+- **(2)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 63ZZE(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ## 63ZZF: Regulations: complaints
 
@@ -1040,9 +1056,17 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
     - **(ii)** recommend that the Forestry Authority consider whether to take 1 or more of the actions specified in section 63V.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 63ZZF(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
 ## 63ZZG: Regulations: disputes
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that establish a process for disputes about a commercial matter between any persons described by section 63ZJ(1) to be resolved by agreement.
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that establish a process for disputes about a commercial matter between any persons described by section 63ZJ(1) to be resolved by agreement.
+
+- **(2)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 63ZZG(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ## 63ZZH: Regulations: fees and charges
 
@@ -1065,6 +1089,20 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - **(c)** differ for otherwise similar services provided in different ways:
 
   - **(d)** differ depending on the amount of service required or the components of the service required for the particular person.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(4)** If regulations under subsection (1)﻿(d) authorise the Secretary or another person to grant an exemption, waiver, or refund,—
+
+  - **(a)** an instrument granting an exemption, waiver, or refund is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+> Section 63ZZH(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 63ZZH(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 63ZZH(4): amended, on 28 October 2021, by regulation 28 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 ## 63ZZI: Regulations: levies
 
@@ -1104,15 +1142,25 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
   - **(d)** the holding of funds from which payments of levy are to be made, on trust in separate accounts.
 
+- **(4)** Regulations under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
+- **(5)** If regulations under subsection (1)﻿(c) authorise the Secretary to grant an exemption, waiver, or refund,—
+
+  - **(a)** an instrument granting an exemption, waiver, or refund is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+> Section 63ZZI(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
+> Section 63ZZI(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+
 ## 63ZZJ: Levies regulations are confirmable instruments
 
-The explanatory note of regulations made under section 63ZZI must indicate that—
-
-- **(a)** they are a confirmable instrument under section 47B of the Legislation Act 2012; and
-
-- **(b)** they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-
-- **(c)** the stated time is the applicable deadline under section 47C(1)﻿(a) or (b) of that Act.
+> Section 63ZZJ: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ### 4: Rules and exemptions
 
@@ -1148,7 +1196,9 @@ The explanatory note of regulations made under section 63ZZI must indicate that�
 
 - **(3)** However, the rules must not impose any condition or requirement that is properly a matter for commercial agreement between parties.
 
-- **(4)** Rules under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 63ZZL(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ## 63ZZM: Rules: code of ethics
 
@@ -1164,7 +1214,9 @@ The explanatory note of regulations made under section 63ZZI must indicate that�
 
   - **(d)** maintaining professional competency.
 
-- **(3)** Rules under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 63ZZM(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ## 63ZZN: Exemptions from registration requirements
 
@@ -1194,4 +1246,6 @@ The explanatory note of regulations made under section 63ZZI must indicate that�
 
 - **(4)** A notice under this section must include a statement of the Authority’s reasons for granting the exemption.
 
-- **(5)** A notice under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+> Section 63ZZN(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
