@@ -32,6 +32,6 @@ In this Act, unless the context otherwise requires,—
 
 **trust deed** means the deed of trust establishing the joint trust, as amended from time to time in accordance with its terms
 
-**vesting deed** means the deed dated 5 August 2008 to introduce vesting legislation in relation to the Whakarewarewa Valley Land and the Roto-a-Tamaheke Reserve and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Minister of Māori Affairs, the Minister of Tourism, representatives of Ngāti Whakaue and Tūhourangi Ngāti Wahiao, and the Te Pūmautanga trustees (on behalf of the Affiliate Te Arawa Iwi/Hapū)
+**vesting deed** means the deed dated 5 August 2008 to introduce vesting legislation in relation to the Whakarewarewa Valley Land and the Roto-a-Tamaheke Reserve and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Minister of Māori Affairs, the Minister of Tourism, representatives of Ngāti Whakaue and Tūhourangi Ngāti Wahiao, and the Te Pūmautanga trustees (on behalf of the Affiliate Te Arawa Iwi/Hapū)
 
 **Whakarewarewa Thermal Springs Reserve** means the land described by that name in Schedule 1.
