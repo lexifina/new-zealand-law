@@ -28,6 +28,8 @@
 
 - **(3)** Regulations made under this Act may be so made as to apply generally throughout New Zealand or within any specified part or parts thereof, or within the whole of New Zealand except such part or parts as may be specified in the regulations.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(4)**
 
 ## History
@@ -40,4 +42,5 @@
 - Section 72(1)﻿(d): replaced, on 1 July 1993, by section 5(2) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 72(1A): repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 72(2): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).
+- Section 72(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 72(4): repealed (with effect on 1 April 1987), on 1 July 1987, by section 18(2) of the Forests Amendment Act 1987 (1987 No 118).

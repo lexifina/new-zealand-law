@@ -50,6 +50,8 @@
 
 - **(4)** However, nothing in this Part requires the Minister to negotiate, enter into, or enforce any provisions of, any forest sink covenant.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 67Y: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -57,3 +59,4 @@
 - Section 67Y(2A): inserted, on 26 September 2008, by section 54(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 67Y(3A): inserted, on 26 September 2008, by section 54(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 67Y(3A): amended, on 8 December 2009, by section 88(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 67Y(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

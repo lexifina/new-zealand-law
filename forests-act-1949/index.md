@@ -214,7 +214,7 @@
 - [Section 67ZQ: Fees, levies, and charges to constitute debt due to Secretary](sections/0067zq-fees-levies-and-charges-to-constitute-debt-due-to-secretary.md)
 - [Section 67ZR: Penalties for failure to pay fee, levy, or charge](sections/0067zr-penalties-for-failure-to-pay-fee-levy-or-charge.md)
 - [Section 67ZS: Obligation to pay fee, levy, charge, or penalty not suspended by dispute](sections/0067zs-obligation-to-pay-fee-levy-charge-or-penalty-not-suspended-by-dispute.md)
-- [Section 67ZT: Levy orders are confirmable instruments](sections/0067zt-levy-orders-are-confirmable-instruments.md)
+- [Section 67ZT: Levy orders are confirmable instruments](sections/0067zt-levy-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 67ZU: Relationship of Part with Resource Management Act 1991](sections/0067zu-relationship-of-part-with-resource-management-act-1991.md)
 
 ### Part 4: Miscellaneous provisions
