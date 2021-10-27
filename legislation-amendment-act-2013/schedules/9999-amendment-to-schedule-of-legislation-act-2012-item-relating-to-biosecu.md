@@ -62,6 +62,6 @@ Replace section 142S(1) and (2) with:
 
 Replace section 146(7) with:
 
-- **(7)** An extension under subsection (2)(b) or a revocation under subsection (5)(b) must be published as provided in section 47 of the Legislation Act 2012.
+- **(7)** An extension under subsection (2)﻿(b) or a revocation under subsection (5)﻿(b) must be published as provided in section 47 of the Legislation Act 2012.
 
 In section 151, replace the Regulations (Disallowance) Act 1989 with Part 3 of the Legislation Act 2012 in each place.
