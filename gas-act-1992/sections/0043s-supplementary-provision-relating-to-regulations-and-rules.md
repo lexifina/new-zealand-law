@@ -26,8 +26,15 @@
 
 - **(3)** In this subpart, unless the context otherwise requires, **terms and conditions** includes both contractual matters and other types of arrangements and requirements.
 
+- **(4)** If regulations or rules authorise a person to grant exemptions referred to in subsection (1)﻿(f),—
+
+  - **(a)** an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations or rules must contain a statement to that effect.
+
 ## History
 
 - Section 43S: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 - Section 43S heading: amended, on 13 July 2021, by section 12 of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 - Section 43S(1)﻿(fa): repealed, on 30 May 2017, by section 144 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 43S(4): inserted, on 28 October 2021, by regulation 56 of the Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247).

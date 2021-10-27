@@ -24,7 +24,17 @@
 
 - **(7)** The levy regulations may exempt or provide for exemptions from, or provide for waivers of, the whole or any part of the levy for any case or class of cases.
 
+- **(8)** Levy regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(9)** If regulations authorise a person to grant exemptions or waivers referred to in subsection (7),—
+
+  - **(a)** an instrument granting an exemption or a waiver is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 43ZZE: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 - Section 43ZZE(4A): inserted, on 12 December 2012, by section 19 of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43ZZE(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 43ZZE(9): inserted, on 28 October 2021, by regulation 57 of the Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247).

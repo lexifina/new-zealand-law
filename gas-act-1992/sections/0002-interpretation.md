@@ -40,7 +40,7 @@
 
   - **(a)** biogas, coal gas, liquefied petroleum gas, natural gas, oil gas, producer gas, refinery gas, reformed natural gas, and tempered liquefied petroleum gas:
 
-  - **(b)** any gaseous substance that the Governor-General declares by Order in Council to be a gas for the purposes of this Act:
+  - **(b)** any gaseous substance that the Governor-General declares by Order in Council to be a gas for the purposes of this Act (*see* subsection (4)):
 
   - **(c)** any mixture of gases
 
@@ -193,6 +193,8 @@
 - **(3)** Any notice required or authorised by this Act to be served on any person shall be delivered to that person, and may be delivered either personally or by posting it to that person at the person’s last known place of abode or business in New Zealand.
   A notice so posted shall be deemed to have been served at the time when the letter would in the ordinary course of post be delivered.
 
+- **(4)** An order under paragraph (b) of the definition of gas in subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1) *all practicable steps*: repealed, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -203,6 +205,7 @@
 - Section 2(1) *distribution system*: substituted, on 4 May 2010, by section 6(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *distribution system* paragraph (a): amended, on 12 December 2012, by section 4(1) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 2(1) *fire brigade*: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 2(1) *gas* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *gas distributor*: replaced, on 31 March 2017, by section 142 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 2(1) *gas inspector*: repealed, on 4 May 2010, by section 6(3) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *gas operator* paragraph (b): amended, on 22 October 2003, by section 3 of the Gas Amendment Act 2003 (2003 No 74).
@@ -231,3 +234,4 @@
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *WorkSafe*: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(2): repealed, on 28 September 1993, by section 2(2) of the Gas Amendment Act 1993 (1993 No 144).
+- Section 2(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

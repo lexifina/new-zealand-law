@@ -135,7 +135,7 @@
 *Gas governance rules*
 
 - [Section 43Q: Gas governance rules](sections/0043q-gas-governance-rules.md)
-- [Section 43R: Method of making gas governance rules](sections/0043r-method-of-making-gas-governance-rules.md)
+- [Section 43R: Method of making gas governance rules](sections/0043r-method-of-making-gas-governance-rules.md) *(repealed)*
 
 *Supplementary provisions*
 

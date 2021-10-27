@@ -24,9 +24,11 @@
 
   - **(b)** is satisfied that the amendment or revocation is necessary or desirable in order to meet the purpose of the dispute resolution scheme.
 
-- **(6)** To avoid doubt, an individual exemption notice issued under subsection (3)﻿(b) is not a regulation for any purpose.
+- **(6)**
 
 - **(7)** The Ministry must include on its Internet site a list of all current class and individual exemptions.
+
+- **(8)** Regulations under subsection (3A) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -35,3 +37,5 @@
 - Section 43EA(3)﻿(a): amended, on 30 May 2017, by section 143(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 43EA(3A): inserted, on 30 May 2017, by section 143(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 43EA(4): amended, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 43EA(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 43EA(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -12,15 +12,15 @@
 
     - **(i)** whether the rule applies principally to a particular group (eg, industry participants) rather than the general public:
 
-    - **(ii)** whether the benefits of publication in accordance with section 43R rather than the Legislation Act 2012 outweigh the costs of publication by that method:
+    - **(ii)**
 
   - **(d)** the expertise and rule-making procedures of the recommending body.
 
 - **(3)** If the Minister makes, or the recommending body recommends, a rule for a purpose for which a gas governance regulation may be made, sections 43I to 43P apply (with necessary modifications) as if the rule were a gas governance regulation.
 
-- **(4)** Section 43R applies to the method of making the rule.
+- **(4)**
 
-- **(5)** A rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 - **(6)** To the extent that a rule is inconsistent with a gas governance regulation, the rule is subject to the gas governance regulation.
 
@@ -29,5 +29,6 @@
 ## History
 
 - Section 43Q: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
-- Section 43Q(2)﻿(c)﻿(ii): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 43Q(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 43Q(2)﻿(c)﻿(ii): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 43Q(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 43Q(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

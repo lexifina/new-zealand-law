@@ -28,6 +28,8 @@
 
 - **(3)** Despite subsection (2)﻿(d), that paragraph does not apply in relation to Part 4A and, accordingly, Part 4A applies to any gas used as a feedstock.
 
+- **(4)** An order under subsection (2)﻿(b) or (c) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 3(2): amended, on 27 September 2001, by section 3 of the Gas Amendment Act 2001 (2001 No 67).
@@ -35,3 +37,4 @@
 - Section 3(2)﻿(a)﻿(iii): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 3(2)﻿(a)﻿(iii): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 3(3): added, on 20 April 2010, by section 4 of the Gas Amendment Act 2010 (2010 No 17).
+- Section 3(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
