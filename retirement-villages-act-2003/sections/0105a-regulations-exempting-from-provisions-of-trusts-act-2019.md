@@ -8,6 +8,9 @@
 
   - **(b)** having regard to the purpose and principles of the Trusts Act 2019 and the purpose of this Act, the extent to which the application of the provisions of the Trusts Act 2019 is disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 105A: inserted, on 30 January 2021, by section 184 of the Trusts Act 2019 (2019 No 38).
+- Section 105A(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

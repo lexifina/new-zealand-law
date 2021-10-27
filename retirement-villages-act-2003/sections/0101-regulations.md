@@ -29,3 +29,9 @@
   - **(b)** prohibiting or restricting the use in advertisements or disclosure statements of prescribed words, information, statements, sounds, and images, graphics, or other matters, either generally or in respect of any specified class of advertisement or disclosure statement; or
 
   - **(c)** prescribing requirements as to the layout or method of presentation of any advertisement, or disclosure statement and the size of type used in those advertisements or disclosure statements, either generally or in respect of any specified class of advertisement or disclosure statement.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 101(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

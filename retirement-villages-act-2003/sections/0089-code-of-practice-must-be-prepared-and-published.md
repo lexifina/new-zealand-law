@@ -14,7 +14,7 @@
 
 - **(3)** The Minister is not obliged to approve a draft code of practice submitted under subsection (1) that the Minister considers is incomplete or inappropriate or that fails to comply with the requirements of subsection (5) or Schedule 5.
 
-- **(4)** If no draft code of practice acceptable to the Minister has been submitted under subsection (1) before 1 January 2005, the Minister must prepare, approve, and publish a code of practice after considering any recommendations of—
+- **(4)** If no draft code of practice acceptable to the Minister has been submitted under subsection (1) before 1 January 2005, the Minister must prepare and approve a code of practice after considering any recommendations of—
 
   - **(a)** the Retirement Commissioner; and
 
@@ -26,8 +26,16 @@
 
   - **(b)** be consistent with the rights referred to in the code of residents' rights.
 
-- **(6)** The Minister must publish in the *Gazette* notice of—
+- **(6)** A code of practice is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** the approval of any code of practice approved by the Minister under subsection (1) or subsection (4) and any variation under section 90(4); and
+- **(7)** That Act applies as if—
 
-  - **(b)** the place or places at which copies of the code and any variation can be obtained.
+  - **(a)** the Minister were the maker of the code; and
+
+  - **(b)** the code were made by the Minister approving it.
+
+## History
+
+- Section 89(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 89(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 89(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
