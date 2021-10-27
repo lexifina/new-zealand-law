@@ -30,6 +30,12 @@
 
   - **(b)** any interlocutory or other application to a court connected with a proceeding.
 
+- **(6)** An order under subsection (2)—
+
+  - **(a)** is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); but
+
+  - **(b)** commences in accordance with subsection (3), even if it is not yet published.
+
 ## History
 
 - Section 2(1)﻿(a): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
@@ -37,3 +43,4 @@
 - Section 2(5): substituted, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
 - Section 2(5) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(5) *District Court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 2(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

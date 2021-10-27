@@ -110,29 +110,29 @@ Vanuatu
 
 Zambia
 
-> Schedule 1: amended (with effect on 1 January 1984), on 26 October 2012, by clause 3(1) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 1 January 1984), on 26 October 2012, by clause 3(1) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 1 November 1995), on 26 October 2012, by clause 3(2) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 1 November 1995), on 26 October 2012, by clause 3(2) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 9 July 1982), on 26 October 2012, by clause 3(3) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 9 July 1982), on 26 October 2012, by clause 3(3) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 13 November 1995), on 26 October 2012, by clause 3(4) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 13 November 1995), on 26 October 2012, by clause 3(4) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 21 March 1990), on 26 October 2012, by clause 3(5) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 21 March 1990), on 26 October 2012, by clause 3(5) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 1 October 1989), on 26 October 2012, by clause 3(6) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 1 October 1989), on 26 October 2012, by clause 3(6) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 29 November 2009), on 26 October 2012, by clause 3(7) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 29 November 2009), on 26 October 2012, by clause 3(7) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 4 July 1997), on 26 October 2012, by clause 3(8)﻿(a) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 4 July 1997), on 26 October 2012, by clause 3(8)﻿(a) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 4 July 1997), on 26 October 2012, by clause 3(8)﻿(b) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 4 July 1997), on 26 October 2012, by clause 3(8)﻿(b) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 19 September 1983), on 26 October 2012, by clause 3(9) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 19 September 1983), on 26 October 2012, by clause 3(9) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 1 June 1994), on 26 October 2012, by clause 3(10) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 1 June 1994), on 26 October 2012, by clause 3(10) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 7 December 2003), on 26 October 2012, by clause 3(11) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 7 December 2003), on 26 October 2012, by clause 3(11) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
 > Schedule 1: amended (with effect on 30 July 1980), on 12 July 1982, by clause 2 of the Commonwealth Countries (Vanuatu, Belize, and Antigua and Barbuda) Order 1982 (SR 1982/170).
 
