@@ -6,18 +6,21 @@
 
 - **(3)** The Commissioner may from time to time, and shall if directed to do so by the Minister, issue an amendment or revocation of any guidelines issued pursuant to this section.
 
-- **(4)** No guidelines issued pursuant to this section, and no amendment or revocation of any such guidelines, shall have any force or effect unless those guidelines or, as the case requires, that amendment or revocation has been approved by the Minister.
+- **(4)** The Commissioner may not issue any guidelines, or any amendment to or revocation of those guidelines, under this section unless the Minister has approved the proposed guidelines or the proposed amendment or revocation.
 
-- **(5)** Where the Minister approves any guidelines issued pursuant to this section or any amendment or revocation of any such guidelines, the Minister shall—
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
 
-  - **(a)** publish a notice of the approval in the *Gazette*; and
+  - **(a)** the guidelines:
 
-  - **(b)** show the date of the approval on the guidelines or amendment or revocation, and promulgate the approval in such manner as the Minister thinks fit.
+  - **(b)** an amendment to or revocation of those guidelines.
 
-- **(6)** The Commissioner shall ensure that copies of all guidelines, and all amendments to any such guidelines, that are for the time being in force pursuant to this section are available—
+- **(6)**
 
-  - **(a)** for inspection by members of the public free of charge; and
+- **(7)**
 
-  - **(b)** for purchase by members of the public at a reasonable price.
+## History
 
-- **(7)** The notice of approval published in the *Gazette* pursuant to subsection (5)﻿(a) shall show, in relation to the guidelines or the amendment to which it relates, a place at which copies of the guidelines or, as the case requires, the amendment are available for inspection free of charge and for purchase.
+- Section 28(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28(7): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
