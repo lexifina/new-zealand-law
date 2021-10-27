@@ -12,7 +12,7 @@ In this Act, unless the context otherwise requires,—
 
 **council organisation** has the same meaning as in section 6 of the Local Government Act 2002
 
-**enactment** has the same meaning as in section 29 of the Interpretation Act 1999 and includes any plan, programme, bylaw, or rule made under any Act
+**enactment** has the same meaning as in section 13 of the Legislation Act 2019 and includes any plan, programme, bylaw, or rule made under any Act
 
 **greater Christchurch** means the area described in clause 1 of Schedule 2
 
@@ -40,6 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *Christchurch district*: repealed, on the close of 30 June 2021, by section 20 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 4 *dangerous building*: repealed, on the close of 30 June 2021, by section 20 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 4 *enactment*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4 *Hagley Park Management Plan*: repealed, on the close of 30 June 2021, by section 20 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 4 *heritage protection authority*: repealed, on the close of 30 June 2021, by section 20 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
 - Section 4 *Lyttleton Port Recovery Plan*: repealed, on the close of 30 June 2021, by section 20 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).

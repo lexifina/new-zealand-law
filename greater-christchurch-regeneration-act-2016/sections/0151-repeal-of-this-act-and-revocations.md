@@ -12,6 +12,9 @@
 
 - **(4)** At the close of 30 June 2021, every Order in Council continued by section 147 that is in force is revoked.
 
+- **(5)** An order under subsection (3)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 151: replaced, on 30 June 2020, by section 28 of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 151(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
