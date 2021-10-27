@@ -42,11 +42,25 @@
 
 - **(3)** No guidelines are permitted to be made pursuant to regulations made under subsection (1)﻿(h) except after consultation with such persons, representative groups within the aviation industry or elsewhere, substantial customers of airport companies, government departments, and Crown agencies as the person or persons making the guidelines think appropriate.
 
-- **(4)** Any guidelines made under subsection (1)﻿(h) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** If the regulations under subsection (1)﻿(h) enable the making of guidelines by specified persons,—
+
+  - **(a)** the guidelines are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+- **(6)** If the regulations under subsection (1)﻿(k) authorise a person to grant exemptions,—
+
+  - **(a)** an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
 
 ## History
 
 - Section 9A: inserted, on 26 November 1998, by section 6 of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 9A(1AAA): inserted, on 14 October 2008, by section 32(3) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 9A(1AAB): inserted, on 14 October 2008, by section 32(3) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 9A(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 9A(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9A(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9A(6): inserted, on 28 October 2021, by regulation 89 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
