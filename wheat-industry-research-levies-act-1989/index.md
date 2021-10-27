@@ -16,7 +16,7 @@
 - [Section 7: Computation of levies](sections/0007-computation-of-levies.md)
 - [Section 8: Maximum rates of levies](sections/0008-maximum-rates-of-levies.md)
 - [Section 9: Referendum on rates of certain levies](sections/0009-referendum-on-rates-of-certain-levies.md)
-- [Section 10: Notification of rates of levies](sections/0010-notification-of-rates-of-levies.md)
+- [Section 10: Notification of rates of levies](sections/0010-notification-of-rates-of-levies.md) *(repealed)*
 - [Section 11: Recovery of levies](sections/0011-recovery-of-levies.md)
 - [Section 12: Collection of levies](sections/0012-collection-of-levies.md)
 - [Section 13: Bakers Association may arrange for collection of levy by New Zealand Customs Service](sections/0013-bakers-association-may-arrange-for-collection-of-levy-by-new-zealand-c.md)

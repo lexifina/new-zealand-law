@@ -168,13 +168,17 @@ Every request for a voting paper for a referendum shall—
 
 ## 13: Declaration of result of referendum
 
-After ascertaining the number of votes recorded for each proposal, the returning officer shall, as soon as practicable, publish—
+As soon as practicable after ascertaining the number of votes recorded for each proposal, the returning officer must—
 
-- **(a)** in the *Gazette*; and
+- **(a)** publish the result of the referendum—
 
-- **(b)** in the main daily newspapers circulating in New Zealand—
+  - **(i)** in the *Gazette*; and
 
-the result of the referendum.
+  - **(ii)** in the main daily newspapers circulating in New Zealand; and
+
+- **(b)** lodge a notice of the result with the Parliamentary Counsel Office.
+
+> Schedule clause 13: replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 
 ## 14: Majority required to reject rate of levy
 
