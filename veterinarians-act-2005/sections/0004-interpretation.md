@@ -90,3 +90,5 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *health practitioner*: inserted, on 12 December 2012, by section 4 of the Veterinarians Amendment Act 2012 (2012 No 116).
 - Section 4 *medical practitioner*: replaced, on 12 April 2019, by section 50 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 4 *minimum standards for practising*: amended, on 28 October 2021, by regulation 30 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 4 *minimum standards for practising*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

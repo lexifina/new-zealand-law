@@ -198,7 +198,7 @@
 
 - [Section 87: Protection for members of Council and others](sections/0087-protection-for-members-of-council-and-others.md)
 - [Section 88: Approved and prescribed matters to be notified and available for inspection](sections/0088-approved-and-prescribed-matters-to-be-notified-and-available-for-inspe.md)
-- [Section 89: Application of Legislation Act 2012 to *Gazette* notices](sections/0089-application-of-legislation-act-2012-to-gazette-notices.md)
+- [Section 89: Application of Legislation Act 2012 to *Gazette* notices](sections/0089-application-of-legislation-act-2012-to-gazette-notices.md) *(repealed)*
 - [Section 89A: Notification of convictions](sections/0089a-notification-of-convictions.md)
 
 *Evidence*

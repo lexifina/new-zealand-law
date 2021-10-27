@@ -51,3 +51,5 @@ The Council's functions are—
 - Section 75(e)﻿(iv): added, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
 - Section 75(j)﻿(ii): repealed, on 27 March 2008, by section 12(3) of the Veterinarians Amendment Act 2008 (2008 No 19).
 - Section 75(j)﻿(iv): repealed, on 27 March 2008, by section 12(4) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(2): repealed, on 28 October 2021, by regulation 32 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 75(2): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
