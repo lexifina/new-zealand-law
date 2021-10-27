@@ -10,4 +10,4 @@
 
 - **(2)** A party to the marriage is, for the purposes of this section, aware that that Act applied to it if consent under section 1 of that Act to the marriage was sought before it was solemnised (whether or not notice was also given under section 2 of that Act relating to the marriage before it was solemnised).
 
-- **(3)** Subsection (2) does not limit subsection (1)(b).
+- **(3)** Subsection (2) does not limit subsection (1)﻿(b).

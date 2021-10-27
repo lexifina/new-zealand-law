@@ -1,6 +1,6 @@
 # Section 13: Imperial Laws Application Act 1988 amended
 
-- **(1)** This section consequentially amends the Imperial Laws Application Act 1988.
+- **(1)** This section consequentially amends the Imperial Laws Application Act 1988.
 
 - **(2)** In Schedule 1,—
 
