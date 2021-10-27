@@ -14,4 +14,5 @@
 
 ## History
 
+- Section 2(1)﻿(b)﻿(i): Part 2 brought into force, on 28 October 2021, by clause 2 of the Legislation (Repeals and Amendments) Act Commencement Order 2021 (LI 2021/251).
 - Section 2(1)﻿(b)﻿(ii): amended, on 25 March 2021, by section 6(2) of the Secondary Legislation Act 2021 (2021 No 7).
