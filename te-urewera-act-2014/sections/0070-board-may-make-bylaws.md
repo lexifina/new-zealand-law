@@ -50,10 +50,23 @@
 
   - **(a)** must be consistent with this Act and the management plan; and
 
-  - **(b)** must be approved by the Minister and, once approved, notified in the *Gazette* by the Minister; and
+  - **(b)** must be approved by the Minister.
 
-  - **(c)** take effect on the date specified in the *Gazette* notice.
+  - **(c)**
 
-- **(4)** Despite any other enactment, bylaws made under this section are disallowable instruments but not legislative instruments for the purpose of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** Bylaws under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(4A)** That Act applies as if—
+
+  - **(a)** the Minister were the maker of the bylaws; and
+
+  - **(b)** the bylaws were made by the Minister approving them.
 
 - **(5)** Bylaws made under the National Parks Act 1980 and applying immediately before the settlement date to Te Urewera land remain in force until they expire or are revoked under the National Parks Act 1980.
+
+## History
+
+- Section 70(3)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(3)﻿(c): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 70(4A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

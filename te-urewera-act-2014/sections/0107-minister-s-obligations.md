@@ -21,3 +21,9 @@
   - **(c)** states that the land ceases to be vested in the Crown but is held in the name of Te Urewera under, and in accordance with, this Act; and
 
   - **(d)** sets out any other matters relevant to the vesting.
+
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 107(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
