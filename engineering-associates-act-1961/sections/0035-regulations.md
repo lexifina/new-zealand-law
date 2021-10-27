@@ -24,10 +24,13 @@
 
   - **(j)** prescribing fines, not exceeding $100, and in the case of a continuing offence a further fine not exceeding $10 for every day during which the offence has continued, for the breach of any regulation made under this section.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(3)**
 
 ## History
 
 - Section 35(2)﻿(d): replaced, on 13 November 1964, by section 4 of the Engineering Associates Amendment Act 1964 (1964 No 52).
 - Section 35(2)﻿(i): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 35(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 35(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).
