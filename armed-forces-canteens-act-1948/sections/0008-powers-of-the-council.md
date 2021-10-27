@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 8(2)(aa): inserted, on 25 October 1956, by section 4(1) of the Armed Forces Canteens Amendment Act 1956 (1956 No 45).
-- Section 8(2)(b): amended, on 25 October 1956, by section 3(2) of the Armed Forces Canteens Amendment Act 1956 (1956 No 45).
+- Section 8(2)﻿(aa): inserted, on 25 October 1956, by section 4(1) of the Armed Forces Canteens Amendment Act 1956 (1956 No 45).
+- Section 8(2)﻿(b): amended, on 25 October 1956, by section 3(2) of the Armed Forces Canteens Amendment Act 1956 (1956 No 45).

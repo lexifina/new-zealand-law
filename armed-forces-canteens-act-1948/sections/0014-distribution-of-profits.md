@@ -2,7 +2,7 @@
 
 - **(1)** After such provision has been made as the Council thinks proper for liabilities, whether accrued or contingent, for reserves, and for future activities of the Council, the profits arising from the activities of the Council shall from time to time be disposed of in such manner as the Council, with the approval of the Minister, thinks fit for the benefit of—
 
-  - **(a)** members of any of Her Majesty's forces or their dependants or the dependants of deceased members; or
+  - **(a)** members of any of His Majesty's forces or their dependants or the dependants of deceased members; or
 
   - **(b)** any other persons from whom revenue has been derived by the Council;—
 
@@ -18,6 +18,7 @@
 - Section 14(1): amended, on 1 April 1990, pursuant to section 102(2) of the Defence Act 1990 (1990 No 28).
 - Section 14(1): amended, on 1 April 1990, pursuant to section 102(3) of the Defence Act 1990 (1990 No 28).
 - Section 14(1): amended, on 1 April 1990, pursuant to section 102(4) of the Defence Act 1990 (1990 No 28).
+- Section 14(1)﻿(a): editorial change made by the PCO, on 31 October 2024, under sections 86(1) and 87(d) of the Legislation Act 2019 (2019 No 58).
 - Section 14(1A): inserted, on 6 December 1962, by section 2(1) of the Armed Forces Canteens Amendment Act 1962 (1962 No 58).
 - Section 14(1A): amended, on 1 April 1990, pursuant to section 102(2) of the Defence Act 1990 (1990 No 28).
 - Section 14(1A): amended, on 1 April 1990, pursuant to section 102(3) of the Defence Act 1990 (1990 No 28).
