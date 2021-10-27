@@ -13,3 +13,9 @@
 - **(4)** Within 80 business days of the settlement date, the Minister of Fisheries must recommend to the Governor-General the making of regulations under the Fisheries Act 1996 providing for Waikato-Tainui to recommend to the Minister of Fisheries the making of bylaws restricting or prohibiting fishing on the Waikato River of fisheries managed under the Fisheries Act 1996.
 
 - **(5)** The Minister of Fisheries must make any bylaws recommended under subsection (4), unless the Minister is satisfied that the proposed bylaws would have an undue adverse effect on fishing.
+
+- **(6)** Regulations under subsection (1) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 93(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
