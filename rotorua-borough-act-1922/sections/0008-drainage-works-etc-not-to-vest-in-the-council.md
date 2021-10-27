@@ -10,4 +10,4 @@
 
 - **(4)** In the event of any conflict between the by-laws of the Council and any rules or by-laws made by the Department the latter shall prevail.
 
-- **(5)** For the purposes of the Rating Act 1908, and of section three hundred and eighty-four of the Municipal Corporations Act 1920, the works which by this section remain vested in the Department shall be deemed to be property vested in His Majesty.
+- **(5)** For the purposes of the Rating Act 1908, and of section 384 of the Municipal Corporations Act 1920, the works which by this section remain vested in the Department shall be deemed to be property vested in His Majesty.
