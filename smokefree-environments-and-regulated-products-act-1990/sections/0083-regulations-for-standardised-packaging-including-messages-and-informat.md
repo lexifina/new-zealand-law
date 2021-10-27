@@ -48,6 +48,8 @@
 
     - **(ii)** the packages for different classes of regulated product.
 
+- **(4A)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(5)** In this section, **appearance** includes—
 
   - **(a)** anything that may affect a person's senses; and
@@ -57,3 +59,4 @@
 ## History
 
 - Section 83: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 83(4A): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

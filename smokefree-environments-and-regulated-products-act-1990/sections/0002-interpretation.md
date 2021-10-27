@@ -94,7 +94,7 @@
 
   **internal area**, in relation to any premises or vehicle,—
 
-  - **(a)** means the area determined as an internal area in accordance with regulations made under section 81(3); but
+  - **(a)** means the area determined as an internal area in accordance with regulations made under section 81(1)﻿(3); but
 
   - **(b)** if those regulations are not in force, means an area within or on the premises or vehicle that, when all its doors, windows, and other closeable openings are closed, is completely or substantially enclosed by—
 
@@ -473,6 +473,7 @@
 - Section 2(1) *hospital*: repealed, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *hospital care institution*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *internal area*: replaced, on 11 November 2020, by section 5(2) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 2(1) *internal area* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *Internet sale*: inserted, on 23 July 2012, by section 7(2) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *Internet sale*: amended, on 11 November 2020, by section 5(5) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) *large retailer*: inserted, on 14 March 2018, by section 4 of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).

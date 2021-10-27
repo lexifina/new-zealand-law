@@ -14,12 +14,14 @@
 
     - **(ii)** to its purchaser at or from the place; and
 
-  - **(b)** the form of its delivery complies with any regulations made under section 81(13) that are in force.
+  - **(b)** the form of its delivery complies with any regulations made under section 81(1)﻿(13) that are in force.
 
-- **(3)** Subsection (1) does not apply to a regulated product or package that is visible in a way that complies with any relevant temporary transitional exemption regulations in force under section 81(14).
+- **(3)** Subsection (1) does not apply to a regulated product or package that is visible in a way that complies with any relevant temporary transitional exemption regulations in force under section 81(1)﻿(14).
 
 - **(4)** A person who, without reasonable excuse, contravenes subsection (1) commits an offence and is liable to a fine not exceeding $10,000.
 
 ## History
 
 - Section 37: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 37(2)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

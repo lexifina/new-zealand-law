@@ -16,6 +16,16 @@
 
 - **(3)** Any fee prescribed under this section is recoverable in any court of competent jurisdiction as a debt due to the Crown.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** If the regulations authorise the Director-General to refund or waive, under subsection (2), payment of a fee, charge, or cost payable,—
+
+  - **(a)** the instrument effecting the refund or waiver is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named notifiers or retailers; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 85: inserted, on 11 November 2020, by section 27 of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 85(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 85(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
