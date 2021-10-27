@@ -58,8 +58,11 @@
 
 - **(4)** The rules must be consistent with this Act.
 
+- **(5)** Rules under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 67(2)﻿(j): replaced, on 30 August 2013, by section 5 of the Registered Architects Amendment Act 2012 (2012 No 66).
 - Section 67(2)﻿(k): replaced, on 30 August 2013, by section 5 of the Registered Architects Amendment Act 2012 (2012 No 66).
 - Section 67(2)﻿(l): replaced, on 30 August 2013, by section 5 of the Registered Architects Amendment Act 2012 (2012 No 66).
+- Section 67(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
