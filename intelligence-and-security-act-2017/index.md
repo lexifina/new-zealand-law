@@ -366,7 +366,7 @@
 - [Section 213: Ministerial policy statements applying to both intelligence and security agencies](sections/0213-ministerial-policy-statements-applying-to-both-intelligence-and-securi.md)
 - [Section 214: Duration of ministerial policy statement](sections/0214-duration-of-ministerial-policy-statement.md)
 - [Section 215: Publication of ministerial policy statements](sections/0215-publication-of-ministerial-policy-statements.md)
-- [Section 216: Status of ministerial policy statements](sections/0216-status-of-ministerial-policy-statements.md)
+- [Section 216: Status of ministerial policy statements](sections/0216-status-of-ministerial-policy-statements.md) *(repealed)*
 
 *Security records*
 

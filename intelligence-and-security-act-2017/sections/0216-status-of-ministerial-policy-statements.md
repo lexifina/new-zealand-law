@@ -1,11 +1,7 @@
 # Section 216: Status of ministerial policy statements
 
-A ministerial policy statement is—
+*[repealed]*
 
-- **(a)** not—
+## History
 
-  - **(i)** a legislative instrument for the purposes of the Legislation Act 2012; or
-
-  - **(ii)** a disallowable instrument for the purposes of the Legislation Act 2012; and
-
-- **(b)** not required to be presented to the House of Representatives under section 41 of the Legislation Act 2012.
+- Section 216: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -34,11 +34,7 @@
 
 - **(5)** An exemption must be granted by notice in writing and may be subject to any terms and conditions specified by the agency.
 
-- **(6)** An exemption is not—
-
-  - **(a)** a legislative instrument for the purposes of the Legislation Act 2012; or
-
-  - **(b)** a disallowable instrument for the purposes of the Legislation Act 2012.
+- **(6)**
 
 - **(7)** In this section and section 45(2)﻿(g), **officer**, in relation to an entity, means—
 
@@ -49,3 +45,4 @@
 ## History
 
 - Section 42(2)﻿(a)﻿(ii): amended, on 7 August 2020, by section 135 of the Public Service Act 2020 (2020 No 40).
+- Section 42(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
