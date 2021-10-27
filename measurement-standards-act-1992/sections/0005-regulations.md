@@ -13,3 +13,9 @@
   - **(e)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
 
 - **(2)** The National Standards Regulations 1976 (SR 1976/239) are hereby deemed to have been made under this section, and may be amended or revoked accordingly.
+
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 5(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
