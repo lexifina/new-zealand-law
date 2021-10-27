@@ -4,4 +4,4 @@
 
 - **(2)** An appointment of a Tangata Tiaki/Kaitiaki under section 24 is to be treated as if it were an appointment under regulation 21 of the Fisheries (South Island Customary Fishing) Regulations 1999 in accordance with those regulations.
 
-- **(3)** Regulation 22(1)(a) and (b) and (2) of the Fisheries (South Island Customary Fishing) Regulations 1999 does not apply to the mātaitai reserves.
+- **(3)** Regulation 22(1)﻿(a) and (b) and (2) of the Fisheries (South Island Customary Fishing) Regulations 1999 does not apply to the mātaitai reserves.

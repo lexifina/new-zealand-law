@@ -14,8 +14,6 @@ In regulation 8, insert in its appropriate alphabetical order:
 
 **albacore** means a fish of the species *Thunnus alalunga*
 
-.
-
 ### New regulations 123A and 123B and cross-heading
 
 After regulation 123, insert:
@@ -168,7 +166,7 @@ After regulation 159, insert:
 
   - **(c)** in the case of spiny rock lobsters held on board or landed from a vessel, the spiny rock lobsters were held in containers or bags that comply with subclause (3).
 
-- **(3)** For the purposes of subclause (2)(c), the containers or bags must—
+- **(3)** For the purposes of subclause (2)﻿(c), the containers or bags must—
 
   - **(a)** contain only spiny rock lobsters taken on a single day; and
 
@@ -195,8 +193,6 @@ In Schedule 17, clause 1, insert in its appropriate alphabetical order:
 - **(d)** proceeding in a straight line in a north-westerly direction to a point on the mean high-water mark approximately 300 m north of the mouth of the Conway River (at 42°36.909′S and 173°28.173′E); then
 
 - **(e)** proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
-
-.
 
 ### Schedule 19
 

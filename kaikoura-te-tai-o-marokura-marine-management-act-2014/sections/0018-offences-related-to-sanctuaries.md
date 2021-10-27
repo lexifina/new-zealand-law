@@ -2,7 +2,7 @@
 
 - **(1)** A person commits an offence who—
 
-  - **(a)** fails to comply with a restriction imposed in respect of a sanctuary by a *Gazette* notice under section 15(1); or
+  - **(a)** fails to comply with a restriction imposed in respect of a sanctuary by a notice under section 15(1); or
 
   - **(b)** makes any false or misleading statement in any application to the Director-General for an exemption from a restriction.
 
@@ -13,3 +13,7 @@
   - **(a)** in the case of an individual, imprisonment for a term not exceeding 5 years or a fine not exceeding $300,000, or both:
 
   - **(b)** in the case of a body corporate, a fine not exceeding $300,000.
+
+## History
+
+- Section 18(1)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

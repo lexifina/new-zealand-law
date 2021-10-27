@@ -1,6 +1,6 @@
 # Section 19: Application of Marine Mammals Protection Act 1978: offences and enforcement
 
-- **(1)** The following provisions of the Marine Mammals Protection Act 1978 apply, with any necessary modifications, to a sanctuary as if the sanctuary were a marine mammal sanctuary declared by a notice in the *Gazette* given under section 22 of that Act:
+- **(1)** The following provisions of the Marine Mammals Protection Act 1978 apply, with any necessary modifications, to a sanctuary as if the sanctuary were a marine mammal sanctuary declared by a notice given under section 22 of that Act:
 
   - **(a)** section 22(5) (powers of constables and rangers):
 
@@ -20,15 +20,15 @@
 
 - **(3)** For the purposes of subsections (1) and (2),—
 
-  - **(a)** a breach of a restriction imposed by a *Gazette* notice under section 15(1) is to be treated as a breach of the Marine Mammals Protection Act 1978; and
+  - **(a)** a breach of a restriction imposed by a notice under section 15(1) is to be treated as a breach of the Marine Mammals Protection Act 1978; and
 
   - **(b)** an offence against section 18 is to be treated as an offence against the Marine Mammals Protection Act 1978.
 
 - **(4)** Subsections (5) and (6) apply where any person causes an officer to incur any expense—
 
-  - **(a)** by that person failing to comply with or acting in contravention of any restriction imposed by a *Gazette* notice under section 15(1); or
+  - **(a)** by that person failing to comply with or acting in contravention of any restriction imposed by a notice under section 15(1); or
 
-  - **(b)** by that person failing to comply with or acting in contravention of any order, direction, requirement, or condition reasonably and properly given or imposed in accordance with this subpart or by a *Gazette* notice under section 15(1).
+  - **(b)** by that person failing to comply with or acting in contravention of any order, direction, requirement, or condition reasonably and properly given or imposed in accordance with this subpart or by a notice under section 15(1).
 
 - **(5)** The person must reimburse the Crown for the amount of the expense that—
 
@@ -37,3 +37,10 @@
   - **(b)** the officer would not otherwise have incurred.
 
 - **(6)** The amount is recoverable from the person as a debt due to the Crown.
+
+## History
+
+- Section 19(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 19(3)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 19(4)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 19(4)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

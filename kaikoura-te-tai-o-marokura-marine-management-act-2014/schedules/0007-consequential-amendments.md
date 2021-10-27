@@ -6,11 +6,9 @@
 
 ### Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72)
 
-After section 7(2)(g), insert:
+After section 7(2)﻿(g), insert:
 
 - **(ga)** Kaikōura (Te Tai o Marokura) Marine Management Act 2014:
-
-.
 
 ### Part 2: Amendment to regulations
 

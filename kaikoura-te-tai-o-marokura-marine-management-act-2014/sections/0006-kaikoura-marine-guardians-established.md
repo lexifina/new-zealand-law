@@ -10,7 +10,7 @@
 
   - **(b)** disestablish the Kaikōura Marine Guardians.
 
-- **(4)** Before appointing or removing any member of the Kaikōura Marine Guardians in accordance with subsection (3)(a), the Ministers must be satisfied that, following the appointment or removal, the following interests and areas of expertise will be represented on the advisory committee:
+- **(4)** Before appointing or removing any member of the Kaikōura Marine Guardians in accordance with subsection (3)﻿(a), the Ministers must be satisfied that, following the appointment or removal, the following interests and areas of expertise will be represented on the advisory committee:
 
   - **(a)** Te Rūnanga o Ngāi Tahu; and
 
