@@ -4,7 +4,7 @@
 
 - **(2)** The right to recover any levy as a Crown debt shall not be affected by the fact that a bond or security has been given for the payment of the levy or that no proper assessment of the levy has been made in due course or that a deficient assessment of the levy has been made.
 
-- **(3)** Without in any way derogating from the Income Tax Act 2007 or the Tax Administration Act 1994, the provisions of section RA 7 of the Income Tax Act 2007, and sections 156 and 158 to 164 of the Tax Administration Act 1994, as far as they are applicable and with the necessary modifications, shall have effect as if they formed part of this Act and as if—
+- **(3)** Without in any way derogating from the Income Tax Act 2007 or the Tax Administration Act 1994, the provisions of section RA 7 of the Income Tax Act 2007, and sections 156 and 158 to 164 of the Tax Administration Act 1994, as far as they are applicable and with the necessary modifications, shall have effect as if they formed part of this Act and as if—
 
   - **(a)** every reference in those provisions to income tax or to tax were a reference to a levy; and
 
@@ -19,7 +19,7 @@
 ## History
 
 - Section 17(1): amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
-- Section 17(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 17(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 17(3): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 17(3)﻿(b): amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
 - Section 17(3)﻿(c): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).

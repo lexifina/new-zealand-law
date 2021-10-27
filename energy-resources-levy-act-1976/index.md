@@ -12,7 +12,7 @@
 
 - [Section 4: Levy on natural gas and coal](sections/0004-levy-on-natural-gas-and-coal.md)
 - [Section 5: Rates of levy may be altered by Order in Council](sections/0005-rates-of-levy-may-be-altered-by-order-in-council.md)
-- [Section 5A: Orders are confirmable instruments](sections/0005a-orders-are-confirmable-instruments.md)
+- [Section 5A: Orders are confirmable instruments](sections/0005a-orders-are-confirmable-instruments.md) *(repealed)*
 - [Section 6: Exemptions from levy](sections/0006-exemptions-from-levy.md)
 - [Section 7: Levy on certain energy resources may be remitted or reduced by Order in Council](sections/0007-levy-on-certain-energy-resources-may-be-remitted-or-reduced-by-order-i.md)
 
