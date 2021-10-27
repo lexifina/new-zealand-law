@@ -16,12 +16,13 @@
 
 - **(3)** The pathologist must notify the coroner if the pathologist retains, or intends to retain, a part or sample under subsection (2)﻿(a).
 
-- **(4)** In this section, **minute**, in relation to a body part or bodily sample, has the meaning given by the Secretary by notice in the *Gazette* (both printed and online versions).
+- **(4)** In this section, **minute**, in relation to a body part or bodily sample, has the meaning given by the Secretary by notice.
 
-- **(5)** A notice under subsection (4) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** A notice under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 48(3): inserted, on 21 July 2016, by section 31 of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 48(4): inserted, on 21 July 2016, by section 31 of the Coroners Amendment Act 2016 (2016 No 29).
-- Section 48(5): inserted, on 21 July 2016, by section 31 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 48(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
