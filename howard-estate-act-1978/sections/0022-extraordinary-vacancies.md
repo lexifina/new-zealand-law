@@ -14,7 +14,7 @@
 
   his office shall become vacant and that vacancy shall be deemed to be an extraordinary vacancy.
 
-- **(2)** Notwithstanding subsection (1)(b), where any member becomes disqualified for appointment by virtue of his having been sentenced to a term of imprisonment in respect of any offence for which he has been convicted, the following provisions shall apply:
+- **(2)** Notwithstanding subsection (1)﻿(b), where any member becomes disqualified for appointment by virtue of his having been sentenced to a term of imprisonment in respect of any offence for which he has been convicted, the following provisions shall apply:
 
   - **(a)** his office shall not become vacant until the time for appealing against the conviction or the sentence has expired and, where he has appealed against the conviction, the sentence, or both, until the appeal has been determined:
 

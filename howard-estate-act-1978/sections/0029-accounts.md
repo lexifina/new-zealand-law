@@ -12,4 +12,4 @@
 
 - Section 29(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 29(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 29(2)(a): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 29(2)﻿(a): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

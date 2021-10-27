@@ -18,6 +18,6 @@
 
 - Section 28 heading: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 28(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 28(2)(a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 28(2)(b): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 28(2)(b)(ii): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 28(2)﻿(a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 28(2)﻿(b): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 28(2)﻿(b)﻿(ii): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

@@ -18,13 +18,13 @@
 
 - **(3)** Every person who was a member immediately before the commencement of this Act shall, unless he sooner vacates his office under section 22(1), continue in office as a member until the expiration of the term for which he was appointed, but may from time to time be reappointed.
 
-- **(4)** Every person who, immediately before the commencement of Schedule 16 of the Local Government Act 2002, was a member who held office under subsection (1)(c) or subsection (1)(d), is, unless he or she sooner vacates his or her office under section 22(1), to continue in office as a member until the expiration of the term for which he or she was appointed, but may from time to time be reappointed.
+- **(4)** Every person who, immediately before the commencement of Schedule 16 of the Local Government Act 2002, was a member who held office under subsection (1)﻿(c) or subsection (1)﻿(d), is, unless he or she sooner vacates his or her office under section 22(1), to continue in office as a member until the expiration of the term for which he or she was appointed, but may from time to time be reappointed.
 
 ## History
 
 - Section 19(1): amended, on 17 December 1985, by section 2(2) of the Howard Estate Amendment Act 1985 (1985 No 178).
-- Section 19(1)(b): substituted, on 16 December 1988, by section 2(1) of the Howard Estate Amendment Act 1988 (1988 No 190).
-- Section 19(1)(c): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 19(1)(d): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 19(1)(f): added, on 17 December 1985, by section 2(1) of the Howard Estate Amendment Act 1985 (1985 No 178).
+- Section 19(1)﻿(b): substituted, on 16 December 1988, by section 2(1) of the Howard Estate Amendment Act 1988 (1988 No 190).
+- Section 19(1)﻿(c): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 19(1)﻿(d): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 19(1)﻿(f): added, on 17 December 1985, by section 2(1) of the Howard Estate Amendment Act 1985 (1985 No 178).
 - Section 19(4): added, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

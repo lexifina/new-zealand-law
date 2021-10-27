@@ -1,6 +1,6 @@
 # Schedule 2: Regulations and Orders in Council revoked
 
-*Made under s 34(2)*
+*Made under s 34(2)*
 
 Howard Estate Advisory Board Regulations 1928 (*Gazette* 1928 Vol III, p 2835)
 

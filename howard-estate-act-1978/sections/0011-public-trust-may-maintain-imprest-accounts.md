@@ -4,7 +4,7 @@
 
 - **(2)** Without the prior approval of the Minister, no more than $500 shall be held in any such account.
 
-- **(3)** No money shall be withdrawn from any such account except by cheque signed by a person appointed under section 5(1)(g) who has been authorised in that behalf by Public Trust.
+- **(3)** No money shall be withdrawn from any such account except by cheque signed by a person appointed under section 5(1)﻿(g) who has been authorised in that behalf by Public Trust.
 
 ## History
 
