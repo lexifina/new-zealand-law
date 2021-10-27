@@ -64,6 +64,14 @@
 
 - **(4)** The Minister must, at least once in every period of 4 financial years, commence a review of fees and charges set under subsection (1)﻿(e).
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If regulations authorise a person to grant exemptions, waivers, refunds, or discounts referred to in subsection (1)﻿(h),—
+
+  - **(a)** an instrument granting an exemption or a waiver, refund, or discount is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 61(1)﻿(aaa): inserted, on 22 October 2018, by section 46(1) of the Overseas Investment Amendment Act 2018 (2018 No 25).
@@ -89,3 +97,5 @@
 - Section 61(2): replaced, on 22 October 2018, by section 46(6) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(3): inserted, on 16 June 2020, by section 48(2) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 61(4): inserted, on 5 July 2021, by section 25(7) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 61(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 61(6): inserted, on 28 October 2021, by regulation 112 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

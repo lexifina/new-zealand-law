@@ -4,9 +4,9 @@ The Minister may revoke a direction order if the Minister is satisfied that—
 
 - **(a)** 1 or more of the following events or matters have occurred in connection with the direction order or the call-in transaction that the order relates to:
 
-  - **(i)** a notice under section 85 or 86 or any information provided under section 87(2) contained a statement that was false or misleading in any material particular or any material omission:
+  - **(i)** a notice under section 85 or 86 or any information provided under section 87(5) contained a statement that was false or misleading in any material particular or any material omission:
 
-  - **(ii)** a notice under section 85 or 86 or any information provided under section 87(2) provided the Minister with a document that was false or misleading in any material particular:
+  - **(ii)** a notice under section 85 or 86 or any information provided under section 87(5) provided the Minister with a document that was false or misleading in any material particular:
 
   - **(iii)** a person has breached a condition of a direction order:
 

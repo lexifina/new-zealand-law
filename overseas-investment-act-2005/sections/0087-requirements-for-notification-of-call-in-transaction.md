@@ -8,13 +8,9 @@
 
   - **(c)** authorising the notification to be given on behalf of the overseas person or associate referred to in section 85(2) or 86(2) (including the manner for doing so).
 
-- **(2)** The regulator must—
+- **(2)** A notice under subsection (1) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** notify the making of the notice in the *Gazette*; and
-
-  - **(b)** publish the notice on an Internet site maintained by, or on behalf of, the regulator.
-
-- **(3)** The notice is a disallowable instrument but not a legislative instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
 
 - **(4)** The regulator may, by notice in writing, require 1 or more persons giving a notification under section 85 or 86 to provide a statutory declaration verifying that the information contained in the notification is true and correct.
 
@@ -27,6 +23,8 @@
 - Section 87: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(1): amended, on 7 June 2021, by section 53(9) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(1)﻿(c): amended, on 7 June 2021, by section 53(10) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 87(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 87(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 87(4): amended, on 7 June 2021, by section 53(9) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(5): amended, on 7 June 2021, by section 53(9) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 87(6): amended, on 7 June 2021, by section 53(9) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).

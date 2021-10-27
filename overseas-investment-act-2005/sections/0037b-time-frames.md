@@ -10,6 +10,9 @@
 
 - **(3)** In particular, no form of monetary compensation or relief, or injunctive relief, is available as a remedy if the time frames are not met.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 37B: inserted, on 16 June 2020, by section 25 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 37B(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

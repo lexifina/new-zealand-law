@@ -14,7 +14,7 @@
 
   - **(a)** be in writing; and
 
-  - **(b)** contain any other information specified by the Minister by notice in the *Gazette*.
+  - **(b)** contain any other information specified by the Minister by notice.
 
 ### Notice to regulator of investment or prospective investment
 
@@ -24,7 +24,7 @@
 
   - **(a)** be in writing; and
 
-  - **(b)** contain any information specified by the Minister by notice in the *Gazette*; and
+  - **(b)** contain any information specified by the Minister by notice; and
 
   - **(c)** be accompanied by a copy of the notice given under subsection (2).
 
@@ -34,6 +34,11 @@
 
 - **(7)** In this section, an **investor** is a person who, under a call-in transaction or a transaction of national interest, acquires sensitive assets that relate to a critical direct supplier.
 
+- **(8)** A notice under subsection (3)﻿(b) or (5)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 20E: inserted, on 16 June 2020, by section 17 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 20E(3)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20E(5)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20E(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

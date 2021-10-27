@@ -22,6 +22,9 @@
 
 - **(3)** The Commissioner may treat information obtained under this section as information obtained for the purposes of administering the Inland Revenue Acts.
 
+- **(4)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 38A: inserted, on 5 July 2021, by section 22 of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 38A(4): inserted, on 28 October 2021, by regulation 111 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

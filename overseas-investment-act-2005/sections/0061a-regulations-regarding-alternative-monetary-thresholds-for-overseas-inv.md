@@ -26,6 +26,9 @@
 
 - **(5)** Regulations made under subsection (1) may be made only to implement obligations in an international agreement that has entered into force for New Zealand.
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 61A: inserted, on 30 December 2018, by section 69 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 61A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

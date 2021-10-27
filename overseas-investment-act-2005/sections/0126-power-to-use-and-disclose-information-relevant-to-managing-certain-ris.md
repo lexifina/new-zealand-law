@@ -64,8 +64,11 @@
 
 - **(9)** Subsection (1) does not limit a disclosing agency from using any other lawful means to disclose information (whether personal information or other information).
 
+- **(10)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 126: inserted, on 16 June 2020, by section 52 of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 126(3): replaced, on 5 July 2021, by section 30(1) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 126(9): inserted, on 5 July 2021, by section 30(2) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 126(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

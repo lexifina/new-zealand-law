@@ -10,14 +10,12 @@
 
   - **(d)** authorising the statement to be made and provided on A’s behalf (including the manner for doing so).
 
-- **(2)** The regulator must—
+- **(2)** The notice is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** notify the making of the notice in the *Gazette*; and
-
-  - **(b)** publish the notice on an Internet site maintained by, or on behalf of, the regulator.
-
-- **(3)** The notice is a disallowable instrument but not a legislative instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
 
 ## History
 
 - Section 51B: inserted, on 22 October 2018, by section 43 of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 51B(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 51B(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

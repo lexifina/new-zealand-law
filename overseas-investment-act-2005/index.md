@@ -96,7 +96,7 @@
 - [Section 32: Delegation by relevant Minister or Ministers](sections/0032-delegation-by-relevant-minister-or-ministers.md)
 - [Section 33: Rules that apply to delegation under this Act or regulations](sections/0033-rules-that-apply-to-delegation-under-this-act-or-regulations.md)
 - [Section 34: Ministerial directive letter](sections/0034-ministerial-directive-letter.md)
-- [Section 35: Ministerial directive letter must be published, etc](sections/0035-ministerial-directive-letter-must-be-published-etc.md)
+- [Section 35: Ministerial directive letter must be published, etc](sections/0035-ministerial-directive-letter-must-be-published-etc.md) *(repealed)*
 - [Section 36: Regulator may issue guidelines](sections/0036-regulator-may-issue-guidelines.md)
 - [Section 37: Regulator must keep list of reserves, parks, and other sensitive areas](sections/0037-regulator-must-keep-list-of-reserves-parks-and-other-sensitive-areas.md) *(repealed)*
 - [Section 37A: Regulator must publish list of sensitive adjoining land relating to collective group of Māori](sections/0037a-regulator-must-publish-list-of-sensitive-adjoining-land-relating-to-co.md)
