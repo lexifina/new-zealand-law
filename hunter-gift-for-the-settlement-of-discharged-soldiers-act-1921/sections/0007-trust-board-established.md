@@ -1,16 +1,16 @@
 # Section 7: Trust Board established
 
-- **(1)** There is hereby established for the administration of the Hunter Trust Account a Board to be known as the Hunter Soldiers Assistance Trust Board (hereinafter referred to as the Board).
+- **(1)** There is hereby established for the administration of the Hunter Trust Account a Board to be known as the Hunter Soldiers Assistance Trust Board (hereinafter referred to as the *Board*).
 
 - **(2)** The Board shall consist of—
 
-  - **(a)** The Director-General of Lands, who shall be the Chairman of the Board:
+  - **(a)** the Director-General of Lands, who shall be the Chairman of the Board:
 
-  - **(b)** Two other persons to be appointed from time to time by the Minister of Lands to hold office during his pleasure.
+  - **(b)** 2 other persons to be appointed from time to time by the Minister of Lands to hold office during his pleasure.
 
 - **(3)** One of the persons appointed under paragraph (b) of the last preceding subsection shall, if the donor so requires, be appointed on his recommendation or on the recommendation of such other person or body as he may from time to time appoint:
 
-  Provided that the appointment of any member or the validity of the constitution of the Board shall not be questioned on the ground that the provisions of this subsection have not been complied with.
+  provided that the appointment of any member or the validity of the constitution of the Board shall not be questioned on the ground that the provisions of this subsection have not been complied with.
 
 - **(4)** In the absence of the Chairman from any meeting of the Board the members present shall determine which of them shall be the Chairman of that meeting.
 
@@ -22,6 +22,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1989, by section 86(1) Public Finance Act 1989 (1989 No 44) by inserting the word Hunter.
-- Subsection (2)(a) was amended by section 65(1) Conservation Act 1987 (1987 No 65) by substituting the words Director-General of Lands for the words Commissioner of Crown lands for the time being of the Land District of Hawke's Bay.
-- Subsection (7) was inserted by section 10(1) Fees and Travelling Allowances Act 1951 (1951 No 79).
+- Section 7(1): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 7(2)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 7(7): inserted, on 1 April 1952, by section 10(1) of the Fees and Travelling Allowances Act 1951 (1951 No 79).

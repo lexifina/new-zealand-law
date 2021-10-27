@@ -4,12 +4,13 @@
 
 - **(2)** In addition to the money referred to in the last preceding subsection, there shall from time to time be paid into the Hunter Trust Account—
 
-  - **(a)** All money hereafter derived from the sale or lease or other disposal of any of the lands to which this Act relates:
+  - **(a)** all money hereafter derived from the sale or lease or other disposal of any of the lands to which this Act relates:
 
-  - **(b)** All money received in repayment of principal or as interest in respect of loans granted pursuant to section 8 hereof:
+  - **(b)** all money received in repayment of principal or as interest in respect of loans granted pursuant to section 8:
 
-  - **(c)** Any other money lawfully payable into the said account.
+  - **(c)** any other money lawfully payable into the said account.
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 1 July 1989, by section 86(1) Public Finance Act 1989 (1989 No 44) by inserting the word Hunter.
+- Section 5(1): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 5(2): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
