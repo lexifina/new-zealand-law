@@ -31,3 +31,9 @@
     - **(iii)** to provide practical assistance if assistance is requested.
 
 - **(4)** The Ministry must service the SCENZ Group.
+
+- **(5)** Standards under subsection (3)﻿(g)﻿(i) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 25(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
