@@ -457,7 +457,7 @@
 
 - [Section 215: Regulations](sections/0215-regulations.md)
 - [Section 216: Transitional regulations](sections/0216-transitional-regulations.md) *(repealed)*
-- [Section 217: Application of Legislation Act 2012](sections/0217-application-of-legislation-act-2012.md)
+- [Section 217: Application of Legislation Act 2012](sections/0217-application-of-legislation-act-2012.md) *(repealed)*
 
 *Savings and transitional provisions*
 
