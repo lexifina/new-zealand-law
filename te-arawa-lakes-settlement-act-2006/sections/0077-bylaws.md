@@ -16,6 +16,11 @@
 
 - **(2)** A restriction or prohibition imposed on individuals by bylaws made under this subpart applies generally to all persons fishing in the Te Arawa fisheries area.
 
-- **(3)** Bylaws made under this subpart do not come into force and are of no effect until the date specified in the bylaws approved by the Minister and published in the *Gazette* in accordance with section 79.
+- **(3)** Bylaws made under this subpart do not come into force and are of no effect until the date specified in the bylaws approved by the Minister and published in accordance with section 79.
 
-- **(4)** The publication in the *Gazette* of bylaws purporting to have been approved under section 79 is conclusive evidence that the bylaws have been duly made and approved under this subpart.
+- **(4)** The publication of bylaws purporting to have been approved under section 79 is conclusive evidence that the bylaws have been duly made and approved under this subpart.
+
+## History
+
+- Section 77(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

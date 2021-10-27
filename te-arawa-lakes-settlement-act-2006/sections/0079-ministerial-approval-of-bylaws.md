@@ -18,7 +18,7 @@
 
 - **(3)** In making a determination under subsection (2), the Minister of Fisheries must take into account the statement provided by the Trustees of the Te Arawa Lakes Trust under subsection (1)﻿(b)﻿(i).
 
-- **(4)** When the Minister of Fisheries approves bylaws under subsection (2), the Minister must, as soon as practicable, publish the approved bylaws in the *Gazette*.
+- **(4)**
 
 - **(5)** If the Minister of Fisheries rejects a bylaw under subsection (2), the Minister must notify the Trustees of the Te Arawa Lakes Trust in writing of that decision.
 
@@ -27,3 +27,17 @@
   - **(a)** provided for in subsection (2) or section 78(2); or
 
   - **(b)** specified in any regulations made under section 74(1).
+
+- **(7)** Bylaws approved under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(8)** That Act applies as if—
+
+  - **(a)** the Minister were the maker of the bylaws; and
+
+  - **(b)** the bylaws were made by the Minister approving them.
+
+## History
+
+- Section 79(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 79(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 79(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
