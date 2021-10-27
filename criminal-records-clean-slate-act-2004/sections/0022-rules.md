@@ -14,6 +14,8 @@
 
 - **(3)** In the absence of any rules under this section, or in any situation not covered by any of those rules, the rules in relation to civil proceedings for the time being in force under the District Court Act 2016 or the Senior Courts Act 2016 (whichever is applicable) apply, with all necessary modifications, to the practice and procedure of courts under this Act.
 
+- **(4)** *See* section 148 of the Senior Courts Act 2016 and section 228 of the District Court Act 2016, which provide that court rules are secondary legislation.
+
 ## History
 
 - Section 22(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
@@ -23,3 +25,4 @@
 - Section 22(2): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 22(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 22(3): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+- Section 22(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

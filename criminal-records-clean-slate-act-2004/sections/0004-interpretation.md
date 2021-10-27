@@ -212,9 +212,9 @@ In this Act, unless the context otherwise requires,—
 
 **traffic offence** includes—
 
-- **(a)** any offence against the Land Transport Act 1998, the Transport Act 1962, the Transport Act 1949, the Motor Vehicles Act 1924, the Motor Regulation Act 1908, or against any regulation, rule, or bylaw made under any of those Acts; and
+- **(a)** any offence against the Land Transport Act 1998, the Transport Act 1962, the Transport Act 1949, the Motor Vehicles Act 1924, the Motor Regulation Act 1908, or against any secondary legislation made under any of those Acts; and
 
-- **(b)** any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of vehicles or parking places or transport stations
+- **(b)** any offence against any secondary legislation made under any other Act if the offence relates to the use of vehicles or parking places or transport stations
 
 **use** in relation to a criminal record, means to make a decision in relation to the record, or take any action in reliance on the record.
 
@@ -237,3 +237,5 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 4 *security officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4 *specified offence*: substituted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 4 *traffic offence* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4 *traffic offence* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
