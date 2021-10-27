@@ -46,4 +46,4 @@ that is required to inquire into and report upon any matter of particular intere
 
 ## History
 
-- Section 4 *legal proceedings* paragraph (c): replaced, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
+- Section 4 *legal proceedings* paragraph (c): replaced, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
