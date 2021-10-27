@@ -8,4 +8,4 @@ The application for registration of a company under the Companies Act 1993 that 
 
 - **(c)** 2 members of the Board may sign the application and any other documents required to accompany it:
 
-- **(d)** section 12(1)(d)(i) does not apply to a person's shares in the company.
+- **(d)** section 12(1)﻿(d)﻿(i) does not apply to a person's shares in the company.
