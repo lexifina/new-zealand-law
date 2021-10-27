@@ -25,3 +25,9 @@
   - **(c)** any other responsible officer.
 
 - **(5)** Subsection (4) does not apply to Matawhaura (part of the Lake Rotoiti Scenic Reserve) upon the vesting of that site under section 119(3).
+
+- **(6)** The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+## History
+
+- Section 64(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

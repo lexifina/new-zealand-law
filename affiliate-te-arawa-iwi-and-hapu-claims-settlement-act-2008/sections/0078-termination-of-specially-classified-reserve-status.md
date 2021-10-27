@@ -9,3 +9,9 @@
   - **(b)** the reservation of all or part of the specially classified reserve as a reserve is revoked.
 
 - **(3)** The Minister of Conservation must consult with the trustees before deciding whether or not to revoke the reservation of all or part of a specially classified reserve.
+
+- **(4)** The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+## History
+
+- Section 78(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
