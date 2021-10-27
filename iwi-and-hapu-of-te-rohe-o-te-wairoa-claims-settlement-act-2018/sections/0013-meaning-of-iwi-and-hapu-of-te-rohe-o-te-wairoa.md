@@ -20,7 +20,7 @@
 
     - **(iii)** any other recognised ancestor of a group referred to in subsection (1)﻿(c); and
 
-  - **(b)** exercised the customary rights predominantly in relation to the area of interest at any time after 6 February 1840
+  - **(b)** exercised the customary rights predominantly in relation to the area of interest at any time after 6 February 1840
 
   **area of interest** means the area shown as the iwi and hapū of Te Rohe o Te Wairoa area of interest in part 1 of the attachments
 
