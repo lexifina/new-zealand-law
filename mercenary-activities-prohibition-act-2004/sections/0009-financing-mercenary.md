@@ -2,9 +2,9 @@
 
 - **(1)** Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who, without lawful justification or reasonable excuse, provides funds intending that those funds be used, or knowing that they are to be used, in full or in part,—
 
-  - **(a)** to enable a person who is a mercenary of the kind described in section 5(1)(a) to take part in hostilities in an armed conflict; or
+  - **(a)** to enable a person who is a mercenary of the kind described in section 5(1)﻿(a) to take part in hostilities in an armed conflict; or
 
-  - **(b)** to enable a person who is a mercenary of the kind described in section 5(1)(b) to take part in a concerted act of violence.
+  - **(b)** to enable a person who is a mercenary of the kind described in section 5(1)﻿(b) to take part in a concerted act of violence.
 
 - **(2)** In subsection (1), **funds**—
 

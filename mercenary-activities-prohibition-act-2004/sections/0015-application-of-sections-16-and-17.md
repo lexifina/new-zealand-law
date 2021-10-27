@@ -8,7 +8,7 @@
 
   - **(b)** State Party in relation to which the offence was directed or attempted; and
 
-  - **(c)** State Party in relation to which any person against whom the offence was directed or attempted is a person of the kind referred to in article 10(2)(c) of the Mercenaries Convention; and
+  - **(c)** State Party in relation to which any person against whom the offence was directed or attempted is a person of the kind referred to in article 10(2)﻿(c) of the Mercenaries Convention; and
 
   - **(d)** State Party—
 

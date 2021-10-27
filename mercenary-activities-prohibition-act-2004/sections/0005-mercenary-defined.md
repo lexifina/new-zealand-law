@@ -20,7 +20,7 @@
 
 - **(2)** A person is not a mercenary—
 
-  - **(a)** within the meaning of subsection (1)(a) if he or she is—
+  - **(a)** within the meaning of subsection (1)﻿(a) if he or she is—
 
     - **(i)** a citizen of a party to the armed conflict or ordinarily resident in territory controlled by a party to the armed conflict; or
 
@@ -28,7 +28,7 @@
 
     - **(iii)** sent by a State that is not a party to the armed conflict on official duty as a member of its armed forces:
 
-  - **(b)** within the meaning of subsection (1)(b) if he or she is—
+  - **(b)** within the meaning of subsection (1)﻿(b) if he or she is—
 
     - **(i)** a citizen of, or ordinarily resident in, the State against which the concerted act of violence is directed; or
 
@@ -36,7 +36,7 @@
 
     - **(iii)** a member of the armed forces of the State on whose territory the concerted act of violence is undertaken.
 
-- **(3)** A person is not a mercenary within the meaning of subsection (1)(a) or subsection (1)(b) if he or she is taking part in—
+- **(3)** A person is not a mercenary within the meaning of subsection (1)﻿(a) or subsection (1)﻿(b) if he or she is taking part in—
 
   - **(a)** a peace support mission—
 
