@@ -1,18 +1,10 @@
 # Section 23: Further provisions relating to fees and levies
 
-- **(1)** Every notice under any of sections 20 to 22 comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice in the *Gazette*.
+- **(1)** Every notice under any of sections 20 to 22 comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice under the Legislation Act 2019.
 
-- **(2)** A notice under any of sections 20 to 22 is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(2)**
 
-- **(3)** The Authority must ensure that an up-to-date version of each notice that the authority has published under any of sections 20 to 22 is—
-
-  - **(a)** available on the Authority’s website; and
-
-  - **(b)** available at the office of the Authority during business hours, so that members of the public may—
-
-    - **(i)** inspect the notice free of charge; or
-
-    - **(ii)** obtain a photocopy of the notice for a reasonable fee.
+- **(3)**
 
 - **(4)** Every levy imposed by the Authority under sections 20 to 22, is payable, and recoverable as a debt due, to the Authority.
 
@@ -22,4 +14,6 @@
 
 ## History
 
-- Section 23(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 23(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23(2): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -43,7 +43,7 @@
 - [Section 16: Consultation in relation to practice rules](sections/0016-consultation-in-relation-to-practice-rules.md)
 - [Section 17: Criteria in relation to approval of practice rules by Minister](sections/0017-criteria-in-relation-to-approval-of-practice-rules-by-minister.md)
 - [Section 18: Power of Minister to amend practice rules](sections/0018-power-of-minister-to-amend-practice-rules.md)
-- [Section 19: Further provisions relating to practice rules](sections/0019-further-provisions-relating-to-practice-rules.md)
+- [Section 19: Further provision relating to practice rules and amendments](sections/0019-further-provision-relating-to-practice-rules-and-amendments.md)
 
 *Fees and levies*
 

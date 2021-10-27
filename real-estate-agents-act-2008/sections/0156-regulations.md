@@ -46,7 +46,10 @@
 
   - **(b)** has consulted with representatives of organisations that, in the opinion of the Minister, have an interest in the proposed exemption.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 156(1)﻿(g): amended: on 14 November 2018, by section 253 of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 156(1)﻿(j): repealed, on 7 July 2010, by section 5 of the Real Estate Agents Amendment Act 2010 (2010 No 82).
+- Section 156(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
