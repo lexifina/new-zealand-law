@@ -26,6 +26,9 @@
 
   - **(e)** make special provision in relation to existing funds within the meaning of section 5(2) of the Trustee Companies Amendment Act 2002.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 47A: inserted, on 27 November 2002, by section 8 of the Trustee Companies Amendment Act 2002 (2002 No 48).
+- Section 47A(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

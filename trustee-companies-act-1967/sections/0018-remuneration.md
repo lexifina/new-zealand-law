@@ -6,7 +6,7 @@
 
   - **(a)** an amount equal to 5% of the total of the value of the assets of the estate or trust and the income received by the company in respect of the estate or trust:
 
-  - **(b)** $100 (or such greater amount as is from time to time prescribed by the Governor-General by Order in Council).
+  - **(b)** $100 (or such greater amount as is from time to time prescribed by the Governor-General by Order in Council (*see* subsection (5))).
 
 - **(3)** In addition to the remuneration authorised by subsections (1) and (2), it shall be lawful for a trustee company to charge, demand, and receive a reasonable fee or other remuneration for work done or services rendered by it in respect of any of the following matters that arise in the course of administration or management of an estate or trust:
 
@@ -24,7 +24,11 @@
 
 - **(4)** Any fee or other remuneration charged pursuant to subsection (3) shall be clearly identified in the account rendered in respect of the estate or trust.
 
+- **(5)** An order under subsection (2)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 18: replaced, on 30 November 1979, by section 2 of the Trustee Companies Amendment Act 1979 (1979 No 51).
+- Section 18(2)﻿(b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 18(3)﻿(a): amended, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 18(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
