@@ -46,7 +46,25 @@
 
   - **(c)** may make different provision in respect of different classes of persons.
 
-- **(5)** All regulations made under this section shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which they are made.
+- **(5)** Regulations under this section—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
+- **(6)** If the regulations authorise the giving, making, revoking, or varying of an instrument referred to in subsection (7),—
+
+  - **(a)** the instrument is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+- **(7)** Subsection (6) applies to the following instruments:
+
+  - **(a)** an Order in Council under subsection (2)﻿(d):
+
+  - **(b)** a direction, revocation, or variation by the Minister referred to in section 7:
+
+  - **(c)** a direction (other than a direction referred to in paragraph (b)), notice, exemption, consent, or order referred to in subsection (3), unless it applies only to 1 or more named persons.
 
 ## History
 
@@ -57,4 +75,6 @@
 - Section 4(2)﻿(ka): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4(4)﻿(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 4(4)﻿(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 4(5): substituted, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+- Section 4(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

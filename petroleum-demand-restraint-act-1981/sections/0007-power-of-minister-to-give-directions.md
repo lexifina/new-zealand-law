@@ -18,7 +18,7 @@
 
   - **(b)** with persons who appear to him to be representative of those users of petroleum products or engine fuel who are likely, in his opinion, to be affected by the directions or with representatives of those persons.
 
-- **(4)** Where the Minister gives, under any petroleum demand restraint regulations, a direction to which this section applies, he shall, as soon as practicable after the giving of that direction, publish in the *Gazette* and lay before the House of Representatives a copy of the direction.
+- **(4)**
 
 ## History
 
@@ -28,4 +28,4 @@
 - Section 7(2)﻿(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 7(3)﻿(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 7(3)﻿(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 7(4): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+- Section 7(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

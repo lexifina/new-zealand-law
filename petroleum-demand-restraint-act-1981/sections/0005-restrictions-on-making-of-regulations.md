@@ -14,8 +14,12 @@
 
 - **(2)** No Order in Council shall be made under any provision to which subsection (1)﻿(b) applies unless the Governor-General in Council is satisfied, in respect of the regulations to which the order relates, as to the matters specified in subparagraph (i) or subparagraph (ii) of subsection (1)﻿(a), and so recites in the Order in Council.
 
-- **(3)** Section 24 of the Interpretation Act 1999 has effect subject to subsections (1) and (2).
+- **(3)** Section 40 of the Legislation Act 2019 has effect subject to subsections (1) and (2).
+
+- **(4)** An order under subsection (1)﻿(b) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
+- Section 5(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5(3): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 5(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

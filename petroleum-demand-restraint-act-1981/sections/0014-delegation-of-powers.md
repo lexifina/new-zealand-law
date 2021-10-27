@@ -10,11 +10,11 @@
 
 - **(5)** The delegation by the Minister or by any other person of any powers conferred on him by or under this Act or by or under any petroleum demand restraint regulations shall not prevent the personal exercise of those powers by the Minister or by that other person.
 
-- **(6)** Subject to section 14 of the Interpretation Act 1999, the Minister shall not delegate the powers conferred on him by section 7 or section 10 of this Act.
+- **(6)** Subject to section 47 of the Legislation Act 2019, the Minister shall not delegate the powers conferred on him by section 7 or section 10 of this Act.
 
 ## History
 
 - Section 14(1): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 14(2): amended, on 13 January 1984, by section 14 of the Local Government Amendment Act 1983 (1983 No 132).
+- Section 14(6): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 14(6): amended, on 16 December 2013, by section 66 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
-- Section 14(6): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
