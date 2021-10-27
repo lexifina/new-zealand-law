@@ -18,6 +18,9 @@
 
 - **(3)** An Order in Council cannot be made under this section to add a Crown entity subsidiary to Schedule 1 or Schedule 2.
 
+- **(4)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 9(2): amended, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section 9(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -12,10 +12,11 @@
 
 - **(4)** The Minister of Finance may exempt any Crown entities, or categories or types of Crown entities, from provisions of any instruction, and may amend or revoke that exemption in the same way.
 
-- **(5)** The instructions are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** Instructions under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-- **(6)** The Minister must notify the instruction in the *Gazette*, and publish it on the Internet, as soon as practicable after issuing it.
+- **(6)**
 
 ## History
 
-- Section 174(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 174(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 174(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
