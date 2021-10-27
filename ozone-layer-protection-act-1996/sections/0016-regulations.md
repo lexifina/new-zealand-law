@@ -30,8 +30,11 @@
 
   - **(b)** on or subject to any terms and conditions as may be imposed by the person granting the permit or as may be prescribed.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 16(1): amended, on 1 July 2011, by section 12(a) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 - Section 16(1)﻿(da): inserted, on 1 July 2011, by section 12(b) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 - Section 16(1)﻿(e): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 16(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
