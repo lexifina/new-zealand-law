@@ -32,7 +32,7 @@
 
 - **(2)** An Order in Council made under subsection (1) or subsection (1B) may not come into force except in accordance with a commencement order made under section 4A.
 
-- **(3)** An Order in Council made under subsection (1) or (1B) is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)**
 
 - **(4)** The Governor-General may, by Order in Council,—
 
@@ -44,6 +44,8 @@
 
 - **(5)** No Order in Council may be made under paragraph (a) or paragraph (b) of subsection (4) if it has the effect of classifying, changing the classification of, or declassifying any substance, preparation, mixture, or article.
 
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 4: replaced, on 15 November 2000, by section 4 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
@@ -53,6 +55,7 @@
 - Section 4(1C): inserted, on 22 June 2005, by section 4(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(1D): inserted, on 22 June 2005, by section 4(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(2): amended, on 22 June 2005, by section 4(3) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 4(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 4(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(4)﻿(a): amended, on 22 June 2005, by section 4(5) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(4)﻿(b): amended, on 22 June 2005, by section 4(5) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

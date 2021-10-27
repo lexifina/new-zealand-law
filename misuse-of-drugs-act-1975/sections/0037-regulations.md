@@ -60,6 +60,14 @@
 
   - **(b)** provide for depriving persons of any rights, privileges, or exemptions, conferred on any class of person to which those persons belong, by any such regulations.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(4)** If regulations authorise a person to grant exemptions referred to in subsection (1)﻿(r),—
+
+  - **(a)** an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 37(1)﻿(fa): inserted, on 22 October 2003, by section 6 of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
@@ -70,3 +78,5 @@
 - Section 37(1)﻿(g): amended, on 28 August 1990, by section 18 of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 37(1)﻿(ga): inserted, on 13 January 1988, by section 7 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 37(1)﻿(gb): inserted, on 13 January 1988, by section 7 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 37(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(4): inserted, on 28 October 2021, by regulation 79 of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).

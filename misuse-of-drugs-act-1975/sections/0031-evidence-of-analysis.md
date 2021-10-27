@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this section, the term **analyst** means—
 
-  - **(a)** any person who is designated by the Minister by notice in the *Gazette* as the analyst in charge of an approved laboratory; or
+  - **(a)** any person who is designated by the Minister by notice as the analyst in charge of an approved laboratory; or
 
   - **(b)** any person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an analyst for the purposes of this Act, either generally or in any particular case.
 
@@ -42,15 +42,12 @@
 
   **served** means served as if the certificate were a document required to be served in accordance with rules made under the Criminal Procedure Act 2011.
 
-- **(6)** A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
-
-  - **(a)** a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
-
-  - **(b)** a regulation for the purposes of the Interpretation Act 1999.
+- **(6)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 31(1): replaced, on 1 July 1992, by section 5(1) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
+- Section 31(1)﻿(a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 31(2): replaced, on 13 January 1988, by section 6(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 31(2): amended, on 7 July 2010, by section 4(1) of the Misuse of Drugs Amendment Act 2010 (2010 No 72).
 - Section 31(2): amended, on 12 May 1998, by section 8 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
@@ -62,4 +59,4 @@
 - Section 31(5) *member of the Police* paragraph (c): replaced, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
 - Section 31(5) *member of the Police* paragraph (d): replaced, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
 - Section 31(5) *served*: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 31(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 31(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -18,6 +18,9 @@
 
 - **(5)** The Minister must, no later than 1 year after the date on which the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 comes into force, recommend the making of regulations under this section that relate to products that contain any part of any plant of the genus *Cannabis*, cannabis fruit, or cannabis seed.
 
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 37A: inserted, on 18 December 2018, by section 10 of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Section 37A(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

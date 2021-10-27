@@ -1,7 +1,7 @@
 # Section 4G: Status of temporary class drug order
 
-A temporary class drug order is a disallowable instrument but not a legislative instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+*[repealed]*
 
 ## History
 
-- Section 4G: inserted, on 13 August 2019, by section 5 of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+- Section 4G: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

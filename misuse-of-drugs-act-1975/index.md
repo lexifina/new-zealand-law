@@ -19,7 +19,7 @@
 - [Section 4E: Further action relating to temporary class drugs](sections/0004e-further-action-relating-to-temporary-class-drugs.md)
 - [Section 4E: Duration of temporary class drug notice](sections/0004e-duration-of-temporary-class-drug-notice.md) *(repealed)*
 - [Section 4F: Duration of temporary class drug order](sections/0004f-duration-of-temporary-class-drug-order.md)
-- [Section 4G: Status of temporary class drug order](sections/0004g-status-of-temporary-class-drug-order.md)
+- [Section 4G: Status of temporary class drug order](sections/0004g-status-of-temporary-class-drug-order.md) *(repealed)*
 - [Section 5: Advisory and technical committees](sections/0005-advisory-and-technical-committees.md)
 - [Section 5AA: Expert Advisory Committee on Drugs](sections/0005aa-expert-advisory-committee-on-drugs.md)
 - [Section 5A: Approved laboratories](sections/0005a-approved-laboratories.md)
