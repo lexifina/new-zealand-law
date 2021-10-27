@@ -22,6 +22,8 @@
 
   - **(f)** provide for any other matters in respect of which rules are contemplated under this Act.
 
+- **(3)** Rules and regulations under subsection (1) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 234(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
@@ -30,3 +32,4 @@
 - Section 234(1A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 234(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 234(2): amended, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 234(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
