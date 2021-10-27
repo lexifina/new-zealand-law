@@ -24,13 +24,17 @@
 
 - **(2)** Any such regulations may apply either to all registration districts or to some one or more of such districts only.
 
-- **(3)** All such regulations shall be submitted to the Governor-General in Council for his approval, and, if approved by him, shall be published in the *Gazette*, and shall have the force of law from the date of such publication.
+- **(3)** The regulations must be submitted to the Governor-General in Council for approval.
 
 - **(4)**
 
 - **(5)** A table of fees payable under this Act shall be hung up in some conspicuous place in every Deeds Register Office.
 
+- **(6)** Regulations approved under subsection (3) are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Subsection (1) was amended, as from 1 June 2002, by section 65(3) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the word Registrar for the words Registrar-General of Land.
+- Section 53(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Subsection (4) was repealed, as from 19 December 1989, by section 11 Regulations (Disallowance) Act 1989 (1989 No 143).
+- Section 53(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

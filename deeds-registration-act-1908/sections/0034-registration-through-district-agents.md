@@ -7,3 +7,13 @@
 - **(3)** On the return of any instrument by the Registrar through a District Agent the provisions of section 31 hereof shall not apply, but in lieu thereof the Registrar shall attest the correctness of the recorded copy of the instrument.
 
 - **(4)** The Governor-General in Council may prescribe fees to be taken under this section, and may make such regulations with regard to the matters aforesaid as may be necessary or expedient.
+
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an instrument under subsection (4) that prescribes fees:
+
+  - **(b)** regulations under subsection (4).
+
+## History
+
+- Section 34(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
