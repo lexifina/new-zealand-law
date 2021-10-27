@@ -46,9 +46,16 @@
 
   - **(c)** supplement regulations made under this section.
 
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** regulations under this section:
+
+  - **(b)** a notice issued under section 405 in reliance on subsection (4), unless the notice applies only to 1 or more named persons.
+
 ## History
 
 - Section 387 heading: amended, on 2 March 2018, by section 39(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 387(1)﻿(e): replaced, on 2 March 2018, by section 39(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 387(1)﻿(ea): inserted, on 2 March 2018, by section 39(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 387(4): inserted, on 2 March 2018, by section 39(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 387(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -15,3 +15,16 @@
   - **(b)** set out the circumstances in which the exemption, waiver, or refund may be granted.
 
 - **(3)** Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with section 379.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(5)** If the regulations authorise the granting of an exemption, waiver, or refund under subsection (1)﻿(b),—
+
+  - **(a)** the instrument granting an exemption, waiver, or refund is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless the instrument applies only to a particular case; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+## History
+
+- Section 208(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 208(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

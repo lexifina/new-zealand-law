@@ -21,3 +21,9 @@
   - **(a)** must be specific to a particular market or markets and to a particular food; and
 
   - **(b)** may be subject to any conditions that the chief executive may specify in the notice.
+
+- **(4)** A notice issued under section 405 in reliance on this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless the notice applies only to 1 or more named persons.
+
+## History
+
+- Section 347(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

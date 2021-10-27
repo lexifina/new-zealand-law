@@ -46,9 +46,12 @@
 
   - **(d)** is satisfied that there has been appropriate consultation on the amendment in accordance with section 379.
 
-- **(7)** Sections 398 to 402 apply, subject to any necessary modifications, in respect of an amendment made under subsection (6).
+- **(7)** Sections 397 to 401 apply, subject to any necessary modifications, in respect of an amendment made under subsection (6).
+
+- **(8)** An amendment under subsection (6) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 421(6): inserted, on 2 March 2018, by section 52 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 421(7): inserted, on 2 March 2018, by section 52 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 421(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -45,3 +45,9 @@
   - **(c)** does not otherwise sell or distribute the food.
 
 - **(6)** This section is not limited by sections 343 and 344.
+
+- **(7)** A notice issued under section 405 in reliance on this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless the notice applies only to 1 or more named persons.
+
+## History
+
+- Section 33(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

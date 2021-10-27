@@ -30,7 +30,20 @@
 
 - **(4)** The chief executive may, by notice under section 405, supplement regulations made under this section.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If the regulations authorise the granting of exemptions under subsection (1)﻿(b),—
+
+  - **(a)** the instrument granting an exemption is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless the instrument applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
+- **(7)** A notice issued under section 405 in reliance on subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 103 heading: amended, on 2 March 2018, by section 20(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 103(4): inserted, on 2 March 2018, by section 20(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 103(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 103(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 103(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

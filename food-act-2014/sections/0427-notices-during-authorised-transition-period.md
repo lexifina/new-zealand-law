@@ -15,3 +15,9 @@
 - **(7)** A food business or territorial authority to which a notice under this section applies must comply with it.
 
 - **(8)** The chief executive must consult under section 380 before issuing a notice under this section.
+
+- **(9)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 427(9): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

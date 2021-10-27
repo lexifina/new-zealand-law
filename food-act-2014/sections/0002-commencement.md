@@ -24,4 +24,10 @@
 
 - **(5)** Section 133 comes into force on 1 July 2016 or an earlier date appointed by the Governor-General by Order in Council.
 
-- **(6)** Any provision of this Act (other than section 133) that is not already in force on 1 March 2016 comes into force on that date.
+- **(6)** Any provision of this Act (other than section 133) that is not already in force on 1 March 2016 comes into force on that date.
+
+- **(7)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 2(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

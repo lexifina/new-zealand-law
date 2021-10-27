@@ -740,13 +740,13 @@
 
 *Adopted joint food standards*
 
-- [Section 396: Purpose of sections 397 to 402](sections/0396-purpose-of-sections-397-to-402.md)
+- [Section 396: Purpose of sections 397 to 401](sections/0396-purpose-of-sections-397-to-401.md)
 - [Section 397: Minister may adopt joint food standards](sections/0397-minister-may-adopt-joint-food-standards.md)
-- [Section 398: Issue, notification, and availability of adopted joint food standards](sections/0398-issue-notification-and-availability-of-adopted-joint-food-standards.md)
-- [Section 399: Application of Legislation Act 2012 to adopted joint food standard](sections/0399-application-of-legislation-act-2012-to-adopted-joint-food-standard.md)
+- [Section 398: Issue, notification, and availability of adopted joint food standards](sections/0398-issue-notification-and-availability-of-adopted-joint-food-standards.md) *(repealed)*
+- [Section 399: Adoption of joint food standard is not incorporation by reference](sections/0399-adoption-of-joint-food-standard-is-not-incorporation-by-reference.md)
 - [Section 400: Amendment and revocation of adopted joint food standards](sections/0400-amendment-and-revocation-of-adopted-joint-food-standards.md)
 - [Section 401: Minister must not delegate power to adopt joint food standards](sections/0401-minister-must-not-delegate-power-to-adopt-joint-food-standards.md)
-- [Section 402: Proof of adopted joint food standards](sections/0402-proof-of-adopted-joint-food-standards.md)
+- [Section 402: Proof of adopted joint food standards](sections/0402-proof-of-adopted-joint-food-standards.md) *(repealed)*
 
 *Domestic food standards*
 
@@ -762,7 +762,7 @@
 - [Section 406: Notices relating to specifications or requirements for specific matters](sections/0406-notices-relating-to-specifications-or-requirements-for-specific-matter.md) *(repealed)*
 - [Section 407: Notices: consultation](sections/0407-notices-consultation.md)
 - [Section 408: Notices: publication](sections/0408-notices-publication.md)
-- [Section 409: Application of Legislation Act 2012 to certain notices](sections/0409-application-of-legislation-act-2012-to-certain-notices.md)
+- [Section 409: Application of Legislation Act 2012 to certain notices](sections/0409-application-of-legislation-act-2012-to-certain-notices.md) *(repealed)*
 - [Section 410: Power to issue emergency notice](sections/0410-power-to-issue-emergency-notice.md)
 - [Section 411: Notification and duration of emergency notice](sections/0411-notification-and-duration-of-emergency-notice.md)
 - [Section 412: Emergency notice prevails](sections/0412-emergency-notice-prevails.md)

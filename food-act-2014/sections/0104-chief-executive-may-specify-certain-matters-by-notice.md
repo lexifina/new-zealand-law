@@ -22,7 +22,10 @@
 
 - **(3)** A notice referred to in subsection (1) must not be inconsistent with the regulations.
 
+- **(4)** A notice issued under section 405 in reliance on this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 104(2): repealed, on 2 March 2018, by section 21(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 104(3): amended, on 2 March 2018, by section 21(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 104(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -420,7 +420,10 @@
 
 - **(3)** The Governor-General may, by Order in Council, specify the relevant appointed date for the purposes of any provision of this Act for which an appointed date is required.
 
+- **(4)** An order under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 8(1) *authorised place* paragraph (b)﻿(ii): amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 8(1) *Customs*: amended, on 1 October 2018, by section 443(3) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

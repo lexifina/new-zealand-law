@@ -114,8 +114,15 @@
 
 - **(9)** The regulations may confer a discretion on the Minister, the chief executive, a food safety officer, or a territorial authority.
 
+- **(10)** If regulations made in reliance on this section authorise the Minister, the chief executive, or a food safety officer to exercise 1 or more of the powers described in subsection (4), (5), or (7),—
+
+  - **(a)** an instrument by which any of those powers is exercised is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to a particular case; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 - **(10)**
 
 ## History
 
+- Section 381(10): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 381(10): repealed, on 2 March 2018, by section 35 of the Food Safety Law Reform Act 2018 (2018 No 3).

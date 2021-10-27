@@ -21,3 +21,9 @@
 - **(6)** The chief executive may suspend or withdraw an approval by issuing a notice under section 405.
 
 - **(7)** This section does not limit or affect section 45.
+
+- **(8)** A notice issued under section 405 in reliance on this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 40(8): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

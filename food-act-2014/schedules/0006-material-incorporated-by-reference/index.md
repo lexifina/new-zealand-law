@@ -12,4 +12,4 @@
 - [Clause 6: Effect of expiry of material incorporated by reference](0006-effect-of-expiry-of-material-incorporated-by-reference.md)
 - [Clause 7: Requirement to consult on proposal to incorporate material by reference](0007-requirement-to-consult-on-proposal-to-incorporate-material-by-referenc.md)
 - [Clause 8: Access to material incorporated by reference](0008-access-to-material-incorporated-by-reference.md)
-- [Clause 9: Application of Legislation Act 2012 to material incorporated by reference](0009-application-of-legislation-act-2012-to-material-incorporated-by-refere.md)
+- [Clause 9: Application of Legislation Act 2019 to material incorporated by reference](0009-application-of-legislation-act-2019-to-material-incorporated-by-refere.md)

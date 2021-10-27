@@ -15,3 +15,13 @@
 - **(3)** The person who proposes to issue an emergency notice, whether the Minister or the chief executive, must, before issuing it, consult about the content of the proposed notice anyone the person considers appropriate in a government department, Crown entity, territorial authority, representative group in the food industry, or representative groups in another industry or anyone else the person considers appropriate.
 
 - **(4)** Neither the Minister nor the chief executive may delegate the power in this section.
+
+- **(5)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an emergency notice under subsection (1):
+
+  - **(b)** an amendment to a notice under subsection (2).
+
+## History
+
+- Section 410(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

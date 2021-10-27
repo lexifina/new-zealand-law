@@ -27,3 +27,9 @@
   - **(c)** food that does not meet New Zealand's food labelling and compositional requirements.
 
 - **(5)** To avoid doubt, nothing in this section has the effect of exempting food that is to be exported from any requirements specified in a notice issued under section 60 of the Animal Products Act 1999.
+
+- **(6)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 345(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

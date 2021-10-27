@@ -35,3 +35,9 @@
   - **(d)** the type of place in which the operations or processes are carried out in relation to food; or
 
   - **(e)** any combination of the matters described in paragraphs (a) to (d).
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 22(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

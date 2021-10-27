@@ -18,6 +18,9 @@
 
 - **(3)** If a notice issued under this section is inconsistent with the regulations, the regulations prevail to the extent of the inconsistency.
 
+- **(4)** A notice under this section is not secondary legislation unless it is stated to be secondary legislation by another provision of this Act.
+
 ## History
 
 - Section 405: replaced, on 2 March 2018, by section 47 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 405(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

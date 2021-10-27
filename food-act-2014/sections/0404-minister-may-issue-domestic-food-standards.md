@@ -20,8 +20,11 @@
 
 - **(3)** The Minister must not issue a domestic food standard under subsection (1) unless he or she is satisfied that there has been appropriate consultation on the domestic food standard in accordance with section 379.
 
-- **(4)** Sections 398 to 402 apply, subject to any necessary modifications, in respect of a domestic food standard issued under subsection (1).
+- **(4)** Sections 397 to 401 apply, subject to any necessary modifications, in respect of a domestic food standard issued under subsection (1).
+
+- **(5)** A domestic food standard is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
 - Section 404(1): amended, on 2 March 2018, by section 46 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 404(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
