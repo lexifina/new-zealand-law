@@ -1,7 +1,7 @@
 # Section 79: Codes of welfare treated as legislative instruments for purposes of disallowance
 
-Codes of welfare issued under section 75 and notices amending or revoking codes of welfare are disallowable instruments, but not legislative instruments, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+*[repealed]*
 
 ## History
 
-- Section 79: replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 79: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

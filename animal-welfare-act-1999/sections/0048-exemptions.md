@@ -1,6 +1,6 @@
 # Section 48: Exemptions
 
-- **(1)** The Director-General may from time to time, by notice in the *Gazette*,—
+- **(1)** The Director-General may from time to time, by notice,—
 
   - **(a)** exempt certain species or types of animals from the requirements of section 40(1); or
 
@@ -24,4 +24,12 @@
 
   - **(c)** any other matter that is relevant to the welfare of animals.
 
-- **(4)** Any notice under subsection (1) may be at any time amended or revoked by the Director-General by a subsequent notice published in the *Gazette*.
+- **(4)** Any notice under subsection (1) may be at any time amended or revoked by the Director-General by a subsequent notice.
+
+- **(5)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 48(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

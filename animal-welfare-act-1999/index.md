@@ -154,10 +154,10 @@
 - [Section 74: Recommendation to Minister](sections/0074-recommendation-to-minister.md)
 - [Section 75: Issue of code](sections/0075-issue-of-code.md)
 - [Section 76: Amendment or revocation of code of welfare](sections/0076-amendment-or-revocation-of-code-of-welfare.md)
-- [Section 77: Availability of codes of welfare](sections/0077-availability-of-codes-of-welfare.md)
+- [Section 77: Availability of codes of welfare](sections/0077-availability-of-codes-of-welfare.md) *(repealed)*
 - [Section 78: Review of code of welfare](sections/0078-review-of-code-of-welfare.md)
 - [Section 78A: Review date may be extended](sections/0078a-review-date-may-be-extended.md) *(repealed)*
-- [Section 79: Codes of welfare treated as legislative instruments for purposes of disallowance](sections/0079-codes-of-welfare-treated-as-legislative-instruments-for-purposes-of-di.md)
+- [Section 79: Codes of welfare treated as legislative instruments for purposes of disallowance](sections/0079-codes-of-welfare-treated-as-legislative-instruments-for-purposes-of-di.md) *(repealed)*
 
 ### Part 6: Use of animals in research, testing, and teaching
 

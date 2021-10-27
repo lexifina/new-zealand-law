@@ -28,6 +28,9 @@
 
   - **(c)** set out criteria applying to the granting of approval and describe the types of conditions that may be imposed.
 
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 183C: inserted, on 10 May 2015, by section 67 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 183C(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

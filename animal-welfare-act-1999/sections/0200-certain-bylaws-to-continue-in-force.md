@@ -20,8 +20,11 @@
 
     - **(iii)** any other relevant factor.
 
+- **(6)** An order under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 200(1): amended, on 19 December 2002, by section 16(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 200(4): added, on 19 December 2002, by section 16(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 200(5): added, on 19 December 2002, by section 16(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 200(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

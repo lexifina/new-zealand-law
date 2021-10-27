@@ -22,7 +22,7 @@
 
     - **(vi)** any octopus, squid, crab, lobster, or crayfish (including freshwater crayfish); or
 
-    - **(vii)** any other member of the animal kingdom which is declared from time to time by the Governor-General, by Order in Council, to be an animal for the purposes of this Act; and
+    - **(vii)** any other member of the animal kingdom which is declared from time to time by the Governor-General, by Order in Council (*see* subsection (4)), to be an animal for the purposes of this Act; and
 
   - **(b)** includes any mammalian foetus, or any avian or reptilian pre-hatched young, that is in the last half of its period of gestation or development; and
 
@@ -88,7 +88,7 @@
 
   **crops**, in relation to the ears of a dog, means the performance on the pinnae of the ears of the dog of a surgical procedure that is designed to make the ears of the dog stand upright
 
-  **device** means any explosive (not being a firearm as defined in section 2 of the Arms Act 1983), incendiary device, or electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with section 184, to be a device for the purposes of this Act
+  **device** means any explosive (not being a firearm as defined in section 2 of the Arms Act 1983), incendiary device, or electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council (*see* subsection (4)), made on the recommendation of the Minister after consultation in accordance with section 184, to be a device for the purposes of this Act
 
   **Director-General** means the chief executive of the Ministry
 
@@ -162,7 +162,7 @@
 
   **pest** means—
 
-  - **(a)** any animal in a wild state that, subject to subsection (2), the Minister of Conservation declares, by notice in the *Gazette*, to be a pest for the purposes of this Act:
+  - **(a)** any animal in a wild state that, subject to subsection (2), the Minister of Conservation declares, by notice (*see* subsection (4)), to be a pest for the purposes of this Act:
 
   - **(b)** any member of the family Mustelidae (except where held under a licence under regulations made under the Wildlife Act 1953):
 
@@ -218,7 +218,7 @@
 
   - **(a)** means a net, cage, snare, pen, pitfall, or mechanical or adhesive thing used for the purpose of killing, entrapping, capturing, entangling, restraining, or immobilising an animal; and
 
-  - **(b)** includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with section 184, to be a trap for the purposes of this Act; but
+  - **(b)** includes any contraption, process, or thing that is declared by the Governor-General by Order in Council (*see* subsection (4)), made on the recommendation of the Minister after consultation in accordance with section 184, to be a trap for the purposes of this Act; but
 
   - **(c)** does not include—
 
@@ -254,20 +254,36 @@
 
   requires the declaration to be made.
 
-- **(3)** Any notice under this section declaring an animal to be a pest for the purposes of this Act may be at any time amended or revoked by the Minister of Conservation by a subsequent notice published in the *Gazette*.
+- **(3)** Any notice under this section declaring an animal to be a pest for the purposes of this Act may be at any time amended or revoked by the Minister of Conservation by a subsequent notice.
+
+- **(4)** The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** an order under paragraph (a)﻿(vii) of the definition of animal in subsection (1):
+
+  - **(b)** an order under the definition of device in subsection (1):
+
+  - **(c)** a notice under paragraph (a) of the definition of pest in subsection (1) (and a subsequent notice under subsection (3)):
+
+  - **(d)** an order under paragraph (b) of the definition of trap in subsection (1).
 
 ## History
 
+- Section 2(1) *animal* paragraph (a)﻿(vii): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *controlled surgical procedure*: repealed, on 9 May 2021, by section 5(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *cosmetic*: inserted, on 10 May 2015, by section 5(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) *device*: amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *device*: amended, on 10 May 2015, by section 5(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *device*: amended, on 19 December 2002, by section 3(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 2(1) *infringement offence*: replaced, on 9 May 2020, by section 5(5) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *inspector*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *pest* paragraph (a): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *restricted surgical procedure*: repealed, on 9 May 2021, by section 5(6) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *significant surgical procedure*: repealed, on 9 May 2021, by section 5(6) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *substance*: inserted, on 10 May 2015, by section 5(7) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *trap*: substituted, on 19 December 2002, by section 3(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 2(1) *trap* paragraph (b): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) *veterinarian*: substituted, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

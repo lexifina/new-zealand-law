@@ -52,7 +52,7 @@
 
   - **(e)** to eradicate the unwanted organism.
 
-- **(3)** The Minister may from time to time, after consultation with the National Animal Welfare Advisory Committee and the National Animal Ethics Advisory Committee, declare any procedure, by notice in the *Gazette*, not to be a manipulation for the purposes of this Act.
+- **(3)** The Minister may from time to time, after consultation with the National Animal Welfare Advisory Committee and the National Animal Ethics Advisory Committee, declare any procedure, by notice, not to be a manipulation for the purposes of this Act.
 
 - **(4)** The Minister must, in deciding whether to publish a notice under subsection (3) in relation to a procedure, have regard to the following matters:
 
@@ -70,6 +70,8 @@
 
   - **(g)** any other matter considered relevant by the Minister.
 
+- **(5)** A notice under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 3(1): amended, on 1 January 2018, by section 6(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
@@ -79,3 +81,5 @@
 - Section 3(2A): inserted, on 1 January 2018, by section 6(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 3(2B): inserted, on 1 January 2018, by section 6(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 3(2C): inserted, on 1 January 2018, by section 6(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 3(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 3(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -50,6 +50,9 @@
 
 - **(4)** In the absence of evidence to the contrary, a particular procedure is presumed to be a surgical procedure or a painful procedure if regulations are made in respect of the procedure under this section.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 183B: inserted, on 10 May 2015, by section 67 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 183B(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
