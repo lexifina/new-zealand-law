@@ -20,7 +20,7 @@
 
     at the office of the Administrator at Wellington.
 
-- **(3)** Failure to comply with subsection (1) or subsection (2) shall in no way affect the validity of any rule made under section 3A.
+- **(3)** Failure to comply with subsection (1) or subsection (2) shall in no way affect the validity of any rule made under section 3A.
 
 ## History
 
