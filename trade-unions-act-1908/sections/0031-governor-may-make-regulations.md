@@ -2,6 +2,11 @@
 
 - **(1)** The Governor may from time to time make regulations respecting registry and procedure under this Act, and the seal and forms to be used for such registry, and the duties and functions of the Registrar, and the inspection of documents kept by the Registrar under this Act, and generally for carrying this Act into effect.
 
-- **(2)** All such regulations shall, within 10 days after the making thereof, be laid before Parliament if sitting, or if not, then within 10 days from the commencement of the next ensuing session.
+- **(2)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-- **(3)** A copy of such regulations shall, if Parliament is not then sitting, be sent by post to every registered trade union or branch at least 1 month previous to being laid before Parliament.
+- **(3)**
+
+## History
+
+- Section 31(2): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(3): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
