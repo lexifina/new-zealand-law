@@ -1,6 +1,6 @@
 # Section 21: Approval of proposal by Minister
 
-- **(1)** The Minister may, by notice in the *Gazette*, approve a draft amalgamation proposal submitted in accordance with section 20.
+- **(1)** The Minister may, by notice, approve a draft amalgamation proposal submitted in accordance with section 20.
 
 - **(2)** Section 26 applies to the giving of approval.
 
@@ -10,8 +10,9 @@
 
   - **(b)** State the appointed day for that proposal.
 
-- **(4)** The notice is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
-- Section 21(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 21(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21(4): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
