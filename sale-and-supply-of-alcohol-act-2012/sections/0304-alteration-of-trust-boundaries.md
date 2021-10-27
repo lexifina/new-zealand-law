@@ -9,3 +9,9 @@
 - **(4)** The monopoly provisions in section 350 do not apply to any existing licensed premises in any new area of the trust district after alteration.
 
 - **(5)** The alteration of the boundaries of a trust district must not have the effect of disqualifying a member of the trust at the date of alteration whose residence falls outside the new boundaries of the trust district, but this subsection does not affect the ineligibility of any such person to vote or stand as a candidate in later elections of members of the trust.
+
+- **(6)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 304(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

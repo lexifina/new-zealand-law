@@ -48,4 +48,8 @@
 
     - **(ii)** any advertising, display for sale, labelling, packaging, or promotion.
 
-- **(8)** The Minister must not recommend the making of regulations of a kind described in subsection (1) that come into force sooner than the day 3 months after the date of their notification in the *Gazette* unless satisfied, after consultation with the Minister of Health, that there exists or is about to exist a situation serious enough to justify urgent action.
+- **(8)** The Minister must not recommend the making of regulations of a kind described in subsection (1) that come into force sooner than the day 3 months after the date of their publication under the Legislation Act 2019 unless satisfied, after consultation with the Minister of Health, that there exists or is about to exist a situation serious enough to justify urgent action.
+
+## History
+
+- Section 400(8): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
