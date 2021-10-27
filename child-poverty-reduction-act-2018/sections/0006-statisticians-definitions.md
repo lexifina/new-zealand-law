@@ -20,8 +20,17 @@
 
 ### Access to, and status of, definitions
 
-- **(4)** Statistician’s definitions decided for the purposes of measures, targets, or reports for a financial year may be decided, amended, or replaced before, during, or after that financial year, but must after they are decided, amended, or replaced be published on, and available at all reasonable times from, an Internet site administered by or on behalf of Statistics New Zealand.
+- **(4)** Statistician’s definitions decided for the purposes of measures, targets, or reports for a financial year may be decided, amended, or replaced before, during, or after that financial year.
 
-- **(5)** Statistician’s definitions are neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012, and do not have to be presented to the House of Representatives under section 41 of that Act.
+- **(5)** The following are secondary legislation (see Part 3 of the Legislation Act 2019 for publication requirements):
+
+  - **(a)** a Statistician’s definition:
+
+  - **(b)** an amendment to, or replacement of, a Statistician’s definition.
 
 - **(6)** *See also* section 31(2) (which requires a report to include a technical appendix that sets out all Statistician’s definitions for the report).
+
+## History
+
+- Section 6(4): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(5): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

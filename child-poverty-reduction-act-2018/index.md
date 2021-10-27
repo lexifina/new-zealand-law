@@ -43,7 +43,7 @@
 - [Section 22: Targets: content](sections/0022-targets-content.md)
 - [Section 23: Targets: setting, changing, and publication](sections/0023-targets-setting-changing-and-publication.md)
 - [Section 24: Targets: presentation to House of Representatives](sections/0024-targets-presentation-to-house-of-representatives.md)
-- [Section 25: Targets: application of Legislation Act 2012](sections/0025-targets-application-of-legislation-act-2012.md)
+- [Section 25: Targets: application of Legislation Act 2012](sections/0025-targets-application-of-legislation-act-2012.md) *(repealed)*
 - [Section 26: Targets: duty to review](sections/0026-targets-duty-to-review.md)
 - [Section 27: Targets: duty to explain non-compliance](sections/0027-targets-duty-to-explain-non-compliance.md)
 - [Section 28: Targets: effect](sections/0028-targets-effect.md)
@@ -65,7 +65,7 @@
 - [Section 38: Child poverty related indicators: duty to identify](sections/0038-child-poverty-related-indicators-duty-to-identify.md)
 - [Section 39: Identified indicators: identifying, changing, and publication](sections/0039-identified-indicators-identifying-changing-and-publication.md)
 - [Section 40: Identified indicators: presentation to House of Representatives](sections/0040-identified-indicators-presentation-to-house-of-representatives.md)
-- [Section 41: Identified indicators: application of Legislation Act 2012](sections/0041-identified-indicators-application-of-legislation-act-2012.md)
+- [Section 41: Identified indicators: application of Legislation Act 2012](sections/0041-identified-indicators-application-of-legislation-act-2012.md) *(repealed)*
 - [Section 42: Identified indicators: duty to review](sections/0042-identified-indicators-duty-to-review.md)
 - [Section 43: Identified indicators: purpose and effect](sections/0043-identified-indicators-purpose-and-effect.md)
 

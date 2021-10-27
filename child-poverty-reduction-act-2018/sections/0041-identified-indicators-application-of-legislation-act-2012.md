@@ -1,3 +1,7 @@
 # Section 41: Identified indicators: application of Legislation Act 2012
 
-Identified indicators, and changes to identified indicators, are neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012, and do not have to be presented to the House of Representatives under section 41 of that Act.
+*[repealed]*
+
+## History
+
+- Section 41: repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
