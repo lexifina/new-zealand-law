@@ -23,3 +23,9 @@
   - **(b)** a national of the country of that government; or
 
   - **(c)** a body corporate having its principal place of business in that country.
+
+- **(4)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 12(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
