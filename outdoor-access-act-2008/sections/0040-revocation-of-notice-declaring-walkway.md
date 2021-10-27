@@ -1,6 +1,6 @@
 # Section 40: Revocation of notice declaring walkway
 
-- **(1)** The Commission may revoke, in whole or in part, any declaration of a walkway, but only if—
+- **(1)** The Commission may by notice revoke, in whole or in part, any declaration of a walkway, but only if—
 
   - **(a)** the land on which the walkway is located is no longer suitable or available for use as a walkway; or
 
@@ -16,18 +16,12 @@
 
   - **(d)** the need for public safety.
 
-- **(3)** A revocation under subsection (1)—
+- **(3)** A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
-  - **(a)** must be notified in the *Gazette*; and
+- **(4)**
 
-  - **(b)** takes effect—
+## History
 
-    - **(i)** on the date specified in the notice; or
-
-    - **(ii)** if no date is specified, on the date of notification in the *Gazette*.
-
-- **(4)** The Commission must, as soon as practicable after revoking a walkway, publicly notify the revocation—
-
-  - **(a)** in a daily or other newspaper circulating in the area in which the walkway was located; and
-
-  - **(b)** if the Commission thinks it desirable in the circumstances, by any other method of giving public notice.
+- Section 40(1): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40(3): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40(4): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

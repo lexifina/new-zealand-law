@@ -141,8 +141,8 @@
 
 - [Section 67: Regulations](sections/0067-regulations.md)
 - [Section 68: Bylaws](sections/0068-bylaws.md)
-- [Section 69: Bylaws to be approved by Commission](sections/0069-bylaws-to-be-approved-by-commission.md)
-- [Section 70: Responsibility of controlling authority to make bylaws available](sections/0070-responsibility-of-controlling-authority-to-make-bylaws-available.md)
+- [Section 69: Bylaws to be approved by Commission and published](sections/0069-bylaws-to-be-approved-by-commission-and-published.md)
+- [Section 70: Minor changes and error corrections](sections/0070-minor-changes-and-error-corrections.md)
 - [Section 71: Certain other requirements do not apply to bylaws](sections/0071-certain-other-requirements-do-not-apply-to-bylaws.md)
 
 *Transitional provisions*
