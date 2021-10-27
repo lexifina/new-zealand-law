@@ -16,10 +16,13 @@
 
   - **(f)** generally for giving effect to the provisions of this Act.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 - **(3)**
 
 ## History
 
 - Section 40(2)﻿(e): amended, on 1 April 1968, pursuant to section 126(1) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
 - Section 40(2)﻿(e): amended, on 1 April 1968, pursuant to section 126(6) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
+- Section 40(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 40(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

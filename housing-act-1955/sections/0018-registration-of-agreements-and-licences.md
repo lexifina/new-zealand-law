@@ -8,7 +8,7 @@
 
 - **(4)**
 
-- **(5)** Where any such agreement or licence has been registered as aforesaid (whether before or after the commencement of this Act), every transfer, mortgage, lease, transmission, and other disposition of the land comprised therein may be registered in the same manner, subject to any modifications prescribed by any regulations made under this section, and subject to the provisions of section 37, as a similar transfer, mortgage, lease, transmission, or disposition of a registered lease.
+- **(5)** Where any such agreement or licence has been registered as aforesaid (whether before or after the commencement of this Act), every transfer, mortgage, lease, transmission, and other disposition of the land comprised therein may be registered in the same manner, subject to any modifications prescribed by any regulations made under section 40 in reliance on this section, and subject to the provisions of section 37, as a similar transfer, mortgage, lease, transmission, or disposition of a registered lease.
 
 - **(6)** The same fee shall be payable on the registration of any transfer, mortgage, lease, transmission, or other disposition of the land comprised in any such agreement or licence, as on the registration of a similar transfer, mortgage, lease, transmission, or other disposition of an estate in fee simple in land.
 
@@ -27,6 +27,7 @@
 - Section 18(2): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 18(3): replaced, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(4): repealed, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 18(7): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 18(7): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(8): amended, on 1 October 2019, by section 33 of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
