@@ -38,8 +38,18 @@
 
 - **(4)** Any regulations under this section may confer on the Minister or on the Director-General power to issue, in such manner as may be prescribed, instructions, orders, requirements, permits, authorities, or notices for the purpose of ensuring the protection, management, or conservation of any marine mammal and, where the regulations so provide, any such instruction, order, requirement, permit, authority, or notice shall have effect according to its tenor and shall be complied with by all persons affected by it.
 
+- **(5)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(6)** If the regulations empower the issuing of instruments under subsection (4),—
+
+  - **(a)** an instrument made under the regulations is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+
+  - **(b)** the regulations must contain a statement to that effect.
+
 ## History
 
 - Section 28(1)﻿(ia): inserted, on 21 December 2018, by section 19 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 28(1)﻿(ib): inserted, on 21 December 2018, by section 19 of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 28(1)﻿(ic): inserted, on 21 December 2018, by section 19 of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 28(5): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

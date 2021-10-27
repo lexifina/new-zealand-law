@@ -16,7 +16,7 @@
 
   **conservation management strategy** means a conservation management strategy approved under section 17F of the Conservation Act 1987
 
-  **Crown-owned land** means unoccupied land vested in Her Majesty and administered by a Minister of the Crown for the time being charged with the administration of the department of State that has control of the land
+  **Crown-owned land** means unoccupied land vested in the Sovereign and administered by a Minister of the Crown for the time being charged with the administration of the department of State that has control of the land
 
   **Director-General** means the Director-General of Conservation
 
@@ -88,7 +88,9 @@
 
 - **(2)** For the purposes of this Act, a marine mammal shall be in the possession of any person when that person has, alone or jointly with any other person, possession of or control over the marine mammal, or possession of or control over any vessel, vehicle, aircraft, hovercraft, container, package, receptacle, or place in or on which the marine mammal is kept.
 
-- **(3)** The Minister, after having regard to any relevant international standards and any relevant standards within New Zealand, may from time to time, by notice in the *Gazette*, declare any species of marine mammal to be a threatened species for the purposes of this Act.
+- **(3)** The Minister, after having regard to any relevant international standards and any relevant standards within New Zealand, may from time to time declare any species of marine mammal to be a threatened species for the purposes of this Act.
+
+- **(4)** A declaration under subsection (3) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
 
 ## History
 
@@ -98,6 +100,7 @@
 - Section 2(1) *Conservation Authority*: inserted, on 10 April 1990, by section 106 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *conservation management plan*: inserted, on 10 April 1990, by section 106 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *conservation management strategy*: inserted, on 10 April 1990, by section 106 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *Crown-owned land*: editorial change made by the PCO, on 7 August 2024, under sections 86(1) and 87(a) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) *Director-General*: substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *fishing*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *fishing-related mortality*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
@@ -114,3 +117,5 @@
 - Section 2(1) *threatened species*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *warranted officer*: added, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(3): added, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(3): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
