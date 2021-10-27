@@ -44,7 +44,7 @@
 
   **straying** or **wandering**, in relation to any stock on or near a road, includes being on or near the road without being under proper guidance and control; and also includes being herded or drafted or grazed upon or near the road other than in the course of being driven
 
-  **temporary pound** means a pound established under section 32
+  **temporary pound** means a pound established under section 32
 
   **trespass rates** means the rates specified in Schedule 3.
 

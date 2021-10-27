@@ -2,7 +2,7 @@
 
 - **(1)** Where stock is found straying or wandering on any road, or so near any road as to be reasonably likely to stray on to the road, not being a road in respect of which a declaration under section 34 is for the time being in force, and—
 
-  - **(a)** the stock cannot be impounded or otherwise dealt with as provided in section 33 because of its wildness; and
+  - **(a)** the stock cannot be impounded or otherwise dealt with as provided in section 33 because of its wildness; and
 
   - **(b)** the ownership of the stock is not known to the local authority and cannot reasonably be ascertained,—
 

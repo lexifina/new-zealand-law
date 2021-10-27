@@ -1,6 +1,6 @@
 # Section 50: Sales of impounded stock
 
-- **(1)** Sales of impounded stock shall be held at the time and place specified in the notice referred to in subsection (2) of section 46, and at any such sale not more than 10 sheep or goats nor more than 5 pigs nor more than 1 head of any other kind of stock shall be sold in 1 lot.
+- **(1)** Sales of impounded stock shall be held at the time and place specified in the notice referred to in subsection (2) of section 46, and at any such sale not more than 10 sheep or goats nor more than 5 pigs nor more than 1 head of any other kind of stock shall be sold in 1 lot.
 
 - **(2)** At every such sale the poundkeeper or any other person authorized by the local authority shall act as auctioneer, and any such auctioneer is not required to be an auctioneer registered under the Auctioneers Act 2013.
 
