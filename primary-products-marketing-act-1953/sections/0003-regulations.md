@@ -58,7 +58,7 @@
 
 - **(5)** Any regulations made under this Act may apply generally throughout New Zealand or within any specified district or districts or part or parts thereof.
 
-- **(6)** All regulations made under this Act shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which they are made.
+- **(6)**
 
 - **(7)** Where regulations made under this Act provide for the payment of a levy to a Marketing Authority, they may also—
 
@@ -98,6 +98,14 @@
 
   - **(b)** is required by those regulations to continue to maintain it until all money required to be paid to the Marketing Authority concerned has been paid to it.
 
+- **(12)** Regulations under subsection (1)—
+
+  - **(a)** are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements); and
+
+  - **(b)** must be presented to the House of Representatives not later than the 16th sitting day after the day on which they are made; and
+
+  - **(c)** must be confirmed by an Act (*see* subpart 3 of Part 5 of the Legislation Act 2019).
+
 ## History
 
 - Section 3(2)﻿(a): replaced, on 29 September 1993, by section 4(1) of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
@@ -110,9 +118,10 @@
 - Section 3(2)﻿(l): amended, on 1 January 1981, by section 26(2)﻿(c) of the Poultry Board Act 1980 (1980 No 50).
 - Section 3(2)﻿(na): inserted, on 22 October 1981, by section 2 of the Primary Products Marketing Amendment Act 1981 (1981 No 88).
 - Section 3(4): repealed, on 29 September 1993, by section 2 of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
-- Section 3(6): replaced, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+- Section 3(6): repealed, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(7): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(8): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(9): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(10): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(11): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
+- Section 3(12): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

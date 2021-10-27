@@ -7,7 +7,7 @@
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Regulations](sections/0003-regulations.md)
-- [Section 4: Regulations are confirmable instruments](sections/0004-regulations-are-confirmable-instruments.md)
+- [Section 4: Regulations are confirmable instruments](sections/0004-regulations-are-confirmable-instruments.md) *(repealed)*
 - [Section 5: Marketing Authorities to be bodies corporate](sections/0005-marketing-authorities-to-be-bodies-corporate.md)
 - [Section 5A: Powers of Marketing Authorities](sections/0005a-powers-of-marketing-authorities.md)
 - [Section 6: Contracts of Marketing Authorities](sections/0006-contracts-of-marketing-authorities.md)
