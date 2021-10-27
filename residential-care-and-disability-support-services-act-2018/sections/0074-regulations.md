@@ -38,8 +38,15 @@
 
   - **(b)** be satisfied that each exemption provided for in them is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
-- **(5)** Regulations made under subsection (1)﻿(i), (l), or (m) have effect in respect of any amounts or types of cash assets, income, or amounts of certain types of income, or defined terms to be excluded as cash assets, specified in the regulations on and after a date that is—
+- **(5)** Regulations published under the Legislation Act 2019 under subsection (1)﻿(i), (l), or (m) have effect in respect of any amounts or types of cash assets, income, or amounts of certain types of income, or defined terms to be excluded as cash assets, specified in the regulations on and after a date that is—
 
   - **(a)** specified in the regulations; and
 
   - **(b)** earlier than, the same as, or later than, the date on which the regulations are made.
+
+- **(6)** Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+## History
+
+- Section 74(5): amended, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
