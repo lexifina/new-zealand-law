@@ -28,6 +28,14 @@
 
 - **(2)** In this section the term **continental shelf** includes the seabed and subsoil of the submarine areas within the territorial limits of New Zealand.
 
+- **(3)** Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(4)** However, subsection (3) does not apply to regulations made under this section by the following instruments in reliance on section 9:
+
+  - **(a)** an Ordinance of the Legislative Assembly of the Cook Islands:
+
+  - **(b)** an Ordinance of the Niue Assembly.
+
 ## History
 
 - Section 8(1)﻿(a): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
@@ -36,3 +44,5 @@
 - Section 8(1)﻿(g): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 8(1)﻿(i): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 8(1)﻿(j): repealed, on 28 June 2013, by section 171 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 8(4): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

@@ -26,6 +26,16 @@
 
 - **(5)** In this section the term **device** includes any ship or floating platform or aircraft that is used in connection with any installation or device.
 
+- **(6)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+- **(7)** However, subsection (6) does not apply to the following instruments made under subsection (2) in reliance on section 9:
+
+  - **(a)** an Ordinance of the Legislative Assembly of the Cook Islands:
+
+  - **(b)** an Ordinance of the Niue Assembly.
+
 ## History
 
 - Section 7(1)﻿(e): amended, on 1 January 1967, pursuant to section 311(1) of the Customs Act 1966 (1966 No 19).
+- Section 7(6): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7(7): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

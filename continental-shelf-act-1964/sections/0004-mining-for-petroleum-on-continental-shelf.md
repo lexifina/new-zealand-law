@@ -12,6 +12,8 @@
 
 - **(2)** The Governor-General may from time to time, by Order in Council, modify or exclude any of the provisions of the Crown Minerals Act 1991 to such extent as may be necessary for the purpose of giving full effect to the provisions of this section.
 
+- **(3)** An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 4(1): amended, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
@@ -20,3 +22,4 @@
 - Section 4(1)﻿(c): amended, on 1 September 1972, by section 6(1) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
 - Section 4(1)﻿(d): repealed, on 1 October 1975, by section 9 of the Petroleum Amendment Act 1975 (1975 No 43).
 - Section 4(2): amended, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
+- Section 4(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).

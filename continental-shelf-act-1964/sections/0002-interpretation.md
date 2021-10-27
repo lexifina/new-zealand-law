@@ -24,6 +24,8 @@
 
 - **(2)** For the purposes of implementing any international agreement, or for any other purpose in accordance with international law, the Governor-General may from time to time, by Order in Council, delineate the actual boundaries of the continental shelf.
 
+- **(3)** An order under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 ## History
 
 - Section 2(1) subsection number: inserted, on 1 October 1977 (applying to the parts of New Zealand specified in Part B of the Schedule of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act Commencement Order 1977), by section 33(1) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
@@ -33,3 +35,4 @@
 - Section 2(1) *mineral*: inserted, on 1 October 1977 (applying to the parts of New Zealand specified in Part B of the Schedule of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act Commencement Order 1977), by section 33(1) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
 - Section 2(1) *seaward-side boundaries*: added, on 15 December 2005, by section 3(2) of the Continental Shelf Amendment Act 2005 (2005 No 96).
 - Section 2(2): added, on 1 October 1977 (applying to the parts of New Zealand specified in Part B of the Schedule of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act Commencement Order 1977), by section 33(1) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
+- Section 2(3): inserted, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
